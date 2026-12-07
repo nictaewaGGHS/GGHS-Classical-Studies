@@ -24,7 +24,7 @@ main{max-width:1200px}
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=1"></script>
+<script src="../courses.js?v=2"></script>
 <script src="../stupid-pots/lms.js?v=7"></script>
 <script>
 (() => {
@@ -44,7 +44,7 @@ main{max-width:1200px}
     out.innerHTML = '<p class="empty">Loading…</p>';
     const y = C.id;
     try {
-      const [d, t] = await Promise.all([SP.call('course', { pages: C.units.map(u => u.id) }), SP.call('track')]);
+      const [d, t] = await Promise.all([SP.call('course', { pages: [].concat(...C.units.map(u => [u.id].concat(unitAssess(u)))) }), SP.call('track')]);
       if (y !== C.id) return;
       D = d; T = t.track || {}; draw();
     } catch (e) { out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
@@ -79,21 +79,23 @@ main{max-width:1200px}
     $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === view));
     if (!D) return;
     if (tab === 'tracker') return tracker();
-    const u = C.units.find(x => x.id === tab), subs = D.subs.filter(x => x.page === u.id), all = D.mcq.filter(x => x.page === u.id), docs = D.docs.filter(x => x.aid === u.assess);
-    const mcq = all.filter(x => x.set === u.mcq.set), dnd = all.filter(x => x.set === u.dnd.set);
+    const u = C.units.find(x => x.id === tab), ss = unitSets(u), aids = unitAssess(u), sas = unitSa(u), multi = ss.length > 1;
+    const subs = D.subs.filter(x => x.page === u.id), all = D.mcq.filter(x => x.page === u.id), docs = D.docs.filter(x => aids.indexOf(x.aid) >= 0);
+    const dnd = all.filter(x => x.set === u.dnd.set), setName = aid => { const x = ss.find(y => y.assess === aid); return multi && x ? x.name : 'Assessment Doc'; };
+    const docCell = d => !d ? '<span class="status s0">Not started</span>' : d.marked ? '<span class="status s3">Marked</span>' : d.submitted ? '<span class="status s2">Submitted</span>' : `<span class="status s1">In progress</span> <span class="sm">${d.words || 0} words</span>`;
     if (view === 'grid') {
       const ps = people();
       if (!ps.length) { out.innerHTML = '<p class="empty">No student activity in ' + esc(C.year) + ' yet.</p>'; return; }
-      out.innerHTML = `<section class="card"><h2>${esc(u.name)}: progress</h2><table class="grid"><tr><th>Student</th><th>Multiple choice (best)</th><th>Drag and drop (best)</th>${u.sa.map(s => `<th>${esc(s.task)}</th>`).join('')}${u.assess ? '<th>Assessment Doc</th>' : ''}</tr>` +
+      out.innerHTML = `<section class="card"><h2>${esc(u.name)}: progress</h2><table class="grid"><tr><th>Student</th>${ss.map(x => `<th>${multi ? esc(x.name) + ': m' : 'M'}ultiple choice (best)</th>`).join('')}<th>Drag and drop (best)</th>${sas.map(s => `<th>${esc(s.task)}</th>`).join('')}${aids.map(a => `<th>${esc(setName(a))}${multi ? ' Doc' : ''}</th>`).join('')}</tr>` +
         ps.map(p => {
-          const sa = u.sa.map(s => { const it = subs.filter(x => x.email === p.email && x.task === s.task); if (!it.length) return '<td class="c">–</td>'; const l = it[it.length - 1]; return `<td class="c">${l.marked ? '<span class="status s3">Marked</span>' : '<span class="status s2">Submitted</span>'}</td>`; }).join('');
-          const d = docs.find(x => x.email === p.email);
-          const ds = !d ? '<span class="status s0">Not started</span>' : d.marked ? '<span class="status s3">Marked</span>' : d.submitted ? '<span class="status s2">Submitted</span>' : `<span class="status s1">In progress</span> <span class="sm">${d.words || 0} words</span>`;
-          return `<tr><td>${esc(p.name)}</td><td class="c">${best(mcq.filter(x => x.email === p.email))}</td><td class="c">${best(dnd.filter(x => x.email === p.email))}</td>${sa}${u.assess ? `<td>${ds}</td>` : ''}</tr>`;
+          const sa = sas.map(s => { const it = subs.filter(x => x.email === p.email && x.task === s.task); if (!it.length) return '<td class="c">–</td>'; const l = it[it.length - 1]; return `<td class="c">${l.marked ? '<span class="status s3">Marked</span>' : '<span class="status s2">Submitted</span>'}</td>`; }).join('');
+          const mc = ss.map(x => `<td class="c">${best(all.filter(y => y.email === p.email && y.set === x.mcq.set))}</td>`).join('');
+          const dc = aids.map(a => `<td>${docCell(docs.find(x => x.email === p.email && x.aid === a))}</td>`).join('');
+          return `<tr><td>${esc(p.name)}</td>${mc}<td class="c">${best(dnd.filter(x => x.email === p.email))}</td>${sa}${dc}</tr>`;
         }).join('') + '</table></section>';
     } else if (view === 'assess') {
-      if (!u.assess) { out.innerHTML = '<p class="empty">' + esc(u.name) + ' is an exam unit, so it has no assessment Doc.</p>'; return; }
-      out.innerHTML = docs.length ? docs.map(d => `<section class="card" data-row="${d.row}"><h2>${esc(d.name)}</h2>
+      if (!aids.length) { out.innerHTML = '<p class="empty">' + esc(u.name) + ' is an exam unit, so it has no assessment Doc.</p>'; return; }
+      out.innerHTML = docs.length ? docs.slice().sort((a, b) => aids.indexOf(a.aid) - aids.indexOf(b.aid) || String(a.name).localeCompare(b.name)).map(d => `<section class="card" data-row="${d.row}"><h2>${esc(d.name)}${multi ? ` <span class="ph">${esc(setName(d.aid))}</span>` : ''}</h2>
         <div class="row" style="margin-top:0">${d.marked ? '<span class="status s3">Marked</span>' : d.submitted ? '<span class="status s2">Submitted ' + esc(when(d.submitted)) + '</span>' : '<span class="status s1">In progress</span>'}
         <span class="msg">${d.words || 0} words · last edited ${esc(when(d.edited))} · created ${esc(when(d.created))}</span></div>
         <div class="row"><a class="btn alt" href="${esc(d.url)}" target="_blank" rel="noopener">Open Doc</a>${d.submitted ? '<button class="btn ghost un">Unlock for editing</button>' : ''}<span class="msg st"></span></div>
@@ -106,7 +108,7 @@ main{max-width:1200px}
     } else if (view === 'sa') {
       const latest = {}; subs.forEach(x => latest[x.email + '|' + x.task] = x);
       const list = Object.values(latest);
-      out.innerHTML = list.length ? u.sa.map(s => `<h2 style="font:400 24px Georgia,serif">${esc(s.q)}</h2>` + list.filter(x => x.task === s.task).map(x => `<section class="card" data-row="${x.row}"><div class="msg"><b>${esc(x.name)}</b> · ${esc(when(x.time))}</div><div class="ans">${esc(x.answer)}</div>
+      out.innerHTML = list.length ? sas.map(s => `<h2 style="font:400 24px Georgia,serif">${esc(s.q)}</h2>` + list.filter(x => x.task === s.task).map(x => `<section class="card" data-row="${x.row}"><div class="msg"><b>${esc(x.name)}</b> · ${esc(when(x.time))}</div><div class="ans">${esc(x.answer)}</div>
         <div class="mk"><input placeholder="Mark" value="${esc(x.mark)}"><textarea placeholder="Comment">${esc(x.comment)}</textarea><button class="btn sv">Save</button></div><div class="msg st"></div></section>`).join('')).join('') : '<p class="empty">No short answers yet.</p>';
       out.querySelectorAll('section[data-row]').forEach(c => { const st = c.querySelector('.st'); c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…'; try { await SP.call('mark', { row: +c.dataset.row, mark: c.querySelector('input').value, comment: c.querySelector('textarea').value }); st.textContent = 'Saved. The student sees this on My work.'; } catch (e) { st.textContent = e.message; } }; });
     } else {

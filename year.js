@@ -9,6 +9,8 @@
   const MW = '../my-work/';
   const ui = C.units.reduce((m, u, i) => (m[u.id] = i, m), {});
   let cur = location.hash.slice(1), track = null, portal = null;
+  const setIx = {};  // which set (subtab) is open in each unit
+  const curSet = u => { const ss = unitSets(u); return ss[Math.min(setIx[u.id] || 0, ss.length - 1)]; };
   if (cur !== 'overview' && !(cur in ui)) cur = 'overview';
 
   document.title = C.year + ' · GGHS Classics';
@@ -45,7 +47,7 @@
         ${hereLine()}
       </section>
       <section class="card"><h2>Units</h2>
-        ${groups.map(g => `<div class="grp">${esc(g.name)}</div><div class="ulist">${g.units.map(u => `<button data-go="${u.id}">${esc(u.name)}<span>${u.exam ? 'Exam' : 'Internal assessment'} · ${u.booklet.length} booklet sections</span></button>`).join('')}</div>`).join('')}
+        ${groups.map(g => `<div class="grp">${esc(g.name)}</div><div class="ulist">${g.units.map(u => `<button data-go="${u.id}">${esc(u.name)}<span>${u.exam ? 'Exam' : unitAssess(u).length > 1 ? unitAssess(u).length + ' portfolio submissions' : 'Internal assessment'} · ${u.booklet.length} booklet sections</span></button>`).join('')}</div>`).join('')}
       </section>
       <section class="card"><h2>Your work and feedback</h2>
         <p>Your teacher’s marks and comments, your assessment Docs and your scores are all on My work.</p>
@@ -54,20 +56,22 @@
   }
 
   function unitHtml(u) {
-    const m = u.mcq, d = u.dnd;
+    const ss = unitSets(u), S = curSet(u), m = S.mcq, d = u.dnd;
     return `
       <section class="card"><h2>${esc(u.name)}</h2>
         <div class="path">${u.booklet.map((b, i) => { const st = unitDone(u) ? 'done' : state(u, i); return `<div class="nd ${st}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : '&nbsp;'}</small><b>${esc(b)}</b></div>`; }).join('')}</div>
         ${hereLine()}
       </section>
-      ${u.assess ? `<section class="card" id="doc"><h2>Assessment</h2><div id="docin">${docHtml(u)}</div></section>`
-        : `<section class="card exam"><h2>Exam unit</h2><p>${esc(u.name)} is assessed in the external exam, so there is no assessment Doc. Use the questions below to practise.</p></section>`}
+      ${ss.length > 1 ? `<div class="tabs sm" id="sets">${ss.map((x, i) => `<button data-s="${i}" aria-selected="${x === S}">${esc(x.name)}</button>`).join('')}</div>
+        ${S.about ? `<p class="here" style="margin:0 0 4px">${esc(S.about)}</p>` : ''}` : ''}
+      ${S.assess ? `<section class="card" id="doc"><h2>${ss.length > 1 ? 'Assessment: ' + esc(S.name) : 'Assessment'}</h2><div id="docin">${docHtml(u, S.assess)}</div></section>`
+        : u.exam ? `<section class="card exam"><h2>Exam unit</h2><p>${esc(u.name)} is assessed in the external exam, so there is no assessment Doc. Use the questions below to practise.</p></section>` : ''}
       <section class="card"><h2>Multiple choice <span class="ph">Sample</span></h2>
         <p>${esc(m.set)}: answer from memory, then press Check.</p>
         ${m.qs.map((x, i) => `<div class="q" data-i="${i}"><b>${i + 1}. ${esc(x.q)}</b><div class="opts">${x.o.map((o, j) => `<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</div><div class="fbk"></div></div>`).join('')}
         <div class="row"><button class="btn" id="chk">Check</button><button class="btn ghost" id="again" hidden>Try again</button><span class="msg" id="mmsg"></span></div>
       </section>
-      ${u.sa.map(s => `<section class="card sa" data-task="${esc(s.task)}"><h2>Short answer <span class="ph">Sample</span></h2>
+      ${S.sa.map(s => `<section class="card sa" data-task="${esc(s.task)}"><h2>Short answer <span class="ph">Sample</span></h2>
         <p><b>${esc(s.q)}</b></p>
         <textarea aria-label="Your answer"></textarea>
         <div class="row"><button class="btn go">Submit to my teacher</button><span class="msg"></span></div>
@@ -86,10 +90,10 @@
     if (x.submitted) return '<span class="status s2">Submitted ' + esc(when(x.submitted)) + '</span>';
     return '<span class="status s1">In progress</span>';
   }
-  function docHtml(u) {
+  function docHtml(u, aid) {
     if (!SP.user) return '<p>Your assessment is a Google Doc that your teacher owns. Sign in to create or open it.</p>';
     if (!portal) return '<p class="wait">Loading your Doc…</p>';
-    const a = portal.assess[u.assess], x = portal.docs[u.assess];
+    const a = portal.assess[aid], x = portal.docs[aid];
     if (!a) return '<p class="wait">This assessment isn’t set up on the server yet. Tell your teacher. <span class="sm">(The server is still running an older version.)</span></p>';
     return `<p><b>${esc(a.title)}</b></p>
       <div class="row" style="margin-top:0">${docStatus(x)}${a.due ? '<span class="msg">Due ' + esc(a.due) + '</span>' : ''}</div>
@@ -99,15 +103,15 @@
            ${x.mark || x.comment ? `<p class="msg">You have feedback: <a href="${MW}#${u.id}">see it on My work</a>.</p>` : ''}`}`;
   }
   function wireDoc(u) {
-    const box = $('docin'); if (!box) return;
-    box.innerHTML = docHtml(u);
+    const box = $('docin'), aid = curSet(u).assess; if (!box || !aid) return;
+    box.innerHTML = docHtml(u, aid);
     const mk = $('mk'), sub = $('sub'), dm = $('dm');
-    if (mk) mk.onclick = async () => { mk.disabled = true; dm.textContent = 'Making your Doc…'; try { await SP.call('opendoc', { aid: u.assess }); await loadPortal(); } catch (e) { dm.textContent = e.message; mk.disabled = false; } };
-    if (sub) sub.onclick = async () => { if (!sub.dataset.sure) { sub.dataset.sure = 1; sub.textContent = 'Yes, submit and lock it'; dm.textContent = 'You will not be able to edit after this.'; return; } sub.disabled = true; dm.textContent = 'Submitting…'; try { await SP.call('submitdoc', { aid: u.assess }); await loadPortal(); } catch (e) { dm.textContent = e.message; sub.disabled = false; } };
+    if (mk) mk.onclick = async () => { mk.disabled = true; dm.textContent = 'Making your Doc…'; try { await SP.call('opendoc', { aid }); await loadPortal(); } catch (e) { dm.textContent = e.message; mk.disabled = false; } };
+    if (sub) sub.onclick = async () => { if (!sub.dataset.sure) { sub.dataset.sure = 1; sub.textContent = 'Yes, submit and lock it'; dm.textContent = 'You will not be able to edit after this.'; return; } sub.disabled = true; dm.textContent = 'Submitting…'; try { await SP.call('submitdoc', { aid }); await loadPortal(); } catch (e) { dm.textContent = e.message; sub.disabled = false; } };
   }
 
   function wireMcq(u) {
-    const m = u.mcq, box = $('unit');
+    const m = curSet(u).mcq, box = $('unit');
     $('chk').onclick = async () => {
       let score = 0; const ans = []; let all = true;
       m.qs.forEach((x, i) => {
@@ -189,6 +193,7 @@
     }
     const u = C.units[ui[cur]];
     $('unit').innerHTML = unitHtml(u);
+    const st = $('sets'); if (st) st.onclick = e => { const b = e.target.closest('button'); if (b) { setIx[u.id] = +b.dataset.s; draw(); } };
     wireDoc(u); wireMcq(u); wireSa(u); wireDnd(u); fillSa(u);
   }
   // Redraw only the tracker bits, so typing and answers on the page are kept.

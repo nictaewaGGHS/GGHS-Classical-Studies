@@ -12,7 +12,9 @@ const ASSESS = {
   // Year 11 (Argonautika is the exam unit, so it has no Doc)
   'y11-rs': { course: 'Year 11', unit: 'Roman Society', title: 'Roman Society internal assessment', due: '' },
   'y11-ss': { course: 'Year 11', unit: 'Spartan Society', title: 'Spartan Society internal assessment', due: '' },
-  'y11-rr': { course: 'Year 11', unit: 'Roman Religion', title: 'Roman Religion internal assessment', due: '' },
+  // Roman Religion is split into two portfolio Docs (test of unit sets). part goes in the Doc's file name.
+  'y11-rr': { course: 'Year 11', unit: 'Roman Religion', part: 'Portfolio 1', title: 'Roman Religion portfolio 1: Beliefs and sacrifice', due: '' },
+  'y11-rr2': { course: 'Year 11', unit: 'Roman Religion', part: 'Portfolio 2', title: 'Roman Religion portfolio 2: Divination, public and private', due: '' },
   'y11-cm': { course: 'Year 11', unit: 'Creation Myth', title: 'Creation Myth internal assessment', due: '' },
   'y11-gm': { course: 'Year 11', unit: 'Gender and Myth', title: 'Gender and Myth internal assessment', due: '' },
   // Year 12
@@ -29,7 +31,7 @@ const YEARS = ['y11', 'y12', 'y13'];
 const ROOT_FOLDER = 'GGHS Classics';
 
 function doGet() {
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 2: year pages and booklet tracker.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 3: year pages, booklet tracker and unit sets.');
 }
 
 function doPost(e) {
@@ -123,7 +125,7 @@ function doPost(e) {
         const D = docsSheet_(), v = D.getDataRange().getValues();
         for (let i = 1; i < v.length; i++) if (String(v[i][0]).toLowerCase() === u.email && v[i][2] === q.aid) return 'https://docs.google.com/document/d/' + v[i][3] + '/edit';
         const tpl = DriveApp.getFileById(template_(q.aid));
-        const f = tpl.makeCopy(a.course + ' ' + a.unit + ' · ' + u.name, folder_([a.course, a.unit]));
+        const f = tpl.makeCopy(a.course + ' ' + a.unit + (a.part ? ' ' + a.part : '') + ' · ' + u.name, folder_([a.course, a.unit]));
         f.addEditor(u.email);
         D.appendRow([u.email, safe_(u.name), q.aid, f.getId(), new Date(), '', '', '', '']);
         return 'https://docs.google.com/document/d/' + f.getId() + '/edit';
@@ -226,7 +228,7 @@ function template_(aid) {
   let id = P.getProperty('tpl_' + aid);
   if (id) { try { DriveApp.getFileById(id); return id; } catch (e) {} }
   const a = ASSESS[aid];
-  const d = DocumentApp.create(a.course + ' ' + a.unit + ' · TEMPLATE');
+  const d = DocumentApp.create(a.course + ' ' + a.unit + (a.part ? ' ' + a.part : '') + ' · TEMPLATE');
   const b = d.getBody();
   b.appendParagraph(a.title).setHeading(DocumentApp.ParagraphHeading.TITLE);
   b.appendParagraph('Name: ');

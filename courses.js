@@ -11,6 +11,9 @@
      mcq      sample multiple choice: { set, qs: [{ q, o: [options], a: index of right option }] }
      sa       short answers: [{ task, q }]
      dnd      drag and drop, match terms to meanings: { set, pairs: [[term, meaning], ...] }
+     sets     OPTIONAL: split the unit into sets, shown as subtabs inside the unit tab. Each set has its own
+              { id, name, about, assess, mcq, sa }. Short-answer task names must be different across sets.
+              A unit with sets ignores its own assess, mcq and sa (dnd stays at unit level).
 */
 (() => {
   const sections = n => Array.from({ length: n }, (_, i) => 'Section ' + (i + 1));
@@ -25,6 +28,11 @@
   ] });
   const unit = (id, name, group, extra) => Object.assign({ id, name, group, booklet: sections(5), assess: id, mcq: mcq(name), sa: sa(name), dnd: dnd() }, extra || {});
 
+  // Every unit as a list of sets (a unit without sets is one set), and every assessment Doc id it uses.
+  window.unitSets = u => u.sets || [{ id: 'main', name: '', about: '', assess: u.assess, mcq: u.mcq, sa: u.sa }];
+  window.unitAssess = u => window.unitSets(u).map(s => s.assess).filter(Boolean);
+  window.unitSa = u => [].concat(...window.unitSets(u).map(s => s.sa));
+
   window.COURSES = {
     y11: {
       id: 'y11', year: 'Year 11', title: 'Year 11 Classical Studies', folder: 'y11',
@@ -32,12 +40,37 @@
       units: [
         unit('y11-rs', 'Roman Society', 'Social Life'),
         unit('y11-ss', 'Spartan Society', 'Social Life'),
-        unit('y11-rr', 'Roman Religion', 'Beliefs', { mcq: { set: 'Retrieval set 1', qs: [
-          { q: 'Who was the king of the Roman gods?', o: ['Mars', 'Jupiter', 'Neptune', 'Vulcan'], a: 1 },
-          { q: 'What was the pax deorum?', o: ['A Roman festival', 'A peace treaty with Carthage', 'The peace (good relationship) between Rome and the gods', 'A temple in the Forum'], a: 2 },
-          { q: 'Which goddess did the Vestal Virgins serve?', o: ['Vesta', 'Venus', 'Juno', 'Minerva'], a: 0 },
-          { q: 'What was a lararium?', o: ['A public bath', 'A household shrine', 'A priest’s robe', 'A chariot race'], a: 1 }
-        ] }, sa: [{ task: 'Short answer 1', q: 'Explain why keeping the pax deorum mattered to ordinary Romans.' }] }),
+        // TEST: Roman Religion uses sets (subtabs). Content from the Year 11 unit content plan (not yet approved).
+        unit('y11-rr', 'Roman Religion', 'Beliefs', {
+          booklet: ['1 What is Religion?', '2 Early Beliefs', '3 Roman Gods', '4 Prayer', '5 Sacrifice', '6 Divination', '7 Public Religion', '8 Private Religion'],
+          sets: [
+            { id: 's1', name: 'Set 1: Beliefs and sacrifice', about: 'Questions on what religion is, early beliefs, the Roman gods, prayer and sacrifice (booklet sections 1 to 5).',
+              assess: 'y11-rr',
+              mcq: { set: 'Set 1: Beliefs and sacrifice', qs: [
+                { q: 'What did early Romans call the spirits that controlled harvests, trade and health?', o: ['Lares', 'Numina', 'Manes', 'Penates'], a: 1 },
+                { q: 'What is belief in many gods called?', o: ['Monotheism', 'Polytheism', 'Animism', 'Functionalism'], a: 1 },
+                { q: 'Which animals made up the suovetaurilia?', o: ['Pig, ram and bull', 'Goat, dog and horse', 'Hen, sheep and ox', 'Bull, horse and goat'], a: 0 }
+              ] },
+              sa: [
+                { task: 'Set 1 Q1', q: 'How did Durkheim explain the difference between the sacred and the profane? Give an example.' },
+                { task: 'Set 1 Q2', q: 'Why did a sacrificial victim have to be perfect, and what happened if the ritual went wrong?' }
+              ] },
+            { id: 's2', name: 'Set 2: Divination, public and private', about: 'Questions on divination, public religion and private religion (booklet sections 6 to 8).',
+              assess: 'y11-rr2',
+              mcq: { set: 'Set 2: Divination, public and private', qs: [
+                { q: 'How long did a Vestal Virgin serve?', o: ['10 years', '20 years', '30 years', 'For life'], a: 2 },
+                { q: 'Who could order the Sibylline books to be consulted?', o: ['The emperor', 'The Vestals', 'The senate', 'Any citizen'], a: 2 },
+                { q: 'Who were the Lares?', o: ['Gods of the larder', 'Deified spirits of dead ancestors', 'Priests of Mars', 'Ghosts driven out at the Lemuria'], a: 1 }
+              ] },
+              sa: [
+                { task: 'Set 2 Q1', q: 'How did the Lares and Penates keep religion part of everyday family life?' }
+              ] }
+          ],
+          dnd: { set: 'Drag and drop: key terms', pairs: [
+            ['Numina', 'Spirits believed to control natural forces'], ['Pontifex Maximus', 'Chief priest of Rome'], ['Suovetaurilia', 'Sacrifice of a pig, a ram and a bull'],
+            ['Augury', 'Reading the will of the gods from birds'], ['Lares', 'Household gods: spirits of ancestors'], ['Penates', 'Household gods of the larder']
+          ] }
+        }),
         unit('y11-cm', 'Creation Myth', 'Beliefs'),
         unit('y11-ar', 'Argonautika', 'Myth', { assess: null, exam: true }),
         unit('y11-gm', 'Gender and Myth', 'Myth', { mcq: { set: 'Retrieval set 1', qs: [

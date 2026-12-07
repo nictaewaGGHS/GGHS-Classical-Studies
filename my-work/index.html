@@ -10,7 +10,7 @@
 <div id="out"><p class="empty">Sign in with your school account to see your work.</p></div>
 </main>
 <script>window.SP_MYWORK = './';</script>
-<script src="../courses.js?v=1"></script>
+<script src="../courses.js?v=2"></script>
 <script src="../stupid-pots/lms.js?v=7"></script>
 <script>
 (() => {
@@ -42,28 +42,33 @@
   function draw() {
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === cur.id));
     if (!data) return;
-    const u = cur, a = u.assess && data.assess[u.assess], d = u.assess && data.docs[u.assess];
+    const u = cur, ss = unitSets(u), multi = ss.length > 1;
     const subs = data.subs.filter(x => x.page === u.id), mcq = data.mcq.filter(x => x.page === u.id);
-    out.innerHTML = (!a ? `<section class="card"><h2>${u.exam ? 'Exam unit' : 'Assessment'}</h2><p>${u.exam ? esc(u.name) + ' is assessed in the external exam, so there is no assessment Doc.' : 'This assessment isn’t set up yet.'}</p></section>` : `
-      <section class="card"><h2>${esc(a.title)}</h2>
+    const docCard = S => { const aid = S.assess, a = data.assess[aid], d = data.docs[aid];
+      if (!a) return `<section class="card"><h2>Assessment</h2><p class="wait">This assessment isn’t set up yet.</p></section>`;
+      return `<section class="card doc" data-aid="${esc(aid)}"><h2>${esc(a.title)}</h2>
         <div class="row" style="margin-top:0">${status(d)}${a.due ? '<span class="msg">Due ' + esc(a.due) + '</span>' : ''}</div>
-        ${!d ? `<p>Your assessment is a Google Doc that your teacher owns. Create it once, then do all your work in it.</p><div class="row"><button class="btn alt" id="mk">Create my Doc</button><span class="msg" id="dm"></span></div>` :
+        ${!d ? `<p>Your assessment is a Google Doc that your teacher owns. Create it once, then do all your work in it.</p><div class="row"><button class="btn alt mk">Create my Doc</button><span class="msg dm"></span></div>` :
           `<div class="row"><a class="btn alt" href="${esc(d.url)}" target="_blank" rel="noopener">Open my Doc</a>
-             ${d.submitted ? '' : '<button class="btn" id="sub">Submit (locks your Doc)</button>'}<span class="msg" id="dm"></span></div>
+             ${d.submitted ? '' : '<button class="btn sub">Submit (locks your Doc)</button>'}<span class="msg dm"></span></div>
            ${d.submitted ? '<p class="msg">Your Doc is locked because you submitted it. Ask your teacher if you need to change it.</p>' : ''}
            ${d.mark || d.comment ? `<div class="fb"><b>Feedback</b><br>${d.mark ? '<b>Mark:</b> ' + esc(d.mark) + '<br>' : ''}${esc(d.comment)}</div>` : ''}`}
-      </section>`) + `
+      </section>`; };
+    const withDoc = ss.filter(S => S.assess);
+    out.innerHTML = (withDoc.length ? withDoc.map(docCard).join('') : `<section class="card"><h2>${u.exam ? 'Exam unit' : 'Assessment'}</h2><p>${u.exam ? esc(u.name) + ' is assessed in the external exam, so there is no assessment Doc.' : 'This assessment isn’t set up yet.'}</p></section>`) + `
       <section class="card"><h2>Short answers</h2>
-        ${u.sa.map(s => { const it = subs.filter(x => x.task === s.task), last = it[it.length - 1], fb = it.filter(x => x.mark || x.comment);
+        ${ss.map(S => (multi ? `<div class="grp">${esc(S.name)}</div>` : '') + S.sa.map(s => { const it = subs.filter(x => x.task === s.task), last = it[it.length - 1], fb = it.filter(x => x.mark || x.comment);
           return `<h3>${esc(s.q)}</h3>${last ? `<div class="msg">Last sent ${esc(when(last.time))}${it.length > 1 ? ' · ' + it.length + ' versions' : ''}</div><div class="q" style="white-space:pre-wrap;font-family:Georgia,serif">${esc(last.answer)}</div>` : '<p class="wait">Not answered yet. <a href="../' + C.folder + '/#' + u.id + '">Answer it on the course page</a>.</p>'}
-          ${fb.length ? fb.slice(-1).map(x => `<div class="fb">${x.mark ? '<b>Mark:</b> ' + esc(x.mark) + '<br>' : ''}${esc(x.comment)}</div>`).join('') : (last ? '<p class="wait">No feedback yet.</p>' : '')}`; }).join('')}
+          ${fb.length ? fb.slice(-1).map(x => `<div class="fb">${x.mark ? '<b>Mark:</b> ' + esc(x.mark) + '<br>' : ''}${esc(x.comment)}</div>`).join('') : (last ? '<p class="wait">No feedback yet.</p>' : '')}`; }).join('')).join('')}
       </section>
       <section class="card"><h2>Multiple choice and drag and drop scores</h2>
         ${mcq.length ? '<table><tr><th>When</th><th>Set</th><th>Score</th></tr>' + mcq.slice().reverse().map(x => `<tr><td>${esc(when(x.time))}</td><td>${esc(x.set)}</td><td>${x.score} / ${x.total}</td></tr>`).join('') + '</table>' : '<p class="wait">No retrieval done yet.</p>'}
       </section>`;
-    const mk = $('mk'), sub = $('sub'), dm = $('dm');
-    if (mk) mk.onclick = async () => { mk.disabled = true; dm.textContent = 'Making your Doc…'; try { await SP.call('opendoc', { aid: u.assess }); await load(); } catch (e) { dm.textContent = e.message; mk.disabled = false; } };
-    if (sub) sub.onclick = async () => { if (!sub.dataset.sure) { sub.dataset.sure = 1; sub.textContent = 'Yes, submit and lock it'; dm.textContent = 'You will not be able to edit after this.'; return; } sub.disabled = true; dm.textContent = 'Submitting…'; try { await SP.call('submitdoc', { aid: u.assess }); await load(); } catch (e) { dm.textContent = e.message; sub.disabled = false; } };
+    out.querySelectorAll('section.doc').forEach(c => {
+      const aid = c.dataset.aid, mk = c.querySelector('.mk'), sub = c.querySelector('.sub'), dm = c.querySelector('.dm');
+      if (mk) mk.onclick = async () => { mk.disabled = true; dm.textContent = 'Making your Doc…'; try { await SP.call('opendoc', { aid }); await load(); } catch (e) { dm.textContent = e.message; mk.disabled = false; } };
+      if (sub) sub.onclick = async () => { if (!sub.dataset.sure) { sub.dataset.sure = 1; sub.textContent = 'Yes, submit and lock it'; dm.textContent = 'You will not be able to edit after this.'; return; } sub.disabled = true; dm.textContent = 'Submitting…'; try { await SP.call('submitdoc', { aid }); await load(); } catch (e) { dm.textContent = e.message; sub.disabled = false; } };
+    });
   }
   SP.ready.push(load);
   if (SP.user) load(); else draw();
