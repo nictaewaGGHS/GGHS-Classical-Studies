@@ -29,7 +29,7 @@ const YEARS = ['y11', 'y12', 'y13'];
 const ROOT_FOLDER = 'GGHS Classics';
 
 function doGet() {
-  return ContentService.createTextOutput('Stupid Pots answers server is running.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 2: year pages and booklet tracker.');
 }
 
 function doPost(e) {

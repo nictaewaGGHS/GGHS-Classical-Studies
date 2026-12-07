@@ -90,7 +90,7 @@
     if (!SP.user) return '<p>Your assessment is a Google Doc that your teacher owns. Sign in to create or open it.</p>';
     if (!portal) return '<p class="wait">Loading your Doc…</p>';
     const a = portal.assess[u.assess], x = portal.docs[u.assess];
-    if (!a) return '<p class="wait">This assessment isn’t set up on the server yet. Tell your teacher.</p>';
+    if (!a) return '<p class="wait">This assessment isn’t set up on the server yet. Tell your teacher. <span class="sm">(The server is still running an older version.)</span></p>';
     return `<p><b>${esc(a.title)}</b></p>
       <div class="row" style="margin-top:0">${docStatus(x)}${a.due ? '<span class="msg">Due ' + esc(a.due) + '</span>' : ''}</div>
       ${!x ? `<p>Your assessment is a Google Doc that your teacher owns. Create it once, then do all your work in it.</p><div class="row"><button class="btn alt" id="mk">Create my Doc</button><span class="msg" id="dm"></span></div>`
