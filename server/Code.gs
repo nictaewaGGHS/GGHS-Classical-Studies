@@ -30,8 +30,10 @@ const ASSESS = {
 const YEARS = ['y11', 'y12', 'y13'];
 const ROOT_FOLDER = 'GGHS Classics';
 
-function doGet() {
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 3: year pages, booklet tracker and unit sets.');
+function doGet(e) {
+  // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
+  if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 4: public booklet tracker.');
 }
 
 function doPost(e) {

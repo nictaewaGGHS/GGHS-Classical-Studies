@@ -32,7 +32,6 @@
   const unitDone = u => track && track.unit === u.id && Number(track.step) >= u.booklet.length;
 
   function hereLine() {
-    if (!SP.user) return '<p class="here">Sign in to see where your class is up to.</p>';
     if (!track) return '<p class="here wait">Loading where your class is up to…</p>';
     if (!track.unit || !(track.unit in ui)) return '<p class="here">Your teacher hasn’t set where the class is up to yet.</p>';
     const u = C.units[ui[track.unit]], s = Number(track.step) || 0;
@@ -247,8 +246,13 @@
       });
     } catch (e) {}
   }
+  // Where the class is up to is public (no sign-in needed): the server answers a plain GET with ?track=1.
+  const SERVER = 'https://script.google.com/macros/s/AKfycbxvFWvk37ncjn5yfaa1DAlvtQFsPRPq6ZZ7YbkqsYRWJ_d1_2ZO91kotr9gP2qMyNlV/exec';
   async function loadTrack() {
-    try { const j = await SP.call('track'); track = j.track && j.track[C.id] || {}; } catch (e) { track = {}; }
+    let j = null;
+    try { j = await fetch(SERVER + '?track=1').then(r => r.json()); } catch (e) {}
+    if ((!j || !j.ok) && SP.user) { try { j = await SP.call('track'); } catch (e) {} }
+    track = j && j.track && j.track[C.id] || {};
     redrawPath();
   }
   async function loadPortal() {
@@ -257,10 +261,10 @@
   }
   let loaded = false;
   SP.ready.push(() => {
-    if (!SP.user) { track = null; portal = null; loaded = false; draw(); return; }
+    if (!SP.user) { portal = null; loaded = false; draw(); return; }
     if (loaded) return; loaded = true;
-    draw(); loadTrack(); loadPortal();
+    draw(); loadPortal();
   });
-  draw();
-  if (SP.user) { loaded = true; loadTrack(); loadPortal(); }
+  draw(); loadTrack();
+  if (SP.user) { loaded = true; loadPortal(); }
 })();
