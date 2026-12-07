@@ -115,7 +115,7 @@
     return '<span class="status s1">In progress</span>';
   }
   function docHtml(u, aid) {
-    if (!SP.user) return '<p>Your assessment is a Google Doc that your teacher owns. Sign in to create or open it.</p>';
+    if (!SP.user) return '<p><b>You’re not signed in yet.</b> Press the Google button below (or at the top right, where it may say “Sign in as …”) to create or open your Doc.</p><div class="gbtn"></div>';
     if (!portal) return '<p class="wait">Loading your Doc…</p>';
     if (portal.error) return '<p class="wait">Couldn’t load your Doc: ' + esc(portal.error) + ' Try signing out and in again, then reload the page.</p>';
     const a = portal.assess[aid], x = portal.docs[aid];
@@ -130,6 +130,9 @@
   function wireDoc(u) {
     const box = $('docin'), aid = curSet(u, 'doc').assess; if (!box || !aid) return;
     box.innerHTML = docHtml(u, aid);
+    const g = box.querySelector('.gbtn');
+    const gb = (n) => { if (!g || !g.isConnected) return; if (window.google && google.accounts) { try { google.accounts.id.renderButton(g, { theme: 'filled_black', size: 'large', text: 'signin_with', shape: 'pill' }); } catch (e) {} } else if (n < 20) setTimeout(() => gb(n + 1), 300); };
+    gb(0);
     const mk = $('mk'), sub = $('sub'), dm = $('dm');
     if (mk) mk.onclick = async () => { mk.disabled = true; dm.textContent = 'Making your Doc…'; try { await SP.call('opendoc', { aid }); await loadPortal(); } catch (e) { dm.textContent = e.message; mk.disabled = false; } };
     if (sub) sub.onclick = async () => { if (!sub.dataset.sure) { sub.dataset.sure = 1; sub.textContent = 'Yes, submit and lock it'; dm.textContent = 'You will not be able to edit after this.'; return; } sub.disabled = true; dm.textContent = 'Submitting…'; try { await SP.call('submitdoc', { aid }); await loadPortal(); } catch (e) { dm.textContent = e.message; sub.disabled = false; } };
