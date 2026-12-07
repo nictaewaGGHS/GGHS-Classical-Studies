@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>My work · GGHS Classics</title>
-<link rel="stylesheet" href="../common.css?v=4">
+<link rel="stylesheet" href="../common.css?v=5">
 </head><body>
 <header class="top"><div><h1>GGHS <b>Classics</b> · My work</h1><div class="sub"><a href="../y11/">Year 11</a> · <a href="../y12/">Year 12</a> · <a href="../y13/">Year 13</a> · <a href="../stupid-pots/">Stupid Pots</a></div></div><div id="spauth"></div></header>
 <main>
@@ -10,7 +10,7 @@
 <div id="out"><p class="empty">Sign in with your school account to see your work.</p></div>
 </main>
 <script>window.SP_MYWORK = './';</script>
-<script src="../courses.js?v=4"></script>
+<script src="../courses.js?v=5"></script>
 <script src="../stupid-pots/lms.js?v=7"></script>
 <script>
 (() => {
@@ -58,7 +58,7 @@
     out.innerHTML = (withDoc.length ? withDoc.map(docCard).join('') : `<section class="card"><h2>${u.exam ? 'Exam unit' : 'Assessment'}</h2><p>${u.exam ? esc(u.name) + ' is assessed in the external exam, so there is no assessment Doc.' : 'This assessment isn’t set up yet.'}</p></section>`) + `
       <section class="card"><h2>Short answers</h2>
         ${ss.map(S => (multi ? `<div class="grp">${esc(S.name)}</div>` : '') + S.sa.map(s => { const it = subs.filter(x => x.task === s.task), last = it[it.length - 1], fb = it.filter(x => x.mark || x.comment);
-          return `<h3>${esc(s.q)}</h3>${last ? `<div class="msg">Last sent ${esc(when(last.time))}${it.length > 1 ? ' · ' + it.length + ' versions' : ''}</div><div class="q" style="white-space:pre-wrap;font-family:Georgia,serif">${esc(last.answer)}</div>` : '<p class="wait">Not answered yet. <a href="../' + C.folder + '/#' + u.id + '">Answer it on the course page</a>.</p>'}
+          return `<h3>${esc(s.q)}</h3>${last ? `<div class="msg">Last sent ${esc(when(last.time))}${it.length > 1 ? ' · ' + it.length + ' versions' : ''}</div><div class="q" style="white-space:pre-wrap;font-family:Georgia,serif">${esc(last.answer)}</div>${last.self ? `<div class="selfx"><b>Your self-check:</b> ${esc(last.self)}</div>` : ''}` : '<p class="wait">Not answered yet. <a href="../' + C.folder + '/#' + u.id + '">Answer it on the course page</a>.</p>'}
           ${fb.length ? fb.slice(-1).map(x => `<div class="fb">${x.mark ? '<b>Mark:</b> ' + esc(x.mark) + '<br>' : ''}${esc(x.comment)}</div>`).join('') : (last ? '<p class="wait">No feedback yet.</p>' : '')}`; }).join('')).join('')}
       </section>
       <section class="card"><h2>Multiple choice and drag and drop scores</h2>

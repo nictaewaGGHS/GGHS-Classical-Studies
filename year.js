@@ -82,7 +82,11 @@
         <p><b>${esc(s.q)}</b></p>
         <textarea aria-label="Your answer"></textarea>
         <div class="row"><button class="btn go">Submit to my teacher</button><span class="msg"></span></div>
-        ${s.criteria && window.GEMINI_PROMPT ? `<div class="gem" hidden><div class="row"><button class="btn alt ask">Get feedback from Gemini</button><span class="msg gmsg"></span></div></div>` : ''}</div>`).join('')}
+        ${s.model && s.checks ? `<div class="selfchk" hidden><h3>Check your answer</h3>
+          <p class="msg">Read the model answer, then tick each thing your answer did. Then improve your answer above and resubmit if you want.</p>
+          <div class="model"><b>Model answer</b><br>${esc(s.model)}</div>
+          ${s.checks.map((c, i) => `<label class="ck"><input type="checkbox" data-i="${i}"> ${esc(c)}</label>`).join('')}
+          <div class="row"><button class="btn ghost scsave">Save my self-check</button><span class="msg scmsg"></span></div></div>` : ''}</div>`).join('')}
         <p class="msg" style="margin-top:12px">Your teacher’s feedback appears on <a href="${MW}#${u.id}">My work</a>.</p></section>`;
   }
   function unitHtml(u) {
@@ -166,29 +170,31 @@
     };
   }
 
-  // Gemini feedback: copy a filled-in prompt and open the student's own school Gemini in a new tab.
-  function wireGem(u, card) {
-    const g = card.querySelector('.gem'); if (!g) return;
-    const s = curSet(u, 'sa').sa.find(x => x.task === card.dataset.task), ta = card.querySelector('textarea');
-    g.querySelector('.ask').onclick = async () => {
-      const text = window.GEMINI_PROMPT.replace('{question}', s.q).replace('{criteria}', s.criteria).replace('{answer}', ta.value.trim());
-      const m = g.querySelector('.gmsg');
-      let ok = false; try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {}
-      window.open('https://gemini.google.com/app', '_blank', 'noopener');
-      m.innerHTML = ok ? 'Copied! In Gemini, click the message box and press <b>Ctrl+V</b> to paste it, then press Enter.' : 'Your browser blocked copying. Select the text below, copy it, and paste it into Gemini.';
-      if (!ok) { let pre = g.querySelector('textarea.cp'); if (!pre) { pre = document.createElement('textarea'); pre.className = 'cp'; pre.readOnly = true; g.appendChild(pre); } pre.value = text; pre.select(); }
+  // Self-check: after submitting, show the model answer and a tick-list; the ticks are saved on the latest submission.
+  const selfText = (s, box) => { const t = [...box.querySelectorAll('.ck input')]; return `${t.filter(x => x.checked).length} of ${t.length}: ` + s.checks.map((c, i) => (t[i].checked ? '✓ ' : '✗ ') + c).join(' | '); };
+  function wireSelf(u, card) {
+    const box = card.querySelector('.selfchk'); if (!box) return;
+    const s = curSet(u, 'sa').sa.find(x => x.task === card.dataset.task), m = box.querySelector('.scmsg');
+    box.querySelector('.scsave').onclick = async () => {
+      if (!SP.user) { m.textContent = 'Please sign in first.'; return; }
+      m.textContent = 'Saving…';
+      try { await SP.call('selfcheck', { page: u.id, task: s.task, self: selfText(s, box) }); m.textContent = 'Saved. Your teacher can see your self-check.'; }
+      catch (e) { m.textContent = e.message; }
     };
   }
-  const showGem = card => { const g = card.querySelector('.gem'); if (g) g.hidden = false; };
+  const showSelf = (card, saved) => {
+    const box = card.querySelector('.selfchk'); if (!box) return; box.hidden = false;
+    if (saved) box.querySelectorAll('.ck input').forEach((x, i) => { const part = saved.split(': ').slice(1).join(': ').split(' | ')[i] || ''; x.checked = part.indexOf('✓') === 0; });
+  };
   function wireSa(u) {
     $('unit').querySelectorAll('.sa').forEach(card => {
-      wireGem(u, card);
+      wireSelf(u, card);
       const ta = card.querySelector('textarea'), btn = card.querySelector('.go'), msg = card.querySelector('.row .msg'), task = card.dataset.task;
       btn.onclick = async () => {
         if (!ta.value.trim()) { msg.textContent = 'Write something first.'; return; }
         if (!SP.user) { msg.textContent = 'Please sign in first.'; SP.signinPrompt(); return; }
         btn.disabled = true; msg.textContent = 'Sending…';
-        try { await SP.call('submit', { page: u.id, title: C.year + ' · ' + u.name, task, text: ta.value }); msg.textContent = 'Submitted. You can edit and resubmit.'; btn.textContent = 'Resubmit'; showGem(card); }
+        try { await SP.call('submit', { page: u.id, title: C.year + ' · ' + u.name, task, text: ta.value }); msg.textContent = 'Submitted. You can edit and resubmit.'; btn.textContent = 'Resubmit'; showSelf(card); const m = card.querySelector('.scmsg'); if (m) m.textContent = 'Tick what this version does, then save.'; }
         catch (e) { msg.textContent = e.message; }
         btn.disabled = false;
       };
@@ -257,7 +263,7 @@
       $('unit').querySelectorAll('.sa').forEach(card => {
         const it = j.items.filter(x => x.task === card.dataset.task); if (!it.length) return;
         const ta = card.querySelector('textarea'); if (!ta.value) ta.value = it[it.length - 1].answer;
-        card.querySelector('.go').textContent = 'Resubmit'; showGem(card);
+        card.querySelector('.go').textContent = 'Resubmit'; showSelf(card, it[it.length - 1].self);
         card.querySelector('.row .msg').textContent = 'Submitted. Edit and resubmit any time.';
       });
     } catch (e) {}

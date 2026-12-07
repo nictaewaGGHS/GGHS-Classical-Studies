@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Teacher · GGHS Classics</title>
-<link rel="stylesheet" href="../common.css?v=4">
+<link rel="stylesheet" href="../common.css?v=5">
 <style>
 main{max-width:1200px}
 .mk{display:grid;grid-template-columns:130px 1fr auto;gap:10px;align-items:start;margin-top:8px}
@@ -28,7 +28,7 @@ main{max-width:1200px}
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=4"></script>
+<script src="../courses.js?v=5"></script>
 <script src="resources.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=7"></script>
 <script>
@@ -101,7 +101,7 @@ main{max-width:1200px}
       // Columns grouped by set: Multiple choice, Drag and drop, each short answer, Doc.
       const cols = ss.map(S => [{ h: 'Multiple choice', f: p => best(all.filter(y => y.email === p.email && y.set === S.mcq.set)) }]
         .concat(S.dnd ? [{ h: 'Drag and drop', f: p => best(all.filter(y => y.email === p.email && y.set === S.dnd.set)) }] : [])
-        .concat(S.sa.map(q => ({ h: q.task, f: p => { const it = subs.filter(x => x.email === p.email && x.task === q.task); if (!it.length) return '–'; return it[it.length - 1].marked ? '<span class="status s3">Marked</span>' : '<span class="status s2">Submitted</span>'; } })))
+        .concat(S.sa.map(q => ({ h: q.task, f: p => { const it = subs.filter(x => x.email === p.email && x.task === q.task); if (!it.length) return '–'; const l = it[it.length - 1]; return (l.marked ? '<span class="status s3">Marked</span>' : '<span class="status s2">Submitted</span>') + (l.self ? ` <span class="sm" title="${esc(l.self)}">self ${esc(String(l.self).split(':')[0])}</span>` : ''); } })))
         .concat(S.assess ? [{ h: 'Doc', f: p => docCell(docs.find(x => x.email === p.email && x.aid === S.assess)) }] : []));
       out.innerHTML = `<section class="card"><h2>${esc(u.name)}: progress</h2><div style="overflow-x:auto"><table class="grid">` +
         (multi ? `<tr><th></th>${ss.map((S, i) => `<th colspan="${cols[i].length}" style="text-align:center;border-left:3px solid #cf7a3c">${esc(S.name)}</th>`).join('')}</tr>` : '') +
@@ -122,7 +122,7 @@ main{max-width:1200px}
     } else if (view === 'sa') {
       const latest = {}; subs.forEach(x => latest[x.email + '|' + x.task] = x);
       const list = Object.values(latest);
-      out.innerHTML = list.length ? sas.map(s => `<h2 style="font:400 24px Georgia,serif">${esc(s.q)}</h2>` + list.filter(x => x.task === s.task).map(x => `<section class="card" data-row="${x.row}"><div class="msg"><b>${esc(x.name)}</b> · ${esc(when(x.time))}</div><div class="ans">${esc(x.answer)}</div>
+      out.innerHTML = list.length ? sas.map(s => `<h2 style="font:400 24px Georgia,serif">${esc(s.q)}</h2>` + list.filter(x => x.task === s.task).map(x => `<section class="card" data-row="${x.row}"><div class="msg"><b>${esc(x.name)}</b> · ${esc(when(x.time))}</div><div class="ans">${esc(x.answer)}</div>${x.self ? `<div class="selfx"><b>Student self-check:</b> ${esc(x.self)}</div>` : ''}
         <div class="mk"><input placeholder="Mark" value="${esc(x.mark)}"><textarea placeholder="Comment">${esc(x.comment)}</textarea><button class="btn sv">Save</button></div><div class="msg st"></div></section>`).join('')).join('') : '<p class="empty">No short answers yet.</p>';
       out.querySelectorAll('section[data-row]').forEach(c => { const st = c.querySelector('.st'); c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…'; try { await SP.call('mark', { row: +c.dataset.row, mark: c.querySelector('input').value, comment: c.querySelector('textarea').value }); st.textContent = 'Saved. The student sees this on My work.'; } catch (e) { st.textContent = e.message; } }; });
     } else {

@@ -58,3 +58,8 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{border-bottom:1px
 .dnd .mean{font-size:18px}
 @media(max-width:640px){.dnd .pair{grid-template-columns:1fr}}
 .exam{background:#140e0b;color:#f3ecdc;border-color:#140e0b}.exam h2{color:#cf7a3c}
+.selfchk{margin-top:14px;padding:14px 16px;border:2px solid #cf7a3c;border-radius:12px;background:#fff}
+.selfchk h3{margin:0 0 4px;font:400 22px Georgia,serif}
+.selfchk .model{background:#f3ecdc;border-radius:10px;padding:10px 14px;margin:10px 0;font:18px/1.55 Georgia,serif}
+.selfchk .ck{display:block;padding:6px 4px;font-size:18px;cursor:pointer}.selfchk .ck input{width:20px;height:20px;vertical-align:-3px;margin-right:8px}
+.selfx{font-size:16px;margin:6px 0;color:#3d5a26}

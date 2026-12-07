@@ -9,7 +9,7 @@
      booklet  the paper booklet's sections, in order: these are the nodes the tracker moves along
      assess   the assessment Doc id in server/Code.gs ASSESS, or null (for example an exam unit)
      mcq      sample multiple choice: { set, qs: [{ q, o: [options], a: index of right option }] }
-     sa       short answers: [{ task, q, criteria? }]  (criteria turns on the Gemini feedback button)
+     sa       short answers: [{ task, q, model?, checks? }]  (model + checks turn on the self-check after submitting)
      dnd      drag and drop, match terms to meanings: { set, pairs: [[term, meaning], ...] }
      sets     OPTIONAL: split the unit into sets, shown as subtabs inside the unit tab. Each set has its own
               { id, name, about, assess, mcq, sa }. Short-answer task names must be different across sets.
@@ -33,23 +33,6 @@
   window.unitAssess = u => window.unitSets(u).map(s => s.assess).filter(Boolean);
   window.unitSa = u => [].concat(...window.unitSets(u).map(s => s.sa));
 
-  // Gemini feedback (TEST on Roman Religion short answers). A question with criteria gets a "Get feedback from Gemini"
-  // button after the student submits. It copies this prompt, filled in, and opens the student's own school Gemini.
-  // Edit the wording freely; keep {question}, {criteria} and {answer}.
-  window.GEMINI_PROMPT = `I am a Year 11 Classical Studies student. Please give me feedback on my short answer, like a kind teacher would.
-
-Question: {question}
-
-What a good answer does: {criteria}
-
-My answer: {answer}
-
-Please:
-1. Tell me two things I did well.
-2. Give me one clear next step to improve it.
-3. Keep it short and simple (under 120 words).
-Do not rewrite my answer or give me a model answer.`;
-
   window.COURSES = {
     y11: {
       id: 'y11', year: 'Year 11', title: 'Year 11 Classical Studies', folder: 'y11',
@@ -70,9 +53,11 @@ Do not rewrite my answer or give me a model answer.`;
               ] },
               sa: [
                 { task: 'Set 1 Q1', q: 'How did Durkheim explain the difference between the sacred and the profane? Give an example.',
-                  criteria: 'Explains that the sacred is set apart and treated with special respect or awe. Explains that the profane is ordinary, everyday life. Gives one clear example (Roman or modern) and says which side it is on.' },
+                  model: 'Durkheim said every religion divides the world into two parts. The sacred is set apart from everyday life and treated with awe and respect, and there are rules about how to approach it. The profane is the ordinary, everyday world. For example, a Roman temple and its altar were sacred, so only the right people could approach them in the right way, while the market next door was profane.',
+                  checks: ['Says the sacred is set apart and treated with awe or respect', 'Says the profane is ordinary, everyday life', 'Gives a clear example and says which side it is on'] },
                 { task: 'Set 1 Q2', q: 'Why did a sacrificial victim have to be perfect, and what happened if the ritual went wrong?',
-                  criteria: 'Explains that the gods had to receive the best, so a flawed victim could anger them and break the pax deorum. Says what happened after a mistake (the ritual had to be done again from the start). Uses at least one Roman term correctly.' }
+                  model: 'The victim had to be perfect because the gods deserved the best. A flawed animal would insult them and could break the pax deorum, the good relationship between Rome and the gods. If anything went wrong, such as a word said wrongly or the animal struggling, the whole ritual had to be started again from the beginning.',
+                  checks: ['Explains that the gods had to be given the best', 'Links this to keeping the pax deorum', 'Says the ritual had to be done again if something went wrong'] }
               ],
               dnd: { set: 'Set 1: Drag and drop', pairs: [
                 ['Numina', 'Spirits believed to control natural forces'], ['Pontifex Maximus', 'Chief priest of Rome'], ['Suovetaurilia', 'Sacrifice of a pig, a ram and a bull']
@@ -86,7 +71,8 @@ Do not rewrite my answer or give me a model answer.`;
               ] },
               sa: [
                 { task: 'Set 2 Q1', q: 'How did the Lares and Penates keep religion part of everyday family life?',
-                  criteria: 'Says who the Lares (ancestor spirits) and Penates (gods of the larder) were. Describes at least one daily practice, such as the lararium shrine or offerings at meals. Explains how this made religion part of ordinary family life.' }
+                  model: 'The Lares were the spirits of the family’s ancestors and the Penates were the gods of the larder (food store). Every house had a lararium, a small shrine, where the family prayed and left small offerings of food at meals. Because this happened at home every day and was led by the paterfamilias, religion was part of ordinary family life, not just something done at temples.',
+                  checks: ['Says who the Lares and the Penates were', 'Describes a daily practice, such as the lararium or offerings at meals', 'Explains how this made religion part of everyday family life'] }
               ],
               dnd: { set: 'Set 2: Drag and drop', pairs: [
                 ['Augury', 'Reading the will of the gods from birds'], ['Lares', 'Household gods: spirits of ancestors'], ['Penates', 'Household gods of the larder']

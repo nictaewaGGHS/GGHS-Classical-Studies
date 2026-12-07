@@ -33,7 +33,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 4: public booklet tracker.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 5: self-check on short answers.');
 }
 
 function doPost(e) {
@@ -79,17 +79,34 @@ function doPost(e) {
       const v = W.getDataRange().getValues(), r = [];
       for (let i = 1; i < v.length; i++) {
         if (String(v[i][1]).toLowerCase() === u.email) {
-          r.push({ time: v[i][0], page: pg_(v[i][3]), title: v[i][4], task: v[i][5], answer: v[i][6], mark: v[i][7], comment: v[i][8], marked: v[i][9] });
+          r.push({ time: v[i][0], page: pg_(v[i][3]), title: v[i][4], task: v[i][5], answer: v[i][6], mark: v[i][7], comment: v[i][8], marked: v[i][9], self: v[i][10] || '' });
         }
       }
       return out_({ ok: true, items: r });
+    }
+
+    // Self-check: the student ticks what their answer did against the checklist. Saved on their latest submission for that task (column K).
+    if (q.action === 'selfcheck') {
+      const txt = safe_(String(q.self || '').slice(0, 2000));
+      const row = withLock_(() => {
+        const v = W.getDataRange().getValues();
+        for (let i = v.length - 1; i >= 1; i--) {
+          if (String(v[i][1]).toLowerCase() === u.email && pg_(v[i][3]) === String(q.page) && String(v[i][5]) === String(q.task)) {
+            if (W.getLastColumn() < 11 || !W.getRange(1, 11).getValue()) W.getRange(1, 11).setValue('Self-check');
+            W.getRange(i + 1, 11).setValue(txt); return i + 1;
+          }
+        }
+        return 0;
+      });
+      if (!row) throw new Error('Submit your answer first.');
+      return out_({ ok: true });
     }
 
     if (q.action === 'list') {
       if (!teacher) throw new Error('Teachers only.');
       const v = W.getDataRange().getValues(), r = [];
       for (let i = 1; i < v.length; i++) {
-        r.push({ row: i + 1, time: v[i][0], email: v[i][1], name: v[i][2], page: pg_(v[i][3]), title: v[i][4], task: v[i][5], answer: v[i][6], mark: v[i][7], comment: v[i][8], marked: v[i][9] });
+        r.push({ row: i + 1, time: v[i][0], email: v[i][1], name: v[i][2], page: pg_(v[i][3]), title: v[i][4], task: v[i][5], answer: v[i][6], mark: v[i][7], comment: v[i][8], marked: v[i][9], self: v[i][10] || '' });
       }
       const s = S.getDataRange().getValues().slice(1).map(x => ({ email: x[0], name: x[1], cls: x[2], first: x[3], last: x[4], visits: x[5] }));
       return out_({ ok: true, items: r, students: s });
@@ -112,7 +129,7 @@ function doPost(e) {
     if (q.action === 'portal') {
       const D = docsSheet_(), R = sheet_('Retrieval', ['Time', 'Email', 'Name', 'Page', 'Set', 'Score', 'Total', 'Answers']);
       const subs = W.getDataRange().getValues().slice(1).filter(x => String(x[1]).toLowerCase() === u.email)
-        .map(x => ({ time: x[0], page: pg_(x[3]), title: x[4], task: x[5], answer: x[6], mark: x[7], comment: x[8], marked: x[9] }));
+        .map(x => ({ time: x[0], page: pg_(x[3]), title: x[4], task: x[5], answer: x[6], mark: x[7], comment: x[8], marked: x[9], self: x[10] || '' }));
       const mcq = R.getDataRange().getValues().slice(1).filter(x => String(x[1]).toLowerCase() === u.email)
         .map(x => ({ time: x[0], page: String(x[3]), set: x[4], score: x[5], total: x[6] }));
       const docs = {};
@@ -154,7 +171,7 @@ function doPost(e) {
       if (!teacher) throw new Error('Teachers only.');
       const pages = q.pages || [];
       const subs = [];
-      W.getDataRange().getValues().forEach((x, i) => { if (i && pages.indexOf(pg_(x[3])) >= 0) subs.push({ row: i + 1, time: x[0], email: x[1], name: x[2], page: pg_(x[3]), title: x[4], task: x[5], answer: x[6], mark: x[7], comment: x[8], marked: x[9] }); });
+      W.getDataRange().getValues().forEach((x, i) => { if (i && pages.indexOf(pg_(x[3])) >= 0) subs.push({ row: i + 1, time: x[0], email: x[1], name: x[2], page: pg_(x[3]), title: x[4], task: x[5], answer: x[6], mark: x[7], comment: x[8], marked: x[9], self: x[10] || '' }); });
       const R = sheet_('Retrieval', ['Time', 'Email', 'Name', 'Page', 'Set', 'Score', 'Total', 'Answers']);
       const mcq = R.getDataRange().getValues().slice(1).filter(x => pages.indexOf(String(x[3])) >= 0).map(x => ({ time: x[0], email: x[1], name: x[2], page: String(x[3]), set: x[4], score: x[5], total: x[6] }));
       const D = docsSheet_(), docs = [];
