@@ -28,3 +28,4 @@ textarea{width:100%;box-sizing:border-box;min-height:120px;font:18px/1.55 Georgi
 table{border-collapse:collapse;width:100%;font-size:16px}th,td{border-bottom:1px solid #e3d6c2;padding:8px;text-align:left;vertical-align:top}th{background:#f0e6d4}
 .empty{font-size:19px;color:#5a4636}
 .spauth{color:#efe7dc}
+[hidden]{display:none!important}
