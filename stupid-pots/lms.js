@@ -63,7 +63,7 @@
     if (!box) return;
     const u = SP.user;
     if (u) {
-      box.innerHTML = `<div class="who"><span>Signed in as <b>${esc(u.name)}</b></span><span class="acts"><a class="mw" href="${ROOT}my-work/">My work</a><button class="out" type="button">Sign out</button></span></div>`;
+      box.innerHTML = `<div class="who"><span>Signed in as <b>${esc(u.name)}</b></span><span class="acts"><a class="mw" href="${window.SP_MYWORK || ROOT + 'my-work/'}">My work</a><button class="out" type="button">Sign out</button></span></div>`;
       box.querySelector('.out').onclick = () => {
         localStorage.removeItem(K); SP.user = null;
         try { google.accounts.id.disableAutoSelect(); } catch (e) {}

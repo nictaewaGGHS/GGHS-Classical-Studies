@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Year 11 Classical Studies</title>
+<link rel="stylesheet" href="../common.css?v=1">
+</head><body>
+<header class="top"><div><h1>GGHS <b>Classics</b> · Year 11</h1><div class="sub">Sample course · retrieval and short answers</div></div><div id="spauth"></div></header>
+<main>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div id="unit"></div>
+</main>
+<script>window.SP_MYWORK = '../my-work/';</script>
+<script src="../course-y11.js?v=1"></script>
+<script src="../stupid-pots/lms.js?v=7"></script>
+<script>
+(() => {
+  const C = window.COURSE, $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  let cur = (location.hash.slice(1) && C.units.find(u => u.id === location.hash.slice(1))) || C.units[0];
+  $('tabs').innerHTML = C.units.map(u => `<button role="tab" data-id="${u.id}">${esc(u.name)}</button>`).join('');
+  $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { cur = C.units.find(u => u.id === b.dataset.id); location.hash = cur.id; draw(); } };
+  function draw() {
+    $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === cur.id));
+    const u = cur, m = u.mcq;
+    $('unit').innerHTML = `
+      <section class="card"><h2>Retrieval <span class="ph">Placeholder questions</span></h2>
+        <p>${esc(m.set)}: answer from memory, then press Check.</p>
+        ${m.qs.map((x, i) => `<div class="q" data-i="${i}"><b>${i + 1}. ${esc(x.q)}</b><div class="opts">${x.o.map((o, j) => `<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</div><div class="fbk"></div></div>`).join('')}
+        <div class="row"><button class="btn" id="chk">Check</button><button class="btn ghost" id="again" hidden>Try again</button><span class="msg" id="mmsg"></span></div>
+      </section>
+      ${u.sa.map((s, k) => `<section class="card sa" data-task="${esc(s.task)}"><h2>Short answer <span class="ph">Placeholder</span></h2>
+        <p><b>${esc(s.q)}</b></p>
+        <textarea aria-label="Your answer"></textarea>
+        <div class="row"><button class="btn go">Submit to my teacher</button><span class="msg"></span></div>
+        <p class="msg" style="margin-top:8px">Your teacher’s feedback appears on <a href="../my-work/#${u.id}">My work</a>.</p></section>`).join('')}`;
+    $('chk').onclick = async () => {
+      let score = 0, ans = [], all = true;
+      m.qs.forEach((x, i) => {
+        const el = $('unit').querySelector(`.q[data-i="${i}"]`), pick = el.querySelector('input:checked');
+        if (!pick) { all = false; return; }
+        const v = +pick.value; ans.push(v);
+        el.classList.toggle('right', v === x.a); el.classList.toggle('wrong', v !== x.a);
+        el.querySelector('.fbk').textContent = v === x.a ? 'Correct.' : 'Answer: ' + x.o[x.a];
+        if (v === x.a) score++;
+      });
+      if (!all) { $('mmsg').textContent = 'Answer every question first.'; return; }
+      $('mmsg').textContent = `You got ${score} out of ${m.qs.length}.`;
+      $('chk').hidden = true; $('again').hidden = false;
+      $('unit').querySelectorAll('.q input').forEach(r => r.disabled = true);
+      if (SP.user) { try { await SP.call('mcq', { page: u.id, set: m.set, score, total: m.qs.length, answers: ans }); $('mmsg').textContent += ' Saved.'; } catch (e) {} }
+      else $('mmsg').textContent += ' Sign in to save your score.';
+    };
+    $('again').onclick = draw;
+    $('unit').querySelectorAll('.sa').forEach(card => {
+      const ta = card.querySelector('textarea'), go = card.querySelector('.go'), msg = card.querySelector('.row .msg'), task = card.dataset.task;
+      go.onclick = async () => {
+        if (!ta.value.trim()) { msg.textContent = 'Write something first.'; return; }
+        if (!SP.user) { msg.textContent = 'Please sign in first.'; return; }
+        go.disabled = true; msg.textContent = 'Sending…';
+        try { await SP.call('submit', { page: u.id, title: C.year + ' · ' + u.name, task, text: ta.value }); msg.textContent = 'Submitted. You can edit and resubmit.'; go.textContent = 'Resubmit'; }
+        catch (e) { msg.textContent = e.message; }
+        go.disabled = false;
+      };
+    });
+    fill();
+  }
+  async function fill() {
+    if (!SP.user) return;
+    try {
+      const j = await SP.call('mine', { page: cur.id });
+      $('unit').querySelectorAll('.sa').forEach(card => {
+        const it = j.items.filter(x => x.task === card.dataset.task); if (!it.length) return;
+        const ta = card.querySelector('textarea'); if (!ta.value) ta.value = it[it.length - 1].answer;
+        card.querySelector('.go').textContent = 'Resubmit';
+        card.querySelector('.row .msg').textContent = 'Submitted. Edit and resubmit any time.';
+      });
+    } catch (e) {}
+  }
+  SP.ready.push(() => fill());
+  draw();
+})();
+</script>
+</body></html>

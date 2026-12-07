@@ -7,6 +7,13 @@ const DOMAIN = 'gghs.school.nz';
 const TEACHERS = ['nic.taewa@gghs.school.nz'];
 const SHEET_ID = '1X0dhPh3MNI4Z8yZOIB1F7gCkzYl_sld3D5T7FH3eumk';  // the "Stupid Pots answers" Sheet
 
+// Assessments that live as teacher-owned Google Docs (one copy per student).
+const ASSESS = {
+  'y11-rr': { course: 'Year 11', unit: 'Roman Religion', title: 'Roman Religion internal assessment', due: '' },
+  'y11-gm': { course: 'Year 11', unit: 'Gender and Myth', title: 'Gender and Myth internal assessment', due: '' }
+};
+const ROOT_FOLDER = 'GGHS Classics';
+
 function doGet() {
   return ContentService.createTextOutput('Stupid Pots answers server is running.');
 }
@@ -78,11 +85,128 @@ function doPost(e) {
       return out_({ ok: true });
     }
 
+    if (q.action === 'mcq') {
+      const R = sheet_('Retrieval', ['Time', 'Email', 'Name', 'Page', 'Set', 'Score', 'Total', 'Answers']);
+      withLock_(() => R.appendRow([new Date(), u.email, safe_(u.name), String(q.page), safe_(q.set || ''), Number(q.score) || 0, Number(q.total) || 0, safe_(JSON.stringify(q.answers || []))]));
+      return out_({ ok: true });
+    }
+
+    if (q.action === 'portal') {
+      const D = docsSheet_(), R = sheet_('Retrieval', ['Time', 'Email', 'Name', 'Page', 'Set', 'Score', 'Total', 'Answers']);
+      const subs = W.getDataRange().getValues().slice(1).filter(x => String(x[1]).toLowerCase() === u.email)
+        .map(x => ({ time: x[0], page: pg_(x[3]), title: x[4], task: x[5], answer: x[6], mark: x[7], comment: x[8], marked: x[9] }));
+      const mcq = R.getDataRange().getValues().slice(1).filter(x => String(x[1]).toLowerCase() === u.email)
+        .map(x => ({ time: x[0], page: String(x[3]), set: x[4], score: x[5], total: x[6] }));
+      const docs = {};
+      D.getDataRange().getValues().slice(1).forEach(x => { if (String(x[0]).toLowerCase() === u.email) docs[x[2]] = docRow_(x); });
+      return out_({ ok: true, subs, mcq, docs, assess: ASSESS });
+    }
+
+    if (q.action === 'opendoc') {
+      const a = ASSESS[q.aid];
+      if (!a) throw new Error('Unknown assessment.');
+      const url = withLock_(() => {
+        const D = docsSheet_(), v = D.getDataRange().getValues();
+        for (let i = 1; i < v.length; i++) if (String(v[i][0]).toLowerCase() === u.email && v[i][2] === q.aid) return 'https://docs.google.com/document/d/' + v[i][3] + '/edit';
+        const tpl = DriveApp.getFileById(template_(q.aid));
+        const f = tpl.makeCopy(a.course + ' ' + a.unit + ' · ' + u.name, folder_([a.course, a.unit]));
+        f.addEditor(u.email);
+        D.appendRow([u.email, safe_(u.name), q.aid, f.getId(), new Date(), '', '', '', '']);
+        return 'https://docs.google.com/document/d/' + f.getId() + '/edit';
+      });
+      return out_({ ok: true, url });
+    }
+
+    if (q.action === 'submitdoc') {
+      withLock_(() => {
+        const D = docsSheet_(), v = D.getDataRange().getValues();
+        for (let i = 1; i < v.length; i++) if (String(v[i][0]).toLowerCase() === u.email && v[i][2] === q.aid) {
+          const f = DriveApp.getFileById(v[i][3]);
+          try { f.removeEditor(u.email); } catch (e) {}
+          f.addCommenter(u.email);
+          D.getRange(i + 1, 6).setValue(new Date());
+          return;
+        }
+        throw new Error('Create your Doc first.');
+      });
+      return out_({ ok: true });
+    }
+
+    if (q.action === 'course') {
+      if (!teacher) throw new Error('Teachers only.');
+      const pages = q.pages || [];
+      const subs = [];
+      W.getDataRange().getValues().forEach((x, i) => { if (i && pages.indexOf(pg_(x[3])) >= 0) subs.push({ row: i + 1, time: x[0], email: x[1], name: x[2], page: pg_(x[3]), title: x[4], task: x[5], answer: x[6], mark: x[7], comment: x[8], marked: x[9] }); });
+      const R = sheet_('Retrieval', ['Time', 'Email', 'Name', 'Page', 'Set', 'Score', 'Total', 'Answers']);
+      const mcq = R.getDataRange().getValues().slice(1).filter(x => pages.indexOf(String(x[3])) >= 0).map(x => ({ time: x[0], email: x[1], name: x[2], page: String(x[3]), set: x[4], score: x[5], total: x[6] }));
+      const D = docsSheet_(), docs = [];
+      D.getDataRange().getValues().forEach((x, i) => {
+        if (!i || pages.indexOf(x[2]) < 0) return;
+        const r = docRow_(x); r.row = i + 1; r.email = x[0]; r.name = x[1];
+        try { const f = DriveApp.getFileById(x[3]); r.edited = f.getLastUpdated(); r.words = (DocumentApp.openById(x[3]).getBody().getText().match(/\S+/g) || []).length; } catch (e) {}
+        docs.push(r);
+      });
+      const students = S.getDataRange().getValues().slice(1).map(x => ({ email: x[0], name: x[1], cls: x[2] }));
+      return out_({ ok: true, subs, mcq, docs, students, assess: ASSESS });
+    }
+
+    if (q.action === 'unlock' || q.action === 'markdoc') {
+      if (!teacher) throw new Error('Teachers only.');
+      const D = docsSheet_(), row = Number(q.row);
+      if (!(row > 1 && row <= D.getLastRow())) throw new Error('Unknown Doc.');
+      withLock_(() => {
+        const x = D.getRange(row, 1, 1, 9).getValues()[0];
+        if (q.action === 'unlock') {
+          const f = DriveApp.getFileById(x[3]);
+          try { f.removeCommenter(x[0]); } catch (e) {}
+          f.addEditor(x[0]);
+          D.getRange(row, 6).setValue('');
+        } else {
+          D.getRange(row, 7, 1, 3).setValues([[safe_(q.mark || ''), safe_(q.comment || ''), new Date()]]);
+        }
+      });
+      return out_({ ok: true });
+    }
+
     throw new Error('Unknown action.');
   } catch (err) {
     return out_({ ok: false, error: String(err && err.message || err) });
   }
 }
+
+function docsSheet_() { return sheet_('Docs', ['Email', 'Name', 'Assessment', 'Doc ID', 'Created', 'Submitted', 'Mark', 'Comment', 'Marked']); }
+function docRow_(x) { return { aid: x[2], url: 'https://docs.google.com/document/d/' + x[3] + '/edit', id: x[3], created: x[4], submitted: x[5], mark: x[6], comment: x[7], marked: x[8] }; }
+
+function folder_(names) {
+  let f;
+  const top = DriveApp.getFoldersByName(ROOT_FOLDER);
+  f = top.hasNext() ? top.next() : DriveApp.createFolder(ROOT_FOLDER);
+  names.forEach(n => { const it = f.getFoldersByName(n); f = it.hasNext() ? it.next() : f.createFolder(n); });
+  return f;
+}
+
+// Makes a placeholder template the first time an assessment is used. Replace its contents with the real task any time.
+function template_(aid) {
+  const P = PropertiesService.getScriptProperties();
+  let id = P.getProperty('tpl_' + aid);
+  if (id) { try { DriveApp.getFileById(id); return id; } catch (e) {} }
+  const a = ASSESS[aid];
+  const d = DocumentApp.create(a.course + ' ' + a.unit + ' · TEMPLATE');
+  const b = d.getBody();
+  b.appendParagraph(a.title).setHeading(DocumentApp.ParagraphHeading.TITLE);
+  b.appendParagraph('Name: ');
+  b.appendParagraph('Task').setHeading(DocumentApp.ParagraphHeading.HEADING1);
+  b.appendParagraph('[Placeholder: the assessment task goes here.]');
+  b.appendParagraph('Your answer').setHeading(DocumentApp.ParagraphHeading.HEADING1);
+  b.appendParagraph('');
+  d.saveAndClose();
+  DriveApp.getFileById(d.getId()).moveTo(folder_(['Templates']));
+  P.setProperty('tpl_' + aid, d.getId());
+  return d.getId();
+}
+
+// Run once from the editor to approve the Drive and Docs permissions.
+function setup() { folder_(['Templates']); Object.keys(ASSESS).forEach(template_); }
 
 function verify_(tok) {
   if (!tok) throw new Error('Please sign in.');
