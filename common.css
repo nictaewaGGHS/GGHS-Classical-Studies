@@ -29,3 +29,28 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{border-bottom:1px
 .empty{font-size:19px;color:#5a4636}
 .spauth{color:#efe7dc}
 [hidden]{display:none!important}
+/* year pages: node path (booklet tracker) */
+.path{display:flex;margin:18px 0 6px;padding:14px 4px 4px;overflow-x:auto}
+.path .nd{flex:1 0 110px;position:relative;border-top:5px solid #d9c9b0;padding:16px 10px 0 0;font-size:16px;line-height:1.3;background:none;border-left:0;border-right:0;border-bottom:0;text-align:left;color:inherit;font-family:Arial,sans-serif}
+.path .nd::before{content:"";position:absolute;top:-14px;left:0;width:20px;height:20px;border-radius:50%;background:#f3ecdc;border:3px solid #b8a68c;box-sizing:border-box}
+.path .nd.done{border-top-color:#cf7a3c}.path .nd.done::before{background:#cf7a3c;border-color:#cf7a3c}
+.path .nd.now::before{width:28px;height:28px;top:-18px;left:-4px;background:#140e0b;border:5px solid #cf7a3c}
+.path .nd.now b{color:#140e0b}
+.path .nd small{display:block;font-size:13px;font-weight:700;color:#8a4a1a;text-transform:uppercase;letter-spacing:.5px}
+.path .nd span{color:#5a4636}
+.path button.nd{cursor:pointer}.path button.nd:hover::before{border-color:#140e0b}
+.here{font-size:19px;margin:4px 0 0}.here b{color:#8a4a1a}
+.grp{font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#8a4a1a;margin:18px 0 4px}
+.ulist{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.ulist button{font:700 18px Arial,sans-serif;text-align:left;padding:14px 16px;border-radius:12px;border:2px solid #d9c9b0;background:#fff;cursor:pointer;color:#140e0b}
+.ulist button:hover{border-color:#cf7a3c}.ulist button span{display:block;font-weight:400;font-size:15px;color:#5a4636}
+/* drag and drop: match terms to meanings */
+.dnd .bank{display:flex;flex-wrap:wrap;gap:10px;min-height:52px;padding:10px;border:2px dashed #d9c9b0;border-radius:12px;margin:10px 0}
+.dnd .chip{font:700 17px Arial,sans-serif;padding:9px 16px;border-radius:999px;background:#140e0b;color:#fffaf2;border:0;cursor:grab;touch-action:none}
+.dnd .chip.sel{outline:4px solid #cf7a3c}
+.dnd .pair{display:grid;grid-template-columns:200px 1fr;gap:12px;align-items:center;margin:10px 0}
+.dnd .slot{min-height:46px;border:2px dashed #7a6a5a;border-radius:10px;display:flex;align-items:center;padding:4px;background:#fff;cursor:pointer}
+.dnd .slot.over{background:#f6e3cf}.dnd .slot.right{border:2px solid #5f8a3a;background:#f3f8ef}.dnd .slot.wrong{border:2px solid #b5332a;background:#fbefed}
+.dnd .mean{font-size:18px}
+@media(max-width:640px){.dnd .pair{grid-template-columns:1fr}}
+.exam{background:#140e0b;color:#f3ecdc;border-color:#140e0b}.exam h2{color:#cf7a3c}

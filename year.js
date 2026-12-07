@@ -1,0 +1,230 @@
+/* GGHS Classical Studies: student year page (Year 11, 12 or 13).
+   The page sets window.YEAR ('y11', 'y12' or 'y13') and loads courses.js and lms.js first.
+   Tabs: Course overview, then one tab per unit. Each unit: where the class is up to in the booklet,
+   the assessment Doc, a multiple choice set, a short answer and a drag and drop. */
+(() => {
+  const C = window.COURSES[window.YEAR], $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const when = t => { const d = new Date(t); return isNaN(d) || !t ? '' : d.toLocaleString('en-NZ', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); };
+  const MW = '../my-work/';
+  const ui = C.units.reduce((m, u, i) => (m[u.id] = i, m), {});
+  let cur = location.hash.slice(1), track = null, portal = null;
+  if (cur !== 'overview' && !(cur in ui)) cur = 'overview';
+
+  document.title = C.year + ' · GGHS Classics';
+  $('tabs').innerHTML = `<button data-id="overview">Course overview</button>` + C.units.map(u => `<button data-id="${u.id}">${esc(u.name)}</button>`).join('');
+  $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) go(b.dataset.id); };
+  window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h !== cur && (h === 'overview' || h in ui)) { cur = h; draw(); } });
+  function go(id) { cur = id; history.replaceState(null, '', '#' + id); draw(); window.scrollTo(0, 0); }
+
+  // Where the class is up to: { unit, step }. Units before it are done; in it, sections before step are done.
+  function state(u, i) {
+    if (!track || !track.unit || !(track.unit in ui)) return 'next';
+    const t = ui[track.unit], k = ui[u.id];
+    if (k < t) return 'done';
+    if (k > t) return 'next';
+    if (i == null) return 'now';
+    const s = Number(track.step) || 0;
+    return i < s ? 'done' : i === s ? 'now' : 'next';
+  }
+  const unitDone = u => track && track.unit === u.id && Number(track.step) >= u.booklet.length;
+
+  function hereLine() {
+    if (!SP.user) return '<p class="here">Sign in to see where your class is up to.</p>';
+    if (!track) return '<p class="here wait">Loading where your class is up to…</p>';
+    if (!track.unit || !(track.unit in ui)) return '<p class="here">Your teacher hasn’t set where the class is up to yet.</p>';
+    const u = C.units[ui[track.unit]], s = Number(track.step) || 0;
+    return `<p class="here">We are up to: <b>${esc(u.name)}</b> · ${s >= u.booklet.length ? 'finished' : esc(u.booklet[s])}</p>`;
+  }
+
+  function overview() {
+    const groups = []; C.units.forEach(u => { let g = groups.find(x => x.name === u.group); if (!g) groups.push(g = { name: u.group, units: [] }); g.units.push(u); });
+    return `<section class="card"><h2>${esc(C.title)} <span class="ph">Placeholder text</span></h2>
+        <p>${esc(C.overview)}</p>
+        <div class="path">${C.units.map(u => { const st = unitDone(u) ? 'done' : state(u); return `<button class="nd ${st}" data-go="${u.id}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : esc(u.group)}</small><b>${esc(u.name)}</b></button>`; }).join('')}</div>
+        ${hereLine()}
+      </section>
+      <section class="card"><h2>Units</h2>
+        ${groups.map(g => `<div class="grp">${esc(g.name)}</div><div class="ulist">${g.units.map(u => `<button data-go="${u.id}">${esc(u.name)}<span>${u.exam ? 'Exam' : 'Internal assessment'} · ${u.booklet.length} booklet sections</span></button>`).join('')}</div>`).join('')}
+      </section>
+      <section class="card"><h2>Your work and feedback</h2>
+        <p>Your teacher’s marks and comments, your assessment Docs and your scores are all on My work.</p>
+        <div class="row"><a class="btn alt" href="${MW}#${C.units[0].id}">Open My work</a></div>
+      </section>`;
+  }
+
+  function unitHtml(u) {
+    const m = u.mcq, d = u.dnd;
+    return `
+      <section class="card"><h2>${esc(u.name)}</h2>
+        <div class="path">${u.booklet.map((b, i) => { const st = unitDone(u) ? 'done' : state(u, i); return `<div class="nd ${st}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : '&nbsp;'}</small><b>${esc(b)}</b></div>`; }).join('')}</div>
+        ${hereLine()}
+      </section>
+      ${u.assess ? `<section class="card" id="doc"><h2>Assessment</h2><div id="docin">${docHtml(u)}</div></section>`
+        : `<section class="card exam"><h2>Exam unit</h2><p>${esc(u.name)} is assessed in the external exam, so there is no assessment Doc. Use the questions below to practise.</p></section>`}
+      <section class="card"><h2>Multiple choice <span class="ph">Sample</span></h2>
+        <p>${esc(m.set)}: answer from memory, then press Check.</p>
+        ${m.qs.map((x, i) => `<div class="q" data-i="${i}"><b>${i + 1}. ${esc(x.q)}</b><div class="opts">${x.o.map((o, j) => `<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</div><div class="fbk"></div></div>`).join('')}
+        <div class="row"><button class="btn" id="chk">Check</button><button class="btn ghost" id="again" hidden>Try again</button><span class="msg" id="mmsg"></span></div>
+      </section>
+      ${u.sa.map(s => `<section class="card sa" data-task="${esc(s.task)}"><h2>Short answer <span class="ph">Sample</span></h2>
+        <p><b>${esc(s.q)}</b></p>
+        <textarea aria-label="Your answer"></textarea>
+        <div class="row"><button class="btn go">Submit to my teacher</button><span class="msg"></span></div>
+        <p class="msg" style="margin-top:8px">Your teacher’s feedback appears on <a href="${MW}#${u.id}">My work</a>.</p></section>`).join('')}
+      <section class="card dnd" id="dnd"><h2>Drag and drop <span class="ph">Sample</span></h2>
+        <p>Match each term to its meaning. Drag a term into a box, or tap a term and then tap a box.</p>
+        <div class="bank" id="bank"></div>
+        ${d.pairs.map((p, i) => `<div class="pair"><div class="slot" data-i="${i}" aria-label="Box for meaning ${i + 1}"></div><div class="mean">${esc(p[1])}</div></div>`).join('')}
+        <div class="row"><button class="btn" id="dchk">Check</button><button class="btn ghost" id="dagain" hidden>Try again</button><span class="msg" id="dmsg"></span></div>
+      </section>`;
+  }
+
+  function docStatus(x) {
+    if (!x) return '<span class="status s0">Not started</span>';
+    if (x.mark || x.comment) return '<span class="status s3">Marked</span>';
+    if (x.submitted) return '<span class="status s2">Submitted ' + esc(when(x.submitted)) + '</span>';
+    return '<span class="status s1">In progress</span>';
+  }
+  function docHtml(u) {
+    if (!SP.user) return '<p>Your assessment is a Google Doc that your teacher owns. Sign in to create or open it.</p>';
+    if (!portal) return '<p class="wait">Loading your Doc…</p>';
+    const a = portal.assess[u.assess], x = portal.docs[u.assess];
+    if (!a) return '<p class="wait">This assessment isn’t set up on the server yet. Tell your teacher.</p>';
+    return `<p><b>${esc(a.title)}</b></p>
+      <div class="row" style="margin-top:0">${docStatus(x)}${a.due ? '<span class="msg">Due ' + esc(a.due) + '</span>' : ''}</div>
+      ${!x ? `<p>Your assessment is a Google Doc that your teacher owns. Create it once, then do all your work in it.</p><div class="row"><button class="btn alt" id="mk">Create my Doc</button><span class="msg" id="dm"></span></div>`
+        : `<div class="row"><a class="btn alt" href="${esc(x.url)}" target="_blank" rel="noopener">Open my Doc</a>${x.submitted ? '' : '<button class="btn" id="sub">Submit (locks your Doc)</button>'}<span class="msg" id="dm"></span></div>
+           ${x.submitted ? '<p class="msg">Your Doc is locked because you submitted it. Ask your teacher if you need to change it.</p>' : ''}
+           ${x.mark || x.comment ? `<p class="msg">You have feedback: <a href="${MW}#${u.id}">see it on My work</a>.</p>` : ''}`}`;
+  }
+  function wireDoc(u) {
+    const box = $('docin'); if (!box) return;
+    box.innerHTML = docHtml(u);
+    const mk = $('mk'), sub = $('sub'), dm = $('dm');
+    if (mk) mk.onclick = async () => { mk.disabled = true; dm.textContent = 'Making your Doc…'; try { await SP.call('opendoc', { aid: u.assess }); await loadPortal(); } catch (e) { dm.textContent = e.message; mk.disabled = false; } };
+    if (sub) sub.onclick = async () => { if (!sub.dataset.sure) { sub.dataset.sure = 1; sub.textContent = 'Yes, submit and lock it'; dm.textContent = 'You will not be able to edit after this.'; return; } sub.disabled = true; dm.textContent = 'Submitting…'; try { await SP.call('submitdoc', { aid: u.assess }); await loadPortal(); } catch (e) { dm.textContent = e.message; sub.disabled = false; } };
+  }
+
+  function wireMcq(u) {
+    const m = u.mcq, box = $('unit');
+    $('chk').onclick = async () => {
+      let score = 0; const ans = []; let all = true;
+      m.qs.forEach((x, i) => {
+        const el = box.querySelector(`.q[data-i="${i}"]`), pick = el.querySelector('input:checked');
+        if (!pick) { all = false; return; }
+        const v = +pick.value; ans.push(v);
+        el.classList.toggle('right', v === x.a); el.classList.toggle('wrong', v !== x.a);
+        el.querySelector('.fbk').textContent = v === x.a ? 'Correct.' : 'Answer: ' + x.o[x.a];
+        if (v === x.a) score++;
+      });
+      if (!all) { $('mmsg').textContent = 'Answer every question first.'; return; }
+      $('mmsg').textContent = `You got ${score} out of ${m.qs.length}.`;
+      $('chk').hidden = true; $('again').hidden = false;
+      box.querySelectorAll('.q input').forEach(r => r.disabled = true);
+      if (SP.user) { try { await SP.call('mcq', { page: u.id, set: m.set, score, total: m.qs.length, answers: ans }); $('mmsg').textContent += ' Saved.'; } catch (e) { $('mmsg').textContent += ' Not saved: ' + e.message; } }
+      else $('mmsg').textContent += ' Sign in to save your score.';
+    };
+    $('again').onclick = () => {
+      box.querySelectorAll('.q').forEach(el => { el.classList.remove('right', 'wrong'); el.querySelector('.fbk').textContent = ''; el.querySelectorAll('input').forEach(r => { r.disabled = false; r.checked = false; }); });
+      $('chk').hidden = false; $('again').hidden = true; $('mmsg').textContent = '';
+    };
+  }
+
+  function wireSa(u) {
+    $('unit').querySelectorAll('.sa').forEach(card => {
+      const ta = card.querySelector('textarea'), btn = card.querySelector('.go'), msg = card.querySelector('.row .msg'), task = card.dataset.task;
+      btn.onclick = async () => {
+        if (!ta.value.trim()) { msg.textContent = 'Write something first.'; return; }
+        if (!SP.user) { msg.textContent = 'Please sign in first.'; SP.signinPrompt(); return; }
+        btn.disabled = true; msg.textContent = 'Sending…';
+        try { await SP.call('submit', { page: u.id, title: C.year + ' · ' + u.name, task, text: ta.value }); msg.textContent = 'Submitted. You can edit and resubmit.'; btn.textContent = 'Resubmit'; }
+        catch (e) { msg.textContent = e.message; }
+        btn.disabled = false;
+      };
+    });
+  }
+
+  // Drag and drop: mouse drag, or tap a term then tap a box (works on touch screens and keyboards).
+  function wireDnd(u) {
+    const d = u.dnd, bank = $('bank'), slots = [...$('dnd').querySelectorAll('.slot')];
+    let sel = null, done = false;
+    const order = d.pairs.map((p, i) => i).sort(() => Math.random() - .5);
+    bank.innerHTML = order.map(i => `<button class="chip" draggable="true" data-i="${i}">${esc(d.pairs[i][0])}</button>`).join('');
+    const pick = c => { if (done) return; if (sel) sel.classList.remove('sel'); sel = sel === c ? null : c; if (sel) sel.classList.add('sel'); };
+    const place = (chip, target) => {
+      if (done || !chip) return;
+      if (target.classList.contains('slot') && target.firstChild && target.firstChild !== chip) bank.appendChild(target.firstChild);
+      target.appendChild(chip); chip.classList.remove('sel'); sel = null; $('dmsg').textContent = '';
+    };
+    $('dnd').addEventListener('click', e => {
+      const chip = e.target.closest('.chip');
+      if (chip) { if (sel && sel !== chip && chip.parentNode.classList.contains('slot')) { place(sel, chip.parentNode); return; } pick(chip); return; }
+      const slot = e.target.closest('.slot, .bank'); if (slot && sel) place(sel, slot);
+    });
+    $('dnd').addEventListener('dragstart', e => { const c = e.target.closest('.chip'); if (!c || done) return e.preventDefault(); sel = c; e.dataTransfer.setData('text/plain', c.dataset.i); });
+    [...slots, bank].forEach(t => {
+      t.addEventListener('dragover', e => { e.preventDefault(); t.classList.add('over'); });
+      t.addEventListener('dragleave', () => t.classList.remove('over'));
+      t.addEventListener('drop', e => { e.preventDefault(); t.classList.remove('over'); place(sel, t); });
+    });
+    $('dchk').onclick = async () => {
+      if (slots.some(s => !s.firstChild)) { $('dmsg').textContent = 'Put a term in every box first.'; return; }
+      let score = 0; const ans = [];
+      slots.forEach(s => { const v = +s.firstChild.dataset.i, ok = v === +s.dataset.i; ans.push(v); if (ok) score++; s.classList.add(ok ? 'right' : 'wrong'); });
+      done = true; $('dchk').hidden = true; $('dagain').hidden = false;
+      $('dmsg').textContent = `You got ${score} out of ${slots.length}.` + (score < slots.length ? ' Red boxes are wrong.' : '');
+      if (SP.user) { try { await SP.call('mcq', { page: u.id, set: d.set, score, total: slots.length, answers: ans }); $('dmsg').textContent += ' Saved.'; } catch (e) { $('dmsg').textContent += ' Not saved: ' + e.message; } }
+      else $('dmsg').textContent += ' Sign in to save your score.';
+    };
+    $('dagain').onclick = () => { slots.forEach(s => s.classList.remove('right', 'wrong')); $('dchk').hidden = false; $('dagain').hidden = true; $('dmsg').textContent = ''; wireDnd(u); };
+  }
+
+  function draw() {
+    $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === cur));
+    if (cur === 'overview') {
+      $('unit').innerHTML = overview();
+      $('unit').querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+      return;
+    }
+    const u = C.units[ui[cur]];
+    $('unit').innerHTML = unitHtml(u);
+    wireDoc(u); wireMcq(u); wireSa(u); wireDnd(u); fillSa(u);
+  }
+  // Redraw only the tracker bits, so typing and answers on the page are kept.
+  function redrawPath() {
+    if (cur === 'overview') { draw(); return; }
+    const u = C.units[ui[cur]], card = $('unit').querySelector('section.card');
+    if (card) { const t = document.createElement('div'); t.innerHTML = unitHtml(u); card.replaceWith(t.querySelector('section.card')); }
+  }
+
+  async function fillSa(u) {
+    if (!SP.user) return;
+    try {
+      const j = await SP.call('mine', { page: u.id });
+      if (cur !== u.id) return;
+      $('unit').querySelectorAll('.sa').forEach(card => {
+        const it = j.items.filter(x => x.task === card.dataset.task); if (!it.length) return;
+        const ta = card.querySelector('textarea'); if (!ta.value) ta.value = it[it.length - 1].answer;
+        card.querySelector('.go').textContent = 'Resubmit';
+        card.querySelector('.row .msg').textContent = 'Submitted. Edit and resubmit any time.';
+      });
+    } catch (e) {}
+  }
+  async function loadTrack() {
+    try { const j = await SP.call('track'); track = j.track && j.track[C.id] || {}; } catch (e) { track = {}; }
+    redrawPath();
+  }
+  async function loadPortal() {
+    try { portal = await SP.call('portal'); } catch (e) { portal = null; }
+    if (cur !== 'overview') wireDoc(C.units[ui[cur]]);
+  }
+  let loaded = false;
+  SP.ready.push(() => {
+    if (!SP.user) { track = null; portal = null; loaded = false; draw(); return; }
+    if (loaded) return; loaded = true;
+    draw(); loadTrack(); loadPortal();
+  });
+  draw();
+  if (SP.user) { loaded = true; loadTrack(); loadPortal(); }
+})();

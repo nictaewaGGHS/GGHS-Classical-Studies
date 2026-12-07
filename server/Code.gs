@@ -9,9 +9,23 @@ const SHEET_ID = '1X0dhPh3MNI4Z8yZOIB1F7gCkzYl_sld3D5T7FH3eumk';  // the "Stupid
 
 // Assessments that live as teacher-owned Google Docs (one copy per student).
 const ASSESS = {
+  // Year 11 (Argonautika is the exam unit, so it has no Doc)
+  'y11-rs': { course: 'Year 11', unit: 'Roman Society', title: 'Roman Society internal assessment', due: '' },
+  'y11-ss': { course: 'Year 11', unit: 'Spartan Society', title: 'Spartan Society internal assessment', due: '' },
   'y11-rr': { course: 'Year 11', unit: 'Roman Religion', title: 'Roman Religion internal assessment', due: '' },
-  'y11-gm': { course: 'Year 11', unit: 'Gender and Myth', title: 'Gender and Myth internal assessment', due: '' }
+  'y11-cm': { course: 'Year 11', unit: 'Creation Myth', title: 'Creation Myth internal assessment', due: '' },
+  'y11-gm': { course: 'Year 11', unit: 'Gender and Myth', title: 'Gender and Myth internal assessment', due: '' },
+  // Year 12
+  'y12-gr': { course: 'Year 12', unit: 'Greek Religion', title: 'Greek Religion internal assessment', due: '' },
+  'y12-dv': { course: 'Year 12', unit: 'Deviance', title: 'Deviance internal assessment', due: '' },
+  'y12-il': { course: 'Year 12', unit: 'Iliad vs Troy', title: 'Iliad vs Troy internal assessment', due: '' },
+  'y12-dr': { course: 'Year 12', unit: 'Death of the Roman Republic', title: 'Death of the Roman Republic internal assessment', due: '' },
+  // Year 13
+  'y13-ot': { course: 'Year 13', unit: 'Odyssey through Time', title: 'Odyssey through Time internal assessment', due: '' },
+  'y13-id': { course: 'Year 13', unit: 'Ideologies', title: 'Ideologies internal assessment', due: '' },
+  'y13-al': { course: 'Year 13', unit: 'Alexander the Great', title: 'Alexander the Great internal assessment', due: '' }
 };
+const YEARS = ['y11', 'y12', 'y13'];
 const ROOT_FOLDER = 'GGHS Classics';
 
 function doGet() {
@@ -168,12 +182,33 @@ function doPost(e) {
       return out_({ ok: true });
     }
 
+    // Booklet tracker: where each class is up to (one class per year). Everyone signed in can read it; only teachers set it.
+    if (q.action === 'track') {
+      return out_({ ok: true, track: track_() });
+    }
+
+    if (q.action === 'settrack') {
+      if (!teacher) throw new Error('Teachers only.');
+      const y = String(q.year);
+      if (YEARS.indexOf(y) < 0) throw new Error('Unknown year.');
+      const unit = String(q.unit || ''), step = Math.max(0, Math.floor(Number(q.step) || 0));
+      if (unit.indexOf(y + '-') !== 0) throw new Error('That unit is not in this year.');
+      withLock_(() => {
+        const T = trackSheet_(), v = T.getDataRange().getValues();
+        for (let i = 1; i < v.length; i++) if (String(v[i][0]) === y) { T.getRange(i + 1, 2, 1, 3).setValues([[unit, step, new Date()]]); return; }
+        T.appendRow([y, unit, step, new Date()]);
+      });
+      return out_({ ok: true, track: track_() });
+    }
+
     throw new Error('Unknown action.');
   } catch (err) {
     return out_({ ok: false, error: String(err && err.message || err) });
   }
 }
 
+function trackSheet_() { return sheet_('Tracker', ['Year', 'Unit', 'Step', 'Updated']); }
+function track_() { const r = {}; trackSheet_().getDataRange().getValues().slice(1).forEach(x => { r[String(x[0])] = { unit: String(x[1]), step: Number(x[2]) || 0, updated: x[3] }; }); return r; }
 function docsSheet_() { return sheet_('Docs', ['Email', 'Name', 'Assessment', 'Doc ID', 'Created', 'Submitted', 'Mark', 'Comment', 'Marked']); }
 function docRow_(x) { return { aid: x[2], url: 'https://docs.google.com/document/d/' + x[3] + '/edit', id: x[3], created: x[4], submitted: x[5], mark: x[6], comment: x[7], marked: x[8] }; }
 
@@ -206,7 +241,7 @@ function template_(aid) {
 }
 
 // Run once from the editor to approve the Drive and Docs permissions.
-function setup() { folder_(['Templates']); Object.keys(ASSESS).forEach(template_); }
+function setup() { folder_(['Templates']); Object.keys(ASSESS).forEach(template_); trackSheet_(); }
 
 function verify_(tok) {
   if (!tok) throw new Error('Please sign in.');
