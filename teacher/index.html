@@ -24,7 +24,7 @@ main{max-width:1200px}
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=2"></script>
+<script src="../courses.js?v=3"></script>
 <script src="../stupid-pots/lms.js?v=7"></script>
 <script>
 (() => {
@@ -81,18 +81,20 @@ main{max-width:1200px}
     if (tab === 'tracker') return tracker();
     const u = C.units.find(x => x.id === tab), ss = unitSets(u), aids = unitAssess(u), sas = unitSa(u), multi = ss.length > 1;
     const subs = D.subs.filter(x => x.page === u.id), all = D.mcq.filter(x => x.page === u.id), docs = D.docs.filter(x => aids.indexOf(x.aid) >= 0);
-    const dnd = all.filter(x => x.set === u.dnd.set), setName = aid => { const x = ss.find(y => y.assess === aid); return multi && x ? x.name : 'Assessment Doc'; };
+    const setName = aid => { const x = ss.find(y => y.assess === aid); return multi && x ? x.name : 'Assessment Doc'; };
     const docCell = d => !d ? '<span class="status s0">Not started</span>' : d.marked ? '<span class="status s3">Marked</span>' : d.submitted ? '<span class="status s2">Submitted</span>' : `<span class="status s1">In progress</span> <span class="sm">${d.words || 0} words</span>`;
     if (view === 'grid') {
       const ps = people();
       if (!ps.length) { out.innerHTML = '<p class="empty">No student activity in ' + esc(C.year) + ' yet.</p>'; return; }
-      out.innerHTML = `<section class="card"><h2>${esc(u.name)}: progress</h2><table class="grid"><tr><th>Student</th>${ss.map(x => `<th>${multi ? esc(x.name) + ': m' : 'M'}ultiple choice (best)</th>`).join('')}<th>Drag and drop (best)</th>${sas.map(s => `<th>${esc(s.task)}</th>`).join('')}${aids.map(a => `<th>${esc(setName(a))}${multi ? ' Doc' : ''}</th>`).join('')}</tr>` +
-        ps.map(p => {
-          const sa = sas.map(s => { const it = subs.filter(x => x.email === p.email && x.task === s.task); if (!it.length) return '<td class="c">–</td>'; const l = it[it.length - 1]; return `<td class="c">${l.marked ? '<span class="status s3">Marked</span>' : '<span class="status s2">Submitted</span>'}</td>`; }).join('');
-          const mc = ss.map(x => `<td class="c">${best(all.filter(y => y.email === p.email && y.set === x.mcq.set))}</td>`).join('');
-          const dc = aids.map(a => `<td>${docCell(docs.find(x => x.email === p.email && x.aid === a))}</td>`).join('');
-          return `<tr><td>${esc(p.name)}</td>${mc}<td class="c">${best(dnd.filter(x => x.email === p.email))}</td>${sa}${dc}</tr>`;
-        }).join('') + '</table></section>';
+      // Columns grouped by set: Multiple choice, Drag and drop, each short answer, Doc.
+      const cols = ss.map(S => [{ h: 'Multiple choice', f: p => best(all.filter(y => y.email === p.email && y.set === S.mcq.set)) }]
+        .concat(S.dnd ? [{ h: 'Drag and drop', f: p => best(all.filter(y => y.email === p.email && y.set === S.dnd.set)) }] : [])
+        .concat(S.sa.map(q => ({ h: q.task, f: p => { const it = subs.filter(x => x.email === p.email && x.task === q.task); if (!it.length) return '–'; return it[it.length - 1].marked ? '<span class="status s3">Marked</span>' : '<span class="status s2">Submitted</span>'; } })))
+        .concat(S.assess ? [{ h: 'Doc', f: p => docCell(docs.find(x => x.email === p.email && x.aid === S.assess)) }] : []));
+      out.innerHTML = `<section class="card"><h2>${esc(u.name)}: progress</h2><div style="overflow-x:auto"><table class="grid">` +
+        (multi ? `<tr><th></th>${ss.map((S, i) => `<th colspan="${cols[i].length}" style="text-align:center;border-left:3px solid #cf7a3c">${esc(S.name)}</th>`).join('')}</tr>` : '') +
+        `<tr><th>Student</th>${cols.map(c => c.map((x, j) => `<th${j === 0 && multi ? ' style="border-left:3px solid #cf7a3c"' : ''}>${esc(x.h)}</th>`).join('')).join('')}</tr>` +
+        ps.map(p => `<tr><td>${esc(p.name)}</td>${cols.map(c => c.map((x, j) => `<td class="c"${j === 0 && multi ? ' style="border-left:3px solid #cf7a3c"' : ''}>${x.f(p)}</td>`).join('')).join('')}</tr>`).join('') + '</table></div></section>';
     } else if (view === 'assess') {
       if (!aids.length) { out.innerHTML = '<p class="empty">' + esc(u.name) + ' is an exam unit, so it has no assessment Doc.</p>'; return; }
       out.innerHTML = docs.length ? docs.slice().sort((a, b) => aids.indexOf(a.aid) - aids.indexOf(b.aid) || String(a.name).localeCompare(b.name)).map(d => `<section class="card" data-row="${d.row}"><h2>${esc(d.name)}${multi ? ` <span class="ph">${esc(setName(d.aid))}</span>` : ''}</h2>

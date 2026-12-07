@@ -56,7 +56,7 @@
   }
 
   // Each card (Doc, multiple choice, short answers) has its own set tabs when a unit has more than one set.
-  const KINDS = { doc: 'Assessment', mcq: 'Multiple choice', sa: 'Short answers' };
+  const KINDS = { doc: 'Assessment', mcq: 'Multiple choice', sa: 'Short answers', dnd: 'Drag and drop' };
   function setTabs(u, kind) {
     const ss = unitSets(u); if (ss.length < 2) return '';
     const S = curSet(u, kind);
@@ -86,14 +86,17 @@
         <p class="msg" style="margin-top:12px">Your teacher’s feedback appears on <a href="${MW}#${u.id}">My work</a>.</p></section>`;
   }
   function unitHtml(u) {
-    const d = u.dnd;
     return `
       <section class="card"><h2>${esc(u.name)}</h2>
         <div class="path">${u.booklet.map((b, i) => { const st = unitDone(u) ? 'done' : state(u, i); return `<div class="nd ${st}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : '&nbsp;'}</small><b>${esc(b)}</b></div>`; }).join('')}</div>
         ${hereLine()}
       </section>
       ${cardDoc(u)}${cardMcq(u)}${cardSa(u)}
-      <section class="card dnd" id="dnd"><h2>Drag and drop <span class="ph">Sample</span></h2>
+      ${cardDnd(u)}`;
+  }
+  function cardDnd(u) {
+    const d = curSet(u, 'dnd').dnd; if (!d) return '';
+    return `<section class="card dnd" id="c-dnd"><h2>Drag and drop <span class="ph">Sample</span></h2>${setTabs(u, 'dnd')}${about(u, 'dnd')}
         <p>Match each term to its meaning. Drag a term into a box, or tap a term and then tap a box.</p>
         <div class="bank" id="bank"></div>
         ${d.pairs.map((p, i) => `<div class="pair"><div class="slot" data-i="${i}" aria-label="Box for meaning ${i + 1}"></div><div class="mean">${esc(p[1])}</div></div>`).join('')}
@@ -103,9 +106,9 @@
   function switchSet(u, kind, i) {
     setIx[u.id + ':' + kind] = i;
     const el = $('c-' + kind), t = document.createElement('div');
-    t.innerHTML = kind === 'doc' ? cardDoc(u) : kind === 'mcq' ? cardMcq(u) : cardSa(u);
+    t.innerHTML = ({ doc: cardDoc, mcq: cardMcq, sa: cardSa, dnd: cardDnd })[kind](u);
     el.replaceWith(t.firstElementChild);
-    if (kind === 'doc') wireDoc(u); else if (kind === 'mcq') wireMcq(u); else { wireSa(u); fillSa(u); }
+    ({ doc: wireDoc, mcq: wireMcq, sa: u => { wireSa(u); fillSa(u); }, dnd: wireDnd })[kind](u);
   }
 
   function docStatus(x) {
@@ -179,7 +182,7 @@
 
   // Drag and drop: mouse drag, or tap a term then tap a box (works on touch screens and keyboards).
   function wireDnd(u) {
-    const d = u.dnd, bank = $('bank'), slots = [...$('dnd').querySelectorAll('.slot')];
+    const d = curSet(u, 'dnd').dnd; if (!d) return; const bank = $('bank'), slots = [...$('c-dnd').querySelectorAll('.slot')];
     let sel = null, done = false;
     const order = d.pairs.map((p, i) => i).sort(() => Math.random() - .5);
     bank.innerHTML = order.map(i => `<button class="chip" draggable="true" data-i="${i}">${esc(d.pairs[i][0])}</button>`).join('');
@@ -189,12 +192,12 @@
       if (target.classList.contains('slot') && target.firstChild && target.firstChild !== chip) bank.appendChild(target.firstChild);
       target.appendChild(chip); chip.classList.remove('sel'); sel = null; $('dmsg').textContent = '';
     };
-    $('dnd').addEventListener('click', e => {
+    $('c-dnd').addEventListener('click', e => {
       const chip = e.target.closest('.chip');
       if (chip) { if (sel && sel !== chip && chip.parentNode.classList.contains('slot')) { place(sel, chip.parentNode); return; } pick(chip); return; }
       const slot = e.target.closest('.slot, .bank'); if (slot && sel) place(sel, slot);
     });
-    $('dnd').addEventListener('dragstart', e => { const c = e.target.closest('.chip'); if (!c || done) return e.preventDefault(); sel = c; e.dataTransfer.setData('text/plain', c.dataset.i); });
+    $('c-dnd').addEventListener('dragstart', e => { const c = e.target.closest('.chip'); if (!c || done) return e.preventDefault(); sel = c; e.dataTransfer.setData('text/plain', c.dataset.i); });
     [...slots, bank].forEach(t => {
       t.addEventListener('dragover', e => { e.preventDefault(); t.classList.add('over'); });
       t.addEventListener('dragleave', () => t.classList.remove('over'));
@@ -209,7 +212,7 @@
       if (SP.user) { try { await SP.call('mcq', { page: u.id, set: d.set, score, total: slots.length, answers: ans }); $('dmsg').textContent += ' Saved.'; } catch (e) { $('dmsg').textContent += ' Not saved: ' + e.message; } }
       else $('dmsg').textContent += ' Sign in to save your score.';
     };
-    $('dagain').onclick = () => { slots.forEach(s => s.classList.remove('right', 'wrong')); $('dchk').hidden = false; $('dagain').hidden = true; $('dmsg').textContent = ''; wireDnd(u); };
+    $('dagain').onclick = () => switchSet(u, 'dnd', setIx[u.id + ':dnd'] || 0);
   }
 
   function draw() {

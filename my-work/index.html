@@ -10,7 +10,7 @@
 <div id="out"><p class="empty">Sign in with your school account to see your work.</p></div>
 </main>
 <script>window.SP_MYWORK = './';</script>
-<script src="../courses.js?v=2"></script>
+<script src="../courses.js?v=3"></script>
 <script src="../stupid-pots/lms.js?v=7"></script>
 <script>
 (() => {
@@ -62,7 +62,9 @@
           ${fb.length ? fb.slice(-1).map(x => `<div class="fb">${x.mark ? '<b>Mark:</b> ' + esc(x.mark) + '<br>' : ''}${esc(x.comment)}</div>`).join('') : (last ? '<p class="wait">No feedback yet.</p>' : '')}`; }).join('')).join('')}
       </section>
       <section class="card"><h2>Multiple choice and drag and drop scores</h2>
-        ${mcq.length ? '<table><tr><th>When</th><th>Set</th><th>Score</th></tr>' + mcq.slice().reverse().map(x => `<tr><td>${esc(when(x.time))}</td><td>${esc(x.set)}</td><td>${x.score} / ${x.total}</td></tr>`).join('') + '</table>' : '<p class="wait">No retrieval done yet.</p>'}
+        ${(() => { const rows = [].concat(...ss.map(S => [[S, 'Multiple choice', S.mcq && S.mcq.set], [S, 'Drag and drop', S.dnd && S.dnd.set]].filter(r => r[2])));
+          return '<table><tr>' + (multi ? '<th>Set</th>' : '') + '<th>Activity</th><th>Best</th><th>Tries</th><th>Last done</th></tr>' + rows.map(([S, kind, set]) => { const m = mcq.filter(x => x.set === set);
+            return `<tr>${multi ? `<td>${esc(S.name)}</td>` : ''}<td>${kind}</td><td>${m.length ? Math.max(...m.map(x => x.score)) + ' / ' + m[0].total : '<span class="wait">Not done yet</span>'}</td><td>${m.length || ''}</td><td>${m.length ? esc(when(m[m.length - 1].time)) : ''}</td></tr>`; }).join('') + '</table>'; })()}
       </section>`;
     out.querySelectorAll('section.doc').forEach(c => {
       const aid = c.dataset.aid, mk = c.querySelector('.mk'), sub = c.querySelector('.sub'), dm = c.querySelector('.dm');

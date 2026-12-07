@@ -13,7 +13,7 @@
      dnd      drag and drop, match terms to meanings: { set, pairs: [[term, meaning], ...] }
      sets     OPTIONAL: split the unit into sets, shown as subtabs inside the unit tab. Each set has its own
               { id, name, about, assess, mcq, sa }. Short-answer task names must be different across sets.
-              A unit with sets ignores its own assess, mcq and sa (dnd stays at unit level).
+              { ..., dnd } too. A unit with sets ignores its own assess, mcq and sa; a set without dnd uses the unit's dnd.
 */
 (() => {
   const sections = n => Array.from({ length: n }, (_, i) => 'Section ' + (i + 1));
@@ -29,7 +29,7 @@
   const unit = (id, name, group, extra) => Object.assign({ id, name, group, booklet: sections(5), assess: id, mcq: mcq(name), sa: sa(name), dnd: dnd() }, extra || {});
 
   // Every unit as a list of sets (a unit without sets is one set), and every assessment Doc id it uses.
-  window.unitSets = u => u.sets || [{ id: 'main', name: '', about: '', assess: u.assess, mcq: u.mcq, sa: u.sa }];
+  window.unitSets = u => u.sets ? u.sets.map(s => Object.assign({ dnd: u.dnd }, s)) : [{ id: 'main', name: '', about: '', assess: u.assess, mcq: u.mcq, sa: u.sa, dnd: u.dnd }];
   window.unitAssess = u => window.unitSets(u).map(s => s.assess).filter(Boolean);
   window.unitSa = u => [].concat(...window.unitSets(u).map(s => s.sa));
 
@@ -54,7 +54,10 @@
               sa: [
                 { task: 'Set 1 Q1', q: 'How did Durkheim explain the difference between the sacred and the profane? Give an example.' },
                 { task: 'Set 1 Q2', q: 'Why did a sacrificial victim have to be perfect, and what happened if the ritual went wrong?' }
-              ] },
+              ],
+              dnd: { set: 'Set 1: Drag and drop', pairs: [
+                ['Numina', 'Spirits believed to control natural forces'], ['Pontifex Maximus', 'Chief priest of Rome'], ['Suovetaurilia', 'Sacrifice of a pig, a ram and a bull']
+              ] } },
             { id: 's2', name: 'Set 2: Divination, public and private', about: 'Questions on divination, public religion and private religion (booklet sections 6 to 8).',
               assess: 'y11-rr2',
               mcq: { set: 'Set 2: Divination, public and private', qs: [
@@ -64,12 +67,11 @@
               ] },
               sa: [
                 { task: 'Set 2 Q1', q: 'How did the Lares and Penates keep religion part of everyday family life?' }
-              ] }
-          ],
-          dnd: { set: 'Drag and drop: key terms', pairs: [
-            ['Numina', 'Spirits believed to control natural forces'], ['Pontifex Maximus', 'Chief priest of Rome'], ['Suovetaurilia', 'Sacrifice of a pig, a ram and a bull'],
-            ['Augury', 'Reading the will of the gods from birds'], ['Lares', 'Household gods: spirits of ancestors'], ['Penates', 'Household gods of the larder']
-          ] }
+              ],
+              dnd: { set: 'Set 2: Drag and drop', pairs: [
+                ['Augury', 'Reading the will of the gods from birds'], ['Lares', 'Household gods: spirits of ancestors'], ['Penates', 'Household gods of the larder']
+              ] } }
+          ]
         }),
         unit('y11-cm', 'Creation Myth', 'Beliefs'),
         unit('y11-ar', 'Argonautika', 'Myth', { assess: null, exam: true }),
