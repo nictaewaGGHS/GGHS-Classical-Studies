@@ -31,7 +31,7 @@
   const when = t => { const d = new Date(t); return isNaN(d) ? '' : d.toLocaleString('en-NZ', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); };
 
   function saved() {
-    try { const o = JSON.parse(sessionStorage.getItem(K) || 'null'); if (o && o.exp > Date.now() + 60000) return o; } catch (e) {}
+    try { const o = JSON.parse(localStorage.getItem(K) || 'null'); if (o && o.exp > Date.now() + 60000) return o; } catch (e) {}
     return null;
   }
   function parse(tok) {
@@ -63,7 +63,7 @@
     if (u) {
       box.innerHTML = `<div class="who">Signed in as <b>${esc(u.name)}</b> <button class="out" type="button">Sign out</button></div>`;
       box.querySelector('.out').onclick = () => {
-        sessionStorage.removeItem(K); SP.user = null;
+        localStorage.removeItem(K); SP.user = null;
         try { google.accounts.id.disableAutoSelect(); } catch (e) {}
         draw(); fire();
       };
@@ -77,7 +77,7 @@
   function got(resp) {
     const o = parse(resp.credential);
     if (o.hd !== 'gghs.school.nz') { alert('Please sign in with your GGHS school account.'); return; }
-    sessionStorage.setItem(K, JSON.stringify(o));
+    localStorage.setItem(K, JSON.stringify(o));
     SP.user = o; draw(); fire();
     if (ENDPOINT) SP.call('hello', { page }).then(j => { SP.user.teacher = j.teacher; fire(); }).catch(() => {});
   }
@@ -135,5 +135,6 @@
       } catch (e) { past.innerHTML = ''; }
     }
     SP.ready.push(load);
+    if (SP.user) load();
   }
 })();
