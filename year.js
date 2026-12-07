@@ -10,7 +10,7 @@
   const ui = C.units.reduce((m, u, i) => (m[u.id] = i, m), {});
   let cur = location.hash.slice(1), track = null, portal = null;
   const setIx = {};  // which set (subtab) is open in each unit
-  const curSet = u => { const ss = unitSets(u); return ss[Math.min(setIx[u.id] || 0, ss.length - 1)]; };
+  const curSet = (u, kind) => { const ss = unitSets(u); return ss[Math.min(setIx[u.id + ':' + kind] || 0, ss.length - 1)]; };
   if (cur !== 'overview' && !(cur in ui)) cur = 'overview';
 
   document.title = C.year + ' · GGHS Classics';
@@ -55,33 +55,57 @@
       </section>`;
   }
 
+  // Each card (Doc, multiple choice, short answers) has its own set tabs when a unit has more than one set.
+  const KINDS = { doc: 'Assessment', mcq: 'Multiple choice', sa: 'Short answers' };
+  function setTabs(u, kind) {
+    const ss = unitSets(u); if (ss.length < 2) return '';
+    const S = curSet(u, kind);
+    return `<div class="tabs sm settabs" data-kind="${kind}">${ss.map((x, i) => `<button data-s="${i}" aria-selected="${x === S}">${esc(x.name)}</button>`).join('')}</div>`;
+  }
+  function about(u, kind) { const S = curSet(u, kind); return unitSets(u).length > 1 && S.about ? `<p class="msg">${esc(S.about)}</p>` : ''; }
+  function cardDoc(u) {
+    if (!unitAssess(u).length) return u.exam ? `<section class="card exam" id="c-doc"><h2>Exam unit</h2><p>${esc(u.name)} is assessed in the external exam, so there is no assessment Doc. Use the questions below to practise.</p></section>` : '';
+    const S = curSet(u, 'doc');
+    return `<section class="card" id="c-doc"><h2>${KINDS.doc}</h2>${setTabs(u, 'doc')}<div id="docin">${S.assess ? docHtml(u, S.assess) : '<p class="wait">This set has no assessment Doc.</p>'}</div></section>`;
+  }
+  function cardMcq(u) {
+    const m = curSet(u, 'mcq').mcq;
+    return `<section class="card" id="c-mcq"><h2>${KINDS.mcq} <span class="ph">Sample</span></h2>${setTabs(u, 'mcq')}${about(u, 'mcq')}
+        <p>${esc(m.set)}: answer from memory, then press Check.</p>
+        ${m.qs.map((x, i) => `<div class="q" data-i="${i}"><b>${i + 1}. ${esc(x.q)}</b><div class="opts">${x.o.map((o, j) => `<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</div><div class="fbk"></div></div>`).join('')}
+        <div class="row"><button class="btn" id="chk">Check</button><button class="btn ghost" id="again" hidden>Try again</button><span class="msg" id="mmsg"></span></div>
+      </section>`;
+  }
+  function cardSa(u) {
+    const S = curSet(u, 'sa');
+    return `<section class="card" id="c-sa"><h2>${KINDS.sa} <span class="ph">Sample</span></h2>${setTabs(u, 'sa')}${about(u, 'sa')}
+      ${S.sa.map((s, k) => `<div class="sa" data-task="${esc(s.task)}" style="margin-top:${k ? 26 : 10}px">
+        <p><b>${esc(s.q)}</b></p>
+        <textarea aria-label="Your answer"></textarea>
+        <div class="row"><button class="btn go">Submit to my teacher</button><span class="msg"></span></div></div>`).join('')}
+        <p class="msg" style="margin-top:12px">Your teacher’s feedback appears on <a href="${MW}#${u.id}">My work</a>.</p></section>`;
+  }
   function unitHtml(u) {
-    const ss = unitSets(u), S = curSet(u), m = S.mcq, d = u.dnd;
+    const d = u.dnd;
     return `
       <section class="card"><h2>${esc(u.name)}</h2>
         <div class="path">${u.booklet.map((b, i) => { const st = unitDone(u) ? 'done' : state(u, i); return `<div class="nd ${st}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : '&nbsp;'}</small><b>${esc(b)}</b></div>`; }).join('')}</div>
         ${hereLine()}
       </section>
-      ${ss.length > 1 ? `<div class="tabs sm" id="sets">${ss.map((x, i) => `<button data-s="${i}" aria-selected="${x === S}">${esc(x.name)}</button>`).join('')}</div>
-        ${S.about ? `<p class="here" style="margin:0 0 4px">${esc(S.about)}</p>` : ''}` : ''}
-      ${S.assess ? `<section class="card" id="doc"><h2>${ss.length > 1 ? 'Assessment: ' + esc(S.name) : 'Assessment'}</h2><div id="docin">${docHtml(u, S.assess)}</div></section>`
-        : u.exam ? `<section class="card exam"><h2>Exam unit</h2><p>${esc(u.name)} is assessed in the external exam, so there is no assessment Doc. Use the questions below to practise.</p></section>` : ''}
-      <section class="card"><h2>Multiple choice <span class="ph">Sample</span></h2>
-        <p>${esc(m.set)}: answer from memory, then press Check.</p>
-        ${m.qs.map((x, i) => `<div class="q" data-i="${i}"><b>${i + 1}. ${esc(x.q)}</b><div class="opts">${x.o.map((o, j) => `<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</div><div class="fbk"></div></div>`).join('')}
-        <div class="row"><button class="btn" id="chk">Check</button><button class="btn ghost" id="again" hidden>Try again</button><span class="msg" id="mmsg"></span></div>
-      </section>
-      ${S.sa.map(s => `<section class="card sa" data-task="${esc(s.task)}"><h2>Short answer <span class="ph">Sample</span></h2>
-        <p><b>${esc(s.q)}</b></p>
-        <textarea aria-label="Your answer"></textarea>
-        <div class="row"><button class="btn go">Submit to my teacher</button><span class="msg"></span></div>
-        <p class="msg" style="margin-top:8px">Your teacher’s feedback appears on <a href="${MW}#${u.id}">My work</a>.</p></section>`).join('')}
+      ${cardDoc(u)}${cardMcq(u)}${cardSa(u)}
       <section class="card dnd" id="dnd"><h2>Drag and drop <span class="ph">Sample</span></h2>
         <p>Match each term to its meaning. Drag a term into a box, or tap a term and then tap a box.</p>
         <div class="bank" id="bank"></div>
         ${d.pairs.map((p, i) => `<div class="pair"><div class="slot" data-i="${i}" aria-label="Box for meaning ${i + 1}"></div><div class="mean">${esc(p[1])}</div></div>`).join('')}
         <div class="row"><button class="btn" id="dchk">Check</button><button class="btn ghost" id="dagain" hidden>Try again</button><span class="msg" id="dmsg"></span></div>
       </section>`;
+  }
+  function switchSet(u, kind, i) {
+    setIx[u.id + ':' + kind] = i;
+    const el = $('c-' + kind), t = document.createElement('div');
+    t.innerHTML = kind === 'doc' ? cardDoc(u) : kind === 'mcq' ? cardMcq(u) : cardSa(u);
+    el.replaceWith(t.firstElementChild);
+    if (kind === 'doc') wireDoc(u); else if (kind === 'mcq') wireMcq(u); else { wireSa(u); fillSa(u); }
   }
 
   function docStatus(x) {
@@ -93,6 +117,7 @@
   function docHtml(u, aid) {
     if (!SP.user) return '<p>Your assessment is a Google Doc that your teacher owns. Sign in to create or open it.</p>';
     if (!portal) return '<p class="wait">Loading your Doc…</p>';
+    if (portal.error) return '<p class="wait">Couldn’t load your Doc: ' + esc(portal.error) + ' Try signing out and in again, then reload the page.</p>';
     const a = portal.assess[aid], x = portal.docs[aid];
     if (!a) return '<p class="wait">This assessment isn’t set up on the server yet. Tell your teacher. <span class="sm">(The server is still running an older version.)</span></p>';
     return `<p><b>${esc(a.title)}</b></p>
@@ -103,7 +128,7 @@
            ${x.mark || x.comment ? `<p class="msg">You have feedback: <a href="${MW}#${u.id}">see it on My work</a>.</p>` : ''}`}`;
   }
   function wireDoc(u) {
-    const box = $('docin'), aid = curSet(u).assess; if (!box || !aid) return;
+    const box = $('docin'), aid = curSet(u, 'doc').assess; if (!box || !aid) return;
     box.innerHTML = docHtml(u, aid);
     const mk = $('mk'), sub = $('sub'), dm = $('dm');
     if (mk) mk.onclick = async () => { mk.disabled = true; dm.textContent = 'Making your Doc…'; try { await SP.call('opendoc', { aid }); await loadPortal(); } catch (e) { dm.textContent = e.message; mk.disabled = false; } };
@@ -111,7 +136,7 @@
   }
 
   function wireMcq(u) {
-    const m = curSet(u).mcq, box = $('unit');
+    const m = curSet(u, 'mcq').mcq, box = $('c-mcq');
     $('chk').onclick = async () => {
       let score = 0; const ans = []; let all = true;
       m.qs.forEach((x, i) => {
@@ -193,7 +218,7 @@
     }
     const u = C.units[ui[cur]];
     $('unit').innerHTML = unitHtml(u);
-    const st = $('sets'); if (st) st.onclick = e => { const b = e.target.closest('button'); if (b) { setIx[u.id] = +b.dataset.s; draw(); } };
+    $('unit').onclick = e => { const b = e.target.closest('.settabs button'); if (b) switchSet(u, b.closest('.settabs').dataset.kind, +b.dataset.s); };
     wireDoc(u); wireMcq(u); wireSa(u); wireDnd(u); fillSa(u);
   }
   // Redraw only the tracker bits, so typing and answers on the page are kept.
@@ -221,7 +246,7 @@
     redrawPath();
   }
   async function loadPortal() {
-    try { portal = await SP.call('portal'); } catch (e) { portal = null; }
+    try { portal = await SP.call('portal'); } catch (e) { portal = { error: e.message }; }
     if (cur !== 'overview') wireDoc(C.units[ui[cur]]);
   }
   let loaded = false;
