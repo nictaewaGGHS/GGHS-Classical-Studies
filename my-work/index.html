@@ -2,7 +2,6 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>My work · GGHS Classics</title>
 <link rel="stylesheet" href="../common.css?v=2">
-<style>.docframe{width:100%;height:70vh;border:2px solid #d9c9b0;border-radius:10px;margin-top:10px;background:#fff}</style>
 </head><body>
 <header class="top"><div><h1>GGHS <b>Classics</b> · My work</h1><div class="sub"><a href="../year-11/">Year 11 course</a> · <a href="../stupid-pots/">Stupid Pots</a></div></div><div id="spauth"></div></header>
 <main>
@@ -42,11 +41,9 @@
         <div class="row" style="margin-top:0">${status(d)}${a.due ? '<span class="msg">Due ' + esc(a.due) + '</span>' : ''}</div>
         ${!d ? `<p>Your assessment is a Google Doc that your teacher owns. Create it once, then do all your work in it.</p><div class="row"><button class="btn alt" id="mk">Create my Doc</button><span class="msg" id="dm"></span></div>` :
           `<div class="row"><a class="btn alt" href="${esc(d.url)}" target="_blank" rel="noopener">Open my Doc</a>
-             ${d.submitted ? '' : '<button class="btn" id="sub">Submit (locks your Doc)</button>'}
-             <button class="btn ghost" id="emb">Work here</button><span class="msg" id="dm"></span></div>
+             ${d.submitted ? '' : '<button class="btn" id="sub">Submit (locks your Doc)</button>'}<span class="msg" id="dm"></span></div>
            ${d.submitted ? '<p class="msg">Your Doc is locked because you submitted it. Ask your teacher if you need to change it.</p>' : ''}
-           ${d.mark || d.comment ? `<div class="fb"><b>Feedback</b><br>${d.mark ? '<b>Mark:</b> ' + esc(d.mark) + '<br>' : ''}${esc(d.comment)}</div>` : ''}
-           <div id="frame"></div>`}
+           ${d.mark || d.comment ? `<div class="fb"><b>Feedback</b><br>${d.mark ? '<b>Mark:</b> ' + esc(d.mark) + '<br>' : ''}${esc(d.comment)}</div>` : ''}`}
       </section>
       <section class="card"><h2>Short answers</h2>
         ${u.sa.map(s => { const it = subs.filter(x => x.task === s.task), last = it[it.length - 1], fb = it.filter(x => x.mark || x.comment);
@@ -56,10 +53,9 @@
       <section class="card"><h2>Retrieval scores</h2>
         ${mcq.length ? '<table><tr><th>When</th><th>Set</th><th>Score</th></tr>' + mcq.slice().reverse().map(x => `<tr><td>${esc(when(x.time))}</td><td>${esc(x.set)}</td><td>${x.score} / ${x.total}</td></tr>`).join('') + '</table>' : '<p class="wait">No retrieval done yet.</p>'}
       </section>`;
-    const mk = $('mk'), sub = $('sub'), emb = $('emb'), dm = $('dm');
+    const mk = $('mk'), sub = $('sub'), dm = $('dm');
     if (mk) mk.onclick = async () => { mk.disabled = true; dm.textContent = 'Making your Doc…'; try { await SP.call('opendoc', { aid: u.assess }); await load(); } catch (e) { dm.textContent = e.message; mk.disabled = false; } };
     if (sub) sub.onclick = async () => { if (!sub.dataset.sure) { sub.dataset.sure = 1; sub.textContent = 'Yes, submit and lock it'; dm.textContent = 'You will not be able to edit after this.'; return; } sub.disabled = true; dm.textContent = 'Submitting…'; try { await SP.call('submitdoc', { aid: u.assess }); await load(); } catch (e) { dm.textContent = e.message; sub.disabled = false; } };
-    if (emb) emb.onclick = () => { $('frame').innerHTML = `<iframe class="docframe" src="${esc(d.url)}?rm=minimal" title="Your Doc"></iframe><p class="msg">If the Doc doesn’t show here, use Open my Doc.</p>`; emb.hidden = true; };
   }
   SP.ready.push(load);
   if (SP.user) load(); else draw();
