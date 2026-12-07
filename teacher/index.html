@@ -13,6 +13,10 @@ main{max-width:1200px}
 .tabs.views{border-top:2px solid #d9c9b0;padding-top:14px}
 .tabs button.trk{border-color:#cf7a3c}.tabs button.trk[aria-selected=true]{background:#cf7a3c;color:#140e0b;border-color:#cf7a3c}
 .path button.nd.now small{color:#cf7a3c}
+.res{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:10px}
+.res a{display:block;padding:12px 16px;border:2px solid #d9c9b0;border-radius:12px;background:#fff;color:#140e0b;text-decoration:none;font-weight:700}
+.res a:hover{border-color:#cf7a3c}.res a span{display:block;font-weight:400;font-size:15px;color:#5a4636}
+.rl{font-size:15px;margin-top:6px}.rl a{color:#8a4a1a;font-weight:700;margin-right:14px}
 @media(max-width:700px){.mk{grid-template-columns:1fr}}
 </style>
 </head><body>
@@ -20,11 +24,12 @@ main{max-width:1200px}
 <main>
 <div class="tabs" id="years"></div>
 <div class="tabs sm" id="tabs"></div>
-<div class="tabs sm views" id="views" hidden><button data-v="grid">Progress grid</button><button data-v="assess">Assessment Docs</button><button data-v="sa">Short answers</button><button data-v="mcq">Retrieval and drag and drop</button></div>
+<div class="tabs sm views" id="views" hidden><button data-v="grid">Progress grid</button><button data-v="assess">Assessment Docs</button><button data-v="sa">Short answers</button><button data-v="mcq">Retrieval and drag and drop</button><button data-v="res">Resources</button></div>
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
 <script src="../courses.js?v=3"></script>
+<script src="resources.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=7"></script>
 <script>
 (() => {
@@ -63,8 +68,9 @@ main{max-width:1200px}
         const st = i => idx < 0 || k > idx ? 'next' : k < idx ? 'done' : i < s ? 'done' : i === s ? 'now' : 'next';
         return `<section class="card"><h2>${esc(u.name)} <span class="sm" style="font:14px Arial">${esc(u.group)}</span></h2>
           <div class="path">${u.booklet.map((b, i) => `<button class="nd ${st(i)}" data-u="${u.id}" data-s="${i}"><small>${st(i) === 'now' ? 'Class is here' : '&nbsp;'}</small><b>${esc(b)}</b></button>`).join('')}
-          <button class="nd ${st(u.booklet.length) === 'now' ? 'done' : st(u.booklet.length)}" data-u="${u.id}" data-s="${u.booklet.length}"><small>${k === idx && s >= u.booklet.length ? 'Done' : '&nbsp;'}</small><b>Finished</b></button></div></section>`;
-      }).join('');
+          <button class="nd ${st(u.booklet.length) === 'now' ? 'done' : st(u.booklet.length)}" data-u="${u.id}" data-s="${u.booklet.length}"><small>${k === idx && s >= u.booklet.length ? 'Done' : '&nbsp;'}</small><b>Finished</b></button></div>
+          ${((window.RES || {})[u.id] || []).length ? `<div class="rl">${window.RES[u.id].map(r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}</a>`).join('')}</div>` : ''}</section>`;
+      }).join('') + (((window.RES_EXTRA || {})[C.id] || []).length ? `<section class="card"><h2>Other ${esc(C.year)} resources</h2><div class="res">${window.RES_EXTRA[C.id].map(r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}<span>${esc(r.d)}</span></a>`).join('')}</div></section>` : '');
     out.querySelectorAll('button[data-u]').forEach(b => b.onclick = async () => {
       $('tmsg').textContent = 'Saving…';
       try { const j = await SP.call('settrack', { year: C.id, unit: b.dataset.u, step: +b.dataset.s }); T = j.track; tracker(); $('tmsg').textContent = 'Saved. Students see this on the ' + C.year + ' page.'; }
@@ -83,6 +89,12 @@ main{max-width:1200px}
     const subs = D.subs.filter(x => x.page === u.id), all = D.mcq.filter(x => x.page === u.id), docs = D.docs.filter(x => aids.indexOf(x.aid) >= 0);
     const setName = aid => { const x = ss.find(y => y.assess === aid); return multi && x ? x.name : 'Assessment Doc'; };
     const docCell = d => !d ? '<span class="status s0">Not started</span>' : d.marked ? '<span class="status s3">Marked</span>' : d.submitted ? '<span class="status s2">Submitted</span>' : `<span class="status s1">In progress</span> <span class="sm">${d.words || 0} words</span>`;
+    const resCards = list => `<div class="res">${list.map(r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}<span>${esc(r.d)}</span></a>`).join('')}</div>`;
+    if (view === 'res') {
+      const list = (window.RES || {})[u.id] || [];
+      out.innerHTML = `<section class="card"><h2>${esc(u.name)}: resources</h2>${list.length ? resCards(list) : '<p class="empty">No resources linked yet. Add them in teacher/resources.js.</p>'}<p class="msg" style="margin-top:12px">Links open in Google Drive in a new tab.</p></section>`;
+      return;
+    }
     if (view === 'grid') {
       const ps = people();
       if (!ps.length) { out.innerHTML = '<p class="empty">No student activity in ' + esc(C.year) + ' yet.</p>'; return; }
