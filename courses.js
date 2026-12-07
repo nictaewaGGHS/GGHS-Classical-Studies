@@ -9,7 +9,7 @@
      booklet  the paper booklet's sections, in order: these are the nodes the tracker moves along
      assess   the assessment Doc id in server/Code.gs ASSESS, or null (for example an exam unit)
      mcq      sample multiple choice: { set, qs: [{ q, o: [options], a: index of right option }] }
-     sa       short answers: [{ task, q }]
+     sa       short answers: [{ task, q, criteria? }]  (criteria turns on the Gemini feedback button)
      dnd      drag and drop, match terms to meanings: { set, pairs: [[term, meaning], ...] }
      sets     OPTIONAL: split the unit into sets, shown as subtabs inside the unit tab. Each set has its own
               { id, name, about, assess, mcq, sa }. Short-answer task names must be different across sets.
@@ -33,6 +33,23 @@
   window.unitAssess = u => window.unitSets(u).map(s => s.assess).filter(Boolean);
   window.unitSa = u => [].concat(...window.unitSets(u).map(s => s.sa));
 
+  // Gemini feedback (TEST on Roman Religion short answers). A question with criteria gets a "Get feedback from Gemini"
+  // button after the student submits. It copies this prompt, filled in, and opens the student's own school Gemini.
+  // Edit the wording freely; keep {question}, {criteria} and {answer}.
+  window.GEMINI_PROMPT = `I am a Year 11 Classical Studies student. Please give me feedback on my short answer, like a kind teacher would.
+
+Question: {question}
+
+What a good answer does: {criteria}
+
+My answer: {answer}
+
+Please:
+1. Tell me two things I did well.
+2. Give me one clear next step to improve it.
+3. Keep it short and simple (under 120 words).
+Do not rewrite my answer or give me a model answer.`;
+
   window.COURSES = {
     y11: {
       id: 'y11', year: 'Year 11', title: 'Year 11 Classical Studies', folder: 'y11',
@@ -52,8 +69,10 @@
                 { q: 'Which animals made up the suovetaurilia?', o: ['Pig, ram and bull', 'Goat, dog and horse', 'Hen, sheep and ox', 'Bull, horse and goat'], a: 0 }
               ] },
               sa: [
-                { task: 'Set 1 Q1', q: 'How did Durkheim explain the difference between the sacred and the profane? Give an example.' },
-                { task: 'Set 1 Q2', q: 'Why did a sacrificial victim have to be perfect, and what happened if the ritual went wrong?' }
+                { task: 'Set 1 Q1', q: 'How did Durkheim explain the difference between the sacred and the profane? Give an example.',
+                  criteria: 'Explains that the sacred is set apart and treated with special respect or awe. Explains that the profane is ordinary, everyday life. Gives one clear example (Roman or modern) and says which side it is on.' },
+                { task: 'Set 1 Q2', q: 'Why did a sacrificial victim have to be perfect, and what happened if the ritual went wrong?',
+                  criteria: 'Explains that the gods had to receive the best, so a flawed victim could anger them and break the pax deorum. Says what happened after a mistake (the ritual had to be done again from the start). Uses at least one Roman term correctly.' }
               ],
               dnd: { set: 'Set 1: Drag and drop', pairs: [
                 ['Numina', 'Spirits believed to control natural forces'], ['Pontifex Maximus', 'Chief priest of Rome'], ['Suovetaurilia', 'Sacrifice of a pig, a ram and a bull']
@@ -66,7 +85,8 @@
                 { q: 'Who were the Lares?', o: ['Gods of the larder', 'Deified spirits of dead ancestors', 'Priests of Mars', 'Ghosts driven out at the Lemuria'], a: 1 }
               ] },
               sa: [
-                { task: 'Set 2 Q1', q: 'How did the Lares and Penates keep religion part of everyday family life?' }
+                { task: 'Set 2 Q1', q: 'How did the Lares and Penates keep religion part of everyday family life?',
+                  criteria: 'Says who the Lares (ancestor spirits) and Penates (gods of the larder) were. Describes at least one daily practice, such as the lararium shrine or offerings at meals. Explains how this made religion part of ordinary family life.' }
               ],
               dnd: { set: 'Set 2: Drag and drop', pairs: [
                 ['Augury', 'Reading the will of the gods from birds'], ['Lares', 'Household gods: spirits of ancestors'], ['Penates', 'Household gods of the larder']

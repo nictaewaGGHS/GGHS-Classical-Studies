@@ -81,7 +81,8 @@
       ${S.sa.map((s, k) => `<div class="sa" data-task="${esc(s.task)}" style="margin-top:${k ? 26 : 10}px">
         <p><b>${esc(s.q)}</b></p>
         <textarea aria-label="Your answer"></textarea>
-        <div class="row"><button class="btn go">Submit to my teacher</button><span class="msg"></span></div></div>`).join('')}
+        <div class="row"><button class="btn go">Submit to my teacher</button><span class="msg"></span></div>
+        ${s.criteria && window.GEMINI_PROMPT ? `<div class="gem" hidden><div class="row"><button class="btn alt ask">Get feedback from Gemini</button><span class="msg gmsg"></span></div></div>` : ''}</div>`).join('')}
         <p class="msg" style="margin-top:12px">Your teacher’s feedback appears on <a href="${MW}#${u.id}">My work</a>.</p></section>`;
   }
   function unitHtml(u) {
@@ -165,14 +166,29 @@
     };
   }
 
+  // Gemini feedback: copy a filled-in prompt and open the student's own school Gemini in a new tab.
+  function wireGem(u, card) {
+    const g = card.querySelector('.gem'); if (!g) return;
+    const s = curSet(u, 'sa').sa.find(x => x.task === card.dataset.task), ta = card.querySelector('textarea');
+    g.querySelector('.ask').onclick = async () => {
+      const text = window.GEMINI_PROMPT.replace('{question}', s.q).replace('{criteria}', s.criteria).replace('{answer}', ta.value.trim());
+      const m = g.querySelector('.gmsg');
+      let ok = false; try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {}
+      window.open('https://gemini.google.com/app', '_blank', 'noopener');
+      m.innerHTML = ok ? 'Copied! In Gemini, click the message box and press <b>Ctrl+V</b> to paste it, then press Enter.' : 'Your browser blocked copying. Select the text below, copy it, and paste it into Gemini.';
+      if (!ok) { let pre = g.querySelector('textarea.cp'); if (!pre) { pre = document.createElement('textarea'); pre.className = 'cp'; pre.readOnly = true; g.appendChild(pre); } pre.value = text; pre.select(); }
+    };
+  }
+  const showGem = card => { const g = card.querySelector('.gem'); if (g) g.hidden = false; };
   function wireSa(u) {
     $('unit').querySelectorAll('.sa').forEach(card => {
+      wireGem(u, card);
       const ta = card.querySelector('textarea'), btn = card.querySelector('.go'), msg = card.querySelector('.row .msg'), task = card.dataset.task;
       btn.onclick = async () => {
         if (!ta.value.trim()) { msg.textContent = 'Write something first.'; return; }
         if (!SP.user) { msg.textContent = 'Please sign in first.'; SP.signinPrompt(); return; }
         btn.disabled = true; msg.textContent = 'Sending…';
-        try { await SP.call('submit', { page: u.id, title: C.year + ' · ' + u.name, task, text: ta.value }); msg.textContent = 'Submitted. You can edit and resubmit.'; btn.textContent = 'Resubmit'; }
+        try { await SP.call('submit', { page: u.id, title: C.year + ' · ' + u.name, task, text: ta.value }); msg.textContent = 'Submitted. You can edit and resubmit.'; btn.textContent = 'Resubmit'; showGem(card); }
         catch (e) { msg.textContent = e.message; }
         btn.disabled = false;
       };
@@ -241,7 +257,7 @@
       $('unit').querySelectorAll('.sa').forEach(card => {
         const it = j.items.filter(x => x.task === card.dataset.task); if (!it.length) return;
         const ta = card.querySelector('textarea'); if (!ta.value) ta.value = it[it.length - 1].answer;
-        card.querySelector('.go').textContent = 'Resubmit';
+        card.querySelector('.go').textContent = 'Resubmit'; showGem(card);
         card.querySelector('.row .msg').textContent = 'Submitted. Edit and resubmit any time.';
       });
     } catch (e) {}
