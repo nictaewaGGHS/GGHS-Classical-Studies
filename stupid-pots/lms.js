@@ -115,26 +115,37 @@
     const dk = 'sp_draft_' + page;
     try { ta.value = localStorage.getItem(dk) || ''; } catch (e) {}
     ta.addEventListener('input', () => { try { localStorage.setItem(dk, ta.value); } catch (e) {} });
+    const setBtn = n => { go.textContent = n ? 'Resubmit' : 'Submit to my teacher'; };
     go.onclick = async () => {
       if (!ta.value.trim()) { msg.textContent = 'Write something first.'; return; }
       if (!SP.user) { msg.textContent = 'Please sign in first (button under the title).'; SP.signinPrompt(); return; }
       go.disabled = true; msg.textContent = 'Sending…';
       try {
         await SP.call('submit', { page, title, task: 'Thick description', text: ta.value });
-        msg.textContent = 'Sent. Your teacher can see it now.';
         try { localStorage.removeItem(dk); } catch (e) {}
-        ta.value = ''; load();
+        msg.textContent = 'Submitted ' + when(new Date()) + '. You can keep editing and resubmit.';
+        load(true);
       } catch (e) { msg.textContent = e.message; }
       go.disabled = false;
     };
-    async function load() {
-      if (!SP.user || !ENDPOINT) { past.innerHTML = ''; return; }
+    async function load(justSent) {
+      if (!SP.user || !ENDPOINT) { past.innerHTML = ''; setBtn(0); return; }
       try {
         const j = await SP.call('mine', { page });
-        past.innerHTML = j.items.length ? '<b>What you have sent</b>' + j.items.reverse().map(x => `<details><summary>${esc(when(x.time))}${x.mark || x.comment ? ' · feedback' : ''}</summary><div class="ans">${esc(x.answer)}</div>${x.mark || x.comment ? `<div class="fb">${x.mark ? '<b>Mark:</b> ' + esc(x.mark) + '<br>' : ''}${esc(x.comment)}</div>` : ''}</details>`).join('') : '';
+        const it = j.items, n = it.length;
+        setBtn(n);
+        if (!n) { past.innerHTML = ''; return; }
+        const last = it[n - 1];
+        let draft = null; try { draft = localStorage.getItem(dk); } catch (e) {}
+        if (!draft && !justSent) ta.value = last.answer;
+        if (!justSent && !draft) msg.textContent = 'Submitted ' + when(last.time) + (n > 1 ? ' (version ' + n + ')' : '') + '. Edit and resubmit any time.';
+        if (draft && !justSent) msg.textContent = 'You have unsent changes. Press Resubmit to send them.';
+        const fb = it.filter(x => x.mark || x.comment);
+        past.innerHTML = (fb.length ? '<b>Feedback from your teacher</b>' + fb.reverse().map(x => `<div class="fb"><div style="font-size:14px;opacity:.8">On your answer from ${esc(when(x.time))}</div>${x.mark ? '<b>Mark:</b> ' + esc(x.mark) + '<br>' : ''}${esc(x.comment)}</div>`).join('') : '') +
+          (n > 1 ? `<details><summary>Earlier versions (${n - 1})</summary>${it.slice(0, -1).reverse().map(x => `<div style="margin:8px 0"><b>${esc(when(x.time))}</b><div class="ans">${esc(x.answer)}</div></div>`).join('')}</details>` : '');
       } catch (e) { past.innerHTML = ''; }
     }
-    SP.ready.push(load);
+    SP.ready.push(() => load());
     if (SP.user) load();
   }
 })();

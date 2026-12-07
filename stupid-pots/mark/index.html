@@ -32,12 +32,13 @@ h2{font:400 26px Georgia,serif;margin:28px 0 10px;border-bottom:2px solid #cf7a3
 <select id="fp"><option value="">All pages</option></select>
 <select id="fs"><option value="">All students</option></select>
 <label><input type="checkbox" id="fu"> Unmarked only</label>
+<label><input type="checkbox" id="fl" checked> Latest version only</label>
 <button id="rf" style="font:16px Arial;padding:8px 14px;border-radius:999px;border:2px solid #140e0b;background:#fff;cursor:pointer">Refresh</button>
 <span id="count" style="font-size:16px;color:#5a4636"></span>
 </div>
 <div id="out"><p class="empty">Sign in with your school account to see answers.</p></div>
 </main>
-<script src="../lms.js?v=3"></script>
+<script src="../lms.js?v=4"></script>
 <script>
 (() => {
   let items = [], mode = 'page';
@@ -62,7 +63,8 @@ h2{font:400 26px Georgia,serif;margin:28px 0 10px;border-bottom:2px solid #cf7a3
   }
   function draw() {
     const fp = $('fp').value, fs = $('fs').value, fu = $('fu').checked;
-    const list = items.filter(x => (!fp || x.page === fp) && (!fs || x.email === fs) && (!fu || !x.marked));
+    items.forEach(x => { const same = items.filter(y => y.email === x.email && y.page === x.page && y.task === x.task); x.ver = same.indexOf(x) + 1; x.of = same.length; });
+    const list = items.filter(x => (!fp || x.page === fp) && (!fs || x.email === fs) && (!fu || !x.marked) && (!$('fl').checked || x.ver === x.of));
     $('count').textContent = list.length + ' answer' + (list.length === 1 ? '' : 's') + ' · ' + list.filter(x => !x.marked).length + ' unmarked';
     if (!list.length) { out.innerHTML = '<p class="empty">No answers yet.</p>'; return; }
     const key = mode === 'page' ? (x => x.title || x.page) : (x => x.name || x.email);
@@ -70,7 +72,7 @@ h2{font:400 26px Georgia,serif;margin:28px 0 10px;border-bottom:2px solid #cf7a3
     list.forEach(x => (groups[key(x)] = groups[key(x)] || []).push(x));
     out.innerHTML = Object.keys(groups).sort().map(g => `<h2>${esc(g)}</h2>` + groups[g].map(x => `
       <div class="card${x.marked ? ' done' : ''}" data-row="${x.row}">
-        <div class="meta"><b>${esc(mode === 'page' ? x.name : (x.title || x.page))}</b> · ${esc(x.task)} · ${esc(when(x.time))}</div>
+        <div class="meta"><b>${esc(mode === 'page' ? x.name : (x.title || x.page))}</b> · ${esc(x.task)}${x.of > 1 ? ' · version ' + x.ver + ' of ' + x.of + (x.ver === x.of ? ' (latest)' : '') : ''} · ${esc(when(x.time))}</div>
         <div class="ans">${esc(x.answer)}</div>
         <div class="mk"><input placeholder="Mark" value="${esc(x.mark)}" aria-label="Mark"><textarea placeholder="Comment for the student" aria-label="Comment">${esc(x.comment)}</textarea><button type="button">Save</button></div>
         <div class="st">${x.marked ? 'Marked ' + esc(when(x.marked)) : ''}</div>
@@ -89,7 +91,7 @@ h2{font:400 26px Georgia,serif;margin:28px 0 10px;border-bottom:2px solid #cf7a3
   }
   $('byp').onclick = () => { mode = 'page'; $('byp').setAttribute('aria-pressed', true); $('bys').setAttribute('aria-pressed', false); draw(); };
   $('bys').onclick = () => { mode = 'student'; $('bys').setAttribute('aria-pressed', true); $('byp').setAttribute('aria-pressed', false); draw(); };
-  ['fp', 'fs', 'fu'].forEach(id => $(id).onchange = draw);
+  ['fp', 'fs', 'fu', 'fl'].forEach(id => $(id).onchange = draw);
   $('rf').onclick = load;
   SP.ready.push(load);
   if (SP.user) load();
