@@ -6,10 +6,12 @@
   const SP = window.SP = { user: null, ready: [] };
   const page = location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '').split('/').pop();
   const title = (document.title || '').split(' · ')[0];
+  const ROOT = (document.currentScript && document.currentScript.src || '').replace(/lms\.js.*$/, '');
 
   const css = `
   .spauth{margin-top:10px;font:15px/1.4 Arial,sans-serif;color:#efe7dc;white-space:normal}
   .spauth .who{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .spauth a.mw{color:#e08a4c;font-weight:700}
   .spauth button.out{background:none;border:0;color:#cf7a3c;font:inherit;text-decoration:underline;cursor:pointer;padding:0}
   .spsub{margin-top:18px;padding:18px 20px;border:2px solid #cf7a3c;border-radius:14px;background:#fffaf2;color:#140e0b;font:18px/1.5 Arial,sans-serif}
   .spsub h3{margin:0 0 6px;font-size:22px}
@@ -19,7 +21,7 @@
   .spsub button.go{background:#140e0b;color:#fffaf2;border:0;border-radius:999px;padding:12px 22px;font:700 17px Arial,sans-serif;cursor:pointer}
   .spsub button.go:disabled{opacity:.5;cursor:default}
   .spsub .msg{font-size:16px}
-  .spsub .past{margin-top:16px;border-top:1px solid #d9c9b0;padding-top:10px}
+  .spsub .past{margin-top:12px;font-size:17px}.spsub .past a{color:#8a3d18;font-weight:700}
   .spsub .past details{margin:8px 0;padding:10px 12px;background:#f3ecdc;border-radius:10px}
   .spsub .past summary{cursor:pointer;font-weight:700}
   .spsub .past .ans{white-space:pre-wrap;font-family:Georgia,serif;margin:8px 0}
@@ -61,7 +63,7 @@
     if (!box) return;
     const u = SP.user;
     if (u) {
-      box.innerHTML = `<div class="who">Signed in as <b>${esc(u.name)}</b> <button class="out" type="button">Sign out</button></div>`;
+      box.innerHTML = `<div class="who">Signed in as <b>${esc(u.name)}</b> · <a class="mw" href="${ROOT}my-work/">My work</a> · <button class="out" type="button">Sign out</button></div>`;
       box.querySelector('.out').onclick = () => {
         localStorage.removeItem(K); SP.user = null;
         try { google.accounts.id.disableAutoSelect(); } catch (e) {}
@@ -106,7 +108,7 @@
     const d = document.createElement('div');
     d.className = 'spsub'; d.id = 'spsub';
     d.innerHTML = `<h3>Your thick description</h3>
-      <p>${intro} Your teacher will read it and may leave a mark or comment.</p>
+      <p>${intro} Your teacher will read it, and any mark or comment appears on your My work page.</p>
       <textarea aria-label="Your thick description"></textarea>
       <div class="row"><button class="go" type="button">Submit to my teacher</button><span class="msg" role="status"></span></div>
       <div class="past"></div>`;
@@ -140,9 +142,8 @@
         if (!draft && !justSent) ta.value = last.answer;
         if (!justSent && !draft) msg.textContent = 'Submitted ' + when(last.time) + (n > 1 ? ' (version ' + n + ')' : '') + '. Edit and resubmit any time.';
         if (draft && !justSent) msg.textContent = 'You have unsent changes. Press Resubmit to send them.';
-        const fb = it.filter(x => x.mark || x.comment);
-        past.innerHTML = (fb.length ? '<b>Feedback from your teacher</b>' + fb.reverse().map(x => `<div class="fb"><div style="font-size:14px;opacity:.8">On your answer from ${esc(when(x.time))}</div>${x.mark ? '<b>Mark:</b> ' + esc(x.mark) + '<br>' : ''}${esc(x.comment)}</div>`).join('') : '') +
-          (n > 1 ? `<details><summary>Earlier versions (${n - 1})</summary>${it.slice(0, -1).reverse().map(x => `<div style="margin:8px 0"><b>${esc(when(x.time))}</b><div class="ans">${esc(x.answer)}</div></div>`).join('')}</details>` : '');
+        const nf = it.filter(x => x.mark || x.comment).length;
+        past.innerHTML = `<a href="${ROOT}my-work/#${encodeURIComponent(page)}">${nf ? 'You have feedback: see it on My work →' : 'See all your work on My work →'}</a>`;
       } catch (e) { past.innerHTML = ''; }
     }
     SP.ready.push(() => load());

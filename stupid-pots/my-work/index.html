@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My work · Stupid Pots</title>
+<style>
+body{margin:0;background:#f3ecdc;color:#140e0b;font:19px/1.5 Arial,sans-serif}
+header{background:#140e0b;color:#f3ecdc;padding:22px 28px;display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
+header h1{margin:0;font:400 34px Georgia,serif}header h1 b{color:#cf7a3c;font-weight:400}
+header a{color:#e08a4c}
+main{max-width:900px;margin:0 auto;padding:22px 20px 60px}
+.sum{font-size:18px;color:#5a4636;margin-bottom:10px}
+.pg{background:#fffaf2;border:2px solid #d9c9b0;border-radius:14px;padding:16px 20px;margin:16px 0;scroll-margin-top:16px}
+.pg.has{border-color:#5f8a3a}
+.pg h2{margin:0 0 4px;font:400 26px Georgia,serif}.pg h2 a{color:#140e0b}
+.meta{font-size:15px;color:#5a4636}
+.ans{white-space:pre-wrap;font:19px/1.6 Georgia,serif;margin:10px 0;padding:12px 14px;background:#fff;border-radius:10px;border:1px solid #e3d6c2}
+.fb{background:#e6f0e0;border-left:6px solid #5f8a3a;padding:10px 14px;border-radius:8px;margin:10px 0}
+.fb .t{font-size:15px;color:#3d5a26}
+.wait{font-size:16px;color:#7a6a5a;font-style:italic}
+details{margin-top:8px}summary{cursor:pointer;font-weight:700;font-size:17px}
+.empty{font-size:20px;color:#5a4636}
+.spauth{color:#efe7dc}
+</style></head><body>
+<header><div><h1>Stupid Pots · <b>My work</b></h1><div style="font-size:15px;opacity:.85"><a href="../index.html">Back to Stupid Pots</a></div></div><div id="spauth"></div></header>
+<main><div id="out"><p class="empty">Sign in with your school account to see your work.</p></div></main>
+<script src="../lms.js?v=5"></script>
+<script>
+(() => {
+  const out = document.getElementById('out');
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const when = t => { const d = new Date(t); return isNaN(d) ? '' : d.toLocaleString('en-NZ', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); };
+  const href = p => '../' + (p === 'lenses' ? 'tools/lenses' : p) + '/';
+  async function load() {
+    if (!SP.user) { out.innerHTML = '<p class="empty">Sign in with your school account to see your work.</p>'; return; }
+    out.innerHTML = '<p class="empty">Loading…</p>';
+    try {
+      const j = await SP.call('myall');
+      if (!j.items.length) { out.innerHTML = '<p class="empty">You have not submitted anything yet. Your thick descriptions will appear here once you press Submit on a page.</p>'; return; }
+      const g = {};
+      j.items.forEach(x => (g[x.page + '|' + x.task] = g[x.page + '|' + x.task] || []).push(x));
+      const keys = Object.keys(g).sort((a, b) => new Date(g[b][g[b].length - 1].time) - new Date(g[a][g[a].length - 1].time));
+      const nfb = keys.filter(k => g[k].some(x => x.mark || x.comment)).length;
+      out.innerHTML = `<p class="sum">${keys.length} piece${keys.length === 1 ? '' : 's'} of work · ${nfb} with feedback</p>` + keys.map(k => {
+        const it = g[k], last = it[it.length - 1], fbs = it.filter(x => x.mark || x.comment);
+        return `<section class="pg${fbs.length ? ' has' : ''}" id="${esc(last.page)}">
+          <h2><a href="${href(last.page)}">${esc(last.title || last.page)}</a></h2>
+          <div class="meta">${esc(last.task)} · last sent ${esc(when(last.time))}${it.length > 1 ? ' · ' + it.length + ' versions' : ''}</div>
+          ${fbs.length ? fbs.slice().reverse().map(x => `<div class="fb"><div class="t">Feedback on your answer from ${esc(when(x.time))}</div>${x.mark ? '<b>Mark:</b> ' + esc(x.mark) + '<br>' : ''}${esc(x.comment)}</div>`).join('') : '<p class="wait">No feedback yet.</p>'}
+          <div class="ans">${esc(last.answer)}</div>
+          ${it.length > 1 ? `<details><summary>Earlier versions (${it.length - 1})</summary>${it.slice(0, -1).reverse().map(x => `<div class="meta" style="margin-top:8px">${esc(when(x.time))}</div><div class="ans">${esc(x.answer)}</div>`).join('')}</details>` : ''}
+          <p style="margin:8px 0 0"><a href="${href(last.page)}">Open the page to edit and resubmit →</a></p>
+        </section>`;
+      }).join('');
+      if (location.hash) { const el = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (el) el.scrollIntoView(); }
+    } catch (e) { out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
+  }
+  SP.ready.push(load);
+  if (SP.user) load();
+})();
+</script>
+</body></html>
