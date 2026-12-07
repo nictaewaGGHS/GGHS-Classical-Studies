@@ -1,0 +1,139 @@
+/* Stupid Pots: Google sign-in and answer submission (GitHub site only) */
+(() => {
+  const CLIENT = '769994313570-m1hrs55qfpdh6ukbcm2v7kf3absuae1j.apps.googleusercontent.com';
+  const ENDPOINT = 'https://script.google.com/macros/s/AKfycbxvFWvk37ncjn5yfaa1DAlvtQFsPRPq6ZZ7YbkqsYRWJ_d1_2ZO91kotr9gP2qMyNlV/exec';  // Apps Script web app URL, filled in after deployment
+  const K = 'sp_tok';
+  const SP = window.SP = { user: null, ready: [] };
+  const page = location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '').split('/').pop();
+  const title = (document.title || '').split(' · ')[0];
+
+  const css = `
+  .spauth{margin-top:10px;font:15px/1.4 Arial,sans-serif;color:#efe7dc;white-space:normal}
+  .spauth .who{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .spauth button.out{background:none;border:0;color:#cf7a3c;font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+  .spsub{margin-top:18px;padding:18px 20px;border:2px solid #cf7a3c;border-radius:14px;background:#fffaf2;color:#140e0b;font:18px/1.5 Arial,sans-serif}
+  .spsub h3{margin:0 0 6px;font-size:22px}
+  .spsub p{margin:0 0 10px}
+  .spsub textarea{width:100%;box-sizing:border-box;min-height:220px;font:18px/1.55 Georgia,serif;padding:12px;border:2px solid #7a6a5a;border-radius:10px;background:#fff;color:#140e0b}
+  .spsub .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:10px}
+  .spsub button.go{background:#140e0b;color:#fffaf2;border:0;border-radius:999px;padding:12px 22px;font:700 17px Arial,sans-serif;cursor:pointer}
+  .spsub button.go:disabled{opacity:.5;cursor:default}
+  .spsub .msg{font-size:16px}
+  .spsub .past{margin-top:16px;border-top:1px solid #d9c9b0;padding-top:10px}
+  .spsub .past details{margin:8px 0;padding:10px 12px;background:#f3ecdc;border-radius:10px}
+  .spsub .past summary{cursor:pointer;font-weight:700}
+  .spsub .past .ans{white-space:pre-wrap;font-family:Georgia,serif;margin:8px 0}
+  .spsub .fb{background:#e6f0e0;border-left:5px solid #5f8a3a;padding:8px 12px;border-radius:6px;margin-top:6px}
+  @media(max-width:1100px){.spauth{margin:8px 0}}`;
+  const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const when = t => { const d = new Date(t); return isNaN(d) ? '' : d.toLocaleString('en-NZ', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); };
+
+  function saved() {
+    try { const o = JSON.parse(sessionStorage.getItem(K) || 'null'); if (o && o.exp > Date.now() + 60000) return o; } catch (e) {}
+    return null;
+  }
+  function parse(tok) {
+    const p = JSON.parse(decodeURIComponent(escape(atob(tok.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')))));
+    return { tok, exp: p.exp * 1000, name: p.given_name || p.name || p.email, full: p.name, email: p.email, hd: p.hd };
+  }
+  SP.token = () => { const o = saved(); return o && o.tok; };
+  SP.call = async (action, data) => {
+    if (!ENDPOINT) throw new Error('The answers server is not connected yet.');
+    const tok = SP.token();
+    if (!tok) { SP.signinPrompt(); throw new Error('Please sign in first.'); }
+    const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ action, token: tok }, data || {})) });
+    const j = await r.json();
+    if (!j.ok) throw new Error(j.error || 'Something went wrong.');
+    return j;
+  };
+
+  // where the sign-in sits: under the site title, or in a #spauth box on special pages
+  let box = document.getElementById('spauth');
+  if (!box) {
+    const bt = document.querySelector('.brand .bt') || document.querySelector('.brand');
+    if (bt) { box = document.createElement('div'); bt.insertAdjacentElement('afterend', box); }
+  }
+  if (box) box.classList.add('spauth');
+
+  function draw() {
+    if (!box) return;
+    const u = SP.user;
+    if (u) {
+      box.innerHTML = `<div class="who">Signed in as <b>${esc(u.name)}</b> <button class="out" type="button">Sign out</button></div>`;
+      box.querySelector('.out').onclick = () => {
+        sessionStorage.removeItem(K); SP.user = null;
+        try { google.accounts.id.disableAutoSelect(); } catch (e) {}
+        draw(); fire();
+      };
+    } else {
+      box.innerHTML = '<div class="btn"></div>';
+      if (window.google && google.accounts) google.accounts.id.renderButton(box.firstChild, { theme: 'filled_black', size: 'large', text: 'signin_with', shape: 'pill' });
+    }
+  }
+  function fire() { SP.ready.forEach(f => { try { f(SP.user); } catch (e) { console.error(e); } }); }
+
+  function got(resp) {
+    const o = parse(resp.credential);
+    if (o.hd !== 'gghs.school.nz') { alert('Please sign in with your GGHS school account.'); return; }
+    sessionStorage.setItem(K, JSON.stringify(o));
+    SP.user = o; draw(); fire();
+    if (ENDPOINT) SP.call('hello', { page }).then(j => { SP.user.teacher = j.teacher; fire(); }).catch(() => {});
+  }
+  SP.signinPrompt = () => { try { google.accounts.id.prompt(); } catch (e) {} };
+
+  const s0 = saved();
+  if (s0) SP.user = s0;
+  const g = document.createElement('script');
+  g.src = 'https://accounts.google.com/gsi/client'; g.async = true;
+  g.onload = () => {
+    google.accounts.id.initialize({ client_id: CLIENT, callback: got, auto_select: true, cancel_on_tap_outside: true, hd: 'gghs.school.nz', context: 'signin', use_fedcm_for_prompt: true });
+    draw();
+    if (!SP.user) google.accounts.id.prompt();
+  };
+  document.head.appendChild(g);
+  draw();
+
+  // thick description box after the page's writing options
+  const opts = [...document.querySelectorAll('ol.opts')].pop();
+  let anchor = opts && (opts.closest('.card') || opts), before = false, intro = 'Write your thick description here, then press Submit.';
+  if (!anchor && page !== 'mark' && document.querySelector('.brand')) {
+    anchor = document.querySelector('.foot') || document.querySelector('main') ; before = !!document.querySelector('.foot');
+    intro = 'Choose one vase from this page and write a thick description of it. Then press Submit.';
+  }
+  if (anchor && !document.getElementById('spsub')) {
+    const d = document.createElement('div');
+    d.className = 'spsub'; d.id = 'spsub';
+    d.innerHTML = `<h3>Your thick description</h3>
+      <p>${intro} Your teacher will read it and may leave a mark or comment.</p>
+      <textarea aria-label="Your thick description"></textarea>
+      <div class="row"><button class="go" type="button">Submit to my teacher</button><span class="msg" role="status"></span></div>
+      <div class="past"></div>`;
+    if (before) anchor.insertAdjacentElement('beforebegin', d); else if (anchor.tagName === 'MAIN') anchor.appendChild(d); else anchor.insertAdjacentElement('afterend', d);
+    const ta = d.querySelector('textarea'), go = d.querySelector('.go'), msg = d.querySelector('.msg'), past = d.querySelector('.past');
+    const dk = 'sp_draft_' + page;
+    try { ta.value = localStorage.getItem(dk) || ''; } catch (e) {}
+    ta.addEventListener('input', () => { try { localStorage.setItem(dk, ta.value); } catch (e) {} });
+    go.onclick = async () => {
+      if (!ta.value.trim()) { msg.textContent = 'Write something first.'; return; }
+      if (!SP.user) { msg.textContent = 'Please sign in first (button under the title).'; SP.signinPrompt(); return; }
+      go.disabled = true; msg.textContent = 'Sending…';
+      try {
+        await SP.call('submit', { page, title, task: 'Thick description', text: ta.value });
+        msg.textContent = 'Sent. Your teacher can see it now.';
+        try { localStorage.removeItem(dk); } catch (e) {}
+        ta.value = ''; load();
+      } catch (e) { msg.textContent = e.message; }
+      go.disabled = false;
+    };
+    async function load() {
+      if (!SP.user || !ENDPOINT) { past.innerHTML = ''; return; }
+      try {
+        const j = await SP.call('mine', { page });
+        past.innerHTML = j.items.length ? '<b>What you have sent</b>' + j.items.reverse().map(x => `<details><summary>${esc(when(x.time))}${x.mark || x.comment ? ' · feedback' : ''}</summary><div class="ans">${esc(x.answer)}</div>${x.mark || x.comment ? `<div class="fb">${x.mark ? '<b>Mark:</b> ' + esc(x.mark) + '<br>' : ''}${esc(x.comment)}</div>` : ''}</details>`).join('') : '';
+      } catch (e) { past.innerHTML = ''; }
+    }
+    SP.ready.push(load);
+  }
+})();
