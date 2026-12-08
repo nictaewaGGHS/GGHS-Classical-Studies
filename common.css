@@ -42,8 +42,7 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{border-bottom:1px
 .path .nd::before{content:"";position:absolute;top:-14px;left:0;width:20px;height:20px;border-radius:50%;background:#f3ecdc;border:3px solid #b8a68c;box-sizing:border-box}
 .path .nd.done{border-top-color:#cf7a3c}.path .nd.done::before{background:#cf7a3c;border-color:#cf7a3c}
 .path .nd.now::before{width:28px;height:28px;top:-18px;left:-4px;background:#140e0b;border:5px solid #cf7a3c}
-.path .nd.now b{display:inline-block;background:#cf7a3c;color:#140e0b;padding:3px 12px;border-radius:999px;margin-left:-6px}
-.path .nd.now small{color:#cf7a3c;font-size:14px}
+
 .path .nd.now::after{content:"";position:absolute;top:-24px;left:-10px;width:40px;height:40px;border-radius:50%;border:3px solid #cf7a3c;opacity:.6;box-sizing:border-box;animation:ping 1.8s ease-out infinite}
 @keyframes ping{0%{transform:scale(.7);opacity:.8}100%{transform:scale(1.3);opacity:0}}
 @media(prefers-reduced-motion:reduce){.path .nd.now::after{animation:none}}
