@@ -53,6 +53,10 @@ window.RES = {
 window.RES_EXTRA = {
   y13: [
     { k: 'Ovid’s Metamorphoses', d: 'Unit slides', u: 'https://docs.google.com/presentation/d/1GApqdP_RBTFsibeXewI5KXzTojITgS6W01BC1EOXWw8/edit' },
-    { k: 'Stupid Pots', d: 'Greek vase painting online textbook', u: 'https://nictaewagghs.github.io/GGHS-Classical-Studies/stupid-pots/' },
+    { k: 'Stupid Pots', d: 'Greek vase painting online textbook (home)', u: 'https://nictaewagghs.github.io/GGHS-Classical-Studies/stupid-pots/' },
+    { k: 'Stupid Pots: Path 1', d: 'Chronological and technical (starts at 1.1)', u: 'https://nictaewagghs.github.io/GGHS-Classical-Studies/stupid-pots/1-1/' },
+    { k: 'Stupid Pots: Path 2', d: 'The Life of Greek Vases (starts at 2.1)', u: 'https://nictaewagghs.github.io/GGHS-Classical-Studies/stupid-pots/path2-1/' },
+    { k: 'Stupid Pots: Path 3', d: 'Reading Greek Vases (starts at 3.1)', u: 'https://nictaewagghs.github.io/GGHS-Classical-Studies/stupid-pots/path3-1/' },
+    { k: 'Stupid Pots: depth study', d: 'The François Vase', u: 'https://nictaewagghs.github.io/GGHS-Classical-Studies/stupid-pots/3-2/' },
     { k: 'Scholarship Questions', d: 'Google Doc', u: 'https://docs.google.com/document/d/1DGjcEdhUZlLsf6nWijn9pLCe0cwCPp5p9Vptqg8AcCU/edit' }]
 };

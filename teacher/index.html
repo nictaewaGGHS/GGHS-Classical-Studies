@@ -16,6 +16,8 @@ main{max-width:1200px}
 .res{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:10px}
 .res a{display:block;padding:12px 16px;border:2px solid #d9c9b0;border-radius:12px;background:#fff;color:#140e0b;text-decoration:none;font-weight:700}
 .res a:hover{border-color:#cf7a3c}.res a span{display:block;font-weight:400;font-size:15px;color:#5a4636}
+.tabs button.trk{margin-left:auto}
+#years button.trk[aria-selected=true]{background:#cf7a3c;color:#140e0b;border-color:#cf7a3c}
 .rl{font-size:15px;margin-top:6px}.rl a{color:#8a4a1a;font-weight:700;margin-right:14px}
 @media(max-width:700px){.mk{grid-template-columns:1fr}}
 </style>
@@ -29,7 +31,7 @@ main{max-width:1200px}
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
 <script src="../courses.js?v=5"></script>
-<script src="resources.js?v=1"></script>
+<script src="resources.js?v=2"></script>
 <script src="../stupid-pots/lms.js?v=7"></script>
 <script>
 (() => {
@@ -37,8 +39,16 @@ main{max-width:1200px}
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const when = t => { const d = new Date(t); return isNaN(d) || !t ? '' : d.toLocaleString('en-NZ', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); };
   let C = ALL.y11, tab = 'tracker', view = 'grid', D = null, T = null;
-  $('years').innerHTML = Object.values(ALL).map(c => `<button data-y="${c.id}">${esc(c.year)}</button>`).join('');
-  $('years').onclick = e => { const b = e.target.closest('button'); if (b) { C = ALL[b.dataset.y]; tab = 'tracker'; D = null; drawTabs(); load(); } };
+  let allRes = false;  // the "All booklets" page: every booklet and textbook for every year
+  $('years').innerHTML = Object.values(ALL).map(c => `<button data-y="${c.id}">${esc(c.year)}</button>`).join('') + `<button data-y="all" class="trk">All booklets</button>`;
+  $('years').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.y === 'all') { allRes = true; draw(); return; } allRes = false; C = ALL[b.dataset.y]; tab = 'tracker'; D = null; drawTabs(); load(); };
+  function allBooklets() {
+    const card = r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}<span>${esc(r.d)}</span></a>`;
+    out.innerHTML = Object.values(ALL).map(c => `<section class="card"><h2>${esc(c.year)}</h2>` +
+      c.units.map(u => ((window.RES || {})[u.id] || []).length ? `<div class="grp">${esc(u.name)}</div><div class="res">${window.RES[u.id].map(card).join('')}</div>` : '').join('') +
+      (((window.RES_EXTRA || {})[c.id] || []).length ? `<div class="grp">Other ${esc(c.year)} resources</div><div class="res">${window.RES_EXTRA[c.id].map(card).join('')}</div>` : '') +
+      '</section>').join('') + '<p class="msg">Links open in a new tab. Google Drive sharing decides who can open the booklets.</p>';
+  }
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.id; draw(); } };
   $('views').onclick = e => { const b = e.target.closest('button'); if (b) { view = b.dataset.v; draw(); } };
   function drawTabs() {
@@ -79,7 +89,8 @@ main{max-width:1200px}
   }
 
   function draw() {
-    $('years').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.y === C.id));
+    $('years').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', allRes ? b.dataset.y === 'all' : b.dataset.y === C.id));
+    $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; allBooklets(); return; }
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === tab));
     $('views').hidden = tab === 'tracker';
     $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === view));
