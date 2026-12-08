@@ -51,6 +51,12 @@ window.RES = {
     { k: 'Booklet 3', d: '3.3 Massacres to 4.6 Death', u: 'https://docs.google.com/presentation/d/14Yg7qOmNK0uQRoxWRu1rZ3x1QgpCUlxXMaBA_ZhFIi8/edit' }]
 };
 window.RES_EXTRA = {
+  y12: [
+    { k: 'Crusty Old Buildings', d: 'Pompeii online textbook (home, with the unit plan)', u: 'https://nictaewagghs.github.io/GGHS-Classical-Studies/crusty-old-buildings/' },
+    { k: 'Crusty Old Buildings: Path 1', d: 'Public Architecture (1.1 to 1.8, pages coming)', u: 'https://nictaewagghs.github.io/GGHS-Classical-Studies/crusty-old-buildings/#p1' },
+    { k: 'Crusty Old Buildings: Path 2', d: 'Private Architecture (starts at 2.4 The House of Pansa)', u: 'https://nictaewagghs.github.io/GGHS-Classical-Studies/crusty-old-buildings/2-4/' },
+    { k: 'Crusty Old Buildings: Path 3', d: 'Art Works: mosaics and frescoes (3.1 to 3.11, pages coming)', u: 'https://nictaewagghs.github.io/GGHS-Classical-Studies/crusty-old-buildings/#p3' },
+    { k: 'Pompeii: Level 2 Overview Plan', d: 'The planning doc behind the unit (Claude Doc)', u: 'https://claude.ai/artifact/BTJcVWCR4x481raSHZ39zS' }],
   y13: [
     { k: 'Ovid’s Metamorphoses', d: 'Unit slides', u: 'https://docs.google.com/presentation/d/1GApqdP_RBTFsibeXewI5KXzTojITgS6W01BC1EOXWw8/edit' },
     { k: 'Stupid Pots', d: 'Greek vase painting online textbook (home)', u: 'https://nictaewagghs.github.io/GGHS-Classical-Studies/stupid-pots/' },

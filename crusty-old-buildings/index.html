@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crusty Old Buildings</title>
+<meta name="description" content="The home page of Crusty Old Buildings, a Year 12 Classical Studies unit on Pompeii. It sets out three paths (public architecture, private architecture, and art works: mosaics and frescoes) with every topic, its learning intention, the social life it opens up and its sources, and links to the notes pages. Photos of Pompeii lead each section, like a textbook contents page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+<style>
+/* VOICE: Nic's own classroom voice, calm pages for Year 12 to read and do
+   IDEA: a Pompeian wall: plaster ground, red panels, black dado, ochre trim
+   PICTURE: real photos and plans from the Polygraphia book and the Artus guide
+   COLOUR and TYPE: Pompeian red #8b2e1f, ash black #1b1714, ochre #c9962f on lime plaster; Marcellus titles, Arial reading
+   LAYOUT: brand bar, sticky section pills, hero with photo, card grids, activities beside their pictures */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe6,#17130f);--ink:light-dark(#1b1714,#f1e9dc);--red:#8b2e1f;--hot:light-dark(#8b2e1f,#e27a62);--ochre:#c9962f;--ash:#1b1714;--mute:light-dark(#5e5248,#b8ab9b);--panel:light-dark(#fffaf2,#211b16);--line:light-dark(#d6c8b4,#3d342c);--tint:light-dark(#f7e6d0,#2a2019)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+img{max-width:100%}
+.top{background:var(--ash);color:#f1e9dc;border-bottom:6px solid var(--red)}
+.tin{max-width:1360px;margin:0 auto;padding:12px max(3vw,16px) 10px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.brand{font:22px Marcellus,Georgia,serif;letter-spacing:.5px;color:#f1e9dc;text-decoration:none}
+.brand b{color:var(--ochre);font-weight:400}
+.brand span{display:block;font:13px Arial,sans-serif;color:#b8ab9b;letter-spacing:0}
+.toplinks{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.toplinks a{color:#f1e9dc}
+.secnav{position:sticky;top:0;z-index:10;background:#2a1f19;border-bottom:1px solid #3d342c}
+.secin{max-width:1360px;margin:0 auto;padding:8px max(3vw,16px);display:flex;gap:6px;flex-wrap:wrap}
+.secnav a{color:#f1e9dc;text-decoration:none;font-size:13px;padding:7px 14px;border:1px solid #53463c;border-radius:999px}
+.secnav a:hover{border-color:var(--ochre)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+section{padding:clamp(36px,5vw,64px) 0;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:14px;font-weight:700;color:var(--hot);margin:0 0 6px}
+h1{font:clamp(40px,6vw,68px)/1.02 Marcellus,Georgia,serif;margin:0 0 12px;text-wrap:balance;letter-spacing:-.01em}
+h2{font:clamp(28px,3.4vw,40px)/1.1 Marcellus,Georgia,serif;margin:0 0 10px;text-wrap:balance}
+h3{font:21px/1.2 Marcellus,Georgia,serif;margin:0 0 6px;color:var(--hot)}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:62ch;margin:0 0 18px}
+.def{max-width:72ch;color:var(--mute);margin:0 0 22px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero figure{margin:0}
+.hero img{width:100%;border-radius:14px;display:block;border-bottom:10px solid var(--red)}
+figcaption,.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.hook{background:var(--ash);color:#f1e9dc;border-radius:14px;padding:18px 22px;margin:18px 0 0;border-left:8px solid var(--red)}
+.hook b{color:var(--ochre);font:22px Marcellus,Georgia,serif;display:block;margin-bottom:4px}
+.hook p{margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:30px}
+.facts div{border-top:3px solid var(--red);padding-top:8px}
+.facts b{display:block;font:24px Marcellus,Georgia,serif}
+.facts span{font-size:14px;color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card p{margin:0}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.strip figure{margin:0}
+.strip img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block}
+.recall{margin-top:24px;border:2px dashed var(--red);border-radius:14px;padding:14px 18px;max-width:780px}
+.recall b{display:block;font-size:14px;color:var(--hot)}
+.recall p{margin:4px 0 0;font-size:17px}
+.fbtn,.btn{margin-top:10px;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--red);background:transparent;color:var(--ink);font:700 15px Arial,sans-serif;cursor:pointer}
+.fbtn[aria-expanded=true],.btn.solid{background:var(--red);color:#fff}
+.ans{margin-top:12px;background:var(--panel);border-radius:10px;padding:12px 14px;border-left:4px solid var(--red)}
+.ans p{margin:0}
+@media(prefers-reduced-motion:no-preference){.ans:not([hidden]){animation:flipin .45s ease}@keyframes flipin{from{transform:perspective(600px) rotateX(-80deg);opacity:0}to{transform:none;opacity:1}}}
+.task{background:var(--tint);border-radius:12px;padding:16px 18px;margin-top:20px}
+.task h3{margin-bottom:4px}
+.task p,.task ol{margin:0}
+details{margin-top:10px}
+summary{cursor:pointer;font-weight:700;color:var(--hot);min-height:32px}
+details .ans{margin-top:6px}
+main a{color:var(--hot);font-weight:700}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.foot{padding:28px 0 44px;font-size:13px;color:var(--mute)}
+.foot p{margin:0 0 6px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.secin{flex-wrap:nowrap;overflow-x:auto}.secnav a{flex:none}}
+
+.top .tin{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);gap:18px 28px;align-items:start;padding-top:14px;padding-bottom:14px}
+.brandbox .toplinks{margin-top:10px}
+.lanes{display:grid;gap:8px;min-width:0}
+.lane{border-radius:12px;padding:6px 12px 4px;border:1px solid #4a3d33;overflow-x:auto}
+.lane.p1{background:#8b2e1f;border-color:#b04a36;--lc:#f6e3c7;--lt:#f6e3c7;--cbg:#8b2e1f}
+.lane.p2{background:#1b1714;border-color:#5a4a3c;--lc:#c9962f;--lt:#e9c06a;--cbg:#1b1714}
+.lane.p3{background:#f4efe6;border-color:#d6c8b4;--lc:#1b1714;--lt:#1b1714;--cbg:#f4efe6}
+.lane .lt{display:block;font:700 12px Arial,sans-serif;color:var(--lt);text-decoration:none;margin:0 0 2px}
+.lane a.lt:hover{text-decoration:underline}
+.lrow{position:relative;height:40px;min-width:380px;display:flex}
+.lrow::before{content:"";position:absolute;left:0;right:0;top:13px;height:2px;background:var(--lc);opacity:.55}
+.grp{position:relative;display:flex;flex:var(--g) 1 0}
+.grp:first-child>i{left:auto;right:6px}
+.grp+.grp{border-left:1px dashed color-mix(in srgb,var(--lc) 50%,transparent)}
+.grp>i{position:absolute;left:6px;top:-15px;font:700 10px Arial,sans-serif;font-style:normal;color:var(--lt);opacity:.8}
+.pt{position:relative;flex:1 1 0;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--lt);font:700 11px Arial,sans-serif;padding-top:6px;outline:none}
+.pt::before{content:"";width:14px;height:14px;border-radius:50%;box-sizing:border-box;border:2px solid var(--lc);background:var(--cbg);position:relative;z-index:1}
+.pt.has::before{background:var(--lc)}
+.pt.here::before{width:20px;height:20px;margin-top:-3px;background:#c9962f;border:3px solid #fff3dc;box-shadow:0 0 0 2px #1b1714}
+.pt>b{margin-top:3px;font-weight:700;opacity:.75}.pt.has>b,.pt.here>b{opacity:1}
+.pt .tip{display:none;position:absolute;top:36px;left:50%;transform:translateX(-50%);z-index:30;width:max-content;max-width:240px;background:#fffaf2;color:#1b1714;border:1px solid #1b1714;border-radius:10px;padding:8px 10px;font:400 13px/1.35 Arial,sans-serif;text-align:left;box-shadow:0 6px 18px rgba(0,0,0,.25);white-space:normal}
+.pt .tip b{display:block;font-size:14px}.pt .tip em{color:#8b2e1f;font-style:normal;font-weight:700}
+.pt:hover .tip,.pt:focus-visible .tip{display:block}
+.pt:focus-visible::before{outline:3px solid #c9962f;outline-offset:2px}
+.pt.first .tip{left:0;transform:none}.pt.last .tip{left:auto;right:0;transform:none}
+.lane{overflow:visible}
+@media(max-width:900px){.top .tin{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.lrow{min-width:0}.pt{font-size:10px}.pt .tip{display:none!important}.grp>i{display:none}}
+
+.hero.home{grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr)}
+.four{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
+.four a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.four a:hover{border-color:var(--red)}
+.four img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.four div{padding:12px 14px 14px;border-top:6px solid var(--red)}
+.four b{display:block;font:19px/1.2 Marcellus,Georgia,serif}
+.four span{font-size:14px;color:var(--mute);font-weight:400}
+.sn{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font:17px Marcellus,Georgia,serif;margin-right:8px;vertical-align:middle;font-style:normal}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.qs p{margin:0;font:19px/1.35 Marcellus,Georgia,serif;border-left:6px solid var(--ochre);padding:6px 0 6px 14px}
+.shead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:22px}
+.shead img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}
+.num{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;font:22px Marcellus,Georgia,serif;margin-right:10px;vertical-align:middle}
+.social{background:var(--tint);border-radius:10px;padding:10px 14px;margin:0;font-size:15px}
+.topics{display:grid;gap:12px}
+.tp{display:grid;grid-template-columns:72px minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr) minmax(0,.9fr) auto;gap:16px;align-items:start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.tp .n{font:30px/1 Marcellus,Georgia,serif;color:var(--hot)}
+.tp h3{color:var(--ink);margin:0 0 4px}
+.tp p{margin:0;font-size:14px}
+.tp .k{display:block;font-size:13px;font-weight:700;color:var(--mute);margin-bottom:2px}
+.tp .li{color:var(--mute);font-size:15px}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--red);color:#fff!important;text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap}
+.soon{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1px dashed var(--line);color:var(--mute);font-size:14px;white-space:nowrap}
+.note{max-width:80ch;margin:18px 0 0;font-size:15px;border-left:4px solid var(--ochre);padding-left:12px}
+.tbl{overflow-x:auto;margin-top:14px}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--panel)}
+th,td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:var(--ash);color:#f1e9dc;font-weight:700}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px}
+@media(max-width:1000px){.tp{grid-template-columns:56px minmax(0,1fr) minmax(0,1fr)}.tp .a,.tp .s,.tp .src{grid-column:2/-1}.tp .act{grid-column:2/-1}}
+@media(max-width:860px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}.shead,.two,.hero.home{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.four{grid-template-columns:minmax(0,1fr)}.tp{grid-template-columns:minmax(0,1fr)}.tp .a,.tp .s,.tp .src,.tp .act{grid-column:auto}
+table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font-weight:700;color:var(--mute)}}
+</style></head><body>
+<header class="top"><div class="tin"><div class="brandbox"><a class="brand" href="index.html">GGHS <b>Classics</b> · Crusty Old Buildings<span>Pompeii: Architecture, Art and Social Life · Level 2</span></a>
+<nav class="toplinks" aria-label="Site"><a href="index.html">Unit home</a><a href="../y12/">Year 12</a></nav></div><nav class="lanes" aria-label="Where this page sits in Crusty Old Buildings"><div class="lane p1"><span class="lt">Path 1 · Public Architecture</span><div class="lrow"><div class="grp" style="--g:8"><span class="pt first" tabindex="0" aria-label="1.1 Campania and the Eruption, coming soon"><b>1.1</b><span class="tip"><b>1.1 Campania and the Eruption</b>Outline the setting of Pompeii and what happened in AD 79<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="1.2 Digging Up Pompeii, coming soon"><b>1.2</b><span class="tip"><b>1.2 Digging Up Pompeii</b>Explain how the site was excavated and what that means for the evidence<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="1.3 Building Materials and Techniques, coming soon"><b>1.3</b><span class="tip"><b>1.3 Building Materials and Techniques</b>Explain how construction techniques enabled Pompeian buildings<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="1.4 The Forum: Politics, Law and Trade, coming soon"><b>1.4</b><span class="tip"><b>1.4 The Forum: Politics, Law and Trade</b>Explain how the Forum&#x27;s buildings served government, justice and commerce<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="1.5 Temples and Public Religion, coming soon"><b>1.5</b><span class="tip"><b>1.5 Temples and Public Religion</b>Describe the temples of Pompeii and the gods they served<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="1.6 The Baths, coming soon"><b>1.6</b><span class="tip"><b>1.6 The Baths</b>Describe the design of Pompeii&#x27;s baths and the role of bathing in daily life<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="1.7 Theatres, Palaestrae and the Amphitheatre, coming soon"><b>1.7</b><span class="tip"><b>1.7 Theatres, Palaestrae and the Amphitheatre</b>Explain how entertainment buildings reflected and reinforced rank<br><em>Coming soon</em></span></span><span class="pt last" tabindex="0" aria-label="1.8 Streets, Shops and Tombs, coming soon"><b>1.8</b><span class="tip"><b>1.8 Streets, Shops and Tombs</b>Explain what everyday commercial buildings and tombs show about ordinary Pompeians<br><em>Coming soon</em></span></span></div></div></div><div class="lane p2"><a class="lt" href="2-4/index.html">Path 2 · Private Architecture</a><div class="lrow"><div class="grp" style="--g:8"><span class="pt first" tabindex="0" aria-label="2.1 The Roman Domus, coming soon"><b>2.1</b><span class="tip"><b>2.1 The Roman Domus</b>Label the parts of a Pompeian house and explain each room&#x27;s purpose<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.2 Early Atrium Houses, coming soon"><b>2.2</b><span class="tip"><b>2.2 Early Atrium Houses</b>Describe the traditional atrium house<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.3 The House of the Faun, coming soon"><b>2.3</b><span class="tip"><b>2.3 The House of the Faun</b>Explain how the largest house in Pompeii displayed its owner&#x27;s status<br><em>Coming soon</em></span></span><a class="pt has" href="2-4/index.html" aria-label="2.4 The House of Pansa: an Insula, open this page"><b>2.4</b><span class="tip"><b>2.4 The House of Pansa: an Insula</b>Explain how one block housed rich and poor together<br><em>Open this page</em></span></a><span class="pt" tabindex="0" aria-label="2.5 Peristyle Houses, coming soon"><b>2.5</b><span class="tip"><b>2.5 Peristyle Houses</b>Explain how Greek-style gardens and dining rooms changed the house<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.6 Family Rooms, coming soon"><b>2.6</b><span class="tip"><b>2.6 Family Rooms</b>Describe what rooms tell us about women and children<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.7 The House of the Vettii, coming soon"><b>2.7</b><span class="tip"><b>2.7 The House of the Vettii</b>Analyse how freedmen used a house to claim status<br><em>Coming soon</em></span></span><span class="pt last" tabindex="0" aria-label="2.8 Garden Houses and Villas, coming soon"><b>2.8</b><span class="tip"><b>2.8 Garden Houses and Villas</b>Compare villas built for leisure with working villas<br><em>Coming soon</em></span></span></div></div></div><div class="lane p3"><span class="lt">Path 3 · Art Works</span><div class="lrow"><div class="grp" style="--g:5"><i>Mosaics</i><span class="pt first" tabindex="0" aria-label="3.1 How Mosaics Were Made, coming soon"><b>3.1</b><span class="tip"><b>3.1 How Mosaics Were Made</b>Explain the main mosaic techniques<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.2 Floors That Speak, coming soon"><b>3.2</b><span class="tip"><b>3.2 Floors That Speak</b>Explain how mosaics marked and decorated rooms<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.3 The Nilotic Mosaic, coming soon"><b>3.3</b><span class="tip"><b>3.3 The Nilotic Mosaic</b>Describe how the mosaic creates a scene of Egypt<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.4 The Alexander Mosaic, coming soon"><b>3.4</b><span class="tip"><b>3.4 The Alexander Mosaic</b>Analyse the composition and meaning of the Alexander Mosaic<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.5 People in Mosaic, coming soon"><b>3.5</b><span class="tip"><b>3.5 People in Mosaic</b>Explain how mosaic portraits and scenes present real and theatrical people<br><em>Coming soon</em></span></span></div><div class="grp" style="--g:6"><i>Frescoes</i><span class="pt" tabindex="0" aria-label="3.6 Fresco Technique, coming soon"><b>3.6</b><span class="tip"><b>3.6 Fresco Technique</b>Explain how a Pompeian fresco was made<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.7 The Four Styles, coming soon"><b>3.7</b><span class="tip"><b>3.7 The Four Styles</b>Identify and describe the four Pompeian styles<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.8 Myth on the Walls, coming soon"><b>3.8</b><span class="tip"><b>3.8 Myth on the Walls</b>Interpret the messages of the key mythological paintings<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.9 Landscapes and Sacred Scenes, coming soon"><b>3.9</b><span class="tip"><b>3.9 Landscapes and Sacred Scenes</b>Explain how painters created space and atmosphere<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.10 Terentius Neo and his Wife, coming soon"><b>3.10</b><span class="tip"><b>3.10 Terentius Neo and his Wife</b>Explain how a portrait presents a couple&#x27;s identity and status<br><em>Coming soon</em></span></span><span class="pt last" tabindex="0" aria-label="3.11 The Villa of the Mysteries Frieze, coming soon"><b>3.11</b><span class="tip"><b>3.11 The Villa of the Mysteries Frieze</b>Evaluate competing interpretations of the Dionysiac frieze<br><em>Coming soon</em></span></span></div></div></div></nav></div></header>
+<nav class="secnav" aria-label="On this page"><div class="secin"><a href="#overview">Overview</a><a href="#p1">Path 1 Public</a><a href="#p2">Path 2 Private</a><a href="#p3">Path 3 Art Works</a><a href="#sources">Sources</a><a href="#assessment">Assessment</a></div></nav><main class="wrap">
+<section id="overview"><div class="hero home"><div>
+<p class="eyebrow">Level 2 · Year 12 Classical Studies</p>
+<h1>Crusty Old Buildings</h1>
+<p class="lead">Pompeii’s public buildings, houses, mosaics and frescoes, and what they tell us about the people who used them. Three paths: pick a node in the bar at the top to jump to a page.</p>
+<div class="hook"><b>Why crusty old buildings?</b><p>Now, Pompeii is basically a whole town of crusty old buildings, some crustier than others (thanks, Vesuvius). But every doorway, floor and painted wall was built for somebody. So in this unit we read buildings the way you read a text: who paid for it, who was allowed in, who sat where, and who did the work out the back.</p></div>
+</div><figure><img src="img/hero_forum.jpg" alt="The Forum of Pompeii, looking north to the Temple of Jupiter"><figcaption>The Forum, looking north to the Temple of Jupiter. Polygraphia p 18.</figcaption></figure></div>
+<div class="four"><a href="#p1"><img src="img/amph.jpg" alt=""><div><b><i class="sn">1</i>Path 1 · Public Architecture</b><span>Politics and elections, trade, public religion, leisure, rank and gender in public</span></div></a><a href="#p2"><img src="img/sg25_peristyle.jpg" alt=""><div><b><i class="sn">2</i>Path 2 · Private Architecture</b><span>Family and paterfamilias, patron and client, women, freedmen, enslaved people, household gods</span></div></a><a href="#p3"><img src="img/alex.jpg" alt=""><div><b><i class="sn">3</i>Path 3 · Art Works</b><span>Display of wealth and Greek culture; portraits of real people; myth as a message to guests; women and mystery religion</span></div></a></div>
+</section>
+<section aria-labelledby="bq"><h2 id="bq">Big questions</h2><p class="def">Keep coming back to these. Every topic gives you more evidence for at least one of them.</p>
+<div class="qs"><p>How did the shape of a building control who went where, and what does that tell us about Roman society?</p><p>What did wealthy Pompeians want visitors to think as they walked through their houses?</p><p>Whose lives can we see at Pompeii, and whose are hidden?</p><p>Why did Pompeians fill their homes with Greek myths and Greek art?</p></div></section>
+<section id="p1"><div class="shead"><div><p class="eyebrow">Path 1 · Building Pompeii</p><h2><span class="num">1</span>Public Architecture</h2><p class="def" style="margin-bottom:12px">The public town is the stage for public life. Each building is learned for its form and construction, then used as evidence for who ran the town, who worked, who worshipped and who sat where.</p><p class="social"><b>Social life:</b> Politics and elections, trade, public religion, leisure, rank and gender in public</p></div>
+<figure style="margin:0"><img src="img/amph.jpg" alt=""><figcaption>The Amphitheatre, begun about 80 BC. Polygraphia p 70.</figcaption></figure></div>
+<div class="topics"><article class="tp"><div class="n">1.1</div>
+<div><h3>Campania and the Eruption</h3><p class="li">Outline the setting of Pompeii and what happened in AD 79</p></div>
+<div class="a"><span class="k">Architecture</span><p>Town plan, walls, gates, streets and wheel ruts, the Aqua Augusta and fountains</p></div>
+<div class="s"><span class="k">Social life</span><p>Campania felix: farm wealth from wine and oil; Oscan and Samnite origins; Sulla&#x27;s colony of 80 BC; the AD 62 earthquake; Pliny the Younger</p></div>
+<div class="src"><span class="k">Sources</span><p>S3 ch 1–2, 6.1; S4 Introduction to Pompeii, virtual tour, Streets of Pompeii</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">1.2</div>
+<div><h3>Digging Up Pompeii</h3><p class="li">Explain how the site was excavated and what that means for the evidence</p></div>
+<div class="a"><span class="k">Architecture</span><p>Early tunnelling; Fiorelli; 1860–1960 excavations</p></div>
+<div class="s"><span class="k">Social life</span><p>The plaster casts and skeletons: who lived and died here; population and health</p></div>
+<div class="src"><span class="k">Sources</span><p>S3 ch 3, 6.2; S1 p 10</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">1.3</div>
+<div><h3>Building Materials and Techniques</h3><p class="li">Explain how construction techniques enabled Pompeian buildings</p></div>
+<div class="a"><span class="k">Architecture</span><p>Tufa, limestone, brick and concrete; post and lintel versus arch; the orders; how the Basilica&#x27;s columns were formed</p></div>
+<div class="s"><span class="k">Social life</span><p>Who paid for buildings and why: benefaction by magistrates and wealthy women</p></div>
+<div class="src"><span class="k">Sources</span><p>S1 pp 14–21; S2 p 24</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">1.4</div>
+<div><h3>The Forum: Politics, Law and Trade</h3><p class="li">Explain how the Forum&#x27;s buildings served government, justice and commerce</p></div>
+<div class="a"><span class="k">Architecture</span><p>Plan of the Forum; Basilica (pre-120 BC) and its tribunal; Comitium; the three halls; Building of Eumachia; Macellum</p></div>
+<div class="s"><span class="k">Social life</span><p>Duoviri and aediles; elections and painted election notices; the cost of office; Holconius Rufus; Eumachia and Mamia; market day, fullers and traders; the banker Caecilius Jucundus</p></div>
+<div class="src"><span class="k">Sources</span><p>S1 pp 14–35; S3 ch 7; S4 Basilica, Comitium, Forum, Macellum, Building of Eumachia, Municipal Offices</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">1.5</div>
+<div><h3>Temples and Public Religion</h3><p class="li">Describe the temples of Pompeii and the gods they served</p></div>
+<div class="a"><span class="k">Architecture</span><p>Temple of Apollo (2nd century BC); Temple of Jupiter; Temples of Venus, Vespasian and Fortuna Augusta; Temple of the Lares Publici; Doric Temple and Triangular Forum; Temple of Isis; Temple of Zeus Meilichios</p></div>
+<div class="s"><span class="k">Social life</span><p>The Capitoline Triad; Venus as the town&#x27;s goddess; the imperial cult and the freedmen Augustales; Isis as a mystery cult open to all ranks</p></div>
+<div class="src"><span class="k">Sources</span><p>S1 pp 16–35, 54–57, 68; S3 ch 10.1–10.2; S4 temple docs</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">1.6</div>
+<div><h3>The Baths</h3><p class="li">Describe the design of Pompeii&#x27;s baths and the role of bathing in daily life</p></div>
+<div class="a"><span class="k">Architecture</span><p>Stabian, Forum and Central Baths; apodyterium, frigidarium, tepidarium, caldarium; heating; the women&#x27;s baths</p></div>
+<div class="s"><span class="k">Social life</span><p>The bathing routine; men and women in separate sections; meeting, business and being seen</p></div>
+<div class="src"><span class="k">Sources</span><p>S1 pp 36–53; S3 ch 9.1; S4 bath docs</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">1.7</div>
+<div><h3>Theatres, Palaestrae and the Amphitheatre</h3><p class="li">Explain how entertainment buildings reflected and reinforced rank</p></div>
+<div class="a"><span class="k">Architecture</span><p>Large and Small Theatres; Court of the Gladiators; Samnite and Large Palaestrae; the Amphitheatre and its cavea</p></div>
+<div class="s"><span class="k">Social life</span><p>Seating by rank; tragedy, comedy, farce and mime; gladiators and munera paid for by magistrates; youth training; Tacitus on the AD 59 riot with Nuceria</p></div>
+<div class="src"><span class="k">Sources</span><p>S1 pp 54–79; S3 ch 9.2–9.4; S4 Large Theatre, Odeon, Amphitheatre, Gladiator&#x27;s Barracks, Large Palaestra</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">1.8</div>
+<div><h3>Streets, Shops and Tombs</h3><p class="li">Explain what everyday commercial buildings and tombs show about ordinary Pompeians</p></div>
+<div class="a"><span class="k">Architecture</span><p>Shopfronts (tabernae), bars (cauponae), bakeries, workshops; cemeteries outside the gates</p></div>
+<div class="s"><span class="k">Social life</span><p>Wine, garum, textiles, bread and perfume; hotels and brothels; epitaphs; patrons paying for freedmen&#x27;s graves</p></div>
+<div class="src"><span class="k">Sources</span><p>S3 ch 7.1, 10.4; S4 Fullonica of Stephanus, Thermopolium of Vetutius Placidus</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article></div><p class="note"><b>Aotearoa link.</b> Compare the Forum as the centre of civic life with the marae ātea as a place of debate and welcome, and the casts of victims with tikanga for kōiwi tangata. These pairings are suggestions to test with Māori colleagues.</p></section>
+<section id="p2"><div class="shead"><div><p class="eyebrow">Path 2 · Living in Pompeii</p><h2><span class="num">2</span>Private Architecture</h2><p class="def" style="margin-bottom:12px">The house is the centre of Roman social life. We learn the parts of the domus, then follow the houses in the order the Polygraphia book uses, asking at each stop how the plan sorted family, guests, clients and enslaved workers.</p><p class="social"><b>Social life:</b> Family and paterfamilias, patron and client, women, freedmen, enslaved people, household gods</p></div>
+<figure style="margin:0"><img src="img/sg25_peristyle.jpg" alt=""><figcaption>The peristyle of the House of Pansa. Study guide p 25.</figcaption></figure></div>
+<div class="topics"><article class="tp"><div class="n">2.1</div>
+<div><h3>The Roman Domus</h3><p class="li">Label the parts of a Pompeian house and explain each room&#x27;s purpose</p></div>
+<div class="a"><span class="k">Architecture</span><p>Fauces, vestibulum, atrium (Tuscan, tetrastyle), impluvium, alae, tablinum, peristyle, triclinium, cubiculum, oecus, exedra, culina, tabernae, posticum</p></div>
+<div class="s"><span class="k">Social life</span><p>The paterfamilias; the morning salutatio of clients; who was allowed how far in (Wallace-Hadrill on public and private space; Vitruvius on rooms for people of rank)</p></div>
+<div class="src"><span class="k">Sources</span><p>S2 pp 8–9; S1 pp 82, 88; S3 ch 8.1; S4 The Roman Domus</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">2.2</div>
+<div><h3>Early Atrium Houses</h3><p class="li">Describe the traditional atrium house</p></div>
+<div class="a"><span class="k">Architecture</span><p>Houses of Sallust and Epidius Rufus; the atrium as the focus of the domus</p></div>
+<div class="s"><span class="k">Social life</span><p>Household gods: the lararium in the atrium, the Lares and the genius</p></div>
+<div class="src"><span class="k">Sources</span><p>S1 pp 83–91; S3 ch 8.3 (the house as a sacred space)</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">2.3</div>
+<div><h3>The House of the Faun</h3><p class="li">Explain how the largest house in Pompeii displayed its owner&#x27;s status</p></div>
+<div class="a"><span class="k">Architecture</span><p>A whole insula; two atria, two peristyles, four triclinia, private baths, servants&#x27; quarters</p></div>
+<div class="s"><span class="k">Social life</span><p>Elite Samnite family; Hellenistic taste; the household&#x27;s enslaved workers and their separate routes</p></div>
+<div class="src"><span class="k">Sources</span><p>S1 pp 92–103; S2 pp 9–14, Q&amp;A p 81; S4 House of Faun</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">2.4</div>
+<div><h3>The House of Pansa: an Insula</h3><p class="li">Explain how one block housed rich and poor together</p></div>
+<div class="a"><span class="k">Architecture</span><p>Elite house with garden plots, plus rented apartments (cenaculum), shops and a bakery</p></div>
+<div class="s"><span class="k">Social life</span><p>Renting property; shopkeepers and tenants; old families selling up after AD 62</p></div>
+<div class="src"><span class="k">Sources</span><p>S1 pp 104–107; S2 pp 21–26, Q&amp;A p 82; S3 ch 7.1 (Julia Felix); S4 House of Pansa, House of Julia Felix</p></div>
+<div class="act"><a class="go" href="2-4/index.html">Open notes</a></div></article><article class="tp"><div class="n">2.5</div>
+<div><h3>Peristyle Houses</h3><p class="li">Explain how Greek-style gardens and dining rooms changed the house</p></div>
+<div class="a"><span class="k">Architecture</span><p>Houses of the Centenary and Menander; the pool-nymphaeum; the peristyle; the tradition of the triclinium</p></div>
+<div class="s"><span class="k">Social life</span><p>Dinner parties and banquets; otium brought into town</p></div>
+<div class="src"><span class="k">Sources</span><p>S1 pp 108–123; S3 ch 8.1, 8.3; S4 House of Menander</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">2.6</div>
+<div><h3>Family Rooms</h3><p class="li">Describe what rooms tell us about women and children</p></div>
+<div class="a"><span class="k">Architecture</span><p>House of M. Lucretius Fronto: the tablinum, the &#x27;ladies&#x27; dining room&#x27;, the children&#x27;s cubiculum; House of Obelius Firmus</p></div>
+<div class="s"><span class="k">Social life</span><p>Daily routines of a wealthy man and woman; women&#x27;s roles in the household</p></div>
+<div class="src"><span class="k">Sources</span><p>S1 pp 124–135; S3 ch 6.2, 8.3</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">2.7</div>
+<div><h3>The House of the Vettii</h3><p class="li">Analyse how freedmen used a house to claim status</p></div>
+<div class="a"><span class="k">Architecture</span><p>No tablinum; atrium and peristyle on show; Ixion and Pentheus rooms; stable, kitchen, stairs</p></div>
+<div class="s"><span class="k">Social life</span><p>Two freed brothers in a rising class; Priapus at the entrance; the Augustales</p></div>
+<div class="src"><span class="k">Sources</span><p>S1 pp 136–141; S2 pp 15–20; S3 ch 6.2; S4 House of the Vettii</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">2.8</div>
+<div><h3>Garden Houses and Villas</h3><p class="li">Compare villas built for leisure with working villas</p></div>
+<div class="a"><span class="k">Architecture</span><p>House of the Tragic Poet; House of Loreius Tiburtinus (Octavius Quartio) as an &#x27;imitation villa&#x27;; Villa of the Mysteries; Villa of Poppaea at Oplontis</p></div>
+<div class="s"><span class="k">Social life</span><p>Otium versus work: the Mysteries villa&#x27;s wine press, storage and kitchens; the villa rustica</p></div>
+<div class="src"><span class="k">Sources</span><p>S1 pp 141–163; S2 pp 27–32; S3 ch 8.2; S4 Villa of Mysteries, House of Octavious Quartio, House of the Tragic Poet</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article></div><p class="note"><b>Aotearoa link.</b> The atrium held household gods and the family’s public face, as a wharenui holds ancestors and receives visitors. Compare the Lares with kaitiaki, and Roman duties to clients and guests with manaakitanga. Suggestions to test with Māori colleagues.</p></section>
+<section id="p3"><div class="shead"><div><p class="eyebrow">Path 3 · Mosaics and frescoes</p><h2><span class="num">3</span>Art Works</h2><p class="def" style="margin-bottom:12px">First the mosaics (3.1 to 3.5): how they were made and what they said about the people who walked on them. Then the frescoes (3.6 to 3.11): the four styles, then the key paintings, always asking who would have seen them and in which room.</p><p class="social"><b>Social life:</b> Display of wealth and Greek culture; portraits of real people; myth as a message to guests; women and mystery religion</p></div>
+<figure style="margin:0"><img src="img/alex.jpg" alt=""><figcaption>Alexander, from the Alexander Mosaic, House of the Faun. Polygraphia p 102.</figcaption></figure></div>
+<div class="topics"><h3 style="margin:6px 0 0">Mosaics</h3><article class="tp"><div class="n">3.1</div>
+<div><h3>How Mosaics Were Made</h3><p class="li">Explain the main mosaic techniques</p></div>
+<div class="a"><span class="k">Art and technique</span><p>Opus tessellatum, opus vermiculatum, opus sectile; emblemata made by a master in a workshop and set into a prepared floor; black and white floors</p></div>
+<div class="s"><span class="k">Social life</span><p>Workshops and specialist craftsmen; what a coloured emblema cost compared with a plain floor</p></div>
+<div class="src"><span class="k">Sources</span><p>S2 pp 33–34, Q&amp;A p 84; S4 Introduction to Mosaics</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">3.2</div>
+<div><h3>Floors That Speak</h3><p class="li">Explain how mosaics marked and decorated rooms</p></div>
+<div class="a"><span class="k">Art and technique</span><p>Threshold mosaics; the Cat Mosaic and other House of the Faun floors; how mosaics changed over time</p></div>
+<div class="s"><span class="k">Social life</span><p>A guest learned where they were and how rich the owner was from the floor</p></div>
+<div class="src"><span class="k">Sources</span><p>S2 pp 11–14, 35; S1 pp 99–101, 129</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">3.3</div>
+<div><h3>The Nilotic Mosaic</h3><p class="li">Describe how the mosaic creates a scene of Egypt</p></div>
+<div class="a"><span class="k">Art and technique</span><p>Nile wildlife, figures in pairs, depth through placement and highlighting</p></div>
+<div class="s"><span class="k">Social life</span><p>Fashion for Egypt and the exotic; links to the cult of Isis (1.5)</p></div>
+<div class="src"><span class="k">Sources</span><p>S2 pp 35–38, Q&amp;A p 83; S4 Nilotic Mosaic</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">3.4</div>
+<div><h3>The Alexander Mosaic</h3><p class="li">Analyse the composition and meaning of the Alexander Mosaic</p></div>
+<div class="a"><span class="k">Art and technique</span><p>Copy of Philoxenos of Eretria&#x27;s painting of Alexander and Darius; opus vermiculatum; movement, foreshortening and the charioteer</p></div>
+<div class="s"><span class="k">Social life</span><p>An elite family declaring its Greek culture in the House of the Faun</p></div>
+<div class="src"><span class="k">Sources</span><p>S2 pp 43–47; S1 p 102; S4 Alexander Mosaic</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">3.5</div>
+<div><h3>People in Mosaic</h3><p class="li">Explain how mosaic portraits and scenes present real and theatrical people</p></div>
+<div class="a"><span class="k">Art and technique</span><p>Portrait of a Woman (tiny tesserae, shading, the parted hair); Sorceress and Client, signed, from the &#x27;Villa of Cicero&#x27;</p></div>
+<div class="s"><span class="k">Social life</span><p>Self-presentation of a Pompeian woman; theatre and comedy in the home</p></div>
+<div class="src"><span class="k">Sources</span><p>S2 pp 39–42, 48–50, Q&amp;A p 84; S4 Portrait of a Woman, Sorceress and Client</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><h3 style="margin:14px 0 0">Frescoes</h3><article class="tp"><div class="n">3.6</div>
+<div><h3>Fresco Technique</h3><p class="li">Explain how a Pompeian fresco was made</p></div>
+<div class="a"><span class="k">Art and technique</span><p>Rough rendering coats, fine plaster, painting on wet plaster; pigments; polishing</p></div>
+<div class="s"><span class="k">Social life</span><p>Painters&#x27; workshops at work (the House of the Painters at Work)</p></div>
+<div class="src"><span class="k">Sources</span><p>S2 p 51, Q&amp;A p 85; S4 Introduction to Frescoes/Wall Painting, House of the Painters at Work</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">3.7</div>
+<div><h3>The Four Styles</h3><p class="li">Identify and describe the four Pompeian styles</p></div>
+<div class="a"><span class="k">Art and technique</span><p>First (painted marble blocks), Second (architectural illusion), Third (flat ornamental panels), Fourth (a mix, with framed myth panels); the wall of Publius Fannius Sinistor as the Second Style model</p></div>
+<div class="s"><span class="k">Social life</span><p>Owners redecorating to keep up with fashion; luxury imitated on a budget</p></div>
+<div class="src"><span class="k">Sources</span><p>S2 pp 52–53, 72–74; S1 pp 83, 99, 109–141; S4 Art Style Summary, Publius Sinistor&#x27;s Wall</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">3.8</div>
+<div><h3>Myth on the Walls</h3><p class="li">Interpret the messages of the key mythological paintings</p></div>
+<div class="a"><span class="k">Art and technique</span><p>Trojan Horse; Perseus and Andromeda (after Nicias); Death of Pentheus; the Ixion room; composition, colour, depth and mood</p></div>
+<div class="s"><span class="k">Social life</span><p>Myths of piety, punishment and rescue chosen for dining rooms where guests would talk about them</p></div>
+<div class="src"><span class="k">Sources</span><p>S2 pp 62–71, Q&amp;A pp 86–88; S1 pp 139–140; S4 Trojan Horse, Death of Pentheus, Perseus and Andromeda</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">3.9</div>
+<div><h3>Landscapes and Sacred Scenes</h3><p class="li">Explain how painters created space and atmosphere</p></div>
+<div class="a"><span class="k">Art and technique</span><p>Harbour at Stabiae; the &#x27;Lost Ram&#x27;; perspective, shading and impressionistic brushwork</p></div>
+<div class="s"><span class="k">Social life</span><p>Sea trade and villas on the bay; rural shrines and offerings</p></div>
+<div class="src"><span class="k">Sources</span><p>S2 pp 56–61; S4 Harbour at Stabiae, Lost Ram</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">3.10</div>
+<div><h3>Terentius Neo and his Wife</h3><p class="li">Explain how a portrait presents a couple&#x27;s identity and status</p></div>
+<div class="a"><span class="k">Art and technique</span><p>Painted double portrait; stylus, wax tablets and scroll; overlapping figures</p></div>
+<div class="s"><span class="k">Social life</span><p>Marriage as a partnership; literacy and pride among middle-rank Pompeians</p></div>
+<div class="src"><span class="k">Sources</span><p>S2 pp 54–55, Q&amp;A p 85; S4 Terentius Nero &amp; Wife</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article><article class="tp"><div class="n">3.11</div>
+<div><h3>The Villa of the Mysteries Frieze</h3><p class="li">Evaluate competing interpretations of the Dionysiac frieze</p></div>
+<div class="a"><span class="k">Art and technique</span><p>Continuous megalographic frieze in the triclinium; Second Style; the scenes in order, from the reading boy to the bride&#x27;s toilet</p></div>
+<div class="s"><span class="k">Social life</span><p>Dionysus and Ariadne; women and mystery religion; no agreed meaning: Bacchic initiation, a bride&#x27;s preparation, or both</p></div>
+<div class="src"><span class="k">Sources</span><p>S2 pp 75–80; S1 pp 144–159; S3 ch 10.2; S4 Dionysiac Frieze, Villa of Mysteries</p></div>
+<div class="act"><span class="soon">Notes coming</span></div></article></div><p class="note"><b>Greek influence.</b> Many paintings and mosaics copy lost Greek originals. A closing lesson asks why Roman owners wanted Greek art.</p></section>
+<section id="sources"><h2>The four sources</h2><p class="def">Each source has its own job: the Polygraphia book is the architecture spine, the study guide is the art and exam spine, Bradley carries the social life, and Master Pompeii is the resource bank. In the topic lists, “S1 p 104” means Polygraphia page 104, “S2 p 15” means study guide page 15, and “S3 ch 8” means Bradley chapter 8.</p>
+<div class="tbl"><table class="stack"><thead><tr><th>Source</th><th>What it is</th><th>Strongest for</th><th>Used most in</th></tr></thead><tbody>
+<tr><td><b>S1 Polygraphia book</b></td><td><i>Pompeii: Public Architecture; Domestic Architecture</i> (2012), pp 6–172</td><td>Plans and photos of every public building; houses arranged by the four styles (pp 82–163)</td><td>Paths 1 and 2</td></tr>
+<tr><td><b>S2 Study guide (Artus)</b></td><td>Illustrated Pompeii study guide, 96 pp, with sample Q&amp;A pp 81–96</td><td>Domus rooms (p 8); Faun, Vettii, Pansa, Villa of the Mysteries (pp 9–32); mosaics (pp 33–50); fresco and the four styles (pp 51–80)</td><td>Paths 2 and 3; exam practice</td></tr>
+<tr><td><b>S3 Bradley</b></td><td>Pamela Bradley, <i>Cities of Vesuvius</i>, 3rd ed. (Cambridge 2018)</td><td>Eruption and excavation; population, commerce, politics, housing, leisure, religion, death; Greek influence</td><td>Paths 1 and 2 (teacher background)</td></tr>
+<tr><td><b>S4 Master Pompeii</b></td><td>Slide decks, site docs and art decks from the archived open-source Pompeii site</td><td>Ready-made sheets for every building; art decks that match S2</td><td>All paths</td></tr>
+</tbody></table></div>
+<div class="two"><p class="note" style="margin:0"><b>Images.</b> Photos and plans on this site come only from the Polygraphia book (S1) and the Artus study guide (S2). Material from Master Pompeii (S4) is also free to use. Bradley’s images are not used.</p>
+<p class="note" style="margin:0"><b>Bradley is copyright.</b> At most 10% (about 27 of 272 pages) can be copied for students, so it stays teacher background: its facts are synthesised into our own notes, not reproduced. If one extract is copied, chapter 8 (pp 116–134) serves Path 2 best.</p></div></section>
+<section id="assessment"><h2>Assessment framework</h2><p class="def">Tasks move from naming features to judging meaning, following the Year 12 practices in the Phase 5 draft. The study guide’s sample questions already model the identify, explain and discuss pattern.</p>
+<div class="tbl"><table class="stack"><thead><tr><th>Task</th><th>What students do</th><th>Phase 5 Year 12 practice</th><th>Path</th></tr></thead><tbody>
+<tr><td><b>Building as evidence</b></td><td>Use one public building to explain how Pompeian society was ranked by status or gender</td><td>Interpret how architecture supported everyday socio-cultural activities; explain how social systems affect access to power</td><td>1</td></tr>
+<tr><td><b>Annotated plan</b></td><td>Label a house plan in Latin and English, then mark where owner, guests, clients and enslaved people would be</td><td>Identify and link specific features to their practical use</td><td>2</td></tr>
+<tr><td><b>Supported judgement</b></td><td>“The House of the Vettii tells us more about its owners’ ambitions than about Roman taste.” Discuss, using at least three rooms</td><td>Develop supported judgements about how works express cultural knowledge and ideals</td><td>2, 3</td></tr>
+<tr><td><b>Extended explanation</b></td><td>Explain how one technique works (opus vermiculatum, emblemata, fresco) and why it mattered to the owner</td><td>Explain how construction techniques enable the artistic medium</td><td>3</td></tr>
+<tr><td><b>Style identification</b></td><td>Identify the style of an unseen wall and justify it from three features</td><td>Identify and describe stylistic design features</td><td>3</td></tr>
+<tr><td><b>Interconnection</b></td><td>Compare one Pompeian practice with a Māori practice and judge how far they match</td><td>Develop supported judgements on connections between te ao Māori and the classical world</td><td>1, 2</td></tr>
+</tbody></table></div></section>
+</main>
+<footer class="wrap foot"><p>Gisborne Girls’ High School · Classical Studies · Crusty Old Buildings</p>
+<p>Photos: Pompeii: Public Architecture; Domestic Architecture (Polygraphia, 2012) and Pompeii study guide (Artus). Curriculum fit from the Phase 5 draft, Classical Studies Years 12–13 (March 2026).</p></footer>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body></html>
