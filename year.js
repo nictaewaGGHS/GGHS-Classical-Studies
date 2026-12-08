@@ -59,7 +59,7 @@
   function setTabs(u, kind) {
     const ss = unitSets(u); if (ss.length < 2) return '';
     const S = curSet(u, kind);
-    return `<div class="tabs sm settabs" data-kind="${kind}">${ss.map((x, i) => `<button data-s="${i}" aria-selected="${x === S}">${esc(x.name)}</button>`).join('')}</div>`;
+    return `<div class="tabs sm settabs" data-kind="${kind}">${ss.map((x, i) => `<button data-s="${i}" aria-selected="${x.id === S.id}">${esc(x.name)}</button>`).join('')}</div>`;
   }
   function about(u, kind) { const S = curSet(u, kind); return unitSets(u).length > 1 && S.about ? `<p class="msg">${esc(S.about)}</p>` : ''; }
   function cardDoc(u) {
@@ -82,11 +82,11 @@
         <p><b>${esc(s.q)}</b></p>
         <textarea aria-label="Your answer"></textarea>
         <div class="row"><button class="btn go">Submit to my teacher</button><span class="msg"></span></div>
-        ${s.model && s.checks ? `<div class="selfchk" hidden><h3>Check your answer</h3>
+        ${s.model && s.checks ? `<details class="selfchk" hidden><summary>Check your answer</summary>
           <p class="msg">Read the model answer, then tick each thing your answer did. Then improve your answer above and resubmit if you want.</p>
           <div class="model"><b>Model answer</b><br>${esc(s.model)}</div>
           ${s.checks.map((c, i) => `<label class="ck"><input type="checkbox" data-i="${i}"> ${esc(c)}</label>`).join('')}
-          <div class="row"><button class="btn ghost scsave">Save my self-check</button><span class="msg scmsg"></span></div></div>` : ''}</div>`).join('')}
+          <div class="row"><button class="btn ghost scsave">Save my self-check</button><span class="msg scmsg"></span></div></details>` : ''}</div>`).join('')}
         <p class="msg" style="margin-top:12px">Your teacher’s feedback appears on <a href="${MW}#${u.id}">My work</a>.</p></section>`;
   }
   function unitHtml(u) {
@@ -183,7 +183,7 @@
     };
   }
   const showSelf = (card, saved) => {
-    const box = card.querySelector('.selfchk'); if (!box) return; box.hidden = false;
+    const box = card.querySelector('.selfchk'); if (!box) return; box.hidden = false; box.open = !saved;
     if (saved) box.querySelectorAll('.ck input').forEach((x, i) => { const part = saved.split(': ').slice(1).join(': ').split(' | ')[i] || ''; x.checked = part.indexOf('✓') === 0; });
   };
   function wireSa(u) {
