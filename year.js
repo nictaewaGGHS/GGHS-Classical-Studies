@@ -81,7 +81,7 @@
       ${S.sa.map((s, k) => `<div class="sa" data-task="${esc(s.task)}" style="margin-top:${k ? 26 : 10}px">
         <p><b>${esc(s.q)}</b></p>
         <textarea aria-label="Your answer"></textarea>
-        <div class="row"><button class="btn go">Submit to my teacher</button><span class="msg"></span></div>
+        <div class="row"><button class="btn go">Submit</button><span class="msg"></span></div>
         ${s.model && s.checks ? `<details class="selfchk" hidden><summary>Check your answer</summary>
           <p class="msg">Read the model answer, then tick each thing your answer did. Then improve your answer above and resubmit if you want.</p>
           <div class="model"><b>Model answer</b><br>${esc(s.model)}</div>
