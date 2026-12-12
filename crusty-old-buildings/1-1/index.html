@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1.1 Campania and the Eruption · Crusty Old Buildings</title>
+<meta name="description" content="Notes page for topic 1.1 of Crusty Old Buildings: the setting of Pompeii in Campania, a short history of the town from its Oscan beginnings to Sulla’s Roman colony, the town plan, walls, gates, streets and water supply, and the eruption of Vesuvius in AD 79 as told by Pliny the Younger. Students label a map of Pompeii, put the eruption in order, unpack Pliny’s letters, interpret photos and plan an extended answer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+<style>
+/* VOICE: Nic's own classroom voice, calm pages for Year 12 to read and do
+   IDEA: a Pompeian wall: plaster ground, red panels, black dado, ochre trim
+   PICTURE: real photos and plans from the Polygraphia book and the Artus guide
+   COLOUR and TYPE: Pompeian red #8b2e1f, ash black #1b1714, ochre #c9962f on lime plaster; Marcellus titles, Arial reading
+   LAYOUT: brand bar, sticky section pills, hero with photo, card grids, activities beside their pictures */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe6,#17130f);--ink:light-dark(#1b1714,#f1e9dc);--red:#8b2e1f;--hot:light-dark(#8b2e1f,#e27a62);--ochre:#c9962f;--ash:#1b1714;--mute:light-dark(#5e5248,#b8ab9b);--panel:light-dark(#fffaf2,#211b16);--line:light-dark(#d6c8b4,#3d342c);--tint:light-dark(#f7e6d0,#2a2019)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+img{max-width:100%}
+.top{background:var(--ash);color:#f1e9dc;border-bottom:6px solid var(--red)}
+.tin{max-width:1360px;margin:0 auto;padding:12px max(3vw,16px) 10px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.brand{font:22px Marcellus,Georgia,serif;letter-spacing:.5px;color:#f1e9dc;text-decoration:none}
+.brand b{color:var(--ochre);font-weight:400}
+.brand span{display:block;font:13px Arial,sans-serif;color:#b8ab9b;letter-spacing:0}
+.toplinks{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.toplinks a{color:#f1e9dc}
+.secnav{position:sticky;top:0;z-index:10;background:#2a1f19;border-bottom:1px solid #3d342c}
+.secin{max-width:1360px;margin:0 auto;padding:8px max(3vw,16px);display:flex;gap:6px;flex-wrap:wrap}
+.secnav a{color:#f1e9dc;text-decoration:none;font-size:13px;padding:7px 14px;border:1px solid #53463c;border-radius:999px}
+.secnav a:hover{border-color:var(--ochre)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+section{padding:clamp(36px,5vw,64px) 0;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:14px;font-weight:700;color:var(--hot);margin:0 0 6px}
+h1{font:clamp(40px,6vw,68px)/1.02 Marcellus,Georgia,serif;margin:0 0 12px;text-wrap:balance;letter-spacing:-.01em}
+h2{font:clamp(28px,3.4vw,40px)/1.1 Marcellus,Georgia,serif;margin:0 0 10px;text-wrap:balance}
+h3{font:21px/1.2 Marcellus,Georgia,serif;margin:0 0 6px;color:var(--hot)}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:62ch;margin:0 0 18px}
+.def{max-width:72ch;color:var(--mute);margin:0 0 22px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero figure{margin:0}
+.hero img{width:100%;border-radius:14px;display:block;border-bottom:10px solid var(--red)}
+figcaption,.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.hook{background:var(--ash);color:#f1e9dc;border-radius:14px;padding:18px 22px;margin:18px 0 0;border-left:8px solid var(--red)}
+.hook b{color:var(--ochre);font:22px Marcellus,Georgia,serif;display:block;margin-bottom:4px}
+.hook p{margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:30px}
+.facts div{border-top:3px solid var(--red);padding-top:8px}
+.facts b{display:block;font:24px Marcellus,Georgia,serif}
+.facts span{font-size:14px;color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card p{margin:0}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.strip figure{margin:0}
+.strip img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block}
+.recall{margin-top:24px;border:2px dashed var(--red);border-radius:14px;padding:14px 18px;max-width:780px}
+.recall b{display:block;font-size:14px;color:var(--hot)}
+.recall p{margin:4px 0 0;font-size:17px}
+.fbtn,.btn{margin-top:10px;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--red);background:transparent;color:var(--ink);font:700 15px Arial,sans-serif;cursor:pointer}
+.fbtn[aria-expanded=true],.btn.solid{background:var(--red);color:#fff}
+.ans{margin-top:12px;background:var(--panel);border-radius:10px;padding:12px 14px;border-left:4px solid var(--red)}
+.ans p{margin:0}
+@media(prefers-reduced-motion:no-preference){.ans:not([hidden]){animation:flipin .45s ease}@keyframes flipin{from{transform:perspective(600px) rotateX(-80deg);opacity:0}to{transform:none;opacity:1}}}
+.task{background:var(--tint);border-radius:12px;padding:16px 18px;margin-top:20px}
+.task h3{margin-bottom:4px}
+.task p,.task ol{margin:0}
+details{margin-top:10px}
+summary{cursor:pointer;font-weight:700;color:var(--hot);min-height:32px}
+details .ans{margin-top:6px}
+main a{color:var(--hot);font-weight:700}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.foot{padding:28px 0 44px;font-size:13px;color:var(--mute)}
+.foot p{margin:0 0 6px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.secin{flex-wrap:nowrap;overflow-x:auto}.secnav a{flex:none}}
+
+.top .tin{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);gap:18px 28px;align-items:start;padding-top:14px;padding-bottom:14px}
+.brandbox .toplinks{margin-top:10px}
+.lanes{display:grid;gap:8px;min-width:0}
+.lane{border-radius:12px;padding:6px 12px 4px;border:1px solid #4a3d33;overflow-x:auto}
+.lane.p1{background:#8b2e1f;border-color:#b04a36;--lc:#f6e3c7;--lt:#f6e3c7;--cbg:#8b2e1f}
+.lane.p2{background:#1b1714;border-color:#5a4a3c;--lc:#c9962f;--lt:#e9c06a;--cbg:#1b1714}
+.lane.p3{background:#f4efe6;border-color:#d6c8b4;--lc:#1b1714;--lt:#1b1714;--cbg:#f4efe6}
+.lane .lt{display:block;font:700 12px Arial,sans-serif;color:var(--lt);text-decoration:none;margin:0 0 2px}
+.lane a.lt:hover{text-decoration:underline}
+.lrow{position:relative;height:40px;min-width:380px;display:flex}
+.lrow::before{content:"";position:absolute;left:0;right:0;top:13px;height:2px;background:var(--lc);opacity:.55}
+.grp{position:relative;display:flex;flex:var(--g) 1 0}
+.grp:first-child>i{left:auto;right:6px}
+.grp+.grp{border-left:1px dashed color-mix(in srgb,var(--lc) 50%,transparent)}
+.grp>i{position:absolute;left:6px;top:-15px;font:700 10px Arial,sans-serif;font-style:normal;color:var(--lt);opacity:.8}
+.pt{position:relative;flex:1 1 0;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--lt);font:700 11px Arial,sans-serif;padding-top:6px;outline:none}
+.pt::before{content:"";width:14px;height:14px;border-radius:50%;box-sizing:border-box;border:2px solid var(--lc);background:var(--cbg);position:relative;z-index:1}
+.pt.has::before{background:var(--lc)}
+.pt.here::before{width:20px;height:20px;margin-top:-3px;background:#c9962f;border:3px solid #fff3dc;box-shadow:0 0 0 2px #1b1714}
+.pt>b{margin-top:3px;font-weight:700;opacity:.75}.pt.has>b,.pt.here>b{opacity:1}
+.pt .tip{display:none;position:absolute;top:36px;left:50%;transform:translateX(-50%);z-index:30;width:max-content;max-width:240px;background:#fffaf2;color:#1b1714;border:1px solid #1b1714;border-radius:10px;padding:8px 10px;font:400 13px/1.35 Arial,sans-serif;text-align:left;box-shadow:0 6px 18px rgba(0,0,0,.25);white-space:normal}
+.pt .tip b{display:block;font-size:14px}.pt .tip em{color:#8b2e1f;font-style:normal;font-weight:700}
+.pt:hover .tip,.pt:focus-visible .tip{display:block}
+.pt:focus-visible::before{outline:3px solid #c9962f;outline-offset:2px}
+.pt.first .tip{left:0;transform:none}.pt.last .tip{left:auto;right:0;transform:none}
+.lane{overflow:visible}
+@media(max-width:900px){.top .tin{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.lrow{min-width:0}.pt{font-size:10px}.pt .tip{display:none!important}.grp>i{display:none}}
+
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:start}
+.planbox{position:relative;max-width:440px;margin:0 auto;width:100%}
+.planbox img{display:block;width:100%;border-radius:8px}
+.slot{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;background:#f6dcb8;border:2px dashed var(--red);border-radius:6px;color:#1b1714;font:700 12px/1.1 Arial,sans-serif;cursor:pointer;padding:0 2px;text-align:center;min-height:24px}
+.slot.hover,.slot:focus-visible{background:#ffe9a8;outline:none;border-style:solid}
+.slot.filled{border-style:solid;background:#fff3dc}
+.slot.ok{border-color:#2f7d32;background:#dff1dc}.slot.no{border-color:#b3261e;background:#f8dcd8}
+.side{position:sticky;top:72px}
+.bank{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border-radius:12px;background:var(--tint);margin:12px 0;min-height:60px}
+.chip{min-height:44px;padding:6px 14px;border-radius:999px;border:2px solid var(--ink);background:var(--panel);color:var(--ink);font:700 15px/1.2 Arial,sans-serif;cursor:pointer;user-select:none}
+.chip.sel{background:var(--red);border-color:var(--red);color:#fff}
+.chip.ok{border-color:#2f7d32;box-shadow:0 0 0 3px #2f7d3255}.chip.no{border-color:#b3261e;box-shadow:0 0 0 3px #b3261e55}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.msg{font-weight:700;min-height:1.6em;margin:8px 0 0}
+.bins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.bin{border:2px dashed var(--red);border-radius:12px;padding:10px;min-height:130px;background:var(--panel);cursor:pointer;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
+.bin h4{width:100%;margin:0 0 4px;font:19px Marcellus,Georgia,serif}
+.bin:focus-visible{outline:3px solid var(--ochre)}
+.walk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.walk .card img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;display:block;margin-bottom:10px}
+.ad{font:20px/1.5 Marcellus,Georgia,serif;background:var(--ash);color:#f1e9dc;border-left:10px solid var(--red);border-radius:12px;padding:22px 26px;margin:0}
+.ad cite{display:block;font:13px Arial,sans-serif;color:#b8ab9b;margin-top:10px;font-style:normal}
+.prose{max-width:70ch}
+.prose p{margin:0 0 14px}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.two figure{margin:0 0 14px}.two img{width:100%;border-radius:10px;display:block}
+.abcd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.abcd .card{position:relative}
+.abcd img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;display:block}
+.L{position:absolute;left:26px;top:26px;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 18px Arial}
+.abcd p{margin:10px 0 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:st;margin-top:16px}
+.steps .card{counter-increment:st}
+.steps h3::before{content:"Step " counter(st) ": "}
+.words{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:10px 0 0}
+.words li{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;font-size:14px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.links a{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;color:var(--ink)}
+.links a b{display:block;font:20px Marcellus,Georgia,serif;color:var(--hot)}
+.links a span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.stage,.two{grid-template-columns:minmax(0,1fr)}.side{position:static}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.abcd,.bins,.steps{grid-template-columns:minmax(0,1fr)}.slot{font-size:10px;min-height:20px}}
+
+.stage.map{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.planbox.wide{max-width:none}
+.planbox.wide .slot{font-size:11px;min-height:20px}
+.tl{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.tl li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--red);border-radius:10px;padding:10px 14px}
+.tl b{font:18px Marcellus,Georgia,serif;color:var(--hot)}
+.order{list-style:none;counter-reset:o;padding:0;margin:12px 0;display:grid;gap:8px;min-height:60px}
+.order li{counter-increment:o}
+.order button{width:100%;text-align:left;min-height:48px;padding:8px 14px 8px 50px;position:relative;border-radius:10px;border:2px solid var(--ink);background:var(--panel);color:var(--ink);font:700 15px/1.3 Arial,sans-serif;cursor:pointer}
+.order button::before{content:counter(o);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:14px}
+.order button.ok{border-color:#2f7d32;box-shadow:0 0 0 3px #2f7d3255}.order button.no{border-color:#b3261e;box-shadow:0 0 0 3px #b3261e55}
+.bank.col{flex-direction:column}.bank.col .chip{text-align:left;border-radius:12px}
+.src{font:19px/1.5 Marcellus,Georgia,serif;background:var(--ash);color:#f1e9dc;border-left:10px solid var(--red);border-radius:12px;padding:20px 24px;margin:0 0 16px}
+.src cite{display:block;font:13px Arial,sans-serif;color:#b8ab9b;margin-top:10px;font-style:normal}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style></head><body>
+<header class="top"><div class="tin"><div class="brandbox"><a class="brand" href="../index.html">GGHS <b>Classics</b> · Crusty Old Buildings<span>Pompeii: Architecture, Art and Social Life · Level 2</span></a>
+<nav class="toplinks" aria-label="Site"><a href="../index.html">Unit home</a><a href="../../y12/">Year 12</a></nav></div><nav class="lanes" aria-label="Where this page sits in Crusty Old Buildings"><div class="lane p1"><a class="lt" href="../1-1/index.html">Path 1 · Public Architecture</a><div class="lrow"><div class="grp" style="--g:8"><span class="pt first here" tabindex="0" aria-label="1.1 Campania and the Eruption, you are here" aria-current="page"><b>1.1</b><span class="tip"><b>1.1 Campania and the Eruption</b>Outline the setting of Pompeii and what happened in AD 79<br><em>You are here</em></span></span><span class="pt" tabindex="0" aria-label="1.2 Digging Up Pompeii, coming soon"><b>1.2</b><span class="tip"><b>1.2 Digging Up Pompeii</b>Explain how the site was excavated and what that means for the evidence<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="1.3 Building Materials and Techniques, coming soon"><b>1.3</b><span class="tip"><b>1.3 Building Materials and Techniques</b>Explain how construction techniques enabled Pompeian buildings<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="1.4 The Forum: Politics, Law and Trade, coming soon"><b>1.4</b><span class="tip"><b>1.4 The Forum: Politics, Law and Trade</b>Explain how the Forum&#x27;s buildings served government, justice and commerce<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="1.5 Temples and Public Religion, coming soon"><b>1.5</b><span class="tip"><b>1.5 Temples and Public Religion</b>Describe the temples of Pompeii and the gods they served<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="1.6 The Baths, coming soon"><b>1.6</b><span class="tip"><b>1.6 The Baths</b>Describe the design of Pompeii&#x27;s baths and the role of bathing in daily life<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="1.7 Theatres, Palaestrae and the Amphitheatre, coming soon"><b>1.7</b><span class="tip"><b>1.7 Theatres, Palaestrae and the Amphitheatre</b>Explain how entertainment buildings reflected and reinforced rank<br><em>Coming soon</em></span></span><span class="pt last" tabindex="0" aria-label="1.8 Streets, Shops and Tombs, coming soon"><b>1.8</b><span class="tip"><b>1.8 Streets, Shops and Tombs</b>Explain what everyday commercial buildings and tombs show about ordinary Pompeians<br><em>Coming soon</em></span></span></div></div></div><div class="lane p2"><a class="lt" href="../2-4/index.html">Path 2 · Private Architecture</a><div class="lrow"><div class="grp" style="--g:8"><span class="pt first" tabindex="0" aria-label="2.1 The Roman Domus, coming soon"><b>2.1</b><span class="tip"><b>2.1 The Roman Domus</b>Label the parts of a Pompeian house and explain each room&#x27;s purpose<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.2 Early Atrium Houses, coming soon"><b>2.2</b><span class="tip"><b>2.2 Early Atrium Houses</b>Describe the traditional atrium house<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.3 The House of the Faun, coming soon"><b>2.3</b><span class="tip"><b>2.3 The House of the Faun</b>Explain how the largest house in Pompeii displayed its owner&#x27;s status<br><em>Coming soon</em></span></span><a class="pt has" href="../2-4/index.html" aria-label="2.4 The House of Pansa: an Insula, open this page"><b>2.4</b><span class="tip"><b>2.4 The House of Pansa: an Insula</b>Explain how one block housed rich and poor together<br><em>Open this page</em></span></a><span class="pt" tabindex="0" aria-label="2.5 Peristyle Houses, coming soon"><b>2.5</b><span class="tip"><b>2.5 Peristyle Houses</b>Explain how Greek-style gardens and dining rooms changed the house<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.6 Family Rooms, coming soon"><b>2.6</b><span class="tip"><b>2.6 Family Rooms</b>Describe what rooms tell us about women and children<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.7 The House of the Vettii, coming soon"><b>2.7</b><span class="tip"><b>2.7 The House of the Vettii</b>Analyse how freedmen used a house to claim status<br><em>Coming soon</em></span></span><span class="pt last" tabindex="0" aria-label="2.8 Garden Houses and Villas, coming soon"><b>2.8</b><span class="tip"><b>2.8 Garden Houses and Villas</b>Compare villas built for leisure with working villas<br><em>Coming soon</em></span></span></div></div></div><div class="lane p3"><span class="lt">Path 3 · Art Works</span><div class="lrow"><div class="grp" style="--g:5"><i>Mosaics</i><span class="pt first" tabindex="0" aria-label="3.1 How Mosaics Were Made, coming soon"><b>3.1</b><span class="tip"><b>3.1 How Mosaics Were Made</b>Explain the main mosaic techniques<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.2 Floors That Speak, coming soon"><b>3.2</b><span class="tip"><b>3.2 Floors That Speak</b>Explain how mosaics marked and decorated rooms<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.3 The Nilotic Mosaic, coming soon"><b>3.3</b><span class="tip"><b>3.3 The Nilotic Mosaic</b>Describe how the mosaic creates a scene of Egypt<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.4 The Alexander Mosaic, coming soon"><b>3.4</b><span class="tip"><b>3.4 The Alexander Mosaic</b>Analyse the composition and meaning of the Alexander Mosaic<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.5 People in Mosaic, coming soon"><b>3.5</b><span class="tip"><b>3.5 People in Mosaic</b>Explain how mosaic portraits and scenes present real and theatrical people<br><em>Coming soon</em></span></span></div><div class="grp" style="--g:6"><i>Frescoes</i><span class="pt" tabindex="0" aria-label="3.6 Fresco Technique, coming soon"><b>3.6</b><span class="tip"><b>3.6 Fresco Technique</b>Explain how a Pompeian fresco was made<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.7 The Four Styles, coming soon"><b>3.7</b><span class="tip"><b>3.7 The Four Styles</b>Identify and describe the four Pompeian styles<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.8 Myth on the Walls, coming soon"><b>3.8</b><span class="tip"><b>3.8 Myth on the Walls</b>Interpret the messages of the key mythological paintings<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.9 Landscapes and Sacred Scenes, coming soon"><b>3.9</b><span class="tip"><b>3.9 Landscapes and Sacred Scenes</b>Explain how painters created space and atmosphere<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.10 Terentius Neo and his Wife, coming soon"><b>3.10</b><span class="tip"><b>3.10 Terentius Neo and his Wife</b>Explain how a portrait presents a couple&#x27;s identity and status<br><em>Coming soon</em></span></span><span class="pt last" tabindex="0" aria-label="3.11 The Villa of the Mysteries Frieze, coming soon"><b>3.11</b><span class="tip"><b>3.11 The Villa of the Mysteries Frieze</b>Evaluate competing interpretations of the Dionysiac frieze<br><em>Coming soon</em></span></span></div></div></div></nav></div></header>
+<nav class="secnav" aria-label="On this page"><div class="secin"><a href="#overview">Overview</a><a href="#setting">Campania felix</a><a href="#story">Who lived here?</a><a href="#map">Label the map</a><a href="#streets">Streets and water</a><a href="#eruption">AD 79</a><a href="#pliny">Reading Pliny</a><a href="#interp">Interpreting</a><a href="#writing">Writing</a></div></nav><main class="wrap">
+<section id="overview"><div class="hero"><div>
+<p class="eyebrow">Path 1 · Public Architecture · Topic 1.1</p>
+<h1>Campania and the Eruption</h1>
+<p class="lead">Outline the setting of Pompeii and what happened in AD 79.</p>
+<div class="hook"><b>Living Next to a Sleeping Giant</b><p>OK, so look at the mountain at the end of the Forum in this photo. That is Vesuvius. Now, the people of Pompeii looked at it every day and saw… vineyards. Nobody alive knew it was a volcano. In 73 BC the gladiator Spartacus and his rebels camped in its crater and escaped down the cliffs on ladders made of grape vines. That is how green and harmless it looked. So why build a town here? And what happened when the giant woke up? Read on.</p></div>
+</div><figure><img src="../img/s1_p015_01.jpg" alt="The Forum, looking north to the Temple of Jupiter with Vesuvius behind. Polygraphia p 15." loading="lazy"><figcaption>The Forum, looking north to the Temple of Jupiter with Vesuvius behind. Polygraphia p 15.</figcaption></figure></div>
+<div class="facts"><div><b>80 BC</b><span>becomes a Roman colony</span></div><div><b>66 ha</b><span>inside the walls</span></div><div><b>c. 11,000</b><span>people (estimates vary)</span></div><div><b>AD 62</b><span>the great earthquake</span></div><div><b>c. 1,150</b><span>victims found so far</span></div></div>
+</section>
+
+<section id="setting"><h2>Campania felix: a lucky place to live</h2><p class="def">Understand why people wanted to live in the shadow of Vesuvius.</p>
+<div class="cards">
+<div class="card"><h3>Happy Campania</h3><p>The Romans called this plain south of Rome <i>Campania felix</i>, “lucky” or “happy” Campania. Pliny the Elder thought it was one of the loveliest places on earth.</p></div>
+<div class="card"><h3>Volcanic Soil</h3><p>Old eruptions had left deep, rich soil that held winter rain through the dry summer. Farmers could grow several crops a year.</p></div>
+<div class="card"><h3>Wine and Oil</h3><p>Vines covered the slopes of Vesuvius and olives grew on rockier ground. Wine, olive oil and fruit made local landowners rich.</p></div>
+<div class="card"><h3>On a Lava Spur</h3><p>Pompeii sits on a ridge of old lava about 25–40 m above sea level. It overlooked the mouth of the Sarno River and caught the sea breeze.</p></div>
+<div class="card"><h3>A River Port</h3><p>The Sarno was navigable, so Pompeii was the port for inland towns like Nuceria and Nola. Goods came in and out by sea and by road.</p></div>
+<div class="card"><h3>Gifts from the Volcano</h3><p>Volcanic stone was everywhere: lava for paving and millstones, and tufa (compacted ash) for building. The Roman writer Cato even bought an olive press made at Pompeii.</p></div>
+<div class="card"><h3>The Bay of Naples</h3><p>The bay was full of fish. Pompeii was famous for <i>garum</i>, a fish sauce. The Roman fleet was based across the bay at Misenum.</p></div>
+<div class="card"><h3>Rich Neighbours</h3><p>Senators, businessmen and even the imperial family built seaside villas around the bay. It was the Roman holiday coast.</p></div>
+</div>
+<div class="strip"><figure><img src="../img/s1_p007_01.jpg" alt="The Marina Gate. The steep climb up to it shows how Pompeii sits high on its spur. Polygraphia p 7." loading="lazy"><figcaption>The Marina Gate. The steep climb up to it shows how Pompeii sits high on its spur. Polygraphia p 7.</figcaption></figure><figure><img src="../img/s1_p006_02.jpg" alt="Looking over the town near the Marina Gate. Polygraphia p 6." loading="lazy"><figcaption>Looking over the town near the Marina Gate. Polygraphia p 6.</figcaption></figure></div>
+<div class="task"><h3>Pause and think</h3><p>Pliny the Elder praised Campania as “nature in a happy mood”. Explain why the same thing that made Campania so fertile also made it dangerous.</p>
+<details><summary>Show a possible answer</summary><div class="ans"><p>The rich soil and building stone came from old volcanic eruptions. So the land was fertile because Vesuvius had erupted before, and it could erupt again. Nobody at the time made that link: they had no record of any earlier eruption.</p></div></details></div>
+<div class="task"><h3>Aotearoa link</h3><p>We live on volcanic land too. Think of the dairy farms around Taranaki, or the buried village of Te Wairoa after Mt Tarawera erupted in 1886. Why do people keep farming and building near volcanoes?</p></div>
+<div class="recall"><b>Please recall</b><p>Give three reasons why Campania was called <i>felix</i>.</p><button class="fbtn" aria-expanded="false" aria-controls="r1">Show answer</button><div class="ans" id="r1" hidden><p>Any three: rich volcanic soil that grew several crops a year; vines and olives for wine and oil; a mild climate and sea breezes; a navigable river and harbours for trade; fish from the bay; good building stone.</p></div></div>
+</section>
+
+<section id="story"><h2>Who lived here? A short history</h2><p class="def">Outline how Pompeii went from an Oscan settlement to a Roman colony.</p>
+<div class="two"><div class="prose">
+<p>Now, Pompeii was not a Roman town to begin with. The first people here were the Oscans, a local Italian people, and the earliest buildings date to the 6th century BC. The oldest part of town is the south-west corner, around the Triangular Forum and the Temple of Apollo. Look on the map in the next section: you can see the streets there are a tangle, not a neat grid.</p>
+<p>So, lots of neighbours wanted a piece of Pompeii. Greek colonies like Naples and Cumae were just up the coast, and you can see their influence in the old Doric temple in the Triangular Forum. The Etruscans had a turn of influence too. Then in the 5th century BC the Samnites, a tough mountain people, took over Campania. Under the Samnites Pompeii grew, and many of the grand stone buildings and houses (think the House of the Faun) were built in this “Samnite” period.</p>
+<p>Rome won the Samnite Wars, and by about 290 BC Pompeii was Rome’s ally. Allies fought for Rome but did not get Roman citizenship. Pause. Think about that for a moment: you send your sons to die in Rome’s wars, but you cannot vote in Rome. In 91 BC the Italian allies rebelled (the Social War) and Pompeii joined them. Bad call. In 89 BC the Roman general Sulla besieged the town. You can still see the dents from his artillery on the northern walls.</p>
+<p>In 80 BC Sulla’s nephew settled Roman army veterans here and made Pompeii a Roman colony with a very long name: <i>Colonia Cornelia Veneria Pompeianorum</i> (Cornelius was Sulla’s family name, and Venus was his favourite goddess). Latin replaced Oscan in public life, and the new Roman families took over the town council. Awkward neighbours, I would say. So, in short: Oscan roots, a Greek flavour, Samnite money, and then Roman rule.</p>
+</div>
+<div><h3>Timeline</h3><ol class="tl">
+<li><b>6th c. BC</b><span>Earliest buildings of the Oscan town; Doric temple in the Triangular Forum</span></li>
+<li><b>5th c. BC</b><span>Samnites take over Campania</span></li>
+<li><b>c. 290 BC</b><span>Pompeii becomes an ally of Rome after the Samnite Wars</span></li>
+<li><b>91–89 BC</b><span>Social War; Sulla besieges Pompeii in 89</span></li>
+<li><b>80 BC</b><span>Roman colony founded; veterans settled</span></li>
+<li><b>c. 30–20 BC</b><span>The Aqua Augusta brings running water</span></li>
+<li><b>AD 59</b><span>Riot in the Amphitheatre (more in 1.7)</span></li>
+<li><b>AD 62</b><span>Great earthquake (5 February)</span></li>
+<li><b>AD 79</b><span>Vesuvius erupts</span></li>
+</ol></div></div>
+<div class="recall"><b>Please recall</b><p>What happened to Pompeii in 89 BC and 80 BC, and why did it matter?</p><button class="fbtn" aria-expanded="false" aria-controls="r2">Show answer</button><div class="ans" id="r2" hidden><p>In 89 BC Sulla besieged and captured Pompeii because it had joined the allies’ revolt in the Social War. In 80 BC it was made a Roman colony and veterans were settled there, so Latin and Roman families took over public life.</p></div></div>
+</section>
+
+<section id="map"><h2>Label the map</h2><p class="def">North is at the top. The labels are hidden. Tap a word, then tap the box where it belongs. Tap a filled box to send its word back. (The yellow labels are houses you will meet in Path 2.)</p>
+<div class="stage map"><div class="planbox wide" id="plan"><img src="../img/sg_map_blank.jpg" alt="Colour map of Pompeii inside its walls, north at the top"><button class="slot" data-a="unexcavated area" style="left:74.0%;top:17.4%;width:14.5%;height:4.6%" aria-label="Empty label 1"></button><button class="slot" data-a="Nola Gate" style="left:88.9%;top:18.8%;width:11.9%;height:4.6%" aria-label="Empty label 2"></button><button class="slot" data-a="Vesuvius Gate" style="left:32.7%;top:21.1%;width:12.4%;height:4.8%" aria-label="Empty label 3"></button><button class="slot" data-a="Amphitheatre" style="left:93.0%;top:31.3%;width:11.9%;height:4.8%" aria-label="Empty label 4"></button><button class="slot" data-a="necropolis" style="left:20.1%;top:34.8%;width:11.9%;height:4.8%" aria-label="Empty label 5"></button><button class="slot" data-a="Large Palaestra" style="left:93.2%;top:53.8%;width:12.4%;height:5.2%" aria-label="Empty label 6"></button><button class="slot" data-a="Herculaneum Gate" style="left:16.3%;top:59.1%;width:14.7%;height:4.5%" aria-label="Empty label 7"></button><button class="slot" data-a="necropolis" style="left:89.0%;top:75.1%;width:11.9%;height:5.2%" aria-label="Empty label 8"></button><button class="slot" data-a="Stabian Gate" style="left:72.2%;top:80.7%;width:11.9%;height:4.8%" aria-label="Empty label 9"></button><button class="slot" data-a="Marina Gate" style="left:23.2%;top:84.9%;width:11.9%;height:4.8%" aria-label="Empty label 10"></button><button class="slot" data-a="Forum" style="left:46.7%;top:85.0%;width:11.9%;height:4.7%" aria-label="Empty label 11"></button><button class="slot" data-a="theatres" style="left:73.5%;top:90.4%;width:23.6%;height:5.2%" aria-label="Empty label 12"></button><button class="slot" data-a="Temple of Venus" style="left:39.1%;top:92.7%;width:14.2%;height:5.2%" aria-label="Empty label 13"></button><button class="slot" data-a="Triangular Forum" style="left:55.2%;top:93.0%;width:14.1%;height:5.1%" aria-label="Empty label 14"></button></div>
+<div class="side"><h3>Word bank</h3><div class="bank" id="bank"></div>
+<div class="row"><button class="btn solid" id="check">Check my labels</button><button class="btn" id="reset">Start again</button><button class="btn" id="show">Show answers</button></div>
+<p class="msg" id="msg" aria-live="polite"></p>
+<div class="task"><h3>Clues</h3><p>Gates are named after the town their road leads to. The <i>necropolis</i> (“city of the dead”) is outside the walls, because Romans buried their dead outside town. The brown patches have never been dug.</p></div>
+<p class="cap">Map: study guide, opening map page.</p></div></div>
+<div class="cards" style="margin-top:24px">
+<div class="card"><h3>The Walls</h3><p>A wall about 3.2 km long ran round the town, following the edge of the lava spur. By AD 79 Pompeii had been at peace for a long time, and houses were built over parts of it.</p></div>
+<div class="card"><h3>The Gates</h3><p>Seven or eight gates each took a road out to a neighbour: Herculaneum, Nola, Nuceria, Stabiae, the sea (Marina). The Marina Gate was a steep climb up from the port.</p></div>
+<div class="card"><h3>Not a Neat Grid</h3><p>Roman towns usually had a strict grid. Pompeii’s old south-west core is irregular, and the later areas to the north and east are more regular. No road runs straight from a gate to the Forum.</p></div>
+<div class="card"><h3>Where the Public Buildings Are</h3><p>The Forum is the centre of government and religion. The theatres sit by the old Triangular Forum. The Amphitheatre and Large Palaestra fill the far south-east corner. Baths are spread through town.</p></div>
+</div>
+<details style="max-width:640px"><summary>After the activity: compare with the book’s plan of the walls and gates</summary><figure style="margin:8px 0 0"><img src="../img/s1_p006_01.jpg" alt="Black and white plan of Pompeii showing the walls and eight gates" loading="lazy" style="width:100%;border-radius:10px;display:block"><figcaption>The book’s plan names eight gates, including the Capuan and Sarnian Gates. Polygraphia p 6.</figcaption></figure></details>
+</section>
+
+<section id="streets"><h2>Streets, stepping stones and water</h2><p class="def">Understand how the streets and water supply worked, and what they tell us about daily life.</p>
+<div class="walk">
+<div class="card"><img src="../img/s1_p087_02.jpg" alt="Via dell’Abbondanza with stepping stones and a fountain" loading="lazy"><h3>Stepping Stones</h3><p>Big blocks crossed the road so you could keep your feet out of the mud and sewage. Carts drove between them, so the gaps tell us the width of a cart’s wheels.</p></div>
+<div class="card"><img src="../img/s1_p057_01.jpg" alt="A narrow street with raised pavements" loading="lazy"><h3>Raised Pavements</h3><p>Footpaths stood well above the road. That is because the road was also the drain: rainwater and waste ran down it towards the lower, southern side of town.</p></div>
+<div class="card"><img src="../img/s1_p030_02.jpg" alt="A paved street leading to an arch" loading="lazy"><h3>Lava Paving and Ruts</h3><p>Roads were paved with hard grey lava blocks. Centuries of iron-rimmed cart wheels wore deep ruts into them. Some streets were blocked off so carts could not get in.</p></div>
+<div class="card"><img src="../img/sg26_street.jpg" alt="A street corner with a public fountain" loading="lazy"><h3>Fountains on Every Corner</h3><p>Over 40 public fountains stood at street corners. Most people were only a short walk from one. If you had no piped water at home, this is where you (or your slave) filled the jug.</p></div>
+</div>
+<div class="cards" style="margin-top:14px">
+<div class="card"><h3>The Aqua Augusta</h3><p>In the time of Augustus an aqueduct was built to carry water from springs in the hills near Serino to the towns of the bay. A branch reached Pompeii.</p></div>
+<div class="card"><h3>The Water Castle</h3><p>Water entered at the highest point of town, beside the Vesuvius Gate, into the <i>castellum aquae</i>. There it was split into three channels.</p></div>
+<div class="card"><h3>Water Towers</h3><p>Pipes ran to tall towers with lead tanks on top. These kept the pressure steady for fountains, baths and the houses that paid for a private supply. One reservoir sat on top of an arch beside the Forum.</p></div>
+<div class="card"><h3>Who Got Water First?</h3><p>The writer Vitruvius says a three-way split let a town feed fountains first, then baths, then private houses. Whether Pompeii’s really worked that way is still argued about.</p></div>
+</div>
+<div class="task"><h3>So, in short…</h3><p>Before the aqueduct, Pompeians relied on wells and rainwater tanks. Explain how running water changed public life in the town. Think about the baths, the fountains and the houses of the rich.</p>
+<details><summary>Show possible ideas</summary><div class="ans"><p>Running water let the town build bigger baths and keep them full, put fountains on street corners for everyone, and let wealthy owners add pools and fountains to their gardens to show off. Water became a sign of status as well as a necessity.</p></div></details></div>
+<div class="recall"><b>Please recall</b><p>Why were Pompeii’s pavements raised so high above the road?</p><button class="fbtn" aria-expanded="false" aria-controls="r3">Show answer</button><div class="ans" id="r3" hidden><p>The road doubled as a drain. Rainwater and waste ran down it, so the raised pavements and stepping stones kept people’s feet clean and dry.</p></div></div>
+</section>
+
+<section id="eruption"><h2>AD 79: the giant wakes up</h2><p class="def">Outline what happened during the eruption and how it buried the town.</p>
+<div class="cards">
+<div class="card"><h3>A Warning in AD 62</h3><p>On 5 February AD 62 a huge earthquake wrecked much of Pompeii. The philosopher Seneca wrote about it. The banker Caecilius Jucundus had the Temple of Jupiter shown tumbling on a carving in his house shrine.</p></div>
+<div class="card"><h3>Still Rebuilding</h3><p>Seventeen years later many buildings were still being repaired. Some families had left; builders, artisans and tenants moved in (remember the House of Pansa in 2.4).</p></div>
+<div class="card"><h3>Day 1: The Column</h3><p>Around 1 pm the top of Vesuvius blew out. A column of ash and pumice shot about 30 km high. The wind pushed it south-east, straight over Pompeii.</p></div>
+<div class="card"><h3>Raining Stones</h3><p>Pumice fell on Pompeii for about 18 hours, piling up nearly 3 m deep. Roofs collapsed under the weight. Most people fled during this time.</p></div>
+<div class="card"><h3>Day 2: The Surges</h3><p>In the night the column collapsed into avalanches of hot gas, ash and rock (pyroclastic surges). The first buried Herculaneum after midnight. Early next morning they swept through Pompeii.</p></div>
+<div class="card"><h3>Who Died?</h3><p>Anyone still in town was killed almost instantly by the heat. About 1,150 bodies have been found at Pompeii so far, many caught trying to escape.</p></div>
+<div class="card"><h3>Buried and Kept</h3><p>Pompeii ended up under about 4–6 m of pumice and ash, Herculaneum under about 20 m. The disaster that killed the town also preserved it.</p></div>
+<div class="card"><h3>The Casts</h3><p>Bodies rotted away and left hollows in the hardened ash. From 1863 excavators poured plaster into the hollows to make casts of the victims (more in 1.2).</p></div>
+</div>
+<div class="strip"><figure><img src="../img/sg04_cast.jpg" alt="Plaster cast of a Pompeian caught in the ash. Study guide, opening spread." loading="lazy"><figcaption>Plaster cast of a Pompeian caught in the ash. Study guide, opening spread.</figcaption></figure><figure><img src="../img/sg04_herculaneum.jpg" alt="A street in Herculaneum, where the upper floors and timber balconies survived. Study guide, opening spread." loading="lazy"><figcaption>A street in Herculaneum, where the upper floors and timber balconies survived. Study guide, opening spread.</figcaption></figure></div>
+<div class="task"><h3>Put the eruption in order</h3><p>Tap the events in the order they happened. Tap one in your list to send it back.</p>
+<script type="application/json" id="erdata">["For several days, small earth tremors shake Campania", "About 1 pm: a column of ash and pumice shoots about 30 km into the sky", "Pumice and ash rain down on Pompeii all afternoon and night", "Roofs collapse under the weight of pumice", "After midnight: the first surge of hot gas and ash buries Herculaneum", "Early next morning: surges sweep through Pompeii and kill everyone still there"]</script>
+<div class="bank col" id="bank3"></div>
+<ol class="order" id="ord"></ol>
+<div class="row"><button class="btn solid" id="check3">Check my order</button><button class="btn" id="reset3">Start again</button></div><p class="msg" id="msg3" aria-live="polite"></p></div>
+<div class="recall"><b>Please recall</b><p>Why did Pompeii and Herculaneum end up under such different depths of material?</p><button class="fbtn" aria-expanded="false" aria-controls="r4">Show answer</button><div class="ans" id="r4" hidden><p>The wind blew the ash and pumice column south-east over Pompeii, so Pompeii was buried mainly by falling pumice and ash (4–6 m). Herculaneum was upwind and got little pumice, but it was much closer to the volcano and was buried by surges and flows about 20 m deep.</p></div></div>
+</section>
+
+<section id="pliny"><h2>Reading the evidence: Pliny the Younger</h2><p class="def">Unpack the only eyewitness account of the eruption, and test how reliable it is.</p>
+<div class="two"><div>
+<blockquote class="src">“A cloud was rising, and from far off you could not tell from which mountain (later we knew it was Vesuvius). Its shape was most like an umbrella pine. It shot up high into the sky on a kind of trunk and then spread out into branches. Sometimes it was white, sometimes dirty and blotchy, depending on whether it carried earth or ash.”<cite>Pliny the Younger, Letters 6.16. Our own translation.</cite></blockquote>
+<blockquote class="src">“You could hear women shrieking, babies wailing and men shouting. Some were calling for their parents, others for their children or husbands and wives, trying to recognise them by their voices. Many raised their hands to the gods, but more believed there were no gods left, and that this was the last, eternal night of the world.”<cite>Pliny the Younger, Letters 6.20. Our own translation.</cite></blockquote>
+<div class="prose"><h3>So what does this show us?</h3>
+<p>Now, meet our friend Pliny the Younger. He was 17 in AD 79, staying with his mother and his uncle at Misenum, across the bay. His uncle, Pliny the Elder (the man who loved Campania so much), was admiral of the fleet there. He sailed towards the eruption to rescue friends and to get a better look, and he died on the beach at Stabiae. About 25 years later the historian Tacitus asked the nephew what happened, and Pliny wrote two letters back.</p>
+<p>The first letter gives us the famous “umbrella pine” cloud. Volcanologists still call this kind of eruption “Plinian” after him. That is a pretty good sign his description is accurate. The second letter is about his own escape with his mother, in the dark and the falling ash, with crowds panicking around them. Notice that people did not just pray: many thought the gods were gone. Pause. Think about what that tells us about how terrifying this was for people who had no idea what a volcano was.</p>
+<p>But be careful. Pliny wrote long after the event, he was writing for a famous historian, and he wanted to make his uncle look like a hero (and, let’s be honest, himself look calm and brave). So we trust the details the science backs up, and we question the bits that make the Plinys look good. That is source criticism.</p></div></div>
+<div><figure><img src="../img/s1_p015_02.jpg" alt="The Forum looking south, with the mountains of the Sorrentine peninsula behind. Polygraphia p 15." loading="lazy"><figcaption>The Forum looking south, with the mountains of the Sorrentine peninsula behind. Polygraphia p 15.</figcaption></figure>
+<div class="task" style="margin-top:0"><h3>Questions</h3>
+<details><summary>1. Why is Pliny’s account so valuable?</summary><div class="ans"><p>It is the only eyewitness account of the eruption that survives. Its description of the cloud matches what volcanologists know about this kind of eruption.</p></div></details>
+<details><summary>2. Give two reasons to be cautious about it.</summary><div class="ans"><p>He wrote about 25 years later, from memory. He was writing for Tacitus to make his uncle look heroic, and he presents himself well. He was also at Misenum, about 30 km away, not in Pompeii.</p></div></details>
+<details><summary>3. What does Letter 6.20 suggest about Roman religion in a crisis?</summary><div class="ans"><p>Some prayed to the gods, but many believed the gods had abandoned the world or no longer existed. A disaster like this could shake people’s faith that the gods protected them.</p></div></details></div>
+<div class="task"><h3>When exactly? A puzzle</h3><p>Most copies of Pliny’s letter give the date as 24 August. But excavators found autumn fruit like pomegranates, braziers for heating, and wine already sealed in jars. Then in 2018 a charcoal scribble was found on a wall in a house being redecorated, dated to the equivalent of 17 October. Charcoal fades fast, so it was probably written in AD 79. Many experts now think the eruption was on 24 October.</p>
+<details><summary>Which date do you find more convincing, and why?</summary><div class="ans"><p>There is no single right answer. The October date is supported by several kinds of archaeological evidence, while the August date depends on copies of a text that were made by hand for centuries and could easily have been miscopied. Either way, you need to explain what evidence supports your choice.</p></div></details></div></div></div>
+</section>
+
+<section id="interp"><h2>Interpreting the town</h2><p class="def">For each image, say what it shows. Then explain what it tells us about life in Pompeii. Check yourself after you have written your answer.</p>
+<div class="abcd">
+<div class="card"><img src="../img/s1_p087_02.jpg" alt="Image A" loading="lazy"><span class="L">A</span><details><summary>Check A</summary><div class="ans"><p>Stepping stones across the Via dell’Abbondanza, with raised pavements and a fountain beyond. The road was also a drain, and the town supplied public water.</p></div></details></div>
+<div class="card"><img src="../img/sg04_graffiti.jpg" alt="Image B" loading="lazy"><span class="L">B</span><details><summary>Check B</summary><div class="ans"><p>Painted election notices. Ordinary residents took part in local politics, and the town was run by elected magistrates (more in 1.4).</p></div></details></div>
+<div class="card"><img src="../img/s1_p007_01.jpg" alt="Image C" loading="lazy"><span class="L">C</span><details><summary>Check C</summary><div class="ans"><p>The Marina Gate, up a steep slope from the port. It shows Pompeii sat high on a lava spur, and that trade came up from the sea and the Sarno River.</p></div></details></div>
+<div class="card"><img src="../img/sg04_cast.jpg" alt="Image D" loading="lazy"><span class="L">D</span><details><summary>Check D</summary><div class="ans"><p>A plaster cast of a victim. It shows the people who did not or could not escape, killed by the surges on the second day.</p></div></details></div>
+</div>
+<p class="cap">A, C: Polygraphia pp 87, 7. B, D: study guide, opening spread.</p>
+</section>
+
+<section id="writing"><h2>Writing</h2><p class="def">Explain how Pompeii’s setting shaped both its wealth and its destruction.</p>
+<div class="task" style="margin-top:0"><h3>Question</h3><p style="font-size:18px">Outline the setting of Pompeii and explain how Vesuvius both made the town prosperous and destroyed it in AD 79. Use at least one primary source.</p></div>
+<div class="steps">
+<div class="card"><h3>Point</h3><p>Make one clear point: the soil, the port, the stone, the earthquake, the eruption.</p></div>
+<div class="card"><h3>Evidence</h3><p>Give a fact, a feature or a source. Use a date and a Latin term if you can (e.g. <i>Campania felix</i>, Letters 6.16).</p></div>
+<div class="card"><h3>Explain</h3><p>What does it show about life in Pompeii, or about how the town was lost?</p></div>
+<div class="card"><h3>Link</h3><p>Connect back to the question: how did the volcano give and take away?</p></div>
+</div>
+<h3 style="margin-top:22px">Word bank</h3>
+<ul class="words"><li>Campania felix</li><li>Oscans</li><li>Samnites</li><li>Social War</li><li>Sulla</li><li>colonia</li><li>Sarno</li><li>tufa</li><li>necropolis</li><li>Aqua Augusta</li><li>castellum aquae</li><li>stepping stones</li><li>pumice</li><li>pyroclastic surge</li><li>Plinian eruption</li><li>Pliny the Younger</li><li>Tacitus</li></ul>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">Next on Path 1</h2>
+<div class="links"><a href="../index.html#p1"><b>1.2 Digging Up Pompeii</b><span>Tunnels, Fiorelli and the casts. Notes coming.</span></a><a href="../index.html#p1"><b>1.4 The Forum</b><span>Politics, law and trade. Notes coming.</span></a><a href="../index.html"><b>Unit home</b><span>All three paths and the plan.</span></a></div>
+</section>
+</main>
+<footer class="wrap foot"><p>Images: Pompeii: Public Architecture; Domestic Architecture (Polygraphia, 2012), pp 6–7, 15, 30, 57, 87, and Pompeii study guide (Artus), opening map and spread, p 26. Pliny’s letters translated from the Latin for this page. Facts synthesised from these and the unit’s other sources.</p><p>Gisborne Girls’ High School · Classical Studies · Crusty Old Buildings</p></footer>
+<script>
+{
+for(const b of document.querySelectorAll('.fbtn')){b.addEventListener('click',()=>{const a=document.getElementById(b.getAttribute('aria-controls'));const open=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!open));a.hidden=open;b.textContent=open?'Show answer':'Hide answer';});}
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuffle=(a,seed)=>{const b=a.slice();let s=seed;for(let i=b.length-1;i>0;i--){s=s*16807%2147483647;const j=s%(i+1);[b[i],b[j]]=[b[j],b[i]];}return b;};
+/* label the map */
+const slots=[...document.querySelectorAll('#plan .slot')];
+const bank=document.getElementById('bank'),msg=document.getElementById('msg');
+const words=slots.map(s=>s.dataset.a);
+let sel=null;
+const drawBank=()=>{const used=slots.map(s=>s.dataset.v).filter(Boolean);
+const left=shuffle(words,11);for(const u of used){const i=left.indexOf(u);if(i>-1)left.splice(i,1);}
+bank.innerHTML=left.map(w=>`<button class="chip${w===sel?' sel':''}" data-w="${esc(w)}">${esc(w)}</button>`).join('')||'<span class="cap">All words placed. Now check your labels.</span>';
+for(const c of bank.querySelectorAll('.chip'))c.addEventListener('click',()=>{sel=sel===c.dataset.w?null:c.dataset.w;drawBank();});};
+const clearMarks=()=>{for(const s of slots)s.classList.remove('ok','no');msg.textContent='';};
+slots.forEach((s,i)=>s.addEventListener('click',()=>{clearMarks();
+if(sel){if(s.dataset.v)delete s.dataset.v;s.dataset.v=sel;s.textContent=sel;s.classList.add('filled');s.setAttribute('aria-label','Label '+(i+1)+': '+sel);sel=null;}
+else if(s.dataset.v){delete s.dataset.v;s.textContent='';s.classList.remove('filled');s.setAttribute('aria-label','Empty label '+(i+1));}
+drawBank();}));
+document.getElementById('check').addEventListener('click',()=>{let n=0;for(const s of slots){s.classList.remove('ok','no');if(s.dataset.v){const ok=s.dataset.v===s.dataset.a;s.classList.add(ok?'ok':'no');if(ok)n++;}}msg.textContent=`${n} of ${slots.length} correct.`+(n===slots.length?' Ka pai! You could find your way round Pompeii.':' Tap a red box to take its word back.');});
+document.getElementById('reset').addEventListener('click',()=>{for(const s of slots){delete s.dataset.v;s.textContent='';s.classList.remove('filled','ok','no');}sel=null;msg.textContent='';drawBank();});
+document.getElementById('show').addEventListener('click',()=>{for(const s of slots){s.dataset.v=s.dataset.a;s.textContent=s.dataset.a;s.classList.add('filled');s.classList.remove('no');s.classList.add('ok');}sel=null;msg.textContent='All answers shown.';drawBank();});
+drawBank();
+/* put the eruption in order */
+const RIGHT=JSON.parse(document.getElementById('erdata').textContent);
+const bank3=document.getElementById('bank3'),ord=document.getElementById('ord'),msg3=document.getElementById('msg3');
+let picked=[];
+const draw3=()=>{const left=shuffle(RIGHT,5).filter(x=>!picked.includes(x));
+bank3.innerHTML=left.map(x=>`<button class="chip" data-x="${esc(x)}">${esc(x)}</button>`).join('')||'<span class="cap">All placed. Now check your order.</span>';
+ord.innerHTML=picked.map(x=>`<li><button data-x="${esc(x)}" aria-label="Remove: ${esc(x)}">${esc(x)}</button></li>`).join('');
+for(const c of bank3.querySelectorAll('.chip'))c.addEventListener('click',()=>{picked.push(c.dataset.x);msg3.textContent='';draw3();});
+for(const c of ord.querySelectorAll('button'))c.addEventListener('click',()=>{picked=picked.filter(x=>x!==c.dataset.x);msg3.textContent='';draw3();});};
+document.getElementById('check3').addEventListener('click',()=>{let n=0;ord.querySelectorAll('button').forEach((b,i)=>{const ok=b.dataset.x===RIGHT[i];b.classList.add(ok?'ok':'no');if(ok)n++;});msg3.textContent=`${n} of ${RIGHT.length} in the right place.`+(n===RIGHT.length?' Spot on.':' Tap a red one to send it back.');});
+document.getElementById('reset3').addEventListener('click',()=>{picked=[];msg3.textContent='';draw3();});
+draw3();
+
+}
+</script></body></html>
