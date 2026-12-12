@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1.8 Streets, Shops and Tombs · Crusty Old Buildings</title>
+<meta name="description" content="Notes page for topic 1.8 of Crusty Old Buildings: what Pompeii’s streets, shops, bars, bakeries, workshops and tombs show about ordinary Pompeians. Pavements and stepping stones, rented shops, thermopolia, bread, fullers and garum, inns, and the cemeteries outside the gates, with a rental notice, Pliny on garum, the Twelve Tables and the epitaph of Naevoleia Tyche. Students label a street, put bread-making in order, sort what belonged inside and outside the walls, interpret photos and plan an extended answer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+<style>
+/* VOICE: Nic's own classroom voice, calm pages for Year 12 to read and do
+   IDEA: a Pompeian wall: plaster ground, red panels, black dado, ochre trim
+   PICTURE: real photos and plans from the Polygraphia book and the Artus guide
+   COLOUR and TYPE: Pompeian red #8b2e1f, ash black #1b1714, ochre #c9962f on lime plaster; Marcellus titles, Arial reading
+   LAYOUT: brand bar, sticky section pills, hero with photo, card grids, activities beside their pictures */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe6,#17130f);--ink:light-dark(#1b1714,#f1e9dc);--red:#8b2e1f;--hot:light-dark(#8b2e1f,#e27a62);--ochre:#c9962f;--ash:#1b1714;--mute:light-dark(#5e5248,#b8ab9b);--panel:light-dark(#fffaf2,#211b16);--line:light-dark(#d6c8b4,#3d342c);--tint:light-dark(#f7e6d0,#2a2019)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+img{max-width:100%}
+.top{background:var(--ash);color:#f1e9dc;border-bottom:6px solid var(--red)}
+.tin{max-width:1360px;margin:0 auto;padding:12px max(3vw,16px) 10px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.brand{font:22px Marcellus,Georgia,serif;letter-spacing:.5px;color:#f1e9dc;text-decoration:none}
+.brand b{color:var(--ochre);font-weight:400}
+.brand span{display:block;font:13px Arial,sans-serif;color:#b8ab9b;letter-spacing:0}
+.toplinks{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.toplinks a{color:#f1e9dc}
+.secnav{position:sticky;top:0;z-index:10;background:#2a1f19;border-bottom:1px solid #3d342c}
+.secin{max-width:1360px;margin:0 auto;padding:8px max(3vw,16px);display:flex;gap:6px;flex-wrap:wrap}
+.secnav a{color:#f1e9dc;text-decoration:none;font-size:13px;padding:7px 14px;border:1px solid #53463c;border-radius:999px}
+.secnav a:hover{border-color:var(--ochre)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+section{padding:clamp(36px,5vw,64px) 0;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:14px;font-weight:700;color:var(--hot);margin:0 0 6px}
+h1{font:clamp(40px,6vw,68px)/1.02 Marcellus,Georgia,serif;margin:0 0 12px;text-wrap:balance;letter-spacing:-.01em}
+h2{font:clamp(28px,3.4vw,40px)/1.1 Marcellus,Georgia,serif;margin:0 0 10px;text-wrap:balance}
+h3{font:21px/1.2 Marcellus,Georgia,serif;margin:0 0 6px;color:var(--hot)}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:62ch;margin:0 0 18px}
+.def{max-width:72ch;color:var(--mute);margin:0 0 22px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero figure{margin:0}
+.hero img{width:100%;border-radius:14px;display:block;border-bottom:10px solid var(--red)}
+figcaption,.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.hook{background:var(--ash);color:#f1e9dc;border-radius:14px;padding:18px 22px;margin:18px 0 0;border-left:8px solid var(--red)}
+.hook b{color:var(--ochre);font:22px Marcellus,Georgia,serif;display:block;margin-bottom:4px}
+.hook p{margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:30px}
+.facts div{border-top:3px solid var(--red);padding-top:8px}
+.facts b{display:block;font:24px Marcellus,Georgia,serif}
+.facts span{font-size:14px;color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card p{margin:0}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.strip figure{margin:0}
+.strip img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block}
+.recall{margin-top:24px;border:2px dashed var(--red);border-radius:14px;padding:14px 18px;max-width:780px}
+.recall b{display:block;font-size:14px;color:var(--hot)}
+.recall p{margin:4px 0 0;font-size:17px}
+.fbtn,.btn{margin-top:10px;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--red);background:transparent;color:var(--ink);font:700 15px Arial,sans-serif;cursor:pointer}
+.fbtn[aria-expanded=true],.btn.solid{background:var(--red);color:#fff}
+.ans{margin-top:12px;background:var(--panel);border-radius:10px;padding:12px 14px;border-left:4px solid var(--red)}
+.ans p{margin:0}
+@media(prefers-reduced-motion:no-preference){.ans:not([hidden]){animation:flipin .45s ease}@keyframes flipin{from{transform:perspective(600px) rotateX(-80deg);opacity:0}to{transform:none;opacity:1}}}
+.task{background:var(--tint);border-radius:12px;padding:16px 18px;margin-top:20px}
+.task h3{margin-bottom:4px}
+.task p,.task ol{margin:0}
+details{margin-top:10px}
+summary{cursor:pointer;font-weight:700;color:var(--hot);min-height:32px}
+details .ans{margin-top:6px}
+main a{color:var(--hot);font-weight:700}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.foot{padding:28px 0 44px;font-size:13px;color:var(--mute)}
+.foot p{margin:0 0 6px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.secin{flex-wrap:nowrap;overflow-x:auto}.secnav a{flex:none}}
+
+.top .tin{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);gap:18px 28px;align-items:start;padding-top:14px;padding-bottom:14px}
+.brandbox .toplinks{margin-top:10px}
+.lanes{display:grid;gap:8px;min-width:0}
+.lane{border-radius:12px;padding:6px 12px 4px;border:1px solid #4a3d33;overflow-x:auto}
+.lane.p1{background:#8b2e1f;border-color:#b04a36;--lc:#f6e3c7;--lt:#f6e3c7;--cbg:#8b2e1f}
+.lane.p2{background:#1b1714;border-color:#5a4a3c;--lc:#c9962f;--lt:#e9c06a;--cbg:#1b1714}
+.lane.p3{background:#f4efe6;border-color:#d6c8b4;--lc:#1b1714;--lt:#1b1714;--cbg:#f4efe6}
+.lane .lt{display:block;font:700 12px Arial,sans-serif;color:var(--lt);text-decoration:none;margin:0 0 2px}
+.lane a.lt:hover{text-decoration:underline}
+.lrow{position:relative;height:40px;min-width:380px;display:flex}
+.lrow::before{content:"";position:absolute;left:0;right:0;top:13px;height:2px;background:var(--lc);opacity:.55}
+.grp{position:relative;display:flex;flex:var(--g) 1 0}
+.grp:first-child>i{left:auto;right:6px}
+.grp+.grp{border-left:1px dashed color-mix(in srgb,var(--lc) 50%,transparent)}
+.grp>i{position:absolute;left:6px;top:-15px;font:700 10px Arial,sans-serif;font-style:normal;color:var(--lt);opacity:.8}
+.pt{position:relative;flex:1 1 0;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--lt);font:700 11px Arial,sans-serif;padding-top:6px;outline:none}
+.pt::before{content:"";width:14px;height:14px;border-radius:50%;box-sizing:border-box;border:2px solid var(--lc);background:var(--cbg);position:relative;z-index:1}
+.pt.has::before{background:var(--lc)}
+.pt.here::before{width:20px;height:20px;margin-top:-3px;background:#c9962f;border:3px solid #fff3dc;box-shadow:0 0 0 2px #1b1714}
+.pt>b{margin-top:3px;font-weight:700;opacity:.75}.pt.has>b,.pt.here>b{opacity:1}
+.pt .tip{display:none;position:absolute;top:36px;left:50%;transform:translateX(-50%);z-index:30;width:max-content;max-width:240px;background:#fffaf2;color:#1b1714;border:1px solid #1b1714;border-radius:10px;padding:8px 10px;font:400 13px/1.35 Arial,sans-serif;text-align:left;box-shadow:0 6px 18px rgba(0,0,0,.25);white-space:normal}
+.pt .tip b{display:block;font-size:14px}.pt .tip em{color:#8b2e1f;font-style:normal;font-weight:700}
+.pt:hover .tip,.pt:focus-visible .tip{display:block}
+.pt:focus-visible::before{outline:3px solid #c9962f;outline-offset:2px}
+.pt.first .tip{left:0;transform:none}.pt.last .tip{left:auto;right:0;transform:none}
+.lane{overflow:visible}
+@media(max-width:900px){.top .tin{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.lrow{min-width:0}.pt{font-size:10px}.pt .tip{display:none!important}.grp>i{display:none}}
+
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:start}
+.planbox{position:relative;max-width:440px;margin:0 auto;width:100%}
+.planbox img{display:block;width:100%;border-radius:8px}
+.slot{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;background:#f6dcb8;border:2px dashed var(--red);border-radius:6px;color:#1b1714;font:700 12px/1.1 Arial,sans-serif;cursor:pointer;padding:0 2px;text-align:center;min-height:24px}
+.slot.hover,.slot:focus-visible{background:#ffe9a8;outline:none;border-style:solid}
+.slot.filled{border-style:solid;background:#fff3dc}
+.slot.ok{border-color:#2f7d32;background:#dff1dc}.slot.no{border-color:#b3261e;background:#f8dcd8}
+.side{position:sticky;top:72px}
+.bank{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border-radius:12px;background:var(--tint);margin:12px 0;min-height:60px}
+.chip{min-height:44px;padding:6px 14px;border-radius:999px;border:2px solid var(--ink);background:var(--panel);color:var(--ink);font:700 15px/1.2 Arial,sans-serif;cursor:pointer;user-select:none}
+.chip.sel{background:var(--red);border-color:var(--red);color:#fff}
+.chip.ok{border-color:#2f7d32;box-shadow:0 0 0 3px #2f7d3255}.chip.no{border-color:#b3261e;box-shadow:0 0 0 3px #b3261e55}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.msg{font-weight:700;min-height:1.6em;margin:8px 0 0}
+.bins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.bin{border:2px dashed var(--red);border-radius:12px;padding:10px;min-height:130px;background:var(--panel);cursor:pointer;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
+.bin h4{width:100%;margin:0 0 4px;font:19px Marcellus,Georgia,serif}
+.bin:focus-visible{outline:3px solid var(--ochre)}
+.walk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.walk .card img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;display:block;margin-bottom:10px}
+.ad{font:20px/1.5 Marcellus,Georgia,serif;background:var(--ash);color:#f1e9dc;border-left:10px solid var(--red);border-radius:12px;padding:22px 26px;margin:0}
+.ad cite{display:block;font:13px Arial,sans-serif;color:#b8ab9b;margin-top:10px;font-style:normal}
+.prose{max-width:70ch}
+.prose p{margin:0 0 14px}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.two figure{margin:0 0 14px}.two img{width:100%;border-radius:10px;display:block}
+.abcd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.abcd .card{position:relative}
+.abcd img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;display:block}
+.L{position:absolute;left:26px;top:26px;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 18px Arial}
+.abcd p{margin:10px 0 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:st;margin-top:16px}
+.steps .card{counter-increment:st}
+.steps h3::before{content:"Step " counter(st) ": "}
+.words{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:10px 0 0}
+.words li{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;font-size:14px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.links a{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;color:var(--ink)}
+.links a b{display:block;font:20px Marcellus,Georgia,serif;color:var(--hot)}
+.links a span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.stage,.two{grid-template-columns:minmax(0,1fr)}.side{position:static}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.abcd,.bins,.steps{grid-template-columns:minmax(0,1fr)}.slot{font-size:10px;min-height:20px}}
+
+.stage.map{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.planbox.wide{max-width:none}
+.planbox.wide .slot{font-size:11px;min-height:20px}
+.tl{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.tl li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--red);border-radius:10px;padding:10px 14px}
+.tl b{font:18px Marcellus,Georgia,serif;color:var(--hot)}
+.order{list-style:none;counter-reset:o;padding:0;margin:12px 0;display:grid;gap:8px;min-height:60px}
+.order li{counter-increment:o}
+.order button{width:100%;text-align:left;min-height:48px;padding:8px 14px 8px 50px;position:relative;border-radius:10px;border:2px solid var(--ink);background:var(--panel);color:var(--ink);font:700 15px/1.3 Arial,sans-serif;cursor:pointer}
+.order button::before{content:counter(o);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:14px}
+.order button.ok{border-color:#2f7d32;box-shadow:0 0 0 3px #2f7d3255}.order button.no{border-color:#b3261e;box-shadow:0 0 0 3px #b3261e55}
+.bank.col{flex-direction:column}.bank.col .chip{text-align:left;border-radius:12px}
+.src{font:19px/1.5 Marcellus,Georgia,serif;background:var(--ash);color:#f1e9dc;border-left:10px solid var(--red);border-radius:12px;padding:20px 24px;margin:0 0 16px}
+.src cite{display:block;font:13px Arial,sans-serif;color:#b8ab9b;margin-top:10px;font-style:normal}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style></head><body>
+<header class="top"><div class="tin"><div class="brandbox"><a class="brand" href="../index.html">GGHS <b>Classics</b> · Crusty Old Buildings<span>Pompeii: Architecture, Art and Social Life · Level 2</span></a>
+<nav class="toplinks" aria-label="Site"><a href="../index.html">Unit home</a><a href="../../y12/">Year 12</a></nav></div><nav class="lanes" aria-label="Where this page sits in Crusty Old Buildings"><div class="lane p1"><a class="lt" href="../1-1/index.html">Path 1 · Public Architecture</a><div class="lrow"><div class="grp" style="--g:8"><a class="pt first has" href="../1-1/index.html" aria-label="1.1 Campania and the Eruption, open this page"><b>1.1</b><span class="tip"><b>1.1 Campania and the Eruption</b>Outline the setting of Pompeii and what happened in AD 79<br><em>Open this page</em></span></a><a class="pt has" href="../1-2/index.html" aria-label="1.2 Digging Up Pompeii, open this page"><b>1.2</b><span class="tip"><b>1.2 Digging Up Pompeii</b>Explain how the site was excavated and what that means for the evidence<br><em>Open this page</em></span></a><a class="pt has" href="../1-3/index.html" aria-label="1.3 Building Materials and Techniques, open this page"><b>1.3</b><span class="tip"><b>1.3 Building Materials and Techniques</b>Explain how construction techniques enabled Pompeian buildings<br><em>Open this page</em></span></a><a class="pt has" href="../1-4/index.html" aria-label="1.4 The Forum: Politics, Law and Trade, open this page"><b>1.4</b><span class="tip"><b>1.4 The Forum: Politics, Law and Trade</b>Explain how the Forum&#x27;s buildings served government, justice and commerce<br><em>Open this page</em></span></a><a class="pt has" href="../1-5/index.html" aria-label="1.5 Temples and Public Religion, open this page"><b>1.5</b><span class="tip"><b>1.5 Temples and Public Religion</b>Describe the temples of Pompeii and the gods they served<br><em>Open this page</em></span></a><a class="pt has" href="../1-6/index.html" aria-label="1.6 The Baths, open this page"><b>1.6</b><span class="tip"><b>1.6 The Baths</b>Describe the design of Pompeii&#x27;s baths and the role of bathing in daily life<br><em>Open this page</em></span></a><a class="pt has" href="../1-7/index.html" aria-label="1.7 Theatres, Palaestrae and the Amphitheatre, open this page"><b>1.7</b><span class="tip"><b>1.7 Theatres, Palaestrae and the Amphitheatre</b>Explain how entertainment buildings reflected and reinforced rank<br><em>Open this page</em></span></a><span class="pt last here" tabindex="0" aria-label="1.8 Streets, Shops and Tombs, you are here" aria-current="page"><b>1.8</b><span class="tip"><b>1.8 Streets, Shops and Tombs</b>Explain what everyday commercial buildings and tombs show about ordinary Pompeians<br><em>You are here</em></span></span></div></div></div><div class="lane p2"><a class="lt" href="../2-4/index.html">Path 2 · Private Architecture</a><div class="lrow"><div class="grp" style="--g:8"><span class="pt first" tabindex="0" aria-label="2.1 The Roman Domus, coming soon"><b>2.1</b><span class="tip"><b>2.1 The Roman Domus</b>Label the parts of a Pompeian house and explain each room&#x27;s purpose<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.2 Early Atrium Houses, coming soon"><b>2.2</b><span class="tip"><b>2.2 Early Atrium Houses</b>Describe the traditional atrium house<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.3 The House of the Faun, coming soon"><b>2.3</b><span class="tip"><b>2.3 The House of the Faun</b>Explain how the largest house in Pompeii displayed its owner&#x27;s status<br><em>Coming soon</em></span></span><a class="pt has" href="../2-4/index.html" aria-label="2.4 The House of Pansa: an Insula, open this page"><b>2.4</b><span class="tip"><b>2.4 The House of Pansa: an Insula</b>Explain how one block housed rich and poor together<br><em>Open this page</em></span></a><span class="pt" tabindex="0" aria-label="2.5 Peristyle Houses, coming soon"><b>2.5</b><span class="tip"><b>2.5 Peristyle Houses</b>Explain how Greek-style gardens and dining rooms changed the house<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.6 Family Rooms, coming soon"><b>2.6</b><span class="tip"><b>2.6 Family Rooms</b>Describe what rooms tell us about women and children<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.7 The House of the Vettii, coming soon"><b>2.7</b><span class="tip"><b>2.7 The House of the Vettii</b>Analyse how freedmen used a house to claim status<br><em>Coming soon</em></span></span><span class="pt last" tabindex="0" aria-label="2.8 Garden Houses and Villas, coming soon"><b>2.8</b><span class="tip"><b>2.8 Garden Houses and Villas</b>Compare villas built for leisure with working villas<br><em>Coming soon</em></span></span></div></div></div><div class="lane p3"><span class="lt">Path 3 · Art Works</span><div class="lrow"><div class="grp" style="--g:5"><i>Mosaics</i><span class="pt first" tabindex="0" aria-label="3.1 How Mosaics Were Made, coming soon"><b>3.1</b><span class="tip"><b>3.1 How Mosaics Were Made</b>Explain the main mosaic techniques<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.2 Floors That Speak, coming soon"><b>3.2</b><span class="tip"><b>3.2 Floors That Speak</b>Explain how mosaics marked and decorated rooms<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.3 The Nilotic Mosaic, coming soon"><b>3.3</b><span class="tip"><b>3.3 The Nilotic Mosaic</b>Describe how the mosaic creates a scene of Egypt<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.4 The Alexander Mosaic, coming soon"><b>3.4</b><span class="tip"><b>3.4 The Alexander Mosaic</b>Analyse the composition and meaning of the Alexander Mosaic<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.5 People in Mosaic, coming soon"><b>3.5</b><span class="tip"><b>3.5 People in Mosaic</b>Explain how mosaic portraits and scenes present real and theatrical people<br><em>Coming soon</em></span></span></div><div class="grp" style="--g:6"><i>Frescoes</i><span class="pt" tabindex="0" aria-label="3.6 Fresco Technique, coming soon"><b>3.6</b><span class="tip"><b>3.6 Fresco Technique</b>Explain how a Pompeian fresco was made<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.7 The Four Styles, coming soon"><b>3.7</b><span class="tip"><b>3.7 The Four Styles</b>Identify and describe the four Pompeian styles<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.8 Myth on the Walls, coming soon"><b>3.8</b><span class="tip"><b>3.8 Myth on the Walls</b>Interpret the messages of the key mythological paintings<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.9 Landscapes and Sacred Scenes, coming soon"><b>3.9</b><span class="tip"><b>3.9 Landscapes and Sacred Scenes</b>Explain how painters created space and atmosphere<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.10 Terentius Neo and his Wife, coming soon"><b>3.10</b><span class="tip"><b>3.10 Terentius Neo and his Wife</b>Explain how a portrait presents a couple&#x27;s identity and status<br><em>Coming soon</em></span></span><span class="pt last" tabindex="0" aria-label="3.11 The Villa of the Mysteries Frieze, coming soon"><b>3.11</b><span class="tip"><b>3.11 The Villa of the Mysteries Frieze</b>Evaluate competing interpretations of the Dionysiac frieze<br><em>Coming soon</em></span></span></div></div></div></nav></div></header>
+<nav class="secnav" aria-label="On this page"><div class="secin"><a href="#overview">Overview</a><a href="#streets">Streets</a><a href="#shops">Shops and bars</a><a href="#making">Making things</a><a href="#services">Inns</a><a href="#tombs">Tombs</a><a href="#interp">Interpreting</a><a href="#writing">Writing</a></div></nav><main class="wrap">
+<section id="overview"><div class="hero"><div>
+<p class="eyebrow">Path 1 · Public Architecture · Topic 1.8</p>
+<h1>Streets, Shops and Tombs</h1>
+<p class="lead">Explain what everyday commercial buildings and tombs show about ordinary Pompeians.</p>
+<div class="hook"><b>Welcome, Profit!</b><p>Now, let’s pretend you are walking down the Via dell’Abbondanza on a weekday morning in AD 78. Carts rattle past. The bakery smells amazing, the laundry smells of something much worse, and the bar on the corner is already serving hot wine. One house even has <i>SALVE LUCRU(M)</i>, “Welcome, profit!”, set into the mosaic at its front door. So far in Path 1 we have looked at the grand public buildings of the rich. This last stop is about everybody else: the people who sold, baked, washed and served, and how they wanted to be remembered when they died.</p></div>
+</div><figure><img src="../img/s1_p086_02.jpg" alt="The counter of a hot-food bar (thermopolium), with jars set into it, at the front of the House of Sallust. Polygraphia p 86." loading="lazy"><figcaption>The counter of a hot-food bar (thermopolium), with jars set into it, at the front of the House of Sallust. Polygraphia p 86.</figcaption></figure></div>
+<div class="facts"><div><b>c. 30</b><span>bakeries found in Pompeii</span></div><div><b>100+</b><span>bars, inns and taverns</span></div><div><b>81</b><span>loaves found still in one oven</span></div><div><b>0</b><span>burials allowed inside the walls</span></div><div><b>2</b><span>great cemeteries: Herculaneum and Nucerian Gates</span></div></div>
+</section>
+
+<section id="streets"><h2>The streets</h2><p class="def">Understand how Pompeii’s streets were built and used.</p>
+<div class="cards"><div class="card"><h3>Not Quite a Grid</h3><p>Roman towns were meant to have a neat grid, with two main streets crossing at the forum. Pompeii was older than that. Its streets wander, and no gate leads straight to the Forum.</p></div><div class="card"><h3>Lava Paving</h3><p>The roads were paved with big, many-sided blocks of hard volcanic stone, fitted together like a jigsaw. Yes, Vesuvius supplied the road surface.</p></div><div class="card"><h3>Up on the Pavement</h3><p>People walked on raised pavements behind high kerbs. Down in the road was a mix of mud, rubbish and animal dung. Lovely.</p></div><div class="card"><h3>Stepping Stones</h3><p>Big blocks crossed the road so you could get to the other side with dry feet. The gaps let cart wheels through, so carts had to be built to fit them.</p></div><div class="card"><h3>Wheel Ruts</h3><p>Deep grooves worn into the paving show how busy the traffic was. Some streets, like those into the Forum, were closed to carts by blocks or steps.</p></div><div class="card"><h3>Streets as Drains</h3><p>With no proper sewers in most streets, rain ran down the sloping roads and out of the town, flushing the rubbish with it. The stepping stones suddenly make sense.</p></div><div class="card"><h3>Water for All</h3><p>An aqueduct brought water to a water tower by the Vesuvian Gate. Lead pipes ran under the pavements to public fountains on street corners, so few people had to walk far.</p></div><div class="card"><h3>Walls That Talk</h3><p>House and shop walls were covered in painted notices: adverts for games, rooms to rent, and election slogans telling you who to vote for.</p></div></div>
+<h3 style="margin-top:26px">Label a Pompeian street</h3><p class="def">This is the Via dell’Abbondanza, looking away from the Forum. Tap a word, then tap the box where it belongs.</p>
+<div class="stage map cmp-label" id="lab18"><div class="planbox wide" data-lab="lab18"><img src="../img/s1_p087_02.jpg" alt="The Via dell’Abbondanza looking east from the Forum"><button class="slot" data-a="raised pavement" style="left:24.0%;top:56.0%;width:17%;height:5.5%;font-size:11px" aria-label="Empty label 1"></button><button class="slot" data-a="kerb" style="left:49.0%;top:73.0%;width:10%;height:5.5%;font-size:11px" aria-label="Empty label 2"></button><button class="slot" data-a="stepping stones" style="left:53.0%;top:45.0%;width:17%;height:5.5%;font-size:11px" aria-label="Empty label 3"></button><button class="slot" data-a="paved road" style="left:64.0%;top:64.0%;width:15%;height:5.5%;font-size:11px" aria-label="Empty label 4"></button><button class="slot" data-a="shopfronts" style="left:82.0%;top:40.0%;width:15%;height:5.5%;font-size:11px" aria-label="Empty label 5"></button><button class="slot" data-a="barrier blocks" style="left:84.0%;top:72.0%;width:17%;height:5.5%;font-size:11px" aria-label="Empty label 6"></button></div>
+<div class="side"><h3>Word bank</h3><div class="bank"></div>
+<div class="row"><button class="btn solid" data-act="check">Check my labels</button><button class="btn" data-act="reset">Start again</button><button class="btn" data-act="show">Show answers</button></div>
+<p class="msg" aria-live="polite"></p><div class="task"><h3>Clues</h3><p>People walked on the raised pavement, behind the kerb. The stepping stones cross the road in the distance. The big blocks in front stopped carts driving into the Forum. The wide openings on the right were shops.</p></div>
+<p class="cap">Photo: Polygraphia p 87.</p></div></div>
+<div class="strip"><figure><img src="../img/s1_p007_03.jpg" alt="A street near the Forum, with its high pavement and worn paving. Polygraphia p 7." loading="lazy"><figcaption>A street near the Forum, with its high pavement and worn paving. Polygraphia p 7.</figcaption></figure><figure><img src="../img/sg26_street.jpg" alt="A straight street lined with the walls of houses and shops. Study guide." loading="lazy"><figcaption>A straight street lined with the walls of houses and shops. Study guide.</figcaption></figure><figure><img src="../img/s1_p007_01.jpg" alt="The steep cobbled road up through the Marina Gate. Polygraphia p 7." loading="lazy"><figcaption>The steep cobbled road up through the Marina Gate. Polygraphia p 7.</figcaption></figure></div>
+<div class="recall"><b>Please recall</b><p>Why did Pompeian streets need stepping stones?</p><button class="fbtn" aria-expanded="false" aria-controls="r1">Show answer</button><div class="ans" id="r1" hidden><p>The roads were filthy with mud, rubbish and dung, and doubled as drains when it rained, so the stones let people cross with dry, clean feet while cart wheels passed between them.</p></div></div>
+</section>
+
+<section id="shops"><h2>Shops and bars</h2><p class="def">Understand how shops worked and who ran them.</p>
+<div class="two"><div class="prose">
+<p>So, here is the surprising thing about Pompeii: there was no “shopping district”. Shops, bars, workshops and grand houses were all jumbled together along the main streets. A shop (<i>taberna</i>) was a single room open to the street, with a wide doorway closed at night by wooden boards slotted into a groove in the stone threshold. You can still see the grooves. Often there was a back room or a wooden mezzanine floor where the shopkeeper lived.</p>
+<p>Now, who owned them? Very often the rich family in the house behind. Think back to the House of Sallust: shops on both sides of the front door, one of them later a hot-food bar, and in the end a bakery and a cookshop squeezed into the house itself. The House of Pansa (topic 2.4) had shops, a bakery and flats all round it. The rich rented the shops out, or put their freed slaves in to run them. So, in short: the elite looked down on trade, but they were very happy to live off it.</p></div>
+<div><blockquote class="src">“To let, from 1 July, in the Arrius Pollio block owned by Gnaeus Alleius Nigidius Maius: shops with their upper rooms, fine first-floor apartments, and a house. Anyone wishing to rent should contact Primus, slave of Gnaeus Alleius Nigidius Maius.”<cite>Painted notice on the wall of a Pompeian block. Our own translation.</cite></blockquote>
+<div class="task" style="margin-top:12px"><h3>Questions</h3>
+<details><summary>1. What kinds of property is Nigidius Maius renting out?</summary><div class="ans"><p>Shops with rooms above them, smart apartments and a whole house: one rich man owned a whole block and made money from many tenants.</p></div></details>
+<details><summary>2. Why would he use his slave Primus as the contact?</summary><div class="ans"><p>Dealing with tenants was beneath a leading citizen. Nigidius Maius was one of the top men in Pompeii, who also paid for games in the Amphitheatre. His slave did the business for him.</p></div></details></div></div></div>
+<div class="walk"><div class="card"><img src="../img/s1_p086_02.jpg" alt="The marble counter of a thermopolium" loading="lazy"><h3>Hot Food and Wine</h3><p>A <i>thermopolium</i> had an L-shaped counter facing the street, with big jars (<i>dolia</i>) set into it, and a small stove for hot food. You ate standing up or took it away.</p></div><div class="card"><img src="../img/sg24_shop.jpg" alt="The inside of a small shop in the House of Pansa" loading="lazy"><h3>One Room, One Business</h3><p>Most shops were tiny. Many people who rented flats had no kitchen at all, so they bought their meals at bars like these.</p></div><div class="card"><img src="../img/sg24_corner.jpg" alt="A street corner with shop counters" loading="lazy"><h3>Prime Spots</h3><p>Bars clustered on street corners, near the gates and around the Amphitheatre, wherever travellers and crowds went past.</p></div></div>
+<div class="task"><h3>Case study: the bar of Vetutius Placidus</h3><p>This bar on the Via dell’Abbondanza had a marble counter with jars set into it, a back room for customers, and living space for the family. On the wall was a shrine painting showing the household gods with Mercury, god of profit, and Dionysus (Bacchus), god of wine. When it was excavated, one of the jars in the counter held a big pile of coins, perhaps the last day’s takings. Which two gods would a bar owner most want on their side, and why?</p>
+<details><summary>Show a possible answer</summary><div class="ans"><p>Mercury, because he was the god of trade and profit, and Dionysus, because he was the god of wine, the bar’s main product. Religion and business went hand in hand.</p></div></details></div>
+<div class="recall"><b>Please recall</b><p>How do we know where a shop was, even when the goods have gone?</p><button class="fbtn" aria-expanded="false" aria-controls="r2">Show answer</button><div class="ans" id="r2" hidden><p>A wide opening onto the street with a groove in the threshold for the shutters; counters with jars set in them; ovens or mills; painted signs and notices on the walls outside.</p></div></div>
+</section>
+
+<section id="making"><h2>Making things: bread, laundry and fish sauce</h2><p class="def">Understand three of Pompeii’s busiest trades.</p>
+<h3>Bread</h3>
+<div class="two"><div class="prose"><p>Most Pompeians did not bake at home. Around 30 bakeries (<i>pistrina</i>) have been found, and some did everything: milled the grain, baked the bread and sold it over the counter. The mills are those big hourglass-shaped stones you see everywhere. The top part was hollow and was turned round and round on the cone below by a donkey or mule, and sometimes by enslaved workers. Round loaves were scored into eight sections so they broke easily. On the day of the eruption one baker had just put 81 loaves in the oven. They are still there, turned to charcoal. Pause. Think about that for a moment: someone’s morning’s work, never collected.</p></div>
+<div><figure><img src="../img/s1_p086_04.jpg" alt="A bakery with its lava-stone mills and the oven behind. Polygraphia p 86." loading="lazy"><figcaption>A bakery with its lava-stone mills and the oven behind. Polygraphia p 86.</figcaption></figure></div></div>
+<div class="task cmp-order" id="ord18"><h3>Make a loaf, Pompeii style</h3><p>Tap the steps in the right order. Tap one in your list to send it back.</p>
+<script type="application/json">["Grain is delivered to the bakery", "A donkey turns the upper millstone round the cone", "Flour falls onto the stone base and is collected", "The dough is kneaded and shaped into round loaves, scored in eight", "The oven is heated with burning brushwood, then swept out", "The loaves are baked in the hot oven", "The bread is sold over the counter or sent to street stalls"]</script>
+<div class="bank col"></div><ol class="order"></ol>
+<div class="row"><button class="btn solid" data-act="check">Check my order</button><button class="btn" data-act="reset">Start again</button></div><p class="msg" aria-live="polite"></p></div>
+<h3 style="margin-top:28px">Laundry</h3>
+<div class="cards"><div class="card"><h3>The Fullers</h3><p>Fullers (<i>fullones</i>) cleaned and finished woollen cloth and clothes. Pompeii had many fulleries; the best known is the Fullery of Stephanus on the Via dell’Abbondanza.</p></div><div class="card"><h3>Treading in Tubs</h3><p>Workers stood in tubs and trod the cloth in water mixed with fuller’s earth and… urine. Its ammonia lifted the grease and dirt. Jars were left in the street for passers-by to fill.</p></div><div class="card"><h3>A House Made Over</h3><p>Stephanus’ fullery was a house turned into a workshop: tanks for washing and rinsing, treading stalls at the back, cloth dried upstairs, and a big screw press at the front to flatten it.</p></div><div class="card"><h3>Fullers in Politics</h3><p>Fullers painted election notices: “All the fullers ask you to elect Holconius Priscus as duovir.” Remember our friend Eumachia? The fullers set up a statue to her in her building in the Forum.</p></div></div>
+<h3 style="margin-top:28px">Fish sauce</h3>
+<div class="two"><div><blockquote class="src">“There is another kind of luxury liquid called <i>garum</i>, made from the guts of fish and the other parts that would otherwise be thrown away, soaked in salt, so that it is really the juice of rotting matter… Hardly any liquid except perfume has come to be more highly prized.”<cite>Pliny the Elder, Natural History 31.93. Our own translation.</cite></blockquote></div>
+<div class="prose"><h3>So what does this show us?</h3><p>Well, Pompeii was famous for <i>garum</i>, a salty fish sauce Romans put on almost everything (think fish sauce or Marmite, but stronger). It was made by leaving fish guts in salt in the sun for weeks, so you can guess the garum works were not popular neighbours. The big name was Aulus Umbricius Scaurus. The floor of his grand house by the Marina Gate had mosaics of his own sauce jars, with labels like “the finest mackerel garum, from the workshop of Scaurus”. Imagine putting your product logo on your hallway floor. So, trade could make a family very rich, and they were proud of it.</p></div></div>
+<div class="recall"><b>Please recall</b><p>Name three trades in Pompeii and one piece of evidence for each.</p><button class="fbtn" aria-expanded="false" aria-controls="r3">Show answer</button><div class="ans" id="r3" hidden><p>Baking: mills, ovens and the 81 carbonised loaves. Fulling: treading tubs, tanks and the press in the Fullery of Stephanus, and the fullers’ election notices. Garum: Pliny’s description and the mosaic sauce jars in the house of Umbricius Scaurus.</p></div></div>
+</section>
+
+<section id="services"><h2>Inns, hotels and the Lupanar</h2><p class="def">Understand the services Pompeii offered to locals and visitors.</p>
+<div class="cards"><div class="card"><h3>Rooms for Travellers</h3><p>Pompeii was a port town. Traders, sailors and farmers needed somewhere to sleep. Inns just inside the Herculaneum and Stabian Gates had bedrooms, dining rooms and stables for animals and carts.</p></div><div class="card"><h3>Taverns</h3><p>Taverns (<i>cauponae</i>) had benches or couches in back rooms. Their walls are full of graffiti: tallies of what customers owed, jokes, insults and election slogans.</p></div><div class="card"><h3>Women at Work</h3><p>Women ran some of these businesses. A woman named Asellina ran a bar on the Via dell’Abbondanza, and painted election notices outside show she took an interest in local politics.</p></div><div class="card"><h3>The Lupanar</h3><p>One building near the Forum seems to have been built as a brothel: small rooms with stone beds. The women who worked there were mostly enslaved, many of them foreign, with little say over their lives.</p></div></div>
+</section>
+
+<section id="tombs"><h2>Tombs: the cities of the dead</h2><p class="def">Understand where Pompeians were buried and what their tombs were meant to say.</p>
+<div class="two"><div class="prose">
+<p>OK, so why are the tombs outside the town? Roman law said so. The dead were thought to pollute the living, so no one could be buried or cremated inside the walls. Instead, Pompeians lined the roads out of town with tombs, especially outside the Herculaneum Gate and the Nucerian Gate. These cemeteries are called <i>necropoleis</i>, “cities of the dead”, and they really did look like little streets, with shops and villas among them. Anyone arriving in Pompeii walked past the town’s dead first.</p>
+<p>And that was the point. A tomb was an advert. It told passers-by who you were, what offices you held and what honours the council gave you. Mamia the public priestess, who built a temple in the Forum (topic 1.4), got a curved stone bench tomb on land given by decree of the council, where travellers could sit and read her name. Eumachia had the grandest tomb of all, outside the Nucerian Gate. Most people by now were cremated, and their ashes went in urns in the tomb, or in a shared tomb paid for by a funeral club if they had little money.</p>
+<blockquote class="src" style="margin-top:12px">“A dead person shall not be buried or burned inside the city.”<cite>The Twelve Tables, Rome’s oldest law code, quoted in Cicero, On the Laws 2.58. Our own translation.</cite></blockquote></div>
+<div><figure><img src="../img/s1_p025_04.jpg" alt="Tombs lining the road outside the Herculaneum Gate. Polygraphia p 25." loading="lazy"><figcaption>Tombs lining the road outside the Herculaneum Gate. Polygraphia p 25.</figcaption></figure></div></div>
+<h3 style="margin-top:26px">Reading the evidence: a freedwoman’s tomb</h3>
+<div class="two"><div><blockquote class="src">“Naevoleia Tyche, freedwoman of Lucius, for herself and for Gaius Munatius Faustus, Augustalis and official of the country district, to whom the town council, with the agreement of the people, granted a double seat for his services. Naevoleia Tyche built this monument in her lifetime, also for her own freedmen and freedwomen and those of Gaius Munatius Faustus.”<cite>Inscription on a tomb outside the Herculaneum Gate. Our own translation.</cite></blockquote></div>
+<div class="prose"><h3>So what does this show us?</h3><p>Now, Naevoleia Tyche had once been a slave. By the time she built this tomb, in her own lifetime, she was rich enough to pay for a fine marble monument on the busiest road into town. Look at what she chose to put on it: her husband’s honours. He was an <i>Augustalis</i>, one of the wealthy freedmen who ran the cult of the emperor (no one born a slave could be a town councillor, so this was the next best thing). And the council gave him a <i>bisellium</i>, a double-width seat of honour at the shows, which was carved on the tomb. See the pattern? Freed slaves could not hold office, so they shouted their success in stone instead. And she looked after her own freedmen too: patrons were expected to give their freed slaves a decent burial.</p></div></div>
+<div class="task"><h3>Questions</h3>
+<details><summary>1. Why did Naevoleia Tyche build her tomb while she was still alive?</summary><div class="ans"><p>To make sure it was done properly and to her design, and so that she could enjoy the status it gave her. Building it was itself a public display of wealth.</p></div></details>
+<details><summary>2. Why mention the double seat?</summary><div class="ans"><p>It was a public honour from the council and people. For a freedman, who could not be a councillor, it was one of the highest honours possible, so it had to be on show.</p></div></details>
+<details><summary>3. What are the limits of tombs as evidence?</summary><div class="ans"><p>Only people with money got inscribed tombs, and they only said what they wanted people to read. The very poor, buried in shared tombs or straight in the ground, left almost nothing.</p></div></details></div>
+<div class="task cmp-sort" id="sort18"><h3>Inside or outside the walls?</h3><p>Tap each place, then tap where you would find it.</p>
+<script type="application/json">{"items": {"A bakery with donkey mills": "in", "A hot-food bar": "in", "The Fullery of Stephanus": "in", "An inn with stables by a gate": "in", "The Lupanar": "in", "Mamia\u2019s bench tomb": "out", "Eumachia\u2019s tomb": "out", "Naevoleia Tyche\u2019s tomb": "out", "A funeral club\u2019s shared tomb": "out"}, "note": "Every tomb is outside: Roman law banned burial in the town. Inns sat just inside the gates, where travellers arrived."}</script>
+<div class="bank"></div><div class="bins" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))"><div class="bin" tabindex="0" role="button" data-g="in"><h4>Inside the walls</h4></div><div class="bin" tabindex="0" role="button" data-g="out"><h4>Outside the walls</h4></div></div>
+<div class="row"><button class="btn solid" data-act="check">Check</button><button class="btn" data-act="reset">Start again</button></div><p class="msg" aria-live="polite"></p></div>
+<div class="recall"><b>Please recall</b><p>Give two reasons why rich Pompeians built tombs beside the main roads.</p><button class="fbtn" aria-expanded="false" aria-controls="r4">Show answer</button><div class="ans" id="r4" hidden><p>The law banned burial inside the town, and the roads were where the most people would see them: a tomb on a busy road advertised the family’s wealth, offices and honours to every traveller.</p></div></div>
+</section>
+
+<section id="interp"><h2>Interpreting everyday Pompeii</h2><p class="def">For each image, say what it shows. Then explain what it tells us about ordinary Pompeians. Check yourself after you have written your answer.</p>
+<div class="abcd"><div class="card"><img src="../img/s1_p086_03.jpg" alt="Image A" loading="lazy"><span class="L">A</span><details><summary>Check A</summary><div class="ans"><p>A bread oven. Bread was baked in bakeries, not at home: ordinary people bought their daily food, and baking was a big business.</p></div></details></div><div class="card"><img src="../img/s1_p025_04.jpg" alt="Image B" loading="lazy"><span class="L">B</span><details><summary>Check B</summary><div class="ans"><p>Tombs outside the Herculaneum Gate. Burial was banned in the town, and tombs lined the roads to show off the family to passers-by.</p></div></details></div><div class="card"><img src="../img/sg04_graffiti.jpg" alt="Image C" loading="lazy"><span class="L">C</span><details><summary>Check C</summary><div class="ans"><p>Painted election notices on a wall. Ordinary people, trade groups and even bar owners took part in local politics.</p></div></details></div><div class="card"><img src="../img/sg24_bakery.jpg" alt="Image D" loading="lazy"><span class="L">D</span><details><summary>Check D</summary><div class="ans"><p>A bakery in the House of Pansa, with a lava-stone mill in front of the oven. A rich family made money from a bakery built into their own house.</p></div></details></div></div><p class="cap">Images: Polygraphia pp 25, 86; study guide.</p>
+</section>
+
+<section id="writing"><h2>Writing</h2><p class="def">Explain what everyday commercial buildings and tombs show about ordinary Pompeians.</p>
+<div class="task" style="margin-top:0"><h3>Question</h3><p style="font-size:18px">Explain what Pompeii’s shops, workshops and tombs show about the lives of ordinary Pompeians. Refer to at least two kinds of building.</p></div>
+<div class="steps">
+<div class="card"><h3>Point</h3><p>Name a building or feature: a thermopolium, a bakery, the Fullery of Stephanus, a tomb by the gate.</p></div>
+<div class="card"><h3>Evidence</h3><p>Give evidence: a source or detail (e.g. the rental notice, the 81 loaves, Naevoleia Tyche’s epitaph).</p></div>
+<div class="card"><h3>Explain</h3><p>What does it show about work, wealth or status?</p></div>
+<div class="card"><h3>Link</h3><p>Connect back: what does it tell us about Roman society, rich and poor, slave and free?</p></div>
+</div>
+<h3 style="margin-top:22px">Word bank</h3>
+<ul class="words"><li>taberna</li><li>thermopolium</li><li>caupona</li><li>dolia</li><li>pistrinum</li><li>fullonica</li><li>garum</li><li>insula</li><li>programmata (election notices)</li><li>freedman / freedwoman</li><li>patron</li><li>necropolis</li><li>epitaph</li><li>Augustalis</li><li>bisellium</li><li>funeral club</li><li>Twelve Tables</li></ul>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">Next: Path 2, Private Architecture</h2><div class="links"><a href="../2-4/index.html"><b>2.4 The House of Pansa</b><span>A house with shops, a bakery and flats.</span></a><a href="../index.html"><b>Unit home</b><span>All three paths and the plan.</span></a></div></section>
+</main>
+<footer class="wrap foot"><p>Images: Pompeii: Public Architecture; Domestic Architecture (Polygraphia, 2012), pp 7, 25, 86–87; the illustrated study guide. Pliny, Cicero and the inscriptions translated from the Latin for this page. Facts synthesised from these and the unit’s other sources.</p><p>Gisborne Girls’ High School · Classical Studies · Crusty Old Buildings</p></footer>
+<script>{
+for(const b of document.querySelectorAll('.fbtn')){b.addEventListener('click',()=>{const a=document.getElementById(b.getAttribute('aria-controls'));const open=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!open));a.hidden=open;b.textContent=open?'Show answer':'Hide answer';});}
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuffle=(a,seed)=>{const b=a.slice();let s=seed;for(let i=b.length-1;i>0;i--){s=s*16807%2147483647;const j=s%(i+1);[b[i],b[j]]=[b[j],b[i]];}return b;};
+const act=(root,a)=>root.querySelector(`[data-act="${a}"]`);
+document.querySelectorAll('.cmp-label').forEach((root,ri)=>{
+ const slots=[...root.querySelectorAll('.slot')],bank=root.querySelector('.bank'),msg=root.querySelector('.msg'),words=slots.map(s=>s.dataset.a);let sel=null;
+ const draw=()=>{const left=shuffle(words,7+ri);for(const u of slots.map(s=>s.dataset.v).filter(Boolean)){const i=left.indexOf(u);if(i>-1)left.splice(i,1);}
+  bank.innerHTML=left.map(w=>`<button class="chip${w===sel?' sel':''}" data-w="${esc(w)}">${esc(w)}</button>`).join('')||'<span class="cap">All words placed. Now check your labels.</span>';
+  for(const c of bank.querySelectorAll('.chip'))c.addEventListener('click',()=>{sel=sel===c.dataset.w?null:c.dataset.w;draw();});};
+ slots.forEach((s,i)=>s.addEventListener('click',()=>{for(const t of slots)t.classList.remove('ok','no');msg.textContent='';
+  if(sel){s.dataset.v=sel;s.textContent=sel;s.classList.add('filled');s.setAttribute('aria-label','Label '+(i+1)+': '+sel);sel=null;}
+  else if(s.dataset.v){delete s.dataset.v;s.textContent='';s.classList.remove('filled');s.setAttribute('aria-label','Empty label '+(i+1));}draw();}));
+ act(root,'check').addEventListener('click',()=>{let n=0;for(const s of slots){s.classList.remove('ok','no');if(s.dataset.v){const ok=s.dataset.v===s.dataset.a;s.classList.add(ok?'ok':'no');if(ok)n++;}}msg.textContent=`${n} of ${slots.length} correct.`+(n===slots.length?' Ka pai! Every label in the right place.':' Tap a red box to take its word back.');});
+ act(root,'reset').addEventListener('click',()=>{for(const s of slots){delete s.dataset.v;s.textContent='';s.classList.remove('filled','ok','no');}sel=null;msg.textContent='';draw();});
+ act(root,'show').addEventListener('click',()=>{for(const s of slots){s.dataset.v=s.dataset.a;s.textContent=s.dataset.a;s.classList.add('filled','ok');s.classList.remove('no');}sel=null;msg.textContent='All answers shown.';draw();});
+ draw();});
+document.querySelectorAll('.cmp-sort').forEach((root,ri)=>{
+ const D=JSON.parse(root.querySelector('script').textContent),R=D.items,bank=root.querySelector('.bank'),bins=[...root.querySelectorAll('.bin')],msg=root.querySelector('.msg');let place={},sel=null;
+ const keys=shuffle(Object.keys(R),3+ri);
+ const draw=()=>{bank.innerHTML=keys.filter(k=>!place[k]).map(k=>`<button class="chip${k===sel?' sel':''}" data-k="${esc(k)}">${esc(k)}</button>`).join('')||'<span class="cap">All placed.</span>';
+  for(const b of bins){b.querySelectorAll('.chip').forEach(c=>c.remove());for(const k of keys)if(place[k]===b.dataset.g)b.insertAdjacentHTML('beforeend',`<button class="chip" data-k="${esc(k)}">${esc(k)}</button>`);}
+  for(const c of bank.querySelectorAll('.chip'))c.addEventListener('click',ev=>{ev.stopPropagation();sel=sel===c.dataset.k?null:c.dataset.k;draw();});
+  for(const b of bins)for(const c of b.querySelectorAll('.chip'))c.addEventListener('click',ev=>{ev.stopPropagation();delete place[c.dataset.k];msg.textContent='';draw();});};
+ const drop=b=>{if(sel){place[sel]=b.dataset.g;sel=null;msg.textContent='';draw();}};
+ for(const b of bins){b.addEventListener('click',()=>drop(b));b.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();drop(b);}});}
+ act(root,'check').addEventListener('click',()=>{let n=0,m=0;for(const b of bins)for(const c of b.querySelectorAll('.chip')){m++;const ok=R[c.dataset.k]===b.dataset.g;c.classList.add(ok?'ok':'no');if(ok)n++;}msg.textContent=`${n} of the ${m} you placed match the usual answer`+(m<keys.length?` (${keys.length-m} still to place). `:'. ')+D.note;});
+ act(root,'reset').addEventListener('click',()=>{place={};sel=null;msg.textContent='';draw();});
+ draw();});
+document.querySelectorAll('.cmp-order').forEach((root,ri)=>{
+ const RIGHT=JSON.parse(root.querySelector('script').textContent),bank=root.querySelector('.bank'),ord=root.querySelector('.order'),msg=root.querySelector('.msg');let picked=[];
+ const mix=shuffle(RIGHT,5+ri);
+ const draw=()=>{bank.innerHTML=mix.filter(x=>!picked.includes(x)).map(x=>`<button class="chip" data-x="${esc(x)}">${esc(x)}</button>`).join('')||'<span class="cap">All placed. Now check your order.</span>';
+  ord.innerHTML=picked.map(x=>`<li><button data-x="${esc(x)}" aria-label="Remove: ${esc(x)}">${esc(x)}</button></li>`).join('');
+  for(const c of bank.querySelectorAll('.chip'))c.addEventListener('click',()=>{picked.push(c.dataset.x);msg.textContent='';draw();});
+  for(const c of ord.querySelectorAll('button'))c.addEventListener('click',()=>{picked=picked.filter(x=>x!==c.dataset.x);msg.textContent='';draw();});};
+ act(root,'check').addEventListener('click',()=>{let n=0;ord.querySelectorAll('button').forEach((b,i)=>{const ok=b.dataset.x===RIGHT[i];b.classList.add(ok?'ok':'no');if(ok)n++;});msg.textContent=`${n} of ${RIGHT.length} in the right place.`+(n===RIGHT.length?' Spot on.':' Tap a red one to send it back.');});
+ act(root,'reset').addEventListener('click',()=>{picked=[];msg.textContent='';draw();});
+ draw();});
+
+}</script></body></html>
