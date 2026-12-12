@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1.6 The Baths · Crusty Old Buildings</title>
+<meta name="description" content="Notes page for topic 1.6 of Crusty Old Buildings: the public baths of Pompeii. The bathing routine, the rooms of a bath complex from apodyterium to caldarium, how underfloor heating worked, the Stabian, Forum and Central Baths, separate sections for men and women, and the baths as a place to meet, do business and be seen. Students label the plan of the Stabian Baths, match rooms to descriptions, read Seneca on the noise of a bath house, interpret photos and plan an extended answer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+<style>
+/* VOICE: Nic's own classroom voice, calm pages for Year 12 to read and do
+   IDEA: a Pompeian wall: plaster ground, red panels, black dado, ochre trim
+   PICTURE: real photos and plans from the Polygraphia book and the Artus guide
+   COLOUR and TYPE: Pompeian red #8b2e1f, ash black #1b1714, ochre #c9962f on lime plaster; Marcellus titles, Arial reading
+   LAYOUT: brand bar, sticky section pills, hero with photo, card grids, activities beside their pictures */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe6,#17130f);--ink:light-dark(#1b1714,#f1e9dc);--red:#8b2e1f;--hot:light-dark(#8b2e1f,#e27a62);--ochre:#c9962f;--ash:#1b1714;--mute:light-dark(#5e5248,#b8ab9b);--panel:light-dark(#fffaf2,#211b16);--line:light-dark(#d6c8b4,#3d342c);--tint:light-dark(#f7e6d0,#2a2019)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+img{max-width:100%}
+.top{background:var(--ash);color:#f1e9dc;border-bottom:6px solid var(--red)}
+.tin{max-width:1360px;margin:0 auto;padding:12px max(3vw,16px) 10px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.brand{font:22px Marcellus,Georgia,serif;letter-spacing:.5px;color:#f1e9dc;text-decoration:none}
+.brand b{color:var(--ochre);font-weight:400}
+.brand span{display:block;font:13px Arial,sans-serif;color:#b8ab9b;letter-spacing:0}
+.toplinks{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.toplinks a{color:#f1e9dc}
+.secnav{position:sticky;top:0;z-index:10;background:#2a1f19;border-bottom:1px solid #3d342c}
+.secin{max-width:1360px;margin:0 auto;padding:8px max(3vw,16px);display:flex;gap:6px;flex-wrap:wrap}
+.secnav a{color:#f1e9dc;text-decoration:none;font-size:13px;padding:7px 14px;border:1px solid #53463c;border-radius:999px}
+.secnav a:hover{border-color:var(--ochre)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+section{padding:clamp(36px,5vw,64px) 0;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:14px;font-weight:700;color:var(--hot);margin:0 0 6px}
+h1{font:clamp(40px,6vw,68px)/1.02 Marcellus,Georgia,serif;margin:0 0 12px;text-wrap:balance;letter-spacing:-.01em}
+h2{font:clamp(28px,3.4vw,40px)/1.1 Marcellus,Georgia,serif;margin:0 0 10px;text-wrap:balance}
+h3{font:21px/1.2 Marcellus,Georgia,serif;margin:0 0 6px;color:var(--hot)}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:62ch;margin:0 0 18px}
+.def{max-width:72ch;color:var(--mute);margin:0 0 22px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero figure{margin:0}
+.hero img{width:100%;border-radius:14px;display:block;border-bottom:10px solid var(--red)}
+figcaption,.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.hook{background:var(--ash);color:#f1e9dc;border-radius:14px;padding:18px 22px;margin:18px 0 0;border-left:8px solid var(--red)}
+.hook b{color:var(--ochre);font:22px Marcellus,Georgia,serif;display:block;margin-bottom:4px}
+.hook p{margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:30px}
+.facts div{border-top:3px solid var(--red);padding-top:8px}
+.facts b{display:block;font:24px Marcellus,Georgia,serif}
+.facts span{font-size:14px;color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card p{margin:0}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.strip figure{margin:0}
+.strip img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block}
+.recall{margin-top:24px;border:2px dashed var(--red);border-radius:14px;padding:14px 18px;max-width:780px}
+.recall b{display:block;font-size:14px;color:var(--hot)}
+.recall p{margin:4px 0 0;font-size:17px}
+.fbtn,.btn{margin-top:10px;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--red);background:transparent;color:var(--ink);font:700 15px Arial,sans-serif;cursor:pointer}
+.fbtn[aria-expanded=true],.btn.solid{background:var(--red);color:#fff}
+.ans{margin-top:12px;background:var(--panel);border-radius:10px;padding:12px 14px;border-left:4px solid var(--red)}
+.ans p{margin:0}
+@media(prefers-reduced-motion:no-preference){.ans:not([hidden]){animation:flipin .45s ease}@keyframes flipin{from{transform:perspective(600px) rotateX(-80deg);opacity:0}to{transform:none;opacity:1}}}
+.task{background:var(--tint);border-radius:12px;padding:16px 18px;margin-top:20px}
+.task h3{margin-bottom:4px}
+.task p,.task ol{margin:0}
+details{margin-top:10px}
+summary{cursor:pointer;font-weight:700;color:var(--hot);min-height:32px}
+details .ans{margin-top:6px}
+main a{color:var(--hot);font-weight:700}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.foot{padding:28px 0 44px;font-size:13px;color:var(--mute)}
+.foot p{margin:0 0 6px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.secin{flex-wrap:nowrap;overflow-x:auto}.secnav a{flex:none}}
+
+.top .tin{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);gap:18px 28px;align-items:start;padding-top:14px;padding-bottom:14px}
+.brandbox .toplinks{margin-top:10px}
+.lanes{display:grid;gap:8px;min-width:0}
+.lane{border-radius:12px;padding:6px 12px 4px;border:1px solid #4a3d33;overflow-x:auto}
+.lane.p1{background:#8b2e1f;border-color:#b04a36;--lc:#f6e3c7;--lt:#f6e3c7;--cbg:#8b2e1f}
+.lane.p2{background:#1b1714;border-color:#5a4a3c;--lc:#c9962f;--lt:#e9c06a;--cbg:#1b1714}
+.lane.p3{background:#f4efe6;border-color:#d6c8b4;--lc:#1b1714;--lt:#1b1714;--cbg:#f4efe6}
+.lane .lt{display:block;font:700 12px Arial,sans-serif;color:var(--lt);text-decoration:none;margin:0 0 2px}
+.lane a.lt:hover{text-decoration:underline}
+.lrow{position:relative;height:40px;min-width:380px;display:flex}
+.lrow::before{content:"";position:absolute;left:0;right:0;top:13px;height:2px;background:var(--lc);opacity:.55}
+.grp{position:relative;display:flex;flex:var(--g) 1 0}
+.grp:first-child>i{left:auto;right:6px}
+.grp+.grp{border-left:1px dashed color-mix(in srgb,var(--lc) 50%,transparent)}
+.grp>i{position:absolute;left:6px;top:-15px;font:700 10px Arial,sans-serif;font-style:normal;color:var(--lt);opacity:.8}
+.pt{position:relative;flex:1 1 0;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--lt);font:700 11px Arial,sans-serif;padding-top:6px;outline:none}
+.pt::before{content:"";width:14px;height:14px;border-radius:50%;box-sizing:border-box;border:2px solid var(--lc);background:var(--cbg);position:relative;z-index:1}
+.pt.has::before{background:var(--lc)}
+.pt.here::before{width:20px;height:20px;margin-top:-3px;background:#c9962f;border:3px solid #fff3dc;box-shadow:0 0 0 2px #1b1714}
+.pt>b{margin-top:3px;font-weight:700;opacity:.75}.pt.has>b,.pt.here>b{opacity:1}
+.pt .tip{display:none;position:absolute;top:36px;left:50%;transform:translateX(-50%);z-index:30;width:max-content;max-width:240px;background:#fffaf2;color:#1b1714;border:1px solid #1b1714;border-radius:10px;padding:8px 10px;font:400 13px/1.35 Arial,sans-serif;text-align:left;box-shadow:0 6px 18px rgba(0,0,0,.25);white-space:normal}
+.pt .tip b{display:block;font-size:14px}.pt .tip em{color:#8b2e1f;font-style:normal;font-weight:700}
+.pt:hover .tip,.pt:focus-visible .tip{display:block}
+.pt:focus-visible::before{outline:3px solid #c9962f;outline-offset:2px}
+.pt.first .tip{left:0;transform:none}.pt.last .tip{left:auto;right:0;transform:none}
+.lane{overflow:visible}
+@media(max-width:900px){.top .tin{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.lrow{min-width:0}.pt{font-size:10px}.pt .tip{display:none!important}.grp>i{display:none}}
+
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:start}
+.planbox{position:relative;max-width:440px;margin:0 auto;width:100%}
+.planbox img{display:block;width:100%;border-radius:8px}
+.slot{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;background:#f6dcb8;border:2px dashed var(--red);border-radius:6px;color:#1b1714;font:700 12px/1.1 Arial,sans-serif;cursor:pointer;padding:0 2px;text-align:center;min-height:24px}
+.slot.hover,.slot:focus-visible{background:#ffe9a8;outline:none;border-style:solid}
+.slot.filled{border-style:solid;background:#fff3dc}
+.slot.ok{border-color:#2f7d32;background:#dff1dc}.slot.no{border-color:#b3261e;background:#f8dcd8}
+.side{position:sticky;top:72px}
+.bank{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border-radius:12px;background:var(--tint);margin:12px 0;min-height:60px}
+.chip{min-height:44px;padding:6px 14px;border-radius:999px;border:2px solid var(--ink);background:var(--panel);color:var(--ink);font:700 15px/1.2 Arial,sans-serif;cursor:pointer;user-select:none}
+.chip.sel{background:var(--red);border-color:var(--red);color:#fff}
+.chip.ok{border-color:#2f7d32;box-shadow:0 0 0 3px #2f7d3255}.chip.no{border-color:#b3261e;box-shadow:0 0 0 3px #b3261e55}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.msg{font-weight:700;min-height:1.6em;margin:8px 0 0}
+.bins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.bin{border:2px dashed var(--red);border-radius:12px;padding:10px;min-height:130px;background:var(--panel);cursor:pointer;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
+.bin h4{width:100%;margin:0 0 4px;font:19px Marcellus,Georgia,serif}
+.bin:focus-visible{outline:3px solid var(--ochre)}
+.walk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.walk .card img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;display:block;margin-bottom:10px}
+.ad{font:20px/1.5 Marcellus,Georgia,serif;background:var(--ash);color:#f1e9dc;border-left:10px solid var(--red);border-radius:12px;padding:22px 26px;margin:0}
+.ad cite{display:block;font:13px Arial,sans-serif;color:#b8ab9b;margin-top:10px;font-style:normal}
+.prose{max-width:70ch}
+.prose p{margin:0 0 14px}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.two figure{margin:0 0 14px}.two img{width:100%;border-radius:10px;display:block}
+.abcd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.abcd .card{position:relative}
+.abcd img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;display:block}
+.L{position:absolute;left:26px;top:26px;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 18px Arial}
+.abcd p{margin:10px 0 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:st;margin-top:16px}
+.steps .card{counter-increment:st}
+.steps h3::before{content:"Step " counter(st) ": "}
+.words{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:10px 0 0}
+.words li{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;font-size:14px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.links a{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;color:var(--ink)}
+.links a b{display:block;font:20px Marcellus,Georgia,serif;color:var(--hot)}
+.links a span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.stage,.two{grid-template-columns:minmax(0,1fr)}.side{position:static}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.abcd,.bins,.steps{grid-template-columns:minmax(0,1fr)}.slot{font-size:10px;min-height:20px}}
+
+.stage.map{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.planbox.wide{max-width:none}
+.planbox.wide .slot{font-size:11px;min-height:20px}
+.tl{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.tl li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--red);border-radius:10px;padding:10px 14px}
+.tl b{font:18px Marcellus,Georgia,serif;color:var(--hot)}
+.order{list-style:none;counter-reset:o;padding:0;margin:12px 0;display:grid;gap:8px;min-height:60px}
+.order li{counter-increment:o}
+.order button{width:100%;text-align:left;min-height:48px;padding:8px 14px 8px 50px;position:relative;border-radius:10px;border:2px solid var(--ink);background:var(--panel);color:var(--ink);font:700 15px/1.3 Arial,sans-serif;cursor:pointer}
+.order button::before{content:counter(o);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:14px}
+.order button.ok{border-color:#2f7d32;box-shadow:0 0 0 3px #2f7d3255}.order button.no{border-color:#b3261e;box-shadow:0 0 0 3px #b3261e55}
+.bank.col{flex-direction:column}.bank.col .chip{text-align:left;border-radius:12px}
+.src{font:19px/1.5 Marcellus,Georgia,serif;background:var(--ash);color:#f1e9dc;border-left:10px solid var(--red);border-radius:12px;padding:20px 24px;margin:0 0 16px}
+.src cite{display:block;font:13px Arial,sans-serif;color:#b8ab9b;margin-top:10px;font-style:normal}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style></head><body>
+<header class="top"><div class="tin"><div class="brandbox"><a class="brand" href="../index.html">GGHS <b>Classics</b> · Crusty Old Buildings<span>Pompeii: Architecture, Art and Social Life · Level 2</span></a>
+<nav class="toplinks" aria-label="Site"><a href="../index.html">Unit home</a><a href="../../y12/">Year 12</a></nav></div><nav class="lanes" aria-label="Where this page sits in Crusty Old Buildings"><div class="lane p1"><a class="lt" href="../1-1/index.html">Path 1 · Public Architecture</a><div class="lrow"><div class="grp" style="--g:8"><a class="pt first has" href="../1-1/index.html" aria-label="1.1 Campania and the Eruption, open this page"><b>1.1</b><span class="tip"><b>1.1 Campania and the Eruption</b>Outline the setting of Pompeii and what happened in AD 79<br><em>Open this page</em></span></a><a class="pt has" href="../1-2/index.html" aria-label="1.2 Digging Up Pompeii, open this page"><b>1.2</b><span class="tip"><b>1.2 Digging Up Pompeii</b>Explain how the site was excavated and what that means for the evidence<br><em>Open this page</em></span></a><a class="pt has" href="../1-3/index.html" aria-label="1.3 Building Materials and Techniques, open this page"><b>1.3</b><span class="tip"><b>1.3 Building Materials and Techniques</b>Explain how construction techniques enabled Pompeian buildings<br><em>Open this page</em></span></a><a class="pt has" href="../1-4/index.html" aria-label="1.4 The Forum: Politics, Law and Trade, open this page"><b>1.4</b><span class="tip"><b>1.4 The Forum: Politics, Law and Trade</b>Explain how the Forum&#x27;s buildings served government, justice and commerce<br><em>Open this page</em></span></a><a class="pt has" href="../1-5/index.html" aria-label="1.5 Temples and Public Religion, open this page"><b>1.5</b><span class="tip"><b>1.5 Temples and Public Religion</b>Describe the temples of Pompeii and the gods they served<br><em>Open this page</em></span></a><span class="pt here" tabindex="0" aria-label="1.6 The Baths, you are here" aria-current="page"><b>1.6</b><span class="tip"><b>1.6 The Baths</b>Describe the design of Pompeii&#x27;s baths and the role of bathing in daily life<br><em>You are here</em></span></span><span class="pt" tabindex="0" aria-label="1.7 Theatres, Palaestrae and the Amphitheatre, coming soon"><b>1.7</b><span class="tip"><b>1.7 Theatres, Palaestrae and the Amphitheatre</b>Explain how entertainment buildings reflected and reinforced rank<br><em>Coming soon</em></span></span><span class="pt last" tabindex="0" aria-label="1.8 Streets, Shops and Tombs, coming soon"><b>1.8</b><span class="tip"><b>1.8 Streets, Shops and Tombs</b>Explain what everyday commercial buildings and tombs show about ordinary Pompeians<br><em>Coming soon</em></span></span></div></div></div><div class="lane p2"><a class="lt" href="../2-4/index.html">Path 2 · Private Architecture</a><div class="lrow"><div class="grp" style="--g:8"><span class="pt first" tabindex="0" aria-label="2.1 The Roman Domus, coming soon"><b>2.1</b><span class="tip"><b>2.1 The Roman Domus</b>Label the parts of a Pompeian house and explain each room&#x27;s purpose<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.2 Early Atrium Houses, coming soon"><b>2.2</b><span class="tip"><b>2.2 Early Atrium Houses</b>Describe the traditional atrium house<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.3 The House of the Faun, coming soon"><b>2.3</b><span class="tip"><b>2.3 The House of the Faun</b>Explain how the largest house in Pompeii displayed its owner&#x27;s status<br><em>Coming soon</em></span></span><a class="pt has" href="../2-4/index.html" aria-label="2.4 The House of Pansa: an Insula, open this page"><b>2.4</b><span class="tip"><b>2.4 The House of Pansa: an Insula</b>Explain how one block housed rich and poor together<br><em>Open this page</em></span></a><span class="pt" tabindex="0" aria-label="2.5 Peristyle Houses, coming soon"><b>2.5</b><span class="tip"><b>2.5 Peristyle Houses</b>Explain how Greek-style gardens and dining rooms changed the house<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.6 Family Rooms, coming soon"><b>2.6</b><span class="tip"><b>2.6 Family Rooms</b>Describe what rooms tell us about women and children<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.7 The House of the Vettii, coming soon"><b>2.7</b><span class="tip"><b>2.7 The House of the Vettii</b>Analyse how freedmen used a house to claim status<br><em>Coming soon</em></span></span><span class="pt last" tabindex="0" aria-label="2.8 Garden Houses and Villas, coming soon"><b>2.8</b><span class="tip"><b>2.8 Garden Houses and Villas</b>Compare villas built for leisure with working villas<br><em>Coming soon</em></span></span></div></div></div><div class="lane p3"><span class="lt">Path 3 · Art Works</span><div class="lrow"><div class="grp" style="--g:5"><i>Mosaics</i><span class="pt first" tabindex="0" aria-label="3.1 How Mosaics Were Made, coming soon"><b>3.1</b><span class="tip"><b>3.1 How Mosaics Were Made</b>Explain the main mosaic techniques<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.2 Floors That Speak, coming soon"><b>3.2</b><span class="tip"><b>3.2 Floors That Speak</b>Explain how mosaics marked and decorated rooms<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.3 The Nilotic Mosaic, coming soon"><b>3.3</b><span class="tip"><b>3.3 The Nilotic Mosaic</b>Describe how the mosaic creates a scene of Egypt<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.4 The Alexander Mosaic, coming soon"><b>3.4</b><span class="tip"><b>3.4 The Alexander Mosaic</b>Analyse the composition and meaning of the Alexander Mosaic<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.5 People in Mosaic, coming soon"><b>3.5</b><span class="tip"><b>3.5 People in Mosaic</b>Explain how mosaic portraits and scenes present real and theatrical people<br><em>Coming soon</em></span></span></div><div class="grp" style="--g:6"><i>Frescoes</i><span class="pt" tabindex="0" aria-label="3.6 Fresco Technique, coming soon"><b>3.6</b><span class="tip"><b>3.6 Fresco Technique</b>Explain how a Pompeian fresco was made<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.7 The Four Styles, coming soon"><b>3.7</b><span class="tip"><b>3.7 The Four Styles</b>Identify and describe the four Pompeian styles<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.8 Myth on the Walls, coming soon"><b>3.8</b><span class="tip"><b>3.8 Myth on the Walls</b>Interpret the messages of the key mythological paintings<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.9 Landscapes and Sacred Scenes, coming soon"><b>3.9</b><span class="tip"><b>3.9 Landscapes and Sacred Scenes</b>Explain how painters created space and atmosphere<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.10 Terentius Neo and his Wife, coming soon"><b>3.10</b><span class="tip"><b>3.10 Terentius Neo and his Wife</b>Explain how a portrait presents a couple&#x27;s identity and status<br><em>Coming soon</em></span></span><span class="pt last" tabindex="0" aria-label="3.11 The Villa of the Mysteries Frieze, coming soon"><b>3.11</b><span class="tip"><b>3.11 The Villa of the Mysteries Frieze</b>Evaluate competing interpretations of the Dionysiac frieze<br><em>Coming soon</em></span></span></div></div></div></nav></div></header>
+<nav class="secnav" aria-label="On this page"><div class="secin"><a href="#overview">Overview</a><a href="#routine">A day at the baths</a><a href="#plan">Label the Stabian Baths</a><a href="#heating">Keeping it hot</a><a href="#four">Four bath houses</a><a href="#social">Men, women and society</a><a href="#interp">Interpreting</a><a href="#writing">Writing</a></div></nav><main class="wrap">
+<section id="overview"><div class="hero"><div>
+<p class="eyebrow">Path 1 · Public Architecture · Topic 1.6</p>
+<h1>The Baths</h1>
+<p class="lead">Describe the design of Pompeii’s baths and the role of bathing in daily life.</p>
+<div class="hook"><b>See You at the Baths</b><p>Now let’s pretend it is early afternoon in Pompeii. Work is done for the day (yes, really: mornings for work, afternoons for bathing, evenings for dinner). So where is everyone? At the baths. Not for a quick shower, mind you, but for hours: a bit of exercise, a gossip, a hot soak, a massage, a cold plunge, a business deal and maybe a snack. The baths were the Roman gym, spa, café and social media, all in one steamy building.</p></div>
+</div><figure><img src="../img/s1_p039_01.jpg" alt="The palaestra (exercise yard) of the Stabian Baths. Polygraphia p 39." loading="lazy"><figcaption>The palaestra (exercise yard) of the Stabian Baths. Polygraphia p 39.</figcaption></figure></div>
+<div class="facts"><div><b>2nd c. BC</b><span>the Stabian Baths, the oldest</span></div><div><b>4</b><span>big public bath houses</span></div><div><b>1.2 m</b><span>deep: the Stabian swimming pool</span></div><div><b>12</b><span>bathers in the Forum Baths’ hot pool</span></div><div><b>0</b><span>women’s rooms in the new Central Baths</span></div></div>
+</section>
+
+<section id="routine"><h2>A day at the baths</h2><p class="def">Understand the rooms of a bath house and the bathing routine.</p>
+<div class="walk"><div class="card"><img src="../img/s1_p041_05.jpg" alt="The apodyterium of the Stabian Baths with its bench and niches" loading="lazy"><h3>Apodyterium: Changing Room</h3><p>First you undressed. Benches ran round the walls and niches held your clothes. Rich bathers brought an enslaved attendant to carry towels, sandals, oil flasks and strigils, and to guard their things.</p></div><div class="card"><img src="../img/s1_p039_01.jpg" alt="The palaestra of the Stabian Baths" loading="lazy"><h3>Palaestra: Exercise Yard</h3><p>An open courtyard with colonnades for ball games, weights, wrestling or rolling a hoop. Light exercise first, to work up a sweat.</p></div><div class="card"><img src="../img/s1_p042_02.jpg" alt="The round cold pool of the Stabian Baths" loading="lazy"><h3>Frigidarium: Cold Room</h3><p>A round room with a deep cold plunge pool, a domed ceiling painted as a starry sky, and walls painted with gardens.</p></div><div class="card"><img src="../img/s1_p051_03.jpg" alt="The men’s tepidarium of the Forum Baths" loading="lazy"><h3>Tepidarium: Warm Room</h3><p>A warm room to ease into the heat, or to cool down slowly. In the Forum Baths it is lined with niches for oils, between carved male figures.</p></div><div class="card"><img src="../img/s1_p052_02.jpg" alt="The hot pool in the caldarium of the Forum Baths" loading="lazy"><h3>Caldarium: Hot Room</h3><p>The hottest room, next to the furnaces: a hot pool at one end, a basin of cold water at the other, and steam everywhere. Dark, hot and noisy.</p></div><div class="card"><img src="../img/s1_p044_06.jpg" alt="A labrum, a waist-high basin, in a caldarium" loading="lazy"><h3>The Labrum</h3><p>A waist-high basin with a cold jet, so overheated bathers could splash their faces. The one in the Forum Baths cost 5,250 sesterces of public money.</p></div></div>
+<div class="cards" style="margin-top:14px">
+<div class="card"><h3>Oil and Strigil</h3><p>No soap. Bathers rubbed olive oil into their skin, then scraped it off, with the sweat and dirt, using a curved metal blade called a strigil.</p></div>
+<div class="card"><h3>Any Order You Like</h3><p>The order was up to you. Many went warm, then hot, then a cold plunge, then oils and perfume. The whole thing could take hours.</p></div>
+<div class="card"><h3>The Natatio</h3><p>The Stabian Baths had an open-air swimming pool. At about 1.2 m deep it was more of a splash than a swim.</p></div>
+<div class="card"><h3>Healthy Living</h3><p>Romans thought exercise, massage, bathing and a good diet kept you well. Doctors even prescribed particular baths.</p></div>
+</div>
+<div class="task cmp-sort" id="sort16"><h3>Which room?</h3><p>Tap a description, then tap the room it describes.</p>
+<script type="application/json">{"items": {"Benches and niches for clothes": "apo", "Where your attendant waited": "apo", "Round pool and a starry ceiling": "fri", "A cold plunge": "fri", "Ease into the heat here": "tep", "Hot pool beside the furnaces": "cal", "A labrum of cold water": "cal", "Open-air ball games and weights": "pal"}, "note": "Remember the order of rooms was up to the bather."}</script>
+<div class="bank"></div><div class="bins" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))"><div class="bin" tabindex="0" role="button" data-g="apo"><h4>Apodyterium</h4></div><div class="bin" tabindex="0" role="button" data-g="fri"><h4>Frigidarium</h4></div><div class="bin" tabindex="0" role="button" data-g="tep"><h4>Tepidarium</h4></div><div class="bin" tabindex="0" role="button" data-g="cal"><h4>Caldarium</h4></div><div class="bin" tabindex="0" role="button" data-g="pal"><h4>Palaestra</h4></div></div>
+<div class="row"><button class="btn solid" data-act="check">Check</button><button class="btn" data-act="reset">Start again</button></div><p class="msg" aria-live="polite"></p></div>
+<div class="recall"><b>Please recall</b><p>Name the three main bathing rooms in order of temperature, and say what each was for.</p><button class="fbtn" aria-expanded="false" aria-controls="r1">Show answer</button><div class="ans" id="r1" hidden><p>Frigidarium (cold room, with a cold plunge pool); tepidarium (warm room, to warm up or cool down slowly); caldarium (hot room, with a hot pool and a basin of cold water).</p></div></div>
+</section>
+
+<section id="plan"><h2>Label the Stabian Baths</h2><p class="def">North is to the top left (see the arrow). The labels are hidden. Tap a word, then tap the box where it belongs. The men’s and women’s rooms are both on the right.</p>
+<div class="stage map cmp-label" id="lab16"><div class="planbox wide" data-lab="lab16"><img src="../img/s1_p038_blank.jpg" alt="Plan of the Stabian Baths"><button class="slot" data-a="latrines" style="left:44.6%;top:10.5%;width:12.0%;height:3.6%;font-size:10px" aria-label="Empty label 1"></button><button class="slot" data-a="private hip baths" style="left:35.1%;top:15.3%;width:16.1%;height:3.6%;font-size:10px" aria-label="Empty label 2"></button><button class="slot" data-a="women&#x27;s apodyterium" style="left:67.2%;top:18.6%;width:13%;height:6.4%;font-size:10px" aria-label="Empty label 3"></button><button class="slot" data-a="women&#x27;s tepidarium" style="left:77.8%;top:27.4%;width:13%;height:6.0%;font-size:10px" aria-label="Empty label 4"></button><button class="slot" data-a="women&#x27;s caldarium" style="left:81.5%;top:36.1%;width:13%;height:6.0%;font-size:10px" aria-label="Empty label 5"></button><button class="slot" data-a="furnaces" style="left:77.2%;top:43.4%;width:12.0%;height:3.6%;font-size:10px" aria-label="Empty label 6"></button><button class="slot" data-a="caldarium" style="left:81.3%;top:54.9%;width:12.1%;height:3.6%;font-size:10px" aria-label="Empty label 7"></button><button class="slot" data-a="tepidarium" style="left:82.1%;top:67.0%;width:12.6%;height:3.6%;font-size:10px" aria-label="Empty label 8"></button><button class="slot" data-a="frigidarium" style="left:70.0%;top:71.1%;width:12.0%;height:3.6%;font-size:10px" aria-label="Empty label 9"></button><button class="slot" data-a="apodyterium" style="left:83.4%;top:78.5%;width:14.2%;height:3.6%;font-size:10px" aria-label="Empty label 10"></button><button class="slot" data-a="natatio" style="left:24.9%;top:50.3%;width:12.0%;height:3.6%;font-size:10px" aria-label="Empty label 11"></button><button class="slot" data-a="palaestra" style="left:49.0%;top:56.0%;width:12.0%;height:3.6%;font-size:10px" aria-label="Empty label 12"></button></div>
+<div class="side"><h3>Word bank</h3><div class="bank"></div>
+<div class="row"><button class="btn solid" data-act="check">Check my labels</button><button class="btn" data-act="reset">Start again</button><button class="btn" data-act="show">Show answers</button></div>
+<p class="msg" aria-live="polite"></p><div class="task"><h3>Clues</h3><p>The furnaces sit between the men’s and women’s hot rooms, so one fire heats both. The men’s rooms run in a line from the changing room to the hot room. The swimming pool (<i>natatio</i>) is on the opposite side of the exercise yard.</p></div>
+<p class="cap">Plan: Polygraphia p 38.</p></div></div>
+<div class="task"><h3>Look closely</h3><p>Find the women’s rooms on the plan. How do they compare with the men’s in size and position? Can the women reach the palaestra?</p>
+<details><summary>Show a possible answer</summary><div class="ans"><p>The women’s rooms are smaller and tucked away in the top right corner of the plan, with their own entrance from the street. They share the furnaces with the men’s rooms but have no swimming pool and no direct way into the palaestra.</p></div></details></div>
+</section>
+
+<section id="heating"><h2>Keeping it hot</h2><p class="def">Explain how Roman engineers heated the baths.</p>
+<div class="two"><div class="prose">
+<p>OK, so how do you heat a room in an age with no electricity and no gas? You set fire to the basement. Sort of. The furnace (<i>praefurnium</i>) was stoked by enslaved workers in a service area, often with its own yard off the street for wood deliveries. Above the fire sat big tanks that heated the water for the pools.</p>
+<p>The clever part is the floor. The floors of the hot rooms were raised on little stacks of tiles called <i>suspensurae</i>, about knee high. Hot air and smoke from the furnace flowed through the gap under the floor, warming it from below. Then the walls were built hollow, with a gap between the inner lining and the outer wall, so the hot air rose up through the walls too. The whole room was wrapped in heat. The floors could get so hot bathers wore wooden-soled sandals.</p>
+<p>The caldarium was always placed right next to the furnace, with the tepidarium further away, so the heat dropped as it travelled. And in the newest baths, the Central Baths, builders added big windows facing south-west to catch the afternoon sun. So, in short: solar heating and underfloor heating, two thousand years ago. Not bad for some crusty old buildings.</p></div>
+<div><figure><img src="../img/s1_p043_02.jpg" alt="Suspensurae: stacks of tiles holding up the floor of a hot room, so hot air could flow underneath. Stabian Baths. Polygraphia p 43." loading="lazy"><figcaption>Suspensurae: stacks of tiles holding up the floor of a hot room, so hot air could flow underneath. Stabian Baths. Polygraphia p 43.</figcaption></figure></div></div>
+<div class="recall"><b>Please recall</b><p>Explain how suspensurae and hollow walls heated a caldarium.</p><button class="fbtn" aria-expanded="false" aria-controls="r2">Show answer</button><div class="ans" id="r2" hidden><p>Hot air from the furnace flowed under the floor, which was raised on stacks of tiles (suspensurae), and then up through gaps inside the hollow walls, so the floor and walls heated the room from all sides.</p></div></div>
+</section>
+
+<section id="four"><h2>Four bath houses</h2><p class="def">Compare Pompeii’s main public baths and what they show about the town over time.</p>
+<div class="cards"><div class="card"><h3>The Stabian Baths</h3><p>The oldest, from the 2nd century BC, at a busy crossroads. Repaired by two magistrates after the colony was founded, then given a swimming pool when the aqueduct arrived. Bright painted stucco after AD 62.</p></div><div class="card"><h3>The Republican Baths</h3><p>A small bath house built about 100–80 BC. It went out of use before the eruption.</p></div><div class="card"><h3>The Forum Baths</h3><p>Built with public money soon after 80 BC, just north of the Forum. Smaller, with shops around it to catch the bathers’ trade. Beautifully decorated warm and hot rooms.</p></div><div class="card"><h3>The Central Baths</h3><p>A new, bigger complex still being built in AD 79: big windows, a large exercise yard and pool, a hot sweating room (<i>laconicum</i>), and no section for women.</p></div><div class="card"><h3>One Long Line</h3><p>All of them follow one plan: an exercise yard, then a row of vaulted rooms side by side, cold to hot, with the service area behind. Architects call it the “single axis row type”.</p></div><div class="card"><h3>Private Baths</h3><p>A few very rich families had their own little bath suites at home. The House of the Faun did. Most people used the public ones.</p></div><div class="card"><h3>A Gift with a Joke</h3><p>A wealthy manufacturer, Marcus Nigidius Vaccula, gave the Forum Baths a bronze brazier to heat the warm room. It is decorated with little cows. His name means “little cow”.</p></div><div class="card"><h3>A Gym for the Young?</h3><p>The architect L. Richardson wondered if the Central Baths, with no women’s rooms and lots of exercise space, were planned for young men, leaving the Stabian Baths to older people.</p></div></div>
+<div class="strip"><figure><img src="../img/s1_p041_04.jpg" alt="The painted stucco ceiling of the Stabian apodyterium, redone after AD 62. Polygraphia p 41." loading="lazy"><figcaption>The painted stucco ceiling of the Stabian apodyterium, redone after AD 62. Polygraphia p 41.</figcaption></figure><figure><img src="../img/s1_p050_01.jpg" alt="The domed frigidarium of the Forum Baths. Polygraphia p 50." loading="lazy"><figcaption>The domed frigidarium of the Forum Baths. Polygraphia p 50.</figcaption></figure><figure><img src="../img/s1_p051_01.jpg" alt="The decorated ceiling of the men’s tepidarium, Forum Baths. Polygraphia p 51." loading="lazy"><figcaption>The decorated ceiling of the men’s tepidarium, Forum Baths. Polygraphia p 51.</figcaption></figure></div>
+<div class="task"><h3>Pause and think</h3><p>The newest baths in Pompeii, the Central Baths, had no women’s section at all. Suggest two possible reasons.</p>
+<details><summary>Show possible ideas</summary><div class="ans"><p>They may have been designed for young men to exercise, as Richardson suggests; women may have used other baths or bathed at different times of day; or the town may have decided the older baths already served women well enough. We cannot be sure, because the building was never finished.</p></div></details></div>
+</section>
+
+<section id="social"><h2>Men, women and society</h2><p class="def">Understand what the baths tell us about social life, gender and status.</p>
+<div class="two"><div>
+<blockquote class="src">“I live right above a bath house. Now imagine every kind of noise that can make you hate your own ears. When the strong men are exercising and swinging their lead weights, I hear them groaning… When someone lazy is having a cheap massage, I hear the slap of hands on shoulders… Add the man who loves the sound of his own voice in the bath, and the ones who jump into the pool with a huge splash. And then the hair-plucker with his thin, shrill voice, and the cake-seller, the sausage-seller and the pastry cook, all crying their wares.”<cite>Seneca, Letters 56, written in the AD 60s. Our own shortened translation.</cite></blockquote>
+<figure><img src="../img/s1_p045_03.jpg" alt="The women’s apodyterium of the Stabian Baths, with its small cold pool in the corner and diamond-patterned floor. Polygraphia p 45." loading="lazy"><figcaption>The women’s apodyterium of the Stabian Baths, with its small cold pool in the corner and diamond-patterned floor. Polygraphia p 45.</figcaption></figure></div>
+<div class="prose"><h3>So what does this show us?</h3>
+<p>Well, Seneca was a philosopher trying to concentrate, and he was not having a good day. But his letter is brilliant evidence. Look at who is in the bath house: weightlifters, masseurs, show-offs, cannonballers, hair-pluckers and food sellers. The baths were busy, loud and full of people from every level of society, and small businesses made money off the crowd. Pompeii’s Forum Baths even had shops built into the outside walls for exactly this reason.</p>
+<p>Now, the baths were cheap. In Rome, entry cost a quadrans, the smallest coin there was, and children often got in free. So nearly everyone could go, and rich and poor bathed in the same pools. But don’t get too excited about equality. The rich arrived with attendants carrying their oils and towels; enslaved workers stoked the furnaces, scraped bodies and gave the massages. Everyone could see exactly who was who.</p>
+<p>And women? In the Stabian and Forum Baths, women had their own section, but it was smaller, plainer and cut off from the exercise yard. So women were welcome to bathe, but not to take part in the full social life of the baths. So, in short: the baths show Roman society in miniature, everyone together, but never quite equal.</p></div></div>
+<div class="task"><h3>Questions</h3>
+<details><summary>1. List four different kinds of people Seneca hears at the baths.</summary><div class="ans"><p>Any four: men lifting weights, people having massages and the masseurs, a man singing or talking loudly, people jumping in the pool, a hair-plucker, a cake-seller, a sausage-seller, a pastry cook.</p></div></details>
+<details><summary>2. How do the baths show both mixing and separation in Roman society?</summary><div class="ans"><p>Mixing: entry was cheap, so rich and poor used the same baths. Separation: the rich brought attendants, enslaved people did the work, and women had smaller separate rooms with no access to the palaestra.</p></div></details>
+<details><summary>3. How reliable is Seneca as evidence for Pompeii?</summary><div class="ans"><p>He was writing about the bath house below his own lodgings, not one in Pompeii, and he exaggerates for effect. But the archaeology of Pompeii’s baths (shops, exercise yards, attendants’ benches) fits his description, so it is useful if we use it carefully.</p></div></details></div>
+</section>
+
+<section id="interp"><h2>Interpreting the baths</h2><p class="def">For each image, say what it shows. Then explain what it tells us about bathing or society in Pompeii. Check yourself after you have written your answer.</p>
+<div class="abcd"><div class="card"><img src="../img/s1_p043_02.jpg" alt="Image A" loading="lazy"><span class="L">A</span><details><summary>Check A</summary><div class="ans"><p>Suspensurae: stacks of tiles holding up a hot room floor so hot air from the furnace could flow underneath. Advanced engineering for comfort.</p></div></details></div><div class="card"><img src="../img/s1_p041_05.jpg" alt="Image B" loading="lazy"><span class="L">B</span><details><summary>Check B</summary><div class="ans"><p>The apodyterium with benches and niches for clothes. Attendants could wait here, showing that rich bathers came with enslaved helpers.</p></div></details></div><div class="card"><img src="../img/s1_p042_02.jpg" alt="Image C" loading="lazy"><span class="L">C</span><details><summary>Check C</summary><div class="ans"><p>The round frigidarium pool of the Stabian Baths for a cold plunge, part of a routine that could last hours.</p></div></details></div><div class="card"><img src="../img/s1_p045_03.jpg" alt="Image D" loading="lazy"><span class="L">D</span><details><summary>Check D</summary><div class="ans"><p>The women’s apodyterium: smaller rooms, separated from the men and the palaestra, showing women had a more limited place in public bathing.</p></div></details></div></div><p class="cap">All images: Polygraphia pp 41–45.</p>
+</section>
+
+<section id="writing"><h2>Writing</h2><p class="def">Describe the design of the baths and explain their role in daily life.</p>
+<div class="task" style="margin-top:0"><h3>Question</h3><p style="font-size:18px">Describe the design of Pompeii’s public baths and explain the role bathing played in the daily life of Pompeians.</p></div>
+<div class="steps">
+<div class="card"><h3>Point</h3><p>Name a room, feature or bath house: the caldarium, suspensurae, the Stabian Baths, the women’s section.</p></div>
+<div class="card"><h3>Evidence</h3><p>Give a detail (e.g. hollow walls, a 1.2 m deep pool, shops around the Forum Baths, Seneca’s letter).</p></div>
+<div class="card"><h3>Explain</h3><p>How did it work, and what does it show about Pompeians’ daily life or society?</p></div>
+<div class="card"><h3>Link</h3><p>Connect back: why were the baths so central to Roman life?</p></div>
+</div>
+<h3 style="margin-top:22px">Word bank</h3>
+<ul class="words"><li>thermae</li><li>palaestra</li><li>natatio</li><li>apodyterium</li><li>frigidarium</li><li>tepidarium</li><li>caldarium</li><li>laconicum</li><li>labrum</li><li>praefurnium</li><li>suspensurae</li><li>hypocaust</li><li>strigil</li><li>quadrans</li><li>single axis row type</li><li>Stabian Baths</li><li>Forum Baths</li><li>Central Baths</li></ul>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">Next on Path 1</h2><div class="links"><a href="../index.html#p1"><b>1.7 Theatres, Palaestrae and the Amphitheatre</b><span>Entertainment and rank. Notes coming.</span></a><a href="../index.html#p1"><b>1.8 Streets, Shops and Tombs</b><span>Everyday Pompeii. Notes coming.</span></a><a href="../index.html"><b>Unit home</b><span>All three paths and the plan.</span></a></div></section>
+</main>
+<footer class="wrap foot"><p>Images: Pompeii: Public Architecture; Domestic Architecture (Polygraphia, 2012), pp 38–52. Seneca translated from the Latin for this page. Facts synthesised from these and the unit’s other sources.</p><p>Gisborne Girls’ High School · Classical Studies · Crusty Old Buildings</p></footer>
+<script>{
+for(const b of document.querySelectorAll('.fbtn')){b.addEventListener('click',()=>{const a=document.getElementById(b.getAttribute('aria-controls'));const open=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!open));a.hidden=open;b.textContent=open?'Show answer':'Hide answer';});}
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuffle=(a,seed)=>{const b=a.slice();let s=seed;for(let i=b.length-1;i>0;i--){s=s*16807%2147483647;const j=s%(i+1);[b[i],b[j]]=[b[j],b[i]];}return b;};
+const act=(root,a)=>root.querySelector(`[data-act="${a}"]`);
+document.querySelectorAll('.cmp-label').forEach((root,ri)=>{
+ const slots=[...root.querySelectorAll('.slot')],bank=root.querySelector('.bank'),msg=root.querySelector('.msg'),words=slots.map(s=>s.dataset.a);let sel=null;
+ const draw=()=>{const left=shuffle(words,7+ri);for(const u of slots.map(s=>s.dataset.v).filter(Boolean)){const i=left.indexOf(u);if(i>-1)left.splice(i,1);}
+  bank.innerHTML=left.map(w=>`<button class="chip${w===sel?' sel':''}" data-w="${esc(w)}">${esc(w)}</button>`).join('')||'<span class="cap">All words placed. Now check your labels.</span>';
+  for(const c of bank.querySelectorAll('.chip'))c.addEventListener('click',()=>{sel=sel===c.dataset.w?null:c.dataset.w;draw();});};
+ slots.forEach((s,i)=>s.addEventListener('click',()=>{for(const t of slots)t.classList.remove('ok','no');msg.textContent='';
+  if(sel){s.dataset.v=sel;s.textContent=sel;s.classList.add('filled');s.setAttribute('aria-label','Label '+(i+1)+': '+sel);sel=null;}
+  else if(s.dataset.v){delete s.dataset.v;s.textContent='';s.classList.remove('filled');s.setAttribute('aria-label','Empty label '+(i+1));}draw();}));
+ act(root,'check').addEventListener('click',()=>{let n=0;for(const s of slots){s.classList.remove('ok','no');if(s.dataset.v){const ok=s.dataset.v===s.dataset.a;s.classList.add(ok?'ok':'no');if(ok)n++;}}msg.textContent=`${n} of ${slots.length} correct.`+(n===slots.length?' Ka pai! Every label in the right place.':' Tap a red box to take its word back.');});
+ act(root,'reset').addEventListener('click',()=>{for(const s of slots){delete s.dataset.v;s.textContent='';s.classList.remove('filled','ok','no');}sel=null;msg.textContent='';draw();});
+ act(root,'show').addEventListener('click',()=>{for(const s of slots){s.dataset.v=s.dataset.a;s.textContent=s.dataset.a;s.classList.add('filled','ok');s.classList.remove('no');}sel=null;msg.textContent='All answers shown.';draw();});
+ draw();});
+document.querySelectorAll('.cmp-sort').forEach((root,ri)=>{
+ const D=JSON.parse(root.querySelector('script').textContent),R=D.items,bank=root.querySelector('.bank'),bins=[...root.querySelectorAll('.bin')],msg=root.querySelector('.msg');let place={},sel=null;
+ const keys=shuffle(Object.keys(R),3+ri);
+ const draw=()=>{bank.innerHTML=keys.filter(k=>!place[k]).map(k=>`<button class="chip${k===sel?' sel':''}" data-k="${esc(k)}">${esc(k)}</button>`).join('')||'<span class="cap">All placed.</span>';
+  for(const b of bins){b.querySelectorAll('.chip').forEach(c=>c.remove());for(const k of keys)if(place[k]===b.dataset.g)b.insertAdjacentHTML('beforeend',`<button class="chip" data-k="${esc(k)}">${esc(k)}</button>`);}
+  for(const c of bank.querySelectorAll('.chip'))c.addEventListener('click',ev=>{ev.stopPropagation();sel=sel===c.dataset.k?null:c.dataset.k;draw();});
+  for(const b of bins)for(const c of b.querySelectorAll('.chip'))c.addEventListener('click',ev=>{ev.stopPropagation();delete place[c.dataset.k];msg.textContent='';draw();});};
+ const drop=b=>{if(sel){place[sel]=b.dataset.g;sel=null;msg.textContent='';draw();}};
+ for(const b of bins){b.addEventListener('click',()=>drop(b));b.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();drop(b);}});}
+ act(root,'check').addEventListener('click',()=>{let n=0,m=0;for(const b of bins)for(const c of b.querySelectorAll('.chip')){m++;const ok=R[c.dataset.k]===b.dataset.g;c.classList.add(ok?'ok':'no');if(ok)n++;}msg.textContent=`${n} of the ${m} you placed match the usual answer`+(m<keys.length?` (${keys.length-m} still to place). `:'. ')+D.note;});
+ act(root,'reset').addEventListener('click',()=>{place={};sel=null;msg.textContent='';draw();});
+ draw();});
+document.querySelectorAll('.cmp-order').forEach((root,ri)=>{
+ const RIGHT=JSON.parse(root.querySelector('script').textContent),bank=root.querySelector('.bank'),ord=root.querySelector('.order'),msg=root.querySelector('.msg');let picked=[];
+ const mix=shuffle(RIGHT,5+ri);
+ const draw=()=>{bank.innerHTML=mix.filter(x=>!picked.includes(x)).map(x=>`<button class="chip" data-x="${esc(x)}">${esc(x)}</button>`).join('')||'<span class="cap">All placed. Now check your order.</span>';
+  ord.innerHTML=picked.map(x=>`<li><button data-x="${esc(x)}" aria-label="Remove: ${esc(x)}">${esc(x)}</button></li>`).join('');
+  for(const c of bank.querySelectorAll('.chip'))c.addEventListener('click',()=>{picked.push(c.dataset.x);msg.textContent='';draw();});
+  for(const c of ord.querySelectorAll('button'))c.addEventListener('click',()=>{picked=picked.filter(x=>x!==c.dataset.x);msg.textContent='';draw();});};
+ act(root,'check').addEventListener('click',()=>{let n=0;ord.querySelectorAll('button').forEach((b,i)=>{const ok=b.dataset.x===RIGHT[i];b.classList.add(ok?'ok':'no');if(ok)n++;});msg.textContent=`${n} of ${RIGHT.length} in the right place.`+(n===RIGHT.length?' Spot on.':' Tap a red one to send it back.');});
+ act(root,'reset').addEventListener('click',()=>{picked=[];msg.textContent='';draw();});
+ draw();});
+
+}</script></body></html>
