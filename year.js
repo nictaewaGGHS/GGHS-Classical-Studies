@@ -10,9 +10,10 @@
   const when = t => { const d = new Date(t); return isNaN(d) || !t ? '' : d.toLocaleString('en-NZ', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); };
   const MW = '../my-work/';
   const ui = C.units.reduce((m, u, i) => (m[u.id] = i, m), {});
-  let cur = 'overview', term = 0, track = null, portal = null;
+  let cur = 'overview', term = 0, track = null, trackAll = null, portal = null;
+  const part = {};  // options units: 'topic' (default) or 'shared'
   const setIx = {};  // which set (subtab) is open in each unit
-  const curSet = (u, kind) => { const ss = unitSets(u); return ss[Math.min(setIx[u.id + ':' + kind] || 0, ss.length - 1)]; };
+  const curSet = (u, kind) => { const ss = unitSets(u); return ss[Math.min(setIx[(u.key || u.id) + ':' + kind] || 0, ss.length - 1)]; };
   const lastUnit = {};  // the unit last open in each term
   // Read the address: #overview, #t2, #t2/y11-rr or #y11-rr.
   function parse(h) {
@@ -34,7 +35,10 @@
   function go(h) { ({ term, cur } = parse(h)); if (cur in ui) lastUnit[term] = cur; history.replaceState(null, '', '#' + addr()); draw(); window.scrollTo(0, 0); }
 
   // Where the class is up to: { unit, step }. Units before it are done; in it, sections before step are done.
+  // A topic (option) has its own tracker row, saved as '<year>/<option id>'.
+  const optTrack = u => u.opt ? ((trackAll || {})[C.id + '/' + u.opt.id] || {}) : null;
   function state(u, i) {
+    if (u.opt) { const t = optTrack(u), s = Number(t.step) || 0; return !t.unit || i == null ? 'next' : i < s ? 'done' : i === s ? 'now' : 'next'; }
     if (!track || !track.unit || !(track.unit in ui)) return 'next';
     const t = ui[track.unit], k = ui[u.id];
     if (k < t) return 'done';
@@ -43,9 +47,11 @@
     const s = Number(track.step) || 0;
     return i < s ? 'done' : i === s ? 'now' : 'next';
   }
-  const unitDone = u => track && track.unit === u.id && Number(track.step) >= u.booklet.length;
+  const unitDone = u => u.opt ? Number(optTrack(u).step) >= u.booklet.length && !!optTrack(u).unit : track && track.unit === u.id && Number(track.step) >= u.booklet.length;
 
-  function hereLine() {
+  function hereLine(v) {
+    if (v && v.opt) { if (!trackAll) return '<p class="here wait">Loading where your topic group is up to…</p>'; const t = optTrack(v), s = Number(t.step) || 0;
+      return t.unit ? `<p class="here">Your topic group is up to: <b>${esc(v.opt.name)}</b> · ${s >= v.booklet.length ? 'finished' : esc(v.booklet[s])}</p>` : '<p class="here">Your teacher hasn’t set where your topic group is up to yet.</p>'; }
     if (!track) return '<p class="here wait">Loading where your class is up to…</p>';
     if (!track.unit || !(track.unit in ui)) return '<p class="here">Your teacher hasn’t set where the class is up to yet.</p>';
     const u = C.units[ui[track.unit]], s = Number(track.step) || 0;
@@ -106,6 +112,8 @@
   // Unit page: a folder unit's content.html, loaded once and kept. Only its <article id="unit-page"> is used.
   const pages = {};
   function cardPage(u) {
+    if (u.opt) return `<section class="card" id="c-page"><h2>${esc(u.opt.name)}: your topic site</h2><p>${esc(u.opt.about)}</p>
+        <div class="row"><a class="btn alt" href="${esc(SITE_ROOT + u.opt.site)}" target="_blank" rel="noopener">Open ${esc(u.opt.siteName || u.opt.name)}</a></div></section>`;
     if (!u.folder) return '';
     const p = pages[u.id];
     return `<section class="card" id="c-page"><details class="upage" open><summary>Unit page</summary>
@@ -125,11 +133,39 @@
     const list = termUnits(C, term);
     return list.length ? `<div class="tabs sm" id="utabs">${list.map(u => `<button data-go="t${term}/${u.id}" aria-selected="${u.id === cur}">${esc(u.name)}${(u.terms || []).length > 1 ? ` <span class="tspan">${esc(termLabel(u))}</span>` : ''}</button>`).join('')}</div>` : '';
   }
+  // Options units: which topic this student has (from the server), the part tabs, and the Choose your topic card.
+  const chosen = u => portal && portal.choices && (u.options || []).find(o => o.id === portal.choices[u.id]);
+  const viewUnit = u => { if (!u.options || part[u.id] === 'shared') return u; const o = chosen(u); return o ? optionUnit(u, o) : null; };
+  function partTabs(u) {
+    const o = chosen(u), p = part[u.id] || 'topic';
+    return `<div class="tabs sm" id="ptabs"><button data-p="topic" aria-selected="${p === 'topic'}">${o ? 'Your topic: ' + esc(o.name) : 'Choose your topic'}</button><button data-p="shared" aria-selected="${p === 'shared'}">Shared part</button></div>`;
+  }
+  function chooseHtml(u) {
+    let body;
+    if (!SP.user) body = '<p><b>Sign in to choose your topic.</b> Press the Google button below (or at the top right).</p><div class="gbtn"></div>';
+    else if (!portal) body = '<p class="wait">Loading…</p>';
+    else if (portal.error) body = '<p class="wait">Couldn’t load your topic: ' + esc(portal.error) + '</p>';
+    else body = `<p>Pick the topic you want to study. You choose once; after that, ask your teacher if you want to change.</p>
+        <div class="opts2">${u.options.map(o => `<div class="opt"><h3>${esc(o.name)}</h3><p>${esc(o.about)}</p>
+          <div class="row"><button class="btn pick" data-o="${esc(o.id)}">Choose ${esc(o.name)}</button><a class="btn ghost" href="${esc(SITE_ROOT + o.site)}" target="_blank" rel="noopener">Look at ${esc(o.siteName || 'the site')}</a></div></div>`).join('')}</div>
+        <div class="row"><span class="msg" id="cmsg"></span></div>`;
+    return `<section class="card" id="c-choose"><h2>${esc(u.name)}: choose your topic <span class="ph">${esc(termLabel(u))}</span></h2>${body}
+      <p class="msg">Until you choose, you can still do the <b>Shared part</b> (the tab above).</p></section>`;
+  }
+  function wireChoose(u) {
+    $('unit').querySelectorAll('.pick').forEach(b => b.onclick = async () => {
+      const o = u.options.find(x => x.id === b.dataset.o), m = $('cmsg');
+      if (!b.dataset.sure) { $('unit').querySelectorAll('.pick').forEach(x => { delete x.dataset.sure; x.textContent = 'Choose ' + u.options.find(y => y.id === x.dataset.o).name; }); b.dataset.sure = 1; b.textContent = 'Yes, choose ' + o.name; m.textContent = 'Press again to confirm. Only your teacher can change it after this.'; return; }
+      b.disabled = true; m.textContent = 'Saving…';
+      try { const j = await SP.call('choose', { unit: u.id, option: o.id }); portal.choices = j.choices; part[u.id] = 'topic'; draw(); }
+      catch (e) { m.textContent = e.message; b.disabled = false; }
+    });
+  }
   function unitHtml(u) {
     return `
-      <section class="card"><h2>${esc(u.name)} <span class="ph">${esc(termLabel(u))}</span></h2>
+      <section class="card"><h2>${esc(u.opt ? u.name + ': ' + u.opt.name : u.name)} <span class="ph">${esc(termLabel(u))}</span></h2>
         <div class="path">${u.booklet.map((b, i) => { const st = unitDone(u) ? 'done' : state(u, i); return `<div class="nd ${st}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : '&nbsp;'}</small><b>${esc(b)}</b></div>`; }).join('')}</div>
-        ${hereLine()}
+        ${hereLine(u)}
       </section>
       ${cardPage(u)}${cardDoc(u)}${cardMcq(u)}${cardSa(u)}
       ${cardDnd(u)}`;
@@ -144,7 +180,7 @@
       </section>`;
   }
   function switchSet(u, kind, i) {
-    setIx[u.id + ':' + kind] = i;
+    setIx[(u.key || u.id) + ':' + kind] = i;
     const el = $('c-' + kind), t = document.createElement('div');
     t.innerHTML = ({ doc: cardDoc, mcq: cardMcq, sa: cardSa, dnd: cardDnd })[kind](u);
     el.replaceWith(t.firstElementChild);
@@ -170,12 +206,11 @@
            ${x.submitted ? '<p class="msg">Your Doc is locked because you submitted it. Ask your teacher if you need to change it.</p>' : ''}
            ${x.mark || x.comment ? `<p class="msg">You have feedback: <a href="${MW}#${u.id}">see it on My work</a>.</p>` : ''}`}`;
   }
+  function gbtn(g, n) { n = n || 0; if (!g || !g.isConnected) return; if (window.google && google.accounts) { try { google.accounts.id.renderButton(g, { theme: 'filled_black', size: 'large', text: 'signin_with', shape: 'pill' }); } catch (e) {} } else if (n < 20) setTimeout(() => gbtn(g, n + 1), 300); }
   function wireDoc(u) {
     const box = $('docin'), aid = curSet(u, 'doc').assess; if (!box || !aid) return;
     box.innerHTML = docHtml(u, aid);
-    const g = box.querySelector('.gbtn');
-    const gb = (n) => { if (!g || !g.isConnected) return; if (window.google && google.accounts) { try { google.accounts.id.renderButton(g, { theme: 'filled_black', size: 'large', text: 'signin_with', shape: 'pill' }); } catch (e) {} } else if (n < 20) setTimeout(() => gb(n + 1), 300); };
-    gb(0);
+    gbtn(box.querySelector('.gbtn'));
     const mk = $('mk'), sub = $('sub'), dm = $('dm');
     if (mk) mk.onclick = async () => { mk.disabled = true; dm.textContent = 'Making your Doc…'; try { await SP.call('opendoc', { aid }); await loadPortal(); } catch (e) { dm.textContent = e.message; mk.disabled = false; } };
     if (sub) sub.onclick = async () => { if (!sub.dataset.sure) { sub.dataset.sure = 1; sub.textContent = 'Yes, submit and lock it'; dm.textContent = 'You will not be able to edit after this.'; return; } sub.disabled = true; dm.textContent = 'Submitting…'; try { await SP.call('submitdoc', { aid }); await loadPortal(); } catch (e) { dm.textContent = e.message; sub.disabled = false; } };
@@ -269,7 +304,7 @@
       if (SP.user) { try { await SP.call('mcq', { page: u.id, set: d.set, score, total: slots.length, answers: ans }); $('dmsg').textContent += ' Saved.'; } catch (e) { $('dmsg').textContent += ' Not saved: ' + e.message; } }
       else $('dmsg').textContent += ' Sign in to save your score.';
     };
-    $('dagain').onclick = () => switchSet(u, 'dnd', setIx[u.id + ':dnd'] || 0);
+    $('dagain').onclick = () => switchSet(u, 'dnd', setIx[(u.key || u.id) + ':dnd'] || 0);
   }
 
   function draw() {
@@ -284,18 +319,21 @@
       $('unit').innerHTML = `<section class="card"><h2>Term ${term}</h2><p>Nothing planned for Term ${term} yet.</p></section>`;
       return;
     }
-    const u = C.units[ui[cur]];
-    $('unit').innerHTML = unitTabs() + unitHtml(u);
+    const U = C.units[ui[cur]], u = viewUnit(U);
+    $('unit').innerHTML = unitTabs() + (U.options ? partTabs(U) : '') + (u ? unitHtml(u) : chooseHtml(U));
     $('unit').onclick = e => {
       const g = e.target.closest('#utabs button'); if (g) { go(g.dataset.go); return; }
-      const b = e.target.closest('.settabs button'); if (b) switchSet(u, b.closest('.settabs').dataset.kind, +b.dataset.s);
+      const p = e.target.closest('#ptabs button'); if (p) { part[U.id] = p.dataset.p; draw(); return; }
+      const b = e.target.closest('.settabs button'); if (b && u) switchSet(u, b.closest('.settabs').dataset.kind, +b.dataset.s);
     };
+    if (!u) { wireChoose(U); gbtn($('unit').querySelector('.gbtn')); return; }
     wireDoc(u); wireMcq(u); wireSa(u); wireDnd(u); fillSa(u); loadPage(u);
   }
   // Redraw only the tracker bits, so typing and answers on the page are kept.
   function redrawPath() {
     if (!(cur in ui)) { draw(); return; }
-    const u = C.units[ui[cur]], card = $('unit').querySelector('section.card');
+    const u = viewUnit(C.units[ui[cur]]), card = $('unit').querySelector('section.card');
+    if (!u) return;
     if (card) { const t = document.createElement('div'); t.innerHTML = unitHtml(u); card.replaceWith(t.querySelector('section.card')); }
   }
 
@@ -318,12 +356,12 @@
     let j = null;
     try { j = await fetch(SERVER + '?track=1').then(r => r.json()); } catch (e) {}
     if ((!j || !j.ok) && SP.user) { try { j = await SP.call('track'); } catch (e) {} }
-    track = j && j.track && j.track[C.id] || {};
+    trackAll = j && j.track || {}; track = trackAll[C.id] || {};
     redrawPath();
   }
   async function loadPortal() {
     try { portal = await SP.call('portal'); } catch (e) { portal = { error: e.message }; }
-    if (cur in ui) wireDoc(C.units[ui[cur]]);
+    if (cur in ui) { const U = C.units[ui[cur]]; if (U.options) draw(); else wireDoc(U); }
   }
   let loaded = false;
   SP.ready.push(() => {

@@ -15,6 +15,9 @@
               A spanning unit shows under each of its terms. Keep units in teaching order (the tracker counts earlier units as done).
      folder   OPTIONAL: a unit folder, e.g. 'units/y11-rr/', holding content.html (the unit page, loaded into the unit tab)
               and tasks.js (the task list). See units/y11-rr/tasks.js.
+     options  OPTIONAL: topics a student chooses between (see units/y13-id/tasks.js). The unit's own fields are the shared
+              part everyone does; each option { id, name, about, site, booklet, sets } has its own tasks and tracker.
+              The student's choice is saved on the server; the teacher can change it on the teacher page.
      sets     OPTIONAL: split the unit into sets, shown as subtabs inside the unit tab. Each set has its own
               { id, name, about, assess, mcq, sa }. Short-answer task names must be different across sets.
               { ..., dnd } too. A unit with sets ignores its own assess, mcq and sa; a set without dnd uses the unit's dnd.
@@ -34,8 +37,13 @@
 
   // Every unit as a list of sets (a unit without sets is one set), and every assessment Doc id it uses.
   window.unitSets = u => u.sets ? u.sets.map(s => Object.assign({ dnd: u.dnd }, s)) : [{ id: 'main', name: '', about: '', assess: u.assess, mcq: u.mcq, sa: u.sa, dnd: u.dnd }];
-  window.unitAssess = u => window.unitSets(u).map(s => s.assess).filter(Boolean);
-  window.unitSa = u => [].concat(...window.unitSets(u).map(s => s.sa));
+  // An option (topic) as a unit-like object, so the same cards can draw it. key keeps its set tabs apart from the shared part.
+  window.optionUnit = (u, o) => Object.assign({}, u, { key: u.id + '/' + o.id, opt: o, booklet: o.booklet, sets: o.sets, folder: null, options: null });
+  // Shared sets, then every option's sets (named with the option), for the teacher page and My work.
+  window.unitSetsAll = (u, only) => window.unitSets(u).concat(...(u.options || []).filter(o => !only || o.id === only)
+    .map(o => window.unitSets(window.optionUnit(u, o)).map(s => Object.assign({}, s, { name: o.name + (s.name ? ': ' + s.name : ''), option: o.id }))));
+  window.unitAssess = u => window.unitSetsAll(u).map(s => s.assess).filter(Boolean);
+  window.unitSa = u => [].concat(...window.unitSetsAll(u).map(s => s.sa));
   // Terms: every course has Term 1 to 3. termLabel gives 'Term 2' or 'Terms 2 to 3' for a spanning unit.
   window.TERMS = [1, 2, 3];
   window.termLabel = u => { const t = u.terms || []; return !t.length ? 'Term not set' : t.length === 1 ? 'Term ' + t[0] : 'Terms ' + t[0] + ' to ' + t[t.length - 1]; };
@@ -163,7 +171,7 @@
       overview: 'Placeholder overview. This year we follow the Odyssey through time, look at ancient ideologies, and study Alexander the Great.',
       units: [
         unit('y13-ot', 'Odyssey through Time', 'Odyssey through Time', { terms: [1, 2] }),
-        unit('y13-id', 'Ideologies', 'Ideologies', { terms: [2] }),
+        unit('y13-id', 'Ideologies', 'Ideologies', { terms: [2], folder: 'units/y13-id/' }),
         unit('y13-al', 'Alexander the Great', 'Alexander the Great', { terms: [3] })
       ]
     }

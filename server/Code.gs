@@ -25,15 +25,20 @@ const ASSESS = {
   // Year 13
   'y13-ot': { course: 'Year 13', unit: 'Odyssey through Time', title: 'Odyssey through Time internal assessment', due: '' },
   'y13-id': { course: 'Year 13', unit: 'Ideologies', title: 'Ideologies internal assessment', due: '' },
+  // Ideologies topic options (test): one Doc per topic.
+  'y13-id-pots': { course: 'Year 13', unit: 'Ideologies', part: 'Greek vase painting', title: 'Ideologies: Greek vase painting', due: '' },
+  'y13-id-pompeii': { course: 'Year 13', unit: 'Ideologies', part: 'Pompeii', title: 'Ideologies: Pompeii', due: '' },
   'y13-al': { course: 'Year 13', unit: 'Alexander the Great', title: 'Alexander the Great internal assessment', due: '' }
 };
 const YEARS = ['y11', 'y12', 'y13'];
+// Units where each student chooses a topic (option ids must match the unit's options in its tasks.js).
+const OPTIONS = { 'y13-id': ['pots', 'pompeii'] };
 const ROOT_FOLDER = 'GGHS Classics';
 
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 5: self-check on short answers.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 6: topic options.');
 }
 
 function doPost(e) {
@@ -134,7 +139,30 @@ function doPost(e) {
         .map(x => ({ time: x[0], page: String(x[3]), set: x[4], score: x[5], total: x[6] }));
       const docs = {};
       D.getDataRange().getValues().slice(1).forEach(x => { if (String(x[0]).toLowerCase() === u.email) docs[x[2]] = docRow_(x); });
-      return out_({ ok: true, subs, mcq, docs, assess: ASSESS });
+      return out_({ ok: true, subs, mcq, docs, assess: ASSESS, choices: myChoices_(u.email) });
+    }
+
+    // Topic options: a student chooses once; after that only a teacher can change it.
+    if (q.action === 'choose') {
+      const unit = String(q.unit), opt = String(q.option);
+      if (!OPTIONS[unit] || OPTIONS[unit].indexOf(opt) < 0) throw new Error('Unknown topic.');
+      withLock_(() => {
+        if (myChoices_(u.email)[unit]) throw new Error('You have already chosen. Ask your teacher to change your topic.');
+        choicesSheet_().appendRow([u.email, safe_(u.name), unit, opt, new Date(), 'student']);
+      });
+      return out_({ ok: true, choices: myChoices_(u.email) });
+    }
+
+    if (q.action === 'setchoice') {
+      if (!teacher) throw new Error('Teachers only.');
+      const email = String(q.email || '').toLowerCase(), unit = String(q.unit), opt = String(q.option || '');
+      if (!OPTIONS[unit] || (opt && OPTIONS[unit].indexOf(opt) < 0)) throw new Error('Unknown topic.');
+      withLock_(() => {
+        const C = choicesSheet_(), v = C.getDataRange().getValues();
+        for (let i = v.length - 1; i >= 1; i--) if (String(v[i][0]).toLowerCase() === email && String(v[i][2]) === unit) C.deleteRow(i + 1);
+        if (opt) C.appendRow([email, safe_(q.name || ''), unit, opt, new Date(), 'teacher']);
+      });
+      return out_({ ok: true, choices: allChoices_() });
     }
 
     if (q.action === 'opendoc') {
@@ -182,7 +210,7 @@ function doPost(e) {
         docs.push(r);
       });
       const students = S.getDataRange().getValues().slice(1).map(x => ({ email: x[0], name: x[1], cls: x[2] }));
-      return out_({ ok: true, subs, mcq, docs, students, assess: ASSESS });
+      return out_({ ok: true, subs, mcq, docs, students, assess: ASSESS, choices: allChoices_() });
     }
 
     if (q.action === 'unlock' || q.action === 'markdoc') {
@@ -210,10 +238,12 @@ function doPost(e) {
 
     if (q.action === 'settrack') {
       if (!teacher) throw new Error('Teachers only.');
-      const y = String(q.year);
-      if (YEARS.indexOf(y) < 0) throw new Error('Unknown year.');
+      // year is 'y13' for the class, or 'y13/pots' for one topic of an options unit.
+      const y = String(q.year), base = y.split('/')[0], opt = y.split('/')[1];
+      if (YEARS.indexOf(base) < 0) throw new Error('Unknown year.');
       const unit = String(q.unit || ''), step = Math.max(0, Math.floor(Number(q.step) || 0));
-      if (unit.indexOf(y + '-') !== 0) throw new Error('That unit is not in this year.');
+      if (unit.indexOf(base + '-') !== 0) throw new Error('That unit is not in this year.');
+      if (opt && (!OPTIONS[unit] || OPTIONS[unit].indexOf(opt) < 0)) throw new Error('Unknown topic.');
       withLock_(() => {
         const T = trackSheet_(), v = T.getDataRange().getValues();
         for (let i = 1; i < v.length; i++) if (String(v[i][0]) === y) { T.getRange(i + 1, 2, 1, 3).setValues([[unit, step, new Date()]]); return; }
@@ -230,6 +260,9 @@ function doPost(e) {
 
 function trackSheet_() { return sheet_('Tracker', ['Year', 'Unit', 'Step', 'Updated']); }
 function track_() { const r = {}; trackSheet_().getDataRange().getValues().slice(1).forEach(x => { r[String(x[0])] = { unit: String(x[1]), step: Number(x[2]) || 0, updated: x[3] }; }); return r; }
+function choicesSheet_() { return sheet_('Choices', ['Email', 'Name', 'Unit', 'Topic', 'Updated', 'Set by']); }
+function allChoices_() { return choicesSheet_().getDataRange().getValues().slice(1).map(x => ({ email: String(x[0]).toLowerCase(), name: x[1], unit: String(x[2]), option: String(x[3]), updated: x[4], by: x[5] })); }
+function myChoices_(email) { const r = {}; allChoices_().forEach(c => { if (c.email === email) r[c.unit] = c.option; }); return r; }
 function docsSheet_() { return sheet_('Docs', ['Email', 'Name', 'Assessment', 'Doc ID', 'Created', 'Submitted', 'Mark', 'Comment', 'Marked']); }
 function docRow_(x) { return { aid: x[2], url: 'https://docs.google.com/document/d/' + x[3] + '/edit', id: x[3], created: x[4], submitted: x[5], mark: x[6], comment: x[7], marked: x[8] }; }
 
@@ -262,7 +295,7 @@ function template_(aid) {
 }
 
 // Run once from the editor to approve the Drive and Docs permissions.
-function setup() { folder_(['Templates']); Object.keys(ASSESS).forEach(template_); trackSheet_(); }
+function setup() { folder_(['Templates']); Object.keys(ASSESS).forEach(template_); trackSheet_(); choicesSheet_(); }
 
 function verify_(tok) {
   if (!tok) throw new Error('Please sign in.');

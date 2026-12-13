@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Teacher · GGHS Classics</title>
-<link rel="stylesheet" href="../common.css?v=9"><script src="../tabs.js?v=1" defer></script>
+<link rel="stylesheet" href="../common.css?v=10"><script src="../tabs.js?v=1" defer></script>
 <style>
 main{max-width:1200px}
 .mk{display:grid;grid-template-columns:130px 1fr auto;gap:10px;align-items:start;margin-top:8px}
@@ -25,11 +25,11 @@ main{max-width:1200px}
 <main>
 <div class="tabs" id="years"></div>
 <div class="tabs sm" id="tabs"></div>
-<div class="tabs sm views" id="views" hidden><button data-v="grid">Progress grid</button><button data-v="assess">Assessment Docs</button><button data-v="sa">Short answers</button><button data-v="mcq">Retrieval and drag and drop</button><button data-v="res">Resources</button></div>
+<div class="tabs sm views" id="views" hidden><button data-v="grid">Progress grid</button><button data-v="assess">Assessment Docs</button><button data-v="sa">Short answers</button><button data-v="mcq">Retrieval and drag and drop</button><button data-v="res">Resources</button><button data-v="topics" id="vtopics">Topic choices</button></div>
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=7"></script>
+<script src="../courses.js?v=8"></script>
 <script src="resources.js?v=3"></script>
 <script src="../stupid-pots/lms.js?v=7"></script>
 <script>
@@ -74,17 +74,22 @@ main{max-width:1200px}
       <p class="here">${cu ? `Now: <b>${esc(cu.name)}</b> · ${s >= cu.booklet.length ? 'finished' : esc(cu.booklet[s])}${t.updated ? ` <span class="sm">(set ${esc(when(t.updated))})</span>` : ''}` : 'Not set yet.'}</p>
       <div class="row"><span class="msg" id="tmsg"></span></div></section>` +
       C.units.map((u, k) => {
+        // Options units: each topic has its own tracker row ('<year>/<option id>').
+        const optPaths = (u.options || []).map(o => { const ot = T[C.id + '/' + o.id] || {}, os = Number(ot.step) || 0, on = !!ot.unit;
+          const ost = i => !on ? 'next' : i < os ? 'done' : i === os ? 'now' : 'next';
+          return `<h3 style="margin-top:18px">Topic: ${esc(o.name)}</h3><div class="path">${o.booklet.map((b, i) => `<button class="nd ${ost(i)}" data-y="${C.id}/${o.id}" data-u="${u.id}" data-s="${i}"><small>${ost(i) === 'now' ? 'Group is here' : '&nbsp;'}</small><b>${esc(b)}</b></button>`).join('')}
+            <button class="nd ${on && os >= o.booklet.length ? 'done' : 'next'}" data-y="${C.id}/${o.id}" data-u="${u.id}" data-s="${o.booklet.length}"><small>${on && os >= o.booklet.length ? 'Done' : '&nbsp;'}</small><b>Finished</b></button></div>`; }).join('');
         const t1 = (u.terms || [])[0], prev = k ? (C.units[k - 1].terms || [])[0] : null;
         const head = t1 && t1 !== prev ? `<div class="grp" style="font-size:16px;margin-top:26px">Term ${t1}</div>` : '';
         const st = i => idx < 0 || k > idx ? 'next' : k < idx ? 'done' : i < s ? 'done' : i === s ? 'now' : 'next';
         return head + `<section class="card"><h2>${esc(u.name)} <span class="sm" style="font:14px Arial">${esc(u.group)} · ${esc(termLabel(u))}</span></h2>
           <div class="path">${u.booklet.map((b, i) => `<button class="nd ${st(i)}" data-u="${u.id}" data-s="${i}"><small>${st(i) === 'now' ? 'Class is here' : '&nbsp;'}</small><b>${esc(b)}</b></button>`).join('')}
           <button class="nd ${st(u.booklet.length) === 'now' ? 'done' : st(u.booklet.length)}" data-u="${u.id}" data-s="${u.booklet.length}"><small>${k === idx && s >= u.booklet.length ? 'Done' : '&nbsp;'}</small><b>Finished</b></button></div>
-          ${((window.RES || {})[u.id] || []).length ? `<div class="rl">${window.RES[u.id].map(r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}</a>`).join('')}</div>` : ''}</section>`;
+          ${optPaths}${((window.RES || {})[u.id] || []).length ? `<div class="rl">${window.RES[u.id].map(r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}</a>`).join('')}</div>` : ''}</section>`;
       }).join('') + (((window.RES_EXTRA || {})[C.id] || []).length ? `<section class="card"><h2>Other ${esc(C.year)} resources</h2><div class="res">${window.RES_EXTRA[C.id].map(r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}<span>${esc(r.d)}</span></a>`).join('')}</div></section>` : '');
     out.querySelectorAll('button[data-u]').forEach(b => b.onclick = async () => {
       $('tmsg').textContent = 'Saving…';
-      try { const j = await SP.call('settrack', { year: C.id, unit: b.dataset.u, step: +b.dataset.s }); T = j.track; tracker(); $('tmsg').textContent = 'Saved. Students see this on the ' + C.year + ' page.'; }
+      try { const j = await SP.call('settrack', { year: b.dataset.y || C.id, unit: b.dataset.u, step: +b.dataset.s }); T = j.track; tracker(); $('tmsg').textContent = 'Saved. Students see this on the ' + C.year + ' page.'; }
       catch (e) { $('tmsg').textContent = e.message; }
     });
   }
@@ -94,14 +99,33 @@ main{max-width:1200px}
     $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; allBooklets(); return; }
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === tab));
     $('views').hidden = tab === 'tracker';
+    const tu = C.units.find(x => x.id === tab); $('vtopics').hidden = !(tu && tu.options); if (view === 'topics' && !(tu && tu.options)) view = 'grid';
     $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === view));
     if (!D) return;
     if (tab === 'tracker') return tracker();
-    const u = C.units.find(x => x.id === tab), ss = unitSets(u), aids = unitAssess(u), sas = unitSa(u), multi = ss.length > 1;
+    const u = C.units.find(x => x.id === tab), ss = unitSetsAll(u), aids = unitAssess(u), sas = unitSa(u), multi = ss.length > 1;
     const subs = D.subs.filter(x => x.page === u.id), all = D.mcq.filter(x => x.page === u.id), docs = D.docs.filter(x => aids.indexOf(x.aid) >= 0);
     const setName = aid => { const x = ss.find(y => y.assess === aid); return multi && x ? x.name : 'Assessment Doc'; };
     const docCell = d => !d ? '<span class="status s0">Not started</span>' : d.marked ? '<span class="status s3">Marked</span>' : d.submitted ? '<span class="status s2">Submitted</span>' : `<span class="status s1">In progress</span> <span class="sm">${d.words || 0} words</span>`;
     const resCards = list => `<div class="res">${list.map(r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}<span>${esc(r.d)}</span></a>`).join('')}</div>`;
+    if (view === 'topics') {
+      // Every student who has signed in, with their topic. Changing the menu saves at once.
+      const ch = {}; (D.choices || []).filter(c => c.unit === u.id).forEach(c => ch[c.email] = c);
+      const m = {}; (D.students || []).forEach(x => { if (x.email) m[String(x.email).toLowerCase()] = x.name || x.email; }); people().forEach(p => m[String(p.email).toLowerCase()] = p.name);
+      Object.values(ch).forEach(c => { if (!m[c.email]) m[c.email] = c.name || c.email; });
+      const ps = Object.keys(m).sort((a, b) => String(m[a]).localeCompare(m[b]));
+      const count = o => Object.values(ch).filter(c => c.option === o.id).length;
+      out.innerHTML = `<section class="card"><h2>${esc(u.name)}: topic choices</h2>
+        <p>${u.options.map(o => `<b>${esc(o.name)}</b>: ${count(o)}`).join(' · ')} · <b>Not chosen</b>: ${ps.length - Object.keys(ch).length}</p>
+        <p class="msg">Students choose on their year page. Change a student’s topic here; it saves straight away. The list shows everyone who has signed in.</p>
+        ${ps.length ? `<table><tr><th>Student</th><th>Topic</th><th>Set by</th></tr>${ps.map(e => `<tr><td>${esc(m[e])}<br><span class="sm">${esc(e)}</span></td><td><select data-e="${esc(e)}" data-n="${esc(m[e])}" style="font:17px Arial;padding:6px"><option value="">Not chosen</option>${u.options.map(o => `<option value="${esc(o.id)}"${ch[e] && ch[e].option === o.id ? ' selected' : ''}>${esc(o.name)}</option>`).join('')}</select> <span class="sm st"></span></td><td class="sm">${ch[e] ? esc(ch[e].by) + ' · ' + esc(when(ch[e].updated)) : ''}</td></tr>`).join('')}</table>` : '<p class="empty">No students have signed in yet.</p>'}</section>`;
+      out.querySelectorAll('select[data-e]').forEach(sel => sel.onchange = async () => {
+        const st = sel.parentNode.querySelector('.st'); st.textContent = 'Saving…';
+        try { const j = await SP.call('setchoice', { email: sel.dataset.e, name: sel.dataset.n, unit: u.id, option: sel.value }); D.choices = j.choices; draw(); }
+        catch (e) { st.textContent = e.message; }
+      });
+      return;
+    }
     if (view === 'res') {
       const list = (window.RES || {})[u.id] || [];
       out.innerHTML = `<section class="card"><h2>${esc(u.name)}: resources</h2>${list.length ? resCards(list) : '<p class="empty">No resources linked yet. Add them in teacher/resources.js.</p>'}<p class="msg" style="margin-top:12px">Links open in Google Drive in a new tab.</p></section>`;
