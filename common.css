@@ -108,3 +108,7 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{border-bottom:1px
 .hmine{background:#fffaf2;border:2px solid #140e0b;border-radius:12px;padding:10px 14px;margin-top:8px}.hmine b{display:block;font-size:18px}.hmine span{display:block;font-size:14px;font-weight:700;color:#8a4a1a}.hmine .htopic{color:#140e0b;font-weight:400;font-size:15px}
 .hslot{border:2px dashed #7a6a5a;border-radius:12px;padding:14px;margin-top:8px;color:#5a4636;font-size:16px;text-align:center}
 .term button.pickme{border-style:dashed;border-color:#cf7a3c}
+
+/* Tracker nodes that open a booklet page (units with their own pages) */
+.path .pgnd{cursor:pointer}.path .pgnd:hover b,.path .pgnd:focus-visible b{text-decoration:underline}
+.path .pgnd.open b{color:#a8501c}.path .pgnd.open::after{content:"Open below";display:block;font-size:13px;color:#a8501c;font-weight:700}

@@ -1,0 +1,120 @@
+/* Booklet pages for unit folders (built by tools/unit-pages/build.py from the unit's pages.txt).
+   Loads after stupid-pots/lms.js (Google sign-in, SP.call). window.UP = { unit, year, page, n, title, nodes, back }.
+   - Answer boxes save on the device as you type; "Send my answers" sends all of them as one submission
+     (page = UP.page, task 'Page answers') that the teacher marks on the teacher page; feedback shows here and on My work.
+   - Practice activities (sort, order, match) and recall cards are just for practice: nothing is sent.
+   - The node path shows where the class is up to (the public tracker: GET /exec?track=1). */
+(() => {
+  const UP = window.UP || {}, $ = id => document.getElementById(id);
+  const SERVER = 'https://script.google.com/macros/s/AKfycbxvFWvk37ncjn5yfaa1DAlvtQFsPRPq6ZZ7YbkqsYRWJ_d1_2ZO91kotr9gP2qMyNlV/exec';
+  const TASK = 'Page answers';
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const when = t => { const d = new Date(t); return isNaN(d) ? '' : d.toLocaleString('en-NZ', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); };
+  if (window.parent !== window) document.documentElement.classList.add('in-lms');
+
+  // ---- where the class is up to (node path on every page, cards on the unit home)
+  fetch(SERVER + '?track=1').then(r => r.json()).then(j => {
+    const t = j && j.track && j.track[UP.year]; if (!t || t.unit !== UP.unit) return;
+    const s = Number(t.step) || 0, nodes = document.querySelectorAll('.node[data-i], .ncard[data-i]');
+    nodes.forEach(n => { const i = +n.dataset.i; n.classList.add(i < s ? 'done' : i === s ? 'now' : 'next'); if (i === s) n.title = 'Your class is here'; });
+    const hl = $('hereline'); if (hl) hl.textContent = s >= UP.nodes.length ? 'Your class has finished this unit.' : 'Your class is up to: ' + UP.nodes[s].n + '. ' + UP.nodes[s].title;
+  }).catch(() => {});
+
+  if (!UP.page) return;  // the unit home has no answers
+
+  // ---- answer boxes
+  const DK = 'up_draft_' + UP.page;
+  const boxes = [...document.querySelectorAll('.qa textarea')];
+  let draft = {}; try { draft = JSON.parse(localStorage.getItem(DK) || '{}') || {}; } catch (e) {}
+  const grow = ta => { ta.style.height = 'auto'; ta.style.height = Math.max(64, ta.scrollHeight + 4) + 'px'; };
+  const prog = () => { const n = boxes.filter(t => t.value.trim()).length; const p = $('prog'); if (p) p.textContent = n + ' of ' + boxes.length + ' answered';
+    boxes.forEach(t => t.parentNode.classList.toggle('has', !!t.value.trim())); };
+  let dirty = false;
+  boxes.forEach(ta => {
+    const k = ta.parentNode.dataset.k; if (draft[k]) ta.value = draft[k];
+    ta.addEventListener('input', () => { draft[k] = ta.value; dirty = true; try { localStorage.setItem(DK, JSON.stringify(draft)); } catch (e) {} grow(ta); prog(); if (sent) msg('You have changes you haven’t sent yet.'); });
+    grow(ta);
+  });
+  prog();
+  dirty = Object.keys(draft).some(k => draft[k]);
+
+  // One submission: the section's questions in order, as "Q: question / A: answer" blocks (blank answers left out).
+  const pack = () => boxes.filter(t => t.value.trim()).map(t => 'Q: ' + t.dataset.q + '\nA: ' + t.value.trim()).join('\n\n');
+  const unpack = text => { const m = {}; String(text || '').split(/\n\n(?=Q: )/).forEach(b => { const x = /^Q: ([^\n]*)\nA: ([\s\S]*)$/.exec(b.trim()); if (x) m[x[1]] = x[2]; }); return m; };
+  const msg = t => { const m = $('gmsg'); if (m) m.textContent = t; };
+  let sent = false;
+  const go = $('go');
+  go.onclick = async () => {
+    const text = pack();
+    if (!text) { msg('Answer at least one question first.'); return; }
+    if (!window.SP || !SP.user) { msg('Please sign in first (the Google button at the top of the page, or on your year page).'); try { SP.signinPrompt(); } catch (e) {} return; }
+    go.disabled = true; msg('Sending…');
+    try {
+      await SP.call('submit', { page: UP.page, title: (UP.name ? UP.name + ' ' : '') + UP.title, task: TASK, text });
+      try { localStorage.removeItem(DK); } catch (e) {}
+      dirty = false; sent = true; go.textContent = 'Send again';
+      msg('Sent ' + when(new Date()) + '. You can change your answers and send again.');
+      load(true);
+    } catch (e) { msg(e.message); }
+    go.disabled = false;
+  };
+  async function load(justSent) {
+    if (!window.SP || !SP.user) return;
+    try {
+      const j = await SP.call('mine', { page: UP.page });
+      const it = (j.items || []).filter(x => x.task === TASK); if (!it.length) return;
+      const last = it[it.length - 1]; sent = true; go.textContent = 'Send again';
+      if (!dirty && !justSent) { const m = unpack(last.answer); boxes.forEach(t => { if (m[t.dataset.q] != null) { t.value = m[t.dataset.q]; grow(t); } }); prog(); }
+      if (!justSent) msg(dirty ? 'You have changes you haven’t sent yet. Press Send again to send them.' : 'Sent ' + when(last.time) + (it.length > 1 ? ' (version ' + it.length + ')' : '') + '. Change your answers and send again any time.');
+      const fb = it.filter(x => x.mark || x.comment).pop();
+      const mw = window.SP_MYWORK || '';
+      $('fb').innerHTML = fb ? `<div class="fb"><b>Feedback from your teacher</b><br>${fb.mark ? '<b>Mark:</b> ' + esc(fb.mark) + '<br>' : ''}${esc(fb.comment)}</div>` : (mw ? `<p class="ah" style="margin-top:10px"><a href="${esc(mw)}" target="_top">See all your work on My work →</a></p>` : '');
+    } catch (e) {}
+  }
+  if (window.SP) { SP.ready.push(() => load()); if (SP.user) load(); }
+
+  // ---- practice activities
+  document.querySelectorAll('.act').forEach(A => {
+    const kind = A.dataset.kind, m = A.querySelector('.amsg'), say = t => { m.textContent = t; };
+    const clear = () => A.querySelectorAll('.ok,.no').forEach(e => e.classList.remove('ok', 'no'));
+    if (kind === 'sort') {
+      const pool = A.querySelector('.pool'); let sel = null;
+      const pick = c => { if (sel === c) { c.setAttribute('aria-pressed', 'false'); sel = null; return; } if (sel) sel.setAttribute('aria-pressed', 'false'); sel = c; c.setAttribute('aria-pressed', 'true'); say('Now tap the box it belongs in.'); };
+      A.querySelectorAll('.chip').forEach(c => c.addEventListener('click', e => { e.stopPropagation(); clear(); const b = c.closest('.bin'); if (sel && sel !== c && b) { b.click(); return; } pick(c); }));
+      A.querySelectorAll('.bin').forEach(b => {
+        b.addEventListener('click', () => { if (!sel) { say('Tap a card first.'); return; } b.querySelector('.in').appendChild(sel); sel.setAttribute('aria-pressed', 'false'); sel = null; say(''); });
+        b.addEventListener('keydown', e => { if (e.target === b && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); b.click(); } });
+      });
+      pool.addEventListener('click', () => { if (sel) { pool.appendChild(sel); sel.setAttribute('aria-pressed', 'false'); sel = null; } });
+      A.querySelector('.rs').onclick = () => { clear(); sel = null; A.querySelectorAll('.chip').forEach(c => { c.setAttribute('aria-pressed', 'false'); pool.appendChild(c); }); say(''); };
+      A.querySelector('.ck').onclick = () => { clear(); let ok = 0, n = 0, left = 0;
+        A.querySelectorAll('.chip').forEach(c => { n++; const b = c.closest('.bin'); if (!b) { left++; return; } const g = b.dataset.b === c.dataset.b; c.classList.add(g ? 'ok' : 'no'); if (g) ok++; });
+        say(ok === n ? 'All correct. Ka pai!' : ok + ' of ' + n + ' correct.' + (left ? ' Some cards are still to place.' : ' Move the red ones.')); };
+    }
+    if (kind === 'order') {
+      const ol = A.querySelector('ol');
+      ol.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; clear(); const li = b.closest('li');
+        if (b.dataset.d === 'u' && li.previousElementSibling) ol.insertBefore(li, li.previousElementSibling);
+        if (b.dataset.d === 'd' && li.nextElementSibling) ol.insertBefore(li.nextElementSibling, li);
+        b.focus(); });
+      A.querySelector('.rs').onclick = () => { clear(); [...ol.children].sort((a, b) => a.dataset.s - b.dataset.s).forEach(li => ol.appendChild(li)); say(''); };
+      A.querySelector('.ck').onclick = () => { clear(); let ok = 0; const lis = [...ol.children];
+        lis.forEach((li, i) => { const g = +li.dataset.i === i; li.classList.add(g ? 'ok' : 'no'); if (g) ok++; });
+        say(ok === lis.length ? 'All in order. Ka pai!' : ok + ' of ' + lis.length + ' in the right place. Move the red ones.'); };
+    }
+    if (kind === 'match') {
+      const rows = [...A.querySelectorAll('.mrow')];
+      rows.forEach(r => r.querySelector('select').addEventListener('change', () => { r.classList.remove('ok', 'no'); say(''); }));
+      A.querySelector('.rs').onclick = () => { clear(); rows.forEach(r => { r.querySelector('select').value = ''; }); say(''); };
+      A.querySelector('.ck').onclick = () => { clear(); let ok = 0, left = 0;
+        rows.forEach(r => { const v = r.querySelector('select').value; if (v === '') { left++; return; } const g = v === r.dataset.i; r.classList.add(g ? 'ok' : 'no'); if (g) ok++; });
+        say(ok === rows.length ? 'All correct. Ka pai!' : ok + ' of ' + rows.length + ' correct.' + (left ? ' Some are still to choose.' : ' Change the red ones.')); };
+    }
+  });
+  // ---- recall cards
+  document.querySelectorAll('.rc .flip').forEach(b => b.addEventListener('click', () => {
+    const a = b.nextElementSibling, open = a.hidden; a.hidden = !open; b.setAttribute('aria-expanded', open); b.textContent = open ? 'Hide answer' : 'Show answer';
+  }));
+  // Keep the class tracker node for this page in view on narrow screens.
+  const on = document.querySelector('.node.on'); if (on && on.scrollIntoView) { const nin = on.parentNode; nin.scrollLeft = on.offsetLeft - nin.clientWidth / 2 + on.clientWidth / 2; }
+})();

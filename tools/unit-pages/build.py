@@ -1,0 +1,287 @@
+#!/usr/bin/env python3
+"""Build a unit's booklet pages from its pages.txt.
+
+    python3 tools/unit-pages/build.py units/y11-rr
+
+Writes <unit>/index.html (the unit home: every section as a node) and <unit>/<n>/index.html (one page per booklet
+section). The look and the behaviour (answer boxes, activities, sending answers, the class tracker) live in
+units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y11-rr/pages.txt for the format.
+"""
+import html, json, random, re, sys
+from pathlib import Path
+
+V = 1  # bump to refresh unit-pages.css / unit-pages.js in browsers
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+def inline(s):
+    """Escape, then _word_ -> italics."""
+    return re.sub(r'(?<![\w])_([^_]+)_(?![\w])', r'<i>\1</i>', esc(s))
+
+
+def plain(s):
+    return re.sub(r'(?<![\w])_([^_]+)_(?![\w])', r'\1', s)
+
+
+def split2(s, sep=';;'):
+    return [x.strip() for x in s.split(sep) if x.strip()]
+
+
+def parse(text):
+    unit, sections, cur, part, sub = {}, [], None, None, None
+    unit['booklets'] = []
+    unit['assessment'] = []
+    target = None
+    for raw in text.splitlines():
+        line = raw.rstrip()
+        if not line.strip() or line.startswith('#') and not line.startswith('##'):
+            continue
+        if line.startswith('@unit '):
+            f = [x.strip() for x in line[6:].split('|')]
+            unit.update(id=f[0], name=f[1], year=f[2], standard=f[3], back=f[4])
+            continue
+        if line.startswith('@intro '):
+            unit['intro'] = line[7:].strip(); continue
+        if line.startswith('@booklet '):
+            f = [x.strip() for x in line[9:].split('|')]
+            a, b = f[2].split('-')
+            unit['booklets'].append({'name': f[0], 'about': f[1], 'from': int(a), 'to': int(b)}); continue
+        if line.startswith('@assessment'):
+            target = unit['assessment']; continue
+        if line.startswith('=== '):
+            f = [x.strip() for x in line[4:].split('|')]
+            cur = {'n': f[0], 'title': f[1], 'tag': f[2], 'booklet': f[3], 'pages': f[4], 'parts': [], 'focus': None}
+            sections.append(cur)
+            part = {'title': None, 'pages': None, 'items': []}
+            cur['parts'].append(part)
+            sub = None; target = None
+            continue
+        kw, _, rest = line.partition(' ')
+        rest = rest.strip()
+        if target is not None and cur is None:
+            target.append((kw, rest)); continue
+        if kw == '==':
+            f = [x.strip() for x in rest.split('|')]
+            if part['items'] or part['title']:
+                part = {'title': None, 'pages': None, 'items': []}
+                cur['parts'].append(part)
+            part['title'], part['pages'] = f[0], (f[1] if len(f) > 1 else None)
+            sub = None
+        elif kw == '##':
+            f = [x.strip() for x in rest.split('|')]
+            sub = {'title': f[0], 'pages': f[1] if len(f) > 1 else '', 'items': []}
+            part['items'].append(('sub', sub))
+        elif kw in ('recall', 'sum'):
+            part['items'].append((kw, rest)); sub = None
+        elif kw == 'focus':
+            f = [x.strip() for x in rest.split('|')]
+            cur['focus'] = (f[0], split2(f[1]))
+        else:
+            if sub is None:
+                raise SystemExit('Line outside a ## subsection: ' + line)
+            sub['items'].append((kw, rest))
+    return unit, sections
+
+
+def shuffled(xs, seed):
+    r = random.Random(seed)
+    idx = list(range(len(xs)))
+    for _ in range(20):
+        r.shuffle(idx)
+        if idx != sorted(idx) or len(xs) < 2:
+            break
+    return idx
+
+
+class Page:
+    def __init__(self, sec):
+        self.sec, self.qn, self.an = sec, 0, 0
+
+    def q(self, text, cls='qa'):
+        self.qn += 1
+        k = f"q{self.qn}"
+        return (f'<div class="{cls}" data-k="{k}"><label for="{k}">{inline(text)}</label>'
+                f'<textarea id="{k}" rows="2" data-q="{esc(plain(text))}" placeholder="Your answer"></textarea></div>')
+
+    def act(self, kind, rest):
+        self.an += 1
+        seed = f"{self.sec['n']}-{self.an}"
+        f = [x.strip() for x in rest.split('|')]
+        title, how = f[0], f[1]
+        head = f'<div class="act" data-kind="{kind}"><p class="ak">Practice</p><h4>{inline(title)}</h4><p class="ah">{inline(how)}</p>'
+        foot = ('<div class="arow"><button type="button" class="btn ck">Check</button>'
+                '<button type="button" class="btn ghost rs">Start again</button><span class="amsg" role="status"></span></div></div>')
+        if kind == 'sort':
+            bins, chips = [], []
+            for b, part in enumerate(f[2:]):
+                name, _, items = part.partition(':')
+                bins.append(name.strip())
+                chips += [(b, x.strip()) for x in items.split(';') if x.strip()]
+            order = shuffled(chips, seed)
+            pool = ''.join(f'<button type="button" class="chip" data-b="{chips[i][0]}" aria-pressed="false">{inline(chips[i][1])}</button>' for i in order)
+            bh = ''.join(f'<div class="bin" data-b="{b}" tabindex="0" role="button" aria-label="Put the chosen card in {esc(n)}"><b>{inline(n)}</b><div class="in"></div></div>' for b, n in enumerate(bins))
+            return head + f'<p class="ah sm">Tap a card, then tap the box it belongs in.</p><div class="pool">{pool}</div><div class="bins">{bh}</div>' + foot
+        if kind == 'order':
+            steps = split2(f[2])
+            order = shuffled(steps, seed)
+            lis = ''.join(f'<li data-i="{i}" data-s="{k}"><span class="st">{inline(steps[i])}</span>'
+                          f'<span class="mv"><button type="button" data-d="u" aria-label="Move up">▲</button><button type="button" data-d="d" aria-label="Move down">▼</button></span></li>'
+                          for k, i in enumerate(order))
+            return head + f'<ol class="ord">{lis}</ol>' + foot
+        if kind == 'match':
+            pairs = [tuple(x.strip() for x in p.split(' = ', 1)) for p in split2(f[2])]
+            order = shuffled(pairs, seed)
+            opts = '<option value="">Choose…</option>' + ''.join(f'<option value="{i}">{esc(plain(pairs[i][1]))}</option>' for i in order)
+            rows = ''.join(f'<div class="mrow" data-i="{i}"><b>{inline(t)}</b><select aria-label="Meaning for {esc(plain(t))}">{opts}</select></div>' for i, (t, _) in enumerate(pairs))
+            return head + f'<div class="match">{rows}</div>' + foot
+        raise SystemExit('Unknown activity ' + kind)
+
+    def sub(self, s, sid):
+        out = [f'<article class="sec" id="{sid}"><div class="sh"><h3>{inline(s["title"])}</h3>'
+               + (f'<span class="bp">Booklet p. {esc(s["pages"])}</span>' if s['pages'] else '') + '</div>']
+        for kw, rest in s['items']:
+            if kw == 'p':
+                out.append(f'<p>{inline(rest)}</p>')
+            elif kw == 'q':
+                out.append(self.q(rest))
+            elif kw == '>':
+                t, c, body = [x.strip() for x in rest.split('|', 2)]
+                out.append(f'<figure class="src"><figcaption><b>{inline(t)}</b><span>{inline(c)}</span></figcaption><blockquote>{inline(body)}</blockquote></figure>')
+            elif kw in ('sort', 'order', 'match'):
+                out.append(self.act(kw, rest))
+            else:
+                raise SystemExit('Unknown line type ' + kw)
+        out.append('</article>')
+        return ''.join(out)
+
+    def recall(self, rest):
+        cards = []
+        for x in split2(rest):
+            q, _, a = x.partition(' = ')
+            cards.append(f'<div class="rc"><p>{inline(q.strip())}</p><button type="button" class="btn ghost flip" aria-expanded="false">Show answer</button><p class="ra" hidden>{inline(a.strip())}</p></div>')
+        return ('<section class="recall"><p class="ak">Recall</p><h3>Quick recall from earlier lessons</h3>'
+                '<p class="ah">Answer each in your head (or on paper) in a few words, then check.</p>'
+                f'<div class="rcs">{"".join(cards)}</div></section>')
+
+    def summary(self, rest):
+        return ('<section class="sum"><p class="ak">Summary questions</p><h3>Capture the key points</h3>'
+                '<p class="ah">A few words or a sentence for each. These are sent with your answers.</p>'
+                + ''.join(self.q(x, 'qa sq') for x in split2(rest)) + '</section>')
+
+
+def node_bar(unit, sections, here):
+    return '<nav class="nodes" aria-label="Booklet sections"><div class="nin">' + ''.join(
+        f'<a class="node{" on" if s["n"] == here else ""}" data-i="{i}" href="../{s["n"]}/"{" aria-current=\"page\"" if s["n"] == here else ""}>'
+        f'<span class="dot">{esc(s["n"])}</span><span class="nt">{inline(s["title"])}</span></a>' for i, s in enumerate(sections)) + '</div></nav>'
+
+
+def head(title, depth, unit, extra=''):
+    up = '../' * depth
+    return (f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><script src="{up}gate.js?v=1"></script>'
+            '<meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
+            f'<title>{esc(title)}</title>\n<link rel="stylesheet" href="{up}units/unit-pages.css?v={V}">{extra}\n</head>')
+
+
+def top(unit, depth, home):
+    up = '../' * depth
+    return (f'<header class="top"><div class="tin"><div class="brandx"><a class="hm" href="{up}">GGHS <b>Classics</b></a> · '
+            f'<a href="{home}">{esc(unit["name"])}</a><span>{esc(unit["year"])} · {esc(unit["standard"])}</span></div>'
+            f'<div id="spauth"></div></div>')
+
+
+def tail(unit, depth, page_id, data):
+    up = '../' * depth
+    return (f'<script>window.UP={json.dumps(data, ensure_ascii=False)};'
+            f'if(window.parent===window)window.SP_MYWORK=new URL("{up}my-work/#{unit["id"]}",location.href).href;</script>\n'
+            f'<script src="{up}stupid-pots/lms.js?v=9" data-prefix="{unit["id"]}-"></script>\n'
+            f'<script src="{up}units/unit-pages.js?v={V}"></script>\n</body></html>\n')
+
+
+def build(folder):
+    folder = Path(folder)
+    unit, sections = parse((folder / 'pages.txt').read_text(encoding='utf-8'))
+    depth_unit = len(folder.parts)  # units/y11-rr -> 2
+    meta = {'unit': unit['id'], 'name': unit['name'], 'year': unit['id'].split('-')[0], 'back': unit['back'],
+            'nodes': [{'n': s['n'], 'title': s['title']} for s in sections]}
+    # ---- one page per section
+    for i, s in enumerate(sections):
+        P = Page(s)
+        depth = depth_unit + 1
+        body = []
+        subs, k = [], 0
+        for part in s['parts']:
+            if part['title']:
+                body.append(f'<h2 class="part">{inline(part["title"])}' + (f' <span class="bp">Booklet p. {esc(part["pages"])}</span>' if part['pages'] else '') + '</h2>')
+            for kw, it in part['items']:
+                if kw == 'sub':
+                    k += 1
+                    sid = f's{k}'
+                    subs.append((sid, it['title']))
+                    body.append(P.sub(it, sid))
+                elif kw == 'recall':
+                    body.append(P.recall(it))
+                elif kw == 'sum':
+                    body.append(P.summary(it))
+        if s['focus']:
+            name, qs = s['focus']
+            body.append(f'<section class="focus"><p class="ak">Assessment focus</p><h3>{inline(name)}</h3>'
+                        '<p>Use a range of appropriate and specific examples. These are the prompts for this characteristic in your assessment Doc.</p>'
+                        f'<ul>{"".join(f"<li>{inline(q)}</li>" for q in qs)}</ul>'
+                        f'<p><a class="btn alt out" href="{"../" * depth}{esc(unit["back"])}" target="_top">Open the Tasks tab for your assessment Doc</a></p></section>')
+        prev = sections[i - 1] if i else None
+        nxt = sections[i + 1] if i + 1 < len(sections) else None
+        pid = f'{unit["id"]}-{s["n"]}'
+        bk = s['booklet']
+        page = (head(f'{s["n"]} {plain(s["title"])} · {unit["name"]}', depth, unit)
+                + f'<body class="up" data-n="{esc(s["n"])}">' + top(unit, depth, '../') + node_bar(unit, sections, s['n']) + '</header>'
+                + '<main class="wrap">'
+                + f'<section class="hero"><p class="eyebrow">{esc(bk)} · Section {esc(s["n"])} · booklet pages {esc(s["pages"])}</p>'
+                + f'<h1>{esc(s["n"])}. {inline(s["title"])}</h1><p class="lead">{inline(s["tag"])}</p>'
+                + '<div class="how"><b>How this page works</b> Read each part and answer the short questions as you go (your answers save on this device). '
+                  'The practice activities are just for you. When you are done, send your answers to your teacher at the bottom of the page.'
+                  f'<span class="prog" id="prog">0 of {P.qn} answered</span></div>'
+                + '<nav class="subnav" aria-label="Parts of this section">' + ''.join(f'<a href="#{sid}">{inline(t)}</a>' for sid, t in subs) + '<a href="#send">Send my answers</a></nav></section>'
+                + ''.join(body)
+                + '<section class="send" id="send"><h3>Send my answers to my teacher</h3>'
+                  f'<p>This sends every answer on this page in one go. You can come back, change them and send again. Feedback shows here and on My work.</p>'
+                  '<div class="arow"><button type="button" class="btn go" id="go">Send my answers</button><span class="amsg" id="gmsg" role="status"></span></div><div id="fb"></div></section>'
+                + '<nav class="pn">' + (f'<a href="../{prev["n"]}/">← {esc(prev["n"])}. {inline(prev["title"])}</a>' if prev else f'<a href="../">← {esc(unit["name"])} home</a>')
+                + (f'<a href="../{nxt["n"]}/">{esc(nxt["n"])}. {inline(nxt["title"])} →</a>' if nxt else f'<a href="../">{esc(unit["name"])} home →</a>') + '</nav>'
+                + '</main>' + tail(unit, depth, pid, dict(meta, page=pid, n=s['n'], title=f'{s["n"]}. {plain(s["title"])}')))
+        out = folder / s['n'] / 'index.html'
+        out.parent.mkdir(exist_ok=True)
+        out.write_text(page, encoding='utf-8')
+    # ---- unit home
+    depth = depth_unit
+    groups = []
+    for b in unit['booklets']:
+        ss = [(i, s) for i, s in enumerate(sections) if b['from'] <= int(s['n']) <= b['to']]
+        groups.append(f'<h2 class="part">{esc(b["name"])}: {esc(b["about"])}</h2><div class="cards">' + ''.join(
+            f'<a class="ncard" data-i="{i}" href="{s["n"]}/"><span class="dot">{esc(s["n"])}</span><b>{inline(s["title"])}</b>'
+            f'<span class="tg">{inline(s["tag"])}</span><span class="bp">Booklet pages {esc(s["pages"])}</span><em class="here">We are here</em></a>' for i, s in ss) + '</div>')
+    ass = []
+    for kw, rest in unit['assessment']:
+        if kw == 'p':
+            ass.append(f'<p>{inline(rest)}</p>')
+        elif kw == 'list':
+            name, _, items = rest.partition(':')
+            ass.append(f'<p><b>{inline(name)}</b></p><ul>{"".join(f"<li>{inline(x)}</li>" for x in split2(items))}</ul>')
+    home = (head(f'{unit["name"]} · GGHS Classics', depth, unit)
+            + '<body class="up home">' + top(unit, depth, './') + '</header><main class="wrap">'
+            + f'<section class="hero"><p class="eyebrow">{esc(unit["year"])} · {esc(unit["standard"])}</p><h1>{esc(unit["name"])}</h1>'
+            + f'<p class="lead">{inline(unit.get("intro", ""))}</p><p class="here-line" id="hereline"></p></section>'
+            + ''.join(groups)
+            + f'<section class="focus" id="assessment"><p class="ak">Booklet pages 3–4</p><h3>The Assessment</h3>{"".join(ass)}'
+            + f'<p><a class="btn alt out" href="{"../" * depth}{esc(unit["back"])}" target="_top">Open the Tasks tab for your assessment Doc</a></p></section>'
+            + '</main>' + tail(unit, depth, unit['id'], dict(meta, page=None)))
+    (folder / 'index.html').write_text(home, encoding='utf-8')
+    print(f'Built {len(sections)} pages + home in {folder}')
+    for s in sections:
+        print(' ', s['n'], s['title'])
+
+
+if __name__ == '__main__':
+    build(sys.argv[1] if len(sys.argv) > 1 else 'units/y11-rr')

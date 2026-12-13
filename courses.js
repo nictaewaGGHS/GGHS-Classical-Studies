@@ -15,6 +15,9 @@
               A spanning unit shows under each of its terms. Keep units in teaching order (the tracker counts earlier units as done).
      folder   OPTIONAL: a unit folder, e.g. 'units/y11-rr/', holding content.html (the unit page, loaded into the unit tab)
               and tasks.js (the task list). See units/y11-rr/tasks.js.
+     site     OPTIONAL (folder units): the unit's own booklet pages, e.g. 'units/y11-rr/', with pages [{ id, url, name }],
+              one per booklet section in tracker order. The year page shows them in a Content tab, with the tasks in a
+              Tasks tab. Built by tools/unit-pages/build.py from the folder's pages.txt.
      options  OPTIONAL: topics a student chooses between (see units/y13-id/tasks.js). The unit's own fields are the shared
               part everyone does; each option { id, name, about, site, booklet, sets } has its own tasks and tracker.
               The student's choice is saved on the server; the teacher can change it on the teacher page.
@@ -149,7 +152,7 @@
         }),
         unit('y11-ss', 'Spartan Society', 'Social Life', { terms: [1] }),
         // Roman Religion is a folder unit: its unit page and task list live in units/y11-rr/.
-        unit('y11-rr', 'Roman Religion', 'Beliefs', { terms: [2], folder: 'units/y11-rr/' }),
+        unit('y11-rr', 'Roman Religion', 'Beliefs', { terms: [2], folder: 'units/y11-rr/', v: 2 }),
         unit('y11-cm', 'Creation Myth', 'Beliefs', { terms: [2] }),
         unit('y11-ar', 'Argonautika', 'Myth', { terms: [3], assess: null, exam: true }),
         unit('y11-gm', 'Gender and Myth', 'Myth', { terms: [3], mcq: { set: 'Retrieval set 1', qs: [

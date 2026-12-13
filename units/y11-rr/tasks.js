@@ -1,13 +1,24 @@
 /* Roman Religion (Year 11): this unit's task list.
    The unit's folder holds:
-     content.html  the unit page (notes from the booklet). The year page loads it into the unit tab;
-                   it also opens on its own.
+     pages.txt     the booklet, section by section (the source for the pages below)
+     index.html, 1/ to 8/   the booklet pages, built from pages.txt by tools/unit-pages/build.py. The year page shows
+                   them in the unit's Content tab (site: below); the sets of tasks are in its Tasks tab.
+     content.html  old unit page address: now forwards to the booklet pages.
      tasks.js      this file: booklet sections (tracker nodes) and the sets of tasks.
    Sign-in, marks and comments stay in the LMS (courses.js, lms.js and the server), so a unit folder only
    holds content. To make another unit a folder unit, copy this folder, rename it to the unit id, and add
    folder: 'units/<unit id>/' to that unit in courses.js. Everything here replaces the same fields in courses.js. */
 courseUnit('y11-rr', {
   booklet: ['1 What is Religion?', '2 Early Beliefs', '3 Roman Gods', '4 Prayer', '5 Sacrifice', '6 Divination', '7 Public Religion', '8 Private Religion'],
+  // The booklet as web pages: one page per booklet section, in the same order as the tracker nodes above.
+  // Built from pages.txt by tools/unit-pages/build.py. Each page sends one 'Page answers' submission saved under its id.
+  site: 'units/y11-rr/', siteName: 'Roman Religion: booklet pages',
+  pages: [
+    { id: 'y11-rr-1', url: '1/', name: '1 What is Religion?' }, { id: 'y11-rr-2', url: '2/', name: '2 Early Beliefs' },
+    { id: 'y11-rr-3', url: '3/', name: '3 Roman Gods' }, { id: 'y11-rr-4', url: '4/', name: '4 Prayer' },
+    { id: 'y11-rr-5', url: '5/', name: '5 Sacrifice' }, { id: 'y11-rr-6', url: '6/', name: '6 Divination' },
+    { id: 'y11-rr-7', url: '7/', name: '7 Public Religion' }, { id: 'y11-rr-8', url: '8/', name: '8 Private Religion' }
+  ],
   sets: [
     { id: 's1', name: 'Set 1: Beliefs and sacrifice', about: 'Questions on what religion is, early beliefs, the Roman gods, prayer and sacrifice (booklet sections 1 to 5).',
       assess: 'y11-rr',

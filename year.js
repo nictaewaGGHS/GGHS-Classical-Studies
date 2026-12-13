@@ -23,6 +23,7 @@
   // Read the address: #overview, #t2, #t2/y11-rr or #y11-rr.
   function parse(h) {
     const m = /^t(\d)(?:\/(.+))?$/.exec(h);
+    if (m && m[2] && /\/(tasks|content)$/.test(m[2])) { const [id, pt] = m[2].split('/'); if (id in ui) part[id] = pt; m[2] = id; }
     if (m && TERMS.indexOf(+m[1]) >= 0) {
       const t = +m[1], list = tUnits(t), id = m[2] in ui && list.some(u => u.id === m[2]) ? m[2] : (lastUnit[t] || (list[0] && list[0].id) || '');
       return { term: t, cur: id || 'term' };
@@ -117,11 +118,15 @@
   }
   // Unit page: a folder unit's content.html, loaded once and kept. Only its <article id="unit-page"> is used.
   const pages = {};
+  // What a unit embeds: its topic's site (options units) or its own booklet pages (unit.site, e.g. units/y11-rr/).
+  const siteOf = u => u.opt || (u.site ? { id: 'pages', site: u.site, siteName: u.siteName || u.name, name: u.name, own: true } : null);
+  const embKey = u => 'emb:' + (u.key || u.id);
   function cardPage(u) {
-    if (u.opt) { const home = SITE_ROOT + u.opt.site, last = localStorage.getItem('emb:' + u.key);
-      return `<section class="card embed" id="c-page"><div class="ebar"><h2>${esc(u.opt.siteName || u.opt.name)}</h2>
-          <button class="btn ghost" id="ehome">Topic home</button><button class="btn alt" id="efs">Full screen</button><a class="btn ghost" id="efull" href="${esc(last || home)}" target="_blank" rel="noopener">Open in a new tab</a></div>
-        <iframe id="eframe" data-opt="${esc(u.opt.id)}" title="${esc(u.opt.siteName || u.opt.name)}" src="${esc(last || home)}"></iframe></section>`; }
+    const es = siteOf(u);
+    if (es) { const home = SITE_ROOT + es.site, last = localStorage.getItem(embKey(u));
+      return `<section class="card embed" id="c-page"><div class="ebar"><h2>${esc(es.siteName || es.name)}</h2>
+          <button class="btn ghost" id="ehome">${es.own ? 'All sections' : 'Topic home'}</button><button class="btn alt" id="efs">Full screen</button><a class="btn ghost" id="efull" href="${esc(last || home)}" target="_blank" rel="noopener">Open in a new tab</a></div>
+        <iframe id="eframe" data-opt="${esc(es.id)}" title="${esc(es.siteName || es.name)}" src="${esc(last || home)}"></iframe></section>`; }
     if (!u.folder) return '';
     const p = pages[u.id];
     return `<section class="card" id="c-page"><details class="upage" open><summary>Unit page</summary>
@@ -140,23 +145,27 @@
   // Embedded topic site (same website, so the sign-in and saved answers are shared). The frame grows to fit its page,
   // remembers the last page, and sends links that leave the topic site to the whole window.
   function wireEmbed(u) {
-    const f = $('eframe'); if (!f || !u.opt) return;
-    const home = new URL(SITE_ROOT + u.opt.site, location.href).pathname;
+    const f = $('eframe'), es = siteOf(u); if (!f || !es) return;
+    const home = new URL(SITE_ROOT + es.site, location.href).pathname;
     let ro = null, first = true;
     const fit = () => { try { const d = f.contentDocument; if (d && d.documentElement) f.style.height = Math.max(600, d.documentElement.scrollHeight) + 'px'; } catch (e) {} };
     f.onload = () => {
       let w; try { w = f.contentWindow.location; } catch (e) { return; }
       if (w.pathname.indexOf(home) !== 0) { location.href = w.href; return; }
-      localStorage.setItem('emb:' + u.key, w.href); const full = $('efull'); if (full) full.href = w.href;
+      localStorage.setItem(embKey(u), w.href); const full = $('efull'); if (full) full.href = w.href;
+      markPage(u, w.pathname);
       const d = f.contentDocument; d.documentElement.classList.add('in-lms');
       // Links out of the topic site (e.g. the GGHS Classics home link) open in the whole window, not inside the frame.
       d.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href]'); if (!a || a.target) return;
         const to = new URL(a.href, w.href); if (to.origin === location.origin && to.pathname.indexOf(home) !== 0) { e.preventDefault(); location.href = to.href; } });
+      // Links that leave with target="_top" to this same year page (e.g. "Open the Tasks tab") switch tabs here instead of reloading.
+      d.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[target=_top]'); if (!a) return;
+        const to = new URL(a.href, w.href); if (to.pathname === location.pathname && to.hash) { e.preventDefault(); location.hash = to.hash.slice(1); window.scrollTo(0, 0); } });
       fit(); if (ro) ro.disconnect(); if (window.ResizeObserver) { ro = new ResizeObserver(fit); ro.observe(d.body); }
       setTimeout(fit, 400); setTimeout(fit, 1500);
       if (!first) f.scrollIntoView({ block: 'start' }); first = false;
     };
-    $('ehome').onclick = () => { f.src = SITE_ROOT + u.opt.site; };
+    $('ehome').onclick = () => { f.src = SITE_ROOT + es.site; };
     const fs = $('efs'); if (!f.requestFullscreen) fs.hidden = true; else fs.onclick = () => f.requestFullscreen().catch(() => {});
   }
   // ---- Course selector hub: "Choose my units" ----
@@ -212,6 +221,15 @@
   // part: 'content' (the topic site), 'assess' (mini task tracker + assignment Doc) or 'shared'.
   const partOf = u => part[u.id] || 'content';
   const viewUnit = u => { if (!u.options || partOf(u) === 'shared') return u; const o = chosen(u); return o ? optionUnit(u, o) : null; };
+  function pageTabs(u) {
+    const p = part[u.id] === 'tasks' ? 'tasks' : 'content', b = (id, t) => `<button data-p="${id}" aria-selected="${p === id}">${t}</button>`;
+    return `<div class="tabs sm" id="ptabs">${b('content', 'Content: booklet pages')}${b('tasks', 'Tasks and assessment')}</div>`;
+  }
+  // Highlight the tracker node of the page open in the frame.
+  function markPage(u, path) {
+    if (u.opt || !u.pages) return;
+    document.querySelectorAll('#c-track .pgnd').forEach(n => n.classList.toggle('open', path.replace(/index\.html$/, '').endsWith('/' + u.site + n.dataset.url)));
+  }
   function partTabs(u) {
     const o = chosen(u), p = partOf(u), b = (id, t) => `<button data-p="${id}" aria-selected="${p === id}">${t}</button>`;
     return `<div class="tabs sm" id="ptabs">${o ? b('content', 'Content: ' + esc(o.name)) + b('assess', 'Assessment') : b('content', 'Choose your topic')}${b('shared', 'Shared part')}</div>`;
@@ -258,7 +276,10 @@
   }
   function trackCard(u) {
     return `<section class="card" id="c-track"><h2>${esc(u.opt ? u.name + ': ' + u.opt.name : u.name)} <span class="ph">${esc(termLabel(u))}</span></h2>
-        <div class="path">${u.booklet.map((b, i) => { const st = unitDone(u) ? 'done' : state(u, i); return `<div class="nd ${st}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : '&nbsp;'}</small><b>${esc(b)}</b></div>`; }).join('')}</div>
+        <div class="path">${u.booklet.map((b, i) => { const st = unitDone(u) ? 'done' : state(u, i), pg = !u.opt && u.site && (u.pages || [])[i];
+          return pg ? `<button class="nd ${st} pgnd" data-url="${esc(pg.url)}" title="Open ${esc(b)}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : '&nbsp;'}</small><b>${esc(b)}</b></button>`
+            : `<div class="nd ${st}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : '&nbsp;'}</small><b>${esc(b)}</b></div>`; }).join('')}</div>
+        ${!u.opt && u.site && u.pages ? '<p class="msg">Tap a section to open its page.</p>' : ''}
         ${hereLine(u)}
       </section>`;
   }
@@ -421,14 +442,18 @@
     }
     const U = C.units[ui[cur]], u = viewUnit(U);
     const topic = U.options && u && u.opt, pt = partOf(U);
-    $('unit').innerHTML = unitTabs() + (U.options ? partTabs(U) : '') + (!u ? chooseHtml(U) : !topic ? unitHtml(u) : pt === 'assess' ? trackCard(u) + cardMinis(u) + cardDoc(u) : cardPage(u));
+    const own = !U.options && U.site, ptask = own && part[U.id] === 'tasks';
+    $('unit').innerHTML = unitTabs() + (U.options ? partTabs(U) : own ? pageTabs(U) : '') + (!u ? chooseHtml(U) : own ? (ptask ? trackCard(u) + cardDoc(u) + cardMcq(u) + cardSa(u) + cardDnd(u) : trackCard(u) + cardPage(u))
+      : !topic ? unitHtml(u) : pt === 'assess' ? trackCard(u) + cardMinis(u) + cardDoc(u) : cardPage(u));
     $('unit').onclick = e => {
       const g = e.target.closest('#utabs button'); if (g) { go(g.dataset.go); return; }
       const p = e.target.closest('#ptabs button'); if (p) { part[U.id] = p.dataset.p; draw(); if (p.dataset.p === 'assess' && SP.user) loadPortal(); return; }
+      const n = e.target.closest('.pgnd'); if (n) { localStorage.setItem(embKey(U), SITE_ROOT + U.site + n.dataset.url); if (part[U.id] === 'tasks') { part[U.id] = 'content'; draw(); } else { const f = $('eframe'); if (f) f.src = SITE_ROOT + U.site + n.dataset.url; } return; }
       const b = e.target.closest('.settabs button'); if (b && u) switchSet(u, b.closest('.settabs').dataset.kind, +b.dataset.s);
     };
     if (!u) { wireChoose(U); gbtn($('unit').querySelector('.gbtn')); return; }
     if (topic) { if (pt === 'assess') { wireDoc(u); wireMinis(u); } else wireEmbed(u); return; }
+    if (own && !ptask) { wireEmbed(u); return; }
     wireDoc(u); wireMcq(u); wireSa(u); wireDnd(u); fillSa(u); loadPage(u); wireEmbed(u);
   }
   // Redraw only the tracker bits, so typing and answers on the page are kept.
@@ -467,7 +492,7 @@
     if (C.picks && cur in ui && $('utabs') && openPick(term).length) { draw(); return; }
     if (cur in ui) { const U = C.units[ui[cur]], f = $('eframe'), o = U.options && chosen(U);
       // Don't reload the embedded site if the student is reading it and their topic hasn't changed.
-      if (U.options) { if (!(f && o && f.dataset.opt === o.id && partOf(U) === 'content')) draw(); } else wireDoc(U); }
+      if (U.options) { if (!(f && o && f.dataset.opt === o.id && partOf(U) === 'content')) draw(); } else if (!(U.site && part[U.id] !== 'tasks')) wireDoc(U); }
   }
   let loaded = false;
   SP.ready.push(() => {
