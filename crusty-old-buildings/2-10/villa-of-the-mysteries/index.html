@@ -492,4 +492,46 @@ document.querySelectorAll('.annot').forEach(root=>{
  root.querySelector('[data-act=reset]').addEventListener('click',reset);reset();
 });
 
-}</script></body></html>
+}</script><style>
+.zimg{cursor:zoom-in}
+.zopen{position:absolute;right:10px;top:10px;z-index:4;min-height:38px;padding:0 14px;border:0;border-radius:999px;background:rgba(239,231,220,.92);color:#141110;font:700 14px Arial;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.zopen:hover,.zlb-bar button:hover{background:#fff}
+.zlb{position:fixed;inset:0;z-index:200;background:#141110;display:flex;flex-direction:column;color:#f3ece0}
+.zlb[hidden]{display:none}
+.zlb-st{flex:1 1 auto;min-height:0;overflow:hidden;position:relative;margin:64px 20px 0}
+.zlb-st img{width:100%;height:100%;object-fit:contain;transform-origin:0 0;transition:transform .2s ease;user-select:none;-webkit-user-drag:none;display:block}
+.zlb.zd .zlb-st{cursor:grab}.zlb.zd .zlb-st:active{cursor:grabbing}.zlb.pan .zlb-st img{transition:none}
+.zlb-cap{margin:10px auto 16px;max-width:900px;padding:0 20px;font:15px/1.5 Arial;text-align:center;min-height:1em}
+.zlb-bar{position:absolute;right:16px;top:12px;display:flex;gap:6px}
+.zlb-bar button{min-width:44px;min-height:44px;padding:0 12px;border:0;border-radius:999px;background:rgba(239,231,220,.92);color:#141110;font:700 18px Arial;cursor:pointer}
+.zlb-bar .zx{font-size:14px}
+.zlb-hint{position:absolute;left:20px;top:22px;font:13px Arial;opacity:.75}
+</style>
+<script>(()=>{
+const skip='header,nav,a,button,.slider,.thumbs,.planbox,[data-lab],.zlb,.lkfig,.chip';
+const lb=document.createElement('div');lb.className='zlb';lb.hidden=true;lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Photo viewer');
+lb.innerHTML='<span class="zlb-hint">Zoom with + or the mouse wheel. Drag to look around. Esc to close.</span><div class="zlb-bar"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">&#8722;</button><button data-z="fit" aria-label="Whole photo">&#10226;</button><button data-z="x" class="zx">&#10005; Close</button></div><div class="zlb-st"><img alt="" draggable="false"></div><p class="zlb-cap"></p>';
+document.body.appendChild(lb);
+const st=lb.querySelector('.zlb-st'),im=st.querySelector('img'),cap=lb.querySelector('.zlb-cap');
+let s=1,x=0,y=0,p=null,back=null,ov='';
+const clamp=()=>{const b=st.getBoundingClientRect();x=Math.min(0,Math.max(b.width*(1-s),x));y=Math.min(0,Math.max(b.height*(1-s),y))};
+const ap=()=>{clamp();im.style.transform=`translate(${x}px,${y}px) scale(${s})`;lb.classList.toggle('zd',s>1.01)};
+const zoomBy=(f,cx,cy)=>{const b=st.getBoundingClientRect();if(cx==null){cx=b.width/2;cy=b.height/2}const n=Math.min(8,Math.max(1,s*f));x=cx-(cx-x)*n/s;y=cy-(cy-y)*n/s;s=n;ap()};
+const fit=()=>{s=1;x=0;y=0;ap()};
+const open=(src,c,from)=>{im.src=src;im.alt=c||'';cap.textContent=c||'';back=from;fit();lb.hidden=false;ov=document.body.style.overflow;document.body.style.overflow='hidden';lb.querySelector('.zx').focus()};
+const close=()=>{lb.hidden=true;document.body.style.overflow=ov;im.removeAttribute('src');if(back&&back.focus)back.focus()};
+lb.querySelector('.zlb-bar').addEventListener('click',ev=>{const z=ev.target.closest('button');if(!z)return;const d=z.dataset.z;if(d==='in')zoomBy(1.6);else if(d==='out')zoomBy(1/1.6);else if(d==='fit')fit();else close()});
+st.addEventListener('wheel',ev=>{ev.preventDefault();const b=st.getBoundingClientRect();zoomBy(ev.deltaY<0?1.25:1/1.25,ev.clientX-b.left,ev.clientY-b.top)},{passive:false});
+st.addEventListener('dblclick',ev=>{const b=st.getBoundingClientRect();if(s>1.01)fit();else zoomBy(2.5,ev.clientX-b.left,ev.clientY-b.top)});
+st.addEventListener('pointerdown',ev=>{if(s<=1.01)return;p={px:ev.clientX,py:ev.clientY,x,y};lb.classList.add('pan');st.setPointerCapture(ev.pointerId)});
+st.addEventListener('pointermove',ev=>{if(!p)return;x=p.x+ev.clientX-p.px;y=p.y+ev.clientY-p.py;ap()});
+const up=()=>{p=null;lb.classList.remove('pan')};st.addEventListener('pointerup',up);st.addEventListener('pointercancel',up);
+document.addEventListener('keydown',ev=>{if(lb.hidden)return;if(ev.key==='Escape')close();else if(ev.key==='+'||ev.key==='=')zoomBy(1.6);else if(ev.key==='-')zoomBy(1/1.6)});
+const capOf=el=>{const f=el.closest('figure');if(f){const fc=f.querySelector('figcaption');if(fc)return fc.textContent.trim()}const c=el.closest('.card');if(c){const h=c.querySelector('h3');if(h)return h.textContent.trim()}const a=el.getAttribute('alt')||'';return /^Image [A-Z]$/.test(a)?'':a};
+document.querySelectorAll('img').forEach(i=>{if(i.closest(skip))return;i.classList.add('zimg');i.tabIndex=0;i.setAttribute('role','button');
+ const go=()=>open(i.currentSrc||i.src,capOf(i),i);i.addEventListener('click',go);i.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();go()}})});
+const addBtn=(box,src,c)=>{if(!src)return;if(getComputedStyle(box).position==='static')box.style.position='relative';const b=document.createElement('button');b.type='button';b.className='zopen';b.innerHTML='&#10530; Zoom';b.setAttribute('aria-label','Open this picture full screen to zoom');b.addEventListener('click',ev=>{ev.stopPropagation();open(src,c,b)});box.appendChild(b)};
+document.querySelectorAll('.lkfig').forEach(f=>{const im2=f.querySelector('image');const lk=f.closest('.lk');const c=lk&&lk.querySelector('.lkcap');addBtn(f,im2&&(im2.getAttribute('href')||im2.getAttribute('xlink:href')),c?c.textContent.trim():'')});
+document.querySelectorAll('.planbox').forEach(f=>{const i=f.querySelector(':scope>img');if(i)addBtn(f,i.currentSrc||i.src,'')});
+})();</script>
+</body></html>
