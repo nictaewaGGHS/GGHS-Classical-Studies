@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2.1 The Roman Domus · Crusty Old Buildings</title>
+<meta name="description" content="Notes page for topic 2.1 of Crusty Old Buildings: the typical Pompeian house (domus) and how its plan worked. The axis from street door to garden, the rooms and their Latin names, the atrium and the morning salutatio of patron and clients, the lararium and household gods, the three kinds of atrium, the Greek-style peristyle, and how houses grew over time. Students label a plan, follow a client through the house, sort rooms the way Vitruvius did, interpret photos and plan an extended answer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+<style>
+/* VOICE: Nic's own classroom voice, calm pages for Year 12 to read and do
+   IDEA: a Pompeian wall: plaster ground, red panels, black dado, ochre trim
+   PICTURE: real photos and plans from the Polygraphia book and the Artus guide
+   COLOUR and TYPE: Pompeian red #8b2e1f, ash black #1b1714, ochre #c9962f on lime plaster; Marcellus titles, Arial reading
+   LAYOUT: brand bar, sticky section pills, hero with photo, card grids, activities beside their pictures */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe6,#17130f);--ink:light-dark(#1b1714,#f1e9dc);--red:#8b2e1f;--hot:light-dark(#8b2e1f,#e27a62);--ochre:#c9962f;--ash:#1b1714;--mute:light-dark(#5e5248,#b8ab9b);--panel:light-dark(#fffaf2,#211b16);--line:light-dark(#d6c8b4,#3d342c);--tint:light-dark(#f7e6d0,#2a2019)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+img{max-width:100%}
+.top{background:var(--ash);color:#f1e9dc;border-bottom:6px solid var(--red)}
+.tin{max-width:1360px;margin:0 auto;padding:12px max(3vw,16px) 10px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.brand{font:22px Marcellus,Georgia,serif;letter-spacing:.5px;color:#f1e9dc;text-decoration:none}
+.brand b{color:var(--ochre);font-weight:400}
+.brand span{display:block;font:13px Arial,sans-serif;color:#b8ab9b;letter-spacing:0}
+.toplinks{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.toplinks a{color:#f1e9dc}
+.secnav{position:sticky;top:0;z-index:10;background:#2a1f19;border-bottom:1px solid #3d342c}
+.secin{max-width:1360px;margin:0 auto;padding:8px max(3vw,16px);display:flex;gap:6px;flex-wrap:wrap}
+.secnav a{color:#f1e9dc;text-decoration:none;font-size:13px;padding:7px 14px;border:1px solid #53463c;border-radius:999px}
+.secnav a:hover{border-color:var(--ochre)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+section{padding:clamp(36px,5vw,64px) 0;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:14px;font-weight:700;color:var(--hot);margin:0 0 6px}
+h1{font:clamp(40px,6vw,68px)/1.02 Marcellus,Georgia,serif;margin:0 0 12px;text-wrap:balance;letter-spacing:-.01em}
+h2{font:clamp(28px,3.4vw,40px)/1.1 Marcellus,Georgia,serif;margin:0 0 10px;text-wrap:balance}
+h3{font:21px/1.2 Marcellus,Georgia,serif;margin:0 0 6px;color:var(--hot)}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:62ch;margin:0 0 18px}
+.def{max-width:72ch;color:var(--mute);margin:0 0 22px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero figure{margin:0}
+.hero img{width:100%;border-radius:14px;display:block;border-bottom:10px solid var(--red)}
+figcaption,.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.hook{background:var(--ash);color:#f1e9dc;border-radius:14px;padding:18px 22px;margin:18px 0 0;border-left:8px solid var(--red)}
+.hook b{color:var(--ochre);font:22px Marcellus,Georgia,serif;display:block;margin-bottom:4px}
+.hook p{margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:30px}
+.facts div{border-top:3px solid var(--red);padding-top:8px}
+.facts b{display:block;font:24px Marcellus,Georgia,serif}
+.facts span{font-size:14px;color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card p{margin:0}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.strip figure{margin:0}
+.strip img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block}
+.recall{margin-top:24px;border:2px dashed var(--red);border-radius:14px;padding:14px 18px;max-width:780px}
+.recall b{display:block;font-size:14px;color:var(--hot)}
+.recall p{margin:4px 0 0;font-size:17px}
+.fbtn,.btn{margin-top:10px;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--red);background:transparent;color:var(--ink);font:700 15px Arial,sans-serif;cursor:pointer}
+.fbtn[aria-expanded=true],.btn.solid{background:var(--red);color:#fff}
+.ans{margin-top:12px;background:var(--panel);border-radius:10px;padding:12px 14px;border-left:4px solid var(--red)}
+.ans p{margin:0}
+@media(prefers-reduced-motion:no-preference){.ans:not([hidden]){animation:flipin .45s ease}@keyframes flipin{from{transform:perspective(600px) rotateX(-80deg);opacity:0}to{transform:none;opacity:1}}}
+.task{background:var(--tint);border-radius:12px;padding:16px 18px;margin-top:20px}
+.task h3{margin-bottom:4px}
+.task p,.task ol{margin:0}
+details{margin-top:10px}
+summary{cursor:pointer;font-weight:700;color:var(--hot);min-height:32px}
+details .ans{margin-top:6px}
+main a{color:var(--hot);font-weight:700}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.foot{padding:28px 0 44px;font-size:13px;color:var(--mute)}
+.foot p{margin:0 0 6px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.secin{flex-wrap:nowrap;overflow-x:auto}.secnav a{flex:none}}
+
+.top .tin{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);gap:18px 28px;align-items:start;padding-top:14px;padding-bottom:14px}
+.brandbox .toplinks{margin-top:10px}
+.lanes{display:grid;gap:8px;min-width:0}
+.lane{border-radius:12px;padding:6px 12px 4px;border:1px solid #4a3d33;overflow-x:auto}
+.lane.p1{background:#8b2e1f;border-color:#b04a36;--lc:#f6e3c7;--lt:#f6e3c7;--cbg:#8b2e1f}
+.lane.p2{background:#1b1714;border-color:#5a4a3c;--lc:#c9962f;--lt:#e9c06a;--cbg:#1b1714}
+.lane.p3{background:#f4efe6;border-color:#d6c8b4;--lc:#1b1714;--lt:#1b1714;--cbg:#f4efe6}
+.lane .lt{display:block;font:700 12px Arial,sans-serif;color:var(--lt);text-decoration:none;margin:0 0 2px}
+.lane a.lt:hover{text-decoration:underline}
+.lrow{position:relative;min-height:40px;min-width:380px;display:flex}
+.lrow::before{content:"";position:absolute;left:0;right:0;top:13px;height:2px;background:var(--lc);opacity:.55}
+.grp{position:relative;display:flex;flex:var(--g) 1 0}
+.grp:first-child>i{left:auto;right:6px}
+.grp+.grp{border-left:1px dashed color-mix(in srgb,var(--lc) 50%,transparent)}
+.grp>i{position:absolute;left:6px;top:-15px;font:700 10px Arial,sans-serif;font-style:normal;color:var(--lt);opacity:.8}
+.ptw{position:relative;flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:stretch}
+.pt{position:relative;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--lt);font:700 11px Arial,sans-serif;padding-top:6px;outline:none}
+.pt::before{content:"";width:14px;height:14px;border-radius:50%;box-sizing:border-box;border:2px solid var(--lc);background:var(--cbg);position:relative;z-index:1}
+.pt.has::before{background:var(--lc)}
+.pt.here::before{width:20px;height:20px;margin-top:-3px;background:#c9962f;border:3px solid #fff3dc;box-shadow:0 0 0 2px #1b1714}
+.pt>b{margin-top:3px;font-weight:700;opacity:.75}.pt.has>b,.pt.here>b{opacity:1}
+.pt .tip{display:none;position:absolute;top:36px;left:50%;transform:translateX(-50%);z-index:30;width:max-content;max-width:240px;background:#fffaf2;color:#1b1714;border:1px solid #1b1714;border-radius:10px;padding:8px 10px;font:400 13px/1.35 Arial,sans-serif;text-align:left;box-shadow:0 6px 18px rgba(0,0,0,.25);white-space:normal}
+.pt .tip b{display:block;font-size:14px}.pt .tip em{color:#8b2e1f;font-style:normal;font-weight:700}
+.pt:hover .tip,.pt:focus-visible .tip{display:block}
+.pt:focus-visible::before{outline:3px solid #c9962f;outline-offset:2px}
+.pt.first .tip{left:0;transform:none}.pt.last .tip{left:auto;right:0;transform:none}
+.subs{position:relative;display:flex;justify-content:center;gap:5px;margin:3px auto 4px;padding-top:7px;flex-wrap:wrap;max-width:100%}
+.subs::before{content:"";position:absolute;left:50%;top:-1px;height:7px;border-left:2px solid var(--lc);opacity:.7}
+.sd{position:relative;display:block;width:10px;height:10px;border-radius:50%;box-sizing:border-box;border:2px solid var(--lc);background:var(--cbg);outline:none}
+.ptw.cur .subs{margin-top:-3px}
+.sd.here{background:#c9962f;border-color:#fff3dc;box-shadow:0 0 0 2px #1b1714;width:13px;height:13px;margin-top:-1px}
+.sd:hover,.sd:focus-visible{background:var(--lc)}
+.sd .tip{display:none;position:absolute;top:16px;left:50%;transform:translateX(-50%);z-index:30;width:max-content;max-width:240px;background:#fffaf2;color:#1b1714;border:1px solid #1b1714;border-radius:10px;padding:8px 10px;font:400 13px/1.35 Arial,sans-serif;text-align:left;box-shadow:0 6px 18px rgba(0,0,0,.25);white-space:normal}
+.sd .tip b{display:block;font-size:14px}.sd .tip em{color:#8b2e1f;font-style:normal;font-weight:700}
+.sd:hover .tip,.sd:focus-visible .tip{display:block}.sd:hover,.sd:focus-visible{z-index:40}
+.sd.first .tip{left:0;transform:none}.sd.last .tip{left:auto;right:0;transform:none}
+.lane.p1 .lt::after{content:"  ·  small dots = depth studies";font-weight:400;opacity:.8}
+.lane{overflow:visible}
+@media(max-width:900px){.top .tin{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.lrow{min-width:0}.pt{font-size:10px}.pt .tip,.sd .tip{display:none!important}.ptw:not(.cur) .subs{display:none}.subs{gap:3px;flex-wrap:nowrap;position:absolute;left:50%;transform:translateX(-50%);top:36px;width:max-content}.ptw.cur{padding-bottom:18px}.sd{width:9px;height:9px}.grp>i{display:none}}
+
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:start}
+.planbox{position:relative;max-width:440px;margin:0 auto;width:100%}
+.planbox img{display:block;width:100%;border-radius:8px}
+.slot{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;background:#f6dcb8;border:2px dashed var(--red);border-radius:6px;color:#1b1714;font:700 12px/1.1 Arial,sans-serif;cursor:pointer;padding:0 2px;text-align:center;min-height:24px}
+.slot.hover,.slot:focus-visible{background:#ffe9a8;outline:none;border-style:solid}
+.slot.filled{border-style:solid;background:#fff3dc}
+.slot.ok{border-color:#2f7d32;background:#dff1dc}.slot.no{border-color:#b3261e;background:#f8dcd8}
+.side{position:sticky;top:72px}
+.bank{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border-radius:12px;background:var(--tint);margin:12px 0;min-height:60px}
+.chip{min-height:44px;padding:6px 14px;border-radius:999px;border:2px solid var(--ink);background:var(--panel);color:var(--ink);font:700 15px/1.2 Arial,sans-serif;cursor:pointer;user-select:none}
+.chip.sel{background:var(--red);border-color:var(--red);color:#fff}
+.chip.ok{border-color:#2f7d32;box-shadow:0 0 0 3px #2f7d3255}.chip.no{border-color:#b3261e;box-shadow:0 0 0 3px #b3261e55}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.msg{font-weight:700;min-height:1.6em;margin:8px 0 0}
+.bins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.bin{border:2px dashed var(--red);border-radius:12px;padding:10px;min-height:130px;background:var(--panel);cursor:pointer;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
+.bin h4{width:100%;margin:0 0 4px;font:19px Marcellus,Georgia,serif}
+.bin:focus-visible{outline:3px solid var(--ochre)}
+.walk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.walk .card img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;display:block;margin-bottom:10px}
+.ad{font:20px/1.5 Marcellus,Georgia,serif;background:var(--ash);color:#f1e9dc;border-left:10px solid var(--red);border-radius:12px;padding:22px 26px;margin:0}
+.ad cite{display:block;font:13px Arial,sans-serif;color:#b8ab9b;margin-top:10px;font-style:normal}
+.prose{max-width:70ch}
+.prose p{margin:0 0 14px}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.two figure{margin:0 0 14px}.two img{width:100%;border-radius:10px;display:block}
+.abcd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.abcd .card{position:relative}
+.abcd img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;display:block}
+.L{position:absolute;left:26px;top:26px;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 18px Arial}
+.abcd p{margin:10px 0 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:st;margin-top:16px}
+.steps .card{counter-increment:st}
+.steps h3::before{content:"Step " counter(st) ": "}
+.words{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:10px 0 0}
+.words li{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;font-size:14px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.links a{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;color:var(--ink)}
+.links a b{display:block;font:20px Marcellus,Georgia,serif;color:var(--hot)}
+.links a span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.stage,.two{grid-template-columns:minmax(0,1fr)}.side{position:static}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.abcd,.bins,.steps{grid-template-columns:minmax(0,1fr)}.slot{font-size:10px;min-height:20px}}
+
+.stage.map{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.planbox.wide{max-width:none}
+.planbox.wide .slot{font-size:11px;min-height:20px}
+.tl{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.tl li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--red);border-radius:10px;padding:10px 14px}
+.tl b{font:18px Marcellus,Georgia,serif;color:var(--hot)}
+.order{list-style:none;counter-reset:o;padding:0;margin:12px 0;display:grid;gap:8px;min-height:60px}
+.order li{counter-increment:o}
+.order button{width:100%;text-align:left;min-height:48px;padding:8px 14px 8px 50px;position:relative;border-radius:10px;border:2px solid var(--ink);background:var(--panel);color:var(--ink);font:700 15px/1.3 Arial,sans-serif;cursor:pointer}
+.order button::before{content:counter(o);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:14px}
+.order button.ok{border-color:#2f7d32;box-shadow:0 0 0 3px #2f7d3255}.order button.no{border-color:#b3261e;box-shadow:0 0 0 3px #b3261e55}
+.bank.col{flex-direction:column}.bank.col .chip{text-align:left;border-radius:12px}
+.src{font:19px/1.5 Marcellus,Georgia,serif;background:var(--ash);color:#f1e9dc;border-left:10px solid var(--red);border-radius:12px;padding:20px 24px;margin:0 0 16px}
+.src cite{display:block;font:13px Arial,sans-serif;color:#b8ab9b;margin-top:10px;font-style:normal}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+.slider{margin:18px 0 6px}
+.slider .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:0;border-radius:12px;background:#1b1714;scrollbar-width:none}
+.slider .track::-webkit-scrollbar{display:none}
+.slider figure{flex:0 0 100%;scroll-snap-align:start;margin:0;display:flex;flex-direction:column}
+.slider img{width:100%;height:min(64vh,540px);object-fit:contain;display:block;background:#1b1714}
+.slider figcaption{color:#f3ece0;padding:10px 16px 14px;font-size:14px;line-height:1.45;min-height:3.2em}
+.slider figcaption small{display:block;color:#c9b99b;font-size:12px;margin-top:3px}
+.slider .snav{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.slider .count{font-weight:bold;min-width:70px;text-align:center}
+.slider .thumbs{display:flex;gap:6px;overflow-x:auto;margin-top:10px;padding-bottom:4px}
+.slider .thumbs button{flex:0 0 auto;border:2px solid transparent;border-radius:6px;padding:0;background:none;cursor:pointer;opacity:.65}
+.slider .thumbs button[aria-current="true"]{border-color:#8b2e1f;opacity:1}
+.slider .thumbs img{width:72px;height:50px;object-fit:cover;border-radius:4px;display:block}
+.slider img[src*="/ow_"]{object-fit:scale-down}
+figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto;display:block}
+.crumb{font-size:14px;margin:18px 0 0}.crumb a{color:#8b2e1f;font-weight:bold}
+.key{columns:2 220px;column-gap:24px;padding-left:0;list-style:none;margin:10px 0}.key li{break-inside:avoid;margin:0 0 6px}.key b{color:#8b2e1f;display:inline-block;min-width:1.6em}
+.plan2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media (max-width:760px){.plan2{grid-template-columns:1fr}}
+.debate{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px}
+.debate .card{border-top:4px solid #c9962f}
+
+.sstage{position:relative;border-radius:12px;background:#1b1714}
+.slider .track{border-radius:12px}
+.slider figure{flex-direction:row;align-items:stretch;min-height:min(64vh,540px)}
+.slider .zw{flex:1 1 auto;min-width:0;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;height:min(64vh,540px)}
+.slider .zw img{width:100%;height:100%;object-fit:contain;transform-origin:0 0;transition:transform .25s ease;user-select:none;-webkit-user-drag:none}
+.slider .zw img.pan{transition:none}
+.slider figure figcaption{flex:0 0 280px;align-self:center;padding:20px 22px 20px 6px;font-size:15px;line-height:1.55;min-height:0}
+.slider figure.wide{flex-direction:column;justify-content:center}
+.slider figure.wide .zw{flex:0 0 auto;height:auto;width:100%;max-height:min(56vh,470px)}
+.slider.big figure.wide .zw{max-height:calc(100vh - 270px)}
+.slider figure.wide figcaption{flex:0 0 auto;align-self:stretch;padding:10px 18px 14px}
+.slider.zoomed .track{overflow:hidden}
+.slider.zoomed .zw{cursor:grab}.slider.zoomed .zw:active{cursor:grabbing}
+.slider .zbar{position:absolute;right:12px;top:12px;display:flex;gap:6px;z-index:3}
+.slider .zbar button{min-width:44px;min-height:44px;padding:0 12px;border:0;border-radius:999px;background:rgba(239,231,220,.92);color:#141110;font:700 18px Arial;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.slider .zbar .bigb{font-size:14px}
+.slider.big{position:fixed;inset:0;z-index:100;background:#1b1714;margin:0;padding:12px 16px;overflow:auto;color:#f3ece0}
+.slider.big h3{color:#f3ece0;margin:4px 0 8px}
+.slider.big .zw{height:calc(100vh - 210px)}
+.slider.big figure{min-height:calc(100vh - 210px)}
+.slider.big figure figcaption{flex-basis:340px;font-size:16px}
+.slider.big figure.wide figcaption{flex-basis:auto}
+.slider .zw img,.slider .zw img[src*="/ow_"]{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0}
+.slider.big .btn:not(.solid){color:#f3ece0;border-color:#c9b99b}
+.slider.big .zw img{object-fit:contain!important}
+.slider.big figure.wide .zw{height:calc(100vh - 270px)}
+.slider.big .cap{color:#c9b99b}
+body.lock{overflow:hidden}
+
+.bigq{background:var(--ash);color:#f4efe6;border-radius:16px;padding:18px 22px;margin:22px 0 14px}
+.bigq .eyebrow{color:var(--ochre)}.bigq h2{color:#f4efe6;margin:4px 0 10px;font-size:30px}
+.lchips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.lchips span{font-size:14px;opacity:.85}
+.lchip{display:inline-block;border-radius:999px;padding:5px 12px;font:700 14px Arial,sans-serif;color:#fff;background:var(--lc)}
+.sechead{display:flex;align-items:flex-end;gap:12px}.sechead .eyebrow{margin:0}
+.lk{margin-top:18px}.lk+.lk{margin-top:34px}
+.lk h3.vt{font-size:22px;margin:0 0 10px}
+.lkstage{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px;align-items:start}
+.lkfig{position:relative;background:#1b1714;border-radius:16px;overflow:hidden}
+.lkfig svg{display:block;width:100%;height:auto;max-height:72vh;touch-action:manipulation}
+.lkhot{cursor:pointer;transition:opacity .3s}
+.lkhot circle.ring{fill:none;stroke:#fff3e3;stroke-width:3}
+.lkhot circle.dot{fill:#8b2e1f;stroke:#fff3e3;stroke-width:3}
+.lkhot text{font-weight:700;font-family:Arial,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.lkhot:focus{outline:none}.lkhot:focus-visible circle.dot{stroke:#ffe08a;stroke-width:6}
+@media(prefers-reduced-motion:no-preference){.lkhot circle.ring{animation:lkpulse 2.2s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes lkpulse{from{transform:scale(1);opacity:.9}to{transform:scale(2.1);opacity:0}}}
+.lkfig.zoomed .lkhot{opacity:0;pointer-events:none}
+.lkback{position:absolute;left:12px;top:12px;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:#fff3e3;color:#1b1714;font:700 15px Arial,sans-serif;cursor:pointer;display:none}
+.lkfig.zoomed .lkback{display:block}
+.lkcap{padding:8px 12px;font-size:13px;color:#d8ccbc;background:#1b1714}
+.lkpanel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;position:sticky;top:76px}
+.lkpanel .k{font-size:13px;color:var(--mute);font-weight:700;margin:0;letter-spacing:.5px}
+.lkpanel h3{font-size:26px;margin:4px 0 10px}
+.lkpanel p{margin:0 0 10px}
+.ctag{border-left:5px solid var(--cc);background:var(--tint);border-radius:0 10px 10px 0;padding:8px 12px;margin:10px 0}
+.ctag .cat{display:block;font:700 12px Arial,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:var(--cc)}
+.ctag b{display:block}.ctag p{margin:2px 0 0}
+.lklook{border-left:4px solid var(--red);padding:8px 12px;margin:12px 0 0}
+.lklook b{display:block;font-size:13px;color:var(--mute)}.lklook ol{margin:6px 0 0;padding-left:20px}.lklook li{margin:4px 0}
+.lklook .qa{margin-left:6px;min-height:32px;padding:0 10px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:700 13px Arial,sans-serif;cursor:pointer}
+.lknotes{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;margin-top:14px}
+.lknotes button{min-height:44px;border-radius:12px;text-align:left;padding:8px 12px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:700 14px/1.25 Arial,sans-serif;cursor:pointer;display:flex;gap:8px;align-items:center}
+.lknotes button .n{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#8b2e1f;color:#fff;font-size:13px}
+.lknotes button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.stabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:3px solid var(--line)}
+.stabs button{min-height:46px;padding:0 16px;border:0;border-radius:12px 12px 0 0;background:transparent;color:var(--ink);font:700 15px Arial,sans-serif;cursor:pointer;border-bottom:4px solid transparent;margin-bottom:-3px}
+.stabs button[aria-selected=true]{background:var(--panel);border-bottom-color:var(--cc)}
+.stabs button::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--cc);margin-right:8px}
+.spanel{background:var(--panel);border:1px solid var(--line);border-top:0;border-radius:0 0 16px 16px;padding:18px 22px}
+.spanel dl{margin:0;display:grid;gap:8px}.spanel dt{font:20px Marcellus,Georgia,serif}.spanel dd{margin:0 0 6px;max-width:72ch}
+.annot .picz{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:12px}
+.annot .picz svg{display:block;width:100%;aspect-ratio:1;border-radius:12px;background:#1b1714}
+.annot .picz b{font-size:13px;color:var(--mute)}
+.annot .zone{margin-top:8px;min-height:52px;border:2px dashed var(--red);border-radius:10px;display:flex;align-items:center;justify-content:center;padding:4px;cursor:pointer;text-align:center;font:700 14px Arial,sans-serif;background:var(--panel)}
+.annot .zone.ok{border-style:solid;border-color:#2f7d32;background:#dff1dc;color:#1b1714}.annot .zone.no{border-style:solid;border-color:#b3261e;background:#f8dcd8;color:#1b1714}
+.steps5{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.steps5 .card h3{margin:0 0 6px}.steps5 .card h3 span{color:var(--red)}
+.inbook{border:2px solid var(--red);border-radius:16px;padding:16px 20px;margin-top:16px;background:var(--panel)}
+.inbook ol{padding-left:0;list-style:none;display:grid;gap:8px}.inbook li{border-left:5px solid var(--cc,#8b2e1f);background:var(--tint);border-radius:0 10px 10px 0;padding:10px 14px}
+.qprom{margin-top:16px;border:2px solid var(--ink);border-radius:14px;padding:16px 20px}
+.qprom li{list-style:none;border-left:5px solid var(--red);background:var(--tint);border-radius:0 10px 10px 0;padding:10px 14px;margin:8px 0}
+.qprom li small{display:block;font:700 12px Arial,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:var(--mute)}
+.qprom ul{padding:0;margin:8px 0 0}
+.schol .sq{border-radius:14px;padding:16px 20px;margin-top:14px;background:var(--panel);border:1px solid var(--line);border-left:6px solid #6b5a7a}
+.schol .sv{margin:12px 0;padding:8px 0 8px 14px;border-left:4px solid var(--red)}
+.schol blockquote{margin:0;font:21px/1.45 Marcellus,Georgia,serif}
+.schol cite{display:block;margin-top:6px;font:700 14px Arial,sans-serif;font-style:normal;color:var(--mute)}
+@media(max-width:820px){.lkstage,.steps5{grid-template-columns:1fr}.lkpanel{position:static}}
+</style></head><body>
+<header class="top"><div class="tin"><div class="brandbox"><a class="brand" href="../index.html">GGHS <b>Classics</b> · Crusty Old Buildings<span>Pompeii: Architecture, Art and Social Life · Level 2</span></a>
+<nav class="toplinks" aria-label="Site"><a href="../index.html">Unit home</a><a href="../../y12/">Year 12</a></nav></div><nav class="lanes" aria-label="Where this page sits in Crusty Old Buildings"><div class="lane p1"><a class="lt" href="../1-1/index.html">Path 1 · Public Architecture</a><div class="lrow"><div class="grp" style="--g:8"><div class="ptw"><a class="pt first has" href="../1-1/index.html" aria-label="1.1 Campania and the Eruption, open this page"><b>1.1</b><span class="tip"><b>1.1 Campania and the Eruption</b>Outline the setting of Pompeii and what happened in AD 79<br><em>Open this page</em></span></a></div><div class="ptw"><a class="pt has" href="../1-2/index.html" aria-label="1.2 Digging Up Pompeii, open this page"><b>1.2</b><span class="tip"><b>1.2 Digging Up Pompeii</b>Explain how the site was excavated and what that means for the evidence<br><em>Open this page</em></span></a></div><div class="ptw"><a class="pt has" href="../1-3/index.html" aria-label="1.3 Building Materials and Techniques, open this page"><b>1.3</b><span class="tip"><b>1.3 Building Materials and Techniques</b>Explain how construction techniques enabled Pompeian buildings<br><em>Open this page</em></span></a></div><div class="ptw hasd"><a class="pt has" href="../1-4/index.html" aria-label="1.4 The Forum: Politics, Law and Trade, open this page"><b>1.4</b><span class="tip"><b>1.4 The Forum: Politics, Law and Trade</b>Explain how the Forum&#x27;s buildings served government, justice and commerce<br><em>Open this page</em></span></a><div class="subs"><a class="sd " href="../1-4/forum-square/index.html" aria-label="Depth study: The Forum Square, open this depth study"><span class="tip"><b>Depth study: The Forum Square</b>Layout, arches, colonnades and everyday life.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-4/basilica/index.html" aria-label="Depth study: The Basilica, open this depth study"><span class="tip"><b>Depth study: The Basilica</b>Law courts, business and the oldest graffiti.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-4/offices-comitium/index.html" aria-label="Depth study: Municipal Offices and Comitium, open this depth study"><span class="tip"><b>Depth study: Municipal Offices and Comitium</b>Where Pompeii was governed, and the debate over which hall was which.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-4/eumachia/index.html" aria-label="Depth study: The Building of Eumachia, open this depth study"><span class="tip"><b>Depth study: The Building of Eumachia</b>A woman’s gift to the Forum.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-4/macellum/index.html" aria-label="Depth study: The Macellum, open this depth study"><span class="tip"><b>Depth study: The Macellum</b>The food market, its shrines and its fish scales.<br><em>Open this depth study</em></span></a></div></div><div class="ptw hasd"><a class="pt has" href="../1-5/index.html" aria-label="1.5 Temples and Public Religion, open this page"><b>1.5</b><span class="tip"><b>1.5 Temples and Public Religion</b>Describe the temples of Pompeii and the gods they served<br><em>Open this page</em></span></a><div class="subs"><a class="sd " href="../1-5/apollo/index.html" aria-label="Depth study: The Temple of Apollo, open this depth study"><span class="tip"><b>Depth study: The Temple of Apollo</b>Greek meets Italic on the oldest holy ground in town.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-5/jupiter/index.html" aria-label="Depth study: The Temple of Jupiter, open this depth study"><span class="tip"><b>Depth study: The Temple of Jupiter</b>Rome’s gods at the head of the Forum.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-5/imperial-cult/index.html" aria-label="Depth study: Temple of Vespasian and the Lares, open this depth study"><span class="tip"><b>Depth study: Temple of Vespasian and the Lares</b>Worshipping the emperor on the Forum.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-5/isis/index.html" aria-label="Depth study: The Temple of Isis, open this depth study"><span class="tip"><b>Depth study: The Temple of Isis</b>A mystery cult and a six-year-old councillor.<br><em>Open this depth study</em></span></a></div></div><div class="ptw hasd"><a class="pt has" href="../1-6/index.html" aria-label="1.6 The Baths, open this page"><b>1.6</b><span class="tip"><b>1.6 The Baths</b>Describe the design of Pompeii&#x27;s baths and the role of bathing in daily life<br><em>Open this page</em></span></a><div class="subs"><a class="sd " href="../1-6/stabian-baths/index.html" aria-label="Depth study: The Stabian Baths, open this depth study"><span class="tip"><b>Depth study: The Stabian Baths</b>The oldest baths, room by room.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-6/forum-baths/index.html" aria-label="Depth study: The Forum Baths, open this depth study"><span class="tip"><b>Depth study: The Forum Baths</b>The colony’s baths, a costly basin and a cow pun.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-6/central-sarno/index.html" aria-label="Depth study: The Central and Sarno Baths, open this depth study"><span class="tip"><b>Depth study: The Central and Sarno Baths</b>New designs still being built in AD 79.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-6/suburban-baths/index.html" aria-label="Depth study: The Suburban Baths, open this depth study"><span class="tip"><b>Depth study: The Suburban Baths</b>A private spa with a sea view.<br><em>Open this depth study</em></span></a></div></div><div class="ptw hasd"><a class="pt has" href="../1-7/index.html" aria-label="1.7 Theatres, Palaestrae and the Amphitheatre, open this page"><b>1.7</b><span class="tip"><b>1.7 Theatres, Palaestrae and the Amphitheatre</b>Explain how entertainment buildings reflected and reinforced rank<br><em>Open this page</em></span></a><div class="subs"><a class="sd " href="../1-7/triangular-forum/index.html" aria-label="Depth study: The Triangular Forum, Doric Temple and Samnite Palaestra, open this depth study"><span class="tip"><b>Depth study: The Triangular Forum, Doric Temple and Samnite Palaestra</b>Pompeii’s oldest temple, a park with a view, and a Greek gym.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-7/large-theatre/index.html" aria-label="Depth study: The Large Theatre and the Court of the Gladiators, open this depth study"><span class="tip"><b>Depth study: The Large Theatre and the Court of the Gladiators</b>Three building phases, saffron showers, and a barracks.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-7/small-theatre/index.html" aria-label="Depth study: The Small Theatre, open this depth study"><span class="tip"><b>Depth study: The Small Theatre</b>A roofed concert hall with very private boxes.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-7/amphitheatre/index.html" aria-label="Depth study: The Amphitheatre, open this depth study"><span class="tip"><b>Depth study: The Amphitheatre</b>The oldest stone amphitheatre, and the games.<br><em>Open this depth study</em></span></a><a class="sd " href="../1-7/large-palaestra/index.html" aria-label="Depth study: The Large Palaestra, open this depth study"><span class="tip"><b>Depth study: The Large Palaestra</b>Gym, park or crowd space? You decide.<br><em>Open this depth study</em></span></a></div></div><div class="ptw hasd"><a class="pt last has" href="../1-8/index.html" aria-label="1.8 Streets, Shops and Tombs, open this page"><b>1.8</b><span class="tip"><b>1.8 Streets, Shops and Tombs</b>Explain what everyday commercial buildings and tombs show about ordinary Pompeians<br><em>Open this page</em></span></a><div class="subs"><a class="sd " href="../1-8/fullonica/index.html" aria-label="Depth study: The Fullonica of Stephanus, open this depth study"><span class="tip"><b>Depth study: The Fullonica of Stephanus</b>A house turned into a laundry.<br><em>Open this depth study</em></span></a><a class="sd last" href="../1-8/thermopolium/index.html" aria-label="Depth study: The Thermopolium of Vetutius Placidus, open this depth study"><span class="tip"><b>Depth study: The Thermopolium of Vetutius Placidus</b>Bar at the front, home at the back.<br><em>Open this depth study</em></span></a></div></div></div></div></div><div class="lane p2"><a class="lt" href="../2-1/index.html">Path 2 · Private Architecture</a><div class="lrow"><div class="grp" style="--g:11"><div class="ptw cur"><span class="pt first here" tabindex="0" aria-label="2.1 The Roman Domus, you are here" aria-current="page"><b>2.1</b><span class="tip"><b>2.1 The Roman Domus</b>Label the parts of a Pompeian house and explain each room&#x27;s purpose<br><em>You are here</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="2.2 Early Atrium Houses, coming soon"><b>2.2</b><span class="tip"><b>2.2 Early Atrium Houses</b>Describe the traditional atrium house<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="2.3 The House of the Faun, coming soon"><b>2.3</b><span class="tip"><b>2.3 The House of the Faun</b>Explain how the largest house in Pompeii displayed its owner&#x27;s status<br><em>Coming soon</em></span></span></div><div class="ptw"><a class="pt has" href="../2-4/index.html" aria-label="2.4 The House of Pansa: an Insula, open this page"><b>2.4</b><span class="tip"><b>2.4 The House of Pansa: an Insula</b>Explain how one block housed rich and poor together<br><em>Open this page</em></span></a></div><div class="ptw"><span class="pt" tabindex="0" aria-label="2.5 Peristyle Houses, coming soon"><b>2.5</b><span class="tip"><b>2.5 Peristyle Houses</b>Explain how Greek-style gardens and dining rooms changed the house<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="2.6 Family Rooms, coming soon"><b>2.6</b><span class="tip"><b>2.6 Family Rooms</b>Describe what rooms tell us about women and children<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="2.7 The House of the Vettii, coming soon"><b>2.7</b><span class="tip"><b>2.7 The House of the Vettii</b>Analyse how freedmen used a house to claim status<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="2.8 The House of the Tragic Poet, coming soon"><b>2.8</b><span class="tip"><b>2.8 The House of the Tragic Poet</b>Describe a small but richly decorated atrium house and explain how it displayed its owner’s taste<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="2.9 The House of Octavius Quartio, coming soon"><b>2.9</b><span class="tip"><b>2.9 The House of Octavius Quartio</b>Explain how a town house imitated a country villa<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="2.10 The Villa of the Mysteries, coming soon"><b>2.10</b><span class="tip"><b>2.10 The Villa of the Mysteries</b>Describe the layout of a suburban villa and how it combined luxury with farming<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt last" tabindex="0" aria-label="2.11 The Villa of Poppaea at Oplontis, coming soon"><b>2.11</b><span class="tip"><b>2.11 The Villa of Poppaea at Oplontis</b>Describe a luxury seaside villa and explain what it shows about the super-rich<br><em>Coming soon</em></span></span></div></div></div></div><div class="lane p3"><span class="lt">Path 3 · Art Works</span><div class="lrow"><div class="grp" style="--g:5"><i>Mosaics</i><div class="ptw"><span class="pt first" tabindex="0" aria-label="3.1 How Mosaics Were Made, coming soon"><b>3.1</b><span class="tip"><b>3.1 How Mosaics Were Made</b>Explain the main mosaic techniques<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="3.2 Floors That Speak, coming soon"><b>3.2</b><span class="tip"><b>3.2 Floors That Speak</b>Explain how mosaics marked and decorated rooms<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="3.3 The Nilotic Mosaic, coming soon"><b>3.3</b><span class="tip"><b>3.3 The Nilotic Mosaic</b>Describe how the mosaic creates a scene of Egypt<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="3.4 The Alexander Mosaic, coming soon"><b>3.4</b><span class="tip"><b>3.4 The Alexander Mosaic</b>Analyse the composition and meaning of the Alexander Mosaic<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="3.5 People in Mosaic, coming soon"><b>3.5</b><span class="tip"><b>3.5 People in Mosaic</b>Explain how mosaic portraits and scenes present real and theatrical people<br><em>Coming soon</em></span></span></div></div><div class="grp" style="--g:6"><i>Frescoes</i><div class="ptw"><span class="pt" tabindex="0" aria-label="3.6 Fresco Technique, coming soon"><b>3.6</b><span class="tip"><b>3.6 Fresco Technique</b>Explain how a Pompeian fresco was made<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="3.7 The Four Styles, coming soon"><b>3.7</b><span class="tip"><b>3.7 The Four Styles</b>Identify and describe the four Pompeian styles<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="3.8 Myth on the Walls, coming soon"><b>3.8</b><span class="tip"><b>3.8 Myth on the Walls</b>Interpret the messages of the key mythological paintings<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="3.9 Landscapes and Sacred Scenes, coming soon"><b>3.9</b><span class="tip"><b>3.9 Landscapes and Sacred Scenes</b>Explain how painters created space and atmosphere<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt" tabindex="0" aria-label="3.10 Terentius Neo and his Wife, coming soon"><b>3.10</b><span class="tip"><b>3.10 Terentius Neo and his Wife</b>Explain how a portrait presents a couple&#x27;s identity and status<br><em>Coming soon</em></span></span></div><div class="ptw"><span class="pt last" tabindex="0" aria-label="3.11 The Villa of the Mysteries Frieze, coming soon"><b>3.11</b><span class="tip"><b>3.11 The Villa of the Mysteries Frieze</b>Evaluate competing interpretations of the Dionysiac frieze<br><em>Coming soon</em></span></span></div></div></div></div></nav></div></header>
+<nav class="secnav" aria-label="On this page"><div class="secin"><a href="#overview">Overview</a><a href="#axis">The axis</a><a href="#plan">Label the plan</a><a href="#salutatio">The salutatio</a><a href="#styles">Kinds of atrium</a><a href="#lararium">Household gods</a><a href="#peristyle">The peristyle</a><a href="#growth">Houses grow</a><a href="#photos">Photos</a><a href="#interp">Interpreting</a><a href="#writing">Writing</a></div></nav><main class="wrap">
+<section id="overview"><div class="hero"><div>
+<p class="eyebrow">Path 2 · Private Architecture · Topic 2.1</p>
+<h1>The Roman Domus</h1>
+<p class="lead">Describe the layout of a typical Pompeian house and explain how its rooms were used.</p>
+<div class="hook"><b>Open House, Every Morning</b><p>Now, let’s pretend you are a client of one of Pompeii’s big men. It is just after dawn. You have put on your toga (itchy, hot, compulsory) and joined the queue outside his front door. The doors swing open and, OK, look at the photo: you can see straight through the house, across the hall, through his office and out to a garden full of columns. That view is not an accident. It is the whole point. A Roman house was not a private castle. It was a stage, built to tell everyone who walked in exactly how important the owner was. So, how did it work?</p></div>
+</div><figure><img src="../img/s1_p089_01.jpg" alt="The House of Menander: looking from the tablinum out to the peristyle garden." title="Polygraphia p 89" loading="lazy"><figcaption>The House of Menander: looking from the tablinum out to the peristyle garden.</figcaption></figure></div>
+<div class="facts"><div><b>1</b><span>straight line from front door to garden</span></div><div><b>2nd c. BC</b><span>oldest atrium houses in Pompeii</span></div><div><b>3</b><span>kinds of atrium to know</span></div><div><b>Dawn</b><span>when clients called (the <i>salutatio</i>)</span></div><div><b>4</b><span>periods of house design</span></div></div>
+</section>
+
+
+<section id="axis"><h2>A house built along a line</h2><p class="def">Understand the basic plan of a domus and why it was symmetrical.</p>
+<div class="two"><div class="prose">
+<p>So, a <i>domus</i> is the Latin word for a town house of a family with money. Most Pompeians did not live in one. They lived in rooms behind or above shops, or in rented flats. But the domus is what survives best, and it tells us a lot about how the rich ran their lives.</p>
+<p>Here is the big idea. A classic Pompeian house is built along an <b>axis</b>, a straight line from the street door to the back garden. You step off the street into the porch (<i>vestibulum</i>), through the big double doors (<i>ianua</i>) and down a short, often sloping corridor (<i>fauces</i>, literally “the throat”). Then you come out into the <i>atrium</i>, a tall hall lit from a hole in the roof. Straight ahead, raised a step, is the <i>tablinum</i>, the owner’s office. And beyond that, in later houses, a garden surrounded by columns, the <i>peristylium</i>.</p>
+<p>Now look at what sits either side of that line. The rooms are paired off almost like a mirror: bedrooms (<i>cubicula</i>) down each side of the atrium, two open wings (<i>alae</i>) at the end of it, a dining room (<i>triclinium</i>) on one side of the tablinum and a corridor (<i>andron</i>) on the other. See the pattern? Symmetry says order, and order says “a serious family lives here”. Houses had almost no windows onto the street, so all the light came from inside: from the roof opening and from the garden.</p></div>
+<div><figure><img src="../img/sg05_atrium_axis.jpg" alt="The view from the front door of a Pompeian house: across the impluvium, through the tablinum and out to the peristyle." title="Study guide, opening spread" loading="lazy"><figcaption>The view from the front door of a Pompeian house: across the impluvium, through the tablinum and out to the peristyle.</figcaption></figure></div></div>
+<div class="cards"><div class="card"><h3>Vestibulum and Ianua</h3><p>The porch off the street and the big double front door. The doors usually stood open by day. Some floors had a mosaic greeting, or a warning: <i>CAVE CANEM</i>, “beware of the dog”.</p></div><div class="card"><h3>Fauces</h3><p>The narrow passage into the atrium, often sloping up. It squeezes you, then opens out, so the atrium feels even bigger. Clever.</p></div><div class="card"><h3>Atrium</h3><p>The great hall and heart of the early house. Roofed all round, open in the middle. This is where visitors were received and the family gods lived.</p></div><div class="card"><h3>Compluvium and Impluvium</h3><p>The opening in the roof (<i>compluvium</i>) let in light and rain. The rain fell into a shallow pool (<i>impluvium</i>) and drained into a tank (cistern) underneath. A built-in water supply.</p></div><div class="card"><h3>Cubicula</h3><p>Small rooms off the atrium, used as bedrooms and for private meetings. Little furniture; a curtain or door across the front.</p></div><div class="card"><h3>Alae</h3><p>The open “wings” at the far end of the atrium, either side of the tablinum. Clients could wait here, and family records or busts of ancestors might be kept here.</p></div><div class="card"><h3>Tablinum</h3><p>The owner’s office and reception room, raised a step and on the main axis. Opposite the front door, so everyone saw him in it.</p></div><div class="card"><h3>Triclinium</h3><p>The dining room, named for the three couches (Greek <i>klinai</i>) on which diners lay. Rich houses had several, for summer and winter.</p></div><div class="card"><h3>Peristylium</h3><p>A garden surrounded by a colonnade, borrowed from Greek architecture. In later houses it became the real centre of family life.</p></div><div class="card"><h3>Culina, Posticum, Apotheca</h3><p>The service areas: kitchen, back door and storeroom. Small, dark and tucked away. Enslaved workers did the cooking and cleaning here.</p></div><div class="card"><h3>Exedra and Oecus</h3><p>Grand rooms opening off the peristyle, for relaxing, entertaining and summer dining. Very much for showing off.</p></div><div class="card"><h3>Tabernae</h3><p>Shops built into the front of the house, opening onto the street. Rented out, or run by the family’s slaves and freed slaves.</p></div></div>
+<div class="recall"><b>Please recall</b><p>Name, in order, the spaces a visitor passed through from the street to the tablinum.</p><button class="fbtn" aria-expanded="false" aria-controls="r1">Show answer</button><div class="ans" id="r1" hidden><p>Vestibulum (porch), ianua (front door), fauces (entrance passage), atrium (with the impluvium in the middle), then up the step into the tablinum.</p></div></div>
+</section>
+
+<section id="plan"><h2>Label a typical domus</h2><p class="def">This is a typical Pompeian house plan. No real house matches it exactly: every one was squeezed to fit its block and changed by its owners. Tap a word, then tap the box where it belongs.</p>
+<div class="stage cmp-label" id="lab21"><div class="planbox" data-lab="lab21"><img src="../img/domus_plan_blank.jpg" alt="Plan of a typical Pompeian house, with the street at the bottom and the garden at the top"><button class="slot" data-a="oecus" style="left:15.3%;top:6.6%;width:20%;height:2.4%;font-size:10px" aria-label="Empty label 1"></button><button class="slot" data-a="exedra" style="left:42.9%;top:5.4%;width:20%;height:2.4%;font-size:10px" aria-label="Empty label 2"></button><button class="slot" data-a="hortus" style="left:37.6%;top:26.7%;width:20%;height:2.4%;font-size:10px" aria-label="Empty label 3"></button><button class="slot" data-a="culina" style="left:83.4%;top:25.1%;width:20%;height:2.4%;font-size:10px" aria-label="Empty label 4"></button><button class="slot" data-a="peristylium" style="left:37.6%;top:42.2%;width:25%;height:2.4%;font-size:10px" aria-label="Empty label 5"></button><button class="slot" data-a="posticum" style="left:83.4%;top:42.6%;width:20%;height:2.4%;font-size:10px" aria-label="Empty label 6"></button><button class="slot" data-a="triclinium" style="left:16.8%;top:50.4%;width:21%;height:2.4%;font-size:10px" aria-label="Empty label 7"></button><button class="slot" data-a="tablinum" style="left:48.4%;top:50.4%;width:20%;height:2.4%;font-size:10px" aria-label="Empty label 8"></button><button class="slot" data-a="andron" style="left:67.4%;top:50.4%;width:13%;height:2.4%;font-size:10px" aria-label="Empty label 9"></button><button class="slot" data-a="apotheca" style="left:84.4%;top:50.4%;width:19%;height:2.4%;font-size:10px" aria-label="Empty label 10"></button><button class="slot" data-a="ala" style="left:13.2%;top:60.2%;width:16%;height:2.4%;font-size:10px" aria-label="Empty label 11"></button><button class="slot" data-a="atrium" style="left:48.4%;top:60.2%;width:20%;height:2.4%;font-size:10px" aria-label="Empty label 12"></button><button class="slot" data-a="impluvium" style="left:48.2%;top:72.3%;width:20%;height:2.4%;font-size:10px" aria-label="Empty label 13"></button><button class="slot" data-a="cubiculum" style="left:14.2%;top:70.5%;width:22%;height:2.4%;font-size:10px" aria-label="Empty label 14"></button><button class="slot" data-a="taberna" style="left:17.9%;top:91.0%;width:20%;height:2.4%;font-size:10px" aria-label="Empty label 15"></button><button class="slot" data-a="fauces" style="left:45.5%;top:87.6%;width:18%;height:2.4%;font-size:10px" aria-label="Empty label 16"></button><button class="slot" data-a="vestibulum" style="left:45.5%;top:94.6%;width:22%;height:2.4%;font-size:10px" aria-label="Empty label 17"></button></div>
+<div class="side"><h3>Word bank</h3><div class="bank"></div>
+<div class="row"><button class="btn solid" data-act="check">Check my labels</button><button class="btn" data-act="reset">Start again</button><button class="btn" data-act="show">Show answers</button></div>
+<p class="msg" aria-live="polite"></p><div class="task"><h3>Clues</h3><p>Start at the street and walk up the axis: porch, entrance passage, hall with its pool, then the raised office. Rooms that come in pairs (bedrooms, wings, shops) are labelled only once. The dining room sits beside the office; the corridor on the other side leads to the colonnaded garden. Kitchen, storeroom and back door are tucked away on the right, out of sight of visitors.</p></div>
+<p class="cap">Plan redrawn from the study guide p 8.</p></div></div>
+</section>
+
+<section id="salutatio"><h2>The atrium and the salutatio</h2><p class="def">Explain how the atrium and tablinum were used for the morning meeting of patron and clients.</p>
+<div class="two"><div class="prose">
+<p>OK, so why build a house like a stage? Because of one daily ritual: the <i>salutatio</i>, the “greeting”. Roman society ran on <b>patronage</b>. A rich man, the <i>patronus</i>, looked after his <i>clientes</i> (clients): he lent them money, spoke up for them in court, helped them get jobs. In return they supported him: they voted for him, walked with him to the Forum so he looked popular, and did him favours around town. His clients included freedmen of the family, tenants, employees, relatives and anyone hoping for help.</p>
+<p>Every morning the clients came to the house. The head of the family, the <i>paterfamilias</i>, wearing his toga, sat in the tablinum. From there he could look straight down the axis and see who had turned up (and who hadn’t). Clients waited in the atrium and the alae until called forward. Secretaries might work in the alae, drawing up agreements and handing out money. And all the while the visitors were surrounded by painted walls, marble and the masks of the family’s ancestors. Pause. Think about how that would make you feel as a client. Small? Grateful? That was the idea.</p>
+<p>So, in short: the atrium was a public space inside a private house. The Romans themselves said so.</p></div>
+<div><blockquote class="src">“Private rooms are those which no one may enter unless invited, such as bedrooms, dining rooms, baths and the like. Shared rooms are those which ordinary people may enter by right, even uninvited: entrance halls, atria, peristyles and the like. So people of ordinary means do not need grand entrance halls, tablina or atria, because they go to pay their respects to others; others do not come to them… But men of rank, who hold office and must serve the citizens, need lofty, princely entrance halls, very spacious atria and peristyles.”<cite>Vitruvius, On Architecture 6.5.1–2. Our own translation.</cite></blockquote>
+<div class="task" style="margin-top:12px"><h3>Questions</h3>
+<details><summary>1. According to Vitruvius, who needs a big atrium, and why?</summary><div class="ans"><p>Men of rank who hold public office, because crowds of people come to their houses on public business. Ordinary people go to visit others, so they do not need one.</p></div></details>
+<details><summary>2. Which rooms could a visitor walk into without an invitation?</summary><div class="ans"><p>The entrance hall, the atrium and the peristyle. Bedrooms, dining rooms and baths were private: you needed to be invited.</p></div></details>
+<details><summary>3. What does this tell us about the Roman idea of “private”?</summary><div class="ans"><p>A Roman house was not fully private. Its front half was half-public, built for business and politics; real privacy depended on how far into the house you were invited.</p></div></details></div></div></div>
+<figure><img src="../img/s1_p088_02.jpg" alt="The House of Menander: looking back from the tablinum to the front door. This is what the paterfamilias saw as his clients came in. The lararium is in the corner by the entrance." title="Polygraphia p 88" loading="lazy"><figcaption>The House of Menander: looking back from the tablinum to the front door. This is what the paterfamilias saw as his clients came in. The lararium is in the corner by the entrance.</figcaption></figure>
+<div class="task cmp-order" id="ord21"><h3>Follow a client through the house</h3><p>You are a client calling on your patron at dawn. Tap the steps in the right order. Tap one in your list to send it back.</p>
+<script type="application/json">["Wait in the street outside the vestibulum", "Pass through the open double doors (ianua)", "Walk up the sloping fauces", "Step into the atrium and walk round the impluvium", "Wait your turn in one of the alae", "Step up to greet your patron in the tablinum", "If you are a friend, be invited on through the andron to the peristyle"]</script>
+<div class="bank col"></div><ol class="order"></ol>
+<div class="row"><button class="btn solid" data-act="check">Check my order</button><button class="btn" data-act="reset">Start again</button></div><p class="msg" aria-live="polite"></p></div>
+<div class="task cmp-sort" id="sort21"><h3>Sort the rooms the way Vitruvius did</h3><p>Tap each room, then tap the group it belongs in. Use Vitruvius for the first two groups.</p>
+<script type="application/json">{"items": {"atrium": "pub", "vestibulum": "pub", "peristylium": "pub", "tablinum": "pub", "cubiculum": "priv", "triclinium": "priv", "private bath": "priv", "culina (kitchen)": "serv", "posticum (back door)": "serv", "apotheca (storeroom)": "serv"}, "note": "Vitruvius only names the first two groups. The service rooms are our addition: guests were not meant to see them at all."}</script>
+<div class="bank"></div><div class="bins" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))"><div class="bin" tabindex="0" role="button" data-g="pub"><h4>Shared: anyone may enter</h4></div><div class="bin" tabindex="0" role="button" data-g="priv"><h4>Private: by invitation</h4></div><div class="bin" tabindex="0" role="button" data-g="serv"><h4>Service: for the slaves</h4></div></div>
+<div class="row"><button class="btn solid" data-act="check">Check</button><button class="btn" data-act="reset">Start again</button></div><p class="msg" aria-live="polite"></p></div>
+<div class="recall"><b>Please recall</b><p>What was the salutatio, and why did it shape the plan of the house?</p><button class="fbtn" aria-expanded="false" aria-controls="r2">Show answer</button><div class="ans" id="r2" hidden><p>The morning greeting, when clients visited their patron. The axis let the patron, seated in the tablinum, see everyone arrive, and the grand atrium showed off his wealth and power to everyone who waited there.</p></div></div>
+</section>
+
+<section id="styles"><h2>Three kinds of atrium</h2><p class="def">Identify the main types of atrium and explain how they differ.</p>
+<p class="prose">Now, the hole in the roof had to be held up somehow. Vitruvius lists five ways of roofing an atrium. You need three. The difference is all in the columns.</p>
+<div class="walk"><div class="card"><img src="../img/s1_p091_01.jpg" alt="A Tuscan atrium with no columns" loading="lazy"><h3>Tuscan (no columns)</h3><p>The oldest and most common type, as in the House of Sallust. Big wooden beams span the whole hall, so there are no columns at all. One open space, light bouncing off the painted walls and the water in the pool.</p></div><div class="card"><img src="../img/s1_p091_02.jpg" alt="A Corinthian atrium in the House of Menander" loading="lazy"><h3>Corinthian (many columns)</h3><p>A ring of columns, often more than four, round the impluvium holds up the roof. The House of Epidius Rufus has sixteen. This one, a second atrium in the House of Menander, has eight. Very grand, very Greek-looking.</p></div><div class="card"><img src="../img/s1_p091_03.jpg" alt="A tetrastyle atrium with four columns" loading="lazy"><h3>Tetrastyle (four columns)</h3><p>One column at each corner of the impluvium (<i>tetra</i> = four, <i>stylos</i> = column). Often used for a second, lesser atrium where the family and household staff lived. This one is in the Villa of the Mysteries.</p></div></div>
+<div class="recall"><b>Please recall</b><p>How can you tell a Tuscan atrium from a tetrastyle one in a photo?</p><button class="fbtn" aria-expanded="false" aria-controls="r3">Show answer</button><div class="ans" id="r3" hidden><p>Count the columns round the impluvium. A Tuscan atrium has none: beams hold the roof. A tetrastyle atrium has four, one at each corner of the pool.</p></div></div>
+</section>
+
+<section id="lararium"><h2>Household gods: the lararium</h2><p class="def">Explain the religious role of the atrium.</p>
+<div class="two"><div class="prose">
+<p>So, the atrium was not only for business. It was also the religious heart of the family. Most houses had a <i>lararium</i>, a shrine for the household gods, often in the atrium (and sometimes in the kitchen). Who lived there? The <b>lares</b>, spirits who protected the house and family, shown as young men dancing and pouring wine from a drinking horn. The <b>penates</b>, gods of the store cupboard who kept the family fed. And the <b>genius</b>, the guardian spirit of the paterfamilias himself.</p>
+<p>The paterfamilias led the offerings: wine, incense, cakes, eggs. Big family moments happened here too. When a boy came of age he took off his <i>bulla</i>, the lucky charm he had worn round his neck since he was a baby, and hung it up at the lararium. And remember those ancestor masks? They hung in the atrium too, where every client could see how long the family had been important.</p></div>
+<div><figure><img src="../img/s1_p090_03.jpg" alt="A lararium painting (now in the Naples Museum): two lares pour wine either side of the genius making a sacrifice; below, two serpents guard the altar." title="Polygraphia p 90" loading="lazy"><figcaption>A lararium painting (now in the Naples Museum): two lares pour wine either side of the genius making a sacrifice; below, two serpents guard the altar.</figcaption></figure></div></div>
+<div class="two"><div><blockquote class="src">“They place the image of the dead man in the most conspicuous place in the house, in a little wooden shrine. The image is a mask, made to look remarkably like him in both shape and colouring.”<cite>Polybius, Histories 6.53. Our own translation.</cite></blockquote>
+<div class="task" style="margin-top:12px"><h3>Questions</h3>
+<details><summary>1. Where would “the most conspicuous place in the house” be?</summary><div class="ans"><p>The atrium, where every visitor would see the masks during the salutatio.</p></div></details>
+<details><summary>2. Why would a family want visitors to see its ancestors?</summary><div class="ans"><p>To show that the family was old and distinguished, with ancestors who had held office. It gave the living paterfamilias status by association.</p></div></details></div></div>
+<div><div class="strip"><figure><img src="../img/s1_p090_01.jpg" alt="A lararium shaped like a little temple, in the House of Obellius Firmus." title="Polygraphia p 90" loading="lazy"><figcaption>A lararium shaped like a little temple, in the House of Obellius Firmus.</figcaption></figure><figure><img src="../img/s1_p090_02.jpg" alt="A golden bulla, the charm a freeborn boy wore until he came of age." title="Polygraphia p 90" loading="lazy"><figcaption>A golden bulla, the charm a freeborn boy wore until he came of age.</figcaption></figure></div></div></div>
+</section>
+
+<section id="peristyle"><h2>The peristyle: bringing Greece home</h2><p class="def">Explain how the peristyle changed the Pompeian house.</p>
+<div class="two"><div><figure><img src="../img/sg05_herc_peristyle.jpg" alt="A small peristyle in a house at Herculaneum, with just three columns down each side." title="Study guide, opening spread" loading="lazy"><figcaption>A small peristyle in a house at Herculaneum, with just three columns down each side.</figcaption></figure></div>
+<div class="prose"><p>OK, so where did everyone else go during the salutatio? The wife, the children, the dozens of slaves? Good question. The earliest houses do not seem to have had proper kitchens or toilets at all, and you can wonder where the servants slept. So owners started adding. First a second atrium, for the family and household staff. Then, from the 2nd century BC, a <i>peristylium</i>: a garden surrounded by a covered colonnade.</p>
+<p>The idea came from the Greek world, from the colonnaded courts of Hellenistic palaces, gymnasia and market places. Rich Romans loved Greek culture and wanted to show it off, so the old vegetable plot behind the house turned into a little Greek courtyard, with statues, fountains and clipped plants. Dining rooms and grand reception rooms (<i>oeci</i>, <i>exedrae</i>) were built to open onto it. Even Vitruvius noticed the difference: he says the Greeks do not use atria, so they do not build them. The Pompeians built both.</p>
+<p>Over time the peristyle won. By the last years of Pompeii the garden had become the real heart of the house, and in some houses the old tablinum was opened right up, or done away with, so the view ran straight from the front door into the garden. Only the very rich had a peristyle as big as the House of the Faun’s. Most were small, like this one.</p></div></div>
+<div class="recall"><b>Please recall</b><p>Why did Pompeian houses add peristyles?</p><button class="fbtn" aria-expanded="false" aria-controls="r4">Show answer</button><div class="ans" id="r4" hidden><p>To give the family more space away from the public atrium, to make the garden usable, and to show off Greek taste and wealth with colonnades, statues and fountains.</p></div></div>
+</section>
+
+<section id="growth"><h2>How houses grew: the road map for Path 2</h2><p class="def">Understand the four periods of house design you will study in Path 2.</p>
+<p class="prose">Now, the houses of Pompeii were not all built at once. Some were 250 years old by AD 79, rebuilt again and again. Our Polygraphia book follows the scholar Richardson and splits house design into four periods. They line up with the four “styles” of wall painting, which we will meet properly in Path 3. Here is the road map, with the houses you will study in each.</p>
+<div class="cards"><div class="card"><h3>Early Period, to 80 BC</h3><p>The single atrium house built for the salutatio, then extra atria and the first peristyles. <b>Sallust, Epidius Rufus (2.2), the Faun (2.3), Pansa (2.4), the Centenary (2.5).</b> First Style walls: painted plaster that imitates blocks of coloured marble.</p></div><div class="card"><h3>Roman Colony, 80–30 BC</h3><p>Pompeii becomes a Roman colony and new money moves in. Houses grow grander and more spread out. <b>Menander (2.5).</b> Second Style walls: painted columns and views that seem to open up the wall.</p></div><div class="card"><h3>Early Empire, to AD 62</h3><p>Rooms open onto gardens; the peristyle matters more and more. <b>Lucretius Fronto, Obellius Firmus (2.6).</b> Third Style walls: flat colour fields and delicate, spindly details.</p></div><div class="card"><h3>AD 62 to AD 79</h3><p>After the earthquake: rebuilding, new owners, houses turned into businesses, and gardens as the centre of life. <b>The Vettii (2.7), the Tragic Poet (2.8), Octavius Quartio (2.9).</b> Fourth Style walls: everything at once. Plus two great villas outside the walls (2.10, 2.11).</p></div></div>
+</section>
+
+<section id="photos"><h2>Photos: the domus</h2>
+<div class="slider" id="sl21" aria-roledescription="carousel" aria-label="The Roman domus: every photo"><h3>The Roman domus: every photo</h3>
+<div class="sstage"><div class="track" tabindex="0"><figure><div class="zw"><img src="../img/s1_p083_02.jpg" alt="Pompeii is divided into regions (Roman numerals), blocks and doorways, so every house has an address such as VI.15.1." title="Polygraphia p 83." loading="lazy" draggable="false"></div><figcaption>Pompeii is divided into regions (Roman numerals), blocks and doorways, so every house has an address such as VI.15.1.</figcaption></figure><figure><div class="zw"><img src="../img/s1_p083_01.jpg" alt="Where the houses of Path 2 are. Each colour is one period of house design." title="Polygraphia p 83." loading="lazy" draggable="false"></div><figcaption>Where the houses of Path 2 are. Each colour is one period of house design.</figcaption></figure><figure><div class="zw"><img src="../img/sg08_domus_plan.jpg" alt="The study guide’s typical domus, with every room labelled and explained." title="Study guide p 8." loading="lazy" draggable="false"></div><figcaption>The study guide’s typical domus, with every room labelled and explained.</figcaption></figure><figure><div class="zw"><img src="../img/s1_p088_01.jpg" alt="A simple atrium house on one axis: fauces, atrium with alae either side, then the tablinum and triclinium." title="Polygraphia p 88." loading="lazy" draggable="false"></div><figcaption>A simple atrium house on one axis: fauces, atrium with alae either side, then the tablinum and triclinium.</figcaption></figure><figure><div class="zw"><img src="../img/sg05_atrium_axis.jpg" alt="The view from the front door: over the impluvium, through the tablinum, out to the peristyle." title="Study guide, opening spread." loading="lazy" draggable="false"></div><figcaption>The view from the front door: over the impluvium, through the tablinum, out to the peristyle.</figcaption></figure><figure class="wide"><div class="zw" style="aspect-ratio:1560/730"><img src="../img/s1_p088_02.jpg" alt="The House of Menander from the tablinum, looking back to the front door: the patron’s view of his clients arriving." title="Polygraphia p 88." loading="lazy" draggable="false"></div><figcaption>The House of Menander from the tablinum, looking back to the front door: the patron’s view of his clients arriving.</figcaption></figure><figure class="wide"><div class="zw" style="aspect-ratio:1600/885"><img src="../img/s1_p089_01.jpg" alt="The House of Menander from the tablinum, looking forward into the peristyle garden." title="Polygraphia p 89." loading="lazy" draggable="false"></div><figcaption>The House of Menander from the tablinum, looking forward into the peristyle garden.</figcaption></figure><figure><div class="zw"><img src="../img/s1_p091_01.jpg" alt="A Tuscan atrium: no columns, with the compluvium open to the sky above the impluvium." title="Polygraphia p 91." loading="lazy" draggable="false"></div><figcaption>A Tuscan atrium: no columns, with the compluvium open to the sky above the impluvium.</figcaption></figure><figure><div class="zw"><img src="../img/s1_p091_02.jpg" alt="A Corinthian atrium: the second atrium of the House of Menander, with eight columns." title="Polygraphia p 91." loading="lazy" draggable="false"></div><figcaption>A Corinthian atrium: the second atrium of the House of Menander, with eight columns.</figcaption></figure><figure><div class="zw"><img src="../img/s1_p091_03.jpg" alt="A tetrastyle atrium, with a column at each corner of the impluvium, in the Villa of the Mysteries." title="Polygraphia p 91." loading="lazy" draggable="false"></div><figcaption>A tetrastyle atrium, with a column at each corner of the impluvium, in the Villa of the Mysteries.</figcaption></figure><figure><div class="zw"><img src="../img/s1_p090_01.jpg" alt="A lararium built like a tiny temple, in the House of Obellius Firmus." title="Polygraphia p 90." loading="lazy" draggable="false"></div><figcaption>A lararium built like a tiny temple, in the House of Obellius Firmus.</figcaption></figure><figure><div class="zw"><img src="../img/s1_p090_03.jpg" alt="A lararium painting: two lares pour wine, the genius sacrifices at an altar, and two serpents guard the offerings below." title="Polygraphia p 90." loading="lazy" draggable="false"></div><figcaption>A lararium painting: two lares pour wine, the genius sacrifices at an altar, and two serpents guard the offerings below.</figcaption></figure><figure><div class="zw"><img src="../img/s1_p090_02.jpg" alt="A golden bulla. A freeborn boy wore one until he came of age, then dedicated it to the lares." title="Polygraphia p 90." loading="lazy" draggable="false"></div><figcaption>A golden bulla. A freeborn boy wore one until he came of age, then dedicated it to the lares.</figcaption></figure><figure><div class="zw"><img src="../img/sg05_herc_peristyle.jpg" alt="A small peristyle at Herculaneum: a garden with a covered colonnade round it." title="Study guide, opening spread." loading="lazy" draggable="false"></div><figcaption>A small peristyle at Herculaneum: a garden with a covered colonnade round it.</figcaption></figure></div>
+<div class="zbar"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">&#8722;</button><button data-z="fit" aria-label="Whole photo">&#10226;</button><button data-z="big" class="bigb" aria-pressed="false">&#10530; Bigger</button></div></div>
+<div class="snav"><button class="btn" data-act="prev" aria-label="Previous photo">&#8592; Back</button><span class="count" aria-live="polite"></span><button class="btn solid" data-act="next" aria-label="Next photo">Next &#8594;</button><span class="cap">Use the arrows or tap a thumbnail. Zoom with + and drag to look around.</span></div>
+<div class="thumbs"><button aria-label="Photo 1"><img src="../img/s1_p083_02.jpg" alt="" loading="lazy"></button><button aria-label="Photo 2"><img src="../img/s1_p083_01.jpg" alt="" loading="lazy"></button><button aria-label="Photo 3"><img src="../img/sg08_domus_plan.jpg" alt="" loading="lazy"></button><button aria-label="Photo 4"><img src="../img/s1_p088_01.jpg" alt="" loading="lazy"></button><button aria-label="Photo 5"><img src="../img/sg05_atrium_axis.jpg" alt="" loading="lazy"></button><button aria-label="Photo 6"><img src="../img/s1_p088_02.jpg" alt="" loading="lazy"></button><button aria-label="Photo 7"><img src="../img/s1_p089_01.jpg" alt="" loading="lazy"></button><button aria-label="Photo 8"><img src="../img/s1_p091_01.jpg" alt="" loading="lazy"></button><button aria-label="Photo 9"><img src="../img/s1_p091_02.jpg" alt="" loading="lazy"></button><button aria-label="Photo 10"><img src="../img/s1_p091_03.jpg" alt="" loading="lazy"></button><button aria-label="Photo 11"><img src="../img/s1_p090_01.jpg" alt="" loading="lazy"></button><button aria-label="Photo 12"><img src="../img/s1_p090_03.jpg" alt="" loading="lazy"></button><button aria-label="Photo 13"><img src="../img/s1_p090_02.jpg" alt="" loading="lazy"></button><button aria-label="Photo 14"><img src="../img/sg05_herc_peristyle.jpg" alt="" loading="lazy"></button></div></div>
+</section>
+
+<section id="interp"><h2>Interpreting the domus</h2><p class="def">For each image, say what it shows. Then explain what it tells us about Roman family or social life. Check yourself after you have written your answer.</p>
+<div class="abcd"><div class="card"><img src="../img/s1_p091_01.jpg" alt="Image A" loading="lazy"><span class="L">A</span><details><summary>Check A</summary><div class="ans"><p>A Tuscan atrium, with the compluvium open above the impluvium. The atrium was the public heart of the house, where clients were received at the salutatio; it also collected rainwater.</p></div></details></div><div class="card"><img src="../img/s1_p090_03.jpg" alt="Image B" loading="lazy"><span class="L">B</span><details><summary>Check B</summary><div class="ans"><p>A lararium painting: lares, the genius and serpents. Household religion was led by the paterfamilias, and the gods protected the family and its food supply.</p></div></details></div><div class="card"><img src="../img/s1_p091_02.jpg" alt="Image C" loading="lazy"><span class="L">C</span><details><summary>Check C</summary><div class="ans"><p>A Corinthian atrium with many columns. Columns were expensive and Greek-looking: this shows wealth and Hellenistic taste.</p></div></details></div><div class="card"><img src="../img/s1_p089_01.jpg" alt="Image D" loading="lazy"><span class="L">D</span><details><summary>Check D</summary><div class="ans"><p>The view from the tablinum to the peristyle. The axis let the owner be seen and see out; the garden shows the later shift of family life towards the peristyle.</p></div></details></div></div><p class="cap">Images: Polygraphia pp 89–91.</p>
+</section>
+
+<section id="writing"><h2>Writing</h2><p class="def">Describe the layout of a typical Pompeian house and explain how its rooms were used.</p>
+<div class="task" style="margin-top:0"><h3>Question</h3><p style="font-size:18px">Explain how the layout of a Pompeian domus reflected the social life of its owner. Refer to at least two rooms or spaces.</p></div>
+<div class="steps">
+<div class="card"><h3>Point</h3><p>Name a room or feature: the atrium, the tablinum, the axis, the lararium, the peristyle.</p></div>
+<div class="card"><h3>Evidence</h3><p>Give evidence: a source or detail (e.g. Vitruvius on shared and private rooms, the view from the tablinum in the House of Menander, Polybius on ancestor masks).</p></div>
+<div class="card"><h3>Explain</h3><p>What does it show about patronage, status, religion or family life?</p></div>
+<div class="card"><h3>Link</h3><p>Connect back: why was a Roman house never fully private?</p></div>
+</div>
+<h3 style="margin-top:22px">Word bank</h3>
+<ul class="words"><li>domus</li><li>axis</li><li>symmetry</li><li>vestibulum</li><li>fauces</li><li>atrium</li><li>compluvium</li><li>impluvium</li><li>alae</li><li>tablinum</li><li>triclinium</li><li>cubiculum</li><li>peristylium</li><li>lararium</li><li>lares, penates, genius</li><li>paterfamilias</li><li>patronus / clientes</li><li>salutatio</li><li>Tuscan / tetrastyle / Corinthian</li></ul>
+</section>
+
+<section aria-labelledby="more"><h2 id="more">Next on Path 2</h2><div class="links"><a href="../index.html#p2"><b>Early Atrium Houses</b><span>The Houses of Sallust and Epidius Rufus: the single atrium house in action. Notes coming.</span></a><a href="../index.html#p2"><b>The House of the Faun</b><span>The biggest house in Pompeii, with two atria and two peristyles. Notes coming.</span></a><a href="../2-4/index.html"><b>The House of Pansa</b><span>A whole block: house, shops, bakery and flats.</span></a><a href="../index.html"><b>Unit home</b><span>All three paths and the plan.</span></a></div></section>
+</main><footer class="wrap foot"><p>Images: Pompeii: Public Architecture; Domestic Architecture (Polygraphia, 2012); Pompeii study guide (Artus). Plan redrawn from the study guide. Facts synthesised from these and the unit’s other sources.</p><p>Gisborne Girls’ High School · Classical Studies · Crusty Old Buildings</p></footer>
+<script>{
+for(const b of document.querySelectorAll('.fbtn')){b.addEventListener('click',()=>{const a=document.getElementById(b.getAttribute('aria-controls'));const open=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!open));a.hidden=open;b.textContent=open?'Show answer':'Hide answer';});}
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuffle=(a,seed)=>{const b=a.slice();let s=seed;for(let i=b.length-1;i>0;i--){s=s*16807%2147483647;const j=s%(i+1);[b[i],b[j]]=[b[j],b[i]];}return b;};
+const act=(root,a)=>root.querySelector(`[data-act="${a}"]`);
+document.querySelectorAll('.cmp-label').forEach((root,ri)=>{
+ const slots=[...root.querySelectorAll('.slot')],bank=root.querySelector('.bank'),msg=root.querySelector('.msg'),words=slots.map(s=>s.dataset.a);let sel=null;
+ const draw=()=>{const left=shuffle(words,7+ri);for(const u of slots.map(s=>s.dataset.v).filter(Boolean)){const i=left.indexOf(u);if(i>-1)left.splice(i,1);}
+  bank.innerHTML=left.map(w=>`<button class="chip${w===sel?' sel':''}" data-w="${esc(w)}">${esc(w)}</button>`).join('')||'<span class="cap">All words placed. Now check your labels.</span>';
+  for(const c of bank.querySelectorAll('.chip'))c.addEventListener('click',()=>{sel=sel===c.dataset.w?null:c.dataset.w;draw();});};
+ slots.forEach((s,i)=>s.addEventListener('click',()=>{for(const t of slots)t.classList.remove('ok','no');msg.textContent='';
+  if(sel){s.dataset.v=sel;s.textContent=sel;s.classList.add('filled');s.setAttribute('aria-label','Label '+(i+1)+': '+sel);sel=null;}
+  else if(s.dataset.v){delete s.dataset.v;s.textContent='';s.classList.remove('filled');s.setAttribute('aria-label','Empty label '+(i+1));}draw();}));
+ act(root,'check').addEventListener('click',()=>{let n=0;for(const s of slots){s.classList.remove('ok','no');if(s.dataset.v){const ok=s.dataset.v===s.dataset.a;s.classList.add(ok?'ok':'no');if(ok)n++;}}msg.textContent=`${n} of ${slots.length} correct.`+(n===slots.length?' Ka pai! Every label in the right place.':' Tap a red box to take its word back.');});
+ act(root,'reset').addEventListener('click',()=>{for(const s of slots){delete s.dataset.v;s.textContent='';s.classList.remove('filled','ok','no');}sel=null;msg.textContent='';draw();});
+ act(root,'show').addEventListener('click',()=>{for(const s of slots){s.dataset.v=s.dataset.a;s.textContent=s.dataset.a;s.classList.add('filled','ok');s.classList.remove('no');}sel=null;msg.textContent='All answers shown.';draw();});
+ draw();});
+document.querySelectorAll('.cmp-sort').forEach((root,ri)=>{
+ const D=JSON.parse(root.querySelector('script').textContent),R=D.items,bank=root.querySelector('.bank'),bins=[...root.querySelectorAll('.bin')],msg=root.querySelector('.msg');let place={},sel=null;
+ const keys=shuffle(Object.keys(R),3+ri);
+ const draw=()=>{bank.innerHTML=keys.filter(k=>!place[k]).map(k=>`<button class="chip${k===sel?' sel':''}" data-k="${esc(k)}">${esc(k)}</button>`).join('')||'<span class="cap">All placed.</span>';
+  for(const b of bins){b.querySelectorAll('.chip').forEach(c=>c.remove());for(const k of keys)if(place[k]===b.dataset.g)b.insertAdjacentHTML('beforeend',`<button class="chip" data-k="${esc(k)}">${esc(k)}</button>`);}
+  for(const c of bank.querySelectorAll('.chip'))c.addEventListener('click',ev=>{ev.stopPropagation();sel=sel===c.dataset.k?null:c.dataset.k;draw();});
+  for(const b of bins)for(const c of b.querySelectorAll('.chip'))c.addEventListener('click',ev=>{ev.stopPropagation();delete place[c.dataset.k];msg.textContent='';draw();});};
+ const drop=b=>{if(sel){place[sel]=b.dataset.g;sel=null;msg.textContent='';draw();}};
+ for(const b of bins){b.addEventListener('click',()=>drop(b));b.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();drop(b);}});}
+ act(root,'check').addEventListener('click',()=>{let n=0,m=0;for(const b of bins)for(const c of b.querySelectorAll('.chip')){m++;const ok=R[c.dataset.k]===b.dataset.g;c.classList.add(ok?'ok':'no');if(ok)n++;}msg.textContent=`${n} of the ${m} you placed match the usual answer`+(m<keys.length?` (${keys.length-m} still to place). `:'. ')+D.note;});
+ act(root,'reset').addEventListener('click',()=>{place={};sel=null;msg.textContent='';draw();});
+ draw();});
+document.querySelectorAll('.cmp-order').forEach((root,ri)=>{
+ const RIGHT=JSON.parse(root.querySelector('script').textContent),bank=root.querySelector('.bank'),ord=root.querySelector('.order'),msg=root.querySelector('.msg');let picked=[];
+ const mix=shuffle(RIGHT,5+ri);
+ const draw=()=>{bank.innerHTML=mix.filter(x=>!picked.includes(x)).map(x=>`<button class="chip" data-x="${esc(x)}">${esc(x)}</button>`).join('')||'<span class="cap">All placed. Now check your order.</span>';
+  ord.innerHTML=picked.map(x=>`<li><button data-x="${esc(x)}" aria-label="Remove: ${esc(x)}">${esc(x)}</button></li>`).join('');
+  for(const c of bank.querySelectorAll('.chip'))c.addEventListener('click',()=>{picked.push(c.dataset.x);msg.textContent='';draw();});
+  for(const c of ord.querySelectorAll('button'))c.addEventListener('click',()=>{picked=picked.filter(x=>x!==c.dataset.x);msg.textContent='';draw();});};
+ act(root,'check').addEventListener('click',()=>{let n=0;ord.querySelectorAll('button').forEach((b,i)=>{const ok=b.dataset.x===RIGHT[i];b.classList.add(ok?'ok':'no');if(ok)n++;});msg.textContent=`${n} of ${RIGHT.length} in the right place.`+(n===RIGHT.length?' Spot on.':' Tap a red one to send it back.');});
+ act(root,'reset').addEventListener('click',()=>{picked=[];msg.textContent='';draw();});
+ draw();});
+
+document.querySelectorAll('.slider').forEach(root=>{
+ const tr=root.querySelector('.track'),figs=[...tr.children],cnt=root.querySelector('.count'),th=[...root.querySelectorAll('.thumbs button')];
+ const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+ const upd=()=>{const i=cur();cnt.textContent=(i+1)+' / '+figs.length;th.forEach((b,j)=>b.setAttribute('aria-current',String(i===j)));const b=th[i],tc=b&&b.parentElement;if(b&&tc){const l=b.offsetLeft-tc.offsetLeft,r=l+b.offsetWidth;if(l<tc.scrollLeft)tc.scrollLeft=l;else if(r>tc.scrollLeft+tc.clientWidth)tc.scrollLeft=r-tc.clientWidth;}};
+ const go=i=>{i=(i+figs.length)%figs.length;tr.scrollTo({left:i*tr.clientWidth,behavior:'smooth'});};
+ root.querySelector('[data-act="prev"]').addEventListener('click',()=>go(cur()-1));
+ root.querySelector('[data-act="next"]').addEventListener('click',()=>go(cur()+1));
+ th.forEach((b,j)=>b.addEventListener('click',()=>go(j)));
+ let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(upd,60);});
+ tr.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'){ev.preventDefault();go(cur()+1);}if(ev.key==='ArrowLeft'){ev.preventDefault();go(cur()-1);}});
+ upd();});
+
+document.querySelectorAll('.slider').forEach(root=>{
+ const tr=root.querySelector('.track'),figs=[...tr.children],bar=root.querySelector('.zbar');if(!bar)return;
+ const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+ let s=1,x=0,y=0,img=null;
+ const apply=()=>{if(!img)return;img.style.transform=`translate(${x}px,${y}px) scale(${s})`;root.classList.toggle('zoomed',s>1.01)};
+ const clamp=()=>{const b=img.parentElement.getBoundingClientRect();x=Math.min(0,Math.max(b.width-b.width*s,x));y=Math.min(0,Math.max(b.height-b.height*s,y))};
+ const reset=()=>{figs.forEach(f=>{const i=f.querySelector('img');if(i)i.style.transform=''});s=1;x=0;y=0;root.classList.remove('zoomed')};
+ const zoomBy=(f,cx,cy)=>{img=figs[cur()].querySelector('img');const b=img.parentElement.getBoundingClientRect();if(cx==null){cx=b.width/2;cy=b.height/2}
+  const ns=Math.max(1,Math.min(6,s*f));x=cx-(cx-x)*ns/s;y=cy-(cy-y)*ns/s;s=ns;if(s===1){x=0;y=0}clamp();apply()};
+ const big=on=>{root.classList.toggle('big',on);document.body.classList.toggle('lock',on);const b=bar.querySelector('.bigb');b.setAttribute('aria-pressed',on);b.innerHTML=on?'&#10005; Smaller':'&#10530; Bigger';const i=cur();reset();requestAnimationFrame(()=>{tr.scrollLeft=i*tr.clientWidth})};
+ bar.addEventListener('click',ev=>{const z=ev.target.closest('button')?.dataset.z;if(!z)return;
+  if(z==='in')zoomBy(1.6);else if(z==='out')zoomBy(1/1.6);else if(z==='fit')reset();else big(!root.classList.contains('big'))});
+ root.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&root.classList.contains('big'))big(false)});
+ figs.forEach(f=>{const w=f.querySelector('.zw');if(!w)return;
+  w.addEventListener('dblclick',ev=>{const b=w.getBoundingClientRect();if(s>1.01)reset();else zoomBy(2.2,ev.clientX-b.left,ev.clientY-b.top)});
+  w.addEventListener('wheel',ev=>{if(!root.classList.contains('big')&&s<=1.01&&!ev.ctrlKey)return;ev.preventDefault();const b=w.getBoundingClientRect();zoomBy(ev.deltaY<0?1.25:1/1.25,ev.clientX-b.left,ev.clientY-b.top)},{passive:false});
+  let p=null;w.addEventListener('pointerdown',ev=>{if(s<=1.01)return;img=w.querySelector('img');p={x:ev.clientX,y:ev.clientY,ox:x,oy:y};img.classList.add('pan');w.setPointerCapture(ev.pointerId);ev.preventDefault()});
+  w.addEventListener('pointermove',ev=>{if(!p)return;x=p.ox+ev.clientX-p.x;y=p.oy+ev.clientY-p.y;clamp();apply()});
+  const up=()=>{if(p){p=null;img&&img.classList.remove('pan')}};w.addEventListener('pointerup',up);w.addEventListener('pointercancel',up)});
+ let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{if(s>1.01&&img&&img!==figs[cur()].querySelector('img'))reset()},80)});
+ root.querySelectorAll('[data-act],.thumbs button').forEach(b=>b.addEventListener('click',reset,true));
+});
+
+document.querySelectorAll('.lk').forEach(host=>{
+ const D=JSON.parse(host.querySelector('script').textContent),spots=D.spots,W=D.w,H=D.h;
+ const svg=host.querySelector('svg'),fig=host.querySelector('.lkfig'),pk=host.querySelector('.k'),ph=host.querySelector('.lkpanel h3'),pb=host.querySelector('.pb'),intro=pb.innerHTML;
+ const red=matchMedia('(prefers-reduced-motion: reduce)').matches;let cur=[0,0,W,H],raf=0,active=-1;
+ const set=v=>{cur=v;svg.setAttribute('viewBox',v.join(' '))};
+ const fit=b=>{let[x,y,w,h]=b,r=W/H;if(w/h>r){const nh=w/r;y-=(nh-h)/2;h=nh}else{const nw=h*r;x-=(nw-w)/2;w=nw}x=Math.max(0,Math.min(x,W-w));y=Math.max(0,Math.min(y,H-h));return[x,y,w,h]};
+ const go=t=>{cancelAnimationFrame(raf);const s=cur.slice(),t0=performance.now(),d=red?1:650;const st=n=>{const p=Math.min(1,(n-t0)/d),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;set(s.map((v,i)=>v+(t[i]-v)*e));if(p<1)raf=requestAnimationFrame(st)};raf=requestAnimationFrame(st)};
+ const pressed=()=>host.querySelectorAll('.lknotes button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===active));
+ const open=i=>{const n=spots[i];active=i;fig.classList.add('zoomed');go(fit(n.box));pk.textContent=n.n+' · '+n.k;ph.textContent=n.h;pb.innerHTML=n.html;pressed()};
+ const close=()=>{active=-1;fig.classList.remove('zoomed');go([0,0,W,H]);pk.textContent='CLICK A NUMBER';ph.textContent='Look closely';pb.innerHTML=intro;pressed()};
+ host.querySelectorAll('.lkhot').forEach(h=>{const i=+h.dataset.i;h.addEventListener('click',()=>open(i));h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(i)}})});
+ host.querySelectorAll('.lknotes button').forEach(b=>b.addEventListener('click',()=>open(+b.dataset.i)));
+ host.querySelector('.lkback').addEventListener('click',close);
+ host.addEventListener('keydown',e=>{if(e.key==='Escape'&&active>=0)close()});
+ pb.addEventListener('click',e=>{const b=e.target.closest('.qa');if(!b)return;const p=b.nextElementSibling,o=p.hidden;p.hidden=!o;b.setAttribute('aria-expanded',o)});
+});
+document.querySelectorAll('.stabs').forEach(tl=>{const tabs=[...tl.querySelectorAll('[role=tab]')];const sel=t=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})};
+ tabs.forEach((t,i)=>{t.addEventListener('click',()=>sel(t));t.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){const n=tabs[(i+k+tabs.length)%tabs.length];sel(n);n.focus()}})})});
+document.querySelectorAll('.annot').forEach(root=>{
+ const D=JSON.parse(root.querySelector('script.ad').textContent),bank=root.querySelector('.bank'),zones=[...root.querySelectorAll('.zone')],msg=root.querySelector('.msg');let sel=null;
+ const shuffle=a=>a.map(v=>[Math.random(),v]).sort((x,y)=>x[0]-y[0]).map(v=>v[1]);
+ const reset=()=>{bank.innerHTML='';shuffle(D.chips).forEach(c=>{const b=document.createElement('button');b.className='chip';b.textContent=c;b.addEventListener('click',()=>{if(sel)sel.classList.remove('sel');sel=sel===b?null:b;if(sel)sel.classList.add('sel')});bank.appendChild(b)});zones.forEach(z=>{z.textContent='Tap a term, then here';z.dataset.v='';z.className='zone'});msg.textContent=''};
+ zones.forEach(z=>{const put=()=>{if(!sel)return;if(z.dataset.v){[...bank.children].find(c=>c.textContent===z.dataset.v&&c.hidden)?.removeAttribute('hidden')}z.textContent=sel.textContent;z.dataset.v=sel.textContent;z.className='zone';sel.hidden=true;sel.classList.remove('sel');sel=null};z.addEventListener('click',put);z.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();put()}})});
+ root.querySelector('[data-act=check]').addEventListener('click',()=>{let ok=0;zones.forEach((z,i)=>{const good=z.dataset.v===D.ans[i];z.classList.add(good?'ok':'no');ok+=good});msg.textContent=ok+' of '+zones.length+' correct.'+(ok===zones.length?' '+D.note:' Tap Start again to try once more.')});
+ root.querySelector('[data-act=reset]').addEventListener('click',reset);reset();
+});
+
+}</script></body></html>
