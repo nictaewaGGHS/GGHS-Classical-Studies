@@ -196,6 +196,35 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 .debate{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px}
 .debate .card{border-top:4px solid #c9962f}
 
+.sstage{position:relative;border-radius:12px;background:#1b1714}
+.slider .track{border-radius:12px}
+.slider figure{flex-direction:row;align-items:stretch;min-height:min(64vh,540px)}
+.slider .zw{flex:1 1 auto;min-width:0;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;height:min(64vh,540px)}
+.slider .zw img{width:100%;height:100%;object-fit:contain;transform-origin:0 0;transition:transform .25s ease;user-select:none;-webkit-user-drag:none}
+.slider .zw img.pan{transition:none}
+.slider figure figcaption{flex:0 0 280px;align-self:center;padding:20px 22px 20px 6px;font-size:15px;line-height:1.55;min-height:0}
+.slider figure.wide{flex-direction:column;justify-content:center}
+.slider figure.wide .zw{flex:0 0 auto;height:auto;width:100%;max-height:min(56vh,470px)}
+.slider.big figure.wide .zw{max-height:calc(100vh - 270px)}
+.slider figure.wide figcaption{flex:0 0 auto;align-self:stretch;padding:10px 18px 14px}
+.slider.zoomed .track{overflow:hidden}
+.slider.zoomed .zw{cursor:grab}.slider.zoomed .zw:active{cursor:grabbing}
+.slider .zbar{position:absolute;right:12px;top:12px;display:flex;gap:6px;z-index:3}
+.slider .zbar button{min-width:44px;min-height:44px;padding:0 12px;border:0;border-radius:999px;background:rgba(239,231,220,.92);color:#141110;font:700 18px Arial;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.slider .zbar .bigb{font-size:14px}
+.slider.big{position:fixed;inset:0;z-index:100;background:#1b1714;margin:0;padding:12px 16px;overflow:auto;color:#f3ece0}
+.slider.big h3{color:#f3ece0;margin:4px 0 8px}
+.slider.big .zw{height:calc(100vh - 210px)}
+.slider.big figure{min-height:calc(100vh - 210px)}
+.slider.big figure figcaption{flex-basis:340px;font-size:16px}
+.slider.big figure.wide figcaption{flex-basis:auto}
+.slider .zw img,.slider .zw img[src*="/ow_"]{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0}
+.slider.big .btn:not(.solid){color:#f3ece0;border-color:#c9b99b}
+.slider.big .zw img{object-fit:contain!important}
+.slider.big figure.wide .zw{height:calc(100vh - 270px)}
+.slider.big .cap{color:#c9b99b}
+body.lock{overflow:hidden}
+
 .bigq{background:var(--ash);color:#f4efe6;border-radius:16px;padding:18px 22px;margin:22px 0 14px}
 .bigq .eyebrow{color:var(--ochre)}.bigq h2{color:#f4efe6;margin:4px 0 10px;font-size:30px}
 .lchips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.lchips span{font-size:14px;opacity:.85}
@@ -263,7 +292,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <h1>The Baths</h1>
 <p class="lead">Describe the design of Pompeii’s baths and the role of bathing in daily life.</p>
 <div class="hook"><b>See You at the Baths</b><p>Now let’s pretend it is early afternoon in Pompeii. Work is done for the day (yes, really: mornings for work, afternoons for bathing, evenings for dinner). So where is everyone? At the baths. Not for a quick shower, mind you, but for hours: a bit of exercise, a gossip, a hot soak, a massage, a cold plunge, a business deal and maybe a snack. The baths were the Roman gym, spa, café and social media, all in one steamy building.</p></div>
-</div><figure><img src="../img/s1_p039_01.jpg" alt="The palaestra (exercise yard) of the Stabian Baths. Polygraphia p 39." loading="lazy"><figcaption>The palaestra (exercise yard) of the Stabian Baths. Polygraphia p 39.</figcaption></figure></div>
+</div><figure><img src="../img/s1_p039_01.jpg" alt="The palaestra (exercise yard) of the Stabian Baths." title="Polygraphia p 39" loading="lazy"><figcaption>The palaestra (exercise yard) of the Stabian Baths.</figcaption></figure></div>
 <div class="facts"><div><b>2nd c. BC</b><span>the Stabian Baths, the oldest</span></div><div><b>4</b><span>big public bath houses</span></div><div><b>1.2 m</b><span>deep: the Stabian swimming pool</span></div><div><b>12</b><span>bathers in the Forum Baths’ hot pool</span></div><div><b>0</b><span>women’s rooms in the new Central Baths</span></div></div>
 </section>
 
@@ -298,13 +327,13 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <p>OK, so how do you heat a room in an age with no electricity and no gas? You set fire to the basement. Sort of. The furnace (<i>praefurnium</i>) was stoked by enslaved workers in a service area, often with its own yard off the street for wood deliveries. Above the fire sat big tanks that heated the water for the pools.</p>
 <p>The clever part is the floor. The floors of the hot rooms were raised on little stacks of tiles called <i>suspensurae</i>, about knee high. Hot air and smoke from the furnace flowed through the gap under the floor, warming it from below. Then the walls were built hollow, with a gap between the inner lining and the outer wall, so the hot air rose up through the walls too. The whole room was wrapped in heat. The floors could get so hot bathers wore wooden-soled sandals.</p>
 <p>The caldarium was always placed right next to the furnace, with the tepidarium further away, so the heat dropped as it travelled. And in the newest baths, the Central Baths, builders added big windows facing south-west to catch the afternoon sun. So, in short: solar heating and underfloor heating, two thousand years ago. Not bad for some crusty old buildings.</p></div>
-<div><figure><img src="../img/s1_p043_02.jpg" alt="Suspensurae: stacks of tiles holding up the floor of a hot room, so hot air could flow underneath. Stabian Baths. Polygraphia p 43." loading="lazy"><figcaption>Suspensurae: stacks of tiles holding up the floor of a hot room, so hot air could flow underneath. Stabian Baths. Polygraphia p 43.</figcaption></figure></div></div>
+<div><figure><img src="../img/s1_p043_02.jpg" alt="Suspensurae: stacks of tiles holding up the floor of a hot room, so hot air could flow underneath. Stabian Baths." title="Polygraphia p 43" loading="lazy"><figcaption>Suspensurae: stacks of tiles holding up the floor of a hot room, so hot air could flow underneath. Stabian Baths.</figcaption></figure></div></div>
 <div class="recall"><b>Please recall</b><p>Explain how suspensurae and hollow walls heated a caldarium.</p><button class="fbtn" aria-expanded="false" aria-controls="r2">Show answer</button><div class="ans" id="r2" hidden><p>Hot air from the furnace flowed under the floor, which was raised on stacks of tiles (suspensurae), and then up through gaps inside the hollow walls, so the floor and walls heated the room from all sides.</p></div></div>
 </section>
 
 <section id="four"><h2>Four bath houses</h2><p class="def">Compare Pompeii’s main public baths and what they show about the town over time.</p>
 <div class="cards"><div class="card"><h3>The Stabian Baths</h3><p>The oldest, from the 2nd century BC, at a busy crossroads. Repaired by two magistrates after the colony was founded, then given a swimming pool when the aqueduct arrived. Bright painted stucco after AD 62.</p></div><div class="card"><h3>The Republican Baths</h3><p>A small bath house built about 100–80 BC. It went out of use before the eruption.</p></div><div class="card"><h3>The Forum Baths</h3><p>Built with public money soon after 80 BC, just north of the Forum. Smaller, with shops around it to catch the bathers’ trade. Beautifully decorated warm and hot rooms.</p></div><div class="card"><h3>The Central Baths</h3><p>A new, bigger complex still being built in AD 79: big windows, a large exercise yard and pool, a hot sweating room (<i>laconicum</i>), and no section for women.</p></div><div class="card"><h3>One Long Line</h3><p>All of them follow one plan: an exercise yard, then a row of vaulted rooms side by side, cold to hot, with the service area behind. Architects call it the “single axis row type”.</p></div><div class="card"><h3>Private Baths</h3><p>A few very rich families had their own little bath suites at home. The House of the Faun did. Most people used the public ones.</p></div><div class="card"><h3>A Gift with a Joke</h3><p>A wealthy manufacturer, Marcus Nigidius Vaccula, gave the Forum Baths a bronze brazier to heat the warm room. It is decorated with little cows. His name means “little cow”.</p></div><div class="card"><h3>A Gym for the Young?</h3><p>The architect L. Richardson wondered if the Central Baths, with no women’s rooms and lots of exercise space, were planned for young men, leaving the Stabian Baths to older people.</p></div></div>
-<div class="strip"><figure><img src="../img/s1_p041_04.jpg" alt="The painted stucco ceiling of the Stabian apodyterium, redone after AD 62. Polygraphia p 41." loading="lazy"><figcaption>The painted stucco ceiling of the Stabian apodyterium, redone after AD 62. Polygraphia p 41.</figcaption></figure><figure><img src="../img/s1_p050_01.jpg" alt="The domed frigidarium of the Forum Baths. Polygraphia p 50." loading="lazy"><figcaption>The domed frigidarium of the Forum Baths. Polygraphia p 50.</figcaption></figure><figure><img src="../img/s1_p051_01.jpg" alt="The decorated ceiling of the men’s tepidarium, Forum Baths. Polygraphia p 51." loading="lazy"><figcaption>The decorated ceiling of the men’s tepidarium, Forum Baths. Polygraphia p 51.</figcaption></figure></div>
+<div class="strip"><figure><img src="../img/s1_p041_04.jpg" alt="The painted stucco ceiling of the Stabian apodyterium, redone after AD 62." title="Polygraphia p 41" loading="lazy"><figcaption>The painted stucco ceiling of the Stabian apodyterium, redone after AD 62.</figcaption></figure><figure><img src="../img/s1_p050_01.jpg" alt="The domed frigidarium of the Forum Baths." title="Polygraphia p 50" loading="lazy"><figcaption>The domed frigidarium of the Forum Baths.</figcaption></figure><figure><img src="../img/s1_p051_01.jpg" alt="The decorated ceiling of the men’s tepidarium, Forum Baths." title="Polygraphia p 51" loading="lazy"><figcaption>The decorated ceiling of the men’s tepidarium, Forum Baths.</figcaption></figure></div>
 <div class="task"><h3>Pause and think</h3><p>The newest baths in Pompeii, the Central Baths, had no women’s section at all. Suggest two possible reasons.</p>
 <details><summary>Show possible ideas</summary><div class="ans"><p>They may have been designed for young men to exercise, as Richardson suggests; women may have used other baths or bathed at different times of day; or the town may have decided the older baths already served women well enough. We cannot be sure, because the building was never finished.</p></div></details></div>
 </section>
@@ -312,7 +341,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <section id="social"><h2>Men, women and society</h2><p class="def">Understand what the baths tell us about social life, gender and status.</p>
 <div class="two"><div>
 <blockquote class="src">“I live right above a bath house. Now imagine every kind of noise that can make you hate your own ears. When the strong men are exercising and swinging their lead weights, I hear them groaning… When someone lazy is having a cheap massage, I hear the slap of hands on shoulders… Add the man who loves the sound of his own voice in the bath, and the ones who jump into the pool with a huge splash. And then the hair-plucker with his thin, shrill voice, and the cake-seller, the sausage-seller and the pastry cook, all crying their wares.”<cite>Seneca, Letters 56, written in the AD 60s. Our own shortened translation.</cite></blockquote>
-<figure><img src="../img/s1_p045_03.jpg" alt="The women’s apodyterium of the Stabian Baths, with its small cold pool in the corner and diamond-patterned floor. Polygraphia p 45." loading="lazy"><figcaption>The women’s apodyterium of the Stabian Baths, with its small cold pool in the corner and diamond-patterned floor. Polygraphia p 45.</figcaption></figure></div>
+<figure><img src="../img/s1_p045_03.jpg" alt="The women’s apodyterium of the Stabian Baths, with its small cold pool in the corner and diamond-patterned floor." title="Polygraphia p 45" loading="lazy"><figcaption>The women’s apodyterium of the Stabian Baths, with its small cold pool in the corner and diamond-patterned floor.</figcaption></figure></div>
 <div class="prose"><h3>So what does this show us?</h3>
 <p>Well, Seneca was a philosopher trying to concentrate, and he was not having a good day. But his letter is brilliant evidence. Look at who is in the bath house: weightlifters, masseurs, show-offs, cannonballers, hair-pluckers and food sellers. The baths were busy, loud and full of people from every level of society, and small businesses made money off the crowd. Pompeii’s Forum Baths even had shops built into the outside walls for exactly this reason.</p>
 <p>Now, the baths were cheap. In Rome, entry cost a quadrans, the smallest coin there was, and children often got in free. So nearly everyone could go, and rich and poor bathed in the same pools. But don’t get too excited about equality. The rich arrived with attendants carrying their oils and towels; enslaved workers stoked the furnaces, scraped bodies and gave the massages. Everyone could see exactly who was who.</p>
@@ -394,6 +423,29 @@ document.querySelectorAll('.slider').forEach(root=>{
  let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(upd,60);});
  tr.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'){ev.preventDefault();go(cur()+1);}if(ev.key==='ArrowLeft'){ev.preventDefault();go(cur()-1);}});
  upd();});
+
+document.querySelectorAll('.slider').forEach(root=>{
+ const tr=root.querySelector('.track'),figs=[...tr.children],bar=root.querySelector('.zbar');if(!bar)return;
+ const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+ let s=1,x=0,y=0,img=null;
+ const apply=()=>{if(!img)return;img.style.transform=`translate(${x}px,${y}px) scale(${s})`;root.classList.toggle('zoomed',s>1.01)};
+ const clamp=()=>{const b=img.parentElement.getBoundingClientRect();x=Math.min(0,Math.max(b.width-b.width*s,x));y=Math.min(0,Math.max(b.height-b.height*s,y))};
+ const reset=()=>{figs.forEach(f=>{const i=f.querySelector('img');if(i)i.style.transform=''});s=1;x=0;y=0;root.classList.remove('zoomed')};
+ const zoomBy=(f,cx,cy)=>{img=figs[cur()].querySelector('img');const b=img.parentElement.getBoundingClientRect();if(cx==null){cx=b.width/2;cy=b.height/2}
+  const ns=Math.max(1,Math.min(6,s*f));x=cx-(cx-x)*ns/s;y=cy-(cy-y)*ns/s;s=ns;if(s===1){x=0;y=0}clamp();apply()};
+ const big=on=>{root.classList.toggle('big',on);document.body.classList.toggle('lock',on);const b=bar.querySelector('.bigb');b.setAttribute('aria-pressed',on);b.innerHTML=on?'&#10005; Smaller':'&#10530; Bigger';const i=cur();reset();requestAnimationFrame(()=>{tr.scrollLeft=i*tr.clientWidth})};
+ bar.addEventListener('click',ev=>{const z=ev.target.closest('button')?.dataset.z;if(!z)return;
+  if(z==='in')zoomBy(1.6);else if(z==='out')zoomBy(1/1.6);else if(z==='fit')reset();else big(!root.classList.contains('big'))});
+ root.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&root.classList.contains('big'))big(false)});
+ figs.forEach(f=>{const w=f.querySelector('.zw');if(!w)return;
+  w.addEventListener('dblclick',ev=>{const b=w.getBoundingClientRect();if(s>1.01)reset();else zoomBy(2.2,ev.clientX-b.left,ev.clientY-b.top)});
+  w.addEventListener('wheel',ev=>{if(!root.classList.contains('big')&&s<=1.01&&!ev.ctrlKey)return;ev.preventDefault();const b=w.getBoundingClientRect();zoomBy(ev.deltaY<0?1.25:1/1.25,ev.clientX-b.left,ev.clientY-b.top)},{passive:false});
+  let p=null;w.addEventListener('pointerdown',ev=>{if(s<=1.01)return;img=w.querySelector('img');p={x:ev.clientX,y:ev.clientY,ox:x,oy:y};img.classList.add('pan');w.setPointerCapture(ev.pointerId);ev.preventDefault()});
+  w.addEventListener('pointermove',ev=>{if(!p)return;x=p.ox+ev.clientX-p.x;y=p.oy+ev.clientY-p.y;clamp();apply()});
+  const up=()=>{if(p){p=null;img&&img.classList.remove('pan')}};w.addEventListener('pointerup',up);w.addEventListener('pointercancel',up)});
+ let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{if(s>1.01&&img&&img!==figs[cur()].querySelector('img'))reset()},80)});
+ root.querySelectorAll('[data-act],.thumbs button').forEach(b=>b.addEventListener('click',reset,true));
+});
 
 document.querySelectorAll('.lk').forEach(host=>{
  const D=JSON.parse(host.querySelector('script').textContent),spots=D.spots,W=D.w,H=D.h;

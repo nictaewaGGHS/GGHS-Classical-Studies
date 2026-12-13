@@ -196,6 +196,35 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 .debate{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px}
 .debate .card{border-top:4px solid #c9962f}
 
+.sstage{position:relative;border-radius:12px;background:#1b1714}
+.slider .track{border-radius:12px}
+.slider figure{flex-direction:row;align-items:stretch;min-height:min(64vh,540px)}
+.slider .zw{flex:1 1 auto;min-width:0;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;height:min(64vh,540px)}
+.slider .zw img{width:100%;height:100%;object-fit:contain;transform-origin:0 0;transition:transform .25s ease;user-select:none;-webkit-user-drag:none}
+.slider .zw img.pan{transition:none}
+.slider figure figcaption{flex:0 0 280px;align-self:center;padding:20px 22px 20px 6px;font-size:15px;line-height:1.55;min-height:0}
+.slider figure.wide{flex-direction:column;justify-content:center}
+.slider figure.wide .zw{flex:0 0 auto;height:auto;width:100%;max-height:min(56vh,470px)}
+.slider.big figure.wide .zw{max-height:calc(100vh - 270px)}
+.slider figure.wide figcaption{flex:0 0 auto;align-self:stretch;padding:10px 18px 14px}
+.slider.zoomed .track{overflow:hidden}
+.slider.zoomed .zw{cursor:grab}.slider.zoomed .zw:active{cursor:grabbing}
+.slider .zbar{position:absolute;right:12px;top:12px;display:flex;gap:6px;z-index:3}
+.slider .zbar button{min-width:44px;min-height:44px;padding:0 12px;border:0;border-radius:999px;background:rgba(239,231,220,.92);color:#141110;font:700 18px Arial;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.slider .zbar .bigb{font-size:14px}
+.slider.big{position:fixed;inset:0;z-index:100;background:#1b1714;margin:0;padding:12px 16px;overflow:auto;color:#f3ece0}
+.slider.big h3{color:#f3ece0;margin:4px 0 8px}
+.slider.big .zw{height:calc(100vh - 210px)}
+.slider.big figure{min-height:calc(100vh - 210px)}
+.slider.big figure figcaption{flex-basis:340px;font-size:16px}
+.slider.big figure.wide figcaption{flex-basis:auto}
+.slider .zw img,.slider .zw img[src*="/ow_"]{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0}
+.slider.big .btn:not(.solid){color:#f3ece0;border-color:#c9b99b}
+.slider.big .zw img{object-fit:contain!important}
+.slider.big figure.wide .zw{height:calc(100vh - 270px)}
+.slider.big .cap{color:#c9b99b}
+body.lock{overflow:hidden}
+
 .bigq{background:var(--ash);color:#f4efe6;border-radius:16px;padding:18px 22px;margin:22px 0 14px}
 .bigq .eyebrow{color:var(--ochre)}.bigq h2{color:#f4efe6;margin:4px 0 10px;font-size:30px}
 .lchips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.lchips span{font-size:14px;opacity:.85}
@@ -263,7 +292,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <h1>The Forum: Politics, Law and Trade</h1>
 <p class="lead">Explain how the Forum’s buildings served government, justice and commerce.</p>
 <div class="hook"><b>Town Hall, Courthouse, Mall and Church</b><p>Now let’s pretend you are a Pompeian on market day. You walk into the Forum and in one long open square you can vote, sue your neighbour, borrow money, buy a fish, sell some cloth, make a sacrifice to Jupiter and catch up on the gossip. No cars allowed (well, no carts). The Forum was all of our town hall, courthouse, shopping mall and cathedral rolled into one. So the buildings around it tell us how Pompeii was run, and who ran it.</p></div>
-</div><figure><img src="../img/hero_forum.jpg" alt="The Basilica, looking from the Forum entrance to the Tribunal. Polygraphia p 18." loading="lazy"><figcaption>The Basilica, looking from the Forum entrance to the Tribunal. Polygraphia p 18.</figcaption></figure></div>
+</div><figure><img src="../img/hero_forum.jpg" alt="The Basilica, looking from the Forum entrance to the Tribunal." title="Polygraphia p 18" loading="lazy"><figcaption>The Basilica, looking from the Forum entrance to the Tribunal.</figcaption></figure></div>
 <div class="facts"><div><b>c. 150 m</b><span>long, closed to carts</span></div><div><b>2 + 2</b><span>duoviri and aediles elected each year</span></div><div><b>c. 2,500</b><span>painted election notices found</span></div><div><b>c. 30</b><span>shops in the Macellum</span></div><div><b>153</b><span>wax tablets of the banker Jucundus</span></div></div>
 </section>
 
@@ -285,7 +314,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 
 <section id="government"><h2>Running the town</h2><p class="def">Understand who governed Pompeii and where they worked.</p>
 <div class="cards"><div class="card"><h3>The Duoviri</h3><p>Two men elected each year ran the town and judged court cases. Every five years the pair were called <i>quinquennales</i> and also took the census of citizens.</p></div><div class="card"><h3>The Aediles</h3><p>Two more elected men looked after streets, public buildings, markets and the games. Aedile was usually the first step on the ladder.</p></div><div class="card"><h3>The Council</h3><p>The <i>ordo decurionum</i>, about 100 men, mostly ex-magistrates from rich families, made the decisions. “By decree of the decurions” appears on many inscriptions.</p></div><div class="card"><h3>Who Could Stand?</h3><p>Only free-born adult male citizens with plenty of money. Freedmen could not hold office, but their sons could, which is why some freedmen pushed their sons forward.</p></div><div class="card"><h3>The Curia</h3><p>The eastern of the three halls at the south end had a raised platform round its apse. It was probably the Curia, where the council met.</p></div><div class="card"><h3>Records and the Emperor</h3><p>The central hall, with niches for wooden cupboards, was probably the record office (<i>tabularium</i>). The western hall may have honoured the emperor.</p></div><div class="card"><h3>The Comitium</h3><p>This open hall at the south-east corner is usually called the Comitium, where citizens voted. The Polygraphia book points out it was not well suited to big crowds voting in groups, and suggests the courts used it.</p></div><div class="card"><h3>Marcus Holconius Rufus</h3><p>Pompeii’s big man under Augustus: five times duovir, priest of the emperor and “patron of the colony”. He and his brother paid to rebuild the Large Theatre.</p></div></div>
-<div class="strip"><figure><img src="../img/s1_p032_01.jpg" alt="The south end of the Forum, with the three halls. Polygraphia p 32." loading="lazy"><figcaption>The south end of the Forum, with the three halls. Polygraphia p 32.</figcaption></figure><figure><img src="../img/s1_p033_03.jpg" alt="One of the three halls: the town’s offices. Polygraphia p 33." loading="lazy"><figcaption>One of the three halls: the town’s offices. Polygraphia p 33.</figcaption></figure><figure><img src="../img/s1_p032_03.jpg" alt="The colonnade on the west side of the Forum. Polygraphia p 32." loading="lazy"><figcaption>The colonnade on the west side of the Forum. Polygraphia p 32.</figcaption></figure></div>
+<div class="strip"><figure><img src="../img/s1_p032_01.jpg" alt="The south end of the Forum, with the three halls." title="Polygraphia p 32" loading="lazy"><figcaption>The south end of the Forum, with the three halls.</figcaption></figure><figure><img src="../img/s1_p033_03.jpg" alt="One of the three halls: the town’s offices." title="Polygraphia p 33" loading="lazy"><figcaption>One of the three halls: the town’s offices.</figcaption></figure><figure><img src="../img/s1_p032_03.jpg" alt="The colonnade on the west side of the Forum." title="Polygraphia p 32" loading="lazy"><figcaption>The colonnade on the west side of the Forum.</figcaption></figure></div>
 <div class="recall"><b>Please recall</b><p>What was the difference between a duovir and an aedile?</p><button class="fbtn" aria-expanded="false" aria-controls="r2">Show answer</button><div class="ans" id="r2" hidden><p>Duoviri were the two senior magistrates who ran the town and judged court cases. Aediles were the two junior magistrates who looked after streets, buildings, markets and games.</p></div></div>
 </section>
 
@@ -294,7 +323,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <blockquote class="src">“All the fruit-sellers, together with Helvius Vestalis, ask you to elect Marcus Holconius Priscus as duovir.”<cite>Painted election notice, Pompeii. Our own translation.</cite></blockquote>
 <blockquote class="src">“All the late-night drinkers ask you to elect Marcus Cerrinius Vatia as aedile.”<cite>Painted election notice, Pompeii. Our own translation.</cite></blockquote>
 <blockquote class="src">“The petty thieves ask you to elect Vatia as aedile.”<cite>Painted election notice, Pompeii. Our own translation.</cite></blockquote>
-<figure><img src="../img/sg04_graffiti.jpg" alt="Election notices painted in red on a wall. Study guide, opening spread." loading="lazy"><figcaption>Election notices painted in red on a wall. Study guide, opening spread.</figcaption></figure></div>
+<figure><img src="../img/sg04_graffiti.jpg" alt="Election notices painted in red on a wall." title="Study guide, opening spread" loading="lazy"><figcaption>Election notices painted in red on a wall.</figcaption></figure></div>
 <div class="prose"><h3>So what does this show us?</h3>
 <p>Now, Pompeii is plastered with these. Around 2,500 painted election notices have been found, painted in big red letters by professional sign-writers on house fronts and shop walls. Elections were held every March, and the streets must have looked like ours before a local body election, only with more paint and fewer corflutes.</p>
 <p>Look at who is doing the asking. The fruit-sellers. Neighbours. Guilds of fullers, bakers and muleteers. Even women: some notices name women supporting a candidate, though women could not vote. So, ordinary people could not stand for office, but they could make a lot of noise about who did.</p>
@@ -309,7 +338,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <div class="two"><div class="prose">
 <p>So, the Basilica is the oldest building of its type anywhere in the Roman world, built in the second half of the 2nd century BC, before Pompeii was even a Roman colony. It sits in the south-west corner of the Forum, and five wide doors opened straight off the square. Inside was a huge hall: a central nave ringed by 28 big columns, with aisles on each side and high windows letting light pour in (go back to 1.3 to see how those columns were made).</p>
 <p>At the far end, raised up above everyone, was the tribunal. This is where the duoviri sat to hear cases. Think of a courtroom, but with no walls between the judge and the crowd. Under the tribunal was a vaulted cellar, probably for records. Meanwhile, all down the nave, people were doing business: lending money, signing contracts, buying and selling. So, justice and money in the same room, in full public view. The architect L. Richardson thought it “as fine a building as Pompeii has produced”, because every line of columns leads your eye to the tribunal at the end.</p></div>
-<div><figure><img src="../img/s1_p019_01.jpg" alt="The tribunal at the west end of the Basilica, where the magistrates sat. Polygraphia p 19." loading="lazy"><figcaption>The tribunal at the west end of the Basilica, where the magistrates sat. Polygraphia p 19.</figcaption></figure></div></div>
+<div><figure><img src="../img/s1_p019_01.jpg" alt="The tribunal at the west end of the Basilica, where the magistrates sat." title="Polygraphia p 19" loading="lazy"><figcaption>The tribunal at the west end of the Basilica, where the magistrates sat.</figcaption></figure></div></div>
 <div class="recall"><b>Please recall</b><p>Why was the tribunal raised up at the far end of the Basilica?</p><button class="fbtn" aria-expanded="false" aria-controls="r3">Show answer</button><div class="ans" id="r3" hidden><p>So the magistrates hearing cases were high above the crowd, seen by everyone and clearly in charge. The whole building, with its lines of columns, leads the eye to it.</p></div></div>
 </section>
 
@@ -400,6 +429,29 @@ document.querySelectorAll('.slider').forEach(root=>{
  let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(upd,60);});
  tr.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'){ev.preventDefault();go(cur()+1);}if(ev.key==='ArrowLeft'){ev.preventDefault();go(cur()-1);}});
  upd();});
+
+document.querySelectorAll('.slider').forEach(root=>{
+ const tr=root.querySelector('.track'),figs=[...tr.children],bar=root.querySelector('.zbar');if(!bar)return;
+ const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+ let s=1,x=0,y=0,img=null;
+ const apply=()=>{if(!img)return;img.style.transform=`translate(${x}px,${y}px) scale(${s})`;root.classList.toggle('zoomed',s>1.01)};
+ const clamp=()=>{const b=img.parentElement.getBoundingClientRect();x=Math.min(0,Math.max(b.width-b.width*s,x));y=Math.min(0,Math.max(b.height-b.height*s,y))};
+ const reset=()=>{figs.forEach(f=>{const i=f.querySelector('img');if(i)i.style.transform=''});s=1;x=0;y=0;root.classList.remove('zoomed')};
+ const zoomBy=(f,cx,cy)=>{img=figs[cur()].querySelector('img');const b=img.parentElement.getBoundingClientRect();if(cx==null){cx=b.width/2;cy=b.height/2}
+  const ns=Math.max(1,Math.min(6,s*f));x=cx-(cx-x)*ns/s;y=cy-(cy-y)*ns/s;s=ns;if(s===1){x=0;y=0}clamp();apply()};
+ const big=on=>{root.classList.toggle('big',on);document.body.classList.toggle('lock',on);const b=bar.querySelector('.bigb');b.setAttribute('aria-pressed',on);b.innerHTML=on?'&#10005; Smaller':'&#10530; Bigger';const i=cur();reset();requestAnimationFrame(()=>{tr.scrollLeft=i*tr.clientWidth})};
+ bar.addEventListener('click',ev=>{const z=ev.target.closest('button')?.dataset.z;if(!z)return;
+  if(z==='in')zoomBy(1.6);else if(z==='out')zoomBy(1/1.6);else if(z==='fit')reset();else big(!root.classList.contains('big'))});
+ root.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&root.classList.contains('big'))big(false)});
+ figs.forEach(f=>{const w=f.querySelector('.zw');if(!w)return;
+  w.addEventListener('dblclick',ev=>{const b=w.getBoundingClientRect();if(s>1.01)reset();else zoomBy(2.2,ev.clientX-b.left,ev.clientY-b.top)});
+  w.addEventListener('wheel',ev=>{if(!root.classList.contains('big')&&s<=1.01&&!ev.ctrlKey)return;ev.preventDefault();const b=w.getBoundingClientRect();zoomBy(ev.deltaY<0?1.25:1/1.25,ev.clientX-b.left,ev.clientY-b.top)},{passive:false});
+  let p=null;w.addEventListener('pointerdown',ev=>{if(s<=1.01)return;img=w.querySelector('img');p={x:ev.clientX,y:ev.clientY,ox:x,oy:y};img.classList.add('pan');w.setPointerCapture(ev.pointerId);ev.preventDefault()});
+  w.addEventListener('pointermove',ev=>{if(!p)return;x=p.ox+ev.clientX-p.x;y=p.oy+ev.clientY-p.y;clamp();apply()});
+  const up=()=>{if(p){p=null;img&&img.classList.remove('pan')}};w.addEventListener('pointerup',up);w.addEventListener('pointercancel',up)});
+ let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{if(s>1.01&&img&&img!==figs[cur()].querySelector('img'))reset()},80)});
+ root.querySelectorAll('[data-act],.thumbs button').forEach(b=>b.addEventListener('click',reset,true));
+});
 
 document.querySelectorAll('.lk').forEach(host=>{
  const D=JSON.parse(host.querySelector('script').textContent),spots=D.spots,W=D.w,H=D.h;

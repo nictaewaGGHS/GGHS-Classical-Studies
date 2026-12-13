@@ -196,6 +196,35 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 .debate{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px}
 .debate .card{border-top:4px solid #c9962f}
 
+.sstage{position:relative;border-radius:12px;background:#1b1714}
+.slider .track{border-radius:12px}
+.slider figure{flex-direction:row;align-items:stretch;min-height:min(64vh,540px)}
+.slider .zw{flex:1 1 auto;min-width:0;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;height:min(64vh,540px)}
+.slider .zw img{width:100%;height:100%;object-fit:contain;transform-origin:0 0;transition:transform .25s ease;user-select:none;-webkit-user-drag:none}
+.slider .zw img.pan{transition:none}
+.slider figure figcaption{flex:0 0 280px;align-self:center;padding:20px 22px 20px 6px;font-size:15px;line-height:1.55;min-height:0}
+.slider figure.wide{flex-direction:column;justify-content:center}
+.slider figure.wide .zw{flex:0 0 auto;height:auto;width:100%;max-height:min(56vh,470px)}
+.slider.big figure.wide .zw{max-height:calc(100vh - 270px)}
+.slider figure.wide figcaption{flex:0 0 auto;align-self:stretch;padding:10px 18px 14px}
+.slider.zoomed .track{overflow:hidden}
+.slider.zoomed .zw{cursor:grab}.slider.zoomed .zw:active{cursor:grabbing}
+.slider .zbar{position:absolute;right:12px;top:12px;display:flex;gap:6px;z-index:3}
+.slider .zbar button{min-width:44px;min-height:44px;padding:0 12px;border:0;border-radius:999px;background:rgba(239,231,220,.92);color:#141110;font:700 18px Arial;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.slider .zbar .bigb{font-size:14px}
+.slider.big{position:fixed;inset:0;z-index:100;background:#1b1714;margin:0;padding:12px 16px;overflow:auto;color:#f3ece0}
+.slider.big h3{color:#f3ece0;margin:4px 0 8px}
+.slider.big .zw{height:calc(100vh - 210px)}
+.slider.big figure{min-height:calc(100vh - 210px)}
+.slider.big figure figcaption{flex-basis:340px;font-size:16px}
+.slider.big figure.wide figcaption{flex-basis:auto}
+.slider .zw img,.slider .zw img[src*="/ow_"]{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0}
+.slider.big .btn:not(.solid){color:#f3ece0;border-color:#c9b99b}
+.slider.big .zw img{object-fit:contain!important}
+.slider.big figure.wide .zw{height:calc(100vh - 270px)}
+.slider.big .cap{color:#c9b99b}
+body.lock{overflow:hidden}
+
 .bigq{background:var(--ash);color:#f4efe6;border-radius:16px;padding:18px 22px;margin:22px 0 14px}
 .bigq .eyebrow{color:var(--ochre)}.bigq h2{color:#f4efe6;margin:4px 0 10px;font-size:30px}
 .lchips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.lchips span{font-size:14px;opacity:.85}
@@ -263,7 +292,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <h1>Theatres, Palaestrae and the Amphitheatre</h1>
 <p class="lead">Explain how entertainment buildings reflected and reinforced rank.</p>
 <div class="hook"><b>Banned for Ten Years</b><p>OK, so in AD 59 Pompeii played host to a gladiator show, and the neighbours from Nuceria came over to watch. It started with insults (as these things do). Then stones. Then swords. Lots of Nucerians went home dead or injured, and the emperor Nero got the senate to ban Pompeii from holding games for ten years. Someone in Pompeii even had the riot painted on their wall, like a proud sports fan. So, these buildings were about much more than fun. They were about who you were, where you sat, and which side you were on.</p></div>
-</div><figure><img src="../img/s1_p078_riot.jpg" alt="Painting of the riot of AD 59 in the Amphitheatre, from a house in Pompeii. Polygraphia p 78." loading="lazy"><figcaption>Painting of the riot of AD 59 in the Amphitheatre, from a house in Pompeii. Polygraphia p 78.</figcaption></figure></div>
+</div><figure><img src="../img/s1_p078_riot.jpg" alt="Painting of the riot of AD 59 in the Amphitheatre, from a house in Pompeii." title="Polygraphia p 78" loading="lazy"><figcaption>Painting of the riot of AD 59 in the Amphitheatre, from a house in Pompeii.</figcaption></figure></div>
 <div class="facts"><div><b>c. 5,000</b><span>seats in the Large Theatre</span></div><div><b>c. 1,500</b><span>in the roofed Small Theatre</span></div><div><b>c. 20,000</b><span>in the Amphitheatre</span></div><div><b>110 m</b><span>square: the Large Palaestra</span></div><div><b>10 years</b><span>the ban on games after AD 59</span></div></div>
 </section>
 
@@ -276,7 +305,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <div class="row"><button class="btn solid" data-act="check">Check my labels</button><button class="btn" data-act="reset">Start again</button><button class="btn" data-act="show">Show answers</button></div>
 <p class="msg" aria-live="polite"></p><div class="task"><h3>Clues</h3><p>The three tiers of seats get higher as you move away from the action. The <i>parodos</i> is a side passage into the orchestra. The <i>scaenae frons</i> is the decorated wall at the back of the stage.</p></div>
 <p class="cap">Plan: Polygraphia p 58.</p></div></div>
-<div class="strip"><figure><img src="../img/s1_p059_01.jpg" alt="The cavea of the Large Theatre, built into the hillside. Polygraphia p 59." loading="lazy"><figcaption>The cavea of the Large Theatre, built into the hillside. Polygraphia p 59.</figcaption></figure><figure><img src="../img/s1_p060_06.jpg" alt="Arches over the parodos carried private boxes for the most important people. Polygraphia p 60." loading="lazy"><figcaption>Arches over the parodos carried private boxes for the most important people. Polygraphia p 60.</figcaption></figure><figure><img src="../img/s1_p067_05.jpg" alt="The Small Theatre, which once had a roof. Polygraphia p 67." loading="lazy"><figcaption>The Small Theatre, which once had a roof. Polygraphia p 67.</figcaption></figure></div>
+<div class="strip"><figure><img src="../img/s1_p059_01.jpg" alt="The cavea of the Large Theatre, built into the hillside." title="Polygraphia p 59" loading="lazy"><figcaption>The cavea of the Large Theatre, built into the hillside.</figcaption></figure><figure><img src="../img/s1_p060_06.jpg" alt="Arches over the parodos carried private boxes for the most important people." title="Polygraphia p 60" loading="lazy"><figcaption>Arches over the parodos carried private boxes for the most important people.</figcaption></figure><figure><img src="../img/s1_p067_05.jpg" alt="The Small Theatre, which once had a roof." title="Polygraphia p 67" loading="lazy"><figcaption>The Small Theatre, which once had a roof.</figcaption></figure></div>
 <div class="recall"><b>Please recall</b><p>Name the three tiers of the cavea, from the front to the back.</p><button class="fbtn" aria-expanded="false" aria-controls="r1">Show answer</button><div class="ans" id="r1" hidden><p>Ima cavea (lowest, nearest the stage), media cavea (middle), summa cavea (top).</p></div></div>
 </section>
 
@@ -285,7 +314,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <p>Now, at a Pompeian show, your seat told everyone exactly who you were. In the Large Theatre, the lowest rows of the ima cavea are wide, low steps. They were not for sitting on at all: they held the portable chairs of the decurions, the town councillors. The magistrates and the person paying for the show sat in private boxes over the side entrances, and could make a grand entrance just before the start. Pause. Think about that for a moment: the town’s rulers were part of the show.</p>
 <p>Augustus made this official. His law on theatre seating split the audience up. Councillors at the front; soldiers apart from civilians; married men in their own section; boys with their tutors next to them; and women, even at the gladiators, only at the very top. Enslaved people, if they came at all, stood or squeezed in at the back. So, in short: a Roman audience was a map of Roman society, from the front row to the back.</p>
 <blockquote class="src" style="margin-top:12px">“He did not let women watch even the gladiators except from the upper seats, though in the past it had been the custom for men and women to sit together.”<cite>Suetonius, Life of Augustus 44. Our own translation.</cite></blockquote></div>
-<div><figure><img src="../img/s1_p061_02.jpg" alt="The wide, low steps of the ima cavea, where the councillors’ chairs were set out. Polygraphia p 61." loading="lazy"><figcaption>The wide, low steps of the ima cavea, where the councillors’ chairs were set out. Polygraphia p 61.</figcaption></figure></div></div>
+<div><figure><img src="../img/s1_p061_02.jpg" alt="The wide, low steps of the ima cavea, where the councillors’ chairs were set out." title="Polygraphia p 61" loading="lazy"><figcaption>The wide, low steps of the ima cavea, where the councillors’ chairs were set out.</figcaption></figure></div></div>
 <div class="task cmp-sort" id="sort17"><h3>Where would they sit?</h3><p>Tap a person, then tap where they would usually sit in the theatre or Amphitheatre.</p>
 <script type="application/json">{"items": {"A town councillor (decurion)": "front", "The magistrate paying for the games": "front", "A priest of the emperor": "front", "A free-born citizen shopkeeper": "middle", "A soldier on leave": "middle", "A boy with his tutor": "middle", "A wealthy woman": "top", "A freedwoman": "top", "An enslaved man": "top"}, "note": "A wealthy woman sat at the top even though she might be richer than the men below her: gender mattered as much as money."}</script>
 <div class="bank"></div><div class="bins" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))"><div class="bin" tabindex="0" role="button" data-g="front"><h4>Front rows and boxes</h4></div><div class="bin" tabindex="0" role="button" data-g="middle"><h4>Middle tier</h4></div><div class="bin" tabindex="0" role="button" data-g="top"><h4>Top tier or standing</h4></div></div>
@@ -303,7 +332,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <div class="cards"><div class="card"><h3>The Oldest of Its Kind</h3><p>Built soon after 80 BC by the duoviri Quinctius Valgus and Porcius “at their own expense”, for the new Roman colonists. It is the oldest stone amphitheatre known.</p></div><div class="card"><h3>No Word for It Yet</h3><p>The inscription calls it <i>spectacula</i>, “the shows”. The word amphitheatre had not been invented.</p></div><div class="card"><h3>Dug and Piled</h3><p>Builders dug the arena out and piled the earth against the town walls in the south-east corner to support the seats. Outside, a ring of arches and six stairways led to the top.</p></div><div class="card"><h3>Getting In</h3><p>Two long sloping tunnels at the north and south ends led straight into the arena for grand processions. Corridors underneath took people to their own section of seats.</p></div><div class="card"><h3>Seats by Rank</h3><p>Three zones: low wide steps at the front for the elite’s chairs, then 12 rows, then 17 rows at the top where most people sat. The arena wall was about 2 m high.</p></div><div class="card"><h3>Awnings</h3><p>Arches at the top held masts for a <i>velarium</i>. Painted adverts for games promised “there will be awnings”, a real selling point in a Campanian summer.</p></div><div class="card"><h3>Who Paid?</h3><p>Games (<i>munera</i>) were paid for by magistrates and priests as gifts to the town: pairs of gladiators fighting over several days, and wild animal hunts.</p></div><div class="card"><h3>Life and Death</h3><p>Gladiators were mostly enslaved men, prisoners and criminals, with some volunteers. Not every fight was to the death: good gladiators were expensive to replace.</p></div></div>
 <div class="two" style="margin-top:20px"><div>
 <blockquote class="src">“Twenty pairs of gladiators of Decimus Lucretius Satrius Valens, lifelong priest of Nero, son of the emperor, and ten pairs of gladiators of his son Decimus Lucretius Valens, will fight at Pompeii on 8, 9, 10, 11 and 12 April. There will be a proper animal hunt, and awnings.”<cite>Painted advertisement for games, Pompeii. Our own translation.</cite></blockquote></div>
-<div><figure><img src="../img/s1_p074_arena.jpg" alt="The arena of the Amphitheatre, with the high wall protecting the front rows. Polygraphia p 74." loading="lazy"><figcaption>The arena of the Amphitheatre, with the high wall protecting the front rows. Polygraphia p 74.</figcaption></figure></div></div>
+<div><figure><img src="../img/s1_p074_arena.jpg" alt="The arena of the Amphitheatre, with the high wall protecting the front rows." title="Polygraphia p 74" loading="lazy"><figcaption>The arena of the Amphitheatre, with the high wall protecting the front rows.</figcaption></figure></div></div>
 <div class="task"><h3>Questions</h3>
 <details><summary>1. Why would Lucretius Valens put his son’s name in the advert?</summary><div class="ans"><p>To build his son’s public career: the people of Pompeii would link the son with exciting games, and vote for him later.</p></div></details>
 <details><summary>2. Why mention the awnings and the hunt?</summary><div class="ans"><p>To attract a bigger crowd: shade made a long day bearable, and a hunt was an extra attraction. A good show won the sponsor popularity.</p></div></details></div>
@@ -393,6 +422,29 @@ document.querySelectorAll('.slider').forEach(root=>{
  let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(upd,60);});
  tr.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'){ev.preventDefault();go(cur()+1);}if(ev.key==='ArrowLeft'){ev.preventDefault();go(cur()-1);}});
  upd();});
+
+document.querySelectorAll('.slider').forEach(root=>{
+ const tr=root.querySelector('.track'),figs=[...tr.children],bar=root.querySelector('.zbar');if(!bar)return;
+ const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+ let s=1,x=0,y=0,img=null;
+ const apply=()=>{if(!img)return;img.style.transform=`translate(${x}px,${y}px) scale(${s})`;root.classList.toggle('zoomed',s>1.01)};
+ const clamp=()=>{const b=img.parentElement.getBoundingClientRect();x=Math.min(0,Math.max(b.width-b.width*s,x));y=Math.min(0,Math.max(b.height-b.height*s,y))};
+ const reset=()=>{figs.forEach(f=>{const i=f.querySelector('img');if(i)i.style.transform=''});s=1;x=0;y=0;root.classList.remove('zoomed')};
+ const zoomBy=(f,cx,cy)=>{img=figs[cur()].querySelector('img');const b=img.parentElement.getBoundingClientRect();if(cx==null){cx=b.width/2;cy=b.height/2}
+  const ns=Math.max(1,Math.min(6,s*f));x=cx-(cx-x)*ns/s;y=cy-(cy-y)*ns/s;s=ns;if(s===1){x=0;y=0}clamp();apply()};
+ const big=on=>{root.classList.toggle('big',on);document.body.classList.toggle('lock',on);const b=bar.querySelector('.bigb');b.setAttribute('aria-pressed',on);b.innerHTML=on?'&#10005; Smaller':'&#10530; Bigger';const i=cur();reset();requestAnimationFrame(()=>{tr.scrollLeft=i*tr.clientWidth})};
+ bar.addEventListener('click',ev=>{const z=ev.target.closest('button')?.dataset.z;if(!z)return;
+  if(z==='in')zoomBy(1.6);else if(z==='out')zoomBy(1/1.6);else if(z==='fit')reset();else big(!root.classList.contains('big'))});
+ root.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&root.classList.contains('big'))big(false)});
+ figs.forEach(f=>{const w=f.querySelector('.zw');if(!w)return;
+  w.addEventListener('dblclick',ev=>{const b=w.getBoundingClientRect();if(s>1.01)reset();else zoomBy(2.2,ev.clientX-b.left,ev.clientY-b.top)});
+  w.addEventListener('wheel',ev=>{if(!root.classList.contains('big')&&s<=1.01&&!ev.ctrlKey)return;ev.preventDefault();const b=w.getBoundingClientRect();zoomBy(ev.deltaY<0?1.25:1/1.25,ev.clientX-b.left,ev.clientY-b.top)},{passive:false});
+  let p=null;w.addEventListener('pointerdown',ev=>{if(s<=1.01)return;img=w.querySelector('img');p={x:ev.clientX,y:ev.clientY,ox:x,oy:y};img.classList.add('pan');w.setPointerCapture(ev.pointerId);ev.preventDefault()});
+  w.addEventListener('pointermove',ev=>{if(!p)return;x=p.ox+ev.clientX-p.x;y=p.oy+ev.clientY-p.y;clamp();apply()});
+  const up=()=>{if(p){p=null;img&&img.classList.remove('pan')}};w.addEventListener('pointerup',up);w.addEventListener('pointercancel',up)});
+ let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{if(s>1.01&&img&&img!==figs[cur()].querySelector('img'))reset()},80)});
+ root.querySelectorAll('[data-act],.thumbs button').forEach(b=>b.addEventListener('click',reset,true));
+});
 
 document.querySelectorAll('.lk').forEach(host=>{
  const D=JSON.parse(host.querySelector('script').textContent),spots=D.spots,W=D.w,H=D.h;

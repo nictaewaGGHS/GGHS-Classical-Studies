@@ -196,6 +196,35 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 .debate{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px}
 .debate .card{border-top:4px solid #c9962f}
 
+.sstage{position:relative;border-radius:12px;background:#1b1714}
+.slider .track{border-radius:12px}
+.slider figure{flex-direction:row;align-items:stretch;min-height:min(64vh,540px)}
+.slider .zw{flex:1 1 auto;min-width:0;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;height:min(64vh,540px)}
+.slider .zw img{width:100%;height:100%;object-fit:contain;transform-origin:0 0;transition:transform .25s ease;user-select:none;-webkit-user-drag:none}
+.slider .zw img.pan{transition:none}
+.slider figure figcaption{flex:0 0 280px;align-self:center;padding:20px 22px 20px 6px;font-size:15px;line-height:1.55;min-height:0}
+.slider figure.wide{flex-direction:column;justify-content:center}
+.slider figure.wide .zw{flex:0 0 auto;height:auto;width:100%;max-height:min(56vh,470px)}
+.slider.big figure.wide .zw{max-height:calc(100vh - 270px)}
+.slider figure.wide figcaption{flex:0 0 auto;align-self:stretch;padding:10px 18px 14px}
+.slider.zoomed .track{overflow:hidden}
+.slider.zoomed .zw{cursor:grab}.slider.zoomed .zw:active{cursor:grabbing}
+.slider .zbar{position:absolute;right:12px;top:12px;display:flex;gap:6px;z-index:3}
+.slider .zbar button{min-width:44px;min-height:44px;padding:0 12px;border:0;border-radius:999px;background:rgba(239,231,220,.92);color:#141110;font:700 18px Arial;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.slider .zbar .bigb{font-size:14px}
+.slider.big{position:fixed;inset:0;z-index:100;background:#1b1714;margin:0;padding:12px 16px;overflow:auto;color:#f3ece0}
+.slider.big h3{color:#f3ece0;margin:4px 0 8px}
+.slider.big .zw{height:calc(100vh - 210px)}
+.slider.big figure{min-height:calc(100vh - 210px)}
+.slider.big figure figcaption{flex-basis:340px;font-size:16px}
+.slider.big figure.wide figcaption{flex-basis:auto}
+.slider .zw img,.slider .zw img[src*="/ow_"]{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0}
+.slider.big .btn:not(.solid){color:#f3ece0;border-color:#c9b99b}
+.slider.big .zw img{object-fit:contain!important}
+.slider.big figure.wide .zw{height:calc(100vh - 270px)}
+.slider.big .cap{color:#c9b99b}
+body.lock{overflow:hidden}
+
 .bigq{background:var(--ash);color:#f4efe6;border-radius:16px;padding:18px 22px;margin:22px 0 14px}
 .bigq .eyebrow{color:var(--ochre)}.bigq h2{color:#f4efe6;margin:4px 0 10px;font-size:30px}
 .lchips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.lchips span{font-size:14px;opacity:.85}
@@ -262,12 +291,12 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <h1>The Temple of Isis</h1>
 <p class="lead">Describe the Temple of Isis and explain why an Egyptian mystery cult appealed to people in Pompeii.</p>
 <div class="hook"><b>A Six-Year-Old on the Council</b><p>Now, here is a strange one. After the earthquake of AD 62 the Temple of Isis fell down. It was rebuilt from the foundations, and the inscription over the door gives the credit to a boy called Numerius Popidius Celsinus. And the town council was so grateful it made him a member. He was six. Of course, a six-year-old did not pay for a temple. His dad did. And his dad had once been a slave. Hold that thought, because it tells you a lot about how Pompeii worked.</p></div>
-</div><figure><img src="../../img/ow_isis_02.jpg" alt="The Temple of Isis on its podium, with its niches and steps. Old website notes." loading="lazy"><figcaption>The Temple of Isis on its podium, with its niches and steps. Old website notes.</figcaption></figure></div>
+</div><figure><img src="../../img/ow_isis_02.jpg" alt="The Temple of Isis on its podium, with its niches and steps." title="Old website notes" loading="lazy"><figcaption>The Temple of Isis on its podium, with its niches and steps.</figcaption></figure></div>
 <div class="facts"><div><b>2nd C BC</b><span>first temple built</span></div><div><b>AD 62</b><span>destroyed by the earthquake</span></div><div><b>6</b><span>age of the boy named as rebuilder</span></div><div><b>Nile</b><span>water kept in an underground tank</span></div><div><b>1764</b><span>excavated; Mozart visited in 1769</span></div></div>
 </section>
 
 <section id="plan"><h2>The plan</h2><p class="def">Locate the parts of the sanctuary.</p>
-<div class="plan2"><div><figure><img src="../../img/ow_isis_01.jpg" alt="Plan of the Temple of Isis. Old website notes." loading="lazy"><figcaption>Plan of the Temple of Isis. Old website notes.</figcaption></figure></div>
+<div class="plan2"><div><figure><img src="../../img/ow_isis_01.jpg" alt="Plan of the Temple of Isis." title="Old website notes" loading="lazy"><figcaption>Plan of the Temple of Isis.</figcaption></figure></div>
 <div><ul class="key"><li><b>A</b> Entrance, with the rebuilding inscription</li><li><b>B</b> Porch of the temple</li><li><b>C</b> Base for the statues of Isis and Osiris</li><li><b>D</b> Main altar</li><li><b>E</b> Second altar</li><li><b>F</b> Purgatorium: shrine over the tank of Nile water</li><li><b>G</b> Ekklesiasterion: meeting hall</li><li><b>H</b> Sacrarium: store for sacred objects</li><li><b>I</b> Rooms where the priests lived</li></ul>
 <div class="task"><h3>Not your usual temple</h3><p>A Roman temple was the god’s house, mostly visited by priests. This sanctuary also has a meeting hall, a kitchen, a dining room and bedrooms. People did not just sacrifice here and leave. They met, ate, lived and were initiated here.</p></div></div></div>
 </section>
@@ -276,7 +305,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <div class="two"><div class="prose">
 <p>So, you entered from the street into a courtyard surrounded by a colonnade. Its walls were painted red, with priests of Isis in their robes, Egyptian landscapes, little Nile scenes and sea battles, above a band of lionesses, sphinxes and dolphins. In the middle, on a raised podium, stood the temple, with niches either side of the door and white stucco made to look like stone blocks. Inside, a base along the back wall held statues of Isis and her husband Osiris. In a niche at the back was a statue of Dionysus with a panther, the gift of Numerius Popidius Ampliatus, the father.</p>
 <p>In the east corner is a small roofless building, the Purgatorium, with steps down to an underground tank. It held water from the Nile, sacred to Isis, used to purify worshippers. Its front has reliefs of priests in procession, and its sides show Mars and Venus, and Perseus and Andromeda. To the west was a large hall with a black mosaic floor and Fourth Style paintings of the myth of Io, a woman who wandered to Egypt and was identified with Isis. Next to it, a room for sacred objects had a painting of snakes guarding a basket decorated with moons.</p></div>
-<div><figure><img src="../../img/ow_isis_05.jpg" alt="Io arriving in Egypt, welcomed by Isis: a painting from the meeting hall, now in Naples. Old website notes." loading="lazy"><figcaption>Io arriving in Egypt, welcomed by Isis: a painting from the meeting hall, now in Naples. Old website notes.</figcaption></figure></div></div>
+<div><figure><img src="../../img/ow_isis_05.jpg" alt="Io arriving in Egypt, welcomed by Isis: a painting from the meeting hall, now in Naples." title="Old website notes" loading="lazy"><figcaption>Io arriving in Egypt, welcomed by Isis: a painting from the meeting hall, now in Naples.</figcaption></figure></div></div>
 <div class="cards"><div class="card"><h3>Who Was Isis?</h3><p>An Egyptian goddess, wife of Osiris and mother of Horus. She brought Osiris back from death, so she promised her followers protection in this life and a good life after death.</p></div><div class="card"><h3>A Mystery Cult</h3><p>Followers went through secret initiation ceremonies. Anyone could join: women, freedmen, slaves. Unlike the state gods, Isis offered a personal relationship.</p></div><div class="card"><h3>Daily Worship</h3><p>Priests opened the temple at dawn and closed it at dusk, with services each day. Festivals included the launch of the sailing season in spring.</p></div><div class="card"><h3>The Finds</h3><p>Excavators found statues, cult objects, paintings and the remains of meals in the priests’ rooms. Many finds are in a special room in the Naples museum.</p></div></div>
 </section>
 
@@ -294,8 +323,9 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 
 <section id="photos"><h2>All the photos</h2><p class="def">Every photo of the Temple of Isis from our sources.</p>
 <div class="slider" id="sl_isis" aria-roledescription="carousel" aria-label="The Temple of Isis"><h3>The Temple of Isis</h3>
-<div class="track" tabindex="0"><figure><img src="../../img/ow_isis_01.jpg" alt="Plan: A entrance, B porch, C statue base, D and E altars, F Purgatorium, G meeting hall, H sacred store, I priests’ rooms." loading="lazy"><figcaption>Plan: A entrance, B porch, C statue base, D and E altars, F Purgatorium, G meeting hall, H sacred store, I priests’ rooms.<small>Old ad79eruption website notes</small></figcaption></figure><figure><img src="../../img/ow_isis_02.jpg" alt="The temple on its podium, with niches either side of the door." loading="lazy"><figcaption>The temple on its podium, with niches either side of the door.<small>Old ad79eruption website notes</small></figcaption></figure><figure><img src="../../img/ow_isis_07.jpg" alt="The main altar beside the temple steps." loading="lazy"><figcaption>The main altar beside the temple steps.<small>Old ad79eruption website notes</small></figcaption></figure><figure><img src="../../img/ow_isis_03.jpg" alt="A red panel from the colonnade walls (now in Naples)." loading="lazy"><figcaption>A red panel from the colonnade walls (now in Naples).<small>Old ad79eruption website notes</small></figcaption></figure><figure><img src="../../img/ow_isis_04.jpg" alt="The Purgatorium, over the tank of sacred Nile water." loading="lazy"><figcaption>The Purgatorium, over the tank of sacred Nile water.<small>Old ad79eruption website notes</small></figcaption></figure><figure><img src="../../img/ow_isis_08.jpg" alt="Relief from the side wall of the Purgatorium." loading="lazy"><figcaption>Relief from the side wall of the Purgatorium.<small>Old ad79eruption website notes</small></figcaption></figure><figure><img src="../../img/ow_isis_06.jpg" alt="An early drawing of the north wall of the meeting hall." loading="lazy"><figcaption>An early drawing of the north wall of the meeting hall.<small>Old ad79eruption website notes</small></figcaption></figure><figure><img src="../../img/ow_isis_05.jpg" alt="Io arriving in Egypt and welcomed by Isis, from the meeting hall (now in Naples)." loading="lazy"><figcaption>Io arriving in Egypt and welcomed by Isis, from the meeting hall (now in Naples).<small>Old ad79eruption website notes</small></figcaption></figure></div>
-<div class="snav"><button class="btn" data-act="prev" aria-label="Previous photo">&#8592; Back</button><span class="count" aria-live="polite"></span><button class="btn solid" data-act="next" aria-label="Next photo">Next &#8594;</button><span class="cap">Swipe, use the arrows, or tap a thumbnail.</span></div>
+<div class="sstage"><div class="track" tabindex="0"><figure><div class="zw"><img src="../../img/ow_isis_01.jpg" alt="Plan: A entrance, B porch, C statue base, D and E altars, F Purgatorium, G meeting hall, H sacred store, I priests’ rooms." title="Old ad79eruption website notes" loading="lazy" draggable="false"></div><figcaption>Plan: A entrance, B porch, C statue base, D and E altars, F Purgatorium, G meeting hall, H sacred store, I priests’ rooms.</figcaption></figure><figure><div class="zw"><img src="../../img/ow_isis_02.jpg" alt="The temple on its podium, with niches either side of the door." title="Old ad79eruption website notes" loading="lazy" draggable="false"></div><figcaption>The temple on its podium, with niches either side of the door.</figcaption></figure><figure><div class="zw"><img src="../../img/ow_isis_07.jpg" alt="The main altar beside the temple steps." title="Old ad79eruption website notes" loading="lazy" draggable="false"></div><figcaption>The main altar beside the temple steps.</figcaption></figure><figure><div class="zw"><img src="../../img/ow_isis_03.jpg" alt="A red panel from the colonnade walls (now in Naples)." title="Old ad79eruption website notes" loading="lazy" draggable="false"></div><figcaption>A red panel from the colonnade walls (now in Naples).</figcaption></figure><figure><div class="zw"><img src="../../img/ow_isis_04.jpg" alt="The Purgatorium, over the tank of sacred Nile water." title="Old ad79eruption website notes" loading="lazy" draggable="false"></div><figcaption>The Purgatorium, over the tank of sacred Nile water.</figcaption></figure><figure><div class="zw"><img src="../../img/ow_isis_08.jpg" alt="Relief from the side wall of the Purgatorium." title="Old ad79eruption website notes" loading="lazy" draggable="false"></div><figcaption>Relief from the side wall of the Purgatorium.</figcaption></figure><figure><div class="zw"><img src="../../img/ow_isis_06.jpg" alt="An early drawing of the north wall of the meeting hall." title="Old ad79eruption website notes" loading="lazy" draggable="false"></div><figcaption>An early drawing of the north wall of the meeting hall.</figcaption></figure><figure><div class="zw"><img src="../../img/ow_isis_05.jpg" alt="Io arriving in Egypt and welcomed by Isis, from the meeting hall (now in Naples)." title="Old ad79eruption website notes" loading="lazy" draggable="false"></div><figcaption>Io arriving in Egypt and welcomed by Isis, from the meeting hall (now in Naples).</figcaption></figure></div>
+<div class="zbar"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">&#8722;</button><button data-z="fit" aria-label="Whole photo">&#10226;</button><button data-z="big" class="bigb" aria-pressed="false">&#10530; Bigger</button></div></div>
+<div class="snav"><button class="btn" data-act="prev" aria-label="Previous photo">&#8592; Back</button><span class="count" aria-live="polite"></span><button class="btn solid" data-act="next" aria-label="Next photo">Next &#8594;</button><span class="cap">Use the arrows or tap a thumbnail. Zoom with + and drag to look around.</span></div>
 <div class="thumbs"><button aria-label="Photo 1"><img src="../../img/ow_isis_01.jpg" alt="" loading="lazy"></button><button aria-label="Photo 2"><img src="../../img/ow_isis_02.jpg" alt="" loading="lazy"></button><button aria-label="Photo 3"><img src="../../img/ow_isis_07.jpg" alt="" loading="lazy"></button><button aria-label="Photo 4"><img src="../../img/ow_isis_03.jpg" alt="" loading="lazy"></button><button aria-label="Photo 5"><img src="../../img/ow_isis_04.jpg" alt="" loading="lazy"></button><button aria-label="Photo 6"><img src="../../img/ow_isis_08.jpg" alt="" loading="lazy"></button><button aria-label="Photo 7"><img src="../../img/ow_isis_06.jpg" alt="" loading="lazy"></button><button aria-label="Photo 8"><img src="../../img/ow_isis_05.jpg" alt="" loading="lazy"></button></div></div>
 </section></main><footer class="wrap foot"><p>Images: Pompeii: Public Architecture; Domestic Architecture (Polygraphia, 2012); Old ad79eruption website notes (photos as credited). Facts synthesised from these and the unit’s other sources.</p><p>Gisborne Girls’ High School · Classical Studies · Crusty Old Buildings</p></footer>
 <script>{
@@ -350,6 +380,29 @@ document.querySelectorAll('.slider').forEach(root=>{
  let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(upd,60);});
  tr.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'){ev.preventDefault();go(cur()+1);}if(ev.key==='ArrowLeft'){ev.preventDefault();go(cur()-1);}});
  upd();});
+
+document.querySelectorAll('.slider').forEach(root=>{
+ const tr=root.querySelector('.track'),figs=[...tr.children],bar=root.querySelector('.zbar');if(!bar)return;
+ const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+ let s=1,x=0,y=0,img=null;
+ const apply=()=>{if(!img)return;img.style.transform=`translate(${x}px,${y}px) scale(${s})`;root.classList.toggle('zoomed',s>1.01)};
+ const clamp=()=>{const b=img.parentElement.getBoundingClientRect();x=Math.min(0,Math.max(b.width-b.width*s,x));y=Math.min(0,Math.max(b.height-b.height*s,y))};
+ const reset=()=>{figs.forEach(f=>{const i=f.querySelector('img');if(i)i.style.transform=''});s=1;x=0;y=0;root.classList.remove('zoomed')};
+ const zoomBy=(f,cx,cy)=>{img=figs[cur()].querySelector('img');const b=img.parentElement.getBoundingClientRect();if(cx==null){cx=b.width/2;cy=b.height/2}
+  const ns=Math.max(1,Math.min(6,s*f));x=cx-(cx-x)*ns/s;y=cy-(cy-y)*ns/s;s=ns;if(s===1){x=0;y=0}clamp();apply()};
+ const big=on=>{root.classList.toggle('big',on);document.body.classList.toggle('lock',on);const b=bar.querySelector('.bigb');b.setAttribute('aria-pressed',on);b.innerHTML=on?'&#10005; Smaller':'&#10530; Bigger';const i=cur();reset();requestAnimationFrame(()=>{tr.scrollLeft=i*tr.clientWidth})};
+ bar.addEventListener('click',ev=>{const z=ev.target.closest('button')?.dataset.z;if(!z)return;
+  if(z==='in')zoomBy(1.6);else if(z==='out')zoomBy(1/1.6);else if(z==='fit')reset();else big(!root.classList.contains('big'))});
+ root.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&root.classList.contains('big'))big(false)});
+ figs.forEach(f=>{const w=f.querySelector('.zw');if(!w)return;
+  w.addEventListener('dblclick',ev=>{const b=w.getBoundingClientRect();if(s>1.01)reset();else zoomBy(2.2,ev.clientX-b.left,ev.clientY-b.top)});
+  w.addEventListener('wheel',ev=>{if(!root.classList.contains('big')&&s<=1.01&&!ev.ctrlKey)return;ev.preventDefault();const b=w.getBoundingClientRect();zoomBy(ev.deltaY<0?1.25:1/1.25,ev.clientX-b.left,ev.clientY-b.top)},{passive:false});
+  let p=null;w.addEventListener('pointerdown',ev=>{if(s<=1.01)return;img=w.querySelector('img');p={x:ev.clientX,y:ev.clientY,ox:x,oy:y};img.classList.add('pan');w.setPointerCapture(ev.pointerId);ev.preventDefault()});
+  w.addEventListener('pointermove',ev=>{if(!p)return;x=p.ox+ev.clientX-p.x;y=p.oy+ev.clientY-p.y;clamp();apply()});
+  const up=()=>{if(p){p=null;img&&img.classList.remove('pan')}};w.addEventListener('pointerup',up);w.addEventListener('pointercancel',up)});
+ let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{if(s>1.01&&img&&img!==figs[cur()].querySelector('img'))reset()},80)});
+ root.querySelectorAll('[data-act],.thumbs button').forEach(b=>b.addEventListener('click',reset,true));
+});
 
 document.querySelectorAll('.lk').forEach(host=>{
  const D=JSON.parse(host.querySelector('script').textContent),spots=D.spots,W=D.w,H=D.h;

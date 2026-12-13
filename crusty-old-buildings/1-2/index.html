@@ -196,6 +196,35 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 .debate{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px}
 .debate .card{border-top:4px solid #c9962f}
 
+.sstage{position:relative;border-radius:12px;background:#1b1714}
+.slider .track{border-radius:12px}
+.slider figure{flex-direction:row;align-items:stretch;min-height:min(64vh,540px)}
+.slider .zw{flex:1 1 auto;min-width:0;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;height:min(64vh,540px)}
+.slider .zw img{width:100%;height:100%;object-fit:contain;transform-origin:0 0;transition:transform .25s ease;user-select:none;-webkit-user-drag:none}
+.slider .zw img.pan{transition:none}
+.slider figure figcaption{flex:0 0 280px;align-self:center;padding:20px 22px 20px 6px;font-size:15px;line-height:1.55;min-height:0}
+.slider figure.wide{flex-direction:column;justify-content:center}
+.slider figure.wide .zw{flex:0 0 auto;height:auto;width:100%;max-height:min(56vh,470px)}
+.slider.big figure.wide .zw{max-height:calc(100vh - 270px)}
+.slider figure.wide figcaption{flex:0 0 auto;align-self:stretch;padding:10px 18px 14px}
+.slider.zoomed .track{overflow:hidden}
+.slider.zoomed .zw{cursor:grab}.slider.zoomed .zw:active{cursor:grabbing}
+.slider .zbar{position:absolute;right:12px;top:12px;display:flex;gap:6px;z-index:3}
+.slider .zbar button{min-width:44px;min-height:44px;padding:0 12px;border:0;border-radius:999px;background:rgba(239,231,220,.92);color:#141110;font:700 18px Arial;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.slider .zbar .bigb{font-size:14px}
+.slider.big{position:fixed;inset:0;z-index:100;background:#1b1714;margin:0;padding:12px 16px;overflow:auto;color:#f3ece0}
+.slider.big h3{color:#f3ece0;margin:4px 0 8px}
+.slider.big .zw{height:calc(100vh - 210px)}
+.slider.big figure{min-height:calc(100vh - 210px)}
+.slider.big figure figcaption{flex-basis:340px;font-size:16px}
+.slider.big figure.wide figcaption{flex-basis:auto}
+.slider .zw img,.slider .zw img[src*="/ow_"]{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0}
+.slider.big .btn:not(.solid){color:#f3ece0;border-color:#c9b99b}
+.slider.big .zw img{object-fit:contain!important}
+.slider.big figure.wide .zw{height:calc(100vh - 270px)}
+.slider.big .cap{color:#c9b99b}
+body.lock{overflow:hidden}
+
 .bigq{background:var(--ash);color:#f4efe6;border-radius:16px;padding:18px 22px;margin:22px 0 14px}
 .bigq .eyebrow{color:var(--ochre)}.bigq h2{color:#f4efe6;margin:4px 0 10px;font-size:30px}
 .lchips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.lchips span{font-size:14px;opacity:.85}
@@ -263,7 +292,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <h1>Digging Up Pompeii</h1>
 <p class="lead">Explain how the site was excavated and what that means for the evidence.</p>
 <div class="hook"><b>Hiding in Plain Sight</b><p>Now, here is the funny thing about the “lost” city of Pompeii. In 1592 an architect called Domenico Fontana dug a water channel straight through it. Right under the town. He found walls and inscriptions and just… kept digging his channel. Another 150 years went by before anyone went looking properly, and even then they were after treasure, not history. So how we dug Pompeii up matters a lot, because every spade changed what we can know.</p></div>
-</div><figure><img src="../img/sg04_cast.jpg" alt="Plaster cast of a victim, made by pouring plaster into the hollow a body left in the ash. Study guide, opening spread." loading="lazy"><figcaption>Plaster cast of a victim, made by pouring plaster into the hollow a body left in the ash. Study guide, opening spread.</figcaption></figure></div>
+</div><figure><img src="../img/sg04_cast.jpg" alt="Plaster cast of a victim, made by pouring plaster into the hollow a body left in the ash." title="Study guide, opening spread" loading="lazy"><figcaption>Plaster cast of a victim, made by pouring plaster into the hollow a body left in the ash.</figcaption></figure></div>
 <div class="facts"><div><b>1748</b><span>digging at Pompeii begins</span></div><div><b>1763</b><span>an inscription proves it is Pompeii</span></div><div><b>1863</b><span>Fiorelli makes the first casts</span></div><div><b>VI.12.2</b><span>a Pompeian street address</span></div><div><b>c. ⅓</b><span>of the town still not dug</span></div></div>
 </section>
 
@@ -298,7 +327,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <div class="card"><h3>Too Much, Too Fast</h3><p>Maiuri cleared big areas quickly in the 1950s. Once a house is open to sun, rain and visitors, it starts to fall apart. After him, big new digs mostly stopped.</p></div>
 <div class="card"><h3>Today</h3><p>After a gladiators’ training hall collapsed in 2010, the Great Pompeii Project spent millions on repairs. New careful digs, like Regio V since 2018, still find new paintings and inscriptions.</p></div>
 </div>
-<div class="strip"><figure><img src="../img/sg11_wall.jpg" alt="First Style wall in the House of the Faun. In good shape when dug in 1830, it has decayed since and was hit by a bomb in 1943. Study guide p 11." loading="lazy"><figcaption>First Style wall in the House of the Faun. In good shape when dug in 1830, it has decayed since and was hit by a bomb in 1943. Study guide p 11.</figcaption></figure><figure><img src="../img/sg11_props.jpg" alt="The small atrium of the House of the Faun, its columns propped up with timber. Study guide p 11." loading="lazy"><figcaption>The small atrium of the House of the Faun, its columns propped up with timber. Study guide p 11.</figcaption></figure><figure><img src="../img/sg11_stairs.jpg" alt="What is left of a staircase near the kitchen. Many rooms began to decay as soon as they were dug. Study guide p 11." loading="lazy"><figcaption>What is left of a staircase near the kitchen. Many rooms began to decay as soon as they were dug. Study guide p 11.</figcaption></figure></div>
+<div class="strip"><figure><img src="../img/sg11_wall.jpg" alt="First Style wall in the House of the Faun. In good shape when dug in 1830, it has decayed since and was hit by a bomb in 1943." title="Study guide p 11" loading="lazy"><figcaption>First Style wall in the House of the Faun. In good shape when dug in 1830, it has decayed since and was hit by a bomb in 1943.</figcaption></figure><figure><img src="../img/sg11_props.jpg" alt="The small atrium of the House of the Faun, its columns propped up with timber." title="Study guide p 11" loading="lazy"><figcaption>The small atrium of the House of the Faun, its columns propped up with timber.</figcaption></figure><figure><img src="../img/sg11_stairs.jpg" alt="What is left of a staircase near the kitchen. Many rooms began to decay as soon as they were dug." title="Study guide p 11" loading="lazy"><figcaption>What is left of a staircase near the kitchen. Many rooms began to decay as soon as they were dug.</figcaption></figure></div>
 <div class="task"><h3>The great dilemma</h3><p>Pause. Think about this one. Digging a house up is the only way to learn about it, but it is also the start of its destruction. About a third of Pompeii is still buried. Should archaeologists dig it up, or leave it for future generations with better methods?</p>
 <details><summary>Show both sides</summary><div class="ans"><p>For digging: we would learn more about the people of Pompeii, and new finds bring visitors and money for conservation. Against: the open areas are already decaying faster than they can be repaired, and future archaeologists will have better methods (as Fiorelli had better methods than Alcubierre). Most experts today favour protecting what is already open.</p></div></details></div>
 <div class="recall"><b>Please recall</b><p>Give two ways Fiorelli improved the excavation of Pompeii.</p><button class="fbtn" aria-expanded="false" aria-controls="r2">Show answer</button><div class="ans" id="r2" hidden><p>Any two: he dug from the top down instead of tunnelling; he kept daily diaries recording finds; he created the region, insula and door numbering system; he made plaster casts of the victims.</p></div></div>
@@ -308,7 +337,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <div class="two"><div class="prose">
 <p>OK, so here is how a cast is made. The ash that fell on a body set hard around it. Over time the body rotted away, leaving a perfect hollow in the shape of the person, with their bones lying inside. Fiorelli’s workers drilled a small hole, poured liquid plaster into the hollow, waited for it to set, and then chipped away the ash. Out came the person, exactly as they fell: arms over faces, curled up, clothes and sandals still visible. They even made a cast of a dog still on its chain.</p>
 <p>The casts are powerful. They turn “victims” into people, and that is why they are the most famous thing at Pompeii. But be careful. Most casts still have bones inside, so they are actually burials as well as exhibits. Some were patched up and reshaped by restorers over the years. And the stories we tell about them can be wrong. In 2024 a DNA study of some casts showed that an adult holding a child, long described as a mother, was actually a man, and not related to the child. So, in short: the casts are real evidence, but the labels on them are often guesses.</p></div>
-<div><figure><img src="../img/sg04_cast.jpg" alt="A cast in the ash. You can see the shape of the body but not who the person was. Study guide, opening spread." loading="lazy"><figcaption>A cast in the ash. You can see the shape of the body but not who the person was. Study guide, opening spread.</figcaption></figure>
+<div><figure><img src="../img/sg04_cast.jpg" alt="A cast in the ash. You can see the shape of the body but not who the person was." title="Study guide, opening spread" loading="lazy"><figcaption>A cast in the ash. You can see the shape of the body but not who the person was.</figcaption></figure>
 <div class="task" style="margin-top:0"><h3>Questions</h3>
 <details><summary>1. What can a cast tell us?</summary><div class="ans"><p>The position the person died in, which shows they were trying to protect themselves; the shape of their clothes, belts and shoes; where they died, so what they were doing; and, from the bones inside, their age, sex and health.</p></div></details>
 <details><summary>2. Why should we be careful with the stories told about casts?</summary><div class="ans"><p>Some casts were reshaped by restorers, and the names and relationships given to them (mother, sisters, a slave) were often guesses based on modern ideas. DNA has shown some of these guesses were wrong.</p></div></details></div></div></div>
@@ -316,7 +345,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 
 <section id="people"><h2>Who lived and died here?</h2><p class="def">Understand what bodies and skeletons tell us about the people of Pompeii and Herculaneum.</p>
 <div class="cards"><div class="card"><h3>How Many People?</h3><p>Nobody counted. Estimates by counting houses and beds range from about 6,000 to 30,000. Most experts say about 10,000 to 12,000.</p></div><div class="card"><h3>How Many Died?</h3><p>About 1,150 bodies have been found at Pompeii. A third of the town is still unexcavated, and many people died on the roads outside, so the real number was higher.</p></div><div class="card"><h3>Most Escaped</h3><p>The pumice fell for about 18 hours before the deadly surges, so most people had time to leave. Those who stayed were often the old, the sick, the enslaved, or people guarding property.</p></div><div class="card"><h3>Running with Valuables</h3><p>In the House of the Faun a woman died in the tablinum with her jewels and coins. In the Court of the Gladiators 52 skeletons were found with jewellery. People grabbed what they could carry.</p></div><div class="card"><h3>Herculaneum’s Boat Sheds</h3><p>For years experts thought nearly everyone at Herculaneum escaped. Then in the 1980s about 300 skeletons were found in the boat sheds by the beach, waiting for a rescue that never came.</p></div><div class="card"><h3>Health from Bones</h3><p>Skeletons show age, sex, height, injuries and diet. Many show a good diet with plenty of fish, but also bad teeth, and bones worn down by heavy work.</p></div><div class="card"><h3>Rich and Poor</h3><p>Some skeletons wear gold; others show years of hard labour. Bones are one of the few ways we can see the lives of poor and enslaved people, who left no writing.</p></div><div class="card"><h3>Not a Frozen Moment</h3><p>Archaeologists once talked about the “Pompeii premise”: the idea that the town is a snapshot of one normal day. Penelope Allison and others showed it is not: people fled with things, and repairs, looting and early digs all changed what was left.</p></div></div>
-<div class="strip"><figure><img src="../img/s1_p062_01.jpg" alt="The Court of the Gladiators, where 52 skeletons were found with their jewellery. Polygraphia p 62." loading="lazy"><figcaption>The Court of the Gladiators, where 52 skeletons were found with their jewellery. Polygraphia p 62.</figcaption></figure><figure><img src="../img/s1_p063_01.jpg" alt="The Court of the Gladiators today. Polygraphia p 63." loading="lazy"><figcaption>The Court of the Gladiators today. Polygraphia p 63.</figcaption></figure></div>
+<div class="strip"><figure><img src="../img/s1_p062_01.jpg" alt="The Court of the Gladiators, where 52 skeletons were found with their jewellery." title="Polygraphia p 62" loading="lazy"><figcaption>The Court of the Gladiators, where 52 skeletons were found with their jewellery.</figcaption></figure><figure><img src="../img/s1_p063_01.jpg" alt="The Court of the Gladiators today." title="Polygraphia p 63" loading="lazy"><figcaption>The Court of the Gladiators today.</figcaption></figure></div>
 <div class="recall"><b>Please recall</b><p>What is the “Pompeii premise”, and why is it a problem?</p><button class="fbtn" aria-expanded="false" aria-controls="r3">Show answer</button><div class="ans" id="r3" hidden><p>The idea that Pompeii is a perfect snapshot of everyday Roman life frozen in one moment. It is a problem because people fled with valuables, survivors and looters tunnelled back in, the town was still being repaired after AD 62, and early excavators removed and destroyed evidence.</p></div></div>
 </section>
 
@@ -400,6 +429,29 @@ document.querySelectorAll('.slider').forEach(root=>{
  let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(upd,60);});
  tr.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'){ev.preventDefault();go(cur()+1);}if(ev.key==='ArrowLeft'){ev.preventDefault();go(cur()-1);}});
  upd();});
+
+document.querySelectorAll('.slider').forEach(root=>{
+ const tr=root.querySelector('.track'),figs=[...tr.children],bar=root.querySelector('.zbar');if(!bar)return;
+ const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+ let s=1,x=0,y=0,img=null;
+ const apply=()=>{if(!img)return;img.style.transform=`translate(${x}px,${y}px) scale(${s})`;root.classList.toggle('zoomed',s>1.01)};
+ const clamp=()=>{const b=img.parentElement.getBoundingClientRect();x=Math.min(0,Math.max(b.width-b.width*s,x));y=Math.min(0,Math.max(b.height-b.height*s,y))};
+ const reset=()=>{figs.forEach(f=>{const i=f.querySelector('img');if(i)i.style.transform=''});s=1;x=0;y=0;root.classList.remove('zoomed')};
+ const zoomBy=(f,cx,cy)=>{img=figs[cur()].querySelector('img');const b=img.parentElement.getBoundingClientRect();if(cx==null){cx=b.width/2;cy=b.height/2}
+  const ns=Math.max(1,Math.min(6,s*f));x=cx-(cx-x)*ns/s;y=cy-(cy-y)*ns/s;s=ns;if(s===1){x=0;y=0}clamp();apply()};
+ const big=on=>{root.classList.toggle('big',on);document.body.classList.toggle('lock',on);const b=bar.querySelector('.bigb');b.setAttribute('aria-pressed',on);b.innerHTML=on?'&#10005; Smaller':'&#10530; Bigger';const i=cur();reset();requestAnimationFrame(()=>{tr.scrollLeft=i*tr.clientWidth})};
+ bar.addEventListener('click',ev=>{const z=ev.target.closest('button')?.dataset.z;if(!z)return;
+  if(z==='in')zoomBy(1.6);else if(z==='out')zoomBy(1/1.6);else if(z==='fit')reset();else big(!root.classList.contains('big'))});
+ root.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&root.classList.contains('big'))big(false)});
+ figs.forEach(f=>{const w=f.querySelector('.zw');if(!w)return;
+  w.addEventListener('dblclick',ev=>{const b=w.getBoundingClientRect();if(s>1.01)reset();else zoomBy(2.2,ev.clientX-b.left,ev.clientY-b.top)});
+  w.addEventListener('wheel',ev=>{if(!root.classList.contains('big')&&s<=1.01&&!ev.ctrlKey)return;ev.preventDefault();const b=w.getBoundingClientRect();zoomBy(ev.deltaY<0?1.25:1/1.25,ev.clientX-b.left,ev.clientY-b.top)},{passive:false});
+  let p=null;w.addEventListener('pointerdown',ev=>{if(s<=1.01)return;img=w.querySelector('img');p={x:ev.clientX,y:ev.clientY,ox:x,oy:y};img.classList.add('pan');w.setPointerCapture(ev.pointerId);ev.preventDefault()});
+  w.addEventListener('pointermove',ev=>{if(!p)return;x=p.ox+ev.clientX-p.x;y=p.oy+ev.clientY-p.y;clamp();apply()});
+  const up=()=>{if(p){p=null;img&&img.classList.remove('pan')}};w.addEventListener('pointerup',up);w.addEventListener('pointercancel',up)});
+ let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{if(s>1.01&&img&&img!==figs[cur()].querySelector('img'))reset()},80)});
+ root.querySelectorAll('[data-act],.thumbs button').forEach(b=>b.addEventListener('click',reset,true));
+});
 
 document.querySelectorAll('.lk').forEach(host=>{
  const D=JSON.parse(host.querySelector('script').textContent),spots=D.spots,W=D.w,H=D.h;

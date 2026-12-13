@@ -196,6 +196,35 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 .debate{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px}
 .debate .card{border-top:4px solid #c9962f}
 
+.sstage{position:relative;border-radius:12px;background:#1b1714}
+.slider .track{border-radius:12px}
+.slider figure{flex-direction:row;align-items:stretch;min-height:min(64vh,540px)}
+.slider .zw{flex:1 1 auto;min-width:0;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;height:min(64vh,540px)}
+.slider .zw img{width:100%;height:100%;object-fit:contain;transform-origin:0 0;transition:transform .25s ease;user-select:none;-webkit-user-drag:none}
+.slider .zw img.pan{transition:none}
+.slider figure figcaption{flex:0 0 280px;align-self:center;padding:20px 22px 20px 6px;font-size:15px;line-height:1.55;min-height:0}
+.slider figure.wide{flex-direction:column;justify-content:center}
+.slider figure.wide .zw{flex:0 0 auto;height:auto;width:100%;max-height:min(56vh,470px)}
+.slider.big figure.wide .zw{max-height:calc(100vh - 270px)}
+.slider figure.wide figcaption{flex:0 0 auto;align-self:stretch;padding:10px 18px 14px}
+.slider.zoomed .track{overflow:hidden}
+.slider.zoomed .zw{cursor:grab}.slider.zoomed .zw:active{cursor:grabbing}
+.slider .zbar{position:absolute;right:12px;top:12px;display:flex;gap:6px;z-index:3}
+.slider .zbar button{min-width:44px;min-height:44px;padding:0 12px;border:0;border-radius:999px;background:rgba(239,231,220,.92);color:#141110;font:700 18px Arial;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.slider .zbar .bigb{font-size:14px}
+.slider.big{position:fixed;inset:0;z-index:100;background:#1b1714;margin:0;padding:12px 16px;overflow:auto;color:#f3ece0}
+.slider.big h3{color:#f3ece0;margin:4px 0 8px}
+.slider.big .zw{height:calc(100vh - 210px)}
+.slider.big figure{min-height:calc(100vh - 210px)}
+.slider.big figure figcaption{flex-basis:340px;font-size:16px}
+.slider.big figure.wide figcaption{flex-basis:auto}
+.slider .zw img,.slider .zw img[src*="/ow_"]{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0}
+.slider.big .btn:not(.solid){color:#f3ece0;border-color:#c9b99b}
+.slider.big .zw img{object-fit:contain!important}
+.slider.big figure.wide .zw{height:calc(100vh - 270px)}
+.slider.big .cap{color:#c9b99b}
+body.lock{overflow:hidden}
+
 .bigq{background:var(--ash);color:#f4efe6;border-radius:16px;padding:18px 22px;margin:22px 0 14px}
 .bigq .eyebrow{color:var(--ochre)}.bigq h2{color:#f4efe6;margin:4px 0 10px;font-size:30px}
 .lchips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.lchips span{font-size:14px;opacity:.85}
@@ -263,7 +292,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <h1>Building Materials and Techniques</h1>
 <p class="lead">Explain how construction techniques enabled Pompeian buildings.</p>
 <div class="hook"><b>Not What It Looks Like</b><p>OK, so look at these columns. Grand, fluted, ancient Greek, right? Wrong. Inside, they are made of bricks, cut into wedge shapes and stacked up with mortar, then plastered over and painted to look like stone. Pompeii is full of this kind of clever fakery. Cheap, local materials, covered in a skin of stucco to look expensive. So in this topic we take the buildings apart (in our heads, please, not with a hammer) to see how they were made.</p></div>
-</div><figure><img src="../img/s1_p021_03.jpg" alt="Columns of the Basilica with the stucco gone, showing the brick cores inside. Polygraphia p 21." loading="lazy"><figcaption>Columns of the Basilica with the stucco gone, showing the brick cores inside. Polygraphia p 21.</figcaption></figure></div>
+</div><figure><img src="../img/s1_p021_03.jpg" alt="Columns of the Basilica with the stucco gone, showing the brick cores inside." title="Polygraphia p 21" loading="lazy"><figcaption>Columns of the Basilica with the stucco gone, showing the brick cores inside.</figcaption></figure></div>
 <div class="facts"><div><b>28</b><span>brick columns in the Basilica’s nave</span></div><div><b>c. 120 BC</b><span>Basilica built</span></div><div><b>4</b><span>main ways to face a wall</span></div><div><b>Puteoli</b><span>gave its name to the ash in Roman concrete</span></div><div><b>HS 5,250</b><span>cost of a marble basin in the Forum Baths</span></div></div>
 </section>
 
@@ -279,7 +308,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <div class="two"><div class="prose">
 <p>Now, a Roman wall is usually a sandwich. The middle is a core of mortar and rubble, which does the real work. The outside faces are what you see, and Latin gives each style a name starting with <i>opus</i>, “work”. Archaeologists love these, because the style of a wall can give a rough date. Rough, mind you: builders reused old ways and old stones whenever they felt like it.</p>
 <p><b>Opus quadratum</b> (“squared work”) is big cut blocks laid in rows, like the tufa front of the Basilica. <b>Opus incertum</b> (“irregular work”) is lumpy stones set in mortar every which way: the most common wall in Pompeii. <b>Opus reticulatum</b> (“net work”) is small square tufa blocks set point-first into the core so the mortar lines make a diagonal net. It is popular from the time of Augustus. <b>Opus latericium</b> is brick-faced, and after the earthquake of AD 62 builders often used bands of brick and small blocks for quick repairs. Then, almost always, the whole lot was covered in stucco. So the walls you see at Pompeii today are, in a sense, naked: Romans never meant you to see them.</p></div>
-<div><figure><img src="../img/sg24_reticulatum.jpg" alt="Opus reticulatum on the House of Pansa: the net pattern of small square blocks. Study guide p 24." loading="lazy"><figcaption>Opus reticulatum on the House of Pansa: the net pattern of small square blocks. Study guide p 24.</figcaption></figure></div></div>
+<div><figure><img src="../img/sg24_reticulatum.jpg" alt="Opus reticulatum on the House of Pansa: the net pattern of small square blocks." title="Study guide p 24" loading="lazy"><figcaption>Opus reticulatum on the House of Pansa: the net pattern of small square blocks.</figcaption></figure></div></div>
 <div class="task cmp-sort" id="sort13a"><h3>Match the wall</h3><p>Tap a description, then tap the wall it describes.</p>
 <script type="application/json">{"items": {"Big cut blocks laid in rows": "quad", "Used for the front of the Basilica": "quad", "Lumpy stones set in mortar every which way": "inc", "The most common wall in Pompeii": "inc", "Small square blocks set point-first": "ret", "Mortar lines make a diagonal net": "ret", "Faced with fired clay": "lat", "Quick repairs after AD 62": "lat"}, "note": "Remember the walls were nearly all covered in stucco, so a Roman would rarely have seen these patterns."}</script>
 <div class="bank"></div><div class="bins" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))"><div class="bin" tabindex="0" role="button" data-g="quad"><h4>Opus quadratum</h4></div><div class="bin" tabindex="0" role="button" data-g="inc"><h4>Opus incertum</h4></div><div class="bin" tabindex="0" role="button" data-g="ret"><h4>Opus reticulatum</h4></div><div class="bin" tabindex="0" role="button" data-g="lat"><h4>Opus latericium</h4></div></div>
@@ -303,7 +332,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <div class="row"><button class="btn solid" data-act="check">Check my labels</button><button class="btn" data-act="reset">Start again</button><button class="btn" data-act="show">Show answers</button></div>
 <p class="msg" aria-live="polite"></p><div class="task"><h3>Clues</h3><p>The <i>entablature</i> is the horizontal beam across the tops of the columns. The <i>podium</i> is the platform they stand on, and its face is built of irregular rubble.</p></div>
 <p class="cap">Photo: Polygraphia p 20.</p></div></div>
-<div class="strip"><figure><img src="../img/s1_p021_04.jpg" alt="Engaged (half) columns on the Basilica’s side walls, with some stucco still on. Polygraphia p 21." loading="lazy"><figcaption>Engaged (half) columns on the Basilica’s side walls, with some stucco still on. Polygraphia p 21.</figcaption></figure><figure><img src="../img/s1_p021_05.jpg" alt="Pompeian Ionic capitals carved from tufa, Basilica. Polygraphia p 21." loading="lazy"><figcaption>Pompeian Ionic capitals carved from tufa, Basilica. Polygraphia p 21.</figcaption></figure><figure><img src="../img/s1_p017_01.jpg" alt="Temple of Apollo: Ionic columns under a Doric entablature. Polygraphia p 17." loading="lazy"><figcaption>Temple of Apollo: Ionic columns under a Doric entablature. Polygraphia p 17.</figcaption></figure><figure><img src="../img/s1_p056_02.jpg" alt="Doric columns of the well-house in the Triangular Forum. Polygraphia p 56." loading="lazy"><figcaption>Doric columns of the well-house in the Triangular Forum. Polygraphia p 56.</figcaption></figure></div>
+<div class="strip"><figure><img src="../img/s1_p021_04.jpg" alt="Engaged (half) columns on the Basilica’s side walls, with some stucco still on." title="Polygraphia p 21" loading="lazy"><figcaption>Engaged (half) columns on the Basilica’s side walls, with some stucco still on.</figcaption></figure><figure><img src="../img/s1_p021_05.jpg" alt="Pompeian Ionic capitals carved from tufa, Basilica." title="Polygraphia p 21" loading="lazy"><figcaption>Pompeian Ionic capitals carved from tufa, Basilica.</figcaption></figure><figure><img src="../img/s1_p017_01.jpg" alt="Temple of Apollo: Ionic columns under a Doric entablature." title="Polygraphia p 17" loading="lazy"><figcaption>Temple of Apollo: Ionic columns under a Doric entablature.</figcaption></figure><figure><img src="../img/s1_p056_02.jpg" alt="Doric columns of the well-house in the Triangular Forum." title="Polygraphia p 56" loading="lazy"><figcaption>Doric columns of the well-house in the Triangular Forum.</figcaption></figure></div>
 <div class="recall"><b>Please recall</b><p>Describe how the columns of the Basilica were made.</p><button class="fbtn" aria-expanded="false" aria-controls="r2">Show answer</button><div class="ans" id="r2" hidden><p>Wedge-shaped bricks were set in mortar in rings around a core, with points making the fluting. The surface was roughened, then covered in stucco and painted to look like stone. The capitals were carved from tufa in the Pompeian Ionic or Corinthian style.</p></div></div>
 </section>
 
@@ -312,7 +341,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <p>So, here is the problem with post and lintel: a stone beam can only stretch so far before it snaps. The Roman answer was the arch. An arch is made of wedge-shaped stones or bricks (voussoirs) that push against each other, so the weight is carried down and out to the sides instead of bending a beam. While it is being built it needs a wooden frame underneath to hold it up, called centring. Once the last stone goes in at the top, the frame comes out and the arch stands on its own.</p>
 <p>Now stretch an arch out lengthways and you get a tunnel-shaped barrel vault. Spin it round and you get a dome. Pour Roman concrete over the centring and you can make these shapes in one solid piece. That is exactly what you see in the tunnels into the Amphitheatre: if you look closely, you can still see the marks of the wooden boards in the concrete. The baths depend on vaults too, from the domed cold room of the Stabian Baths to the barrel-vaulted hot rooms (more in 1.6).</p>
 <p>So, in short: Greek-style columns gave Pompeii its looks, but Roman arches and concrete gave it its big spaces. And very often the columns on a Roman building are just decoration, stuck onto a wall of arches that does the real work.</p></div>
-<div><figure><img src="../img/s1_p070_01.jpg" alt="The outside of the Amphitheatre: a row of arches carrying the stairs and the upper seating. Polygraphia p 70." loading="lazy"><figcaption>The outside of the Amphitheatre: a row of arches carrying the stairs and the upper seating. Polygraphia p 70.</figcaption></figure><figure><img src="../img/s1_p074_tunnel.jpg" alt="A tunnel into the Amphitheatre: a concrete vault with brick buttresses. Polygraphia p 74." loading="lazy"><figcaption>A tunnel into the Amphitheatre: a concrete vault with brick buttresses. Polygraphia p 74.</figcaption></figure></div></div>
+<div><figure><img src="../img/s1_p070_01.jpg" alt="The outside of the Amphitheatre: a row of arches carrying the stairs and the upper seating." title="Polygraphia p 70" loading="lazy"><figcaption>The outside of the Amphitheatre: a row of arches carrying the stairs and the upper seating.</figcaption></figure><figure><img src="../img/s1_p074_tunnel.jpg" alt="A tunnel into the Amphitheatre: a concrete vault with brick buttresses." title="Polygraphia p 74" loading="lazy"><figcaption>A tunnel into the Amphitheatre: a concrete vault with brick buttresses.</figcaption></figure></div></div>
 <div class="task"><h3>Pause and think</h3><p>The Small Theatre had a roof held up by timber trusses, so its side walls were built extra thick (about 1.04 m). The Amphitheatre has no roof at all. Why would a roof be so hard for Roman builders?</p>
 <details><summary>Show a possible answer</summary><div class="ans"><p>A roof over a wide space has to span the whole width with no support in the middle. Timber beams can only be so long, and the weight of the roof pushes the walls outwards, so the walls must be very thick. A building as wide as the Amphitheatre could not be roofed, so they used a cloth awning (velarium) instead.</p></div></details></div>
 <div class="recall"><b>Please recall</b><p>Why is an arch stronger over a wide gap than a post and lintel?</p><button class="fbtn" aria-expanded="false" aria-controls="r3">Show answer</button><div class="ans" id="r3" hidden><p>In an arch the wedge-shaped stones push against each other, so the weight is carried down and outwards into the supports. A lintel has to bend to carry weight, and stone cracks when it bends.</p></div></div>
@@ -322,7 +351,7 @@ figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto
 <div class="two"><div>
 <blockquote class="src">“Gaius Quinctius Valgus, son of Gaius, and Marcus Porcius, son of Marcus, duovirs with five-yearly powers, for the honour of the colony, had this arena built at their own expense, and gave the site to the colonists for ever.”<cite>Inscription from the Amphitheatre, about 70 BC. Our own translation.</cite></blockquote>
 <blockquote class="src">“Eumachia, daughter of Lucius, public priestess, in her own name and that of her son Marcus Numistrius Fronto, built at her own expense the porch, the covered gallery and the colonnade, in honour of Concordia Augusta and Pietas, and dedicated them.”<cite>Inscription from the Building of Eumachia, in the Forum. Our own translation.</cite></blockquote>
-<figure><img src="../img/s1_p078_inscription.jpg" alt="The Amphitheatre inscription of Valgus and Porcius. Polygraphia p 78." loading="lazy"><figcaption>The Amphitheatre inscription of Valgus and Porcius. Polygraphia p 78.</figcaption></figure></div>
+<figure><img src="../img/s1_p078_inscription.jpg" alt="The Amphitheatre inscription of Valgus and Porcius." title="Polygraphia p 78" loading="lazy"><figcaption>The Amphitheatre inscription of Valgus and Porcius.</figcaption></figure></div>
 <div class="prose"><h3>So what do these show us?</h3>
 <p>Now, a Roman town did not have a big tax system like ours. So who paid for the theatres, temples and baths? Mostly the rich. Every year Pompeians elected magistrates: two <i>duoviri</i> to run the town and two <i>aediles</i> to look after streets, markets and buildings. Getting elected was expensive. Winners paid a fee for the honour, and everyone expected them to pay for buildings and games on top of that. The Greeks called this <i>euergetism</i>, “doing good works”, but let’s be honest: it was also advertising. Your name was carved on the building in letters a foot high, forever. Well, until Vesuvius.</p>
 <p>Look at the first inscription. Valgus and Porcius gave the arena “to the colonists”: the Roman veterans Sulla settled here in 80 BC. So the new Roman settlers got a shiny new arena, and the new Roman magistrates got the credit. Pause. Think about how the old Samnite families might have felt about that.</p>
@@ -405,6 +434,29 @@ document.querySelectorAll('.slider').forEach(root=>{
  let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(upd,60);});
  tr.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'){ev.preventDefault();go(cur()+1);}if(ev.key==='ArrowLeft'){ev.preventDefault();go(cur()-1);}});
  upd();});
+
+document.querySelectorAll('.slider').forEach(root=>{
+ const tr=root.querySelector('.track'),figs=[...tr.children],bar=root.querySelector('.zbar');if(!bar)return;
+ const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+ let s=1,x=0,y=0,img=null;
+ const apply=()=>{if(!img)return;img.style.transform=`translate(${x}px,${y}px) scale(${s})`;root.classList.toggle('zoomed',s>1.01)};
+ const clamp=()=>{const b=img.parentElement.getBoundingClientRect();x=Math.min(0,Math.max(b.width-b.width*s,x));y=Math.min(0,Math.max(b.height-b.height*s,y))};
+ const reset=()=>{figs.forEach(f=>{const i=f.querySelector('img');if(i)i.style.transform=''});s=1;x=0;y=0;root.classList.remove('zoomed')};
+ const zoomBy=(f,cx,cy)=>{img=figs[cur()].querySelector('img');const b=img.parentElement.getBoundingClientRect();if(cx==null){cx=b.width/2;cy=b.height/2}
+  const ns=Math.max(1,Math.min(6,s*f));x=cx-(cx-x)*ns/s;y=cy-(cy-y)*ns/s;s=ns;if(s===1){x=0;y=0}clamp();apply()};
+ const big=on=>{root.classList.toggle('big',on);document.body.classList.toggle('lock',on);const b=bar.querySelector('.bigb');b.setAttribute('aria-pressed',on);b.innerHTML=on?'&#10005; Smaller':'&#10530; Bigger';const i=cur();reset();requestAnimationFrame(()=>{tr.scrollLeft=i*tr.clientWidth})};
+ bar.addEventListener('click',ev=>{const z=ev.target.closest('button')?.dataset.z;if(!z)return;
+  if(z==='in')zoomBy(1.6);else if(z==='out')zoomBy(1/1.6);else if(z==='fit')reset();else big(!root.classList.contains('big'))});
+ root.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&root.classList.contains('big'))big(false)});
+ figs.forEach(f=>{const w=f.querySelector('.zw');if(!w)return;
+  w.addEventListener('dblclick',ev=>{const b=w.getBoundingClientRect();if(s>1.01)reset();else zoomBy(2.2,ev.clientX-b.left,ev.clientY-b.top)});
+  w.addEventListener('wheel',ev=>{if(!root.classList.contains('big')&&s<=1.01&&!ev.ctrlKey)return;ev.preventDefault();const b=w.getBoundingClientRect();zoomBy(ev.deltaY<0?1.25:1/1.25,ev.clientX-b.left,ev.clientY-b.top)},{passive:false});
+  let p=null;w.addEventListener('pointerdown',ev=>{if(s<=1.01)return;img=w.querySelector('img');p={x:ev.clientX,y:ev.clientY,ox:x,oy:y};img.classList.add('pan');w.setPointerCapture(ev.pointerId);ev.preventDefault()});
+  w.addEventListener('pointermove',ev=>{if(!p)return;x=p.ox+ev.clientX-p.x;y=p.oy+ev.clientY-p.y;clamp();apply()});
+  const up=()=>{if(p){p=null;img&&img.classList.remove('pan')}};w.addEventListener('pointerup',up);w.addEventListener('pointercancel',up)});
+ let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{if(s>1.01&&img&&img!==figs[cur()].querySelector('img'))reset()},80)});
+ root.querySelectorAll('[data-act],.thumbs button').forEach(b=>b.addEventListener('click',reset,true));
+});
 
 document.querySelectorAll('.lk').forEach(host=>{
  const D=JSON.parse(host.querySelector('script').textContent),spots=D.spots,W=D.w,H=D.h;
