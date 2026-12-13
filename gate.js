@@ -1,0 +1,67 @@
+/* GGHS Classics: school accounts only. Hides the page until someone has signed in with an @gghs.school.nz Google account.
+   Load it first in <head> (not async), so nothing shows before the check. A sign-in is remembered on this device for 30 days. */
+(() => {
+  const CLIENT = '769994313570-m1hrs55qfpdh6ukbcm2v7kf3absuae1j.apps.googleusercontent.com';
+  const DOMAIN = 'gghs.school.nz', PASS = 'gghs_pass', TOK = 'sp_tok', DAYS = 30;
+  const now = () => Date.now();
+  const get = k => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
+  const isSchool = e => typeof e === 'string' && e.toLowerCase().endsWith('@' + DOMAIN);
+  function ok() {
+    const p = get(PASS);
+    if (p && isSchool(p.email) && p.until > now()) return true;
+    const t = get(TOK);   // a sign-in made by the answer box script also counts
+    if (t && isSchool(t.email) && t.exp > now()) { localStorage.setItem(PASS, JSON.stringify({ email: t.email, until: now() + DAYS * 864e5 })); return true; }
+    return false;
+  }
+  if (ok()) return;
+
+  const root = document.documentElement;
+  root.classList.add('spgate');
+  const st = document.createElement('style');
+  st.textContent = `html.spgate body>*:not(#spgate){display:none!important}
+  #spgate{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;background:#140e0b;padding:20px}
+  #spgate .gc{max-width:460px;width:100%;background:#f3ecdc;color:#140e0b;border-radius:18px;padding:32px 30px;text-align:center;font:18px/1.5 Arial,sans-serif;box-shadow:0 0 0 3px #cf7a3c}
+  #spgate h1{margin:0 0 8px;font:400 30px Georgia,serif}#spgate h1 b{color:#cf7a3c;font-weight:400}
+  #spgate p{margin:0 0 18px}#spgate .gb{display:flex;justify-content:center;min-height:44px}
+  #spgate .gm{margin-top:16px;color:#8a3d18;font-weight:700}`;
+  document.head.appendChild(st);
+
+  function open() {
+    root.classList.remove('spgate');
+    const g = document.getElementById('spgate'); if (g) g.remove();
+    st.remove();
+  }
+  function pass(email) { localStorage.setItem(PASS, JSON.stringify({ email, until: now() + DAYS * 864e5 })); }
+  function got(resp) {
+    let p = {};
+    try { p = JSON.parse(decodeURIComponent(escape(atob(resp.credential.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))))); } catch (e) {}
+    if (!isSchool(p.email) || p.hd !== DOMAIN) {
+      msg('School accounts only. Please sign in with your @' + DOMAIN + ' account.');
+      try { google.accounts.id.disableAutoSelect(); } catch (e) {}
+      return;
+    }
+    localStorage.setItem(TOK, JSON.stringify({ tok: resp.credential, exp: p.exp * 1000, name: p.given_name || p.name || p.email, full: p.name, email: p.email, hd: p.hd }));
+    pass(p.email);
+    location.reload();   // reload so the page's own sign-in box picks up the account
+  }
+  function msg(t) { const m = document.querySelector('#spgate .gm'); if (m) m.textContent = t; }
+
+  function show() {
+    if (document.getElementById('spgate')) return;
+    const d = document.createElement('div'); d.id = 'spgate';
+    d.innerHTML = `<div class="gc"><h1>GGHS <b>Classics</b></h1><p>This page is for GGHS students and staff. Sign in with your school Google account to see it.</p><div class="gb"></div><div class="gm"></div></div>`;
+    document.body.appendChild(d);
+    const s = document.createElement('script');
+    s.src = 'https://accounts.google.com/gsi/client'; s.async = true;
+    s.onload = () => {
+      google.accounts.id.initialize({ client_id: CLIENT, callback: got, hd: DOMAIN, context: 'signin', auto_select: true, use_fedcm_for_prompt: true });
+      google.accounts.id.renderButton(d.querySelector('.gb'), { theme: 'filled_black', size: 'large', text: 'signin_with', shape: 'pill' });
+      google.accounts.id.prompt();
+    };
+    s.onerror = () => msg('The Google sign-in could not load. Check your connection and refresh.');
+    document.head.appendChild(s);
+  }
+  if (document.body) show(); else document.addEventListener('DOMContentLoaded', show);
+  // a sign-in through the page's own script (it may load Google too) also opens the gate
+  const iv = setInterval(() => { if (ok()) { clearInterval(iv); open(); } }, 700);
+})();
