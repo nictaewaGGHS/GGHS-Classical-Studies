@@ -28,7 +28,8 @@ details{margin-top:8px}summary{cursor:pointer;font-weight:700;font-size:17px}
   const out = document.getElementById('out');
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const when = t => { const d = new Date(t); return isNaN(d) ? '' : d.toLocaleString('en-NZ', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); };
-  const href = p => '../' + (p === 'lenses' ? 'tools/lenses' : p) + '/';
+  // Pages from other sites share this list: Crusty Old Buildings (cob-2-4) and LMS units (y13-id) link back to their own pages.
+  const href = p => /^cob-/.test(p) ? '../../crusty-old-buildings/' + p.slice(4) + '/' : /^y1[123]-/.test(p) ? '../../' + p.slice(0, 3) + '/#' + p : '../' + (p === 'lenses' ? 'tools/lenses' : p) + '/';
   async function load() {
     if (!SP.user) { out.innerHTML = '<p class="empty">Sign in with your school account to see your work.</p>'; return; }
     out.innerHTML = '<p class="empty">Loading…</p>';
