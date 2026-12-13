@@ -143,6 +143,9 @@
       if (w.pathname.indexOf(home) !== 0) { location.href = w.href; return; }
       localStorage.setItem('emb:' + u.key, w.href); const full = $('efull'); if (full) full.href = w.href;
       const d = f.contentDocument; d.documentElement.classList.add('in-lms');
+      // Links out of the topic site (e.g. the GGHS Classics home link) open in the whole window, not inside the frame.
+      d.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href]'); if (!a || a.target) return;
+        const to = new URL(a.href, w.href); if (to.origin === location.origin && to.pathname.indexOf(home) !== 0) { e.preventDefault(); location.href = to.href; } });
       fit(); if (ro) ro.disconnect(); if (window.ResizeObserver) { ro = new ResizeObserver(fit); ro.observe(d.body); }
       setTimeout(fit, 400); setTimeout(fit, 1500);
       if (!first) f.scrollIntoView({ block: 'start' }); first = false;
