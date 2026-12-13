@@ -17,6 +17,7 @@ main{max-width:1200px}
 .res a:hover{border-color:#cf7a3c}.res a span{display:block;font-weight:400;font-size:15px;color:#5a4636}
 #years button.trk[aria-selected=true]{background:#cf7a3c;color:#140e0b;border-color:#cf7a3c}
 .tabs .tt{font-size:12px;font-weight:700;opacity:.65;margin-left:2px}
+.wk{font:400 28px Georgia,serif;margin:26px 0 4px;padding-top:10px;border-top:3px solid #cf7a3c}.wk:first-child{border-top:0;margin-top:0}
 .rl{font-size:15px;margin-top:6px}.rl a{color:#8a4a1a;font-weight:700;margin-right:14px}
 @media(max-width:700px){.mk{grid-template-columns:1fr}}
 </style>
@@ -25,7 +26,7 @@ main{max-width:1200px}
 <main>
 <div class="tabs" id="years"></div>
 <div class="tabs sm" id="tabs"></div>
-<div class="tabs sm views" id="views" hidden><button data-v="grid">Progress grid</button><button data-v="assess">Assessment Docs</button><button data-v="sa">Short answers</button><button data-v="mcq">Retrieval and drag and drop</button><button data-v="res">Resources</button><button data-v="topics" id="vtopics">Topic choices</button><button data-v="minis" id="vminis">Mini tasks</button></div>
+<div class="tabs sm views" id="views" hidden><button data-v="grid">Progress grid</button><button data-v="work">Work</button><button data-v="assess">Assessment</button></div>
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
@@ -120,7 +121,7 @@ main{max-width:1200px}
     $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; allBooklets(); return; }
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === tab));
     $('views').hidden = tab === 'tracker' || tab === 'choices';
-    const tu = C.units.find(x => x.id === tab); $('vtopics').hidden = $('vminis').hidden = !(tu && tu.options); if ((view === 'topics' || view === 'minis') && !(tu && tu.options)) view = 'grid';
+    if (['grid', 'work', 'assess', 'sa', 'minis', 'mcq'].indexOf(view) < 0) view = 'grid';
     $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === view));
     if (!D) return;
     if (tab === 'tracker') return tracker();
@@ -130,6 +131,15 @@ main{max-width:1200px}
     const setName = aid => { const x = ss.find(y => y.assess === aid); return multi && x ? x.name : 'Assessment Doc'; };
     const docCell = d => !d ? '<span class="status s0">Not started</span>' : d.marked ? '<span class="status s3">Marked</span>' : d.submitted ? '<span class="status s2">Submitted</span>' : `<span class="status s1">In progress</span> <span class="sm">${d.words || 0} words</span>`;
     const resCards = list => `<div class="res">${list.map(r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}<span>${esc(r.d)}</span></a>`).join('')}</div>`;
+    // Work: every practice and mini task in one place (short answers, mini tasks, multiple choice and drag and drop).
+    if (view === 'work') {
+      const part = v => { view = v; draw(); return out.innerHTML; }, h = t => `<h2 class="wk">${t}</h2>`;
+      const html = h('Short answers') + part('sa') + (u.options ? h('Mini tasks') + part('minis') : '') + h('Multiple choice and drag and drop') + part('mcq');
+      view = 'work'; out.innerHTML = html;
+      $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === 'work'));
+      out.querySelectorAll('section[data-row]').forEach(c => { const st = c.querySelector('.st'); c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…'; try { await SP.call('mark', { row: +c.dataset.row, mark: c.querySelector('input').value, comment: c.querySelector('textarea').value }); st.textContent = 'Saved. The student sees this on My work.'; } catch (e) { st.textContent = e.message; } }; });
+      return;
+    }
     if (view === 'minis') {
       // Thick descriptions from the topic sites, newest version per student per page, with a mark box.
       const latest = {}; D.subs.forEach(x => { u.options.forEach(o => { if ((o.pages || []).some(p => p.id === x.page)) latest[x.email + '|' + x.page] = Object.assign({ opt: o }, x); }); });
