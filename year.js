@@ -112,8 +112,10 @@
   // Unit page: a folder unit's content.html, loaded once and kept. Only its <article id="unit-page"> is used.
   const pages = {};
   function cardPage(u) {
-    if (u.opt) return `<section class="card" id="c-page"><h2>${esc(u.opt.name)}: your topic site</h2><p>${esc(u.opt.about)}</p>
-        <div class="row"><a class="btn alt" href="${esc(SITE_ROOT + u.opt.site)}" target="_blank" rel="noopener">Open ${esc(u.opt.siteName || u.opt.name)}</a></div></section>`;
+    if (u.opt) { const home = SITE_ROOT + u.opt.site, last = localStorage.getItem('emb:' + u.key);
+      return `<section class="card embed" id="c-page"><div class="ebar"><h2>${esc(u.opt.siteName || u.opt.name)}</h2>
+          <button class="btn ghost" id="ehome">Topic home</button><button class="btn alt" id="efs">Full screen</button><a class="btn ghost" id="efull" href="${esc(last || home)}" target="_blank" rel="noopener">Open in a new tab</a></div>
+        <iframe id="eframe" title="${esc(u.opt.siteName || u.opt.name)}" src="${esc(last || home)}"></iframe></section>`; }
     if (!u.folder) return '';
     const p = pages[u.id];
     return `<section class="card" id="c-page"><details class="upage" open><summary>Unit page</summary>
@@ -128,6 +130,25 @@
       pages[u.id] = a ? a.innerHTML : '<p class="wait">This unit page has no unit-page section yet.</p>';
     } catch (e) { pages[u.id] = '<p class="wait">Couldn’t load the unit page.</p>'; }
     const b = cur === u.id && $('c-page'); if (b) b.querySelector('.upbody').innerHTML = pages[u.id];
+  }
+  // Embedded topic site (same website, so the sign-in and saved answers are shared). The frame grows to fit its page,
+  // remembers the last page, and sends links that leave the topic site to the whole window.
+  function wireEmbed(u) {
+    const f = $('eframe'); if (!f || !u.opt) return;
+    const home = new URL(SITE_ROOT + u.opt.site, location.href).pathname;
+    let ro = null, first = true;
+    const fit = () => { try { const d = f.contentDocument; if (d && d.documentElement) f.style.height = Math.max(600, d.documentElement.scrollHeight) + 'px'; } catch (e) {} };
+    f.onload = () => {
+      let w; try { w = f.contentWindow.location; } catch (e) { return; }
+      if (w.pathname.indexOf(home) !== 0) { location.href = w.href; return; }
+      localStorage.setItem('emb:' + u.key, w.href); const full = $('efull'); if (full) full.href = w.href;
+      const d = f.contentDocument; d.documentElement.classList.add('in-lms');
+      fit(); if (ro) ro.disconnect(); if (window.ResizeObserver) { ro = new ResizeObserver(fit); ro.observe(d.body); }
+      setTimeout(fit, 400); setTimeout(fit, 1500);
+      if (!first) f.scrollIntoView({ block: 'start' }); first = false;
+    };
+    $('ehome').onclick = () => { f.src = SITE_ROOT + u.opt.site; };
+    const fs = $('efs'); if (!f.requestFullscreen) fs.hidden = true; else fs.onclick = () => f.requestFullscreen().catch(() => {});
   }
   function unitTabs() {
     const list = termUnits(C, term);
@@ -327,7 +348,7 @@
       const b = e.target.closest('.settabs button'); if (b && u) switchSet(u, b.closest('.settabs').dataset.kind, +b.dataset.s);
     };
     if (!u) { wireChoose(U); gbtn($('unit').querySelector('.gbtn')); return; }
-    wireDoc(u); wireMcq(u); wireSa(u); wireDnd(u); fillSa(u); loadPage(u);
+    wireDoc(u); wireMcq(u); wireSa(u); wireDnd(u); fillSa(u); loadPage(u); wireEmbed(u);
   }
   // Redraw only the tracker bits, so typing and answers on the page are kept.
   function redrawPath() {
