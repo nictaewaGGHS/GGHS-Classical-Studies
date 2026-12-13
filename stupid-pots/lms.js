@@ -17,6 +17,7 @@
   .spauth{margin-top:10px;font:15px/1.4 Arial,sans-serif;color:#efe7dc;white-space:normal}
   .spauth .who{display:flex;flex-direction:column;gap:8px;align-items:flex-start}.spauth .acts{display:flex;gap:14px;align-items:center}
   .spauth a.mw{display:inline-block;background:#cf7a3c;color:#140e0b;font-weight:700;text-decoration:none;padding:8px 18px;border-radius:999px}.spauth a.mw:hover{background:#e08a4c}
+  .spauth .homeb{margin-top:8px}.spauth .btn+.homeb{margin-top:10px}
   .spauth button.out{background:none;border:0;color:#cf7a3c;font:inherit;text-decoration:underline;cursor:pointer;padding:0}
   .spsub{margin-top:18px;padding:18px 20px;border:2px solid #cf7a3c;border-radius:14px;background:#fffaf2;color:#140e0b;font:18px/1.5 Arial,sans-serif}
   .spsub h3{margin:0 0 6px;font-size:22px}
@@ -60,22 +61,23 @@
   let box = document.getElementById('spauth');
   if (!box) {
     const bt = document.querySelector('.brand .bt') || document.querySelector('.brand');
-    if (bt) { box = document.createElement('div'); bt.insertAdjacentElement('afterend', box); }
+    if (bt) { box = document.createElement('div'); box.dataset.home = '1'; bt.insertAdjacentElement('afterend', box); }
   }
   if (box) box.classList.add('spauth');
 
+  const HOME = box && box.dataset.home ? `<div class="homeb"><a class="mw" href="${ROOT}../" target="_top">Home</a></div>` : '';
   function draw() {
     if (!box) return;
     const u = SP.user;
     if (u) {
-      box.innerHTML = `<div class="who"><span>Signed in as <b>${esc(u.name)}</b></span><span class="acts"><a class="mw" href="${window.SP_MYWORK || ROOT + 'my-work/'}">My work</a><button class="out" type="button">Sign out</button></span></div>`;
+      box.innerHTML = `<div class="who"><span>Signed in as <b>${esc(u.name)}</b></span><span class="acts"><a class="mw" href="${window.SP_MYWORK || ROOT + 'my-work/'}">My work</a><button class="out" type="button">Sign out</button></span></div>${HOME}`;
       box.querySelector('.out').onclick = () => {
         localStorage.removeItem(K); SP.user = null;
         try { google.accounts.id.disableAutoSelect(); } catch (e) {}
         draw(); fire();
       };
     } else {
-      box.innerHTML = '<div class="btn"></div>';
+      box.innerHTML = '<div class="btn"></div>' + HOME;
       if (window.google && google.accounts) google.accounts.id.renderButton(box.firstChild, { theme: 'filled_black', size: 'large', text: 'signin_with', shape: 'pill' });
     }
   }
