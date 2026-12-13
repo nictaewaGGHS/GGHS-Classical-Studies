@@ -69,3 +69,17 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{border-bottom:1px
 .selfchk .model{background:#f3ecdc;border-radius:10px;padding:10px 14px;margin:10px 0;font:18px/1.55 Georgia,serif}
 .selfchk .ck{display:block;padding:6px 4px;font-size:18px;cursor:pointer}.selfchk .ck input{width:20px;height:20px;vertical-align:-3px;margin-right:8px}
 .selfx{font-size:16px;margin:6px 0;color:#3d5a26}
+/* year pages: terms (overview grid, unit subtabs) */
+.terms{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:6px}
+.term{background:#f3ecdc;border-radius:12px;padding:4px 12px 12px}.term .grp{margin-top:10px}
+.term button{display:block;width:100%;margin-top:10px;font:700 18px Arial,sans-serif;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid #d9c9b0;background:#fff;cursor:pointer;color:#140e0b}
+.term button:hover{border-color:#cf7a3c}.term button span{display:block;font-weight:400;font-size:15px;color:#5a4636}
+.term em.span,.tabs .tspan{font-style:normal;font-size:12px;font-weight:700;background:#cf7a3c;color:#140e0b;border-radius:999px;padding:1px 8px;margin-left:4px;vertical-align:2px}
+@media(max-width:760px){.terms{grid-template-columns:1fr}}
+/* unit page loaded from units/<id>/content.html */
+.upage summary{cursor:pointer;font:400 26px Georgia,serif;list-style:none;display:flex;align-items:center;gap:10px}.upage summary::-webkit-details-marker{display:none}
+.upage summary::before{content:'▸';color:#cf7a3c;transition:transform .2s}.upage[open] summary::before{transform:rotate(90deg)}
+.upage a{color:#8a4a1a}.upage summary::after{content:'Hide';margin-left:auto;font:700 14px Arial,sans-serif;color:#7a6a5a}.upage:not([open]) summary::after{content:'Show'}
+.lede{font:19px/1.6 Georgia,serif}
+.up-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:12px 0}
+.up-grid section{background:#fff;border:1px solid #e3d6c2;border-radius:10px;padding:10px 14px}.up-grid h3{margin:0 0 4px;font:400 20px Georgia,serif;color:#8a4a1a}.up-grid p{margin:0;font-size:17px}

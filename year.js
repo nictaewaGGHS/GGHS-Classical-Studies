@@ -1,23 +1,37 @@
 /* GGHS Classical Studies: student year page (Year 11, 12 or 13).
    The page sets window.YEAR ('y11', 'y12' or 'y13') and loads courses.js and lms.js first.
-   Tabs: Course overview, then one tab per unit. Each unit: where the class is up to in the booklet,
-   the assessment Doc, a multiple choice set, a short answer and a drag and drop. */
+   Tabs: Course overview, then Term 1, 2 and 3. Each term has a subtab per unit (a unit that spans terms shows
+   under each of them). Each unit: where the class is up to in the booklet, the unit page (for a folder unit,
+   loaded from units/<id>/content.html), then the assessment Doc, multiple choice, short answers and drag and drop.
+   Address: #overview, #t2 (a term), #t2/y11-rr (a unit in a term) or just #y11-rr (old links still work). */
 (() => {
   const C = window.COURSES[window.YEAR], $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const when = t => { const d = new Date(t); return isNaN(d) || !t ? '' : d.toLocaleString('en-NZ', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); };
   const MW = '../my-work/';
   const ui = C.units.reduce((m, u, i) => (m[u.id] = i, m), {});
-  let cur = location.hash.slice(1), track = null, portal = null;
+  let cur = 'overview', term = 0, track = null, portal = null;
   const setIx = {};  // which set (subtab) is open in each unit
   const curSet = (u, kind) => { const ss = unitSets(u); return ss[Math.min(setIx[u.id + ':' + kind] || 0, ss.length - 1)]; };
-  if (cur !== 'overview' && !(cur in ui)) cur = 'overview';
+  const lastUnit = {};  // the unit last open in each term
+  // Read the address: #overview, #t2, #t2/y11-rr or #y11-rr.
+  function parse(h) {
+    const m = /^t(\d)(?:\/(.+))?$/.exec(h);
+    if (m && TERMS.indexOf(+m[1]) >= 0) {
+      const t = +m[1], list = termUnits(C, t), id = m[2] in ui && list.some(u => u.id === m[2]) ? m[2] : (lastUnit[t] || (list[0] && list[0].id) || '');
+      return { term: t, cur: id || 'term' };
+    }
+    if (h in ui) { const u = C.units[ui[h]]; return { term: (u.terms || [TERMS[0]])[0], cur: h }; }
+    return { term: 0, cur: 'overview' };
+  }
+  const addr = () => cur === 'overview' ? 'overview' : 't' + term + (cur in ui ? '/' + cur : '');
+  ({ term, cur } = parse(location.hash.slice(1)));
 
   document.title = C.year + ' · GGHS Classics';
-  $('tabs').innerHTML = `<button data-id="overview">Course overview</button>` + C.units.map(u => `<button data-id="${u.id}">${esc(u.name)}</button>`).join('');
+  $('tabs').innerHTML = `<button data-id="overview">Course overview</button>` + TERMS.map(t => `<button data-id="t${t}">Term ${t}</button>`).join('');
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) go(b.dataset.id); };
-  window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h !== cur && (h === 'overview' || h in ui)) { cur = h; draw(); } });
-  function go(id) { cur = id; history.replaceState(null, '', '#' + id); draw(); window.scrollTo(0, 0); }
+  window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h !== addr()) { ({ term, cur } = parse(h)); draw(); } });
+  function go(h) { ({ term, cur } = parse(h)); if (cur in ui) lastUnit[term] = cur; history.replaceState(null, '', '#' + addr()); draw(); window.scrollTo(0, 0); }
 
   // Where the class is up to: { unit, step }. Units before it are done; in it, sections before step are done.
   function state(u, i) {
@@ -38,15 +52,15 @@
     return `<p class="here">We are up to: <b>${esc(u.name)}</b> · ${s >= u.booklet.length ? 'finished' : esc(u.booklet[s])}</p>`;
   }
 
+  const unitInfo = u => (u.exam ? 'Exam' : unitAssess(u).length > 1 ? unitAssess(u).length + ' portfolio submissions' : 'Internal assessment') + ' · ' + u.booklet.length + ' booklet sections';
   function overview() {
-    const groups = []; C.units.forEach(u => { let g = groups.find(x => x.name === u.group); if (!g) groups.push(g = { name: u.group, units: [] }); g.units.push(u); });
     return `<section class="card"><h2>${esc(C.title)} <span class="ph">Placeholder text</span></h2>
         <p>${esc(C.overview)}</p>
-        <div class="path">${C.units.map(u => { const st = unitDone(u) ? 'done' : state(u); return `<button class="nd ${st}" data-go="${u.id}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : esc(u.group)}</small><b>${esc(u.name)}</b></button>`; }).join('')}</div>
+        <div class="path">${C.units.map(u => { const st = unitDone(u) ? 'done' : state(u); return `<button class="nd ${st}" data-go="${u.id}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : esc(termLabel(u))}</small><b>${esc(u.name)}</b></button>`; }).join('')}</div>
         ${hereLine()}
       </section>
-      <section class="card"><h2>Units</h2>
-        ${groups.map(g => `<div class="grp">${esc(g.name)}</div><div class="ulist">${g.units.map(u => `<button data-go="${u.id}">${esc(u.name)}<span>${u.exam ? 'Exam' : unitAssess(u).length > 1 ? unitAssess(u).length + ' portfolio submissions' : 'Internal assessment'} · ${u.booklet.length} booklet sections</span></button>`).join('')}</div>`).join('')}
+      <section class="card"><h2>The year, term by term</h2>
+        <div class="terms">${TERMS.map(t => { const list = termUnits(C, t); return `<div class="term"><div class="grp">Term ${t}</div>${list.length ? list.map(u => `<button data-go="t${t}/${u.id}">${esc(u.name)}${(u.terms || []).length > 1 ? ` <em class="span">${esc(termLabel(u))}</em>` : ''}<span>${esc(u.group)} · ${unitInfo(u)}</span></button>`).join('') : '<p class="wait">Nothing planned yet.</p>'}</div>`; }).join('')}</div>
       </section>
       <section class="card"><h2>Your work and feedback</h2>
         <p>Your teacher’s marks and comments, your assessment Docs and your scores are all on My work.</p>
@@ -89,13 +103,35 @@
           <div class="row"><button class="btn ghost scsave">Save my self-check</button><span class="msg scmsg"></span></div></details>` : ''}</div>`).join('')}
         <p class="msg" style="margin-top:12px">Your teacher’s feedback appears on <a href="${MW}#${u.id}">My work</a>.</p></section>`;
   }
+  // Unit page: a folder unit's content.html, loaded once and kept. Only its <article id="unit-page"> is used.
+  const pages = {};
+  function cardPage(u) {
+    if (!u.folder) return '';
+    const p = pages[u.id];
+    return `<section class="card" id="c-page"><details class="upage" open><summary>Unit page</summary>
+        <div class="upbody">${p == null ? '<p class="wait">Loading the unit page…</p>' : p}</div>
+        <p class="msg"><a href="${esc(unitPath(u, 'content.html'))}" target="_blank" rel="noopener">Open the unit page on its own</a></p></details></section>`;
+  }
+  async function loadPage(u) {
+    if (!u.folder || pages[u.id] != null) return;
+    try {
+      const html = await fetch(unitPath(u, 'content.html') + '?v=' + (u.v || 1)).then(r => { if (!r.ok) throw new Error(r.status); return r.text(); });
+      const a = new DOMParser().parseFromString(html, 'text/html').getElementById('unit-page');
+      pages[u.id] = a ? a.innerHTML : '<p class="wait">This unit page has no unit-page section yet.</p>';
+    } catch (e) { pages[u.id] = '<p class="wait">Couldn’t load the unit page.</p>'; }
+    const b = cur === u.id && $('c-page'); if (b) b.querySelector('.upbody').innerHTML = pages[u.id];
+  }
+  function unitTabs() {
+    const list = termUnits(C, term);
+    return list.length ? `<div class="tabs sm" id="utabs">${list.map(u => `<button data-go="t${term}/${u.id}" aria-selected="${u.id === cur}">${esc(u.name)}${(u.terms || []).length > 1 ? ` <span class="tspan">${esc(termLabel(u))}</span>` : ''}</button>`).join('')}</div>` : '';
+  }
   function unitHtml(u) {
     return `
-      <section class="card"><h2>${esc(u.name)}</h2>
+      <section class="card"><h2>${esc(u.name)} <span class="ph">${esc(termLabel(u))}</span></h2>
         <div class="path">${u.booklet.map((b, i) => { const st = unitDone(u) ? 'done' : state(u, i); return `<div class="nd ${st}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : '&nbsp;'}</small><b>${esc(b)}</b></div>`; }).join('')}</div>
         ${hereLine()}
       </section>
-      ${cardDoc(u)}${cardMcq(u)}${cardSa(u)}
+      ${cardPage(u)}${cardDoc(u)}${cardMcq(u)}${cardSa(u)}
       ${cardDnd(u)}`;
   }
   function cardDnd(u) {
@@ -237,20 +273,28 @@
   }
 
   function draw() {
-    $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === cur));
+    $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', cur === 'overview' ? b.dataset.id === 'overview' : b.dataset.id === 't' + term));
+    $('unit').onclick = null;
     if (cur === 'overview') {
       $('unit').innerHTML = overview();
       $('unit').querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
       return;
     }
+    if (!(cur in ui)) {
+      $('unit').innerHTML = `<section class="card"><h2>Term ${term}</h2><p>Nothing planned for Term ${term} yet.</p></section>`;
+      return;
+    }
     const u = C.units[ui[cur]];
-    $('unit').innerHTML = unitHtml(u);
-    $('unit').onclick = e => { const b = e.target.closest('.settabs button'); if (b) switchSet(u, b.closest('.settabs').dataset.kind, +b.dataset.s); };
-    wireDoc(u); wireMcq(u); wireSa(u); wireDnd(u); fillSa(u);
+    $('unit').innerHTML = unitTabs() + unitHtml(u);
+    $('unit').onclick = e => {
+      const g = e.target.closest('#utabs button'); if (g) { go(g.dataset.go); return; }
+      const b = e.target.closest('.settabs button'); if (b) switchSet(u, b.closest('.settabs').dataset.kind, +b.dataset.s);
+    };
+    wireDoc(u); wireMcq(u); wireSa(u); wireDnd(u); fillSa(u); loadPage(u);
   }
   // Redraw only the tracker bits, so typing and answers on the page are kept.
   function redrawPath() {
-    if (cur === 'overview') { draw(); return; }
+    if (!(cur in ui)) { draw(); return; }
     const u = C.units[ui[cur]], card = $('unit').querySelector('section.card');
     if (card) { const t = document.createElement('div'); t.innerHTML = unitHtml(u); card.replaceWith(t.querySelector('section.card')); }
   }
@@ -279,7 +323,7 @@
   }
   async function loadPortal() {
     try { portal = await SP.call('portal'); } catch (e) { portal = { error: e.message }; }
-    if (cur !== 'overview') wireDoc(C.units[ui[cur]]);
+    if (cur in ui) wireDoc(C.units[ui[cur]]);
   }
   let loaded = false;
   SP.ready.push(() => {

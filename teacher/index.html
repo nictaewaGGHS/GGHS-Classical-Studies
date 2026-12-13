@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Teacher · GGHS Classics</title>
-<link rel="stylesheet" href="../common.css?v=8"><script src="../tabs.js?v=1" defer></script>
+<link rel="stylesheet" href="../common.css?v=9"><script src="../tabs.js?v=1" defer></script>
 <style>
 main{max-width:1200px}
 .mk{display:grid;grid-template-columns:130px 1fr auto;gap:10px;align-items:start;margin-top:8px}
@@ -16,6 +16,7 @@ main{max-width:1200px}
 .res a{display:block;padding:12px 16px;border:2px solid #d9c9b0;border-radius:12px;background:#fff;color:#140e0b;text-decoration:none;font-weight:700}
 .res a:hover{border-color:#cf7a3c}.res a span{display:block;font-weight:400;font-size:15px;color:#5a4636}
 #years button.trk[aria-selected=true]{background:#cf7a3c;color:#140e0b;border-color:#cf7a3c}
+.tabs .tt{font-size:12px;font-weight:700;opacity:.65;margin-left:2px}
 .rl{font-size:15px;margin-top:6px}.rl a{color:#8a4a1a;font-weight:700;margin-right:14px}
 @media(max-width:700px){.mk{grid-template-columns:1fr}}
 </style>
@@ -28,7 +29,7 @@ main{max-width:1200px}
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=6"></script>
+<script src="../courses.js?v=7"></script>
 <script src="resources.js?v=3"></script>
 <script src="../stupid-pots/lms.js?v=7"></script>
 <script>
@@ -50,7 +51,7 @@ main{max-width:1200px}
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.id; draw(); } };
   $('views').onclick = e => { const b = e.target.closest('button'); if (b) { view = b.dataset.v; draw(); } };
   function drawTabs() {
-    $('tabs').innerHTML = `<button class="trk" data-id="tracker">Booklet tracker</button>` + C.units.map(u => `<button data-id="${u.id}">${esc(u.name)}</button>`).join('');
+    $('tabs').innerHTML = `<button class="trk" data-id="tracker">Booklet tracker</button>` + C.units.map(u => `<button data-id="${u.id}" title="${esc(termLabel(u))}">${esc(u.name)} <span class="tt">${esc(termLabel(u).replace(/^Terms? /, 'T').replace(' to ', '–'))}</span></button>`).join('');
   }
   async function load() {
     if (!SP.user) return;
@@ -73,8 +74,10 @@ main{max-width:1200px}
       <p class="here">${cu ? `Now: <b>${esc(cu.name)}</b> · ${s >= cu.booklet.length ? 'finished' : esc(cu.booklet[s])}${t.updated ? ` <span class="sm">(set ${esc(when(t.updated))})</span>` : ''}` : 'Not set yet.'}</p>
       <div class="row"><span class="msg" id="tmsg"></span></div></section>` +
       C.units.map((u, k) => {
+        const t1 = (u.terms || [])[0], prev = k ? (C.units[k - 1].terms || [])[0] : null;
+        const head = t1 && t1 !== prev ? `<div class="grp" style="font-size:16px;margin-top:26px">Term ${t1}</div>` : '';
         const st = i => idx < 0 || k > idx ? 'next' : k < idx ? 'done' : i < s ? 'done' : i === s ? 'now' : 'next';
-        return `<section class="card"><h2>${esc(u.name)} <span class="sm" style="font:14px Arial">${esc(u.group)}</span></h2>
+        return head + `<section class="card"><h2>${esc(u.name)} <span class="sm" style="font:14px Arial">${esc(u.group)} · ${esc(termLabel(u))}</span></h2>
           <div class="path">${u.booklet.map((b, i) => `<button class="nd ${st(i)}" data-u="${u.id}" data-s="${i}"><small>${st(i) === 'now' ? 'Class is here' : '&nbsp;'}</small><b>${esc(b)}</b></button>`).join('')}
           <button class="nd ${st(u.booklet.length) === 'now' ? 'done' : st(u.booklet.length)}" data-u="${u.id}" data-s="${u.booklet.length}"><small>${k === idx && s >= u.booklet.length ? 'Done' : '&nbsp;'}</small><b>Finished</b></button></div>
           ${((window.RES || {})[u.id] || []).length ? `<div class="rl">${window.RES[u.id].map(r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}</a>`).join('')}</div>` : ''}</section>`;

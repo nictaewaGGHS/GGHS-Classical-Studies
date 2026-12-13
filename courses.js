@@ -11,6 +11,10 @@
      mcq      sample multiple choice: { set, qs: [{ q, o: [options], a: index of right option }] }
      sa       short answers: [{ task, q, model?, checks? }]  (model + checks turn on the self-check after submitting)
      dnd      drag and drop, match terms to meanings: { set, pairs: [[term, meaning], ...] }
+     terms    which school terms the unit runs in, e.g. [1] or [2, 3] for a unit that spans two terms.
+              A spanning unit shows under each of its terms. Keep units in teaching order (the tracker counts earlier units as done).
+     folder   OPTIONAL: a unit folder, e.g. 'units/y11-rr/', holding content.html (the unit page, loaded into the unit tab)
+              and tasks.js (the task list). See units/y11-rr/tasks.js.
      sets     OPTIONAL: split the unit into sets, shown as subtabs inside the unit tab. Each set has its own
               { id, name, about, assess, mcq, sa }. Short-answer task names must be different across sets.
               { ..., dnd } too. A unit with sets ignores its own assess, mcq and sa; a set without dnd uses the unit's dnd.
@@ -32,6 +36,15 @@
   window.unitSets = u => u.sets ? u.sets.map(s => Object.assign({ dnd: u.dnd }, s)) : [{ id: 'main', name: '', about: '', assess: u.assess, mcq: u.mcq, sa: u.sa, dnd: u.dnd }];
   window.unitAssess = u => window.unitSets(u).map(s => s.assess).filter(Boolean);
   window.unitSa = u => [].concat(...window.unitSets(u).map(s => s.sa));
+  // Terms: every course has Term 1 to 3. termLabel gives 'Term 2' or 'Terms 2 to 3' for a spanning unit.
+  window.TERMS = [1, 2, 3];
+  window.termLabel = u => { const t = u.terms || []; return !t.length ? 'Term not set' : t.length === 1 ? 'Term ' + t[0] : 'Terms ' + t[0] + ' to ' + t[t.length - 1]; };
+  window.termUnits = (c, t) => c.units.filter(u => (u.terms || []).indexOf(t) >= 0);
+  // Site root (where courses.js lives), so pages in any folder can reach units/<id>/.
+  window.SITE_ROOT = (document.currentScript && document.currentScript.src || '').replace(/courses\.js.*$/, '');
+  window.unitPath = (u, file) => window.SITE_ROOT + u.folder + file;
+  // A unit folder's tasks.js calls courseUnit(id, fields) to fill in that unit.
+  window.courseUnit = (id, fields) => { Object.values(window.COURSES).forEach(c => c.units.forEach(u => { if (u.id === id) Object.assign(u, fields); })); };
 
   window.COURSES = {
     y11: {
@@ -40,6 +53,7 @@
       units: [
         // Roman Society: four sets (subtabs) from the booklet. Doc tasks still to come: only Set 1 uses the existing y11-rs Doc.
         unit('y11-rs', 'Roman Society', 'Social Life', {
+          terms: [1],
           booklet: ['1.1 What is Stratification?', '1.2 Stratification Systems', '2.1 Roman Class Structure', '2.2 Senatorial Class', '2.3 Equestrian Class', '2.4 Client-Patron Relationship', '3.1 Roman Slavery', '3.2 Slave Roles', '3.3 Slave Treatment', '4.1 Freedpersons', '4.2 Freedpersons Evidence',
             'G1.1 What is a Social Structure?', 'G1.2 Definitions', 'G1.3 Sociology of Gender', 'G1.4 Gender Conflict Theory', 'G2.1 Roman Familia', 'G2.2 Roman Paterfamilias', 'G2.3 Cultural Expectations', 'G3.1 Ah, Marital Bliss', 'G3.2 Why Marry?', 'G3.3 How to be a good Roman wife', 'G3.4 Roman Marriage'],
           sets: [
@@ -121,49 +135,12 @@
               ] } }
           ]
         }),
-        unit('y11-ss', 'Spartan Society', 'Social Life'),
-        // TEST: Roman Religion uses sets (subtabs). Content from the Year 11 unit content plan (not yet approved).
-        unit('y11-rr', 'Roman Religion', 'Beliefs', {
-          booklet: ['1 What is Religion?', '2 Early Beliefs', '3 Roman Gods', '4 Prayer', '5 Sacrifice', '6 Divination', '7 Public Religion', '8 Private Religion'],
-          sets: [
-            { id: 's1', name: 'Set 1: Beliefs and sacrifice', about: 'Questions on what religion is, early beliefs, the Roman gods, prayer and sacrifice (booklet sections 1 to 5).',
-              assess: 'y11-rr',
-              mcq: { set: 'Set 1: Beliefs and sacrifice', qs: [
-                { q: 'What did early Romans call the spirits that controlled harvests, trade and health?', o: ['Lares', 'Numina', 'Manes', 'Penates'], a: 1 },
-                { q: 'What is belief in many gods called?', o: ['Monotheism', 'Polytheism', 'Animism', 'Functionalism'], a: 1 },
-                { q: 'Which animals made up the suovetaurilia?', o: ['Pig, ram and bull', 'Goat, dog and horse', 'Hen, sheep and ox', 'Bull, horse and goat'], a: 0 }
-              ] },
-              sa: [
-                { task: 'Set 1 Q1', q: 'How did Durkheim explain the difference between the sacred and the profane? Give an example.',
-                  model: 'Durkheim said every religion divides the world into two parts. The sacred is set apart from everyday life and treated with awe and respect, and there are rules about how to approach it. The profane is the ordinary, everyday world. For example, a Roman temple and its altar were sacred, so only the right people could approach them in the right way, while the market next door was profane.',
-                  checks: ['Says the sacred is set apart and treated with awe or respect', 'Says the profane is ordinary, everyday life', 'Gives a clear example and says which side it is on'] },
-                { task: 'Set 1 Q2', q: 'Why did a sacrificial victim have to be perfect, and what happened if the ritual went wrong?',
-                  model: 'The victim had to be perfect because the gods deserved the best. A flawed animal would insult them and could break the pax deorum, the good relationship between Rome and the gods. If anything went wrong, such as a word said wrongly or the animal struggling, the whole ritual had to be started again from the beginning.',
-                  checks: ['Explains that the gods had to be given the best', 'Links this to keeping the pax deorum', 'Says the ritual had to be done again if something went wrong'] }
-              ],
-              dnd: { set: 'Set 1: Drag and drop', pairs: [
-                ['Numina', 'Spirits believed to control natural forces'], ['Pontifex Maximus', 'Chief priest of Rome'], ['Suovetaurilia', 'Sacrifice of a pig, a ram and a bull']
-              ] } },
-            { id: 's2', name: 'Set 2: Divination, public and private', about: 'Questions on divination, public religion and private religion (booklet sections 6 to 8).',
-              assess: 'y11-rr2',
-              mcq: { set: 'Set 2: Divination, public and private', qs: [
-                { q: 'How long did a Vestal Virgin serve?', o: ['10 years', '20 years', '30 years', 'For life'], a: 2 },
-                { q: 'Who could order the Sibylline books to be consulted?', o: ['The emperor', 'The Vestals', 'The senate', 'Any citizen'], a: 2 },
-                { q: 'Who were the Lares?', o: ['Gods of the larder', 'Deified spirits of dead ancestors', 'Priests of Mars', 'Ghosts driven out at the Lemuria'], a: 1 }
-              ] },
-              sa: [
-                { task: 'Set 2 Q1', q: 'How did the Lares and Penates keep religion part of everyday family life?',
-                  model: 'The Lares were the spirits of the family’s ancestors and the Penates were the gods of the larder (food store). Every house had a lararium, a small shrine, where the family prayed and left small offerings of food at meals. Because this happened at home every day and was led by the paterfamilias, religion was part of ordinary family life, not just something done at temples.',
-                  checks: ['Says who the Lares and the Penates were', 'Describes a daily practice, such as the lararium or offerings at meals', 'Explains how this made religion part of everyday family life'] }
-              ],
-              dnd: { set: 'Set 2: Drag and drop', pairs: [
-                ['Augury', 'Reading the will of the gods from birds'], ['Lares', 'Household gods: spirits of ancestors'], ['Penates', 'Household gods of the larder']
-              ] } }
-          ]
-        }),
-        unit('y11-cm', 'Creation Myth', 'Beliefs'),
-        unit('y11-ar', 'Argonautika', 'Myth', { assess: null, exam: true }),
-        unit('y11-gm', 'Gender and Myth', 'Myth', { mcq: { set: 'Retrieval set 1', qs: [
+        unit('y11-ss', 'Spartan Society', 'Social Life', { terms: [1] }),
+        // Roman Religion is a folder unit: its unit page and task list live in units/y11-rr/.
+        unit('y11-rr', 'Roman Religion', 'Beliefs', { terms: [2], folder: 'units/y11-rr/' }),
+        unit('y11-cm', 'Creation Myth', 'Beliefs', { terms: [2] }),
+        unit('y11-ar', 'Argonautika', 'Myth', { terms: [3], assess: null, exam: true }),
+        unit('y11-gm', 'Gender and Myth', 'Myth', { terms: [3], mcq: { set: 'Retrieval set 1', qs: [
           { q: 'In Hesiod, who is the first woman?', o: ['Helen', 'Pandora', 'Penelope', 'Medea'], a: 1 },
           { q: 'Which goddess was born from the head of Zeus?', o: ['Hera', 'Aphrodite', 'Athena', 'Artemis'], a: 2 },
           { q: 'Who is Penelope’s husband?', o: ['Agamemnon', 'Achilles', 'Odysseus', 'Menelaus'], a: 2 },
@@ -175,20 +152,25 @@
       id: 'y12', year: 'Year 12', title: 'Year 12 Classical Studies', folder: 'y12',
       overview: 'Placeholder overview. This year we study Greek belief systems, Homeric epic and the fall of the Roman Republic.',
       units: [
-        unit('y12-gr', 'Greek Religion', 'Belief Systems'),
-        unit('y12-dv', 'Deviance', 'Belief Systems'),
-        unit('y12-il', 'Iliad vs Troy', 'Homeric Epic'),
-        unit('y12-dr', 'Death of the Roman Republic', 'Death of the Roman Republic')
+        unit('y12-gr', 'Greek Religion', 'Belief Systems', { terms: [1] }),
+        unit('y12-dv', 'Deviance', 'Belief Systems', { terms: [1] }),
+        unit('y12-il', 'Iliad vs Troy', 'Homeric Epic', { terms: [2] }),
+        unit('y12-dr', 'Death of the Roman Republic', 'Death of the Roman Republic', { terms: [2, 3] })
       ]
     },
     y13: {
       id: 'y13', year: 'Year 13', title: 'Year 13 Classical Studies', folder: 'y13',
       overview: 'Placeholder overview. This year we follow the Odyssey through time, look at ancient ideologies, and study Alexander the Great.',
       units: [
-        unit('y13-ot', 'Odyssey through Time', 'Odyssey through Time'),
-        unit('y13-id', 'Ideologies', 'Ideologies'),
-        unit('y13-al', 'Alexander the Great', 'Alexander the Great')
+        unit('y13-ot', 'Odyssey through Time', 'Odyssey through Time', { terms: [1, 2] }),
+        unit('y13-id', 'Ideologies', 'Ideologies', { terms: [2] }),
+        unit('y13-al', 'Alexander the Great', 'Alexander the Great', { terms: [3] })
       ]
     }
   };
+
+  // Load each unit folder's task list now (before the page's own scripts run), so every page sees the full unit.
+  Object.values(window.COURSES).forEach(c => c.units.forEach(u => {
+    if (u.folder) document.write('<script src="' + window.unitPath(u, 'tasks.js') + '?v=' + (u.v || 1) + '"><\/script>');
+  }));
 })();
