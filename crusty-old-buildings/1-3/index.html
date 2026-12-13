@@ -397,7 +397,7 @@ document.querySelectorAll('.cmp-order').forEach((root,ri)=>{
 document.querySelectorAll('.slider').forEach(root=>{
  const tr=root.querySelector('.track'),figs=[...tr.children],cnt=root.querySelector('.count'),th=[...root.querySelectorAll('.thumbs button')];
  const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
- const upd=()=>{const i=cur();cnt.textContent=(i+1)+' / '+figs.length;th.forEach((b,j)=>b.setAttribute('aria-current',String(i===j)));const b=th[i];if(b)b.scrollIntoView({block:'nearest',inline:'nearest'});};
+ const upd=()=>{const i=cur();cnt.textContent=(i+1)+' / '+figs.length;th.forEach((b,j)=>b.setAttribute('aria-current',String(i===j)));const b=th[i],tc=b&&b.parentElement;if(b&&tc){const l=b.offsetLeft-tc.offsetLeft,r=l+b.offsetWidth;if(l<tc.scrollLeft)tc.scrollLeft=l;else if(r>tc.scrollLeft+tc.clientWidth)tc.scrollLeft=r-tc.clientWidth;}};
  const go=i=>{i=(i+figs.length)%figs.length;tr.scrollTo({left:i*tr.clientWidth,behavior:'smooth'});};
  root.querySelector('[data-act="prev"]').addEventListener('click',()=>go(cur()-1));
  root.querySelector('[data-act="next"]').addEventListener('click',()=>go(cur()+1));
