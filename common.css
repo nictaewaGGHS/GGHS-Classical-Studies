@@ -97,3 +97,14 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{border-bottom:1px
 .mini{text-align:left;font:16px/1.3 Arial,sans-serif;padding:10px 12px;border-radius:10px;border:2px solid #d9c9b0;background:#fff;color:#140e0b;cursor:pointer}
 .mini b{display:block}.mini span{display:block;font-size:14px;font-weight:700;margin-top:4px;color:#7a6a5a}
 .mini:hover{border-color:#140e0b}.mini.m2{border-color:#7fa6cf;background:#f1f6fb}.mini.m2 span{color:#1f4d78}.mini.m3{border-color:#5f8a3a;background:#f3f8ef}.mini.m3 span{color:#3d5a26}
+/* course selector hub (Choose my units) */
+.tabs button.hubt{--pill:#cf7a3c}.tabs button.hubt[aria-selected=true]{color:#140e0b}.tabs:not(.slid) button.hubt[aria-selected=true]{background:#cf7a3c}
+.hub2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px}.hub2 h3{font:400 24px Georgia,serif;margin:6px 0}
+@media(max-width:760px){.hub2{grid-template-columns:1fr}}
+.hcard{background:#fff;border:2px solid #d9c9b0;border-radius:12px;padding:10px 14px;margin-top:8px;cursor:grab}.hcard[draggable=false]{cursor:default}
+.hcard b{display:block;font-size:18px}.hcard span{display:block;font-size:15px;color:#5a4636;margin:2px 0 6px}.hcard em{font-style:normal;font-weight:700;font-size:14px;color:#3d5a26}
+.hcard.on{border-color:#5f8a3a;background:#f3f8ef}.hcard .btn{padding:6px 16px;font-size:15px}
+.myyear{background:#f3ecdc;border:3px dashed transparent;border-radius:14px;padding:4px 14px 14px}.myyear.over{border-color:#cf7a3c;background:#f6e3cf}
+.hmine{background:#fffaf2;border:2px solid #140e0b;border-radius:12px;padding:10px 14px;margin-top:8px}.hmine b{display:block;font-size:18px}.hmine span{display:block;font-size:14px;font-weight:700;color:#8a4a1a}.hmine .htopic{color:#140e0b;font-weight:400;font-size:15px}
+.hslot{border:2px dashed #7a6a5a;border-radius:12px;padding:14px;margin-top:8px;color:#5a4636;font-size:16px;text-align:center}
+.term button.pickme{border-style:dashed;border-color:#cf7a3c}

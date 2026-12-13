@@ -11,7 +11,12 @@
   const MW = '../my-work/';
   const ui = C.units.reduce((m, u, i) => (m[u.id] = i, m), {});
   let cur = 'overview', term = 0, track = null, trackAll = null, portal = null;
-  const part = {};  // options units: 'topic' (default) or 'shared'
+  const part = {};  // options units: 'content' (default), 'assess' or 'shared'
+  // Course selector: with the student's picks loaded, only their units show (all units before that, or when signed out).
+  const picks = () => (C.picks && portal && portal.choices) ? portal.choices : null;
+  const vis = () => myUnits(C, picks());
+  const tUnits = t => termUnits(C, t).filter(u => vis().indexOf(u) >= 0);
+  const openPick = t => picks() ? (C.picks || []).filter(p => p.term === t && !picks()[p.id]) : [];
   const setIx = {};  // which set (subtab) is open in each unit
   const curSet = (u, kind) => { const ss = unitSets(u); return ss[Math.min(setIx[(u.key || u.id) + ':' + kind] || 0, ss.length - 1)]; };
   const lastUnit = {};  // the unit last open in each term
@@ -19,17 +24,18 @@
   function parse(h) {
     const m = /^t(\d)(?:\/(.+))?$/.exec(h);
     if (m && TERMS.indexOf(+m[1]) >= 0) {
-      const t = +m[1], list = termUnits(C, t), id = m[2] in ui && list.some(u => u.id === m[2]) ? m[2] : (lastUnit[t] || (list[0] && list[0].id) || '');
+      const t = +m[1], list = tUnits(t), id = m[2] in ui && list.some(u => u.id === m[2]) ? m[2] : (lastUnit[t] || (list[0] && list[0].id) || '');
       return { term: t, cur: id || 'term' };
     }
     if (h in ui) { const u = C.units[ui[h]]; return { term: (u.terms || [TERMS[0]])[0], cur: h }; }
+    if (h === 'hub' && C.picks) return { term: 0, cur: 'hub' };
     return { term: 0, cur: 'overview' };
   }
-  const addr = () => cur === 'overview' ? 'overview' : 't' + term + (cur in ui ? '/' + cur : '');
+  const addr = () => cur === 'overview' || cur === 'hub' ? cur : 't' + term + (cur in ui ? '/' + cur : '');
   ({ term, cur } = parse(location.hash.slice(1)));
 
   document.title = C.year + ' · GGHS Classics';
-  $('tabs').innerHTML = `<button data-id="overview">Course overview</button>` + TERMS.map(t => `<button data-id="t${t}">Term ${t}</button>`).join('');
+  $('tabs').innerHTML = `<button data-id="overview">Course overview</button>` + (C.picks ? `<button data-id="hub" class="hubt">Choose my units</button>` : '') + TERMS.map(t => `<button data-id="t${t}">Term ${t}</button>`).join('');
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) go(b.dataset.id); };
   window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h !== addr()) { ({ term, cur } = parse(h)); draw(); } });
   function go(h) { ({ term, cur } = parse(h)); if (cur in ui) lastUnit[term] = cur; history.replaceState(null, '', '#' + addr()); draw(); window.scrollTo(0, 0); }
@@ -62,11 +68,11 @@
   function overview() {
     return `<section class="card"><h2>${esc(C.title)} <span class="ph">Placeholder text</span></h2>
         <p>${esc(C.overview)}</p>
-        <div class="path">${C.units.map(u => { const st = unitDone(u) ? 'done' : state(u); return `<button class="nd ${st}" data-go="${u.id}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : esc(termLabel(u))}</small><b>${esc(u.name)}</b></button>`; }).join('')}</div>
+        <div class="path">${vis().map(u => { const st = unitDone(u) ? 'done' : state(u); return `<button class="nd ${st}" data-go="${u.id}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : esc(termLabel(u))}</small><b>${esc(u.name)}</b></button>`; }).join('')}</div>
         ${hereLine()}
       </section>
       <section class="card"><h2>The year, term by term</h2>
-        <div class="terms">${TERMS.map(t => { const list = termUnits(C, t); return `<div class="term"><div class="grp">Term ${t}</div>${list.length ? list.map(u => `<button data-go="t${t}/${u.id}">${esc(u.name)}${(u.terms || []).length > 1 ? ` <em class="span">${esc(termLabel(u))}</em>` : ''}<span>${esc(u.group)} · ${unitInfo(u)}</span></button>`).join('') : '<p class="wait">Nothing planned yet.</p>'}</div>`; }).join('')}</div>
+        <div class="terms">${TERMS.map(t => { const list = tUnits(t); return `<div class="term"><div class="grp">Term ${t}</div>${openPick(t).map(p => `<button data-go="hub" class="pickme">${esc(p.name)}: choose yours<span>${esc(p.about || '')}</span></button>`).join('')}${list.length ? list.map(u => `<button data-go="t${t}/${u.id}">${esc(u.name)}${(u.terms || []).length > 1 ? ` <em class="span">${esc(termLabel(u))}</em>` : ''}<span>${esc(u.group)} · ${unitInfo(u)}</span></button>`).join('') : '<p class="wait">Nothing planned yet.</p>'}</div>`; }).join('')}</div>
       </section>
       <section class="card"><h2>Your work and feedback</h2>
         <p>Your teacher’s marks and comments, your assessment Docs and your scores are all on My work.</p>
@@ -153,9 +159,53 @@
     $('ehome').onclick = () => { f.src = SITE_ROOT + u.opt.site; };
     const fs = $('efs'); if (!f.requestFullscreen) fs.hidden = true; else fs.onclick = () => f.requestFullscreen().catch(() => {});
   }
+  // ---- Course selector hub: "Choose my units" ----
+  // Groups the student chooses in: the course's pick groups, then the topic choice of every unit with options they take.
+  function hubGroups() {
+    const g = (C.picks || []).map(p => ({ id: p.id, name: p.name, term: p.term, about: p.about, opts: p.units.map(id => { const u = C.units[ui[id]]; return { id, name: u.name, blurb: u.blurb || u.group }; }) }));
+    vis().filter(u => u.options).forEach(u => g.push({ id: u.id, name: u.name + ' topic', term: (u.terms || [])[0], about: 'Choose your topic for ' + u.name + '.', opts: u.options.map(o => ({ id: o.id, name: o.name, blurb: o.about })) }));
+    return g;
+  }
+  const isClosed = id => !!(portal && (portal.closed || []).indexOf(id) >= 0);
+  function hubHtml() {
+    const head = `<section class="card hub"><h2>Choose my units <span class="ph">Pilot</span></h2>
+      <p>Some units are compulsory. For the others, pick the one you want: tap <b>Add</b>, or drag a card into <b>My year</b>. You can change your mind until your teacher closes the choice.</p>`;
+    if (!SP.user) return head + '<p><b>Sign in to choose your units.</b></p><div class="gbtn"></div></section>';
+    if (!portal) return head + '<p class="wait">Loading your choices…</p></section>';
+    if (portal.error) return head + '<p class="wait">Couldn’t load your choices: ' + esc(portal.error) + '</p></section>';
+    const ch = portal.choices || {}, groups = hubGroups();
+    const left = groups.map(g => `<div class="hgrp"><div class="grp">Term ${g.term} · ${esc(g.name)} · pick 1${isClosed(g.id) ? ' · closed' : ''}</div>
+        ${g.opts.map(o => { const on = ch[g.id] === o.id; return `<div class="hcard${on ? ' on' : ''}" draggable="${!on && !isClosed(g.id)}" data-g="${g.id}" data-o="${esc(o.id)}"><b>${esc(o.name)}</b><span>${esc(o.blurb || '')}</span>
+          ${on ? '<em>In my year ✓</em>' : isClosed(g.id) ? '<em>Closed by your teacher</em>' : `<button class="btn ghost hadd">Add</button>`}</div>`; }).join('')}</div>`).join('');
+    const right = TERMS.map(t => {
+      const comp = vis().filter(u => (u.terms || [])[0] === t);
+      const slots = groups.filter(g => g.term === t && !ch[g.id] && (C.picks || []).some(p => p.id === g.id));
+      return `<div class="hterm"><div class="grp">Term ${t}</div>
+        ${comp.map(u => { const p = pickOf(C, u), tg = u.options && groups.find(g => g.id === u.id), topic = tg && tg.opts.find(o => o.id === ch[u.id]);
+          return `<div class="hmine"><b>${esc(u.name)}</b><span>${p ? 'Your choice' : u.exam ? 'Compulsory · exam' : 'Compulsory'}</span>${tg ? `<span class="htopic">${topic ? 'Topic: ' + esc(topic.name) : '<i>Topic: not chosen yet</i>'}</span>` : ''}</div>`; }).join('')}
+        ${slots.map(g => `<div class="hslot" data-g="${g.id}">Drop your ${esc(g.name.toLowerCase())} here</div>`).join('')}</div>`; }).join('');
+    return head + `<div class="hub2"><div><h3>Units to choose from</h3>${left}</div><div class="myyear" id="myyear"><h3>My year</h3>${right}</div></div>
+      <div class="row"><span class="msg" id="hmsg"></span></div></section>`;
+  }
+  async function pick(g, o) {
+    const m = $('hmsg'); if (m) m.textContent = 'Saving…';
+    try { const j = await SP.call('choose', { unit: g, option: o }); portal.choices = j.choices; portal.closed = j.closed || portal.closed; draw(); const m2 = $('hmsg'); if (m2) m2.textContent = 'Saved.'; }
+    catch (e) { const m2 = $('hmsg'); if (m2) m2.textContent = e.message; }
+  }
+  function wireHub() {
+    const el = $('unit'); gbtn(el.querySelector('.gbtn'));
+    el.querySelectorAll('.hadd').forEach(b => b.onclick = () => { const c = b.closest('.hcard'); pick(c.dataset.g, c.dataset.o); });
+    let drag = null;
+    el.querySelectorAll('.hcard[draggable=true]').forEach(c => c.addEventListener('dragstart', e => { drag = c; e.dataTransfer.setData('text/plain', c.dataset.o); }));
+    const zone = $('myyear'); if (!zone) return;
+    zone.addEventListener('dragover', e => { if (drag) { e.preventDefault(); zone.classList.add('over'); } });
+    zone.addEventListener('dragleave', () => zone.classList.remove('over'));
+    zone.addEventListener('drop', e => { e.preventDefault(); zone.classList.remove('over'); if (drag) pick(drag.dataset.g, drag.dataset.o); drag = null; });
+  }
   function unitTabs() {
-    const list = termUnits(C, term);
-    return list.length ? `<div class="tabs sm" id="utabs">${list.map(u => `<button data-go="t${term}/${u.id}" aria-selected="${u.id === cur}">${esc(u.name)}${(u.terms || []).length > 1 ? ` <span class="tspan">${esc(termLabel(u))}</span>` : ''}</button>`).join('')}</div>` : '';
+    const list = tUnits(term);
+    const op = openPick(term);
+    return list.length || op.length ? `<div class="tabs sm" id="utabs">${list.map(u => `<button data-go="t${term}/${u.id}" aria-selected="${u.id === cur}">${esc(u.name)}${(u.terms || []).length > 1 ? ` <span class="tspan">${esc(termLabel(u))}</span>` : ''}</button>`).join('')}${op.map(p => `<button data-go="hub" aria-selected="false">+ ${esc(p.name)}</button>`).join('')}</div>` : '';
   }
   // Options units: which topic this student has (from the server), the part tabs, and the Choose your topic card.
   const chosen = u => portal && portal.choices && (u.options || []).find(o => o.id === portal.choices[u.id]);
@@ -190,7 +240,7 @@
     if (!SP.user) body = '<p><b>Sign in to choose your topic.</b> Press the Google button below (or at the top right).</p><div class="gbtn"></div>';
     else if (!portal) body = '<p class="wait">Loading…</p>';
     else if (portal.error) body = '<p class="wait">Couldn’t load your topic: ' + esc(portal.error) + '</p>';
-    else body = `<p>Pick the topic you want to study. You choose once; after that, ask your teacher if you want to change.</p>
+    else body = `<p>Pick the topic you want to study. You can change it later on Choose my units, until your teacher closes the choice.</p>
         <div class="opts2">${u.options.map(o => `<div class="opt"><h3>${esc(o.name)}</h3><p>${esc(o.about)}</p>
           <div class="row"><button class="btn pick" data-o="${esc(o.id)}">Choose ${esc(o.name)}</button><a class="btn ghost" href="${esc(SITE_ROOT + o.site)}" target="_blank" rel="noopener">Look at ${esc(o.siteName || 'the site')}</a></div></div>`).join('')}</div>
         <div class="row"><span class="msg" id="cmsg"></span></div>`;
@@ -200,9 +250,9 @@
   function wireChoose(u) {
     $('unit').querySelectorAll('.pick').forEach(b => b.onclick = async () => {
       const o = u.options.find(x => x.id === b.dataset.o), m = $('cmsg');
-      if (!b.dataset.sure) { $('unit').querySelectorAll('.pick').forEach(x => { delete x.dataset.sure; x.textContent = 'Choose ' + u.options.find(y => y.id === x.dataset.o).name; }); b.dataset.sure = 1; b.textContent = 'Yes, choose ' + o.name; m.textContent = 'Press again to confirm. Only your teacher can change it after this.'; return; }
+      if (!b.dataset.sure) { $('unit').querySelectorAll('.pick').forEach(x => { delete x.dataset.sure; x.textContent = 'Choose ' + u.options.find(y => y.id === x.dataset.o).name; }); b.dataset.sure = 1; b.textContent = 'Yes, choose ' + o.name; m.textContent = 'Press again to confirm.'; return; }
       b.disabled = true; m.textContent = 'Saving…';
-      try { const j = await SP.call('choose', { unit: u.id, option: o.id }); portal.choices = j.choices; part[u.id] = 'topic'; draw(); }
+      try { const j = await SP.call('choose', { unit: u.id, option: o.id }); portal.choices = j.choices; part[u.id] = 'content'; draw(); }
       catch (e) { m.textContent = e.message; b.disabled = false; }
     });
   }
@@ -355,15 +405,18 @@
   }
 
   function draw() {
-    $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', cur === 'overview' ? b.dataset.id === 'overview' : b.dataset.id === 't' + term));
+    $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', cur === 'overview' || cur === 'hub' ? b.dataset.id === cur : b.dataset.id === 't' + term));
     $('unit').onclick = null;
     if (cur === 'overview') {
       $('unit').innerHTML = overview();
       $('unit').querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
       return;
     }
+    if (cur === 'hub') { $('unit').innerHTML = hubHtml(); wireHub(); return; }
     if (!(cur in ui)) {
-      $('unit').innerHTML = `<section class="card"><h2>Term ${term}</h2><p>Nothing planned for Term ${term} yet.</p></section>`;
+      const op = openPick(term);
+      $('unit').innerHTML = unitTabs() + (op.length ? op.map(p => `<section class="card"><h2>Term ${term}: ${esc(p.name)}</h2><p>${esc(p.about || '')} You haven’t chosen yet.</p><div class="row"><button class="btn alt" data-go="hub">Choose my units</button></div></section>`).join('') : `<section class="card"><h2>Term ${term}</h2><p>Nothing planned for Term ${term} yet.</p></section>`);
+      $('unit').onclick = e => { const g = e.target.closest('[data-go]'); if (g) go(g.dataset.go); };
       return;
     }
     const U = C.units[ui[cur]], u = viewUnit(U);
@@ -410,6 +463,8 @@
   }
   async function loadPortal() {
     try { portal = await SP.call('portal'); } catch (e) { portal = { error: e.message }; }
+    if (C.picks && (cur === 'hub' || cur === 'overview' || cur === 'term' || (cur in ui && vis().indexOf(C.units[ui[cur]]) < 0))) { if (cur in ui && vis().indexOf(C.units[ui[cur]]) < 0) ({ term, cur } = parse('t' + term)); draw(); return; }
+    if (C.picks && cur in ui && $('utabs') && openPick(term).length) { draw(); return; }
     if (cur in ui) { const U = C.units[ui[cur]], f = $('eframe'), o = U.options && chosen(U);
       // Don't reload the embedded site if the student is reading it and their topic hasn't changed.
       if (U.options) { if (!(f && o && f.dataset.opt === o.id && partOf(U) === 'content')) draw(); } else wireDoc(U); }

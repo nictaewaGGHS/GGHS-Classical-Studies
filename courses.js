@@ -48,6 +48,10 @@
   window.TERMS = [1, 2, 3];
   window.termLabel = u => { const t = u.terms || []; return !t.length ? 'Term not set' : t.length === 1 ? 'Term ' + t[0] : 'Terms ' + t[0] + ' to ' + t[t.length - 1]; };
   window.termUnits = (c, t) => c.units.filter(u => (u.terms || []).indexOf(t) >= 0);
+  // Course selector: which pick group a unit belongs to, and the units a student sees (choices = { groupId: unitId }).
+  // With choices null (not signed in or still loading) every unit shows.
+  window.pickOf = (c, u) => (c.picks || []).find(p => p.units.indexOf(u.id) >= 0);
+  window.myUnits = (c, choices) => choices ? c.units.filter(u => { const p = window.pickOf(c, u); return !p || choices[p.id] === u.id; }) : c.units;
   // Site root (where courses.js lives), so pages in any folder can reach units/<id>/.
   window.SITE_ROOT = (document.currentScript && document.currentScript.src || '').replace(/courses\.js.*$/, '');
   window.unitPath = (u, file) => window.SITE_ROOT + u.folder + file;
@@ -168,11 +172,16 @@
     },
     y13: {
       id: 'y13', year: 'Year 13', title: 'Year 13 Classical Studies', folder: 'y13',
-      overview: 'Placeholder overview. This year we follow the Odyssey through time, look at ancient ideologies, and study Alexander the Great.',
+      overview: 'Placeholder overview. In Term 1 you choose Medusa or the Odyssey through time. In Term 2 everyone studies ideologies, through Greek vase painting or Pompeii. Term 3 is Alexander the Great, for the exam.',
+      // Course selector hub (pilot): picks lists the choices students make on the "Choose my units" tab.
+      // Units in a pick group appear on a student's page only if they picked them; every other unit is compulsory.
+      // A unit with options (Ideologies) also shows its topic choice on the hub.
+      picks: [{ id: 'y13-t1', name: 'Term 1 unit', term: 1, units: ['y13-me', 'y13-ot'], about: 'Choose one unit for Term 1.' }],
       units: [
-        unit('y13-ot', 'Odyssey through Time', 'Odyssey through Time', { terms: [1, 2] }),
-        unit('y13-id', 'Ideologies', 'Ideologies', { terms: [2], folder: 'units/y13-id/', v: 2 }),
-        unit('y13-al', 'Alexander the Great', 'Alexander the Great', { terms: [3] })
+        unit('y13-me', 'Medusa', 'Medusa', { terms: [1], blurb: 'Placeholder: the many faces of Medusa, from monster to symbol.' }),
+        unit('y13-ot', 'Odyssey through Time', 'Odyssey through Time', { terms: [1], blurb: 'Placeholder: Homer’s Odyssey and how it has been retold since.' }),
+        unit('y13-id', 'Ideologies', 'Ideologies', { terms: [2], folder: 'units/y13-id/', v: 2, blurb: 'Compulsory. Study ideas and values through one topic: Greek vase painting or Pompeii.' }),
+        unit('y13-al', 'Alexander the Great', 'Alexander the Great', { terms: [3], assess: null, exam: true, blurb: 'Compulsory. Assessed in the external exam.' })
       ]
     }
   };

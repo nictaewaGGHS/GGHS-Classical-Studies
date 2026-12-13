@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=1"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Teacher · GGHS Classics</title>
-<link rel="stylesheet" href="../common.css?v=12"><script src="../tabs.js?v=1" defer></script>
+<link rel="stylesheet" href="../common.css?v=13"><script src="../tabs.js?v=1" defer></script>
 <style>
 main{max-width:1200px}
 .mk{display:grid;grid-template-columns:130px 1fr auto;gap:10px;align-items:start;margin-top:8px}
@@ -29,7 +29,7 @@ main{max-width:1200px}
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=9"></script>
+<script src="../courses.js?v=10"></script>
 <script src="resources.js?v=3"></script>
 <script src="../stupid-pots/lms.js?v=9"></script>
 <script>
@@ -51,7 +51,7 @@ main{max-width:1200px}
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.id; draw(); } };
   $('views').onclick = e => { const b = e.target.closest('button'); if (b) { view = b.dataset.v; draw(); } };
   function drawTabs() {
-    $('tabs').innerHTML = `<button class="trk" data-id="tracker">Booklet tracker</button>` + C.units.map(u => `<button data-id="${u.id}" title="${esc(termLabel(u))}">${esc(u.name)} <span class="tt">${esc(termLabel(u).replace(/^Terms? /, 'T').replace(' to ', '–'))}</span></button>`).join('');
+    $('tabs').innerHTML = `<button class="trk" data-id="tracker">Booklet tracker</button>` + (C.picks ? `<button class="trk" data-id="choices">Choices</button>` : '') + C.units.map(u => `<button data-id="${u.id}" title="${esc(termLabel(u))}">${esc(u.name)} <span class="tt">${esc(termLabel(u).replace(/^Terms? /, 'T').replace(' to ', '–'))}</span></button>`).join('');
   }
   async function load() {
     if (!SP.user) return;
@@ -94,15 +94,37 @@ main{max-width:1200px}
     });
   }
 
+  // Course selector (pilot): every student's unit picks and topics, with override menus, and open/close per choice.
+  function choicesView() {
+    const groups = (C.picks || []).map(p => ({ id: p.id, name: p.name, opts: p.units.map(id => ({ id, name: C.units.find(u => u.id === id).name })) }))
+      .concat(C.units.filter(u => u.options).map(u => ({ id: u.id, name: u.name + ' topic', opts: u.options.map(o => ({ id: o.id, name: o.name })) })));
+    const ch = {}, closed = D.closed || [];
+    (D.choices || []).filter(c => c.email !== '*').forEach(c => { ch[c.email + '|' + c.unit] = c; });
+    const m = {}; (D.students || []).forEach(x => { if (x.email) m[String(x.email).toLowerCase()] = x.name || x.email; }); people().forEach(p => m[String(p.email).toLowerCase()] = p.name);
+    (D.choices || []).forEach(c => { if (c.email !== '*' && !m[c.email]) m[c.email] = c.name || c.email; });
+    const ps = Object.keys(m).sort((a, b) => String(m[a]).localeCompare(m[b]));
+    out.innerHTML = `<section class="card"><h2>${esc(C.year)}: course choices <span class="ph">Pilot</span></h2>
+      <p>Students pick on <b>Choose my units</b> on their year page and can change their picks while a choice is open. Close a choice to lock everyone’s pick. You can still change any student’s pick here; it saves straight away. Units not listed are compulsory for everyone.</p>
+      <div class="row">${groups.map(g => { const n = o => ps.filter(e => ch[e + '|' + g.id] && ch[e + '|' + g.id].option === o.id).length;
+        return `<div class="card" style="margin:0;flex:1 1 260px"><b>${esc(g.name)}</b><br><span class="sm">${g.opts.map(o => esc(o.name) + ': ' + n(o)).join(' · ')} · not chosen: ${ps.length - g.opts.reduce((a, o) => a + n(o), 0)}</span>
+          <div class="row"><button class="btn ${closed.indexOf(g.id) >= 0 ? 'alt' : 'ghost'} tog" data-g="${g.id}">${closed.indexOf(g.id) >= 0 ? 'Closed: open it' : 'Open: close it'}</button></div></div>`; }).join('')}</div>
+      <p class="msg" id="cmsg"></p>
+      ${ps.length ? `<div style="overflow-x:auto"><table><tr><th>Student</th>${groups.map(g => `<th>${esc(g.name)}</th>`).join('')}</tr>${ps.map(e => `<tr><td>${esc(m[e])}<br><span class="sm">${esc(e)}</span></td>${groups.map(g => { const c = ch[e + '|' + g.id];
+        return `<td><select data-e="${esc(e)}" data-n="${esc(m[e])}" data-g="${g.id}" style="font:16px Arial;padding:5px"><option value="">Not chosen</option>${g.opts.map(o => `<option value="${esc(o.id)}"${c && c.option === o.id ? ' selected' : ''}>${esc(o.name)}</option>`).join('')}</select>${c ? `<br><span class="sm">${esc(c.by)}</span>` : ''}</td>`; }).join('')}</tr>`).join('')}</table></div>` : '<p class="empty">No students have signed in yet.</p>'}</section>`;
+    const save = async (d, msg) => { $('cmsg').textContent = 'Saving…'; try { const j = await SP.call('setchoice', d); D.choices = j.choices; D.closed = j.closed; choicesView(); $('cmsg').textContent = msg; } catch (e) { $('cmsg').textContent = e.message; } };
+    out.querySelectorAll('select[data-g]').forEach(sel => sel.onchange = () => save({ email: sel.dataset.e, name: sel.dataset.n, unit: sel.dataset.g, option: sel.value }, 'Saved.'));
+    out.querySelectorAll('.tog').forEach(b => b.onclick = () => save({ email: '*', unit: b.dataset.g, option: closed.indexOf(b.dataset.g) >= 0 ? '' : 'closed' }, closed.indexOf(b.dataset.g) >= 0 ? 'Opened: students can change their pick.' : 'Closed: students can no longer change their pick.'));
+  }
   function draw() {
     $('years').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', allRes ? b.dataset.y === 'all' : b.dataset.y === C.id));
     $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; allBooklets(); return; }
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === tab));
-    $('views').hidden = tab === 'tracker';
+    $('views').hidden = tab === 'tracker' || tab === 'choices';
     const tu = C.units.find(x => x.id === tab); $('vtopics').hidden = $('vminis').hidden = !(tu && tu.options); if ((view === 'topics' || view === 'minis') && !(tu && tu.options)) view = 'grid';
     $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === view));
     if (!D) return;
     if (tab === 'tracker') return tracker();
+    if (tab === 'choices') return choicesView();
     const u = C.units.find(x => x.id === tab), ss = unitSetsAll(u), aids = unitAssess(u), sas = unitSa(u), multi = ss.length > 1;
     const subs = D.subs.filter(x => x.page === u.id), all = D.mcq.filter(x => x.page === u.id), docs = D.docs.filter(x => aids.indexOf(x.aid) >= 0);
     const setName = aid => { const x = ss.find(y => y.assess === aid); return multi && x ? x.name : 'Assessment Doc'; };
@@ -120,7 +142,7 @@ main{max-width:1200px}
     }
     if (view === 'topics') {
       // Every student who has signed in, with their topic. Changing the menu saves at once.
-      const ch = {}; (D.choices || []).filter(c => c.unit === u.id).forEach(c => ch[c.email] = c);
+      const ch = {}; (D.choices || []).filter(c => c.unit === u.id && c.email !== '*').forEach(c => ch[c.email] = c);
       const m = {}; (D.students || []).forEach(x => { if (x.email) m[String(x.email).toLowerCase()] = x.name || x.email; }); people().forEach(p => m[String(p.email).toLowerCase()] = p.name);
       Object.values(ch).forEach(c => { if (!m[c.email]) m[c.email] = c.name || c.email; });
       const ps = Object.keys(m).sort((a, b) => String(m[a]).localeCompare(m[b]));
