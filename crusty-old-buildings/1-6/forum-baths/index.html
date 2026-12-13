@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Forum Baths · Depth study · Crusty Old Buildings</title>
+<meta name="description" content="Depth study for topic 1.6 of Crusty Old Buildings: the Forum Baths at Pompeii, room by room, the labrum inscription and Vaccula’s brazier, and every photo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+<style>
+/* VOICE: Nic's own classroom voice, calm pages for Year 12 to read and do
+   IDEA: a Pompeian wall: plaster ground, red panels, black dado, ochre trim
+   PICTURE: real photos and plans from the Polygraphia book and the Artus guide
+   COLOUR and TYPE: Pompeian red #8b2e1f, ash black #1b1714, ochre #c9962f on lime plaster; Marcellus titles, Arial reading
+   LAYOUT: brand bar, sticky section pills, hero with photo, card grids, activities beside their pictures */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe6,#17130f);--ink:light-dark(#1b1714,#f1e9dc);--red:#8b2e1f;--hot:light-dark(#8b2e1f,#e27a62);--ochre:#c9962f;--ash:#1b1714;--mute:light-dark(#5e5248,#b8ab9b);--panel:light-dark(#fffaf2,#211b16);--line:light-dark(#d6c8b4,#3d342c);--tint:light-dark(#f7e6d0,#2a2019)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+img{max-width:100%}
+.top{background:var(--ash);color:#f1e9dc;border-bottom:6px solid var(--red)}
+.tin{max-width:1360px;margin:0 auto;padding:12px max(3vw,16px) 10px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.brand{font:22px Marcellus,Georgia,serif;letter-spacing:.5px;color:#f1e9dc;text-decoration:none}
+.brand b{color:var(--ochre);font-weight:400}
+.brand span{display:block;font:13px Arial,sans-serif;color:#b8ab9b;letter-spacing:0}
+.toplinks{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.toplinks a{color:#f1e9dc}
+.secnav{position:sticky;top:0;z-index:10;background:#2a1f19;border-bottom:1px solid #3d342c}
+.secin{max-width:1360px;margin:0 auto;padding:8px max(3vw,16px);display:flex;gap:6px;flex-wrap:wrap}
+.secnav a{color:#f1e9dc;text-decoration:none;font-size:13px;padding:7px 14px;border:1px solid #53463c;border-radius:999px}
+.secnav a:hover{border-color:var(--ochre)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+section{padding:clamp(36px,5vw,64px) 0;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:14px;font-weight:700;color:var(--hot);margin:0 0 6px}
+h1{font:clamp(40px,6vw,68px)/1.02 Marcellus,Georgia,serif;margin:0 0 12px;text-wrap:balance;letter-spacing:-.01em}
+h2{font:clamp(28px,3.4vw,40px)/1.1 Marcellus,Georgia,serif;margin:0 0 10px;text-wrap:balance}
+h3{font:21px/1.2 Marcellus,Georgia,serif;margin:0 0 6px;color:var(--hot)}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:62ch;margin:0 0 18px}
+.def{max-width:72ch;color:var(--mute);margin:0 0 22px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero figure{margin:0}
+.hero img{width:100%;border-radius:14px;display:block;border-bottom:10px solid var(--red)}
+figcaption,.cap{font-size:13px;color:var(--mute);margin-top:6px}
+.hook{background:var(--ash);color:#f1e9dc;border-radius:14px;padding:18px 22px;margin:18px 0 0;border-left:8px solid var(--red)}
+.hook b{color:var(--ochre);font:22px Marcellus,Georgia,serif;display:block;margin-bottom:4px}
+.hook p{margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:30px}
+.facts div{border-top:3px solid var(--red);padding-top:8px}
+.facts b{display:block;font:24px Marcellus,Georgia,serif}
+.facts span{font-size:14px;color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card p{margin:0}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.strip figure{margin:0}
+.strip img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block}
+.recall{margin-top:24px;border:2px dashed var(--red);border-radius:14px;padding:14px 18px;max-width:780px}
+.recall b{display:block;font-size:14px;color:var(--hot)}
+.recall p{margin:4px 0 0;font-size:17px}
+.fbtn,.btn{margin-top:10px;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--red);background:transparent;color:var(--ink);font:700 15px Arial,sans-serif;cursor:pointer}
+.fbtn[aria-expanded=true],.btn.solid{background:var(--red);color:#fff}
+.ans{margin-top:12px;background:var(--panel);border-radius:10px;padding:12px 14px;border-left:4px solid var(--red)}
+.ans p{margin:0}
+@media(prefers-reduced-motion:no-preference){.ans:not([hidden]){animation:flipin .45s ease}@keyframes flipin{from{transform:perspective(600px) rotateX(-80deg);opacity:0}to{transform:none;opacity:1}}}
+.task{background:var(--tint);border-radius:12px;padding:16px 18px;margin-top:20px}
+.task h3{margin-bottom:4px}
+.task p,.task ol{margin:0}
+details{margin-top:10px}
+summary{cursor:pointer;font-weight:700;color:var(--hot);min-height:32px}
+details .ans{margin-top:6px}
+main a{color:var(--hot);font-weight:700}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.foot{padding:28px 0 44px;font-size:13px;color:var(--mute)}
+.foot p{margin:0 0 6px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.secin{flex-wrap:nowrap;overflow-x:auto}.secnav a{flex:none}}
+
+.top .tin{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);gap:18px 28px;align-items:start;padding-top:14px;padding-bottom:14px}
+.brandbox .toplinks{margin-top:10px}
+.lanes{display:grid;gap:8px;min-width:0}
+.lane{border-radius:12px;padding:6px 12px 4px;border:1px solid #4a3d33;overflow-x:auto}
+.lane.p1{background:#8b2e1f;border-color:#b04a36;--lc:#f6e3c7;--lt:#f6e3c7;--cbg:#8b2e1f}
+.lane.p2{background:#1b1714;border-color:#5a4a3c;--lc:#c9962f;--lt:#e9c06a;--cbg:#1b1714}
+.lane.p3{background:#f4efe6;border-color:#d6c8b4;--lc:#1b1714;--lt:#1b1714;--cbg:#f4efe6}
+.lane .lt{display:block;font:700 12px Arial,sans-serif;color:var(--lt);text-decoration:none;margin:0 0 2px}
+.lane a.lt:hover{text-decoration:underline}
+.lrow{position:relative;height:40px;min-width:380px;display:flex}
+.lrow::before{content:"";position:absolute;left:0;right:0;top:13px;height:2px;background:var(--lc);opacity:.55}
+.grp{position:relative;display:flex;flex:var(--g) 1 0}
+.grp:first-child>i{left:auto;right:6px}
+.grp+.grp{border-left:1px dashed color-mix(in srgb,var(--lc) 50%,transparent)}
+.grp>i{position:absolute;left:6px;top:-15px;font:700 10px Arial,sans-serif;font-style:normal;color:var(--lt);opacity:.8}
+.pt{position:relative;flex:1 1 0;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--lt);font:700 11px Arial,sans-serif;padding-top:6px;outline:none}
+.pt::before{content:"";width:14px;height:14px;border-radius:50%;box-sizing:border-box;border:2px solid var(--lc);background:var(--cbg);position:relative;z-index:1}
+.pt.has::before{background:var(--lc)}
+.pt.here::before{width:20px;height:20px;margin-top:-3px;background:#c9962f;border:3px solid #fff3dc;box-shadow:0 0 0 2px #1b1714}
+.pt>b{margin-top:3px;font-weight:700;opacity:.75}.pt.has>b,.pt.here>b{opacity:1}
+.pt .tip{display:none;position:absolute;top:36px;left:50%;transform:translateX(-50%);z-index:30;width:max-content;max-width:240px;background:#fffaf2;color:#1b1714;border:1px solid #1b1714;border-radius:10px;padding:8px 10px;font:400 13px/1.35 Arial,sans-serif;text-align:left;box-shadow:0 6px 18px rgba(0,0,0,.25);white-space:normal}
+.pt .tip b{display:block;font-size:14px}.pt .tip em{color:#8b2e1f;font-style:normal;font-weight:700}
+.pt:hover .tip,.pt:focus-visible .tip{display:block}
+.pt:focus-visible::before{outline:3px solid #c9962f;outline-offset:2px}
+.pt.first .tip{left:0;transform:none}.pt.last .tip{left:auto;right:0;transform:none}
+.lane{overflow:visible}
+@media(max-width:900px){.top .tin{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.lrow{min-width:0}.pt{font-size:10px}.pt .tip{display:none!important}.grp>i{display:none}}
+
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:start}
+.planbox{position:relative;max-width:440px;margin:0 auto;width:100%}
+.planbox img{display:block;width:100%;border-radius:8px}
+.slot{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;background:#f6dcb8;border:2px dashed var(--red);border-radius:6px;color:#1b1714;font:700 12px/1.1 Arial,sans-serif;cursor:pointer;padding:0 2px;text-align:center;min-height:24px}
+.slot.hover,.slot:focus-visible{background:#ffe9a8;outline:none;border-style:solid}
+.slot.filled{border-style:solid;background:#fff3dc}
+.slot.ok{border-color:#2f7d32;background:#dff1dc}.slot.no{border-color:#b3261e;background:#f8dcd8}
+.side{position:sticky;top:72px}
+.bank{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border-radius:12px;background:var(--tint);margin:12px 0;min-height:60px}
+.chip{min-height:44px;padding:6px 14px;border-radius:999px;border:2px solid var(--ink);background:var(--panel);color:var(--ink);font:700 15px/1.2 Arial,sans-serif;cursor:pointer;user-select:none}
+.chip.sel{background:var(--red);border-color:var(--red);color:#fff}
+.chip.ok{border-color:#2f7d32;box-shadow:0 0 0 3px #2f7d3255}.chip.no{border-color:#b3261e;box-shadow:0 0 0 3px #b3261e55}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.msg{font-weight:700;min-height:1.6em;margin:8px 0 0}
+.bins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.bin{border:2px dashed var(--red);border-radius:12px;padding:10px;min-height:130px;background:var(--panel);cursor:pointer;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
+.bin h4{width:100%;margin:0 0 4px;font:19px Marcellus,Georgia,serif}
+.bin:focus-visible{outline:3px solid var(--ochre)}
+.walk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.walk .card img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;display:block;margin-bottom:10px}
+.ad{font:20px/1.5 Marcellus,Georgia,serif;background:var(--ash);color:#f1e9dc;border-left:10px solid var(--red);border-radius:12px;padding:22px 26px;margin:0}
+.ad cite{display:block;font:13px Arial,sans-serif;color:#b8ab9b;margin-top:10px;font-style:normal}
+.prose{max-width:70ch}
+.prose p{margin:0 0 14px}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.two figure{margin:0 0 14px}.two img{width:100%;border-radius:10px;display:block}
+.abcd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.abcd .card{position:relative}
+.abcd img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;display:block}
+.L{position:absolute;left:26px;top:26px;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 18px Arial}
+.abcd p{margin:10px 0 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:st;margin-top:16px}
+.steps .card{counter-increment:st}
+.steps h3::before{content:"Step " counter(st) ": "}
+.words{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:10px 0 0}
+.words li{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;font-size:14px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.links a{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;color:var(--ink)}
+.links a b{display:block;font:20px Marcellus,Georgia,serif;color:var(--hot)}
+.links a span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.stage,.two{grid-template-columns:minmax(0,1fr)}.side{position:static}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.abcd,.bins,.steps{grid-template-columns:minmax(0,1fr)}.slot{font-size:10px;min-height:20px}}
+
+.stage.map{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.planbox.wide{max-width:none}
+.planbox.wide .slot{font-size:11px;min-height:20px}
+.tl{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.tl li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--red);border-radius:10px;padding:10px 14px}
+.tl b{font:18px Marcellus,Georgia,serif;color:var(--hot)}
+.order{list-style:none;counter-reset:o;padding:0;margin:12px 0;display:grid;gap:8px;min-height:60px}
+.order li{counter-increment:o}
+.order button{width:100%;text-align:left;min-height:48px;padding:8px 14px 8px 50px;position:relative;border-radius:10px;border:2px solid var(--ink);background:var(--panel);color:var(--ink);font:700 15px/1.3 Arial,sans-serif;cursor:pointer}
+.order button::before{content:counter(o);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:14px}
+.order button.ok{border-color:#2f7d32;box-shadow:0 0 0 3px #2f7d3255}.order button.no{border-color:#b3261e;box-shadow:0 0 0 3px #b3261e55}
+.bank.col{flex-direction:column}.bank.col .chip{text-align:left;border-radius:12px}
+.src{font:19px/1.5 Marcellus,Georgia,serif;background:var(--ash);color:#f1e9dc;border-left:10px solid var(--red);border-radius:12px;padding:20px 24px;margin:0 0 16px}
+.src cite{display:block;font:13px Arial,sans-serif;color:#b8ab9b;margin-top:10px;font-style:normal}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+.slider{margin:18px 0 6px}
+.slider .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:0;border-radius:12px;background:#1b1714;scrollbar-width:none}
+.slider .track::-webkit-scrollbar{display:none}
+.slider figure{flex:0 0 100%;scroll-snap-align:start;margin:0;display:flex;flex-direction:column}
+.slider img{width:100%;height:min(64vh,540px);object-fit:contain;display:block;background:#1b1714}
+.slider figcaption{color:#f3ece0;padding:10px 16px 14px;font-size:14px;line-height:1.45;min-height:3.2em}
+.slider figcaption small{display:block;color:#c9b99b;font-size:12px;margin-top:3px}
+.slider .snav{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.slider .count{font-weight:bold;min-width:70px;text-align:center}
+.slider .thumbs{display:flex;gap:6px;overflow-x:auto;margin-top:10px;padding-bottom:4px}
+.slider .thumbs button{flex:0 0 auto;border:2px solid transparent;border-radius:6px;padding:0;background:none;cursor:pointer;opacity:.65}
+.slider .thumbs button[aria-current="true"]{border-color:#8b2e1f;opacity:1}
+.slider .thumbs img{width:72px;height:50px;object-fit:cover;border-radius:4px;display:block}
+.slider img[src*="/ow_"]{object-fit:scale-down}
+figure img[src*="/ow_"]{width:auto;max-width:100%;max-height:440px;margin:0 auto;display:block}
+.crumb{font-size:14px;margin:18px 0 0}.crumb a{color:#8b2e1f;font-weight:bold}
+.key{columns:2 220px;column-gap:24px;padding-left:0;list-style:none;margin:10px 0}.key li{break-inside:avoid;margin:0 0 6px}.key b{color:#8b2e1f;display:inline-block;min-width:1.6em}
+.plan2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media (max-width:760px){.plan2{grid-template-columns:1fr}}
+.debate{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px}
+.debate .card{border-top:4px solid #c9962f}
+</style></head><body>
+<header class="top"><div class="tin"><div class="brandbox"><a class="brand" href="../../index.html">GGHS <b>Classics</b> · Crusty Old Buildings<span>Pompeii: Architecture, Art and Social Life · Level 2</span></a>
+<nav class="toplinks" aria-label="Site"><a href="../../index.html">Unit home</a><a href="../../../y12/">Year 12</a></nav></div><nav class="lanes" aria-label="Where this page sits in Crusty Old Buildings"><div class="lane p1"><a class="lt" href="../../1-1/index.html">Path 1 · Public Architecture</a><div class="lrow"><div class="grp" style="--g:8"><a class="pt first has" href="../../1-1/index.html" aria-label="1.1 Campania and the Eruption, open this page"><b>1.1</b><span class="tip"><b>1.1 Campania and the Eruption</b>Outline the setting of Pompeii and what happened in AD 79<br><em>Open this page</em></span></a><a class="pt has" href="../../1-2/index.html" aria-label="1.2 Digging Up Pompeii, open this page"><b>1.2</b><span class="tip"><b>1.2 Digging Up Pompeii</b>Explain how the site was excavated and what that means for the evidence<br><em>Open this page</em></span></a><a class="pt has" href="../../1-3/index.html" aria-label="1.3 Building Materials and Techniques, open this page"><b>1.3</b><span class="tip"><b>1.3 Building Materials and Techniques</b>Explain how construction techniques enabled Pompeian buildings<br><em>Open this page</em></span></a><a class="pt has" href="../../1-4/index.html" aria-label="1.4 The Forum: Politics, Law and Trade, open this page"><b>1.4</b><span class="tip"><b>1.4 The Forum: Politics, Law and Trade</b>Explain how the Forum&#x27;s buildings served government, justice and commerce<br><em>Open this page</em></span></a><a class="pt has" href="../../1-5/index.html" aria-label="1.5 Temples and Public Religion, open this page"><b>1.5</b><span class="tip"><b>1.5 Temples and Public Religion</b>Describe the temples of Pompeii and the gods they served<br><em>Open this page</em></span></a><span class="pt here" tabindex="0" aria-label="1.6 The Baths, you are here" aria-current="page"><b>1.6</b><span class="tip"><b>1.6 The Baths</b>Describe the design of Pompeii&#x27;s baths and the role of bathing in daily life<br><em>You are here</em></span></span><a class="pt has" href="../../1-7/index.html" aria-label="1.7 Theatres, Palaestrae and the Amphitheatre, open this page"><b>1.7</b><span class="tip"><b>1.7 Theatres, Palaestrae and the Amphitheatre</b>Explain how entertainment buildings reflected and reinforced rank<br><em>Open this page</em></span></a><a class="pt last has" href="../../1-8/index.html" aria-label="1.8 Streets, Shops and Tombs, open this page"><b>1.8</b><span class="tip"><b>1.8 Streets, Shops and Tombs</b>Explain what everyday commercial buildings and tombs show about ordinary Pompeians<br><em>Open this page</em></span></a></div></div></div><div class="lane p2"><a class="lt" href="../../2-4/index.html">Path 2 · Private Architecture</a><div class="lrow"><div class="grp" style="--g:8"><span class="pt first" tabindex="0" aria-label="2.1 The Roman Domus, coming soon"><b>2.1</b><span class="tip"><b>2.1 The Roman Domus</b>Label the parts of a Pompeian house and explain each room&#x27;s purpose<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.2 Early Atrium Houses, coming soon"><b>2.2</b><span class="tip"><b>2.2 Early Atrium Houses</b>Describe the traditional atrium house<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.3 The House of the Faun, coming soon"><b>2.3</b><span class="tip"><b>2.3 The House of the Faun</b>Explain how the largest house in Pompeii displayed its owner&#x27;s status<br><em>Coming soon</em></span></span><a class="pt has" href="../../2-4/index.html" aria-label="2.4 The House of Pansa: an Insula, open this page"><b>2.4</b><span class="tip"><b>2.4 The House of Pansa: an Insula</b>Explain how one block housed rich and poor together<br><em>Open this page</em></span></a><span class="pt" tabindex="0" aria-label="2.5 Peristyle Houses, coming soon"><b>2.5</b><span class="tip"><b>2.5 Peristyle Houses</b>Explain how Greek-style gardens and dining rooms changed the house<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.6 Family Rooms, coming soon"><b>2.6</b><span class="tip"><b>2.6 Family Rooms</b>Describe what rooms tell us about women and children<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="2.7 The House of the Vettii, coming soon"><b>2.7</b><span class="tip"><b>2.7 The House of the Vettii</b>Analyse how freedmen used a house to claim status<br><em>Coming soon</em></span></span><span class="pt last" tabindex="0" aria-label="2.8 Garden Houses and Villas, coming soon"><b>2.8</b><span class="tip"><b>2.8 Garden Houses and Villas</b>Compare villas built for leisure with working villas<br><em>Coming soon</em></span></span></div></div></div><div class="lane p3"><span class="lt">Path 3 · Art Works</span><div class="lrow"><div class="grp" style="--g:5"><i>Mosaics</i><span class="pt first" tabindex="0" aria-label="3.1 How Mosaics Were Made, coming soon"><b>3.1</b><span class="tip"><b>3.1 How Mosaics Were Made</b>Explain the main mosaic techniques<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.2 Floors That Speak, coming soon"><b>3.2</b><span class="tip"><b>3.2 Floors That Speak</b>Explain how mosaics marked and decorated rooms<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.3 The Nilotic Mosaic, coming soon"><b>3.3</b><span class="tip"><b>3.3 The Nilotic Mosaic</b>Describe how the mosaic creates a scene of Egypt<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.4 The Alexander Mosaic, coming soon"><b>3.4</b><span class="tip"><b>3.4 The Alexander Mosaic</b>Analyse the composition and meaning of the Alexander Mosaic<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.5 People in Mosaic, coming soon"><b>3.5</b><span class="tip"><b>3.5 People in Mosaic</b>Explain how mosaic portraits and scenes present real and theatrical people<br><em>Coming soon</em></span></span></div><div class="grp" style="--g:6"><i>Frescoes</i><span class="pt" tabindex="0" aria-label="3.6 Fresco Technique, coming soon"><b>3.6</b><span class="tip"><b>3.6 Fresco Technique</b>Explain how a Pompeian fresco was made<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.7 The Four Styles, coming soon"><b>3.7</b><span class="tip"><b>3.7 The Four Styles</b>Identify and describe the four Pompeian styles<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.8 Myth on the Walls, coming soon"><b>3.8</b><span class="tip"><b>3.8 Myth on the Walls</b>Interpret the messages of the key mythological paintings<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.9 Landscapes and Sacred Scenes, coming soon"><b>3.9</b><span class="tip"><b>3.9 Landscapes and Sacred Scenes</b>Explain how painters created space and atmosphere<br><em>Coming soon</em></span></span><span class="pt" tabindex="0" aria-label="3.10 Terentius Neo and his Wife, coming soon"><b>3.10</b><span class="tip"><b>3.10 Terentius Neo and his Wife</b>Explain how a portrait presents a couple&#x27;s identity and status<br><em>Coming soon</em></span></span><span class="pt last" tabindex="0" aria-label="3.11 The Villa of the Mysteries Frieze, coming soon"><b>3.11</b><span class="tip"><b>3.11 The Villa of the Mysteries Frieze</b>Evaluate competing interpretations of the Dionysiac frieze<br><em>Coming soon</em></span></span></div></div></div></nav></div></header>
+<main class="wrap"><p class="crumb"><a href="../index.html">&#8592; 1.6 The Baths</a> · Depth study</p><section id="overview"><div class="hero"><div>
+<p class="eyebrow">Depth study · 1.6 The Baths</p>
+<h1>The Forum Baths</h1>
+<p class="lead">Describe the Forum Baths and explain what their decoration and inscriptions show about public life in the Roman colony.</p>
+<div class="hook"><b>Baths with a Pun</b><p>Now, in the warm room of the Forum Baths stood a big bronze brazier, given by a man called Marcus Nigidius Vaccula. “Vaccula” means “little cow”. And what is decorating his brazier? Little cows. Pause. Think about that for a moment: a rich Pompeian made a public gift and turned his own name into a joke on it. The Forum Baths are full of moments like this, where you can see the people behind the building.</p></div>
+</div><figure><img src="../../img/s1_p051_01.jpg" alt="The men’s warm room (tepidarium) of the Forum Baths, with its stucco ceiling and figures between the niches. Polygraphia p 51." loading="lazy"><figcaption>The men’s warm room (tepidarium) of the Forum Baths, with its stucco ceiling and figures between the niches. Polygraphia p 51.</figcaption></figure></div>
+<div class="facts"><div><b>c. 80 BC</b><span>built by the new colony</span></div><div><b>public</b><span>money paid for them</span></div><div><b>5,250</b><span>sesterces for one marble basin</span></div><div><b>12</b><span>bathers in the hot pool at once</span></div><div><b>2</b><span>suites, one furnace</span></div></div>
+</section>
+
+<section id="plan"><h2>The plan</h2><p class="def">Locate the main parts of the baths.</p>
+<div class="plan2"><div><figure><img src="../../img/ow_forumbaths_03.jpg" alt="Plan of the Forum Baths: men’s suite yellow, women’s pink, furnace blue. Old website notes." loading="lazy"><figcaption>Plan of the Forum Baths: men’s suite yellow, women’s pink, furnace blue. Old website notes.</figcaption></figure></div>
+<div><ul class="key"><li><b>A, B, C</b> Men’s entrances</li><li><b>D</b> Women’s entrance</li><li><b>E</b> Service entrance to the furnace</li><li><b>F</b> Men’s changing room</li><li><b>G</b> Palaestra</li><li><b>H</b> Warm room</li><li><b>I</b> Hot room</li><li><b>J</b> Cold room</li><li><b>K, L, M, N</b> Women’s changing, cold, warm and hot rooms</li></ul></div></div>
+<div class="prose"><p>So, the Forum Baths were built just north of the Forum in the first years of the Roman colony, around 80 BC, with public money, by a duovir and two aediles. They copied the older Stabian Baths on a smaller scale: a small palaestra with colonnades on three sides, a row of vaulted rooms from cold to hot, a furnace in the middle serving both suites, and shops all round the outside to earn rent and catch the bathers’ trade. A cookshop and a wine bar were close by. Water came from a reservoir across the street.</p></div>
+</section>
+
+<section id="rooms"><h2>The rooms</h2><p class="def">Describe the features and decoration of each room.</p>
+<div class="cards"><div class="card"><h3>The Changing Room</h3><p>White mosaic floor with a black border, benches on three sides (with another bench outside for waiting slaves), a shelf for clothes, and a glazed window high in the end wall.</p></div><div class="card"><h3>The Cold Room</h3><p>Round, with a stepped plunge pool and four little niches. Garden paintings on the walls in blue-green and yellow, a red frieze of animals, a blue dome and a window.</p></div><div class="card"><h3>The Warm Room</h3><p>Heated only by Vaccula’s bronze brazier. Niches for oils and bathing gear, separated by clay male figures (<i>telamones</i>) holding up the cornice. After AD 62 the ceiling got rich stucco with gods and myths.</p></div><div class="card"><h3>The Hot Room</h3><p>The biggest room, with a half-domed apse and window. The apse holds a huge marble basin; the other end, a hot pool for a dozen bathers on a bench. Hollow floor and walls, ribbed stucco ceiling.</p></div><div class="card"><h3>The Women’s Suite</h3><p>Entered from its own street door: changing room, cold, warm and hot rooms, all smaller, with no access to the palaestra.</p></div><div class="card"><h3>Behind the Scenes</h3><p>The furnace had its own entrance from the street for fuel. A sewer took waste water and the latrines’ waste out of town. Slaves climbed onto the roof to open vents.</p></div></div>
+<figure><img src="../../img/s1_p052_01.jpg" alt="The hot room: the half-dome, the window and the marble basin (labrum). Polygraphia p 52." loading="lazy"><figcaption>The hot room: the half-dome, the window and the marble basin (labrum). Polygraphia p 52.</figcaption></figure>
+</section>
+
+<section id="sources"><h2>Reading the evidence: the basin and the brazier</h2>
+<div class="two"><div><blockquote class="src">“Gnaeus Melissaeus Aper, son of Gnaeus, and Marcus Staius Rufus, son of Marcus, duoviri with judicial power for the second time, had this basin made with public money, by decree of the councillors. It cost 5,250 sesterces.”<cite>Inscription round the rim of the marble basin in the hot room (AD 3–4). Our own translation.</cite></blockquote></div>
+<div class="prose"><h3>So what does this show us?</h3><p>Well, here the magistrates spent public money, not their own, and still put their names on it. And they told everyone the price. 5,250 sesterces was a lot: a soldier earned about 900 a year. So bathers splashing their faces in the hot room were reminded who had looked after them, and how generously. The brazier was the opposite: a private gift from Vaccula, a rich manufacturer, who could not resist the cow pun. Between them, the basin and the brazier show the two ways the town got its facilities: public money spent by officials, and private generosity from people who wanted to be noticed.</p></div></div>
+<div class="task"><h3>Questions</h3>
+<details><summary>1. Why would the new Roman colony build baths so close to the Forum?</summary><div class="ans"><p>Baths were a key part of Roman town life. Building them right by the Forum, with public money, showed the colony bringing Roman comfort and culture to Pompeii, and made the area around the Forum a full day out: business, then bathing.</p></div></details>
+<details><summary>2. Why were shops built round the outside of the baths?</summary><div class="ans"><p>To earn rent for the town and to sell food, drink and bathing supplies to bathers and their slaves.</p></div></details></div>
+<div class="recall"><b>Please recall</b><p>What were the telamones in the warm room?</p><button class="fbtn" aria-expanded="false" aria-controls="r1">Show answer</button><div class="ans" id="r1" hidden><p>Clay male figures, coated in stucco, standing between the niches and holding up the cornice like columns.</p></div></div>
+</section>
+
+<section id="photos"><h2>All the photos</h2><p class="def">From the changing room through the routine. Every photo of the Forum Baths from our sources.</p>
+<div class="slider" id="sl_forumbaths" aria-roledescription="carousel" aria-label="The Forum Baths"><h3>The Forum Baths</h3>
+<div class="track" tabindex="0"><figure><img src="../../img/s1_p048_01.jpg" alt="Plan of the Forum Baths." loading="lazy"><figcaption>Plan of the Forum Baths.<small>Polygraphia p 48</small></figcaption></figure><figure><img src="../../img/ow_forumbaths_03.jpg" alt="Plan with letters for every room." loading="lazy"><figcaption>Plan with letters for every room.<small>Old ad79eruption website notes</small></figcaption></figure><figure><img src="../../img/ow_forumbaths_06.jpg" alt="The men’s entrance from the street." loading="lazy"><figcaption>The men’s entrance from the street.<small>Old ad79eruption website notes (photo © Jackie and Bob Dunn)</small></figcaption></figure><figure><img src="../../img/ow_forumbaths_04.jpg" alt="The palaestra, planted as a garden today." loading="lazy"><figcaption>The palaestra, planted as a garden today.<small>Old ad79eruption website notes (photo © Jackie and Bob Dunn)</small></figcaption></figure><figure><img src="../../img/ow_forumbaths_01.jpg" alt="The colonnade of the palaestra." loading="lazy"><figcaption>The colonnade of the palaestra.<small>Old ad79eruption website notes (photo © Jackie and Bob Dunn)</small></figcaption></figure><figure><img src="../../img/s1_p049_01.jpg" alt="The men’s changing room. The warm room is to the left." loading="lazy"><figcaption>The men’s changing room. The warm room is to the left.<small>Polygraphia p 49</small></figcaption></figure><figure><img src="../../img/s1_p049_02.jpg" alt="The changing room, with the passage to the palaestra on the left and the cold room on the right." loading="lazy"><figcaption>The changing room, with the passage to the palaestra on the left and the cold room on the right.<small>Polygraphia p 49</small></figcaption></figure><figure><img src="../../img/ow_forumbaths_05.jpg" alt="The men’s changing room." loading="lazy"><figcaption>The men’s changing room.<small>Old ad79eruption website notes (photo © Jackie and Bob Dunn)</small></figcaption></figure><figure><img src="../../img/s1_p050_01.jpg" alt="The domed cold room." loading="lazy"><figcaption>The domed cold room.<small>Polygraphia p 50</small></figcaption></figure><figure><img src="../../img/s1_p050_02.jpg" alt="Niches in the cold room above the pool." loading="lazy"><figcaption>Niches in the cold room above the pool.<small>Polygraphia p 50</small></figcaption></figure><figure><img src="../../img/ow_forumbaths_07.jpg" alt="The cold room: niches and plunge pool." loading="lazy"><figcaption>The cold room: niches and plunge pool.<small>Old ad79eruption website notes (photo © Jackie and Bob Dunn)</small></figcaption></figure><figure><img src="../../img/s1_p050_03.jpg" alt="The round plunge pool in the cold room." loading="lazy"><figcaption>The round plunge pool in the cold room.<small>Polygraphia p 50</small></figcaption></figure><figure><img src="../../img/ow_forumbaths_09.jpg" alt="The red frieze of animals in the cold room." loading="lazy"><figcaption>The red frieze of animals in the cold room.<small>Old ad79eruption website notes</small></figcaption></figure><figure><img src="../../img/s1_p051_01.jpg" alt="The men’s warm room, with its decorated ceiling." loading="lazy"><figcaption>The men’s warm room, with its decorated ceiling.<small>Polygraphia p 51</small></figcaption></figure><figure><img src="../../img/ow_forumbaths_08.jpg" alt="The warm room: niches with telamones, and the stucco ceiling." loading="lazy"><figcaption>The warm room: niches with telamones, and the stucco ceiling.<small>Old ad79eruption website notes</small></figcaption></figure><figure><img src="../../img/s1_p051_02.jpg" alt="The row of niches and telamones in the warm room." loading="lazy"><figcaption>The row of niches and telamones in the warm room.<small>Polygraphia p 51</small></figcaption></figure><figure><img src="../../img/s1_p051_03.jpg" alt="The warm room seen from the doorway." loading="lazy"><figcaption>The warm room seen from the doorway.<small>Polygraphia p 51</small></figcaption></figure><figure><img src="../../img/s1_p052_01.jpg" alt="The hot room: half-dome, window and marble basin." loading="lazy"><figcaption>The hot room: half-dome, window and marble basin.<small>Polygraphia p 52</small></figcaption></figure><figure><img src="../../img/ow_forumbaths_10.jpg" alt="The marble basin in the apse of the hot room." loading="lazy"><figcaption>The marble basin in the apse of the hot room.<small>Old ad79eruption website notes</small></figcaption></figure><figure><img src="../../img/ow_forumbaths_13.jpg" alt="The rim of the basin, with its inscription." loading="lazy"><figcaption>The rim of the basin, with its inscription.<small>Old ad79eruption website notes</small></figcaption></figure><figure><img src="../../img/s1_p052_02.jpg" alt="The marble hot pool, big enough for twelve bathers." loading="lazy"><figcaption>The marble hot pool, big enough for twelve bathers.<small>Polygraphia p 52</small></figcaption></figure><figure><img src="../../img/ow_forumbaths_02.jpg" alt="The marble hot pool with its bench." loading="lazy"><figcaption>The marble hot pool with its bench.<small>Old ad79eruption website notes (photo © Jackie and Bob Dunn)</small></figcaption></figure><figure><img src="../../img/ow_forumbaths_11.jpg" alt="A room in the women’s suite." loading="lazy"><figcaption>A room in the women’s suite.<small>Old ad79eruption website notes (photo © Jackie and Bob Dunn)</small></figcaption></figure><figure><img src="../../img/ow_forumbaths_12.jpg" alt="The outside of the baths, with the shops." loading="lazy"><figcaption>The outside of the baths, with the shops.<small>Old ad79eruption website notes (photo © Jackie and Bob Dunn)</small></figcaption></figure></div>
+<div class="snav"><button class="btn" data-act="prev" aria-label="Previous photo">&#8592; Back</button><span class="count" aria-live="polite"></span><button class="btn solid" data-act="next" aria-label="Next photo">Next &#8594;</button><span class="cap">Swipe, use the arrows, or tap a thumbnail.</span></div>
+<div class="thumbs"><button aria-label="Photo 1"><img src="../../img/s1_p048_01.jpg" alt="" loading="lazy"></button><button aria-label="Photo 2"><img src="../../img/ow_forumbaths_03.jpg" alt="" loading="lazy"></button><button aria-label="Photo 3"><img src="../../img/ow_forumbaths_06.jpg" alt="" loading="lazy"></button><button aria-label="Photo 4"><img src="../../img/ow_forumbaths_04.jpg" alt="" loading="lazy"></button><button aria-label="Photo 5"><img src="../../img/ow_forumbaths_01.jpg" alt="" loading="lazy"></button><button aria-label="Photo 6"><img src="../../img/s1_p049_01.jpg" alt="" loading="lazy"></button><button aria-label="Photo 7"><img src="../../img/s1_p049_02.jpg" alt="" loading="lazy"></button><button aria-label="Photo 8"><img src="../../img/ow_forumbaths_05.jpg" alt="" loading="lazy"></button><button aria-label="Photo 9"><img src="../../img/s1_p050_01.jpg" alt="" loading="lazy"></button><button aria-label="Photo 10"><img src="../../img/s1_p050_02.jpg" alt="" loading="lazy"></button><button aria-label="Photo 11"><img src="../../img/ow_forumbaths_07.jpg" alt="" loading="lazy"></button><button aria-label="Photo 12"><img src="../../img/s1_p050_03.jpg" alt="" loading="lazy"></button><button aria-label="Photo 13"><img src="../../img/ow_forumbaths_09.jpg" alt="" loading="lazy"></button><button aria-label="Photo 14"><img src="../../img/s1_p051_01.jpg" alt="" loading="lazy"></button><button aria-label="Photo 15"><img src="../../img/ow_forumbaths_08.jpg" alt="" loading="lazy"></button><button aria-label="Photo 16"><img src="../../img/s1_p051_02.jpg" alt="" loading="lazy"></button><button aria-label="Photo 17"><img src="../../img/s1_p051_03.jpg" alt="" loading="lazy"></button><button aria-label="Photo 18"><img src="../../img/s1_p052_01.jpg" alt="" loading="lazy"></button><button aria-label="Photo 19"><img src="../../img/ow_forumbaths_10.jpg" alt="" loading="lazy"></button><button aria-label="Photo 20"><img src="../../img/ow_forumbaths_13.jpg" alt="" loading="lazy"></button><button aria-label="Photo 21"><img src="../../img/s1_p052_02.jpg" alt="" loading="lazy"></button><button aria-label="Photo 22"><img src="../../img/ow_forumbaths_02.jpg" alt="" loading="lazy"></button><button aria-label="Photo 23"><img src="../../img/ow_forumbaths_11.jpg" alt="" loading="lazy"></button><button aria-label="Photo 24"><img src="../../img/ow_forumbaths_12.jpg" alt="" loading="lazy"></button></div></div>
+</section><section aria-labelledby="more"><h2 id="more">More depth studies for 1.6</h2><div class="links"><a href="../stabian-baths/index.html"><b>The Stabian Baths</b><span>The oldest baths, room by room.</span></a><a href="../central-sarno/index.html"><b>The Central and Sarno Baths</b><span>New designs still being built in AD 79.</span></a><a href="../suburban-baths/index.html"><b>The Suburban Baths</b><span>A private spa with a sea view.</span></a><a href="../index.html"><b>Back to 1.6 The Baths</b><span>The overview page for this topic.</span></a></div></section></main><footer class="wrap foot"><p>Images: Pompeii: Public Architecture; Domestic Architecture (Polygraphia, 2012); Old ad79eruption website notes (photos as credited). Facts synthesised from these and the unit’s other sources.</p><p>Gisborne Girls’ High School · Classical Studies · Crusty Old Buildings</p></footer>
+<script>{
+for(const b of document.querySelectorAll('.fbtn')){b.addEventListener('click',()=>{const a=document.getElementById(b.getAttribute('aria-controls'));const open=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!open));a.hidden=open;b.textContent=open?'Show answer':'Hide answer';});}
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuffle=(a,seed)=>{const b=a.slice();let s=seed;for(let i=b.length-1;i>0;i--){s=s*16807%2147483647;const j=s%(i+1);[b[i],b[j]]=[b[j],b[i]];}return b;};
+const act=(root,a)=>root.querySelector(`[data-act="${a}"]`);
+document.querySelectorAll('.cmp-label').forEach((root,ri)=>{
+ const slots=[...root.querySelectorAll('.slot')],bank=root.querySelector('.bank'),msg=root.querySelector('.msg'),words=slots.map(s=>s.dataset.a);let sel=null;
+ const draw=()=>{const left=shuffle(words,7+ri);for(const u of slots.map(s=>s.dataset.v).filter(Boolean)){const i=left.indexOf(u);if(i>-1)left.splice(i,1);}
+  bank.innerHTML=left.map(w=>`<button class="chip${w===sel?' sel':''}" data-w="${esc(w)}">${esc(w)}</button>`).join('')||'<span class="cap">All words placed. Now check your labels.</span>';
+  for(const c of bank.querySelectorAll('.chip'))c.addEventListener('click',()=>{sel=sel===c.dataset.w?null:c.dataset.w;draw();});};
+ slots.forEach((s,i)=>s.addEventListener('click',()=>{for(const t of slots)t.classList.remove('ok','no');msg.textContent='';
+  if(sel){s.dataset.v=sel;s.textContent=sel;s.classList.add('filled');s.setAttribute('aria-label','Label '+(i+1)+': '+sel);sel=null;}
+  else if(s.dataset.v){delete s.dataset.v;s.textContent='';s.classList.remove('filled');s.setAttribute('aria-label','Empty label '+(i+1));}draw();}));
+ act(root,'check').addEventListener('click',()=>{let n=0;for(const s of slots){s.classList.remove('ok','no');if(s.dataset.v){const ok=s.dataset.v===s.dataset.a;s.classList.add(ok?'ok':'no');if(ok)n++;}}msg.textContent=`${n} of ${slots.length} correct.`+(n===slots.length?' Ka pai! Every label in the right place.':' Tap a red box to take its word back.');});
+ act(root,'reset').addEventListener('click',()=>{for(const s of slots){delete s.dataset.v;s.textContent='';s.classList.remove('filled','ok','no');}sel=null;msg.textContent='';draw();});
+ act(root,'show').addEventListener('click',()=>{for(const s of slots){s.dataset.v=s.dataset.a;s.textContent=s.dataset.a;s.classList.add('filled','ok');s.classList.remove('no');}sel=null;msg.textContent='All answers shown.';draw();});
+ draw();});
+document.querySelectorAll('.cmp-sort').forEach((root,ri)=>{
+ const D=JSON.parse(root.querySelector('script').textContent),R=D.items,bank=root.querySelector('.bank'),bins=[...root.querySelectorAll('.bin')],msg=root.querySelector('.msg');let place={},sel=null;
+ const keys=shuffle(Object.keys(R),3+ri);
+ const draw=()=>{bank.innerHTML=keys.filter(k=>!place[k]).map(k=>`<button class="chip${k===sel?' sel':''}" data-k="${esc(k)}">${esc(k)}</button>`).join('')||'<span class="cap">All placed.</span>';
+  for(const b of bins){b.querySelectorAll('.chip').forEach(c=>c.remove());for(const k of keys)if(place[k]===b.dataset.g)b.insertAdjacentHTML('beforeend',`<button class="chip" data-k="${esc(k)}">${esc(k)}</button>`);}
+  for(const c of bank.querySelectorAll('.chip'))c.addEventListener('click',ev=>{ev.stopPropagation();sel=sel===c.dataset.k?null:c.dataset.k;draw();});
+  for(const b of bins)for(const c of b.querySelectorAll('.chip'))c.addEventListener('click',ev=>{ev.stopPropagation();delete place[c.dataset.k];msg.textContent='';draw();});};
+ const drop=b=>{if(sel){place[sel]=b.dataset.g;sel=null;msg.textContent='';draw();}};
+ for(const b of bins){b.addEventListener('click',()=>drop(b));b.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();drop(b);}});}
+ act(root,'check').addEventListener('click',()=>{let n=0,m=0;for(const b of bins)for(const c of b.querySelectorAll('.chip')){m++;const ok=R[c.dataset.k]===b.dataset.g;c.classList.add(ok?'ok':'no');if(ok)n++;}msg.textContent=`${n} of the ${m} you placed match the usual answer`+(m<keys.length?` (${keys.length-m} still to place). `:'. ')+D.note;});
+ act(root,'reset').addEventListener('click',()=>{place={};sel=null;msg.textContent='';draw();});
+ draw();});
+document.querySelectorAll('.cmp-order').forEach((root,ri)=>{
+ const RIGHT=JSON.parse(root.querySelector('script').textContent),bank=root.querySelector('.bank'),ord=root.querySelector('.order'),msg=root.querySelector('.msg');let picked=[];
+ const mix=shuffle(RIGHT,5+ri);
+ const draw=()=>{bank.innerHTML=mix.filter(x=>!picked.includes(x)).map(x=>`<button class="chip" data-x="${esc(x)}">${esc(x)}</button>`).join('')||'<span class="cap">All placed. Now check your order.</span>';
+  ord.innerHTML=picked.map(x=>`<li><button data-x="${esc(x)}" aria-label="Remove: ${esc(x)}">${esc(x)}</button></li>`).join('');
+  for(const c of bank.querySelectorAll('.chip'))c.addEventListener('click',()=>{picked.push(c.dataset.x);msg.textContent='';draw();});
+  for(const c of ord.querySelectorAll('button'))c.addEventListener('click',()=>{picked=picked.filter(x=>x!==c.dataset.x);msg.textContent='';draw();});};
+ act(root,'check').addEventListener('click',()=>{let n=0;ord.querySelectorAll('button').forEach((b,i)=>{const ok=b.dataset.x===RIGHT[i];b.classList.add(ok?'ok':'no');if(ok)n++;});msg.textContent=`${n} of ${RIGHT.length} in the right place.`+(n===RIGHT.length?' Spot on.':' Tap a red one to send it back.');});
+ act(root,'reset').addEventListener('click',()=>{picked=[];msg.textContent='';draw();});
+ draw();});
+
+document.querySelectorAll('.slider').forEach(root=>{
+ const tr=root.querySelector('.track'),figs=[...tr.children],cnt=root.querySelector('.count'),th=[...root.querySelectorAll('.thumbs button')];
+ const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+ const upd=()=>{const i=cur();cnt.textContent=(i+1)+' / '+figs.length;th.forEach((b,j)=>b.setAttribute('aria-current',String(i===j)));const b=th[i];if(b)b.scrollIntoView({block:'nearest',inline:'nearest'});};
+ const go=i=>{i=(i+figs.length)%figs.length;tr.scrollTo({left:i*tr.clientWidth,behavior:'smooth'});};
+ root.querySelector('[data-act="prev"]').addEventListener('click',()=>go(cur()-1));
+ root.querySelector('[data-act="next"]').addEventListener('click',()=>go(cur()+1));
+ th.forEach((b,j)=>b.addEventListener('click',()=>go(j)));
+ let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(upd,60);});
+ tr.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'){ev.preventDefault();go(cur()+1);}if(ev.key==='ArrowLeft'){ev.preventDefault();go(cur()-1);}});
+ upd();});
+
+}</script></body></html>
