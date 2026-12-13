@@ -91,3 +91,9 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{border-bottom:1px
 .embed .ebar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 8px 10px}.embed .ebar h2{margin:0 auto 0 0}
 .embed .ebar .btn{padding:7px 16px;font-size:15px}
 .embed iframe{display:block;width:100%;height:900px;border:0;border-radius:10px;background:#fff}
+/* options units: Assessment tab mini task tracker */
+.mbar{height:12px;border-radius:999px;background:#e3d6c2;overflow:hidden;margin:8px 0 4px}.mbar span{display:block;height:100%;background:#cf7a3c}
+.minis{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:6px}
+.mini{text-align:left;font:16px/1.3 Arial,sans-serif;padding:10px 12px;border-radius:10px;border:2px solid #d9c9b0;background:#fff;color:#140e0b;cursor:pointer}
+.mini b{display:block}.mini span{display:block;font-size:14px;font-weight:700;margin-top:4px;color:#7a6a5a}
+.mini:hover{border-color:#140e0b}.mini.m2{border-color:#7fa6cf;background:#f1f6fb}.mini.m2 span{color:#1f4d78}.mini.m3{border-color:#5f8a3a;background:#f3f8ef}.mini.m3 span{color:#3d5a26}

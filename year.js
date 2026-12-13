@@ -115,7 +115,7 @@
     if (u.opt) { const home = SITE_ROOT + u.opt.site, last = localStorage.getItem('emb:' + u.key);
       return `<section class="card embed" id="c-page"><div class="ebar"><h2>${esc(u.opt.siteName || u.opt.name)}</h2>
           <button class="btn ghost" id="ehome">Topic home</button><button class="btn alt" id="efs">Full screen</button><a class="btn ghost" id="efull" href="${esc(last || home)}" target="_blank" rel="noopener">Open in a new tab</a></div>
-        <iframe id="eframe" title="${esc(u.opt.siteName || u.opt.name)}" src="${esc(last || home)}"></iframe></section>`; }
+        <iframe id="eframe" data-opt="${esc(u.opt.id)}" title="${esc(u.opt.siteName || u.opt.name)}" src="${esc(last || home)}"></iframe></section>`; }
     if (!u.folder) return '';
     const p = pages[u.id];
     return `<section class="card" id="c-page"><details class="upage" open><summary>Unit page</summary>
@@ -156,10 +156,31 @@
   }
   // Options units: which topic this student has (from the server), the part tabs, and the Choose your topic card.
   const chosen = u => portal && portal.choices && (u.options || []).find(o => o.id === portal.choices[u.id]);
-  const viewUnit = u => { if (!u.options || part[u.id] === 'shared') return u; const o = chosen(u); return o ? optionUnit(u, o) : null; };
+  // part: 'content' (the topic site), 'assess' (mini task tracker + assignment Doc) or 'shared'.
+  const partOf = u => part[u.id] || 'content';
+  const viewUnit = u => { if (!u.options || partOf(u) === 'shared') return u; const o = chosen(u); return o ? optionUnit(u, o) : null; };
   function partTabs(u) {
-    const o = chosen(u), p = part[u.id] || 'topic';
-    return `<div class="tabs sm" id="ptabs"><button data-p="topic" aria-selected="${p === 'topic'}">${o ? 'Your topic: ' + esc(o.name) : 'Choose your topic'}</button><button data-p="shared" aria-selected="${p === 'shared'}">Shared part</button></div>`;
+    const o = chosen(u), p = partOf(u), b = (id, t) => `<button data-p="${id}" aria-selected="${p === id}">${t}</button>`;
+    return `<div class="tabs sm" id="ptabs">${o ? b('content', 'Content: ' + esc(o.name)) + b('assess', 'Assessment') : b('content', 'Choose your topic')}${b('shared', 'Shared part')}</div>`;
+  }
+  // Assessment tab: every page of the topic site is a mini task (its thick description box).
+  const miniSubs = p => ((portal && portal.subs) || []).filter(x => String(x.page) === p.id);
+  function cardMinis(v) {
+    const o = v.opt, ps = o.pages || [];
+    if (!SP.user) return '<section class="card"><h2>Mini tasks</h2><p>Sign in to see your mini tasks.</p></section>';
+    if (!portal) return '<section class="card"><h2>Mini tasks</h2><p class="wait">Loading your mini tasks…</p></section>';
+    const st = p => { const it = miniSubs(p), l = it[it.length - 1], fb = it.filter(x => x.mark || x.comment).pop();
+      return fb ? { c: 'm3', t: fb.mark ? 'Mark: ' + fb.mark : 'Feedback' } : l ? { c: 'm2', t: 'Submitted ' + when(l.time) } : { c: 'm0', t: 'Not started' }; };
+    const done = ps.filter(p => miniSubs(p).length).length, marked = ps.filter(p => st(p).c === 'm3').length;
+    const groups = [...new Set(ps.map(p => p.path))];
+    return `<section class="card" id="c-minis"><h2>Mini tasks: ${esc(o.siteName || o.name)}</h2>
+      <p>Each page of ${esc(o.siteName || o.name)} has a thick description box at the bottom. You have submitted <b>${done} of ${ps.length}</b>${marked ? `, and <b>${marked}</b> have feedback` : ''}. Tap a page to open it in Content.</p>
+      <div class="mbar"><span style="width:${ps.length ? Math.round(100 * done / ps.length) : 0}%"></span></div>
+      ${groups.map(g => `<div class="grp">${esc(g)}${o.paths && o.paths[g] ? ' · ' + esc(o.paths[g]) : ''}</div><div class="minis">${ps.filter(p => p.path === g).map(p => { const x = st(p); return `<button class="mini ${x.c}" data-url="${esc(p.url)}"><b>${esc(p.name)}</b><span>${esc(x.t)}</span></button>`; }).join('')}</div>`).join('')}
+      <p class="msg" style="margin-top:12px">Your teacher’s comments are on <a href="${MW}#${v.id}">My work</a>.</p></section>`;
+  }
+  function wireMinis(v) {
+    $('unit').querySelectorAll('.mini').forEach(b => b.onclick = () => { localStorage.setItem('emb:' + v.key, SITE_ROOT + v.opt.site + b.dataset.url); part[v.id] = 'content'; draw(); window.scrollTo(0, 0); });
   }
   function chooseHtml(u) {
     let body;
@@ -182,12 +203,14 @@
       catch (e) { m.textContent = e.message; b.disabled = false; }
     });
   }
-  function unitHtml(u) {
-    return `
-      <section class="card"><h2>${esc(u.opt ? u.name + ': ' + u.opt.name : u.name)} <span class="ph">${esc(termLabel(u))}</span></h2>
+  function trackCard(u) {
+    return `<section class="card" id="c-track"><h2>${esc(u.opt ? u.name + ': ' + u.opt.name : u.name)} <span class="ph">${esc(termLabel(u))}</span></h2>
         <div class="path">${u.booklet.map((b, i) => { const st = unitDone(u) ? 'done' : state(u, i); return `<div class="nd ${st}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : '&nbsp;'}</small><b>${esc(b)}</b></div>`; }).join('')}</div>
         ${hereLine(u)}
-      </section>
+      </section>`;
+  }
+  function unitHtml(u) {
+    return `${trackCard(u)}
       ${cardPage(u)}${cardDoc(u)}${cardMcq(u)}${cardSa(u)}
       ${cardDnd(u)}`;
   }
@@ -341,21 +364,23 @@
       return;
     }
     const U = C.units[ui[cur]], u = viewUnit(U);
-    $('unit').innerHTML = unitTabs() + (U.options ? partTabs(U) : '') + (u ? unitHtml(u) : chooseHtml(U));
+    const topic = U.options && u && u.opt, pt = partOf(U);
+    $('unit').innerHTML = unitTabs() + (U.options ? partTabs(U) : '') + (!u ? chooseHtml(U) : !topic ? unitHtml(u) : pt === 'assess' ? trackCard(u) + cardMinis(u) + cardDoc(u) : cardPage(u));
     $('unit').onclick = e => {
       const g = e.target.closest('#utabs button'); if (g) { go(g.dataset.go); return; }
-      const p = e.target.closest('#ptabs button'); if (p) { part[U.id] = p.dataset.p; draw(); return; }
+      const p = e.target.closest('#ptabs button'); if (p) { part[U.id] = p.dataset.p; draw(); if (p.dataset.p === 'assess' && SP.user) loadPortal(); return; }
       const b = e.target.closest('.settabs button'); if (b && u) switchSet(u, b.closest('.settabs').dataset.kind, +b.dataset.s);
     };
     if (!u) { wireChoose(U); gbtn($('unit').querySelector('.gbtn')); return; }
+    if (topic) { if (pt === 'assess') { wireDoc(u); wireMinis(u); } else wireEmbed(u); return; }
     wireDoc(u); wireMcq(u); wireSa(u); wireDnd(u); fillSa(u); loadPage(u); wireEmbed(u);
   }
   // Redraw only the tracker bits, so typing and answers on the page are kept.
   function redrawPath() {
     if (!(cur in ui)) { draw(); return; }
-    const u = viewUnit(C.units[ui[cur]]), card = $('unit').querySelector('section.card');
+    const u = viewUnit(C.units[ui[cur]]), card = $('c-track');
     if (!u) return;
-    if (card) { const t = document.createElement('div'); t.innerHTML = unitHtml(u); card.replaceWith(t.querySelector('section.card')); }
+    if (card) { const t = document.createElement('div'); t.innerHTML = trackCard(u); card.replaceWith(t.firstElementChild); }
   }
 
   async function fillSa(u) {
@@ -382,7 +407,9 @@
   }
   async function loadPortal() {
     try { portal = await SP.call('portal'); } catch (e) { portal = { error: e.message }; }
-    if (cur in ui) { const U = C.units[ui[cur]]; if (U.options) draw(); else wireDoc(U); }
+    if (cur in ui) { const U = C.units[ui[cur]], f = $('eframe'), o = U.options && chosen(U);
+      // Don't reload the embedded site if the student is reading it and their topic hasn't changed.
+      if (U.options) { if (!(f && o && f.dataset.opt === o.id && partOf(U) === 'content')) draw(); } else wireDoc(U); }
   }
   let loaded = false;
   SP.ready.push(() => {

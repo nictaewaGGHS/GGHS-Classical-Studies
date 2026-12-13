@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Teacher · GGHS Classics</title>
-<link rel="stylesheet" href="../common.css?v=11"><script src="../tabs.js?v=1" defer></script>
+<link rel="stylesheet" href="../common.css?v=12"><script src="../tabs.js?v=1" defer></script>
 <style>
 main{max-width:1200px}
 .mk{display:grid;grid-template-columns:130px 1fr auto;gap:10px;align-items:start;margin-top:8px}
@@ -25,11 +25,11 @@ main{max-width:1200px}
 <main>
 <div class="tabs" id="years"></div>
 <div class="tabs sm" id="tabs"></div>
-<div class="tabs sm views" id="views" hidden><button data-v="grid">Progress grid</button><button data-v="assess">Assessment Docs</button><button data-v="sa">Short answers</button><button data-v="mcq">Retrieval and drag and drop</button><button data-v="res">Resources</button><button data-v="topics" id="vtopics">Topic choices</button></div>
+<div class="tabs sm views" id="views" hidden><button data-v="grid">Progress grid</button><button data-v="assess">Assessment Docs</button><button data-v="sa">Short answers</button><button data-v="mcq">Retrieval and drag and drop</button><button data-v="res">Resources</button><button data-v="topics" id="vtopics">Topic choices</button><button data-v="minis" id="vminis">Mini tasks</button></div>
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=8"></script>
+<script src="../courses.js?v=9"></script>
 <script src="resources.js?v=3"></script>
 <script src="../stupid-pots/lms.js?v=7"></script>
 <script>
@@ -58,7 +58,7 @@ main{max-width:1200px}
     out.innerHTML = '<p class="empty">Loading…</p>';
     const y = C.id;
     try {
-      const [d, t] = await Promise.all([SP.call('course', { pages: [].concat(...C.units.map(u => [u.id].concat(unitAssess(u)))) }), SP.call('track')]);
+      const [d, t] = await Promise.all([SP.call('course', { pages: [].concat(...C.units.map(u => [u.id].concat(unitAssess(u), ...(u.options || []).map(o => (o.pages || []).map(p => p.id))))) }), SP.call('track')]);
       if (y !== C.id) return;
       D = d; T = t.track || {}; draw();
     } catch (e) { out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
@@ -99,7 +99,7 @@ main{max-width:1200px}
     $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; allBooklets(); return; }
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === tab));
     $('views').hidden = tab === 'tracker';
-    const tu = C.units.find(x => x.id === tab); $('vtopics').hidden = !(tu && tu.options); if (view === 'topics' && !(tu && tu.options)) view = 'grid';
+    const tu = C.units.find(x => x.id === tab); $('vtopics').hidden = $('vminis').hidden = !(tu && tu.options); if ((view === 'topics' || view === 'minis') && !(tu && tu.options)) view = 'grid';
     $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === view));
     if (!D) return;
     if (tab === 'tracker') return tracker();
@@ -108,6 +108,16 @@ main{max-width:1200px}
     const setName = aid => { const x = ss.find(y => y.assess === aid); return multi && x ? x.name : 'Assessment Doc'; };
     const docCell = d => !d ? '<span class="status s0">Not started</span>' : d.marked ? '<span class="status s3">Marked</span>' : d.submitted ? '<span class="status s2">Submitted</span>' : `<span class="status s1">In progress</span> <span class="sm">${d.words || 0} words</span>`;
     const resCards = list => `<div class="res">${list.map(r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}<span>${esc(r.d)}</span></a>`).join('')}</div>`;
+    if (view === 'minis') {
+      // Thick descriptions from the topic sites, newest version per student per page, with a mark box.
+      const latest = {}; D.subs.forEach(x => { u.options.forEach(o => { if ((o.pages || []).some(p => p.id === x.page)) latest[x.email + '|' + x.page] = Object.assign({ opt: o }, x); }); });
+      const list = Object.values(latest);
+      out.innerHTML = list.length ? u.options.map(o => { const mine = list.filter(x => x.opt === o); if (!mine.length) return ''; return `<h2 style="font:400 26px Georgia,serif">${esc(o.name)} (${esc(o.siteName || '')})</h2>` +
+        o.pages.map(pg => { const it = mine.filter(x => x.page === pg.id); return it.length ? `<div class="grp">${esc(pg.name)}</div>` + it.map(x => `<section class="card" data-row="${x.row}"><div class="msg"><b>${esc(x.name)}</b> · ${esc(when(x.time))}</div><div class="ans">${esc(x.answer)}</div>
+          <div class="mk"><input placeholder="Mark" value="${esc(x.mark)}"><textarea placeholder="Comment">${esc(x.comment)}</textarea><button class="btn sv">Save</button></div><div class="msg st"></div></section>`).join('') : ''; }).join(''); }).join('') : '<p class="empty">No mini tasks submitted yet.</p>';
+      out.querySelectorAll('section[data-row]').forEach(c => { const st = c.querySelector('.st'); c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…'; try { await SP.call('mark', { row: +c.dataset.row, mark: c.querySelector('input').value, comment: c.querySelector('textarea').value }); st.textContent = 'Saved. The student sees this on their Assessment tab and My work.'; } catch (e) { st.textContent = e.message; } }; });
+      return;
+    }
     if (view === 'topics') {
       // Every student who has signed in, with their topic. Changing the menu saves at once.
       const ch = {}; (D.choices || []).filter(c => c.unit === u.id).forEach(c => ch[c.email] = c);
@@ -135,7 +145,8 @@ main{max-width:1200px}
       const ps = people();
       if (!ps.length) { out.innerHTML = '<p class="empty">No student activity in ' + esc(C.year) + ' yet.</p>'; return; }
       // Columns grouped by set: Multiple choice, Drag and drop, each short answer, Doc.
-      const cols = ss.map(S => [{ h: 'Multiple choice', f: p => best(all.filter(y => y.email === p.email && y.set === S.mcq.set)) }]
+      const cols = ss.map(S => (S.mcq ? [{ h: 'Multiple choice', f: p => best(all.filter(y => y.email === p.email && y.set === S.mcq.set)) }] : [])
+        .concat(S.option ? [{ h: 'Mini tasks', f: p => { const o = u.options.find(x => x.id === S.option), ids = (o.pages || []).map(x => x.id), n = new Set(D.subs.filter(x => x.email === p.email && ids.indexOf(x.page) >= 0).map(x => x.page)).size; return n ? n + ' / ' + ids.length : '–'; } }] : [])
         .concat(S.dnd ? [{ h: 'Drag and drop', f: p => best(all.filter(y => y.email === p.email && y.set === S.dnd.set)) }] : [])
         .concat(S.sa.map(q => ({ h: q.task, f: p => { const it = subs.filter(x => x.email === p.email && x.task === q.task); if (!it.length) return '–'; const l = it[it.length - 1]; return (l.marked ? '<span class="status s3">Marked</span>' : '<span class="status s2">Submitted</span>') + (l.self ? ` <span class="sm" title="${esc(l.self)}">self ${esc(String(l.self).split(':')[0])}</span>` : ''); } })))
         .concat(S.assess ? [{ h: 'Doc', f: p => docCell(docs.find(x => x.email === p.email && x.aid === S.assess)) }] : []));

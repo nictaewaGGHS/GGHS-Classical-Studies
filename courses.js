@@ -171,7 +171,7 @@
       overview: 'Placeholder overview. This year we follow the Odyssey through time, look at ancient ideologies, and study Alexander the Great.',
       units: [
         unit('y13-ot', 'Odyssey through Time', 'Odyssey through Time', { terms: [1, 2] }),
-        unit('y13-id', 'Ideologies', 'Ideologies', { terms: [2], folder: 'units/y13-id/' }),
+        unit('y13-id', 'Ideologies', 'Ideologies', { terms: [2], folder: 'units/y13-id/', v: 2 }),
         unit('y13-al', 'Alexander the Great', 'Alexander the Great', { terms: [3] })
       ]
     }

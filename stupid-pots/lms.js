@@ -4,9 +4,14 @@
   const ENDPOINT = 'https://script.google.com/macros/s/AKfycbxvFWvk37ncjn5yfaa1DAlvtQFsPRPq6ZZ7YbkqsYRWJ_d1_2ZO91kotr9gP2qMyNlV/exec';  // Apps Script web app URL, filled in after deployment
   const K = 'sp_tok';
   const SP = window.SP = { user: null, ready: [] };
-  const page = location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '').split('/').pop();
+  // Other sites can use this file too: data-prefix keeps their page names apart in the Sheet (e.g. cob-2-4),
+  // data-intro replaces the vase wording above the answer box.
+  const ME = document.currentScript, PREFIX = (ME && ME.dataset.prefix) || '', INTRO = ME && ME.dataset.intro;
+  const page = PREFIX + location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '').split('/').pop();
   const title = (document.title || '').split(' · ')[0];
   const ROOT = (document.currentScript && document.currentScript.src || '').replace(/lms\.js.*$/, '');
+  // Inside the LMS (embedded in a unit tab), My work links go to the LMS My work page.
+  try { if (!window.SP_MYWORK && window.parent !== window && parent.SP_MYWORK) window.SP_MYWORK = new URL(parent.SP_MYWORK, parent.location.href).href; } catch (e) {}
 
   const css = `
   .spauth{margin-top:10px;font:15px/1.4 Arial,sans-serif;color:#efe7dc;white-space:normal}
@@ -102,7 +107,7 @@
   let anchor = opts && (opts.closest('.card') || opts), before = false, intro = 'Write your thick description here, then press Submit.';
   if (!anchor && page !== 'mark' && document.querySelector('.brand')) {
     anchor = document.querySelector('.foot') || document.querySelector('main') ; before = !!document.querySelector('.foot');
-    intro = 'Choose one vase from this page and write a thick description of it. Then press Submit.';
+    intro = INTRO || 'Choose one vase from this page and write a thick description of it. Then press Submit.';
   }
   if (anchor && !document.getElementById('spsub')) {
     const d = document.createElement('div');
@@ -143,7 +148,7 @@
         if (!justSent && !draft) msg.textContent = 'Submitted ' + when(last.time) + (n > 1 ? ' (version ' + n + ')' : '') + '. Edit and resubmit any time.';
         if (draft && !justSent) msg.textContent = 'You have unsent changes. Press Resubmit to send them.';
         const nf = it.filter(x => x.mark || x.comment).length;
-        past.innerHTML = `<a href="${ROOT}my-work/#${encodeURIComponent(page)}">${nf ? 'You have feedback: see it on My work →' : 'See all your work on My work →'}</a>`;
+        past.innerHTML = `<a href="${window.SP_MYWORK ? window.SP_MYWORK.split('#')[0] + '#' + (window.parent !== window ? (() => { try { return parent.location.hash.split('/').pop().replace('#', ''); } catch (e) { return ''; } })() : encodeURIComponent(page)) : ROOT + 'my-work/#' + encodeURIComponent(page)}">${nf ? 'You have feedback: see it on My work →' : 'See all your work on My work →'}</a>`;
       } catch (e) { past.innerHTML = ''; }
     }
     SP.ready.push(() => load());
