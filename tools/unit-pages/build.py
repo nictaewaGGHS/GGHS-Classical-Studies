@@ -10,7 +10,7 @@ units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y1
 import html, json, random, re, sys
 from pathlib import Path
 
-V = 4  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 5  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -24,6 +24,16 @@ def inline(s):
 
 def plain(s):
     return re.sub(r'(?<![\w])_([^_]+)_(?![\w])', r'\1', s)
+
+
+def slug(n):
+    """Folder and page-id name for a section number: '3' -> '3', '1.1' -> '1-1', 'G1.1' -> 'g1-1'."""
+    return n.lower().replace('.', '-')
+
+
+def num(n):
+    """Section number as a label: '3' -> '3.', but '1.1' stays '1.1' (no double full stop)."""
+    return esc(n) + ('' if '.' in n else '.')
 
 
 def split2(s, sep=';;'):
@@ -47,13 +57,14 @@ def parse(text):
             unit['intro'] = line[7:].strip(); continue
         if line.startswith('@booklet '):
             f = [x.strip() for x in line[9:].split('|')]
-            a, b = f[2].split('-')
-            unit['booklets'].append({'name': f[0], 'about': f[1], 'from': int(a), 'to': int(b)}); continue
+            a, b = f[2].split('-')  # first and last section numbers in this booklet (or half of one)
+            unit['booklets'].append({'name': f[0], 'about': f[1], 'from': a.strip(), 'to': b.strip()}); continue
         if line.startswith('@assessment'):
+            unit['assess_label'] = line[11:].strip() or 'Your assessment'
             target = unit['assessment']; continue
         if line.startswith('=== '):
             f = [x.strip() for x in line[4:].split('|')]
-            cur = {'n': f[0], 'title': f[1], 'tag': f[2], 'booklet': f[3], 'pages': f[4], 'parts': [], 'focus': None}
+            cur = {'n': f[0], 'slug': slug(f[0]), 'title': f[1], 'tag': f[2], 'booklet': f[3], 'pages': f[4], 'parts': [], 'focus': None}
             sections.append(cur)
             part = {'title': None, 'pages': None, 'items': []}
             cur['parts'].append(part)
@@ -98,7 +109,14 @@ def shuffled(xs, seed):
 
 class Page:
     def __init__(self, sec):
-        self.sec, self.qn, self.an = sec, 0, 0
+        self.sec, self.qn, self.an, self.maps = sec, 0, 0, 0
+
+    def map(self, rest):
+        """One of the booklet's thinking maps (tree, double spray, matrix...): the prompt only. It is done in the paper booklet."""
+        self.maps += 1
+        kind, name, how = [x.strip() for x in rest.split('|', 2)]
+        return (f'<div class="tmap"><p class="ak">Thinking map · {esc(kind.title())} · in your booklet</p><h4>{inline(name)}</h4>'
+                f'<p>{inline(how)}</p></div>')
 
     def q(self, text, cls='qa'):
         self.qn += 1
@@ -153,6 +171,8 @@ class Page:
                 out.append(f'<figure class="src"><figcaption><b>{inline(t)}</b><span>{inline(c)}</span></figcaption><blockquote>{inline(body)}</blockquote></figure>')
             elif kw in ('sort', 'order', 'match'):
                 out.append(self.act(kw, rest))
+            elif kw == 'map':
+                out.append(self.map(rest))
             else:
                 raise SystemExit('Unknown line type ' + kw)
         out.append('</article>')
@@ -175,7 +195,7 @@ class Page:
 
 def node_bar(unit, sections, here):
     return '<nav class="nodes" aria-label="Booklet sections"><div class="nin">' + ''.join(
-        f'<a class="node{" on" if s["n"] == here else ""}" data-i="{i}" href="../{s["n"]}/"{" aria-current=\"page\"" if s["n"] == here else ""}>'
+        f'<a class="node{" on" if s["n"] == here else ""}" data-i="{i}" href="../{s["slug"]}/"{" aria-current=\"page\"" if s["n"] == here else ""}>'
         f'<span class="dot">{esc(s["n"])}</span><span class="nt">{inline(s["title"])}</span></a>' for i, s in enumerate(sections)) + '</div></nav>'
 
 
@@ -183,8 +203,8 @@ def checklist(unit, sections, here, prefix):
     """Every section with a tick or cross for whether this student has sent its answers (filled in by unit-pages.js)."""
     return (f'<section class="check" id="checklist"><p class="ak">My checklist</p><h3>{esc(unit["name"])}: sections sent to my teacher</h3>'
             '<p class="ah" id="ckmsg">Sign in to see which sections you have sent.</p><ol class="cklist">' + ''.join(
-                f'<li data-p="{esc(unit["id"])}-{esc(s["n"])}"{" class=\"here\"" if s["n"] == here else ""}><span class="ck" aria-label="Not sent">✗</span>'
-                f'<a href="{prefix}{s["n"]}/">{esc(s["n"])}. {inline(s["title"])}</a><span class="cks">Not sent yet</span></li>' for s in sections) + '</ol></section>')
+                f'<li data-p="{esc(unit["id"])}-{esc(s["slug"])}"{" class=\"here\"" if s["n"] == here else ""}><span class="ck" aria-label="Not sent">✗</span>'
+                f'<a href="{prefix}{s["slug"]}/">{num(s["n"])} {inline(s["title"])}</a><span class="cks">Not sent yet</span></li>' for s in sections) + '</ol></section>')
 
 
 def head(title, depth, unit, extra=''):
@@ -242,15 +262,15 @@ def build(folder):
                         f'<p><a class="btn alt out" href="{"../" * depth}{esc(unit["back"])}" target="_top">Open the Assessment tab for your Doc</a></p></section>')
         prev = sections[i - 1] if i else None
         nxt = sections[i + 1] if i + 1 < len(sections) else None
-        pid = f'{unit["id"]}-{s["n"]}'
+        pid = f'{unit["id"]}-{s["slug"]}'
         bk = s['booklet']
         page = (head(f'{s["n"]} {plain(s["title"])} · {unit["name"]}', depth, unit)
                 + f'<body class="up" data-n="{esc(s["n"])}">' + top(unit, depth, '../') + node_bar(unit, sections, s['n']) + '</header>'
                 + '<main class="wrap">'
                 + f'<section class="hero"><p class="eyebrow">{esc(bk)} · Section {esc(s["n"])} · booklet pages {esc(s["pages"])}</p>'
-                + f'<h1>{esc(s["n"])}. {inline(s["title"])}</h1><p class="lead">{inline(s["tag"])}</p>'
+                + f'<h1>{num(s["n"])} {inline(s["title"])}</h1><p class="lead">{inline(s["tag"])}</p>'
                 + '<div class="how"><b>How this page works</b> Read each part and answer the short questions as you go (your answers save on this device). '
-                  'The practice activities are just for you. When you are done, send your answers to your teacher at the bottom of the page.'
+                  'The practice activities are just for you.' + (' The thinking maps stay in your paper booklet.' if P.maps else '') + ' When you are done, send your answers to your teacher at the bottom of the page.'
                   f'<button type="button" class="prog" id="prog" title="Go to the next question you haven’t answered">0 of {P.qn} answered · next question ↓</button></div>'
                 + '<nav class="subnav" aria-label="Parts of this section">' + ''.join(f'<a href="#{sid}">{inline(t)}</a>' for sid, t in subs) + '<a href="#send">Send my answers</a></nav></section>'
                 + ''.join(body)
@@ -258,19 +278,20 @@ def build(folder):
                   f'<p>This sends every answer on this page in one go. You can come back, change them and send again. Feedback shows here and on My work.</p>'
                   '<div class="arow"><button type="button" class="btn go" id="go">Send my answers</button><span class="amsg" id="gmsg" role="status"></span></div><div id="fb"></div></section>'
                 + checklist(unit, sections, s['n'], '../')
-                + '<nav class="pn">' + (f'<a href="../{prev["n"]}/">← {esc(prev["n"])}. {inline(prev["title"])}</a>' if prev else f'<a href="../">← {esc(unit["name"])} home</a>')
-                + (f'<a href="../{nxt["n"]}/">{esc(nxt["n"])}. {inline(nxt["title"])} →</a>' if nxt else f'<a href="../">{esc(unit["name"])} home →</a>') + '</nav>'
-                + '</main>' + tail(unit, depth, pid, dict(meta, page=pid, n=s['n'], title=f'{s["n"]}. {plain(s["title"])}')))
-        out = folder / s['n'] / 'index.html'
+                + '<nav class="pn">' + (f'<a href="../{prev["slug"]}/">← {num(prev["n"])} {inline(prev["title"])}</a>' if prev else f'<a href="../">← {esc(unit["name"])} home</a>')
+                + (f'<a href="../{nxt["slug"]}/">{num(nxt["n"])} {inline(nxt["title"])} →</a>' if nxt else f'<a href="../">{esc(unit["name"])} home →</a>') + '</nav>'
+                + '</main>' + tail(unit, depth, pid, dict(meta, page=pid, n=s['n'], title=f'{num(s["n"])} {plain(s["title"])}')))
+        out = folder / s['slug'] / 'index.html'
         out.parent.mkdir(exist_ok=True)
         out.write_text(page, encoding='utf-8')
     # ---- unit home
     depth = depth_unit
     groups = []
     for b in unit['booklets']:
-        ss = [(i, s) for i, s in enumerate(sections) if b['from'] <= int(s['n']) <= b['to']]
+        ns = [s['n'] for s in sections]
+        ss = [(i, s) for i, s in enumerate(sections) if ns.index(b['from']) <= i <= ns.index(b['to'])]
         groups.append(f'<h2 class="part">{esc(b["name"])}: {esc(b["about"])}</h2><div class="cards">' + ''.join(
-            f'<a class="ncard" data-i="{i}" href="{s["n"]}/"><span class="dot">{esc(s["n"])}</span><b>{inline(s["title"])}</b>'
+            f'<a class="ncard" data-i="{i}" href="{s["slug"]}/"><span class="dot">{esc(s["n"])}</span><b>{inline(s["title"])}</b>'
             f'<span class="tg">{inline(s["tag"])}</span><span class="bp">Booklet pages {esc(s["pages"])}</span><em class="here">We are here</em></a>' for i, s in ss) + '</div>')
     ass = []
     for kw, rest in unit['assessment']:
@@ -285,7 +306,7 @@ def build(folder):
             + f'<p class="lead">{inline(unit.get("intro", ""))}</p><p class="here-line" id="hereline"></p></section>'
             + ''.join(groups)
             + checklist(unit, sections, None, '')
-            + f'<section class="focus" id="assessment"><p class="ak">Booklet pages 3–4</p><h3>The Assessment</h3>{"".join(ass)}'
+            + f'<section class="focus" id="assessment"><p class="ak">{esc(unit.get("assess_label", "Your assessment"))}</p><h3>The Assessment</h3>{"".join(ass)}'
             + f'<p><a class="btn alt out" href="{"../" * depth}{esc(unit["back"])}" target="_top">Open the Assessment tab for your Doc</a></p></section>'
             + '</main>' + tail(unit, depth, unit['id'], dict(meta, page=None)))
     (folder / 'index.html').write_text(home, encoding='utf-8')

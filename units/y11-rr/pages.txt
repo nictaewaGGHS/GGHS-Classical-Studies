@@ -12,7 +12,7 @@
 @booklet Booklet 1 | Religion and Beliefs; Religious Practice | 1-6
 @booklet Booklet 2 | Public and Private Religion | 7-8
 
-@assessment
+@assessment Booklet pages 3–4
 p Unit Standard 8993, version 5: Describe a Social Institution (4 credits), NCEA Level 1 / Curriculum Level 6.
 p This assessment requires you to describe the social institution of religion using ancient Rome as a case study. You will write an introduction that outlines sociological thinking about religion. You will then select three characteristics of religion that unpack how it influenced individuals and society. You will use a range of appropriate evidence to support your response. Use the question prompts for each characteristic to guide your response.
 list Characteristics: Describe beliefs and their influence ;; Describe prayer and its influence ;; Describe sacrifice and its influence ;; Describe divination and its influence ;; Describe public religion and its influence ;; Describe private religion and its influence

@@ -125,3 +125,6 @@ button:focus-visible,a:focus-visible,.bin:focus-visible{outline:3px solid var(--
 /* inside the LMS unit tab: the year page already has the sign-in and its own header */
 .in-lms .top .tin{padding-top:8px;padding-bottom:6px}
 .in-lms #spauth{display:none}
+/* Thinking maps from the paper booklet (tree, double spray, matrix...): prompt only, done on paper */
+.tmap{margin:18px 0 8px;border-left:6px solid var(--clay);border-radius:10px;padding:12px 16px;background:#f3ecdc}
+.tmap h4{margin:0 0 4px}.tmap p:last-child{margin:0}
