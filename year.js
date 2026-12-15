@@ -1,9 +1,9 @@
 /* GGHS Classical Studies: student year page (Year 11, 12 or 13).
    The page sets window.YEAR ('y11', 'y12' or 'y13') and loads courses.js and lms.js first.
-   Tabs: Course overview, then Term 1, 2 and 3. Each term has a subtab per unit (a unit that spans terms shows
-   under each of them). Each unit: where the class is up to in the booklet, the unit page (for a folder unit,
+   Tabs: Course overview, then one tab per unit in teaching order (Year 13 also has Choose my units, and shows
+   only the units a student picked). Each unit: where the class is up to in the booklet, the unit page (for a folder unit,
    loaded from units/<id>/content.html), then the assessment Doc, multiple choice, short answers and drag and drop.
-   Address: #overview, #t2 (a term), #t2/y11-rr (a unit in a term) or just #y11-rr (old links still work). */
+   Address: #overview or #y11-rr. Old term links (#t2, #t2/y11-rr) still open the right unit. */
 (() => {
   const C = window.COURSES[window.YEAR], $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -26,17 +26,26 @@
     if (m && m[2] && /\/(tasks|content|assessment|coursework)$/.test(m[2])) { const [id, pt] = m[2].split('/'); if (id in ui) part[id] = { assessment: 'tasks', coursework: 'content' }[pt] || pt; m[2] = id; }
     if (m && TERMS.indexOf(+m[1]) >= 0) {
       const t = +m[1], list = tUnits(t), id = m[2] in ui && list.some(u => u.id === m[2]) ? m[2] : (lastUnit[t] || (list[0] && list[0].id) || '');
-      return { term: t, cur: id || 'term' };
+      return { term: t, cur: id || (openPick(t).length ? 'hub' : 'overview') };
     }
     if (h in ui) { const u = C.units[ui[h]]; return { term: (u.terms || [TERMS[0]])[0], cur: h }; }
     if (h === 'hub' && C.picks) return { term: 0, cur: 'hub' };
     return { term: 0, cur: 'overview' };
   }
-  const addr = () => cur === 'overview' || cur === 'hub' ? cur : 't' + term + (cur in ui ? '/' + cur : '');
+  const addr = () => cur in ui ? cur : cur === 'hub' ? 'hub' : 'overview';
   ({ term, cur } = parse(location.hash.slice(1)));
 
   document.title = C.year + ' · GGHS Classics';
-  $('tabs').innerHTML = `<button data-id="overview">Course overview</button>` + (C.picks ? `<button data-id="hub" class="hubt">Choose my units</button>` : '') + TERMS.map(t => `<button data-id="t${t}">Term ${t}</button>`).join('');
+  // Top tabs: overview, the hub (Year 13), then one tab per unit the student takes, and a "+ choose" tab for any open pick.
+  let topKey = '';
+  function topTabs() {
+    const k = vis().map(u => u.id).join() + '|' + TERMS.map(t => openPick(t).map(p => p.id).join()).join();
+    if (k === topKey) return; topKey = k;
+    $('tabs').innerHTML = `<button data-id="overview">Course overview</button>` + (C.picks ? `<button data-id="hub" class="hubt">Choose my units</button>` : '') +
+      TERMS.map(t => vis().filter(u => (u.terms || [])[0] === t).map(u => `<button data-id="${u.id}">${esc(u.name)}</button>`).join('') +
+        openPick(t).map(p => `<button data-id="hub">+ ${esc(p.name)}</button>`).join('')).join('') +
+      vis().filter(u => !(u.terms || []).length).map(u => `<button data-id="${u.id}">${esc(u.name)}</button>`).join('');
+  }
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) go(b.dataset.id); };
   window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h !== addr()) { ({ term, cur } = parse(h)); draw(); } });
   function go(h) { ({ term, cur } = parse(h)); if (cur in ui) lastUnit[term] = cur; history.replaceState(null, '', '#' + addr()); draw(); window.scrollTo(0, 0); }
@@ -72,8 +81,8 @@
         <div class="path">${vis().map(u => { const st = unitDone(u) ? 'done' : state(u); return `<button class="nd ${st}" data-go="${u.id}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : esc(termLabel(u))}</small><b>${esc(u.name)}</b></button>`; }).join('')}</div>
         ${hereLine()}
       </section>
-      <section class="card"><h2>The year, term by term</h2>
-        <div class="terms">${TERMS.map(t => { const list = tUnits(t); return `<div class="term"><div class="grp">Term ${t}</div>${openPick(t).map(p => `<button data-go="hub" class="pickme">${esc(p.name)}: choose yours<span>${esc(p.about || '')}</span></button>`).join('')}${list.length ? list.map(u => `<button data-go="t${t}/${u.id}">${esc(u.name)}${(u.terms || []).length > 1 ? ` <em class="span">${esc(termLabel(u))}</em>` : ''}<span>${esc(u.group)} · ${unitInfo(u)}</span></button>`).join('') : '<p class="wait">Nothing planned yet.</p>'}</div>`; }).join('')}</div>
+      <section class="card"><h2>Units</h2>
+        <div class="ulist">${TERMS.map(t => openPick(t).map(p => `<button data-go="hub" class="pickme">${esc(p.name)}: choose yours<span>${esc(p.about || '')}</span></button>`).join('') + tUnits(t).filter(u => (u.terms || [])[0] === t).map(u => `<button data-go="${u.id}">${esc(u.name)}<span>${esc(termLabel(u))} · ${unitInfo(u)}</span></button>`).join('')).join('')}</div>
       </section>
       <section class="card"><h2>Your work and feedback</h2>
         <p>Your teacher’s marks and comments, your assessment Docs and your scores are all on My work.</p>
@@ -426,7 +435,8 @@
   }
 
   function draw() {
-    $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', cur === 'overview' || cur === 'hub' ? b.dataset.id === cur : b.dataset.id === 't' + term));
+    topTabs();
+    $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === cur && !(cur === 'hub' && b.textContent.indexOf('+') === 0)));
     $('unit').onclick = null;
     if (cur === 'overview') {
       $('unit').innerHTML = overview();
@@ -436,14 +446,14 @@
     if (cur === 'hub') { $('unit').innerHTML = hubHtml(); wireHub(); return; }
     if (!(cur in ui)) {
       const op = openPick(term);
-      $('unit').innerHTML = unitTabs() + (op.length ? op.map(p => `<section class="card"><h2>Term ${term}: ${esc(p.name)}</h2><p>${esc(p.about || '')} You haven’t chosen yet.</p><div class="row"><button class="btn alt" data-go="hub">Choose my units</button></div></section>`).join('') : `<section class="card"><h2>Term ${term}</h2><p>Nothing planned for Term ${term} yet.</p></section>`);
+      $('unit').innerHTML = (op.length ? op.map(p => `<section class="card"><h2>Term ${term}: ${esc(p.name)}</h2><p>${esc(p.about || '')} You haven’t chosen yet.</p><div class="row"><button class="btn alt" data-go="hub">Choose my units</button></div></section>`).join('') : `<section class="card"><h2>Term ${term}</h2><p>Nothing planned for Term ${term} yet.</p></section>`);
       $('unit').onclick = e => { const g = e.target.closest('[data-go]'); if (g) go(g.dataset.go); };
       return;
     }
     const U = C.units[ui[cur]], u = viewUnit(U);
     const topic = U.options && u && u.opt, pt = partOf(U);
     const own = !U.options && U.site, ptask = own && part[U.id] === 'tasks';
-    $('unit').innerHTML = unitTabs() + (U.options ? partTabs(U) : own ? pageTabs(U) : '') + (!u ? chooseHtml(U) : own ? (ptask ? cardDoc(u) : trackCard(u) + cardPage(u))
+    $('unit').innerHTML = (U.options ? partTabs(U) : own ? pageTabs(U) : '') + (!u ? chooseHtml(U) : own ? (ptask ? cardDoc(u) : trackCard(u) + cardPage(u))
       : !topic ? unitHtml(u) : pt === 'assess' ? trackCard(u) + cardMinis(u) + cardDoc(u) : cardPage(u));
     $('unit').onclick = e => {
       const g = e.target.closest('#utabs button'); if (g) { go(g.dataset.go); return; }

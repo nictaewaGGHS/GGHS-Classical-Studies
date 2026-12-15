@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=1"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Teacher · GGHS Classics</title>
-<link rel="stylesheet" href="../common.css?v=14"><script src="../tabs.js?v=1" defer></script>
+<link rel="stylesheet" href="../common.css?v=15"><script src="../tabs.js?v=1" defer></script>
 <style>
 main{max-width:1200px}
 .pgrid td.pg{text-align:center;padding:4px}.pgrid td.no{color:#c0392b;font-weight:700;font-size:20px}
@@ -86,7 +86,7 @@ main{max-width:1200px}
           return `<h3 style="margin-top:18px">Topic: ${esc(o.name)}</h3><div class="path">${o.booklet.map((b, i) => `<button class="nd ${ost(i)}" data-y="${C.id}/${o.id}" data-u="${u.id}" data-s="${i}"><small>${ost(i) === 'now' ? 'Group is here' : '&nbsp;'}</small><b>${esc(b)}</b></button>`).join('')}
             <button class="nd ${on && os >= o.booklet.length ? 'done' : 'next'}" data-y="${C.id}/${o.id}" data-u="${u.id}" data-s="${o.booklet.length}"><small>${on && os >= o.booklet.length ? 'Done' : '&nbsp;'}</small><b>Finished</b></button></div>`; }).join('');
         const t1 = (u.terms || [])[0], prev = k ? (C.units[k - 1].terms || [])[0] : null;
-        const head = t1 && t1 !== prev ? `<div class="grp" style="font-size:16px;margin-top:26px">Term ${t1}</div>` : '';
+        const head = "";
         const st = i => idx < 0 || k > idx ? 'next' : k < idx ? 'done' : i < s ? 'done' : i === s ? 'now' : 'next';
         return head + `<section class="card"><h2>${esc(u.name)} <span class="sm" style="font:14px Arial">${esc(u.group)} · ${esc(termLabel(u))}</span></h2>
           <div class="path">${u.booklet.map((b, i) => `<button class="nd ${st(i)}" data-u="${u.id}" data-s="${i}"><small>${st(i) === 'now' ? 'Class is here' : '&nbsp;'}</small><b>${esc(b)}</b></button>`).join('')}
