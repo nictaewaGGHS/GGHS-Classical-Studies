@@ -19,6 +19,7 @@ p Use these pages and your booklet to collect evidence: the primary sources, the
 ## (i) What is Stratification? | 3
 p Social processes are influences that control human behaviour and help keep society running smoothly. Socialisation involves how people are raised into a culture. Social control is another process where certain behaviours are normalised.
 p Social stratification is a social process system that society uses to categorise people and rank them in a hierarchy. This could be based on factors like wealth, income, race, education, and power.
+img strat-pyramid.png | Social stratification: society ranked in layers, with fewer people at the top
 q In your own words, what is social stratification? Name three things a society might use to rank people.
 p One useful way to think about it is in layers. Society’s layers are made of people, and society’s resources are distributed unevenly throughout the layers. The people who have more resources represent the top layer of the social structure of stratification. Other groups of people, with progressively fewer and fewer resources, represent the lower layers of our society. For example, economic stratification is based on an individual’s wealth and income. The importance of stratification is that those at the top of the hierarchy have greater access to scarce resources than those at the bottom.
 q Why does the writer describe society as layers? Who has more access to scarce resources, and why does that matter?
@@ -27,6 +28,7 @@ map CHUNK | Tree diagram | Social stratification is one of several social proces
 map CHUNK | Target map | Society's layers: place the groups with the most resources in the centre and the fewest on the outside. Add one example of a scarce resource. | map-rs-4-92.png
 ## (ii) Sociology & Stratification | 4–5
 p This ranking results in different life chances; what we refer to as inequality. We measure how rigid a society is by its social mobility: the degree that people can move in between the hierarchy. A closed system has little social mobility and your social position is based on an ascribed status you inherit from birth. An open system has more mobility and you can move up and down based on your achievements.
+img sociological-perspectives.png | Table 1: Sociological perspectives (symbolic interactionism, functionalism, conflict theory)
 p The reasons why these systems are established is often linked to ideology: a set of cultural beliefs and ranks that justify a particular way of organising society. Structural-functionalists see social stratification as a function of society where greater social and economic rewards are given to positions considered more important for society. Social conflict theory views it as a mechanism for groups in power to maintain and expand their power.
 q What is the difference between a closed system and an open system? How do structural-functionalists and social conflict theorists explain why stratification exists?
 p _Inequality_ refers to the unequal distribution of opportunities, rewards and power among and between individuals, households, and groups. _Power_ is the ability to get others to do what you want them to do, even if it is against their will.
@@ -59,6 +61,7 @@ map COMPARE | Continuum | Place the four systems on the continuum from most clos
 ## Roman class structure | 8
 p Ancient Roman society was very rigid in how it was organised. This refers to the process of social stratification (how easy it is to move between different classes). Roman society was split into five broad categories. The two highest ranked groups were known as the Patricians: the Senatorial and Equestrian classes. Normal citizens were known as Plebeians. Freed persons became restricted plebeians after being freed from slavery.
 p Social class structure, in order: Senatorial Class · Equestrian Class · Plebeians · Freed persons · Slaves.
+img roman-social-classes.png | A model of Rome, c. 225 BCE (Brett Devereux, from Polybius). Each block is a group of people: the Senate (about 300) and equites at the top, then Roman citizens, Italian allies and enslaved people.
 q List the five Roman social groups from highest to lowest. Which two groups were the Patricians?
 order The Roman class ladder | Put the five groups in order, from the top of Roman society to the bottom. | Senatorial class ;; Equestrian class ;; Plebeians ;; Freed persons ;; Slaves
 ## The classes | 8–9

@@ -18,6 +18,7 @@ p Use these pages and your booklet to collect evidence: the primary sources, the
 
 === 1.1 | Spartan Stratification | How was Spartan society layered, and who belonged to each layer? | Stratification | 3–5
 ## A Model of Sparta | 3
+img spartan-social-classes.png | Social classes in Sparta, c. 480 BCE (Brett Devereux, after Cartledge and Talbert). Each square is 1,000 people: Spartiates at the top, free non-citizens in the middle, helots at the bottom.
 p From the top layer down: _Spartiates_ (full citizens, about 12,000) · _Free non-citizens_ (about 15,000: perioikoi and Skiritai, hypomeiones, neodamodes, mothakes) · _Helots_ (in servitude, about 100,000).
 p This is a representation of Sparta developed by the scholar Brett Devereux based on the estimates by P. Cartledge, _Agesilaus and the Crisis of Sparta_ (1987) and R.J.A. Talbert, “The Role of the Helots in the Class Struggle at Sparta”, _Historia_ (1989).
 img spartan-constitution.png | The Spartan constitution: kings, ephors, Gerousia and Apella above the three layers of society (Spartiates, perioikoi, helots)
