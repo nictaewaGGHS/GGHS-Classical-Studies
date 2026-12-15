@@ -10,7 +10,7 @@ units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y1
 import html, json, random, re, sys
 from pathlib import Path
 
-V = 1  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 2  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -242,7 +242,7 @@ def build(folder):
                 + f'<h1>{esc(s["n"])}. {inline(s["title"])}</h1><p class="lead">{inline(s["tag"])}</p>'
                 + '<div class="how"><b>How this page works</b> Read each part and answer the short questions as you go (your answers save on this device). '
                   'The practice activities are just for you. When you are done, send your answers to your teacher at the bottom of the page.'
-                  f'<span class="prog" id="prog">0 of {P.qn} answered</span></div>'
+                  f'<button type="button" class="prog" id="prog" title="Go to the next question you haven’t answered">0 of {P.qn} answered · next question ↓</button></div>'
                 + '<nav class="subnav" aria-label="Parts of this section">' + ''.join(f'<a href="#{sid}">{inline(t)}</a>' for sid, t in subs) + '<a href="#send">Send my answers</a></nav></section>'
                 + ''.join(body)
                 + '<section class="send" id="send"><h3>Send my answers to my teacher</h3>'

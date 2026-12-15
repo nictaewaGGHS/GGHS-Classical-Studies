@@ -27,7 +27,7 @@
   const boxes = [...document.querySelectorAll('.qa textarea')];
   let draft = {}; try { draft = JSON.parse(localStorage.getItem(DK) || '{}') || {}; } catch (e) {}
   const grow = ta => { ta.style.height = 'auto'; ta.style.height = Math.max(64, ta.scrollHeight + 4) + 'px'; };
-  const prog = () => { const n = boxes.filter(t => t.value.trim()).length; const p = $('prog'); if (p) p.textContent = n + ' of ' + boxes.length + ' answered';
+  const prog = () => { const n = boxes.filter(t => t.value.trim()).length; const p = $('prog'); if (p) p.textContent = n + ' of ' + boxes.length + ' answered · ' + (n < boxes.length ? 'next question ↓' : 'send my answers ↓');
     boxes.forEach(t => t.parentNode.classList.toggle('has', !!t.value.trim())); };
   let dirty = false;
   boxes.forEach(ta => {
@@ -37,6 +37,10 @@
   });
   prog();
   dirty = Object.keys(draft).some(k => draft[k]);
+  // The progress button jumps to the next unanswered question (or to Send when all are answered).
+  const pb = $('prog');
+  if (pb) pb.onclick = () => { const t = boxes.find(x => !x.value.trim()), to = t ? t.parentNode : $('send');
+    to.scrollIntoView({ behavior: 'smooth', block: 'center' }); if (t) setTimeout(() => t.focus({ preventScroll: true }), 400); };
 
   // One submission: the section's questions in order, as "Q: question / A: answer" blocks (blank answers left out).
   const pack = () => boxes.filter(t => t.value.trim()).map(t => 'Q: ' + t.dataset.q + '\nA: ' + t.value.trim()).join('\n\n');

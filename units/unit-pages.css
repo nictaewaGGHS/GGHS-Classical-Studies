@@ -32,7 +32,7 @@ h4{font:22px/1.2 Georgia,serif;margin:0 0 4px}
 .lead{font-size:clamp(20px,2vw,24px);font-style:italic;max-width:46ch;margin:0 0 18px;color:#3a2e25}
 .how{background:var(--ink);color:var(--cream);border-radius:16px;padding:16px 20px;font-size:17px;display:flex;flex-direction:column;gap:6px}
 .how b{color:var(--clay);font:20px Georgia,serif}
-.prog{align-self:flex-start;background:var(--clay);color:var(--ink);font-weight:700;border-radius:999px;padding:3px 14px;margin-top:4px}
+.prog{align-self:flex-start;background:var(--clay);color:var(--ink);font:700 17px Arial,sans-serif;border:0;border-radius:999px;padding:8px 18px;margin-top:6px;cursor:pointer;min-height:44px}.prog:hover{background:#e08a4c}
 .subnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
 .subnav a{font-size:15px;text-decoration:none;color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:5px 14px;background:var(--panel)}
 .subnav a:hover{background:var(--clay);border-color:var(--clay)}
