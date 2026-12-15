@@ -5,8 +5,8 @@
 <style>
 main{max-width:1200px}
 .pgrid td.pg{text-align:center;padding:4px}.pgrid td.no{color:#c0392b;font-weight:700;font-size:20px}
-.pgrid .pgc{width:58px;min-height:40px;border:2px solid #3d8b40;background:#e6f2e6;color:#2d6b30;border-radius:10px;font:700 20px Arial;cursor:pointer;line-height:1}
-.pgrid .pgc small{display:block;font-size:11px}.pgrid .pgc.mk{background:#3d8b40;color:#fff}.pgrid .pgc.on{outline:3px solid #cf7a3c;outline-offset:2px}
+.pgrid .pgc{width:52px;padding:0;min-height:40px;border:2px solid #3d8b40;background:#e6f2e6;color:#2d6b30;border-radius:10px;font:700 20px Arial;cursor:pointer;line-height:1}
+.pgrid .pgc small{display:block;font-size:11px}.pgrid .pgc.pmk{background:#3d8b40;color:#fff}.pgrid .pgc.on{outline:3px solid #cf7a3c;outline-offset:2px}
 .pgrid th{font-size:14px;vertical-align:bottom;max-width:100px;text-align:center}
 .mk{display:grid;grid-template-columns:130px 1fr auto;gap:10px;align-items:start;margin-top:8px}
 .mk input,.mk textarea{font:17px Arial,sans-serif;padding:8px;border:2px solid #7a6a5a;border-radius:8px;min-height:auto}
@@ -146,14 +146,14 @@ main{max-width:1200px}
       const got = (e, pg) => D.subs.filter(x => String(x.email).toLowerCase() === e && x.page === pg.id);
       const cell = (e, pg) => { const it = got(e, pg); if (!it.length) return '<td class="c pg no" title="Not sent">✗</td>';
         const l = it[it.length - 1], fb = it.some(x => x.mark || x.comment) && (l.mark || l.comment || l.marked);
-        return `<td class="c pg"><button class="pgc${pg.id === openPg.page && e === openPg.email ? ' on' : ''}${fb ? ' mk' : ''}" data-e="${esc(e)}" data-p="${esc(pg.id)}" title="Sent ${esc(when(l.time))}${fb ? ' · marked' : ''}">✓${fb ? '<small>marked</small>' : ''}</button></td>`; };
+        return `<td class="c pg"><button class="pgc${pg.id === openPg.page && e === openPg.email ? ' on' : ''}${fb ? ' pmk' : ''}" data-e="${esc(e)}" data-p="${esc(pg.id)}" title="Sent ${esc(when(l.time))}${fb ? ' · marked' : ''}">✓</button></td>`; };
       let detail = '';
       if (openPg.page) { const pg = u.pages.find(x => x.id === openPg.page), it = pg ? got(openPg.email, pg) : [], x = it[it.length - 1];
         if (x) detail = `<section class="card" data-row="${x.row}"><h2>${esc(m[openPg.email] || x.name)} · ${esc(pg.name)}</h2><div class="msg">Sent ${esc(when(x.time))}${it.length > 1 ? ' · version ' + it.length : ''}</div>
           <div class="ans">${esc(x.answer)}</div>
           <div class="mk"><input placeholder="Mark" value="${esc(x.mark)}"><textarea placeholder="Comment">${esc(x.comment)}</textarea><button class="btn sv">Save</button></div><div class="msg st"></div></section>`; }
       out.innerHTML = `<section class="card"><h2>${esc(u.name)}: coursework</h2>
-        <p class="msg">✓ = the student has sent that section’s answers; ✗ = not yet. Click a ✓ to read and mark the answers.</p>
+        <p class="msg">✓ = the student has sent that section’s answers (solid green once you’ve marked it); ✗ = not yet. Click a ✓ to read and mark the answers.</p>
         ${ps.length ? `<div style="overflow-x:auto"><table class="grid pgrid"><tr><th>Student</th>${u.pages.map(pg => `<th title="${esc(pg.name)}">${esc(pg.name.split(' ')[0])}<br><span class="sm">${esc(pg.name.split(' ').slice(1).join(' '))}</span></th>`).join('')}<th>Sent</th></tr>
           ${ps.map(e => `<tr><td>${esc(m[e])}</td>${u.pages.map(pg => cell(e, pg)).join('')}<td class="c"><b>${u.pages.filter(pg => got(e, pg).length).length} / ${u.pages.length}</b></td></tr>`).join('')}</table></div>` : '<p class="empty">No students yet.</p>'}
       </section>${detail}`;
