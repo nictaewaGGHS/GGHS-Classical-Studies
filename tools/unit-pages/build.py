@@ -114,7 +114,7 @@ def pic(rest, prefix):
     """img <file in the unit's img/ folder> | caption  ->  the booklet's picture, where it sits in the booklet."""
     f = [x.strip() for x in rest.split('|', 1)]
     cap = f[1] if len(f) > 1 else ''
-    return (f'<figure class="pic"><img src="{prefix}img/{esc(f[0])}" alt="{esc(plain(cap))}" loading="lazy">'
+    return (f'<figure class="pic"><img src="{prefix}img/{esc(f[0])}" alt="{esc(plain(cap))}">'
             + (f'<figcaption>{inline(cap)}</figcaption>' if cap else '') + '</figure>')
 
 
