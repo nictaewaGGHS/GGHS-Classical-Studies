@@ -32,9 +32,9 @@ match The in-between groups | Match each group to who they were. | Hypomeiones =
 p Helots were a class in servitude who farmed and did manual labour. They greatly outnumbered the Spartans at around 100,000 men. The numbers for women are assumed to be the same as for men.
 q Roughly how many helots were there compared with Spartiates? Why might these numbers worry the Spartiates?
 order The Spartan layers | Put the three layers in order, from the top of Spartan society to the bottom. | Spartiates: full citizens, about 12,000 ;; Free non-citizens: about 15,000 ;; Helots: in servitude, about 100,000
-map CHUNK | Tree diagram | Build the Spartan hierarchy from the model. Write each group's approximate number and whether they had political rights.
-map COMPARE | Matrix | How did people end up in each in-between group (hypomeiones, neodamodes, mothakes, perioikoi)? Mark whether each group had moved up (↑) or down (↓) from where they began.
-map COMPARE | Bridge map | Compare the numbers. Spartiates are to 12,000 as helots are to …? Complete the relationships and say what the gap means for Spartan society.
+map CHUNK | Tree diagram | Build the Spartan hierarchy from the model. Write each group's approximate number and whether they had political rights. | map-ss-4-254.png
+map COMPARE | Matrix | How did people end up in each in-between group (hypomeiones, neodamodes, mothakes, perioikoi)? Mark whether each group had moved up (↑) or down (↓) from where they began. | map-ss-4-442.png
+map COMPARE | Bridge map | Compare the numbers. Spartiates are to 12,000 as helots are to …? Complete the relationships and say what the gap means for Spartan society. | map-ss-5-92.png
 
 === 1.2 | Spartan Lower Classes | What were the rights and roles of the perioikoi and helots? | Stratification | 5–8
 ## Perioikoi | 5
@@ -42,7 +42,7 @@ p The name means “those who live around”. The Perioeci were citizens in thei
 q What does perioikoi mean? What freedoms did the perioikoi have, and what did Sparta control?
 p Herodotus says at the battle of Plataia in 479 there were 5,000 perioikoi as hoplites with 5,000 Spartans. So they must have participated in training of some sort and even made some military decisions. In 413 a perioikos named Phrynis was trusted to assess a military situation and the Spartans risked their fleet on his advice. Deiniadas, a perioikos, commanded a fleet. The perioikoi lived in dispersed communities, mini-poleis. This was a Spartan insistence for conquered areas. There is very limited evidence on them.
 q What do Plataia (479 BC) and the story of Phrynis show about how far Sparta trusted the perioikoi?
-map CHUNK | Sets map | Sort what the perioikoi controlled themselves and what Sparta controlled. Where do military service and trade belong?
+map CHUNK | Sets map | Sort what the perioikoi controlled themselves and what Sparta controlled. Where do military service and trade belong? | map-ss-6-92.png
 ## Helots | 6
 p Unlike the slaves providing dependent labour in Greek states, helots were not foreigners, but a subject people, the Messenians, working their own lands in a state of servitude to the Spartans. They had property rights of a kind, after paying half their produce to the Spartans, and were a self-perpetuating class of serfs with their own families and possessions, greatly outnumbering the Spartiates. While slaves in Athens were manumitted on serving in the armed forces, Sparta depended on helots in her army, with 35,000 fighting at Plataea.
 q How were helots different from slaves in other Greek states? What did they have to give the Spartans?
@@ -55,8 +55,8 @@ q What were the 700 helots promised for fighting under Brasidas? What does this 
 p The Spartans called on the helots “to select whoever of them claimed to have proved outstanding in Sparta’s interest in war, as they were going to free them. They did this as a test…. The helots [2,000] … put on celebratory garlands… but the Spartans not long afterwards did away with them, leaving it mysterious how each of them was killed”.
 q What happened to the 2,000 helots who claimed to be the bravest? Why might the Spartans have done this?
 sort Perioikoi or helots? | Sort each detail into the group it describes. | Perioikoi: Lived “around” Sparta in their own communities; Ran their own internal affairs; Supplied manufacture and trade; Fought as hoplites beside the Spartans at Plataia | Helots: Messenians farming their own land in servitude; Handed over half their produce; Property of the state, not of individuals; Killed in the countryside at night
-map COMPARE | Double spray | Compare helots with chattel slaves (doulos) elsewhere in Greece. What do they share? How exactly are they different?
-map CAUSE AND EFFECT | Fishbone | How did Spartans terrorise the helots? Put one method on each bone with the source that reports it.
+map COMPARE | Double spray | Compare helots with chattel slaves (doulos) elsewhere in Greece. What do they share? How exactly are they different? | map-ss-7-459.png
+map CAUSE AND EFFECT | Fishbone | How did Spartans terrorise the helots? Put one method on each bone with the source that reports it. | map-ss-8-92.png
 
 === 1.3 | Spartan Lower Classes Evidence | How harshly were helots treated, and why? | Stratification | 8–11
 ## Primary sources | 8–9
@@ -73,8 +73,8 @@ q What did young men in the krypteia do? Why did the ephors declare war on the h
 p They had a desire to keep the huge population of helots at work and away from rebellion. A famous passage has a disputed meaning (Thucydides 4.80.3): “Most of the relations between the Spartans and helots were of an eminently precautionary character”, or “Spartan policy is always mainly governed by the necessity of taking precautions against the helots”. Either way, we see a need to keep dissension to a minimum to keep the helots in line.
 q What does ‘precautionary’ mean here? Why did Spartan policy always have to think about the helots?
 match What each source shows | Match each source to what was done to the helots. | Tyrtaeus and Pausanias = Bound by oath and made to hand over half their produce, like donkeys ;; Plutarch 28.8–12 = Made drunk and shown to young men in the messes ;; Myron of Priene = Dog’s-skin caps, yearly beatings, death for looking too strong ;; Plutarch on the krypteia = Young men hiding by day and killing helots at night
-map COMPARE | Matrix | For each source (Tyrtaeus / Pausanias, Plutarch 28.8–12, Myron of Priene, Plutarch on the krypteia), identify what was done to the helots and what it was meant to achieve.
-map CAUSE AND EFFECT | Input-output | Fear of a helot revolt is the hinge. What caused the fear? What did Spartans do because of it?
+map COMPARE | Matrix | For each source (Tyrtaeus / Pausanias, Plutarch 28.8–12, Myron of Priene, Plutarch on the krypteia), identify what was done to the helots and what it was meant to achieve. | map-ss-11-92.png
+map CAUSE AND EFFECT | Input-output | Fear of a helot revolt is the hinge. What caused the fear? What did Spartans do because of it? | map-ss-11-331.png
 
 === 2.1 | Spartiate Masculinity | How was Spartan masculinity socialised? | Spartiates | 11–15
 ## Spartiate Masculinity | 11
@@ -91,8 +91,8 @@ q When could a young man join a syssition? How big was it, and how often did he 
 p At a certain age, possibly 30, he became a full citizen, and was entitled to attend the Ecclesia (Assembly) and to reside with his wife. Thus the syssition and not the family, thus communal rather than private life, became the main focal point of a Spartan’s existence. The result was the first full-time, professional army in Greece which not only kept the helots subdued, but enabled the Spartans to spread their power throughout the Peloponnese in the sixth century.
 q When did a Spartan become a full citizen? Why was the syssition, not the family, the centre of his life?
 order A Spartiate’s life | Put the stages of a Spartiate’s life in order. | Birth ;; Age 6: taken from his family into the agoge ;; Age 6–20: harsh training in groups of boys ;; Age 20: becomes an eiren and joins a syssition ;; About age 30: full citizen, attends the Assembly and lives with his wife
-map SEQUENCE | Timeline | Plot a Spartiate’s life from birth to full citizen. Write the age and what changed at each stage.
-map CHUNK | Spray map | What qualities was the agoge meant to produce? Capture all six from the paragraph, then circle the one you think mattered most.
+map SEQUENCE | Timeline | Plot a Spartiate’s life from birth to full citizen. Write the age and what changed at each stage. | map-ss-13-275.png
+map CHUNK | Spray map | What qualities was the agoge meant to produce? Capture all six from the paragraph, then circle the one you think mattered most. | map-ss-13-388.png
 ## Toil and suffering | 13–14
 p Xenophon’s _Constitution of the Spartans_ informs us that Lykourgos arranged for the Spartans to dine communally so that they could be observed easily. In contrast, being at home would result in more relaxation.
 p Xenophon, Plato and Aristotle all concur that Spartan education is based on toil and suffering. Thucydides describes it as _khalepotes_ (severity), used to prepare them to show manly courage (_andreion_).
@@ -104,7 +104,7 @@ q What does Aristotle say Spartan exercises did to boys? Does he approve? Find t
 ## Xenophon’s angle | 14–15
 p Xenophon’s description is from a different angle to Aristotle. He is writing in the fourth century and at the time of writing was a friend of the Spartans. Despite his bias, his closeness to Sparta makes him an essential source. He talks about the importance of obedience and of _aidos_, a willingness to defer to the moral opinion of others and avoiding public misbehaviour. A desire to die in battle links more closely to preferring death over a life with dishonour. Spartan aidos had an unusually high sensitivity to community disapproval.
 q Why is Xenophon both useful and biased as a source? What is aidos?
-map COMPARE | Double spray | Compare how Aristotle and Xenophon see Spartan training. What do they agree on? How exactly do they differ?
+map COMPARE | Double spray | Compare how Aristotle and Xenophon see Spartan training. What do they agree on? How exactly do they differ? | map-ss-15-92.png
 
 === 2.2 | Agoge Documents | What methods did Spartans use to socialise boys into masculinity? | Spartiates | 15–17
 ## The Warden and the boys | 15
@@ -118,7 +118,7 @@ p In the dining halls rich and poor ate together and the plainness of the food b
 q What does the black soup story suggest about Spartan food? Why did rich and poor eat the same meal?
 p The system consisted above all of gymnastics and other physical training, to toughen boys up and make them into staunch fighters. Boys were sent out to fend for themselves by stealing food and other things they needed. If caught stealing they were punished, not because stealing was wrong, but because they were so bad at it that they got caught.
 q Why were boys punished if caught stealing? What skill was the agoge really teaching?
-map CAUSE AND EFFECT | Input-output | Lycurgus’ methods are the inputs; the qualities they produce are the outputs. Link each method (the Warden, bare feet, one garment, little food, stealing) to the quality it builds.
+map CAUSE AND EFFECT | Input-output | Lycurgus’ methods are the inputs; the qualities they produce are the outputs. Link each method (the Warden, bare feet, one garment, little food, stealing) to the quality it builds. | map-ss-17-92.png
 
 === 2.3 | Syssition / Dining Group | What rules and expectations did the dining group create? | Spartiates | 17–19
 ## Dining Group | 17
@@ -136,7 +136,7 @@ q What rule did Lycurgus make for newly married husbands? What did he think the 
 p Young Spartans were trained in stealth and taught to travel at night. This restriction was to reduce the time young couples would spend together, and the proportion of couple time would focus on procreative activity rather than other activities.
 > Xenophon | Constitution of the Spartans 5.7 | [7] And the system of feeding in the open has other good results. They must needs walk home after the meal, and, of course, must take good care not to stumble under the influence of drink … Indeed, those who are still in the army are not even allowed a torch to guide them.
 q Why were young Spartans trained to travel at night without a torch? How did this connect to marriage?
-map CAUSE AND EFFECT | Consequences map | Trace the consequences of the dining group. What did it do for citizenship, for elders, for the family, and for the army?
+map CAUSE AND EFFECT | Consequences map | Trace the consequences of the dining group. What did it do for citizenship, for elders, for the family, and for the army? | map-ss-19-92.png
 
 === 2.4 | Male Comradery and Bravery | What was expected of Spartan men in comradeship and in battle? | Spartiates | 19–21
 ## Male Comradery | 19
@@ -149,7 +149,7 @@ p Here is an example of Arkhidamos’ affection: “He did not lie; during his l
 q How does the story of Arkhidamos show loyalty between Spartan men?
 p Xenophon also tells the story of Anaxibios, who was in a hopeless position and chose to stand his ground and die while the rest of his force fled. Only his _paidika_ (younger sexual participant, in Xenophon’s words) stayed with him until death. Xenophon’s use of this name was to indicate that Spartan sexuality produced exceptional loyalty.
 q What did Anaxibios’ young companion do? What point is Xenophon making about Spartan bonds?
-map CAUSE AND EFFECT | Fishbone | Why were Spartan men so loyal to each other? Put one cause on each bone with the example that shows it.
+map CAUSE AND EFFECT | Fishbone | Why were Spartan men so loyal to each other? Put one cause on each bone with the example that shows it. | map-ss-20-437.png
 ## Spartan Bravery in Battle | 21
 p Xenophon (_Hellenika_ 4.5.10) explains to us the Spartan obsession with death in battle after discussing the Spartan defeat at Lekhaion during the Korinthian War, where there was much grief in the army, “except for those whose sons or father or brothers had died there”. Those who had a relative die were “radiant” while those whose relatives survived were “humbled and gloomy”. Thucydides informs us that in order to be named on a gravestone a brave death was necessary (2.32.2).
 q Why were families whose men died at Lekhaion ‘radiant’? What does this show about Spartan values?
@@ -158,7 +158,7 @@ q What happened to Pantites and Aristodemos? What does their treatment show abou
 p Xenophon states that those who were disgraced as cowards could not find wives, men would not marry their female relatives, they were not allowed to look happy (or they would be beaten), and they had to give up their seats to younger men (_Constitution of the Spartans_ 9.5).
 q List four punishments for a coward. Why would these be so effective in Sparta?
 sort Honoured or disgraced? | Sort each person or group. | Honoured: Families of the dead at Lekhaion; A man named on a gravestone; The first Spartan to die at Leuktra | Disgraced: Families of survivors at Lekhaion; Pantites; Aristodemos ‘the trembler’; A coward who must give up his seat
-map COMPARE | Continuum | Place each person or group from honoured to disgraced: families of the dead at Lekhaion, families of survivors, Pantites, Aristodemos at Thermopylai, Aristodemos at Plataia, named on a gravestone, cowards (Xen. Const. 9.5). Write one consequence for the disgraced.
+map COMPARE | Continuum | Place each person or group from honoured to disgraced: families of the dead at Lekhaion, families of survivors, Pantites, Aristodemos at Thermopylai, Aristodemos at Plataia, named on a gravestone, cowards (Xen. Const. 9.5). Write one consequence for the disgraced. | map-ss-21-616.png
 
 === 2.5 | Training | How was the Spartan image promoted? | Spartiates | 22–24
 ## Training | 22
@@ -174,12 +174,12 @@ q What picture of the city does this quote paint? Why call it a ‘workshop of w
 p The Spartans sought in every way to make an image of themselves as a tactic in war. Anton Powell explains this as almost like a “Spartan party line”. Thus, from the sources we get these miraculous stories about how strong and tough Spartans were.
 q What does Powell mean by a ‘Spartan party line’? Why should we be careful with stories of Spartan toughness?
 match The Spartan image | Match each part of the image to the reason the sources give. | Red cloaks = The colour of blood (Aristotle) ;; Long hair = To appear larger and more frightening (Xenophon) ;; Bronze and scarlet only = The impression Agesilaos wanted his army to give ;; Captives sold naked = Soldiers see enemies fat, white and not hardened by toil
-map CHUNK | Spray map | Capture every way Spartans made an image of themselves. Circle the ones meant to frighten enemies.
+map CHUNK | Spray map | Capture every way Spartans made an image of themselves. Circle the ones meant to frighten enemies. | map-ss-23-409.png
 ## Newborn babies | 24
 > Primary Source 8 | Plutarch, Lycurgus 16 | Offspring was not reared at the will of the father, but was taken and carried by him to a place called Lesche, where the elders of the tribes officially examined the infant, and if it was well-built and sturdy, they ordered the father to rear it, and assigned it one of the nine thousand lots of land; but if it was ill-born and deformed, they sent it to the so-called Apothetae, a chasm-like place at the foot of Mount Taÿgetus, [2] in the conviction that the life of that which nature had not well equipped at the very beginning for health and strength, was of no advantage either to itself or the state. On the same principle, the women used to bathe their new-born babes not with water, but with wine, thus making a sort of test of their constitutions. For it is said that epileptic and sickly infants are thrown into convulsions by the strong wine and lose their senses, while the healthy ones are rather tempered by it, like steel, and given a firm habit of body.
 q Who decided whether a baby would be raised? What happened to babies judged weak, and why?
 order A newborn Spartan | Put what happened to a newborn Spartan in order. | Bathed in wine to test its body ;; Carried by its father to the Lesche ;; Examined by the elders of the tribes ;; Reared and given a lot of land, or sent to the Apothetae
-map SEQUENCE | Flow chart | Follow a newborn Spartan boy. What happened at each step, and what were the two possible outcomes?
+map SEQUENCE | Flow chart | Follow a newborn Spartan boy. What happened at each step, and what were the two possible outcomes? | map-ss-24-366.png
 
 === 2.6 | The Spartan Image | What do cheese stealing and the fox tell us about Spartan society? | Spartiates | 24–26
 ## Artemis Orthia | 24
@@ -198,7 +198,7 @@ q Why did the boy die rather than be caught? What does this story show the Spart
 > Primary Source 11 | Aristophanes, Peace 1067 | Spartan deceit even made it into Athenian comedy: “little foxes…. With treacherous souls, treacherous minds”
 q What does Aristophanes call the Spartans? What does this suggest Athenians thought of them?
 match What each story teaches | Match each story to the Spartan value it teaches. | Cheese at the altar of Artemis Orthia = Putting up with pain to gain honour ;; Training into full maturity (Plutarch 24.1) = A Spartan belongs to his country, not to himself ;; The fox cub = Death rather than being caught ;; Aristophanes’ ‘little foxes’ = Others saw Spartans as treacherous and cunning
-map COMPARE | Matrix | For each story (cheese at Artemis Orthia, training in maturity, the fox cub, Aristophanes’ ‘little foxes’), identify what happened and the Spartan value it teaches.
+map COMPARE | Matrix | For each story (cheese at Artemis Orthia, training in maturity, the fox cub, Aristophanes’ ‘little foxes’), identify what happened and the Spartan value it teaches. | map-ss-26-264.png
 
 === 2.7 | Spartan Deceit | How and why did Spartans use deception? | Spartiates | 26–28
 ## Spartan Deceit | 26
@@ -243,8 +243,8 @@ q What did Kyniska achieve, and why was it unusual? What does her victory show a
 > Primary Source 2 | Aristotle, Politics 1269b39–1270a8, 1270a23–31 · Aristotle on Spartan Women | Aristotle discusses the lack of control exercised over Spartan women and the problems caused in Sparta by the failure to limit the size of inheritances and dowries. 1269b39 Now, this licence of the women, from the earliest times, was to be expected. 1270a1 For the men were absent from home for long periods of time on military expeditions, fighting the war...they say that Lykourgos attempted to bring the women under his laws, but they resisted and he gave up his attempt ... 1270a23 And nearly two-fifths of the whole country is in the hands of women, both because there have been numerous heiresses, and because large dowries are customary.
 q What does Aristotle say Spartan women were like, and why? What problem did women’s land ownership cause?
 sort Spartan girls or other Greek girls? | Sort each detail. | Spartan girls: Better food and nourishment; Trained in running and other contests; Trained in full view; Owned nearly two-fifths of the land (as women) | Other Greek girls: Sat quietly and worked wool; Encouraged to be modest
-map COMPARE | Double spray | Compare Spartan girls with girls in other Greek states. What is shared? How exactly are they different?
-map CAUSE AND EFFECT | Fishbone | Why did Spartan women have more freedom? Put one cause on each bone (money, training, absent men, the state’s aims).
+map COMPARE | Double spray | Compare Spartan girls with girls in other Greek states. What is shared? How exactly are they different? | map-ss-31-360.png
+map CAUSE AND EFFECT | Fishbone | Why did Spartan women have more freedom? Put one cause on each bone (money, training, absent men, the state’s aims). | map-ss-31-551.png
 
 === 3.2 | Upbringing of Spartan Girls | How were Spartan girls raised, and why? | Spartan Women | 32–33
 ## Alcman and Anacreon | 32
@@ -256,7 +256,7 @@ q What does ‘dress like a Dorian’ mean? What were Spartan girls known for we
 > Primary Source 3 | Xenophon, Constitution of the Spartans 1.3–8 · The Upbringing of Spartan Girls | 1.3 Just as the majority of craftsmen are sedentary, the other Greeks expect their girls to sit quietly and work wool. But how can one expect girls brought up like this to give birth to healthy babies? Lykourgos considered slave-girls quite adequate to produce clothing, and thought that for free women the most important job was to bear children. In the first place, therefore, he prescribed physical training for the female sex no less than for the male; and next, just as for men, he arranged competitions of racing and strength for women also, thinking that if both parents were strong their children would be more robust ... 6 In addition he put a stop to each man marrying when he wished, and laid down that men should marry when in their physical prime, thinking that this too would contribute to the production of fine children. 7 He saw, however, that if an old man had a young wife, such men particularly guarded their wives, and wanted to prevent this; so he arranged that the elderly husband should bring in any man whose physical and moral attributes he admired to produce children. 8 And if anyone did not want to live with a wife, but desired remarkable children, he made it legal for him to have children by any fertile woman of noble birth he might see, providing he first persuaded her husband.
 q Why did Lykourgos make girls train like boys? List two marriage rules he made and the reason for each.
 match Lykourgos’ rules | Match each rule to what Xenophon says about it. | Girls train in racing and strength = Strong parents have more robust children ;; Slave-girls make the clothing = A free woman’s most important job was to bear children ;; Men marry in their physical prime = It would help produce fine children ;; An old husband brings in a younger man = To produce children, instead of guarding his young wife
-map CAUSE AND EFFECT | Input-output | Lykourgos’ rules are the inputs. What was the single aim at the centre (strong children for Sparta)? What were the results for women and for marriage?
+map CAUSE AND EFFECT | Input-output | Lykourgos’ rules are the inputs. What was the single aim at the centre (strong children for Sparta)? What were the results for women and for marriage? | map-ss-33-92.png
 
 === 3.3 | Women who Bear Men | How significant was physicality in the ideals of Spartan women? | Spartan Women | 33–34
 ## ‘The only women who bear men’ | 33
@@ -268,7 +268,7 @@ q How does Lysistrata describe Lampito? Is this a compliment or a joke? Explain.
 > Primary Source 6 | Pollux, Onomastikon 4.102 · Spartan Buttock-Jumps | ‘Bibasis’ was a kind of Spartan dance, in which prizes were awarded not only to children but also to girls; one had to leap and touch the buttocks with one’s feet, and the jumps were counted, hence the (anonymous) inscription in honour of one of these girls, ‘Who once did a thousand at bibasis, the most ever done’.
 q What was the bibasis? Why might a girl be honoured for doing a thousand?
 match Physical Spartan women | Match each source to what it shows. | Plutarch, Lykourgos 14 = Girls did races, wrestling, discus and javelin ;; Aristophanes, Lysistrata = Lampito looks so strong she could throttle a bull ;; Pollux, Onomastikon = A girl honoured for a thousand jumps at the bibasis
-map CHUNK | Spray map | Capture every example of physical training for Spartan girls in these sources. Then write the purpose beside two of them.
+map CHUNK | Spray map | Capture every example of physical training for Spartan girls in these sources. Then write the purpose beside two of them. | map-ss-34-499.png
 
 === 3.4 | Spartan Mothers | What was the purpose of Spartan motherhood? | Spartan Women | 35–36
 ## Good Spartan Mothers | 35
@@ -278,5 +278,5 @@ q Choose two sayings from (1)–(4). What does each show a Spartan mother cared 
 > Primary Source 7 (continued) | Plutarch, Moralia (Sayings of Spartan Women), sayings 5–8 | (5) Damatria heard that her son had been a coward and unworthy of her, and when he arrived, she made away with him. This is the epigram referring to her: Sinner against our laws, Damatrius, slain by his mother, Was of the Spartan youth; she was of Sparta too. (6) Another Spartan woman made away with her son, who had deserted his post, on the ground that he was unworthy of his country, saying, “Not mine the scion.” This is the epigram referring to her: Off to your fate through the darkness, vile scion, who makes such a hatred, So the Eurotas flow not e’en for the timorous deer. Worthless whelp that you are, vile remnant, be off now to Hades; Off! for never I bore Sparta’s unworthy son. (7) Another, when her sons had run away from battle and come to her, said, “Where have you come now in your cowardly flight, vile varlets? Do you intend to slink in here whence you came forth?” And with these words she pulled up her garment and showed them. (8) One woman sent forth her sons, five in number, to war... And when he declared that it was victorious, “Then,” she said, “I accept gladly also the death of my sons.”
 q What did the mothers in (5)–(8) do to cowardly sons, or how did they react to death? What does this show about loyalty to the state?
 match What the sayings mean | Match each saying to what it shows. | “Either this or upon this” = Come home carrying your shield, or dead upon it ;; “No, he was not mine” = A mother disowns a son who saved his life as a coward ;; Gorgo: “mothers of men” = Spartan women raise real men, so they have authority ;; “I accept gladly also the death of my sons” = Sparta’s victory matters more than her sons’ lives
-map COMPARE | Matrix | For each saying, what does the mother value, and what does it tell us about the ideal Spartan man?
-map COMPARE | Continuum | Where does the Spartan mother sit between loyalty to her family and loyalty to the state? Place each saying (1)–(8).
+map COMPARE | Matrix | For each saying, what does the mother value, and what does it tell us about the ideal Spartan man? | map-ss-36-92.png
+map COMPARE | Continuum | Where does the Spartan mother sit between loyalty to her family and loyalty to the state? Place each saying (1)–(8). | map-ss-36-351.png
