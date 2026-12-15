@@ -28,7 +28,13 @@
   let draft = {}; try { draft = JSON.parse(localStorage.getItem(DK) || '{}') || {}; } catch (e) {}
   const grow = ta => { ta.style.height = 'auto'; ta.style.height = Math.max(64, ta.scrollHeight + 4) + 'px'; };
   const prog = () => { const n = boxes.filter(t => t.value.trim()).length; const p = $('prog'); if (p) p.textContent = n + ' of ' + boxes.length + ' answered · ' + (n < boxes.length ? 'next question ↓' : 'send my answers ↓');
-    boxes.forEach(t => t.parentNode.classList.toggle('has', !!t.value.trim())); };
+    boxes.forEach(t => t.parentNode.classList.toggle('has', !!t.value.trim())); status(); };
+  // Each answer box says whether that answer has reached the teacher, and has its own Send button (it sends the whole page).
+  let lastSent = {};
+  const status = () => boxes.forEach(t => { const q = t.parentNode, v = t.value.trim(), st = q.querySelector('.qst'); if (!st) return;
+    const ok = v && lastSent[t.dataset.q] === v;
+    q.classList.toggle('sent', !!ok); q.classList.toggle('unsent', !!v && !ok);
+    st.textContent = !v ? 'Not answered yet' : ok ? 'Sent to your teacher ✓' : 'Saved on this device only: not sent yet'; });
   let dirty = false;
   boxes.forEach(ta => {
     const k = ta.parentNode.dataset.k; if (draft[k]) ta.value = draft[k];
@@ -57,17 +63,26 @@
       await SP.call('submit', { page: UP.page, title: (UP.name ? UP.name + ' ' : '') + UP.title, task: TASK, text });
       try { localStorage.removeItem(DK); } catch (e) {}
       dirty = false; sent = true; go.textContent = 'Send again';
+      lastSent = {}; boxes.forEach(t => { if (t.value.trim()) lastSent[t.dataset.q] = t.value.trim(); }); status();
       msg('Sent ' + when(new Date()) + '. You can change your answers and send again.');
       load(true);
     } catch (e) { msg(e.message); }
     go.disabled = false;
   };
+  // Send buttons under each answer send the whole page, then show the result next to that answer.
+  document.querySelectorAll('.qsend').forEach(b => b.onclick = async () => {
+    const st = b.parentNode.querySelector('.qst'), ta = b.closest('.qa').querySelector('textarea');
+    if (!ta.value.trim()) { st.textContent = 'Write your answer first.'; return; }
+    b.disabled = true; st.textContent = 'Sending…'; await go.onclick(); b.disabled = false;
+    if (!b.closest('.qa').classList.contains('sent')) st.textContent = $('gmsg').textContent;
+  });
   async function load(justSent) {
     if (!window.SP || !SP.user) return;
     try {
       const j = await SP.call('mine', { page: UP.page });
       const it = (j.items || []).filter(x => x.task === TASK); if (!it.length) return;
       const last = it[it.length - 1]; sent = true; go.textContent = 'Send again';
+      lastSent = {}; const ls = unpack(last.answer); Object.keys(ls).forEach(q => lastSent[q] = String(ls[q]).trim());
       if (!dirty && !justSent) { const m = unpack(last.answer); boxes.forEach(t => { if (m[t.dataset.q] != null) { t.value = m[t.dataset.q]; grow(t); } }); prog(); }
       if (!justSent) msg(dirty ? 'You have changes you haven’t sent yet. Press Send again to send them.' : 'Sent ' + when(last.time) + (it.length > 1 ? ' (version ' + it.length + ')' : '') + '. Change your answers and send again any time.');
       const fb = it.filter(x => x.mark || x.comment).pop();

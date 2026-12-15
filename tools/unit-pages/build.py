@@ -10,7 +10,7 @@ units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y1
 import html, json, random, re, sys
 from pathlib import Path
 
-V = 2  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 3  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -104,7 +104,8 @@ class Page:
         self.qn += 1
         k = f"q{self.qn}"
         return (f'<div class="{cls}" data-k="{k}"><label for="{k}">{inline(text)}</label>'
-                f'<textarea id="{k}" rows="2" data-q="{esc(plain(text))}" placeholder="Your answer"></textarea></div>')
+                f'<textarea id="{k}" rows="2" data-q="{esc(plain(text))}" placeholder="Your answer"></textarea>'
+                '<div class="qs"><span class="qst">Not answered yet</span><button type="button" class="qsend">Send to my teacher</button></div></div>')
 
     def act(self, kind, rest):
         self.an += 1
