@@ -10,7 +10,7 @@ units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y1
 import html, json, random, re, sys
 from pathlib import Path
 
-V = 5  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 6  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -53,6 +53,9 @@ def parse(text):
             f = [x.strip() for x in line[6:].split('|')]
             unit.update(id=f[0], name=f[1], year=f[2], standard=f[3], back=f[4])
             continue
+        if line.startswith('@cover '):
+            f = [x.strip() for x in line[7:].split('|')]
+            unit['cover'] = (f[0], f[1] if len(f) > 1 else ''); continue
         if line.startswith('@intro '):
             unit['intro'] = line[7:].strip(); continue
         if line.startswith('@booklet '):
@@ -105,6 +108,14 @@ def shuffled(xs, seed):
         if idx != sorted(idx) or len(xs) < 2:
             break
     return idx
+
+
+def pic(rest, prefix):
+    """img <file in the unit's img/ folder> | caption  ->  the booklet's picture, where it sits in the booklet."""
+    f = [x.strip() for x in rest.split('|', 1)]
+    cap = f[1] if len(f) > 1 else ''
+    return (f'<figure class="pic"><img src="{prefix}img/{esc(f[0])}" alt="{esc(plain(cap))}" loading="lazy">'
+            + (f'<figcaption>{inline(cap)}</figcaption>' if cap else '') + '</figure>')
 
 
 class Page:
@@ -173,6 +184,8 @@ class Page:
                 out.append(self.act(kw, rest))
             elif kw == 'map':
                 out.append(self.map(rest))
+            elif kw == 'img':
+                out.append(pic(rest, '../'))
             else:
                 raise SystemExit('Unknown line type ' + kw)
         out.append('</article>')
@@ -303,7 +316,8 @@ def build(folder):
     home = (head(f'{unit["name"]} · GGHS Classics', depth, unit)
             + '<body class="up home">' + top(unit, depth, './') + '</header><main class="wrap">'
             + f'<section class="hero"><p class="eyebrow">{esc(unit["year"])} · {esc(unit["standard"])}</p><h1>{esc(unit["name"])}</h1>'
-            + f'<p class="lead">{inline(unit.get("intro", ""))}</p><p class="here-line" id="hereline"></p></section>'
+            + f'<p class="lead">{inline(unit.get("intro", ""))}</p><p class="here-line" id="hereline"></p>'
+            + (pic(' | '.join(unit['cover']), '') if unit.get('cover') else '') + '</section>'
             + ''.join(groups)
             + checklist(unit, sections, None, '')
             + f'<section class="focus" id="assessment"><p class="ak">{esc(unit.get("assess_label", "Your assessment"))}</p><h3>The Assessment</h3>{"".join(ass)}'

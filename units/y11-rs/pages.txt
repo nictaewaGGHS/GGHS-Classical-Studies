@@ -87,6 +87,7 @@ q What did Augustus change about theatre seating, and why? What does this show a
 > Primary Source 3 | Digest 1.9.1, 1.9.12 | Certainly no one is in any doubt that a consular man has precedence over a consular woman. But one should consider whether a man of prefect status has precedence over a woman of consular status. I would think that he has precedence, because the male gender has greater prestige. Furthermore, we speak of the wives of ex-consuls as being women of consular status. Saturninus adds their mothers, but this has never been recorded nor ever accepted.
 q Who has precedence, a man or a woman of the same rank? What reason does the Digest give, and what does this show about gender?
 ## The cursus honorum | 12
+img cursus-honorum.png | The cursus honorum: start at the bottom and climb the ladder of offices
 p The _cursus honorum_ was the ladder of offices a Roman man climbed. The rules: elections were held every year; bribery was allowed (if you had enough money); violence was only allowed if necessary.
 p 20 Quaestors a year look after Rome's money matters, with automatic entry to the Senate. 4 Aediles are in charge of law and order in the city, and look after the markets and the games. 8 Praetors run the courts and can command a small army. 2 Consuls command Rome's armies and look after everyone below them. Propraetors and proconsuls are former praetors and consuls sent to look after Rome's provinces, sometimes with large armies.
 p Outside the ladder, 10 Tribunes of the plebs were elected by the people (not by nobles). Tribunes could veto any law and suggest new ones. Anyone harming a tribune could be killed.
@@ -143,6 +144,7 @@ match Key terms | Match each Latin term to its meaning. | Dominus / Domina = Mas
 map CHUNK | Fishbone | Where did Rome's slaves come from? Write one source of slaves on each bone.
 ## The household of Julius | 19
 > Primary Source 1 | The household of Julius, Musée National du Bardo, Tunis. A late Roman mosaic from Carthage, 4th century AD. | At the top is the domina (lady of the household) sitting in her garden. On the left a colonus (tenant) brings her a pair of ducks. On the right a shepherd looks after his flocks while his wife brings the domina the rent in the form of a kid. On the right the dominus is seated in his orchard. Behind him a colonus or slave brings him some fruit with a hare. Another peasant gives the dominus a libellus (petition) inscribed Iulio Domino (to the lord) and two live cranes.
+img julius-mosaic.jpg | The household of Julius: late Roman mosaic from Carthage (Musée National du Bardo, Tunis)
 q What led to access to slaves? What can we learn about slaves in Patrician households from this mosaic?
 ## War and slave sales | 20–21
 > Primary Source 2 | Diodorus Siculus, The History of the World, 23.18.4-5 | They built a palisade and a ditch to put the city under siege… Then they made continuous assault with their siege machines …. They agree that people who paid two minae [200 denarii] each would go free; then the Romans took possession of the city. Fourteen thousand people found the money and met the terms …. The rest, thirteen thousand in number, were sold by the Romans as booty.
@@ -389,6 +391,7 @@ q Why is Pliny’s wife’s grandfather sad? What does Pliny hope his future chi
 q Who does Catullus say owns two-thirds of the bride’s virginity? What does this suggest about a bride’s choice?
 > Primary Source 3 | Digest 23.3.1–2 | The right to a dowry is perpetual, and, in accordance with him who gives it, it is to be so agreed that it should always be in the husband’s possession. It is in the interest of the state that women have their dowries safe, for it is these that make it possible for them to marry.
 q Who keeps the dowry? Why is it ‘in the interest of the state’ that women’s dowries are safe?
+img marriage.png | A Roman bride and groom
 map CAUSE AND EFFECT | Fishbone | Why did Romans marry? Put one reason on each bone (social, financial, heirs, family influence, the state) with evidence.
 map SEQUENCE | Flow chart | Follow a Roman bride and her dowry from her father's control to her husband's household. Who controls her at each stage? Use Catullus and the Digest.
 

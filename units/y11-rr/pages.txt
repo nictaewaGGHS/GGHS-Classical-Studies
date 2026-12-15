@@ -8,6 +8,7 @@
 #   focus  the booklet's Assessment focus box.  _word_ = italics.
 
 @unit y11-rr | Roman Religion | Year 11 | US 8993 Describe a Social Institution | y11/#t2/y11-rr/assessment
+@cover temple-cover.jpg | A Roman temple, from the cover of your booklet
 @intro Religion in ancient Rome, from beliefs and gods to prayer, sacrifice, divination, and public and private religion. These pages follow your two booklets section by section, with the same numbers. Read each part, answer the short questions as you go, then send your answers to your teacher at the bottom of the page. The extended writing for your assessment stays in your Google Doc.
 @booklet Booklet 1 | Religion and Beliefs; Religious Practice | 1-6
 @booklet Booklet 2 | Public and Private Religion | 7-8
@@ -47,6 +48,7 @@ q What did Durkheim believe about religion? Use the headstone example.
 p Max Weber studied the effects of religious action or inaction. He believed religion could be a force of social change and social control. He explored how different religions had different meanings to individuals. He saw it as a human response to key parts of human life: birth, death, illness, or tragedy.
 q How did Max Weber see religion?
 p Karl Marx viewed religion as a tool that maintained inequality in society. He argued it was the ‘opium of the people’ and kept lower classes under the power of dominant classes.
+img marx-stamp.jpg | Karl Marx on a German stamp
 q Why did Karl Marx call religion the ‘opium of the people’?
 match Key theorists | Match each theorist to his key idea. | Emile Durkheim = Religion binds communities into key values and builds social stability ;; Max Weber = Religion can drive social change and social control; a response to birth, death, illness and tragedy ;; Karl Marx = Religion is the ‘opium of the people’ that keeps lower classes under the powerful
 sum (i) What is religion? ;; (ii) What are the types of religion? ;; (iii) What do sociologists say about religion? ;; (iv) Which key theorist makes the most sense to you? Why?
@@ -62,6 +64,7 @@ p Early Romans believed that harvests, success in trade and war, and health were
 q What were numina, and how did farmers keep them on side?
 ## (ii) Document: The Spring of Bandusia | 10
 p The Romans often referred to their worship of spirits in their writings. The poet Horace, for example, was grateful for the cool water of a spring near his farm. He wrote this poem showing his gratitude:
+img spring.jpg | A spring like Horace’s Spring of Bandusia
 > The Spring of Bandusia | Horace, Odes 3.13 | Spring of Bandusia, clearer than crystal, you deserve an offering of best wine and garlands of flowers; and tomorrow a young goat will be killed and offered to the spirit of your waters… The hottest days cannot change the coolness of your stream, where bulls, tired from the plough, and wandering sheep find refreshment.
 q Why does Horace offer wine and a young goat to the spring of Bandusia?
 ## (iii) Document: Making Offerings | 11
@@ -140,7 +143,9 @@ sum (i) How did priests maintain power? ;; (ii) How did Romans ensure successful
 == Thinking sociologically about prayer | 23–25
 ## (i) Prayer Experience Model | 23–24
 p Sociologists Paul Rose and Rory Jones have developed a model for understanding the role of prayer in different cultures, in an article called _The Sociology of Prayer: Dimensions and Mechanisms_. They categorise the intensity of prayer, and the social structures and outcomes of prayer.
+img prayer-table.png | Rose and Jones: the four dimensions of the prayer experience
 q What did Rose and Jones’ model of prayer categorise?
+img prayer-model.png | Rose and Jones: the social sources, experience and outcomes of prayer
 q Using the Rose-Jones model, describe Roman prayer: its quantity, style, purpose and target.
 q What are the social sources of Roman prayer (inputs), and what were its outcomes (outputs)?
 q How is Roman prayer characterised sociologically? What is its most important characteristic?
@@ -176,6 +181,7 @@ p Sacrifice could be made as a routine part of prayer and to keep the god going,
 q List three reasons a sacrifice might be made. Where were animal sacrifices performed?
 match Purposes of sacrifice | Match each purpose to an example. | Routine: keep the god going = Most prayers on the farm ;; Pressure: a request = Hoping a particular request will be granted ;; Thank you: a vow kept = Paying the god back after a prayer was answered
 ## (ii) Ancient Temples | 30–31
+img temple-interior.jpg | Inside a Roman temple
 p Ancient temples were the homes of the gods, and their chief purpose was to house the statue of the god or goddess. The centre of the temple was a walled room known as the _cella_. In this room there was a statue of a god, decorated with a variety of ornaments gifted by the faithful. There was also a small altar for incense to be burned, but no other seats or furniture. Typically there were no windows, and light came through a hole in the ceiling.
 q What was the main purpose of a temple, and what was the cella?
 p In larger temples, behind the cella there were other rooms used as a sacristy (a room for sacred books and objects) and a vestry (like an office and changing room for priests). In front of the cella was an ante-room, usually surrounded by a colonnade (a series of columns). When Romans made their vow they went into the cella, stretched out their arms or knelt to pray, and attached their wax tablets. A blood sacrifice (which got quite messy) was done on a stone altar in front of the temple, before the steps.
@@ -259,6 +265,7 @@ sort Public or private? | Sort each sign or practice into public or private divi
 p The haruspices played an important part in divination at sacrifices. Haruspicy was the science of the internal organs: it was believed a detailed inspection of sacrificial organs could inform people about the will of the gods. When an interpretation was challenged, these specially trained professionals would be consulted, for a fee, on the true meaning.
 q What was haruspicy?
 p Haruspices could also interpret other signs, such as floods, talking cows, comets or lightning. They weren’t elected and never formed an official college of priests: they were paid professionals. The gods were thought to provide signs through the organs of animals, chiefly the liver. The haruspices divided the liver into 16 regions, which matched the divisions into which the Etruscans divided the sky. The names of the gods were written on the regions, so that if a particular part of a real liver was diseased, the haruspex (plural: haruspices) would know which god was angry.
+img liver-piacenza.jpg | The Liver of Piacenza: a bronze model of a sheep’s liver marked into the regions of the gods, used to train haruspices
 q What signs could haruspices interpret, and why was the liver important?
 order Haruspicy | Put the steps in order, from the sacrifice to the angry god. | The sacrifice ;; The organs are inspected ;; The liver is read in its 16 regions ;; A diseased part is found ;; The haruspex knows which god is angry
 recall What did haruspices do? = Inspected the organs (chiefly the liver) of sacrificed animals to learn the will of the gods ;; Give two private events that used divination = A marriage and a son’s coming of age (toga virilis) ;; In times of emergency, the Senate called for the… = Sibylline books ;; Name a sign recorded by a Roman historian = e.g. in 169 BCE a cow talked at Anagnia, or Apollo’s statue wept for three days ;; How did Marx view religion? = As a tool that maintains inequality: the ‘opium of the people’
@@ -283,6 +290,7 @@ p The emperor Tiberius, Augustus’ successor, was devoted to astrology, to the 
 q How devoted was Tiberius to astrology, and how did he test his astrologers?
 match Other kinds of signs | Match each sign to its example. | Omen (history) = Lightning strikes Augustus’ house, so he builds a temple of Apollo there ;; Omen (myth) = Venus shows Aeneas the fall of Troy so he escapes ;; Dream = T. Latinius dreams Jupiter disliked a dancer, so the games are held again ;; Astrology = Planets and the zodiac at your birth decide your destiny
 ## (iv) A model of prediction | 49–50
+img prediction-model.png | A model of prediction
 p Sociologist Linda Woodhead interprets divination as being founded upon knowledge. There are three main types: intuitive divination (the viewer spontaneously sees), possessive divination (intermediaries are used to communicate), and wisdom divination (patterns can be decoded).
 p The Framework for Predictive Systems helps us understand and classify these types of beliefs as sociologists. It groups them by four types of input. Random: naturally occurring things (spontaneous). Randomised: a human-initiated process that produces a random outcome. Human: inputs come directly from the divine, or a source only the diviner can interpret. Non-random: an observation process that can be repeated or predicted in a consistent way.
 match Woodhead’s three types | Match each type of divination to its meaning. | Intuitive divination = The viewer spontaneously sees ;; Possessive divination = Intermediaries are used to communicate ;; Wisdom divination = Patterns can be decoded
