@@ -7,7 +7,7 @@
 #   sort / order / match  practice activities (not sent)     recall  q = a ;; q = a     sum  summary questions (sent)
 #   focus  the booklet's Assessment focus box.  _word_ = italics.
 
-@unit y11-rr | Roman Religion | Year 11 | US 8993 Describe a Social Institution | y11/#t2/y11-rr/tasks
+@unit y11-rr | Roman Religion | Year 11 | US 8993 Describe a Social Institution | y11/#t2/y11-rr/assessment
 @intro Religion in ancient Rome, from beliefs and gods to prayer, sacrifice, divination, and public and private religion. These pages follow your two booklets section by section, with the same numbers. Read each part, answer the short questions as you go, then send your answers to your teacher at the bottom of the page. The extended writing for your assessment stays in your Google Doc.
 @booklet Booklet 1 | Religion and Beliefs; Religious Practice | 1-6
 @booklet Booklet 2 | Public and Private Religion | 7-8

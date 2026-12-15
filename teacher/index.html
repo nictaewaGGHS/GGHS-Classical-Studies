@@ -4,6 +4,10 @@
 <link rel="stylesheet" href="../common.css?v=14"><script src="../tabs.js?v=1" defer></script>
 <style>
 main{max-width:1200px}
+.pgrid td.pg{text-align:center;padding:4px}.pgrid td.no{color:#c0392b;font-weight:700;font-size:20px}
+.pgrid .pgc{width:58px;min-height:40px;border:2px solid #3d8b40;background:#e6f2e6;color:#2d6b30;border-radius:10px;font:700 20px Arial;cursor:pointer;line-height:1}
+.pgrid .pgc small{display:block;font-size:11px}.pgrid .pgc.mk{background:#3d8b40;color:#fff}.pgrid .pgc.on{outline:3px solid #cf7a3c;outline-offset:2px}
+.pgrid th{font-size:14px;vertical-align:bottom;max-width:100px;text-align:center}
 .mk{display:grid;grid-template-columns:130px 1fr auto;gap:10px;align-items:start;margin-top:8px}
 .mk input,.mk textarea{font:17px Arial,sans-serif;padding:8px;border:2px solid #7a6a5a;border-radius:8px;min-height:auto}
 .mk textarea{min-height:44px}
@@ -30,7 +34,7 @@ main{max-width:1200px}
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=11"></script>
+<script src="../courses.js?v=12"></script>
 <script src="resources.js?v=3"></script>
 <script src="../stupid-pots/lms.js?v=9"></script>
 <script>
@@ -54,6 +58,7 @@ main{max-width:1200px}
   function drawTabs() {
     $('tabs').innerHTML = `<button class="trk" data-id="tracker">Booklet tracker</button>` + (C.picks ? `<button class="trk" data-id="choices">Choices</button>` : '') + C.units.map(u => `<button data-id="${u.id}" title="${esc(termLabel(u))}">${esc(u.name)} <span class="tt">${esc(termLabel(u).replace(/^Terms? /, 'T').replace(' to ', '–'))}</span></button>`).join('');
   }
+  let openPg = {};  // booklet-pages grid: the answers open for marking
   async function load() {
     if (!SP.user) return;
     out.innerHTML = '<p class="empty">Loading…</p>';
@@ -132,6 +137,32 @@ main{max-width:1200px}
     const docCell = d => !d ? '<span class="status s0">Not started</span>' : d.marked ? '<span class="status s3">Marked</span>' : d.submitted ? '<span class="status s2">Submitted</span>' : `<span class="status s1">In progress</span> <span class="sm">${d.words || 0} words</span>`;
     const resCards = list => `<div class="res">${list.map(r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}<span>${esc(r.d)}</span></a>`).join('')}</div>`;
     // Work: every practice and mini task in one place (short answers, mini tasks, multiple choice and drag and drop).
+    // Units with their own booklet pages: Work is one grid, a row per student and a column per section (✓ sent, ✗ not).
+    // Click a ✓ to open that student's answers for that section, with a mark and comment box.
+    if (view === 'work' && u.pages) {
+      const m = {}; (D.students || []).forEach(x => { if (x.email) m[String(x.email).toLowerCase()] = x.name || x.email; }); people().forEach(p => m[String(p.email).toLowerCase()] = p.name);
+      D.subs.forEach(x => { if (!m[String(x.email).toLowerCase()]) m[String(x.email).toLowerCase()] = x.name || x.email; });
+      const ps = Object.keys(m).sort((a, b) => String(m[a]).localeCompare(m[b]));
+      const got = (e, pg) => D.subs.filter(x => String(x.email).toLowerCase() === e && x.page === pg.id);
+      const cell = (e, pg) => { const it = got(e, pg); if (!it.length) return '<td class="c pg no" title="Not sent">✗</td>';
+        const l = it[it.length - 1], fb = it.some(x => x.mark || x.comment) && (l.mark || l.comment || l.marked);
+        return `<td class="c pg"><button class="pgc${pg.id === openPg.page && e === openPg.email ? ' on' : ''}${fb ? ' mk' : ''}" data-e="${esc(e)}" data-p="${esc(pg.id)}" title="Sent ${esc(when(l.time))}${fb ? ' · marked' : ''}">✓${fb ? '<small>marked</small>' : ''}</button></td>`; };
+      let detail = '';
+      if (openPg.page) { const pg = u.pages.find(x => x.id === openPg.page), it = pg ? got(openPg.email, pg) : [], x = it[it.length - 1];
+        if (x) detail = `<section class="card" data-row="${x.row}"><h2>${esc(m[openPg.email] || x.name)} · ${esc(pg.name)}</h2><div class="msg">Sent ${esc(when(x.time))}${it.length > 1 ? ' · version ' + it.length : ''}</div>
+          <div class="ans">${esc(x.answer)}</div>
+          <div class="mk"><input placeholder="Mark" value="${esc(x.mark)}"><textarea placeholder="Comment">${esc(x.comment)}</textarea><button class="btn sv">Save</button></div><div class="msg st"></div></section>`; }
+      out.innerHTML = `<section class="card"><h2>${esc(u.name)}: coursework</h2>
+        <p class="msg">✓ = the student has sent that section’s answers; ✗ = not yet. Click a ✓ to read and mark the answers.</p>
+        ${ps.length ? `<div style="overflow-x:auto"><table class="grid pgrid"><tr><th>Student</th>${u.pages.map(pg => `<th title="${esc(pg.name)}">${esc(pg.name.split(' ')[0])}<br><span class="sm">${esc(pg.name.split(' ').slice(1).join(' '))}</span></th>`).join('')}<th>Sent</th></tr>
+          ${ps.map(e => `<tr><td>${esc(m[e])}</td>${u.pages.map(pg => cell(e, pg)).join('')}<td class="c"><b>${u.pages.filter(pg => got(e, pg).length).length} / ${u.pages.length}</b></td></tr>`).join('')}</table></div>` : '<p class="empty">No students yet.</p>'}
+      </section>${detail}`;
+      out.querySelectorAll('.pgc').forEach(b => b.onclick = () => { openPg = { email: b.dataset.e, page: b.dataset.p }; draw(); const d = out.querySelector('section[data-row]'); if (d) d.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+      out.querySelectorAll('section[data-row]').forEach(c => { const st = c.querySelector('.st'); c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…';
+        try { await SP.call('mark', { row: +c.dataset.row, mark: c.querySelector('input').value, comment: c.querySelector('textarea').value }); st.textContent = 'Saved. The student sees this on the page and on My work.';
+          const x = D.subs.find(y => y.row === +c.dataset.row); if (x) { x.mark = c.querySelector('input').value; x.comment = c.querySelector('textarea').value; x.marked = new Date(); } } catch (e) { st.textContent = e.message; } }; });
+      return;
+    }
     if (view === 'work') {
       const part = v => { view = v; draw(); return out.innerHTML; }, h = t => `<h2 class="wk">${t}</h2>`;
       const html = (u.pages ? h('Booklet pages') + part('minis') : '') + h('Short answers') + part('sa') + (u.options ? h('Mini tasks') + part('minis') : '') + h('Multiple choice and drag and drop') + part('mcq');

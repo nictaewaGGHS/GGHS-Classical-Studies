@@ -20,6 +20,24 @@
     const hl = $('hereline'); if (hl) hl.textContent = s >= UP.nodes.length ? 'Your class has finished this unit.' : 'Your class is up to: ' + UP.nodes[s].n + '. ' + UP.nodes[s].title;
   }).catch(() => {});
 
+  // ---- checklist: every section, ✓ when this student has sent its answers (one 'portal' call: all their submissions)
+  async function checklist() {
+    const box = $('checklist'); if (!box || !window.SP || !SP.user) return;
+    try {
+      const j = await SP.call('portal'), subs = (j.subs || []).filter(x => x.task === 'Page answers');
+      let n = 0;
+      box.querySelectorAll('li[data-p]').forEach(li => {
+        const it = subs.filter(x => String(x.page) === li.dataset.p), l = it[it.length - 1], fb = it.filter(x => x.mark || x.comment).pop();
+        li.classList.toggle('done', !!l); if (l) n++;
+        li.querySelector('.ck').textContent = l ? '✓' : '✗'; li.querySelector('.ck').setAttribute('aria-label', l ? 'Sent' : 'Not sent');
+        li.querySelector('.cks').textContent = !l ? 'Not sent yet' : 'Sent ' + when(l.time) + (fb ? ' · feedback: ' + (fb.mark || 'comment') : '');
+      });
+      $('ckmsg').textContent = n + ' of ' + box.querySelectorAll('li[data-p]').length + ' sections sent.';
+    } catch (e) { $('ckmsg').textContent = 'Couldn’t load your checklist: ' + e.message; }
+  }
+  if (window.SP) { SP.ready.push(() => checklist()); if (SP.user) checklist(); }
+  window.UPchecklist = checklist;
+
   if (!UP.page) return;  // the unit home has no answers
 
   // ---- answer boxes
@@ -64,6 +82,7 @@
       try { localStorage.removeItem(DK); } catch (e) {}
       dirty = false; sent = true; go.textContent = 'Send again';
       lastSent = {}; boxes.forEach(t => { if (t.value.trim()) lastSent[t.dataset.q] = t.value.trim(); }); status();
+      checklist();
       msg('Sent ' + when(new Date()) + '. You can change your answers and send again.');
       load(true);
     } catch (e) { msg(e.message); }

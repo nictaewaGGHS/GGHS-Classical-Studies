@@ -10,7 +10,7 @@ units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y1
 import html, json, random, re, sys
 from pathlib import Path
 
-V = 3  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 4  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -179,6 +179,14 @@ def node_bar(unit, sections, here):
         f'<span class="dot">{esc(s["n"])}</span><span class="nt">{inline(s["title"])}</span></a>' for i, s in enumerate(sections)) + '</div></nav>'
 
 
+def checklist(unit, sections, here, prefix):
+    """Every section with a tick or cross for whether this student has sent its answers (filled in by unit-pages.js)."""
+    return (f'<section class="check" id="checklist"><p class="ak">My checklist</p><h3>{esc(unit["name"])}: sections sent to my teacher</h3>'
+            '<p class="ah" id="ckmsg">Sign in to see which sections you have sent.</p><ol class="cklist">' + ''.join(
+                f'<li data-p="{esc(unit["id"])}-{esc(s["n"])}"{" class=\"here\"" if s["n"] == here else ""}><span class="ck" aria-label="Not sent">✗</span>'
+                f'<a href="{prefix}{s["n"]}/">{esc(s["n"])}. {inline(s["title"])}</a><span class="cks">Not sent yet</span></li>' for s in sections) + '</ol></section>')
+
+
 def head(title, depth, unit, extra=''):
     up = '../' * depth
     return (f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><script src="{up}gate.js?v=1"></script>'
@@ -231,7 +239,7 @@ def build(folder):
             body.append(f'<section class="focus"><p class="ak">Assessment focus</p><h3>{inline(name)}</h3>'
                         '<p>Use a range of appropriate and specific examples. These are the prompts for this characteristic in your assessment Doc.</p>'
                         f'<ul>{"".join(f"<li>{inline(q)}</li>" for q in qs)}</ul>'
-                        f'<p><a class="btn alt out" href="{"../" * depth}{esc(unit["back"])}" target="_top">Open the Tasks tab for your assessment Doc</a></p></section>')
+                        f'<p><a class="btn alt out" href="{"../" * depth}{esc(unit["back"])}" target="_top">Open the Assessment tab for your Doc</a></p></section>')
         prev = sections[i - 1] if i else None
         nxt = sections[i + 1] if i + 1 < len(sections) else None
         pid = f'{unit["id"]}-{s["n"]}'
@@ -249,6 +257,7 @@ def build(folder):
                 + '<section class="send" id="send"><h3>Send my answers to my teacher</h3>'
                   f'<p>This sends every answer on this page in one go. You can come back, change them and send again. Feedback shows here and on My work.</p>'
                   '<div class="arow"><button type="button" class="btn go" id="go">Send my answers</button><span class="amsg" id="gmsg" role="status"></span></div><div id="fb"></div></section>'
+                + checklist(unit, sections, s['n'], '../')
                 + '<nav class="pn">' + (f'<a href="../{prev["n"]}/">← {esc(prev["n"])}. {inline(prev["title"])}</a>' if prev else f'<a href="../">← {esc(unit["name"])} home</a>')
                 + (f'<a href="../{nxt["n"]}/">{esc(nxt["n"])}. {inline(nxt["title"])} →</a>' if nxt else f'<a href="../">{esc(unit["name"])} home →</a>') + '</nav>'
                 + '</main>' + tail(unit, depth, pid, dict(meta, page=pid, n=s['n'], title=f'{s["n"]}. {plain(s["title"])}')))
@@ -275,8 +284,9 @@ def build(folder):
             + f'<section class="hero"><p class="eyebrow">{esc(unit["year"])} · {esc(unit["standard"])}</p><h1>{esc(unit["name"])}</h1>'
             + f'<p class="lead">{inline(unit.get("intro", ""))}</p><p class="here-line" id="hereline"></p></section>'
             + ''.join(groups)
+            + checklist(unit, sections, None, '')
             + f'<section class="focus" id="assessment"><p class="ak">Booklet pages 3–4</p><h3>The Assessment</h3>{"".join(ass)}'
-            + f'<p><a class="btn alt out" href="{"../" * depth}{esc(unit["back"])}" target="_top">Open the Tasks tab for your assessment Doc</a></p></section>'
+            + f'<p><a class="btn alt out" href="{"../" * depth}{esc(unit["back"])}" target="_top">Open the Assessment tab for your Doc</a></p></section>'
             + '</main>' + tail(unit, depth, unit['id'], dict(meta, page=None)))
     (folder / 'index.html').write_text(home, encoding='utf-8')
     print(f'Built {len(sections)} pages + home in {folder}')

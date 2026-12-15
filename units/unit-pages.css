@@ -101,6 +101,16 @@ button:focus-visible,a:focus-visible,.bin:focus-visible{outline:3px solid var(--
 .pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:30px 0 0}
 .pn a{font:20px Georgia,serif;text-decoration:none;color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:10px 20px;background:var(--panel)}
 .pn a:hover{background:var(--clay);border-color:var(--clay)}
+/* checklist of every section */
+.check{background:var(--panel);border:3px solid var(--ink);border-radius:18px;padding:22px 24px;margin:26px 0}
+.cklist{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px}
+.cklist li{display:flex;align-items:center;gap:10px;border:2px solid var(--line);border-radius:12px;padding:8px 12px;background:#fff;flex-wrap:wrap}
+.cklist li.here{border-color:var(--ink)}
+.cklist .ck{width:32px;height:32px;flex:0 0 32px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:#f8e4e1;color:var(--no)}
+.cklist li.done .ck{background:var(--ok);color:#fff}
+.cklist a{font-weight:700;flex:1;color:var(--ink)}
+.cklist .cks{width:100%;padding-left:42px;font-size:14px;color:var(--mute)}
+.cklist li.done .cks{color:var(--ok);font-weight:700}
 /* unit home */
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin:14px 0 10px}
 .ncard{position:relative;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);background:var(--panel);border:2px solid var(--line);border-radius:16px;padding:18px}

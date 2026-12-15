@@ -23,7 +23,7 @@
   // Read the address: #overview, #t2, #t2/y11-rr or #y11-rr.
   function parse(h) {
     const m = /^t(\d)(?:\/(.+))?$/.exec(h);
-    if (m && m[2] && /\/(tasks|content)$/.test(m[2])) { const [id, pt] = m[2].split('/'); if (id in ui) part[id] = pt; m[2] = id; }
+    if (m && m[2] && /\/(tasks|content|assessment|coursework)$/.test(m[2])) { const [id, pt] = m[2].split('/'); if (id in ui) part[id] = { assessment: 'tasks', coursework: 'content' }[pt] || pt; m[2] = id; }
     if (m && TERMS.indexOf(+m[1]) >= 0) {
       const t = +m[1], list = tUnits(t), id = m[2] in ui && list.some(u => u.id === m[2]) ? m[2] : (lastUnit[t] || (list[0] && list[0].id) || '');
       return { term: t, cur: id || 'term' };
@@ -223,7 +223,7 @@
   const viewUnit = u => { if (!u.options || partOf(u) === 'shared') return u; const o = chosen(u); return o ? optionUnit(u, o) : null; };
   function pageTabs(u) {
     const p = part[u.id] === 'tasks' ? 'tasks' : 'content', b = (id, t) => `<button data-p="${id}" aria-selected="${p === id}">${t}</button>`;
-    return `<div class="tabs sm" id="ptabs">${b('content', 'Content: booklet pages')}${b('tasks', 'Tasks and assessment')}</div>`;
+    return `<div class="tabs sm" id="ptabs">${b('content', 'Coursework')}${b('tasks', 'Assessment')}</div>`;
   }
   // Highlight the tracker node of the page open in the frame.
   function markPage(u, path) {
@@ -443,7 +443,7 @@
     const U = C.units[ui[cur]], u = viewUnit(U);
     const topic = U.options && u && u.opt, pt = partOf(U);
     const own = !U.options && U.site, ptask = own && part[U.id] === 'tasks';
-    $('unit').innerHTML = unitTabs() + (U.options ? partTabs(U) : own ? pageTabs(U) : '') + (!u ? chooseHtml(U) : own ? (ptask ? trackCard(u) + cardDoc(u) + cardMcq(u) + cardSa(u) + cardDnd(u) : trackCard(u) + cardPage(u))
+    $('unit').innerHTML = unitTabs() + (U.options ? partTabs(U) : own ? pageTabs(U) : '') + (!u ? chooseHtml(U) : own ? (ptask ? cardDoc(u) : trackCard(u) + cardPage(u))
       : !topic ? unitHtml(u) : pt === 'assess' ? trackCard(u) + cardMinis(u) + cardDoc(u) : cardPage(u));
     $('unit').onclick = e => {
       const g = e.target.closest('#utabs button'); if (g) { go(g.dataset.go); return; }
@@ -453,7 +453,7 @@
     };
     if (!u) { wireChoose(U); gbtn($('unit').querySelector('.gbtn')); return; }
     if (topic) { if (pt === 'assess') { wireDoc(u); wireMinis(u); } else wireEmbed(u); return; }
-    if (own && !ptask) { wireEmbed(u); return; }
+    if (own) { if (ptask) wireDoc(u); else wireEmbed(u); return; }
     wireDoc(u); wireMcq(u); wireSa(u); wireDnd(u); fillSa(u); loadPage(u); wireEmbed(u);
   }
   // Redraw only the tracker bits, so typing and answers on the page are kept.
