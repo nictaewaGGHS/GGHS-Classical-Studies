@@ -10,7 +10,7 @@ units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y1
 import html, json, random, re, sys
 from pathlib import Path
 
-V = 7  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 8  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):

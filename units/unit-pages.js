@@ -155,4 +155,34 @@
   }));
   // Keep the class tracker node for this page in view on narrow screens.
   const on = document.querySelector('.node.on'); if (on && on.scrollIntoView) { const nin = on.parentNode; nin.scrollLeft = on.offsetLeft - nin.clientWidth / 2 + on.clientWidth / 2; }
+  // ---- click any picture or thinking map to zoom. Opens over the whole screen, also when the page sits inside
+  // the year page's frame (the overlay is drawn in the top window when it is the same site).
+  const zoomImgs = document.querySelectorAll('main img, .pic img, .tmap img, .hero img, article img');
+  const zoom = (src, alt) => {
+    let W = window; try { if (window.top !== window && window.top.document.body) W = window.top; } catch (e) { W = window; }
+    const D = W.document, old = D.getElementById('up-zoom'); if (old) old.remove();
+    const o = D.createElement('div'); o.id = 'up-zoom'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'Picture, zoomed');
+    o.style.cssText = 'position:fixed;inset:0;z-index:2147483647;background:rgba(20,14,8,.92);overflow:auto;display:flex;align-items:center;justify-content:center;cursor:zoom-out';
+    const im = D.createElement('img'); im.src = src; im.alt = alt || '';
+    const fit = 'max-width:96vw;max-height:92vh;width:auto;height:auto;background:#fff;border-radius:8px;cursor:zoom-in;margin:auto';
+    im.style.cssText = fit; let big = false;
+    im.addEventListener('click', e => { e.stopPropagation(); big = !big;
+      if (big) { const w = Math.max(im.naturalWidth, W.innerWidth * 1.6); im.style.cssText = 'width:' + w + 'px;max-width:none;max-height:none;height:auto;background:#fff;border-radius:8px;cursor:zoom-out;margin:auto'; o.style.alignItems = 'flex-start'; o.style.justifyContent = 'flex-start'; }
+      else { im.style.cssText = fit; o.style.alignItems = 'center'; o.style.justifyContent = 'center'; } });
+    const x = D.createElement('button'); x.type = 'button'; x.textContent = '✕ Close'; x.setAttribute('aria-label', 'Close');
+    x.style.cssText = 'position:fixed;top:14px;right:14px;font:600 18px system-ui,sans-serif;padding:10px 16px;border:0;border-radius:999px;background:#f3ecdc;color:#222;cursor:pointer;z-index:1';
+    const tip = D.createElement('div'); tip.textContent = 'Click the picture to zoom in more. Click outside or press Esc to close.';
+    tip.style.cssText = 'position:fixed;bottom:12px;left:50%;transform:translateX(-50%);font:15px system-ui,sans-serif;color:#f3ecdc;background:rgba(0,0,0,.5);padding:6px 12px;border-radius:999px';
+    const close = () => { o.remove(); D.removeEventListener('keydown', key); };
+    const key = e => { if (e.key === 'Escape') close(); };
+    o.addEventListener('click', close); x.addEventListener('click', close); D.addEventListener('keydown', key);
+    o.append(im, x, tip); D.body.appendChild(o); x.focus();
+  };
+  zoomImgs.forEach(img => {
+    if (img.closest('a') || img.dataset.nozoom !== undefined) return;
+    img.classList.add('zoomable'); img.tabIndex = 0; img.setAttribute('role', 'button');
+    img.title = 'Click to zoom';
+    img.addEventListener('click', () => zoom(img.currentSrc || img.src, img.alt));
+    img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); zoom(img.currentSrc || img.src, img.alt); } });
+  });
 })();
