@@ -23,8 +23,8 @@ q In your own words, what is social stratification? Name three things a society 
 p One useful way to think about it is in layers. Society’s layers are made of people, and society’s resources are distributed unevenly throughout the layers. The people who have more resources represent the top layer of the social structure of stratification. Other groups of people, with progressively fewer and fewer resources, represent the lower layers of our society. For example, economic stratification is based on an individual’s wealth and income. The importance of stratification is that those at the top of the hierarchy have greater access to scarce resources than those at the bottom.
 q Why does the writer describe society as layers? Who has more access to scarce resources, and why does that matter?
 match Social processes | Match each social process to what it does. | Socialisation = How people are raised into a culture ;; Social control = Certain behaviours are made normal ;; Social stratification = People are categorised and ranked in a hierarchy
-map CHUNK | Tree diagram | Social stratification is one of several social processes. Complete the tree: name each process and write what it does.
-map CHUNK | Target map | Society's layers: place the groups with the most resources in the centre and the fewest on the outside. Add one example of a scarce resource.
+map CHUNK | Tree diagram | Social stratification is one of several social processes. Complete the tree: name each process and write what it does. | map-rs-3-512.png
+map CHUNK | Target map | Society's layers: place the groups with the most resources in the centre and the fewest on the outside. Add one example of a scarce resource. | map-rs-4-92.png
 ## (ii) Sociology & Stratification | 4–5
 p This ranking results in different life chances; what we refer to as inequality. We measure how rigid a society is by its social mobility: the degree that people can move in between the hierarchy. A closed system has little social mobility and your social position is based on an ascribed status you inherit from birth. An open system has more mobility and you can move up and down based on your achievements.
 p The reasons why these systems are established is often linked to ideology: a set of cultural beliefs and ranks that justify a particular way of organising society. Structural-functionalists see social stratification as a function of society where greater social and economic rewards are given to positions considered more important for society. Social conflict theory views it as a mechanism for groups in power to maintain and expand their power.
@@ -32,8 +32,8 @@ q What is the difference between a closed system and an open system? How do stru
 p _Inequality_ refers to the unequal distribution of opportunities, rewards and power among and between individuals, households, and groups. _Power_ is the ability to get others to do what you want them to do, even if it is against their will.
 q Explain the difference between inequality and power. Give an example of each from a society you know.
 sort Closed or open? | Sort each feature into the right system. | Closed system: Ascribed status (from birth); Little social mobility | Open system: Achieved status (earned); More social mobility
-map COMPARE | Double spray | How do the two theories (structural-functionalist and social conflict theory) explain why stratification exists? Write what they share in the middle and what is unique on each side.
-map COMPARE | Continuum | Mark where a closed system and an open system sit. Label each end with its type of status (ascribed or achieved) and its level of social mobility.
+map COMPARE | Double spray | How do the two theories (structural-functionalist and social conflict theory) explain why stratification exists? Write what they share in the middle and what is unique on each side. | map-rs-5-92.png
+map COMPARE | Continuum | Mark where a closed system and an open system sit. Label each end with its type of status (ascribed or achieved) and its level of social mobility. | map-rs-5-294.png
 
 === 1.2 | Stratification Systems | How do the four stratification systems differ? | Stratification | 5–8
 ## Class, caste and slave societies | 5
@@ -52,8 +52,8 @@ q What is an ascribed status? Why can a person never change caste?
 p In a class system, an individual’s place in the social system is based on _achieved statuses_, which are statuses that we either earn or choose and that are not subject to where or to whom we were born. Those born within a class system can choose their educational level, careers, and spouses. Social mobility, or movement up or down the social hierarchy, is a major characteristic of the class system.
 q What is an achieved status? How does social mobility make a class system different from a caste system?
 match The four systems | Match each system to what it is based on. | Slavery = Owning people as property ;; Estate = Control of land: nobility over serfs ;; Caste = Ascribed status from birth: you can never change ;; Class = Achieved status: you can move up or down
-map COMPARE | Matrix | Complete the matrix for each system (slavery, estate, caste, class): what it is based on, who is at the bottom, and whether you can move. Which system stands out as the most closed? Why?
-map COMPARE | Continuum | Place the four systems on the continuum from most closed to most open. Write one reason under each placement.
+map COMPARE | Matrix | Complete the matrix for each system (slavery, estate, caste, class): what it is based on, who is at the bottom, and whether you can move. Which system stands out as the most closed? Why? | map-rs-7-275.png
+map COMPARE | Continuum | Place the four systems on the continuum from most closed to most open. Write one reason under each placement. | map-rs-8-92.png
 
 === 2.1 | Roman Class Structure | How was Roman society stratified by wealth and status? | Stratification | 8–10
 ## Roman class structure | 8
@@ -67,13 +67,13 @@ q What did a man need to join the Senatorial class? How could you tell a senator
 p _Equites._ To be part of this class you needed land or income worth 400,000 sesterces. It was an economic division. Some chose to not enter the senate to pursue business. They wore a tunic with a narrow purple stripe.
 p _Plebeians._ This was everyone else. They were excluded from positions of power and prestige. There are some important Roman concepts we need to be reminded of as we first start an exploration of the Roman social classes at work.
 q How were the Equites different from senators? Who were the Plebeians?
-map CHUNK | Tree diagram | Build the hierarchy of Roman society. Write the group in each box and one fact about wealth or dress beneath it.
+map CHUNK | Tree diagram | Build the hierarchy of Roman society. Write the group in each box and one fact about wealth or dress beneath it. | map-rs-9-280.png
 ## Key Patrician Values | 9–10
 p _Dignitas_ was the reputation of an individual and their family; it tended to be moral or ethical. It is more than dignity and was the basis of the respect and treatment someone was entitled to. A Roman noble would be prepared to go to war, be exiled, commit suicide or execute a wife or son to protect his dignitas.
 q What was dignitas? What might a Roman noble do to protect it?
 p _Auctoritas_ was the ability to influence events through reputation, clout. It was built up from a number of factors: family, military reputation, the number of clients, dignitas, public positions, or piety.
 q What was auctoritas? Choose two of the things it was built from and explain how each gave a man influence.
-map COMPARE | Double spray | Compare dignitas and auctoritas. What do they share? How exactly are they different?
+map COMPARE | Double spray | Compare dignitas and auctoritas. What do they share? How exactly are they different? | map-rs-10-92.png
 
 === 2.2 | Senatorial Class | How were senators stratified by wealth, status and gender? | Stratification | 10–12
 ## Senatorial Class | 10
@@ -87,13 +87,14 @@ q What did Augustus change about theatre seating, and why? What does this show a
 > Primary Source 3 | Digest 1.9.1, 1.9.12 | Certainly no one is in any doubt that a consular man has precedence over a consular woman. But one should consider whether a man of prefect status has precedence over a woman of consular status. I would think that he has precedence, because the male gender has greater prestige. Furthermore, we speak of the wives of ex-consuls as being women of consular status. Saturninus adds their mothers, but this has never been recorded nor ever accepted.
 q Who has precedence, a man or a woman of the same rank? What reason does the Digest give, and what does this show about gender?
 ## The cursus honorum | 12
-img cursus-honorum.png | The cursus honorum: start at the bottom and climb the ladder of offices
+img cursus-booklet.png | The cursus honorum, from your booklet
+img cursus-honorum.png | The cursus honorum cartoon: start at the bottom and climb the ladder of offices
 p The _cursus honorum_ was the ladder of offices a Roman man climbed. The rules: elections were held every year; bribery was allowed (if you had enough money); violence was only allowed if necessary.
 p 20 Quaestors a year look after Rome's money matters, with automatic entry to the Senate. 4 Aediles are in charge of law and order in the city, and look after the markets and the games. 8 Praetors run the courts and can command a small army. 2 Consuls command Rome's armies and look after everyone below them. Propraetors and proconsuls are former praetors and consuls sent to look after Rome's provinces, sometimes with large armies.
 p Outside the ladder, 10 Tribunes of the plebs were elected by the people (not by nobles). Tribunes could veto any law and suggest new ones. Anyone harming a tribune could be killed.
 q How would a man build a career as a senator? Put the offices in order and say what each one did.
 order Climbing the cursus honorum | Put the offices in order, from the first step to the last. | Quaestor: looks after Rome's money ;; Aedile: law and order, markets and games ;; Praetor: runs the courts ;; Consul: commands Rome's armies ;; Proconsul or propraetor: governs a province
-map COMPARE | Matrix | Use the paragraph and the three sources. For each kind of stratification (wealth, status, gender), write what senators had or could not do, and the source that shows it.
+map COMPARE | Matrix | Use the paragraph and the three sources. For each kind of stratification (wealth, status, gender), write what senators had or could not do, and the source that shows it. | map-rs-12-566.png
 
 === 2.3 | Equestrian Class | How were equestrians and occupations stratified? | Stratification | 13–14
 ## Equestrian Class | 13
@@ -107,9 +108,9 @@ q What three things did a man now need to wear the equestrian ring? Why does Pli
 > Primary Source 3 | Cicero, On Moral Duties, 1.42 | We should reject unsuitable those occupations which make others dislike us, such as being a tax collector or money-lender. Also, we should not wish to become hired workmen, paid wages for unskilled manual labour. Such payment virtually makes them slaves. As for retailers, selling produce which they bought wholesale, they could not make profits unless they sometimes traded dishonestly - the lowest kind of activity. The lowest occupations of all are those which cater for the pleasures of the senses - fishmongers, butcher, cook, poulterer and fisherman (as the playwright Terence puts it), and we could add actors and dancers.
 q Which occupations does Cicero say are the lowest of all? What does his list show about how the upper classes judged work?
 sort Senator or equestrian? | Sort each fact into the right class. | Senator: 800,000 sesterces; Broad purple stripe (latus clavus); Money from land, not business | Equestrian: 400,000 sesterces; Narrow purple stripe; Could go into business
-map CHUNK | Sets map | List the three things Pliny says a man needed to wear the equestrian ring. Then put a star by the one that is about wealth.
-map COMPARE | Continuum | Place each occupation Cicero mentions from most respectable to most demeaning. Where would landowning senators sit?
-map COMPARE | Bridge map | Senator is to 800,000 sesterces as equestrian is to …? Complete two more relationships (dress, occupation).
+map CHUNK | Sets map | List the three things Pliny says a man needed to wear the equestrian ring. Then put a star by the one that is about wealth. | map-rs-14-340.png
+map COMPARE | Continuum | Place each occupation Cicero mentions from most respectable to most demeaning. Where would landowning senators sit? | map-rs-14-470.png
+map COMPARE | Bridge map | Senator is to 800,000 sesterces as equestrian is to …? Complete two more relationships (dress, occupation). | map-rs-14-625.png
 
 === 2.4 | Client-Patron Relationship | How did the client-patron relationship govern Roman society? | Stratification | 15–18
 ## Client-Patron Relationship | 15
@@ -119,7 +120,7 @@ q What did a patronus offer his cliens? Give two examples.
 p The cliens pledged themselves to the patronus and undertook a moral obligation to serve their interests and obey their wishes. They would follow him round to offer political support, vote the same, offer physical support in a scuffle. It was not legally binding but was a moral obligation based on the _mos maiorum_. A freed slave automatically became a client of his former master. A pleb might offer services to a rich noble if he needed money. Even senators may be if they needed money or political assistance.
 q What did a cliens owe in return? Why did clients keep this obligation if it was not legally binding?
 sort Who does what? | Put each obligation in the patron's lane or the client's lane. | Patronus (patron): Speaks for him in court; Lends or gives money; Witnesses wills and contracts; Offers protection | Cliens (client): Follows him round; Votes the same way; Physical support in a scuffle; Obeys his wishes
-map SEQUENCE | Swim lanes | Who does what? Put each obligation in the patron's lane or the client's lane, and draw arrows to show what is exchanged.
+map SEQUENCE | Swim lanes | Who does what? Put each obligation in the patron's lane or the client's lane, and draw arrows to show what is exchanged. | map-rs-15-501.png
 ## Primary sources | 16–17
 > Primary Source 1 | Pliny the Younger, Letters 2.9 | My friend Sextus Erucius is standing for office, a matter which concerns me greatly - I actually feel more nervous about him than I ever did for myself. Besides, my own honour, reputation, and position are all caught up in this, since I persuaded the Emperor to promote Sextus to the senatorial class as quaestor; and now, with my support, he is standing for tribune. I am therefore approaching all my friends, begging their support… You are such a popular man, much admired and in great demand, and once you show your backing, many others will want to be on your side.
 q Why is Pliny so nervous about Sextus’ election? How does this letter show patronage working at the top of society?
@@ -131,8 +132,8 @@ q Describe a client’s day in Juvenal’s account. What words show how Juvenal 
 q How does Juvenal say a patron ‘repays’ his client? What does the description of the food suggest about their relationship?
 > Primary Source 5 | Martial, 5.22 | I have to climb the high track uphill from the Subura, / The dirty pavement with steps always wet. / I can hardly get through the long mule-trains / And blocks of marble hauled along by ropes. / Then, after my execution, there’s still worse: / When I arrive, tired out, your doorman tells me / You’re not at home: my reward for useless toil and soaking toga.
 q What does Martial go through to visit his patron? What is his ‘reward’, and how does he feel about it?
-map SEQUENCE | Cycle | Show one day in a client's routine from Juvenal and Martial. Then mark where the client gains and where he loses.
-map COMPARE | Continuum | Place Pliny, Seneca, Juvenal (Satire 1), Juvenal (Satire 5) and Martial on the continuum. Was the relationship based on mutual obligation or on power and inequality?
+map SEQUENCE | Cycle | Show one day in a client's routine from Juvenal and Martial. Then mark where the client gains and where he loses. | map-rs-17-587.png
+map COMPARE | Continuum | Place Pliny, Seneca, Juvenal (Satire 1), Juvenal (Satire 5) and Martial on the continuum. Was the relationship based on mutual obligation or on power and inequality? | map-rs-18-92.png
 
 === 3.1 | Roman Slavery | How were slaves acquired and sold? | Stratification | 18–21
 ## Roman Slavery | 18–19
@@ -141,7 +142,7 @@ q Why did the number of slaves in Rome rise after the 3rd century BC? List four 
 p Key terms: _Dominus/Domina_ (master/mistress, owner) · _Servus_ (male or female slave) · _Libertus_ (freedman or freedwoman) · _Patronus_ (patron of freedmen/women) · _Dominica potestas_: the power held by the paterfamilias over his slaves (as dominus, ‘master’).
 q Match each Latin term to its English meaning. What power did the paterfamilias hold over his slaves?
 match Key terms | Match each Latin term to its meaning. | Dominus / Domina = Master or mistress: the owner ;; Servus = A slave (male or female) ;; Libertus = A freedman or freedwoman ;; Patronus = Patron of freedmen and freedwomen ;; Dominica potestas = The power of the paterfamilias over his slaves
-map CHUNK | Fishbone | Where did Rome's slaves come from? Write one source of slaves on each bone.
+map CHUNK | Fishbone | Where did Rome's slaves come from? Write one source of slaves on each bone. | map-rs-19-92.png
 ## The household of Julius | 19
 > Primary Source 1 | The household of Julius, Musée National du Bardo, Tunis. A late Roman mosaic from Carthage, 4th century AD. | At the top is the domina (lady of the household) sitting in her garden. On the left a colonus (tenant) brings her a pair of ducks. On the right a shepherd looks after his flocks while his wife brings the domina the rent in the form of a kid. On the right the dominus is seated in his orchard. Behind him a colonus or slave brings him some fruit with a hare. Another peasant gives the dominus a libellus (petition) inscribed Iulio Domino (to the lord) and two live cranes.
 img julius-mosaic.jpg | The household of Julius: late Roman mosaic from Carthage (Musée National du Bardo, Tunis)
@@ -156,8 +157,8 @@ q What did the aediles’ edict require a bill of sale to show? Why would a buye
 > Primary Source 4 | Oxyrhynchus Papyrus 1.95 | In the thirteenth year of the emperor Caesar Trajan Hadrian Augustus, 29 Pauni, in the city of Oxyrhynchus in the Thebaid. Agathos Daimon, also called Dionysius, son of Dionysius, grandson of Dionysius, whose mother is Hermione from the city of Oxyrhynchus agrees in public [lit. ‘on the street’] with Gaius Iulius Germanus, son of Gaius Iulius Domitianus, that through this agreement, which was made by Agathos Daimon, also called Dionysius, with Iulius Germanus on the twenty-fifth day of the month Tubi of the thirteenth year [of Hadrian’s reign] in progress, that he has witnessed the sale recorded in the handwriting of the purchaser, previously owned by Heracleides, also known as Theon Machon Sosicosmeios, also known as Althaieus, of the slave, Dioscoroutes, approximately 25 years old, which then Iulius Germanus received from him just as she was, free from defect, unless she has epilepsy or is subject to external claim, for the price of 1,200 minted drachmas, which at that time Agathos Daimon, also called Dionysius, received from Iulius Germanus along with the handwritten bill of sale. From this Iulius Germanus has paid out the cost of the education of that same slave Dioscoroutes on the third of the month Phanemoth of the same year, in accordance with the agreement made with him; the guarantee of the same slave Dioscoroutes in all respects is incumbent on Agathos Daimon, also called Dionysius: the handwritten bill of sale also covers this. If she happens to have epilepsy or have any other defect, Iulius Germanus does not need [to retain the slave?]
 q Find the slave’s name, age and price. What does this record suggest about how slaves were treated as property?
 order From captive to household slave | Put the steps in order, using Diodorus, the aediles and the papyrus. | A town is captured by the Roman army ;; Those who can pay the ransom go free ;; The rest are sold as war booty ;; A dealer sells the slave at a market the aediles supervise ;; A bill of sale lists any disease or defect ;; The slave works in the buyer’s household
-map SEQUENCE | Flow chart | Sequence how a captured person became a slave in a Roman household. Use Diodorus, the aediles paragraph and the papyrus.
-map CHUNK | Affinity map | Who was involved in slave transactions? Group the people in the papyrus and the aediles paragraph, and give each group a title.
+map SEQUENCE | Flow chart | Sequence how a captured person became a slave in a Roman household. Use Diodorus, the aediles paragraph and the papyrus. | map-rs-21-467.png
+map CHUNK | Affinity map | Who was involved in slave transactions? Group the people in the papyrus and the aediles paragraph, and give each group a title. | map-rs-21-592.png
 
 === 3.2 | Slave Roles | What roles did slaves have, and which were best and worst? | Stratification | 22–24
 ## Slave Roles | 22
@@ -175,8 +176,8 @@ q What makes a good foreman, according to Columella? How does he use hard labour
 > Primary Source 4 | Diodorus Siculus, The History of the World, 5.38 | The slaves engaged in the operation of the mines secure for their masters profits in amounts which are almost beyond belief. They themselves, however, are physically destroyed, their bodies worn down from working in the mine shafts both day and night. Many die because of the excessive maltreatment they suffer. They are given no rest or break from their toil, but are rather forced by the whiplashes of their overseers...they do wear out their lives in misery … although they often pray more for death than for life because of the magnitude of their suffering.
 q Who profits from the mines and who suffers? Why might the slaves ‘pray more for death than for life’?
 sort Household or farm and mine? | Sort each detail into the kind of slave work it describes. | Household: Personal contact with the owner; More likely to be treated humanely; Used to show off the owner’s wealth; Teachers, nurses and butlers | Farm and mine: Hard physical labour and severe punishment; Seen like farm animals; Worked day and night under the whip; Producers of goods for the master’s profit
-map COMPARE | Matrix | Compare the three kinds of slave work (household, farm, mines and public works): work done, treatment, chance of freedom, evidence. Which row stands out as the worst? Why?
-map COMPARE | Continuum | Place each role from best to worst for a slave: teacher, nurse, butler, shop worker, aqueduct crew, farm worker, miner, gladiator. Write one reason under your best and worst choice.
+map COMPARE | Matrix | Compare the three kinds of slave work (household, farm, mines and public works): work done, treatment, chance of freedom, evidence. Which row stands out as the worst? Why? | map-rs-24-92.png
+map COMPARE | Continuum | Place each role from best to worst for a slave: teacher, nurse, butler, shop worker, aqueduct crew, farm worker, miner, gladiator. Write one reason under your best and worst choice. | map-rs-24-309.png
 
 === 3.3 | Slave Treatment | How was compliance enforced, and how were slaves treated? | Stratification | 24–28
 ## Slave Treatment | 24–25
@@ -199,9 +200,9 @@ q Why might these slaves have turned on their master? How does Pliny feel about 
 > Primary Source 6 | Pliny the Younger, Letters 8.16: Treatment of Slaves | I’m worn out by the illnesses of my slaves – and deaths as well, including those of some who were quite young. There are two forms of consolation that hardly match such grief, but are consolations nonetheless: one is the ease of freeing slaves; the other that I allow my slaves also to make virtual wills and that I respect them as if they were legal provisions. They can leave legacies and ask that their wishes be carried out as they think right, while I obey as if under injunction. They can share out property, make gifts, and leave inheritances, so long as they stay within the household – for a slave the household is practically his state and a country of sorts.... Still I would not like to become more thick-skinned because of that. I am aware that others call events of this sort nothing other than a loss, and so think they are great and wise men. I don’t know whether they are great and wise, but they are not men.
 q Find two ways Pliny treats his slaves well. How is he different from the owners in Sources 1–5?
 match Keeping slaves in line | Match each piece of evidence to how it controlled slaves. | Slave collar (CIL 15.7194) = Identification: marks a runaway to be returned ;; Brands on the mill slaves’ foreheads = Violence and identification on the body ;; Vedius Pollio’s eels = A master’s power of life and death ;; All the household’s slaves executed = Collective punishment to stop plots ;; Selling a slave’s loved ones = Threats against family
-map CAUSE AND EFFECT | Fishbone | How was compliance enforced? Group the causes (law, violence, family, identification, collective punishment) on the bones and add evidence.
-map COMPARE | Continuum | Place the owners from cruellest to most humane: Vedius Pollio, Juvenal's mistress, the mill owner (Apuleius), Pliny. What norms and values does each show?
-map CAUSE AND EFFECT | Input-output | Larcius Macedo was attacked by his slaves. What caused slave resistance (running away, revolt, attack), and what were the results for slaves?
+map CAUSE AND EFFECT | Fishbone | How was compliance enforced? Group the causes (law, violence, family, identification, collective punishment) on the bones and add evidence. | map-rs-27-366.png
+map COMPARE | Continuum | Place the owners from cruellest to most humane: Vedius Pollio, Juvenal's mistress, the mill owner (Apuleius), Pliny. What norms and values does each show? | map-rs-27-584.png
+map CAUSE AND EFFECT | Input-output | Larcius Macedo was attacked by his slaves. What caused slave resistance (running away, revolt, attack), and what were the results for slaves? | map-rs-28-92.png
 
 === 4.1 | Freedpersons | How and why were slaves freed, and what did freedom mean? | Stratification | 28–30
 ## Manumission | 28–29
@@ -209,7 +210,7 @@ p A freedman or woman was a slave who had been manumitted, that is, freed. Manum
 q What is manumission? Which slaves were most likely to be freed, and which were least likely?
 p There were two ways this could happen. 1. The slave and master appeared before a magistrate (praetor or consul) who would touch the slave with a rod to signify freedom. 2. The master stated in his will for the slave to get freedom after his death.
 q Describe the two ways a slave could be freed. Which one gave the master the benefit of the slave’s work for longer?
-map SEQUENCE | Flow chart | Sequence the two ways a slave was manumitted, from slave to freedperson (magistrate and rod; master’s will).
+map SEQUENCE | Flow chart | Sequence the two ways a slave was manumitted, from slave to freedperson (magistrate and rod; master’s will). | map-rs-29-92.png
 ## Legal Obligations | 29
 p Freedpersons were legally obligated to show _obsequium_ (deference) to their owner and to provide several days’ labour or services per year (_operae_). While the owner benefitted, he also had the expense of gifts to his clients.
 p Some owners freed slaves who could buy their freedom, that is paying back the original purchase price or an amount the owner deemed reasonable. Slaves on the farm might be able to earn a _peculium_ through owning their own farm animals or those involved in civil service may make money through taking bribes. Freedom did not mean independence. The freedmen became their former master’s client and owed him loyalty and a number of days’ work each year. Many kept their same jobs but had to provide their own food and lodging.
@@ -221,8 +222,8 @@ p Freedmen could vote but they could not run for public office and they could no
 q What could freedmen not do? How was life different for the sons of freedmen?
 sort Who benefits? | Sort the reasons for freeing a slave: mainly helping the master, or mainly helping the slave. | Benefits the master: New voters for his election; Impresses friends with his generosity; Makes other slaves work harder; No more upkeep for old or sick slaves | Benefits the slave: A reward for good service; Buying freedom with saved peculium
 sort Rights or restrictions? | Sort what freedpersons could and could not do. | Rights: Could vote; Their sons were free citizens who could run for office | Restrictions and obligations: Could not run for public office; Could not join the equestrian or senatorial orders; Owed obsequium (deference) to their patron; Owed days of work each year (operae)
-map CAUSE AND EFFECT | Force field | Why did masters free slaves? Put the reasons that helped the master on the left and those that helped the slave on the right.
-map CHUNK | Sets map | Sort what freedpersons could and could not do. Which rule ended after one generation?
+map CAUSE AND EFFECT | Force field | Why did masters free slaves? Put the reasons that helped the master on the left and those that helped the slave on the right. | map-rs-30-301.png
+map CHUNK | Sets map | Sort what freedpersons could and could not do. Which rule ended after one generation? | map-rs-30-540.png
 
 === 4.2 | Freedpersons Evidence | What does the evidence show about freedpersons? | Stratification | 31–33
 ## Primary sources | 31–32
@@ -239,7 +240,7 @@ q What must a freedman provide for himself? What must the patron do if he cannot
 > Primary Source 5: Tombstones | CIL 6.22355a (ILS 7695) · CIL 14.4827 · CIL 6.11027 | To Marcus Canuleius Zosimus. He lived 28 years. His patron provided this memorial for a well-deserving freedman. In his life he spoke ill of no one. He did nothing against the will of his patron. / Gaius Calpenius Hermes built this tomb for himself and his children and his freedmen and freedwomen and their children and for his wife, Antistia Coetonis. / Marcus Aemilius built this tomb for his well-deserving brother …. And for his children and his freedmen and freedwomen and their descendants, with the exception of his freedman Hermes whom he forbids because of his ungrateful and offensive behaviours.
 q What do these tombstones show about the relationship between patrons and freedpersons? Why was Hermes left out of the tomb?
 match The evidence | Match each source to what it shows about freedpersons. | Cicero and Tiro = Freed for his talents: a friend rather than a slave ;; Dionysius = Some bought freedom with wealth from crime ;; Papyrus 4.722 = Freedom paid for with a fee of 200 drachmas ;; Digest 38.1.17 = A freedman supports himself, or his patron must feed him ;; Tombstone of Zosimus = A loyal freedman who did nothing against his patron’s will
-map COMPARE | Matrix | For each source (Cicero, Dionysius, Papyrus 4.722, Digest 38.1.17, the tombstones), identify how the slave was freed (or why), and what the relationship with the patron was like afterwards.
+map COMPARE | Matrix | For each source (Cicero, Dionysius, Papyrus 4.722, Digest 38.1.17, the tombstones), identify how the slave was freed (or why), and what the relationship with the patron was like afterwards. | map-rs-33-92.png
 
 === G1.1 | What is a Social Structure? | What is a social structure, and how do sociologists interpret it? | Gender | 33–35
 ## What is a social structure? | 33
@@ -255,7 +256,7 @@ q Why does functionalism compare society to a body? Name two social institutions
 p _Conflict Theory_ looks at society as a range of groups with competing interests over resources and power. Conflict theory could look at gender, race, or class and how that shapes the expectations of a person in that society. It sees society as layers [called strata] with a scale between those with high status, resources, power, and wealth, and low status.
 q How does conflict theory see society? What does it mean to see society as strata?
 match The three theories | Match each theory to its image of society. | Symbolic interactionism = How people interact in everyday life, shaped by culture ;; Functionalism = Society as a body: institutions keep it stable ;; Conflict theory = Groups competing for resources and power, in layers (strata)
-map COMPARE | Matrix | Complete the matrix for the three theories: focus, image of society, example. Looking across the rows, where are the differences?
+map COMPARE | Matrix | Complete the matrix for the three theories: focus, image of society, example. Looking across the rows, where are the differences? | map-rs-35-92.png
 
 === G1.2 | Definitions | Which key concepts do we need to describe a social structure? | Gender | 35–38
 ## Key Concepts | 35–36
@@ -276,13 +277,13 @@ p _Gender_ is the social and cultural meanings of masculinity and femininity. It
 q What is gender? How is it learned?
 match Weber's three elements | Match each element of stratification to what it measures. | Class = Economic position, from birth and achievement ;; Status = Social prestige or honour ;; Power = Getting your way despite the resistance of others
 sort Ranking, rules or who we are? | Sort the key concepts into three groups. | Ranking: Stratification; Inequality; Domination; Socioeconomic status | Rules: Norms; Values; Deviance; Sanction | Who we are: Identity; Socialisation; Gender
-map CHUNK | Tree diagram | Max Weber's theory of stratification has three elements. Name each and write what it measures.
-map CHUNK | Affinity map | Sort the key concepts into three groups: concepts about ranking, concepts about rules, and concepts about who we are. Give a reason for one tricky choice.
+map CHUNK | Tree diagram | Max Weber's theory of stratification has three elements. Name each and write what it measures. | map-rs-37-92.png
+map CHUNK | Affinity map | Sort the key concepts into three groups: concepts about ranking, concepts about rules, and concepts about who we are. Give a reason for one tricky choice. | map-rs-37-255.png
 ## Sociological Theories of Gender | 37–38
 p Sociologists make a distinction between sex and gender. _Sex_ includes the biological traits that society associates with being male or female. _Gender_ is the cultural meanings attached to being masculine or feminine. For our purposes, we are focused only on men and women in the ancient world. These roles include social norms, behaviours and activities that society believes are appropriate for that gender.
 q What is the difference between sex and gender? Give an example of a gender norm.
 sort Sex or gender? | Sort each idea into sex or gender. | Sex: Biological traits | Gender: Cultural meanings; Masculinity; Femininity; Social norms; Learned through socialisation
-map COMPARE | Venn | Sex or gender? Place: biological traits · cultural meanings · masculinity · femininity · social norms · learned through socialisation. What, if anything, belongs in the middle?
+map COMPARE | Venn | Sex or gender? Place: biological traits · cultural meanings · masculinity · femininity · social norms · learned through socialisation. What, if anything, belongs in the middle? | map-rs-38-92.png
 
 === G1.3 | Sociology of Gender | How do functionalism and symbolic interactionism explain gender? | Gender | 38–40
 ## What is the sociology of gender? | 38
@@ -294,12 +295,12 @@ q Why does this booklet focus on a two-gendered system? Whom does this system gi
 p The structural-functionalist approach understands human behaviour as part of the systems that help keep society organised and functioning. Gender is a means to organise distinct roles that complement each other. Sociologist Talcott Parsons, in a study on middle-class white America in the 1940s and 1950s, argued that boys and girls are socialised to take on traits that complement each other to make it easier to maintain stable and productive family units. Boys are taught _instrumental_ qualities such as confidence and competitiveness to prepare them for work. Girls are taught _expressive_ qualities such as empathy and sensitivity which prepare them for looking after the family. Society then encourages gender conformity by making people fit these stereotypes and by rejecting people who go against these stereotypes.
 q According to Parsons, what qualities are boys and girls taught? How does society encourage people to conform?
 sort Parsons: boys and girls | Sort each quality into what Parsons says boys or girls are taught. | Boys (instrumental): Confidence; Competitiveness; Prepared for work | Girls (expressive): Empathy; Sensitivity; Prepared for looking after the family
-map COMPARE | Double spray | Parsons argued boys and girls are socialised to complement each other. Fill in the qualities each is taught, and what they share in the middle (the purpose).
+map COMPARE | Double spray | Parsons argued boys and girls are socialised to complement each other. Fill in the qualities each is taught, and what they share in the middle (the purpose). | map-rs-39-350.png
 ## Symbolic Interactionism | 39–40
 p The symbolic-interaction approach is more focused on how gender plays out in everyday life. Gender is something that a person does: clothes, hair style, makeup. For example, a gut reaction in relation to someone in a dress or a suit. This pattern is an example of gender roles or how a society defines how women and men should behave. A man wearing a skirt is seen as more of a rejection of gender roles than a woman wearing pants.
 p Women are socialised to be deferential in conversation, meaning they are more likely to make eye contact when listening or to smile to encourage the speaker. Crossing your legs is ladylike or spreading your legs is masculine. Masculine traits are associated with power, taking up more space or directing the conversation. A limitation is that it focuses on the micro and not the macro, so misses the broader patterns.
 q What does it mean that gender is ‘something a person does’? Give two everyday examples from the paragraph.
-map CHUNK | Spray map | How is gender something a person 'does' in everyday life? Capture every example from the paragraph, then circle the one that shows power.
+map CHUNK | Spray map | How is gender something a person 'does' in everyday life? Capture every example from the paragraph, then circle the one that shows power. | map-rs-40-92.png
 
 === G1.4 | Gender Conflict Theory | How does conflict theory explain gender? | Gender | 40–41
 ## Gender Conflict Theory | 40
@@ -309,8 +310,8 @@ q How does conflict theory explain gender? What did Engels say about the relatio
 ## Comparing the theories | 41
 q Which of the three theories of gender best explains Roman gender roles? Why?
 match Three theories of gender | Match each theory to how it explains gender. | Structural-functionalism = Roles that complement each other keep families stable (Parsons) ;; Symbolic interactionism = Gender is something a person does in everyday life ;; Conflict theory = Men keep power and privilege over women (Engels, patriarchy)
-map CHUNK | Tree diagram | Patriarchy works at three dimensions: individual, interactional and macro. For each, write what male dominance looks like in an ancient society.
-map COMPARE | Matrix | Compare the three theories of gender: how each explains gender, and a key thinker or example. Which one best explains Roman gender roles? Star it.
+map CHUNK | Tree diagram | Patriarchy works at three dimensions: individual, interactional and macro. For each, write what male dominance looks like in an ancient society. | map-rs-41-92.png
+map COMPARE | Matrix | Compare the three theories of gender: how each explains gender, and a key thinker or example. Which one best explains Roman gender roles? Star it. | map-rs-41-269.png
 
 === G2.1 | Roman Familia | How was the Roman family structured? | Gender | 41–42
 ## The Roman Familia | 41
@@ -325,7 +326,7 @@ p _Pietas_: This is a sense, quasi-legal, quasi-religious, of reciprocal devotio
 p _Dii Parentes_: shades of ancestors · _Lares_: household guardians · _Imagines Maiorum_: death masks of late ancestors.
 q What is the difference between potestas and patria potestas? Why was pietas important to the Roman family?
 match Familia key terms | Match each Latin term to its meaning. | Familia = Everyone under the power of the male head, by nature or law ;; Paterfamilias = The male head of the familia ;; Potestas = Absolute authority over the household until his death ;; Patria potestas = A father’s power over his descendants ;; Pietas = Dutiful respect owed to gods, country and kin ;; Lares = Household guardians ;; Imagines maiorum = Death masks of ancestors
-map CHUNK | Tree diagram | Map the Roman familia. Put the paterfamilias at the top, then everyone under his potestas (by nature and by law): mater, filius, filia, slaves. Label the power he holds over each.
+map CHUNK | Tree diagram | Map the Roman familia. Put the paterfamilias at the top, then everyone under his potestas (by nature and by law): mater, filius, filia, slaves. Label the power he holds over each. | map-rs-42-525.png
 
 === G2.2 | Roman Paterfamilias | How did patria potestas shape individuals? | Gender | 43–44
 ## Paterfamilias | 43
@@ -339,7 +340,7 @@ q What could a father do to his son? Why might a father kill a son who did a nob
 q When does a person become sui iuris? What happens to a household when the paterfamilias dies?
 > Primary Source 3 | Gaius, Institutes 1.48–55 | Also in our potestas are any of our children who are offspring of a lawful marriage. Not only are our natural-born children in our power … but so also are those whom we adopt. Women cannot adopt by any method, for they do not have potestas even over their biological children. Scarcely any other people have over their sons a power such as we have.
 q Who is in a father’s potestas? Why can women not adopt?
-map CAUSE AND EFFECT | Input-output | Patria potestas is the hinge. On the left, write where the power came from (custom, law, marriage, adoption). On the right, write its effects on sons, daughters and wives.
+map CAUSE AND EFFECT | Input-output | Patria potestas is the hinge. On the left, write where the power came from (custom, law, marriage, adoption). On the right, write its effects on sons, daughters and wives. | map-rs-44-289.png
 
 === G2.3 | Cultural Expectations | How did Roman norms shape masculine identity? | Gender | 45–46
 ## Cultural Expectations | 45
@@ -357,7 +358,7 @@ q What is fides? How did pietas affect a Roman’s everyday life?
 p _Dignitas_, the Roman virtue from which we derive the word ‘dignity’, means a reputation for honour and virtue. After all, there's no point in being virtuous if no-one knows how virtuous you are. It is the prestige of your name. Loss of dignitas could result in conflict or suicide.
 q What is dignitas? Why might losing it lead to conflict or suicide?
 match The ideal Roman man | Match each value to what it asks of a Roman man. | Mos maiorum = Follow the customs of the ancestors ;; Virtus = Manliness: courage, strength and wisdom ;; Disciplina = Discipline, training and self-control ;; Fides = Be as good as your word ;; Pietas = Live by the will of the gods ;; Dignitas = A reputation for honour and virtue
-map CHUNK | Concept map | Link the values (mos maiorum, virtus, disciplina, fides, pietas, dignitas) to the ideal Roman man. On each arrow write a verb that shows the connection (e.g. virtus demands courage).
+map CHUNK | Concept map | Link the values (mos maiorum, virtus, disciplina, fides, pietas, dignitas) to the ideal Roman man. On each arrow write a verb that shows the connection (e.g. virtus demands courage). | map-rs-46-426.png
 
 === G3.1 | Ah, Marital Bliss | How was Roman society misogynistic? | Gender | 47–48
 ## A poem by Sulpicia | 47
@@ -375,7 +376,7 @@ p Note that a typical mourning period of 10 months before remarriage was standar
 q What did the wife have to do when her husband died? What does this rule show about the husband’s power, even in death?
 > Primary Source 2 | Aulus Gellius, Attic Nights 10.23.5 | If anyone catches his wife with another man, he can have her put to death without trial… But if the man commits adultery, the wife can do nothing: she has no legal rights against her husband.
 q What could a husband do if his wife was unfaithful? What could a wife do if her husband was? What does the difference show?
-map COMPARE | Double spray | Compare what the law allowed a husband and a wife. What does the gap show about misogyny? Which theory of gender does it reflect?
+map COMPARE | Double spray | Compare what the law allowed a husband and a wife. What does the gap show about misogyny? Which theory of gender does it reflect? | map-rs-48-477.png
 
 === G3.2 | Why Marry? | Why did Romans marry, and how was marriage used to control gender? | Gender | 49–51
 ## Why Marry? | 49
@@ -392,8 +393,8 @@ q Who does Catullus say owns two-thirds of the bride’s virginity? What does th
 > Primary Source 3 | Digest 23.3.1–2 | The right to a dowry is perpetual, and, in accordance with him who gives it, it is to be so agreed that it should always be in the husband’s possession. It is in the interest of the state that women have their dowries safe, for it is these that make it possible for them to marry.
 q Who keeps the dowry? Why is it ‘in the interest of the state’ that women’s dowries are safe?
 img marriage.png | A Roman bride and groom
-map CAUSE AND EFFECT | Fishbone | Why did Romans marry? Put one reason on each bone (social, financial, heirs, family influence, the state) with evidence.
-map SEQUENCE | Flow chart | Follow a Roman bride and her dowry from her father's control to her husband's household. Who controls her at each stage? Use Catullus and the Digest.
+map CAUSE AND EFFECT | Fishbone | Why did Romans marry? Put one reason on each bone (social, financial, heirs, family influence, the state) with evidence. | map-rs-50-532.png
+map SEQUENCE | Flow chart | Follow a Roman bride and her dowry from her father's control to her husband's household. Who controls her at each stage? Use Catullus and the Digest. | map-rs-51-92.png
 
 === G3.3 | How to be a good Roman wife | What were Roman expectations of a wife? | Gender | 51–52
 ## A good Roman wife | 51
@@ -408,7 +409,7 @@ q What did Pomponia say and do? Why is Cicero so angry about it?
 q What qualities does Claudia’s tomb praise? What does ‘That’s all’ suggest about a woman’s life?
 > Primary Source 3 | Remains of Old Latin IV, 53 | Aurelius Hermia …. She who by fate went before me, my one and only wife, pure in body, loving in heart, she lived true to her true love; she tried as hard as I never to quarrel or give up her care for me. / Aurelia Philematium. Chaste I was, and modest, kept out of the public reach, true to my husband.
 q What qualities do Aurelius and Aurelia praise? How do they match the list of a good wife?
-map COMPARE | Matrix | Tick or cross each quality (fidelity, sons, modest and at home, obedient, runs household) shown in each source: Pomponia, Claudia, Aurelia Philematium. Which source shows a wife failing the ideal?
+map COMPARE | Matrix | Tick or cross each quality (fidelity, sons, modest and at home, obedient, runs household) shown in each source: Pomponia, Claudia, Aurelia Philematium. Which source shows a wife failing the ideal? | map-rs-52-553.png
 
 === G3.4 | Roman Marriage | What do Pliny and Juvenal show about ideal femininity? | Gender | 53–55
 ## Roman Marriage | 53
@@ -427,5 +428,5 @@ q Name the types of women Juvenal mocks. What does each one do that breaks Roman
 ## Pliny and Juvenal | 55
 p Juvenal demonises women who breach moral codes. Pliny approves of Calpurnia because of her devotion to him! Perhaps she was not devoted enough?
 q Why does Pliny approve of Calpurnia, and why does Juvenal attack the women he describes? What does this show about how men defined the ideal woman?
-map COMPARE | Double spray | Compare the ideal woman in Pliny with the women Juvenal mocks. What do they share? How exactly are they different?
-map COMPARE | Continuum | Place each woman from the evidence on the continuum from ideal to deviant: Pliny's wife, the woman of Larius, Claudia, Pomponia, Juvenal's 'butch' woman, Juvenal's fashionable woman, Sulpicia.
+map COMPARE | Double spray | Compare the ideal woman in Pliny with the women Juvenal mocks. What do they share? How exactly are they different? | map-rs-55-261.png
+map COMPARE | Continuum | Place each woman from the evidence on the continuum from ideal to deviant: Pliny's wife, the woman of Larius, Claudia, Pomponia, Juvenal's 'butch' woman, Juvenal's fashionable woman, Sulpicia. | map-rs-55-476.png

@@ -10,7 +10,7 @@ units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y1
 import html, json, random, re, sys
 from pathlib import Path
 
-V = 6  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 7  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -125,9 +125,12 @@ class Page:
     def map(self, rest):
         """One of the booklet's thinking maps (tree, double spray, matrix...): the prompt only. It is done in the paper booklet."""
         self.maps += 1
-        kind, name, how = [x.strip() for x in rest.split('|', 2)]
-        return (f'<div class="tmap"><p class="ak">Thinking map · {esc(kind.title())} · in your booklet</p><h4>{inline(name)}</h4>'
-                f'<p>{inline(how)}</p></div>')
+        f = [x.strip() for x in rest.split('|')]
+        kind, name, how = f[0], f[1], f[2]
+        img = f[3] if len(f) > 3 else ''
+        body = (f'<img src="../img/{esc(img)}" alt="{esc(plain(name))}: {esc(plain(how))}">' if img else f'<p>{inline(how)}</p>')
+        return (f'<div class="tmap"><p class="ak">Thinking map · {esc(kind.title())} · fill it in in your booklet</p>'
+                + ('' if img else f'<h4>{inline(name)}</h4>') + f'{body}</div>')
 
     def q(self, text, cls='qa'):
         self.qn += 1

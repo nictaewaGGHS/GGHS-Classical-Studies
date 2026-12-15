@@ -132,3 +132,4 @@ button:focus-visible,a:focus-visible,.bin:focus-visible{outline:3px solid var(--
 .pic{margin:18px 0;text-align:center}
 .pic img{max-width:100%;max-height:85vh;height:auto;border-radius:10px;border:1px solid #e3d6bd;background:#fff}
 .pic figcaption{font-size:15px;color:#5a4a3a;margin-top:6px;font-style:italic}
+.tmap img{display:block;max-width:100%;height:auto;margin:8px auto 0;border-radius:8px;background:#fff;border:1px solid #e3d6bd}
