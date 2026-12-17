@@ -1,0 +1,495 @@
+# Creation Myths (Year 11, Beliefs): the booklets as web pages.
+# SOURCE: Creation Myths – Booklet 1 Greek (v2) and Booklet 2 Norse (v2) (Google Slides). The booklet stays the source:
+# if you change the booklet, change this file to match, then run:  python3 tools/unit-pages/build.py units/y11-cm
+# Each "===" line is one booklet section = one page = one tracker node (same order and numbers as the booklet).
+# Line types: see units/y11-rr/pages.txt. 'map' = one of the booklet's organisers (thinking maps), shown as a picture
+# cropped from the booklet (img/map-b1-<page>-<y>.png); it is filled in on paper, not sent.
+# The v2 booklets have no photos or artworks; every visual in them is an organiser.
+
+@unit y11-cm | Creation Myths | Year 11 | AS 91917 Religious Studies 1.2 | y11/#t2/y11-cm/assessment
+@intro How the Greek and Norse narratives of creation, evil and cosmic conflict relate to their traditions: Hesiod’s Theogony, Prometheus and Pandora, and the Titans, then Snorri’s Edda, Loki and Baldur, and Ragnarok. These pages follow your two booklets section by section, with the same numbers. Read each part, answer the short questions as you go, and send your answers to your teacher. The organisers (thinking maps) are shown on each page, but you fill them in in your paper booklet. Your assessment writing stays in your Google Doc.
+@booklet Booklet 1: The Greek Tradition | Hesiod: creation, Prometheus and Pandora, cosmic conflict | 1.1-1.12
+@booklet Booklet 2: The Norse Tradition | The Edda: creation, Loki and Baldur, Ragnarok | 2.1-2.13
+
+@assessment Booklet pages 3–4
+p Religious Studies 1.2 (AS 91917, 5 credits, internal): how a significant narrative relates to a religious or spiritual tradition.
+list Achievement criteria: Achieved: demonstrate understanding of how a significant narrative relates to a religious or spiritual tradition. ;; Merit: explain how a significant narrative relates to a religious or spiritual tradition. ;; Excellence: examine how a significant narrative relates to a religious or spiritual tradition.
+list What each level asks you to do: Achieved: describe where the narrative comes from (its origin and context), describe its key messages, and give examples. ;; Merit: show how those key messages connect to the tradition, with examples. ;; Excellence: discuss how the tradition applies the key messages in its beliefs and practices, with examples that develop your ideas.
+list Key words: Narrative: one of the seven characteristics of a religious or spiritual tradition (experience, beliefs, ritual, narrative, moral and ethical teachings, social organisation, material expression). It is an oral or written account that the tradition treats as significant. ;; Key messages: the important ideas the narrative communicates, stated directly or implied. ;; Examples: specific details, words or quotes, and links to the tradition’s beliefs, practices, events and figures. ;; Applied within: evidence that the tradition shows the key messages in what it believes and does.
+list How each narrative is set out: CONTEXT: where the narrative comes from and who told it. ;; STORY: what happens. ;; KEY MESSAGES: what the narrative teaches. ;; TRADITION: how those messages connect to beliefs and practices. ;; EVIDENCE: IQC quotations to support your answer.
+p The unit: our focus is on the links between the Greek myths of creation in Hesiod’s Theogony and the Norse myths of creation in Snorri Sturluson’s Edda. A link can be either a similarity or a difference, so our job is to compare and contrast the two traditions.
+list Using evidence (IQC): I: introduce the evidence (author, title, what it is). ;; Q: quote the evidence. ;; C: comment on what the evidence shows us.
+=== 1.1 | Introduction to the Theogony | Where does the Greek creation narrative come from? | Booklet 1 | 4–7
+## What is in the Theogony? | 4
+p Hesiod's story describes the origins of how the world came to be and how the Olympians and Zeus came to be the ruling gods. The word Theogony means birth of the gods. It is generally thought that this work was written around 700 BCE. Theogony is an etiological myth (a myth that describes the origin of something) which describes both the creation of the universe and the origin of the gods. In Theogony we see the anthropomorphic nature of the Greek gods.
+q What does 'Theogony' mean, and what kind of myth is it?
+p Anthropomorphism is when human qualities or characteristics are given to non-human beings like animals, objects, or gods. In this story there is a clear bias from the author: that the Olympian gods are the victors who rule the world. In a sense this is a story that acts to justify their rule.
+q What is anthropomorphism, and what bias does Hesiod show?
+## How did Hesiod know? | 5
+p Once upon a time a lowly shepherd was tending his flock when he came into a clearing with nine unspeakably beautiful goddesses in front of him, the Muses. These goddesses inspire and bestow gifts to mortals through music and song. They gave Hesiod a staff of laurel and breathed into his lungs.
+q Who were the Muses, and what did they give Hesiod?
+p This gave him not only the ability to sing but also the knowledge of the songs they inspired him with. In short, how did Hesiod know how all of this happened? Well, the gods told him so.
+q How did Hesiod know the story of creation?
+map CONTEXT | Origin and context | Record the origin and context of the Theogony. | map-b1-5-410.png
+## Summary | 6
+p Primordial Khaos, Gaia, and Eros "come to be". Khaos births Nyx and Erebos, who in turn give birth to Hemera and Aether. Gaia births Ouranos and Pontus.
+p Ouranos and Gaia birth twelve titans, the Cyclopes and Hundred-Handers. Ouranos traps the latter two in Gaia. Gaia is enraged, and has Khronos, castrate his father separating earth from sky. Ouranos curses Khronos. To prevent prophecy of his overthrow, Khronos devours each of his children.
+q What did Ouranos do to his children, and how did Khronos respond?
+p Khronos's sister-wife saves Zeus by feeding her husband a disguised rock. When Zeus grows up, he forces Khronos to vomit out his siblings. Zeus and his siblings then go to war with the Titans.
+p With the aid of the Cyclopes and Hundred-Handers, Zeus overthrows the Titans and entraps them in the underworld realm of Tartarus.
+p Unhappy at the entrapment of her children Gaia generates Typhon to overthrow the Olympians. Zeus defeats Typhon.
+q How did Zeus come to power, and who tried to overthrow him?
+map STORY | Flow chart | What are the key events in the story? | map-b1-6-499.png
+order Flow chart: Introduction to the Theogony | Put the key events in the order they happen. | Khaos, Gaia, Eros ;; Night, Day; Ouranos, Pontus ;; Titans, Cyclopes, Hundred-Handers ;; Khronos castrates Ouranos ;; Zeus saved; siblings freed ;; Titans and Typhon defeated
+map KEY MESSAGES | Double spray | What is an etiological myth and anthropomorphism? Define each, then give examples of each from the Theogony. | map-b1-7-92.png
+
+=== 1.2 | Anthropomorphism & Genealogy | Why are anthropomorphism and genealogy important in Greek myth? | Booklet 1 | 7–9
+## Anthropomorphism | 7
+p Anthropomorphism is the attribution of human characteristics or behaviour to a god.
+p To the Greeks the gods are everywhere and represent everything in the natural world and in the world of human emotions and characteristics.
+p Inanimate objects (like earth), forces (like love), and phenomena (like night) are presented to a large degree as acting beings: they are anthropomorphised.
+q What is anthropomorphism? Give one example from the natural world.
+p When Greek myths are translated into English, the names of the gods are left in a transliterated version of the original Greek. It can be easy to miss the fact that many (if not all) of Hesiod's gods in the Theogony are anthropomorphized representations of observable objects, forces, and phenomena. For example, Gaia is not simply the name of "the goddess of the Earth". "Gaia" literally means "earth" in Greek.
+q What does the name 'Gaia' literally mean, and why does this matter?
+## Genealogy | 8
+p Genealogy is a line of descent traced continuously from an ancestor. The Greeks viewed the whole world and creation as a giant genealogy.
+p The whole divine population of the world consists of two large families, the descendants of Chasm and those of Earth.
+p Chasm (not, as it is usually, misleadingly translated, "Chaos") is a gap upon which no footing is possible.
+q What is a genealogy, and what are the two families of gods?
+p Its descendants are for the most part what we would call moral abstractions (like Night).
+p They bring destruction and suffering to human beings; but they are an ineradicable and invincible part of our world and hence, in some way, divine. The progeny of Chasm pass through several generations but have no real history.
+q What are the descendants of Chasm like?
+p The descendants of Gaia are more tangible and have a cosmic history.
+p The children of earth engage in hyperbolic versions of conflicts and resolutions that reflect the human world.
+q How are the descendants of Gaia different from those of Chasm?
+map KEY MESSAGES | Tree diagram | What does the genealogy of Chasm represent? What does the genealogy of Gaia represent? Write what each family stands for and an example. | map-b1-9-92.png
+
+=== 1.3 | Descendants of Chasm and Gaia | How did the universe come to be? | Booklet 1 | 9–12
+## Khaos & Gaia | 9
+p Hesiod begins his cosmic genealogy with Khaos. Khaos would be more appropriately translated as chasm. A chasm is not, strictly speaking, cracked earth, but the crack itself: the part where there is no earth. Before anything existed there had to be a place for it to exist in.
+q Why is 'chasm' a better translation of Khaos?
+p After Khaos, Earth (Gaia) next came to be, followed by Love (Eros). This motive force, this "urge to create", had to exist first. And Hesiod called this "urge to create" “Eros” or "Love". So, Hesiod's Eros (Love) can be thought of as a motive force that brings entities to come together (much like gravity) and to create.
+q What is Eros in Hesiod, and why did it need to exist first?
+## Primary Document 1: Khaos & Eros | 10
+> Primary source | Hesiod, Theogony 116–120 | First of all Chaos [Gap] came into being. But then Gaia broad-chested, always the unshakable seat of all the immortals who hold the peaks of snowy Olympus, and dark Tartaros in the recesses of the wide-wayed earth, and Eros, the most beautiful among the immortal gods, 120 loosener of limbs, who subdues the mind and prudent counsel in the chests of all gods and of all men.
+q Which three beings came into being first, according to Hesiod?
+## Erebos & Nyx | 10
+p To Hesiod, the ongoing cycle of days and nights is really a cosmic battle between the first two married couples in the universe.
+p Erebos, or Darkness, was the first baby in the universe. You might ask yourself, "how can darkness be “born” when darkness is just the absence of light?" But to Hesiod, Darkness was a black mist.
+q How does Hesiod explain the cycle of day and night? Who was Erebos?
+p Erebos was born along with its own internal force, different from Love. The force that moves Darkness was Nyx, or Night. Nyx was often thought of as the wife of Erebos and shown as a woman in a chariot who “wore” her husband (Darkness) like a great big cloak.
+q Who was Nyx, and how was she shown?
+p When Night came to the land, riding her chariot, she would pull her husband (darkness) over the earth like a great big tent. Night brings darkness, literally. Erebos and Nyx then became the universe’s first husband and wife, brought together by Eros.
+q How did Night bring darkness over the earth?
+## Aether and Hemera | 11
+p Together, Erebos and Nyx had a son and daughter: Aether or Brightness and Hemera, or Day.
+p Aether took after his father, in that he was a shapeless mist. But he was different in that he was a bright, glowing mist. As you can imagine, father and son had their differences.
+q Who were Aether and Hemera, and how did Aether differ from his father?
+p Hemera took after her mother, in that she was a chariot-driving force of nature. She felt that HER husband Aether deserved to cover the earth. Thus began an eternal rivalry. Every morning, Day arises in the east, driving her chariot, and scattering the mists of Darkness, which she gradually replaces with the Brightness of daylight.
+q What rivalry began between Hemera and her mother, and how does it play out each day?
+## Primary Document 2 | 11
+> Primary source | Hesiod, Theogony 122–125 | (123) From Chasm, Erebos and black Night came to be; and then Aether and Day came forth from Night, who conceived and bore them after mingling in love with Erebos.
+q Who were the parents of Aether and Day?
+## Document 3: Children of Gaia | 12
+> Primary source | Hesiod, Theogony 126–156 | Gaia first brought forth starry Ouranus, equal to herself, so that he might surround and cover her completely and be a secure home for the blessed gods forever. And she brought forth the lofty mountain ranges, charming haunts of the divine nymphs who inhabit the hills and dales. And she also bore, without the sweet union of love, Pontus, the barren deep, with its raging surf. (126–132) But then Gaia lay with Ouranus and bore the deep-eddying Oceanus, and Coeus, and Crius, and Hyperion, and Iapetus, and Theia, and Rhea, and Themis, and Mnemosyne, and golden-crowned Phoebe, and lovely Tethys. After them, she brought forth wily Cronus, the youngest and most terrible of her children and he hated his lusty father. (132–138) Moreover, she bore the Cyclopes, insolent at heart, Brontes (“Thunder”) and Steropes (“Lightning”) and bold Arges (“Bright”), who fashioned and gave to Zeus his bolt of thunder and lightning. They had only one eye, set in the middle of their foreheads but they were like the gods in all other respects. They were given the name Cyclopes (“Orb-eyed”) because one single round eye was set in their foreheads. Might and power and skill were in their works. (139–146) In turn, Gaia and Ouranos were the parents of three other sons, great and unspeakably violent, Cottus, Briareus, and Gyes, arrogant children. A hundred invincible arms and hands sprang out of their shoulders and also from out of their shoulders there grew fifty heads, all supported by their stalwart limbs. Invincible was the powerful strength in these mighty hulks. Of all the children that Gaia and Ouranus produced these were the most terrible and they were hated by their father from the very first. (147–156)
+q List four things or beings that Gaia brought forth.
+map KEY MESSAGES | Matrix | What examples of anthropomorphism can you identify? What examples of etiological myths can you identify? For each figure, write the natural thing or force it is, and what it explains. | map-b1-12-494.png
+sort Chasm or Gaia? | Sort each being into the family it descends from. | Descendants of Chasm: Erebos (Darkness); Nyx (Night); Aether (Brightness); Hemera (Day) | Descendants of Gaia: Ouranos (Sky); Pontus (the barren deep); The mountains; The Titans; The Cyclopes; The Hundred-Handers
+
+=== 1.4 | Greek Creation and the Tradition | What does the creation narrative tell us about the Greek tradition? | Booklet 1 | 13–14
+## Making sense of the narrative | 13
+p As a mythographer you have to make sense of the meanings behind mythos. In this case, you need to look at the meaning behind the Greek origin of the world.
+q How did the Greek world begin?
+q How does anthropomorphism shape the creation story? Give one example.
+q How does genealogy shape the creation story? Give one example.
+q What does the creation story tell us about ancient Greek values?
+map KEY MESSAGES | Key messages | What does the Greek creation narrative teach about the gods, the world and Greek values? Write one key message in each box, stated or implied. | map-b1-13-524.png
+map TRADITION | Connect to the tradition | How does the Greek creation narrative connect to what the tradition believes and does? For each key message, name the belief it supports and a practice or example that shows it. | map-b1-14-92.png
+map EVIDENCE | IQC evidence | Choose evidence from the Theogony. I: introduce it (author, title, what it is). Q: quote it. C: comment on the key message it shows. | map-b1-14-358.png
+
+=== 1.5 | Prometheus | How did fire and sacrifice come to humans? | Booklet 1 | 14–16
+## The story of Prometheus | 14
+p Prometheus is a Titan who tries to trick Zeus into taking the less desirable portion of the first sacrifice so that men will have the better portion. In retaliation, Zeus, the god of justice, punishes humans by hiding fire from man. This seems unfair on humans. In his role as god of justice, Zeus supervises justice between humans; this does not mean that justice exists between gods and humans. The gods do not love humans or feel compelled to treat them fairly; rather, humans are useful but expendable.
+q How did Prometheus try to trick Zeus, and how did Zeus punish humans?
+p Prometheus steals the fire back for humanity, which brings down further punishment. Prometheus is chained to a pillar to have his liver eaten daily by an eagle, Zeus’s sacred bird. The liver regenerates and is eaten again the next day. Men are punished by the creation of the first woman, Pandora. Now it is important to also remember that fire is essential for civilization and acts as a symbol for it here. So Prometheus brings humanity civilization.
+q How was Prometheus punished, and why is fire a symbol of civilisation?
+## Primary Document: Hesiod | 15
+> Primary source | Hesiod, Theogony 507–569 | 507-520: Epimetheus [Prometheus' Brother], who was faulty in judgment and from the beginning was an evil for mortals who work for their bread. For he was the first to accept from Zeus the virgin woman he had formed. 521-534: And Zeus bound devious and wily Prometheus with hard and inescapable bonds, after driving a shaft through his middle; and roused up a long-winged eagle against him that used to eat his immortal liver. But all the long-winged bird would eat during the whole day would be completely restored in equal measure during the night. Heracles, the mighty son of Alcmena of the lovely ankles, killed it and rid the son of Iapetus from this evil plague and released him from his suffering....Although he had been enraged, the mighty son of Cronus gave up the anger that he had held previously because Prometheus had matched his wits against him. 535-541: Prometheus with quick intelligence divided up a great ox and set the pieces out in an attempt to deceive the mind of Zeus. ...he placed flesh and the rich and fatty innards on the hide and wrapped them all up in the ox’s paunch; for the other group he arranged and set forth with devious art the white bones of the ox, wrapping them up in white fat. “Most glorious Zeus, greatest of the gods who exist forever, choose whichever of the two your heart in your breast urges.” He spoke with crafty intent. ...He took up in both his hands the white fat, and his mind was enraged, and anger took hold of his heart as he saw the white bones of the ox arranged with crafty art. For this reason the races of human beings on earth burn the white bones for the immortals. 558-569: From this time on he always remembered the deceit and did not give the power of weariless fire out of ash trees to mortals who dwell on the earth. But the noble son of Iapetus tricked him by stealing in a hollow fennel stalk the gleam of weariless fire that is seen from afar. High-thundering Zeus was stung to the depths of his being and angered in his heart as he saw among mortals the gleam of fire seen from afar.
+q What does Hesiod say about Epimetheus and about Prometheus' punishment?
+map STORY | Flow chart | Sequence the story of Prometheus. | map-b1-16-92.png
+order Flow chart: Prometheus | Put the key events in the order they happen. | Trick at Mekone ;; Fire hidden ;; Fire stolen ;; Prometheus bound ;; Pandora sent
+map KEY MESSAGES | Key messages | What moral messages does this story convey? Write one key message in each box, stated or implied. | map-b1-16-205.png
+map TRADITION | Input-output | What function does this story serve? The narrative is the hinge: what did it explain (inputs) and what did Greeks do because of it (outputs)? Use the line about burning the white bones. | map-b1-16-392.png
+
+=== 1.6 | Pandora | How did evil come into the world? | Booklet 1 | 17–20
+## The story of Pandora | 17
+p The story of Pandora also occurs in Hesiod’s other great work, Works and Days. It is a wonderful book about working on a farm.
+p Pandora could mean “gift of all” or “all-giver.”
+p Pandora is sent to Prometheus' brother. She has a jar that contains all the evils of the world, as well as Hope. When Pandora opens the jar, the evils fly out, but Hope remains just under the lid of the jar.
+q What does the name Pandora mean, and what was in her jar?
+p Pandora, the first woman, is evil from her very creation. To the Greeks, women are seen as different in kind from men, rather than as simply the female sex of the human species. This is our first example of the deep-seated misogyny that runs through much of classical myth.
+q How does the Pandora story show Greek attitudes to women?
+p Now silly optimistic people in modern times who believe in false idols like the invisible pink unicorn, interpret the myth as hope still remaining in the jar.
+p This view ignores two points: Hope is still in the jar, not out in the world the way the evils are. And if Hope is a good thing, why is it in the jar of evils to begin with?
+q What two problems are there with reading Hope as a good thing in the jar?
+p Another interpretation is that Hope’s retention in the jar is meant to indicate that there is no Hope, that even that small relief of evil is absent for mankind.
+q What is the other interpretation of Hope staying in the jar?
+## Document: Hesiod on the first woman | 18
+> Primary source | Hesiod, Theogony 570–616 | 570-584: The renowned lame god, Hephaestus, fashioned out of earth the likeness of a modest maiden according to the will of the son of Cronus. 585-602: When he had fashioned the beautiful evil in recompense for the blessing of fire, he led her out where the other gods and mortals were, exulting in the raiment provided by the gleaming-eyed daughter of a mighty father. Amazement took hold of the immortal gods and mortals as they saw the sheer trick, from which human beings could not escape. For from her is the race of the female sex, the ruinous tribes of women, a great affliction, who live with mortal men, helpmates not in ruinous poverty but in excessive wealth, just as when in overhanging hives bees feed the drones, conspirators in evil works; the bees each day, the whole time to the setting of the sun, are busy and deposit the white honeycombs, but the drones remain within the covered hives and scrape together the toil of others into their own belly. Thus in the same way high-thundering Zeus made women, conspirators in painful works, for mortal men. 602-16: He also contrived a second evil as recompense for the blessing of fire; whoever flees marriage and the troublesome deeds of women and does not wish to marry comes to ruinous old age destitute of anyone to care for him. He does not lack a livelihood while he is living but, when he has died, distant relatives divide up the inheritance. And again even for the one to whom the fate of acquiring a good and compatible wife in marriage falls as his lot, evil continually contends with good throughout his life. Whoever begets mischievous children lives with a continuous sorrow in his breast; in heart and soul the evil is incurable. Thus it is not possible to go beyond the will of Zeus nor to deceive him. For not even the goodly Prometheus, son of Iapetus, got out from under his heavy wrath and a great bondage held him fast, even though he was very clever.
+q Who made Pandora, and why does Hesiod call her a 'beautiful evil'?
+## Interpreting the jar | 18
+p The ancient Greek word elpis is often translated as hope but it could mean expectation or something good and evil, double edged.
+p The jar can be read as representing Pandora’s womb. Pandora and all women are responsible for evil in that they are responsible for life itself, by giving birth. At the same time that birth inflicts all the evils of life on the one born, it is also the only hope for continuity available to humans.
+q What could 'elpis' mean, and how can the jar be read as Pandora's womb?
+p The description of Pandora can be seen as reflecting male anxieties about and resentments of sexual reproduction. In a strongly patriarchal society, it is all-important for men to have sons. The only way to achieve sons is through women. The woman can be seen as controlling the man’s ultimate destiny. The jar, which Pandora can choose to open, could represent this fear/resentment of female power.
+q What male anxieties might the Pandora story reflect?
+map KEY MESSAGES | Continuum | Where do you stand on Hope? Place each interpretation from 'there is hope' to 'there is no hope'. | map-b1-19-265.png
+map KEY MESSAGES | Key messages | What moral messages does this story convey? Write one key message in each box, stated or implied. | map-b1-19-418.png
+map TRADITION | Connect to the tradition | How does the Prometheus and Pandora narrative connect to what the tradition believes and does? For each key message, name the belief it supports and a practice or example that shows it. | map-b1-20-92.png
+
+=== 1.7 | Greek Evil and the Tradition | What does the origin of evil tell us about the Greek tradition? | Booklet 1 | 21–22
+## Making sense of the narrative | 21
+p Explaining this story as a mythographer is more challenging as there are several interpretations.
+q What caused evil in the Greek tradition?
+q How was evil brought into the world?
+q What does the story show about Greek views of women?
+q What do the roles of mortals and immortals show?
+map KEY MESSAGES | Fishbone | What caused evil to come into the world, and how was it brought? Put one cause on each bone. | map-b1-21-511.png
+map TRADITION | Double spray | Compare the roles of mortals and immortals in these narratives. What do they share? How are they different? | map-b1-22-92.png
+map EVIDENCE | IQC evidence | Choose evidence from Hesiod’s Prometheus and Pandora. I: introduce it (author, title, what it is). Q: quote it. C: comment on the key message it shows. | map-b1-22-283.png
+
+=== 1.8 | Khronos | How did the Olympians come to power? | Booklet 1 | 22–25
+## The tyranny of Khronos | 22
+p Gaia mates with Ouranos and produces twelve children, who are called the Titans. These include important natural elements, such as the Sun and the Moon.
+p Ouranos does not allow the children to be born, but pushes them back into Gaia’s womb. With the help of her youngest son, Cronos, Gaia disables Ouranos. Cronos hides inside his mother’s body and castrates his father with a sickle.
+q What did Ouranos do to the Titans, and how did Cronos stop him?
+p Ouranos curses Cronos with the last of his power and Cronos throws Ouranos' genitalia into the sea (and Aphrodite springs up).
+p To prevent the curse Cronos swallows each of his children by his wife Rhea as they are born.
+p Rhea tricks him by swapping Zeus for rock.
+q How did Cronos try to avoid his father's curse, and how did Rhea trick him?
+p Zeus grows up and forces Cronos to vomit back up his siblings.
+p Cronos curses Zeus too but Zeus beats the curse by eating his wife Metis (and out of his head pops Athena).
+p These are stories of justifying the cosmic dynasty of the Olympians. They help us to understand, through a very human way, how the Olympians came to power.
+q How did Zeus beat Cronos' curse, and what do these stories justify?
+## Document: Castration of Ouranos | 23
+> Primary source | Hesiod, Theogony 156–187 | Ouranus hid them all in the depths of Ge and did not allow them to emerge into the light. And he delighted in his wickedness. But huge Earth in her distress groaned within and devised a crafty and evil scheme. At once she created gray adamant and fashioned a great sickle and confided in her dear children. Sorrowing in her heart she urged them as follows: “My children born of a presumptuous father, if you are willing to obey, we shall punish his evil insolence. For, he was the first to devise shameful actions.” (156–166) Fear seized them all and not one answered. But great and wily Cronus took courage and spoke to his dear mother: “I shall undertake and accomplish the deed, since I do not care about our abominable father. For he was the first to devise shameful actions.” (167–172) his son from his ambush reached out with his left hand and in his right he seized hold of the huge sickle with jagged teeth and swiftly cut off the genitals of his own dear father (173-187)
+q What scheme did Gaia devise against Ouranos?
+## Document: The Olympians | 24
+> Primary source | Hesiod, Theogony 459–501 | Great Cronus swallowed his children as each one came from the womb to the knees of their holy mother, with the intent that no other of the illustrious descendants of Uranus should hold kingly power among the immortals. For he learned from Ge and starry Ouranos that it was fated that he be overcome by his own child. And so he kept vigilant watch and lying in wait he swallowed his children. (459–467) And she wrapped up a great stone in infant’s coverings and gave it to the son of Uranus, who at that time was the great ruler and king of the gods. Then he took it in his hands, poor wretch, and rammed it down his belly. He did not know in his heart that there was left behind, in the stone’s place, his son unconquered and secure, who was soon to overcome him and drive him from his power and rule among the immortals. (481–491) 492-501 First he vomited up the stone, since he had swallowed it down last of all; And he freed from their deadly bonds his father's brothers, Sky's sons, whom their father had bound in his folly. And they repaid him in gratitude for his kind deed, giving him the thunder and the blazing thunderbolt and the lightning, which huge Earth had concealed before .Relying on these, he rules over mortals and immortals.
+q Why did Cronus swallow his children, and what gave Zeus his power?
+map STORY | Cycle | The cycle of succession: father fears child → child is hidden → child overthrows father → curse. Fill it in twice: once for Ouranos and Kronos, once for Kronos and Zeus. | map-b1-24-439.png
+map KEY MESSAGES | Key messages | What moral messages does this story convey? Write one key message in each box, stated or implied. | map-b1-25-92.png
+
+=== 1.9 | Titanomachy | How did Zeus win the war against the Titans? | Booklet 1 | 25–27
+## The Titanomachy | 25
+p A ten-year war began between the Titans (Cronos) and the Olympians (Zeus).
+p From Mt Olympus the Olympians fought and from Mt Othrys the Titans.
+p It would not be until Zeus frees the imprisoned Cyclopes (who crafted the weapons of lightning) and the Hundred-Handers who were imprisoned in the earth that victory would come.
+p The end of this war completes the ruling political structure of the gods.
+p The Titans are locked away in Tartaros.
+q Who fought in the Titanomachy, and what turned the war in Zeus' favour?
+## Document: Hesiod | 26
+> Primary source | Hesiod, Theogony 617–700 | (617) When first their father became angry in his spirit with Obriareus and Cottus and Gyges, he bound them with a mighty bond, for he was indignant at their defiant manhood and their form and size... Dwelling there, under the earth, in pain, they sat at the edge, at the limits of the great earth, suffering greatly for a long time, with much grief in their hearts. But Cronus' son ... brought them back up to the light once again ... For they battled for a long time, their spirits pained with toil, opposing one another in mighty combats, the Titan gods and all those who were born from Cronus-from lofty Othrys the illustrious Titans, and from Olympus the gods... battled continually with one another, their spirits pained with distress, for ten full years; nor was there any resolution for their grievous strife nor an end for either side, but the outcome of the war was evenly balanced. 639) But when he had offered them all things fitting, nectar and ambrosia ... the father of men and of gods spoke among them: "Listen to me, splendid children of Earth and Sky ... So manifest your great strength and your untouchable hands, facing the Titans in baleful conflict, mindful of our kind friendship, how after so many sufferings you have come up to the light once again out from under a deadly bond, by our plans, out from under the murky gloom." (654) And at once excellent Cottus answered him in turn: "We too know ourselves that your thoughts are supreme and your mind is supreme .... For that reason, with ardent thought and eager spirit we in turn shall now rescue your supremacy in the dread battle-strife, fighting against the Titans in mighty combats." (664) A hundred arms sprang forth from their shoulders, in the same way for all of them, and upon their massive limbs grew fifty heads out of each one's shoulders. They took up their positions against the Titans in baleful conflict, holding enormous boulders in their massive hands; and on the other side the Titans zealously reinforced their battle-ranks. 678-83: The boundless sea echoed terribly, earth resounded with the great roar, wide heaven trembled and groaned, and high Olympus was shaken from its base by the onslaught of the immortals; the quakes came thick and fast and, with the dread din of the endless chase and mighty weapons 684-700: Thus they hurled their deadly weapons against one another. The cries of both sides as they shouted reached up to starry heaven, for they came together with a great clamor. Then Zeus did not hold back his might any longer, but now immediately his heart was filled with strength and he showed clearly all his force. He came direct from heaven and Olympus hurling perpetual lightning, and the bolts with flashes and thunder flew in succession from his stout hand with a dense whirling of holy flame. Earth, the giver of life, roared, everywhere aflame, and on all sides the vast woods crackled loudly with the fire. The whole of the land boiled, and as well the streams of Ocean, and the barren sea. The hot blast engulfed the earth-born Titans and the endless blaze reached the divine aether; the flashing gleam of the thunder and lightning blinded the eyes even of the mighty. Unspeakable heat possessed Chaos.
+q How does Hesiod describe the power of Zeus in battle?
+map STORY | Flow chart | Sequence the Titanomachy. | map-b1-27-92.png
+order Flow chart: Titanomachy | Put the key events in the order they happen. | Hundred-Handers bound ;; Ten-year war ;; Zeus frees them ;; Zeus' lightning ;; Titans in Tartaros
+map KEY MESSAGES | Key messages | What moral messages does this story convey? Write one key message in each box, stated or implied. | map-b1-27-205.png
+
+=== 1.10 | Gigantomachy | How did Zeus prove himself worthy to rule? | Booklet 1 | 27–29
+## The Gigantomachy | 27
+p The Titanomachy had been fought by all gods together.
+p This left one more major duel to prove Zeus as the ultimate hero whose superiority is uncontested. Only after his victory in this Single combat that Zeus, bowing to popular acclaim, can officially assume the kingship and assign to the other gods their honors
+q Why did Zeus still need one more single combat after the Titanomachy?
+p Hesiod has Earth bear one last child, Typhoeus, who engages in a second military episode, a final winner-take-all duel with Zeus. After Typhoeus, no more monsters will ever again be born from the Earth.
+p The birth of Typhoeus gives Zeus an opportunity to demonstrate his individual prowess by defeating in single-handed combat a terrifying adversary and thereby to prove himself worthy of supremacy and rule.
+q Who was Typhoeus, and what did defeating him prove?
+## Document: Hesiod, Gigantomachy | 28
+> Primary source | Hesiod, Theogony 820–868 | 820-835: When Zeus had driven the Titans from heaven, vast Gaea brought forth the youngest of her children through the love of Tartarus... The hands of the mighty god were strong in any undertaking and his feet were weariless. From the shoulders of this frightening dragon a hundred snake heads grew, flickering their dark tongues; fire blazed from the eyes under the brows of all the dreadful heads, and the flames burned as he glared. In all the terrible heads voices emitted all kinds of amazing sounds; for at one time he spoke so that the gods understood, at another his cries were those of a proud bull bellowing in his invincible might; sometimes he produced the pitiless roars of a courageous lion, or again his yelps were like those of puppies, wondrous to hear, or at another time he would hiss; and the great mountains resounded in echo. 836-52: Now on that day of his birth an irremediable deed would have been accomplished and he would have become the ruler of mortals and immortals, if the father of gods and men had not taken swift notice and thundered loudly and fiercely....The burning heat from them both, with the thunder and lightning, scorching winds, and flaming bolts reached down to seize the dark-colored sea. The whole land was aboil and heaven and the deep. 853-68: he leaped down from Olympus and struck, and blasted on all sides the marvelous heads of the terrible monster. When he had flogged him with blows, he hurled him down... A great part of vast earth was burned by the immense conflagration and ... Thus the earth melted in the flame of the blazing fire. And Zeus in the rage of his anger hurled him into broad Tartarus.
+q Describe Typhoeus and how Zeus defeated him.
+map KEY MESSAGES | Key messages | What moral messages does this story convey? Write one key message in each box, stated or implied. | map-b1-29-92.png
+
+=== 1.11 | Greek Cosmic Conflict and the Tradition | What does the cosmic conflict tell us about the Greek tradition? | Booklet 1 | 29–30
+## Making sense of the narrative | 29
+p Now make sense of the Greek cosmic conflicts.
+q What caused the cosmic conflicts?
+q What happened during the conflicts?
+q What messages does this story give about Greek society?
+map TRADITION | Input-output | What function does this story serve? Show what caused the conflicts (inputs) and what the outcome established for Greek belief (outputs). | map-b1-30-92.png
+map TRADITION | Connect to the tradition | How does the Greek cosmic conflict connect to what the tradition believes and does? For each key message, name the belief it supports and a practice or example that shows it. | map-b1-30-300.png
+map EVIDENCE | IQC evidence | Choose evidence from Hesiod’s cosmic conflict. I: introduce it (author, title, what it is). Q: quote it. C: comment on the key message it shows. | map-b1-30-566.png
+
+=== 1.12 | The Greek Myths in Practice | How did the Greeks act out these myths in their religion? | Booklet 1 | 31–33
+## Sacrifice: the gift of Prometheus | 31
+p Hesiod ends the trick at Mekone by saying that this is why humans burn white bones for the gods on their altars. The myth explains a real ritual.
+p In Greek sacrifice the thigh bones were wrapped in fat and burned for the god, while the worshippers roasted and ate the meat. This division stayed the standard practice from Homer’s time to the end of Greek religion.
+q How does the trick at Mekone explain real Greek sacrifice?
+p Sacrifice and the feast that followed were almost the only time ordinary Greeks ate meat, so every festival meal repeated the division made at Mekone.
+q Why did every festival meal repeat the division made at Mekone?
+## The Muses: a poet’s offering | 31
+p Hesiod tells us he won a song contest at the funeral games of Amphidamas at Chalcis. The prize was a tripod, which he dedicated to the Muses of Helicon at the place where they first set him on the path of song.
+p Centuries later the travel writer Pausanias says a tripod believed to be Hesiod’s was still shown to visitors at the Muses’ sacred grove on Helicon.
+q What did Hesiod dedicate to the Muses, and why there?
+## Fire: torch races for Prometheus | 31
+p Athens held torch races at three festivals: the Panathenaia, the Hephaisteia and the Prometheia.
+p The torch race was common across Greece and probably began as an honour to Prometheus, the giver of fire, and to the gods of crafts that use fire, such as Hephaistos.
+q Which Athenian festivals held torch races, and who might they honour?
+## Conflict: the giants on Athena’s robe | 32
+p At the Panathenaia, Athens’ greatest festival, a new robe (peplos) was carried in procession to Athena. It was woven with the Gigantomachy, the battle of the gods and the giants, showing Athena’s part in the victory.
+p From 566 BC, when the festival was reorganised, the robe for the Great Panathenaia carried this image of the Olympians fighting the giants.
+q What was woven on Athena's peplos, and why?
+## Kronos: remembering the Golden Age | 32
+p The Kronia was an Athenian festival for Kronos held on the 12th of Hekatombaion. On that day slaves were released from work and feasted alongside their masters.
+p The freedom and equality of the day recalled the Golden Age, when Kronos still ruled, before the order of Zeus began.
+q What happened at the Kronia, and what did it recall?
+map TRADITION | Matrix | Link each myth to the practice that applies it. What key message does the practice show? | map-b1-32-480.png
+match Myth and practice | Match each Greek myth to the practice that applies it. | Prometheus at Mekone = Burning thigh bones wrapped in fat for the gods ;; Hesiod and the Muses = A tripod dedicated on Helicon ;; Prometheus’ fire = Torch races at Athenian festivals ;; Gigantomachy = The battle woven on Athena’s peplos ;; Khronos = The Kronia, when slaves feasted with their masters
+map TRADITION | Input-output | Pick one practice. Show what the myth gives the practice (inputs) and what the practice does for the worshippers and the city (outputs). | map-b1-33-92.png
+map TRADITION | Matrix | Summary of the Greek tradition. Bring your three narratives together. | map-b1-33-300.png
+
+=== 2.1 | Introduction to the Edda | Where does the Norse creation narrative come from? | Booklet 2 | 4–7
+## What is in the Edda? | 4
+p In 1220 the prose Edda was put together by the Icelandic scholar Snorri Sturluson. This was written with the intention of teaching other poets. Some believe that the extracts in this document are part of a more ancient tradition predating this known as the Elder Edda. In our text the italicized parts signify the Elder Edda. There was another poetic Edda written from 1300-1600 but that makes it too confusing so we will just stick with the earliest & most pure version. This is our earliest and best versions of the story.
+q Who put together the Prose Edda, when, and why?
+map CONTEXT | Origin and context | Record the origin and context of the Edda. | map-b2-5-92.png
+## Summary | 5
+p Frost from Niflheim and billowing flames from Muspelheim crept toward each other until they met in Ginnungagap.
+p The fire melted the ice, and the drops formed themselves into Ymir, the first of the godlike but destructive giants.
+p Ymir was a hermaphrodite and could reproduce asexually; when he slept, more giants leapt forth from his legs and from the sweat of his armpits.
+q How was Ymir created, and how did more giants come from him?
+p As the frost continued to melt, a cow, Audhumla, emerged from it.
+p She nourished Ymir with her milk, and she, in turn, was nourished by salt-licks in the ice.
+p Her licks slowly uncovered Buri (“Progenitor”), the first of the Aesir tribe of gods.
+q Who was Audhumla, and what did her licking uncover?
+p Buri had a son named Bor, who married Bestla, the daughter of the giant Bolthorn.
+p The half-god, half-giant children of Bor and Bestla were Odin, who became the chief of the Aesir gods, and his two brothers, Vili and Ve.
+p Odin and his brothers slew Ymir and set about constructing the world from his corpse.
+q Who were Odin's parents, and what did Odin and his brothers do to Ymir?
+p They fashioned the oceans from his blood, the soil from his skin and muscles, vegetation from his hair, clouds from his brains, and the sky from his skull.
+p Four dwarves, corresponding to the four cardinal points, held Ymir’s skull aloft above the earth.
+q List three parts of the world made from Ymir's body.
+p The gods eventually formed the first man and woman, Ask and Embla, from two tree trunks, and built a fence around their dwelling-place, Midgard, to protect them from the giants.
+p Evil was brought into the world by Loki through his manipulation of events to kill Baldur.
+p The world ends in an apocalyptic cosmological war called Ragnarok.
+q Who were Ask and Embla, and how did evil enter the world?
+map STORY | Flow chart | What are the key events in the story? | map-b2-6-579.png
+order Flow chart: Introduction to the Edda | Put the key events in the order they happen. | Fire meets ice ;; Ymir and the frost-giants ;; Audhumla frees Buri ;; Odin and his brothers slay Ymir ;; World made from Ymir ;; Ask, Embla and Midgard
+map KEY MESSAGES | Double spray | What examples of etiology and anthropomorphism can you identify? Give examples of each from the Edda. | map-b2-7-92.png
+
+=== 2.2 | The World Begins | How did the Norse world begin? | Booklet 2 | 7–8
+## Document 1: The World Begins | 7
+> Primary source | Snorri Sturluson, Prose Edda 4–5 | King Gylfi (disguised as) Ganglere sneaks in and asks the god Har (The Norse god of knowledge) questions on the origin of the world. 4. How came the world into existence, or how did it rise? What was before? It was Time's morning, When there nothing was; Nor sand, nor sea, Nor cooling billows. Earth there was not, Nor heaven above. The Ginungagap was, But grass nowhere. 5. Said Ganglere: What took place before the races came into existence? All that part of Ginungagap that turns toward the north was filled with thick and heavy ice and rime, and everywhere within were drizzling rains and gusts. But the south part of Ginungagap was lighted up by the glowing sparks that flew out of Muspelheim. As cold and all things grim proceeded from Niflheim, so that which bordered on Muspelheim was hot and bright, and Ginungagap was as warm and mild as windless air. And when the heated blasts from Muspelheim met the rime, so that it melted into drops, then, by the might of him who sent the heat, the drops quickened into life and took the likeness of a man, who got the name Ymer.
+q What was there before the world began, and how did Ymer come to life?
+## Document 2: Ymir: Creation of Races | 8
+> Primary source | Snorri Sturluson, Prose Edda 5–7 | How were the races developed from him? evil was he and all his offspring, them we call frost-giants. It is said that when he slept he fell into a sweat, and then there grew under his left arm a man and a woman, and one of his feet begat with the other a son. From these come the races that are called frost-giants. (6) Then said Ganglere: Where did Ymer dwell, and on what did he live? The next thing was that when the rime melted into drops, there was made thereof a cow, Audhumbla. Four milk-streams ran from her teats, and she fed Ymer. Thereupon asked Ganglere: On what did the cow subsist? Answered Har: She licked the salt-stones that were covered with rime, and the first day that she licked the stones there came out of them in the evening a man's hair, the second day a man's head, and the third day the whole man was there. This man's name was Buri; he was fair of face, great and mighty, and he begat a son whose name was Bor. This Bor married a woman whose name was Bestla; they had three sons, the eldest Odin ... And it is my belief that this Odin and his brothers are the rulers of heaven and earth. (7)Ganglere asked: How could these keep peace with Ymer, or who was the stronger? The sons of Bor slew the giant Ymer, but when he fell, there flowed so much blood from his wounds that they drowned therein the whole race of frost-giants; excepting one, who escaped with his household. Him the giants call Bergelmer. He and his wife went on board his ark and saved themselves in it.
+q How did the frost-giants come from Ymir, and who survived the flood of his blood?
+map STORY | Flow chart | Sequence the beginning of the world. | map-b2-8-489.png
+order Flow chart: The World Begins | Put the key events in the order they happen. | Ginungagap ;; Niflheim ice meets Muspelheim fire ;; Ymir ;; Audhumla and Buri ;; Ymir slain; the flood
+
+=== 2.3 | The World is Forged | How was the world made from Ymir? | Booklet 2 | 9–11
+## Primary Document 3: Ymer: Creation | 9
+> Primary source | Snorri Sturluson, Prose Edda 8 | 8. They took the body of Ymer, carried it into the midst of Ginungagap and made of him the earth. Of his blood they made the seas and lakes; of his flesh the earth was made, but of his bones the rocks; of his teeth and jaws, and of the bones that were broken, they made stones and pebbles. Jafnhar remarked: Of the blood that flowed from the wounds, and was free they made the ocean; they fastened the earth together and around it they laid this ocean in a ring without, and it must seem to most men impossible to cross it. Thride added: They took his skull and made thereof the sky, and raised it over the earth with four sides. against the attack of restless giants they built a burg within the sea and around the earth. For this purpose they used the giant Ymer's eyebrows, and they called the burg Midgard. They also took his brains and cast them into the air, and made therefrom the clouds Of Ymer's flesh The earth was made, And of his sweat the seas; Rocks of his bones, Trees of his hair, And the sky of his skull; But of his eyebrows The blithe powers Made Midgard for the sons of men. Of his brains All the melancholy Clouds were made
+q What did the gods make from Ymer's blood, flesh, bones and brains?
+map KEY MESSAGES | Matrix | Match each part of Ymir to the part of the world made from it. | map-b2-9-413.png
+match Ymir’s body | Match each part of Ymir to the part of the world made from it. | Flesh = The earth ;; Blood = The seas and lakes ;; Bones = The rocks ;; Teeth and jaws = Stones and pebbles ;; Skull = The sky ;; Eyebrows = Midgard ;; Brains = The clouds
+## Ymir commentary | 10
+p Ymir is the personification of the chaos before creation.
+p The Vikings called it a void as nothing has actualized. This nothingness is not quite nothing but is primal matter which can be used to make stuff. Ymir’s body is this primal matter that is torn apart to craft the worlds. In Norse myth the giants represent forces of this chaos and threaten to corrupt and overturn the created order. Scholar Margaret Clunies Ross describes it as thus: The gods covet important natural resources which the giants own, then steal them and turn them to their own advantage by utilizing them to create culture… These raw material are diverse…[including] the ability to brew ale … and the runes of wisdom.
+q What does Ymir personify, and what does his body provide?
+## Viking Culture | 10
+p The Vikings had conflict as a central element of the culture. It is unsurprising that such conflict is an important theme in their creation myth. Ymir is created from the strife between fire and ice. The gods commit an act of violence to start creation by slaying Ymir.
+q Why is conflict central to the Norse creation myth?
+p It is not seen as a crime or sin but a good or sacred task. For the sake of accomplishing great deeds that brought honour and renown, such killing was seen as a necessity.
+p The gory creation story made from the body parts of Ymir reflects the violence of Viking culture. Viking survival was partially dependent on the spoils of war so a creation myth where order springs from death and violence fits.
+q Why was killing Ymir seen as sacred, and how does this reflect Viking society?
+map CONTEXT | Double spray | What are the key similarities to Greek creation? Compare the Norse and Greek creation narratives. | map-b2-11-92.png
+
+=== 2.4 | Norse Creation and the Tradition | What does the creation narrative tell us about the Norse tradition? | Booklet 2 | 11–12
+## Making sense of the narrative | 11
+p Your task is to explore the meaning behind the Norse creation mythos.
+q How did the Norse world begin?
+q What does the creation story tell us about Norse values?
+q How does Viking culture show in the creation story?
+q What is the role of the Elder Edda in our knowledge of the story?
+map KEY MESSAGES | Key messages | What does the Norse creation narrative teach about the gods, the giants, the world and Norse values? Write one key message in each box, stated or implied. | map-b2-12-92.png
+map TRADITION | Connect to the tradition | How does the Norse creation narrative connect to what the tradition believes and does? For each key message, name the belief it supports and a practice or example that shows it. | map-b2-12-290.png
+map EVIDENCE | IQC evidence | Choose evidence from the Edda creation narrative. I: introduce it (author, title, what it is). Q: quote it. C: comment on the key message it shows. | map-b2-12-556.png
+
+=== 2.5 | Loki | Who brought evil to the gods and the world? | Booklet 2 | 13–14
+## The story of Loki | 13
+p The Asas (Norse gods) lived in delight having regular banquets where the mead-horn always flowed. This was how the gods lived in heaven, much like their worshipers on earth. But Loke, the serpent, was in the midst of them. He was seen to be the one who brought evil to the gods and to the world.
+q How did the Norse gods live, and who brought evil among them?
+## Document 1: Loke | 13
+> Primary source | Snorri Sturluson, Prose Edda 33–35 | 33. There is yet one who is numbered among the asas, but whom some call the backbiter of the asas. He is the originator of deceit, and the disgrace of all gods and men. His name is Loke. His father is the giant Farbaute. Loke is fair and beautiful of face, but evil in disposition, and very fickle-minded. He surpasses other men in the craft of cunning, and cheats in all things. 34. Loke had yet more children. A giantess in Jotunheim, hight Angerboda. With her he begat three children. The first was the Fenris-wolf; the second, Jormungand, that is, the Midgard-serpent, and the third, Hel. When the gods knew that these three children were being fostered in Jotunheim, and were aware of the prophecies that much woe and misfortune. Alfather sent some of the gods to take the children and bring them to him. When they came to him he threw the serpent into the deep sea which surrounds all lands. There waxed the serpent so that he lies in the midst of the ocean, surrounds all the earth, and bites his own tail. Hel he cast into Niflheim, and gave her power over nine worlds, that she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age. She has there a great mansion, and the walls around it are of strange height, and the gates are huge. 35. The wolf was fostered by the asas at home ...When the gods saw how much he grew every day, and all prophecies declared that he was predestined to become fatal to them, they resolved to make a very strong fetter [Chain]....The wolf opened his mouth terribly wide, raged and twisted himself with all his might, and wanted to bite them; but they put a sword in his mouth, in such a manner that the hilt stood in his lower jaw and the point in the upper, that is his gag. He howls terribly, and the saliva which runs from his mouth forms a river called Von.
+q Describe Loki: his parents, appearance and character.
+map KEY MESSAGES | Tree diagram | Loki's children. Write where each was sent and the danger each holds. | map-b2-14-92.png
+match Loki’s children | Match each of Loki’s children to what the gods did with them. | Fenris-wolf = Raised by the gods at home, then chained and gagged with a sword ;; Jormungand = Thrown into the deep sea, where he circles the earth biting his own tail ;; Hel = Cast into Niflheim and given power over nine worlds of the dead
+map KEY MESSAGES | Key messages | What moral messages does this story convey? What function does this story serve? Write one key message in each box, stated or implied. | map-b2-14-279.png
+
+=== 2.6 | Death of Baldur | How did Baldur die? | Booklet 2 | 14–17
+## The Death of Baldur | 14
+p Baldur was one of the most beloved of all the gods. The son of Odin and Frigg. When he began to have ominous dreams of some grave misfortune befalling him, the fearful gods appointed Odin to discover their meaning.
+p Baldur’s father wasted no time in mounting his steed, Sleipnir, and riding to the underworld to consult a dead seeress. She recounted how the god would meet his doom. Odin returned in sorrow to Asgard, the gods’ celestial stronghold, and told his companions what he had been told.
+q Who was Baldur, and why did Odin ride to find the meaning of his dreams?
+p Frigg, yearning for any chance of saving her treasured son went to every entity in the cosmos, living or nonliving, and obtained oaths to not harm Baldur. After these oaths were secured, the gods made a sport out of the situation. They threw sticks, rocks, and anything else on hand at Baldur, and everyone laughed as these things bounced off and left the shining god unharmed.
+q What did Frigg do to protect Baldur, and what game did the gods play?
+p The wily and disloyal Loki sensed an opportunity for mischief. In disguise, he went to Frigg and asked her, “Did all things swear oaths to spare Baldur from harm?” “Oh, yes,” the goddess replied, “everything except the mistletoe. But the mistletoe is so small and innocent a thing that I felt it superfluous to ask it for an oath. What harm could it do to my son?”
+q How did Loki discover Baldur's weakness?
+p Immediately upon hearing this, Loki departed, located the mistletoe, carved a spear out of it, and brought it to where the gods were playing their new favorite game. He approached the blind god Hodr and said, “You must feel quite left out, having to sit back here away from the merriment, not being given a chance to show Baldur the honor of proving his invincibility.” The blind god concurred. “Here,” said Loki, handing him the shaft of mistletoe. “I will point your hand in the direction where Baldur stands, and you throw this branch at him.” So Hodr threw the mistletoe. It pierced the god straight through, and he fell down dead on the spot.
+q How did Loki use Hodr to kill Baldur?
+p The gods found themselves unable to speak. They knew that this event was the first presage of Ragnarok, the downfall and death, not just of themselves, but of the very cosmos they maintained. Frigg asked if there were any among them who were brave enough to journey to the land of the dead and offer Hel, the death-goddess, a ransom for Baldur’s release. Hermod, offered to undertake this mission. The gods arranged a lavish funeral for their fallen friend. They turned Baldur’s ship, into a pyre fitting for a great king. Hermod rode nine nights through ever darker and deeper valleys on his quest. Hermod pleaded with Hel to release his brother.
+q Why was Baldur's death so serious, and who went to Hel?
+p Hel responded, “If this is so, then let every thing in the cosmos weep for him, and I will send him back to you. But if any refuse, he will remain in my presence.” Everything did weep for Baldur – everything, that is, save for one giantess: Tokk (Loki in disguise). Tokk coldly told the messengers, “Let Hel hold what she has!”
+q What were Hel's conditions, and who refused to weep?
+## Document: Death of Baldur | 16
+> Primary source | Snorri Sturluson, Prose Edda 50 | 50. The beginning of this tale is, that Balder dreamed dreams great and dangerous to his life. When he told these dreams to the asas it was decided that they should seek peace for Balder against all kinds of harm. So Frigg exacted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts and birds and creeping things, that they should not hurt Balder. When this was done and made known, it became the pastime of Balder and the asas that he should stand up at their meetings while some of them should shoot at him, others should hew at him, while others should throw stones at him; but no matter what they did, no harm came to him, and this seemed to all a great honor. When Loke, Laufey's son, saw this, it displeased him very much that Balder was not scathed. So he went to Frigg, having taken on himself the likeness of a woman. Frigg asked this woman whether she knew what the asas were doing at their meeting. She answered that all were shooting at Balder, but that he was not scathed thereby. Then said Frigg: Neither weapon nor tree can hurt Balder, I have taken an oath from them all. Then asked the woman: Have all things taken an oath to spare Balder? Frigg answered: West of Valhal there grows a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from. Then the woman suddenly disappeared. Loke went and pulled up the mistletoe and proceeded to the meeting. Hoder stood far to one side in the ring of men, because he was blind. Loke addressed himself to him, and asked: Why do you not shoot at Balder? He answered: Because I do not see where he is, and furthermore I have no weapons. Then said Loke: Do like the others and show honor to Balder; I will show you where he stands; shoot at him with this wand. Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground. This is the greatest misfortune that has ever happened to the gods and men. When Balder had fallen, the asas were struck speechless with horror, and their hands failed them to lay hold of the corpse. One looked at the other, and all were of one mind toward him who had done the deed, but being assembled in a holy peace-stead, no one could take vengeance. When the asas at length, tried to speak, the wailing so choked their voices that one could not describe to the other his sorrow. Odin took this misfortune most to heart, since he best comprehended how great a loss and injury the fall of Balder was to the asas.
+q What oaths did Frigg take, and why was Baldur's death a great loss?
+map STORY | Flow chart | Sequence the death of Baldur. | map-b2-17-92.png
+order Flow chart: Death of Baldur | Put the key events in the order they happen. | Baldur's dreams ;; Frigg's oaths ;; Loki finds the mistletoe ;; Hodr throws it ;; Hermod rides to Hel ;; Tokk will not weep
+map KEY MESSAGES | Key messages | What moral messages does this story convey? What function does this story serve? Write one key message in each box, stated or implied. | map-b2-17-271.png
+
+=== 2.7 | Loki Imprisoned | How was Loki punished? | Booklet 2 | 17–20
+## Loki’s Imprisonment | 17
+p Loki had always been more of a burden than a help but after the death of Baldur he went about slandering the gods at every opportunity. At last, the gods decided that his abuse had become too much, and they went to capture him. Loki ran far away from Asgard. At the peak of a high mountain, he built for himself a house with four doors so that he could watch for his pursuers from all directions. By day he turned himself into a salmon and hid beneath a nearby waterfall. By night he sat by his fire and weaved a net for fishing for his food.
+q Why did the gods decide to capture Loki, and where did he hide?
+p The far-seeing Odin perceived where Loki now dwelt, and the gods went after him. When Loki saw his former friends approaching, he threw the net in the fire and hid himself in the stream in his salmon form so as to leave no traces of himself or his activities. When the gods arrived and saw the net smoldering in the fire, they surmised that the wily shapeshifter had changed himself into the likeness of those he intended to catch for himself. The gods took up the twine Loki had been using and crafted their own net, then made their way to the stream. Several times they cast their net into the stream, and each time the salmon barely eluded them. At last, the fish made a bold leap downstream to swim to the sea, and while in the air he was caught by Thor.
+q How was Loki caught?
+p Loki was then taken to a cave. The gods then brought in Loki’s sons and turned one into a wolf, who killed his brother. Loki was then fastened to the cave with the entrails of his slain son, which the gods had turned into iron chains. Skadi placed a poisonous snake on a rock above his head, where it dripped venom.
+q How was Loki bound, and what was placed above him?
+p But Loki’s faithful wife, Sigyn, sat by his side with a bowl that she held up to the snake’s mouth to catch the poison. But every so often, the bowl became full, and Sigyn would have to leave her husband’s side to dispose of its contents, at which point the drops that fell onto the unrepentant god’s face would cause him to shake violently, which brought about earthquakes in Midgard, the world of humanity.
+q What did Sigyn do, and how does the myth explain earthquakes?
+## Document: Binding Loki | 19
+> Primary source | Snorri Sturluson, Prose Edda 54 | 54. A very great wrong did Loke perpetrate; first of all in causing Balder's death, and next in standing in the way of his being loosed from Hel.... he ran away and hid himself in a rock.... Now Loke was taken without truce and was brought to a cave. ....Vale they changed into the likeness of a wolf, whereupon he tore his brother Narfe to pieces, with whose intestines the asas bound Loke over the three rocks... and the fetters became iron. Skade took a serpent and fastened up over him, so that the venom should drop from the serpent into his face. But Sigyn, his wife, stands by him, and holds a dish under the venomdrops. Whenever the dish becomes full, she goes and pours away the venom, and meanwhile the venom drops onto Loke's face. Then he twists his body so violently that the whole earth shakes, and this you call earthquakes. There he will lie bound until Ragnarok.
+q What two wrongs did Loki commit, and how long will he lie bound?
+map CONTEXT | Double spray | What similarities and differences are there with Prometheus & Pandora? Compare Loki's story with Prometheus and Pandora. | map-b2-19-354.png
+map KEY MESSAGES | Input-output | Loki's crimes are the inputs; his punishment is the output. What does the brutality of the punishment tell us? | map-b2-19-557.png
+map KEY MESSAGES | Key messages | What moral messages does this story convey? What function does this story serve? Write one key message in each box, stated or implied. | map-b2-20-92.png
+
+=== 2.8 | Norse Evil and the Tradition | What does the origin of evil tell us about the Norse tradition? | Booklet 2 | 20–21
+## Making sense of the narrative | 20
+p Now make sense of the Norse origin of evil.
+q What caused evil in the Norse tradition?
+q How was evil brought into the world?
+q Why was Loki's punishment so brutal, and what does it show?
+map KEY MESSAGES | Fishbone | What caused evil to come into the world, and how was it brought? Put one cause on each bone. | map-b2-21-92.png
+map TRADITION | Connect to the tradition | How does the narrative of Loki and Baldur connect to what the tradition believes and does? For each key message, name the belief it supports and a practice or example that shows it. | map-b2-21-299.png
+map EVIDENCE | IQC evidence | Choose evidence from the Edda on Loki and Baldur. I: introduce it (author, title, what it is). Q: quote it. C: comment on the key message it shows. | map-b2-21-565.png
+
+=== 2.9 | Ragnarok | How will the world end? | Booklet 2 | 22–24
+## Ragnarok | 22
+p Ragnarok is the cataclysmic destruction of the cosmos and everything in it – even the gods. For the Vikings, the myth of Ragnarok was a prophecy of what was to come but it shaped how the Vikings understood their world. The word “Ragnarok” comes from Old Norse Ragnarök, “Fate of the Gods.” Here's how it will happen:
+q What is Ragnarok, and what does the word mean?
+p A Great Winter (Old Norse fimbulvetr) with biting winds will come and last three winters with no summers in between. Mankind will starve in what will become an age of swords and axes where brother will slay brother, father will slay son, and son will slay father. The wolves Skoll and Hati, who have hunted the sun and the moon through the skies since the beginning of time, will at last catch their prey. The stars, too, will disappear, leaving nothing but a black void in the heavens.
+q What is the Fimbulwinter, and what happens to people and the sky?
+p Yggdrasil, the great tree that holds the cosmos together, will tremble, and all the trees and even the mountains will fall to the ground. The chain that has been holding back the monstrous wolf Fenrir will snap, and the beast will run free. Jormungand, the mighty serpent who dwells at the bottom of the ocean and encircles the land, will rise from the depths, spilling the seas over all the earth as he makes landfall.
+q What happens to Yggdrasil, Fenrir and Jormungand?
+p These convulsions will shake the ship Naglfar free from its moorings. This ship, which is made from the fingernails and toenails of dead men and women, will sail easily over the flooded earth. Its crew will be an army of giants, the forces of chaos and destruction. And its captain will be none other than Loki, the traitor to the gods, who will have broken free.
+q What is Naglfar, and who sails it?
+p Fenrir, with fire blazing from his eyes and nostrils, will run across the earth, with his lower jaw on the ground and his upper jaw against the top of the sky, devouring everything in his path. Jormungand will spit his venom over all the world, poisoning land, water, and air alike. The dome of the sky will be split, and from the crack shall emerge the fire-giants from Muspelheim. Their leader shall be Surt, with a flaming sword brighter than the sun in his hand.
+q What do Fenrir, Jormungand and Surt do?
+p As they march across Bifrost, the rainbow bridge to Asgard, the home of the gods, the bridge will break and fall behind them. An ominous horn blast will ring out; this will be Heimdall, the divine sentry, blowing the Gjallarhorn to announce the arrival of the moment the gods have feared.
+q What happens at Bifrost, and what does Heimdall do?
+p The gods will decide to go to battle, even though they know what the prophecies have foretold concerning the outcome of this clash. They will arm themselves and meet their enemies on a battlefield called Vigrid.
+p Odin will fight Fenrir, and by his side will be the einherjar, the host of his chosen human warriors whom he has kept in Valhalla for just this moment. Odin and the champions of men will fight more valiantly than anyone has ever fought before. But it will not be enough. Fenrir will swallow Odin and his men.
+q Why do the gods fight even though they know the outcome? What happens to Odin?
+p Then one of Odin’s sons, Vidar, burning with rage, will charge the beast to avenge his father. On one of his feet will be the shoe that has been crafted for this very purpose; it has been made from all the scraps of leather that human shoemakers have ever discarded, and with it Vidar will hold open the monster’s mouth. Then he will stab his sword through the wolf’s throat, killing him.
+q How does Vidar avenge Odin?
+p Another wolf, Garm, and the god Tyr will slay each other. Heimdall and Loki will do the same, putting a final end to the trickster’s treachery, but costing the gods one of their best in the process.
+p The god Freyr and the giant Surt will also be the end of each other. Thor and Jormungand, those age-old foes, will both finally have their chance to kill the other. Thor will succeed in felling the great snake with the blows of his hammer. But the serpent will have covered him in so much venom that he will not be able to stand for much longer; he will take nine paces before falling dead himself and adding his blood to the already-saturated soil of Vigrid.
+q Which gods and monsters kill each other, and how does Thor die?
+p Then the remains of the world will sink into the sea, and there will be nothing left but the void. Creation and all that has occurred since will be completely undone, as if it had never happened.
+q What is left at the end of Ragnarok?
+map STORY | Flow chart | What are the key events? | map-b2-24-429.png
+order Flow chart: Ragnarok | Put the key events in the order they happen. | Fimbulwinter ;; Sun and moon devoured ;; Fenrir and Jormungand free ;; Naglfar, Surt, Bifrost breaks ;; Heimdall's horn ;; Battle on Vigrid ;; Gods and monsters fall ;; World sinks into the sea
+match Who kills whom? | Match each god to their fate at Ragnarok. | Odin = Swallowed by the wolf Fenrir ;; Vidar = Holds open Fenrir’s jaws with his shoe and kills him ;; Tyr = Kills the wolf Garm, and Garm kills him ;; Heimdall = Kills Loki, and Loki kills him ;; Freyr = Killed by the fire-giant Surt, and kills him ;; Thor = Kills Jormungand, then dies of its venom after nine paces
+
+=== 2.10 | Ragnarok Sources | What do the sources say about Ragnarok? | Booklet 2 | 25–27
+## 55. What tidings are to be told of Ragnarok? | 25
+> Primary source | Snorri Sturluson, Prose Edda 55–56 | First, there is a winter called the Fimbul-winter, when snow drives from all quarters, the frosts are so severe, the winds so keen and piercing, that there is no joy in the sun. There are three such winters in succession, without any intervening summer. But before these there are three other winters, during which great wars rage over all the world. Brothers slay each other for the sake of gain, and no one spares his father or mother in that manslaughter and adultery. Thus says the Vala's Prophecy: Brothers will fight together And become each other's bane; Sisters' children Their sib shall spoil. Hard is the world, Sensual sins grow huge. There are ax-ages, sword-ages–- Shields are cleft in twain,–- There are wind-ages, wolf-ages, Ere the world falls dead. Then happens what will seem a great miracle, that the wolf devours the sun, and this will seem a great loss. The other wolf will devour the moon, and this too will cause great mischief. The stars shall be hurled from heaven. Then it shall come to pass that the earth and the mountains will shake so violently that trees will be torn up by the roots, the mountains will topple down, and all bonds and fetters will be broken and snapped. The Fenris-wolf gets loose. The sea rushes over the earth, for the Midgard-serpent writhes in giant rage and seeks to gain the land. The Fenris-wolf advances with wide open mouth; the upper jaw reaches to heaven and the lower jaw is on the earth. He would open it still wider had he room. Fire flashes from his eyes and nostrils. The Midgard-serpent vomits forth venom, defiling all the air and the sea; he is very terrible, and places himself by the side of the wolf. In the midst of this clash and din the heavens are rent in twain, and the sons of Muspel come riding through the opening. Surt rides first, and before him and after him flames burning fire. He has a very good sword, which shines brighter than the sun. As they ride over Bifrost it breaks to pieces, as has before been stated. The sons of Muspel direct their course to the plain which is called Vigrid. Thither repair also the Fenris-wolf and the Midgard-serpent. To this place have also come Loke and Hrym,. and with him all the frost-giants. In Loke's company are all the friends of Hel. 56. While these things are happening, Heimdal stands up, blows with all his might in the Gjallar-horn and awakens all the gods, who thereupon hold counsel The wolf swallows Odin, and thus causes his death; but Vidar immediately turns and rushes at the wolf, placing one foot on his nether jaw. On this foot he has the shoe for which materials have been gathering through all ages, namely, the strips of leather which men cut off for the toes and heels of shoes; wherefore he who wishes to render assistance to the ases must cast these strips away. With one hand Vidar seizes the upper jaw of the wolf, and thus rends asunder his mouth. Thus the wolf perishes. Loke fights with Heimdal, and they kill each other. Thereupon Surt flings fire over the earth and burns up all the world. Thus it is said in the Vala's Prophecy:
+q List four events of Ragnarok from Snorri's account.
+## The Vala’s Prophecy | 26
+> Primary source | Elder Edda, Völuspá (quoted in the Prose Edda) | Loud blows Heimdal His uplifted horn. Odin speaks With Mimer's head. The straight-standing ash Ygdrasil quivers, The old tree groans, And the giant gets loose. How fare the ases? How fare the elves? All Jotunheim roars. The asas hold counsel; Before their stone-doors Groan the dwarfs, The guides of the wedge-rock. Know you now more or not? From the east drives Hrym, Bears his shield before him. Jormungand welters In giant rage And smites the waves. The eagle screams, And with pale beak tears corpses Naglfar gets loose. A ship comes from the east, The host of Muspel Come o'er the main. And Loke is steersman. All the fell powers Are with the wolf; Along with them Is Byleist's brother. From the south comes Surt With blazing fire-brand,–- The sun of the war-god Shines from his sword. Mountains dash together, Giant maids are frightened, Heroes go the way to Hel, And heaven is rent in twain. Then comes to Hlin Another woe, When Odin goes With the wolf to fight, And Bele's bright slayer To contend with Surt. There will fall Frigg's beloved. Odin's son goes To fight with the wolf, And Vidar goes on his way To the wild beast. With his hand he thrusts His sword to the heart Of the giant's child, And avenges his father. Then goes the famous Son of Hlodyn To fight with the serpent. Though about to die, He fears not the contest; All men Abandon their homesteads When the warder of Midgard In wrath slays the serpent. The sun grows dark, The earth sinks into the sea, The bright stars From heaven vanish; Fire rages, Heat blazes, And high flames play 'Gainst heaven itself.
+q What signs of Ragnarok does the Vala's Prophecy describe?
+map EVIDENCE | Double spray | Compare the prose account with the Vala's Prophecy. What do both include? What does only one include? | map-b2-26-465.png
+map CONTEXT | Double spray | What similarities and differences are there with Greek cosmic conflict? Compare Ragnarok with the Titanomachy and Typhoeus. | map-b2-27-92.png
+
+=== 2.11 | Apocalyptic End or Rebirth? | What did Ragnarok mean for the Vikings? | Booklet 2 | 27–30
+## Both Giants and Gods Define the World | 27
+p The Norse saw their gods as the “pillars” that held the cosmos together. When the gods created the world, they created order. And since the Norse gods are frequently portrayed intervening in the world’s affairs, their gifts to the world weren’t thought to end with creation. Their defining role in the cosmos was thought to continue as long as the cosmos itself continued – that is, until Ragnarok.
+q Why were the gods seen as the 'pillars' of the cosmos?
+p Since the world was formed from the corpse of a giant, it would seem that the world is what it is largely due to the influence of the giants as well. Aspects of Ymir remained present in the world and the giants, too.
+p In the Norse view, the world is a battleground between the gods and the giants, whose power is more or less evenly matched. Mankind is in the middle, torn between the opposing claims of order and goodness on the one hand and chaos and wickedness on the other. The strife will only be alleviated by Ragnarok, when the world will be destroyed altogether, and nothing will remain but the stillness and darkness of a new Ginnungagap.
+q How did the giants also shape the world, and what happens to it at Ragnarok?
+## What would such a belief have meant for the Norse? | 28
+p Imagine that you’re a Viking. You live in a world that you know will one day be obliterated. The very gods themselves will perish with it. Nothing of value will be spared – not even the memory of anything that ever had value. Would this not cast a dark hue of tragedy, senselessness, and futility over the world and everything that occurs within it? Indeed, it’s hard to escape the conclusion that this was how the Vikings saw the world on one level.
+q How might knowing the world would end have felt for a Viking?
+p Yet Ragnarok also carried another meaning for them, one which complemented yet altered this tragic view of life.
+p In addition to being a prophecy about the future that revealed much about the underlying nature of the world along the way, the myth of Ragnarok also served as a paradigmatic model for human action. For the Vikings, the tale didn’t produce hopelessness as much as inspiration and invigoration. Just as the gods will one day die, so too will each individual human being. And just as the gods will go out and face their fate with dignity, honor, and courage, so too can humans. In this view, the inevitability of death and misfortune did not paralyze them but encouraged glorious deeds to be recounted by bards many generations later.
+q How did Ragnarok also act as a model for how Vikings should live?
+map TRADITION | Input-output | Ragnarok as a model for human action. What did the narrative teach (inputs), and how did Vikings live because of it (outputs)? | map-b2-28-516.png
+## Rebirth: Christianity | 29
+p Some say that that is the end of the tale – and of all tales, for that matter. But others hold that a new world, green and beautiful, will arise out of the waters. Vidar and a few other gods will survive the downfall of the old world, and will live joyously in the new one. A man and a woman, Lif and Lifthrasir will have hidden themselves from the cataclysm in a place called the “Wood of Hoddmimir” and will now come out and populate the lush land in which they will find themselves. A new sun, the daughter of the previous one, will rise in the sky. And all of this will be presided over by a new, almighty ruler.
+q What happens in the rebirth version of Ragnarok?
+## The Meaning of Ragnarok for the Vikings | 29
+p As the above implies, two versions of the myth of Ragnarok seem to be present in the Norse sources. In one of them, Ragnarok is the final end of the cosmos, and no rebirth follows it. In the other, there is a rebirth. What are we to make of this conflict?
+q What are the two versions of the Ragnarok myth?
+p The version in which no rebirth occurs is the older, more purely pagan view, and the rebirth story is an addition that developed only late in the Viking Age under Christian influence. Ragnarok had been reinterpreted to describe the religious transformation the Viking world was undergoing, in which the old gods were indeed dying, but were also being replaced with something else. The rebirth addition comes only from three late sources, one of which was dependent on the other two, while all previous mentions of Ragnarok speak only of the destruction, and never of any kind of rebirth.
+q Which version is older, and why was the rebirth story added?
+## Document: Regeneration | 30
+> Primary source | Snorri Sturluson, Prose Edda 57–58 | 57. What happens when heaven and earth and all the worlds are consumed in flames, and when all ... are dead? Best it is to be in Gimle, in heaven. Plenty is there of good drink for those who deem this a joy in the hall called Brimer.... Nastrand is a large and terrible hall, and its doors open to the north. It is built of serpents wattled together, and all the heads of the serpents turn into the hall and vomit forth venom that flows in streams along the hall, and in these streams wade perjurers and murderers. There shall wade Through heavy streams Perjurers And murderers. But in Hvergelmer it is worst. There tortures Nidhug The bodies of the dead. 58. Do any gods live then? Is there any earth or heaven? The earth rises again from the sea, and is green and fair. The fields unsown produce their harvests. Vidar and Vale live. Neither the sea nor Surt's fire has harmed them, and they dwell on the plains of Ida, where Asgard was before. ....They all sit together and talk about the things that happened aforetime,–-about the Midgard-serpent and the Fenris-wolf.
+q What happens to the gods and the worthy after the world is consumed?
+map EVIDENCE | Double spray | What cultural expectations are evident? What limitations are there with our evidence? Compare the two endings. | map-b2-30-421.png
+sort Which ending? | Sort each detail into the version of Ragnarok it belongs to. | Final end (older): Nothing remains but a new Ginnungagap; The older, more purely pagan view; Found in all the earlier mentions of Ragnarok | Rebirth (later): A green new world rises from the sea; Vidar and Vale survive; Lif and Lifthrasir come out of hiding to repopulate the land; Shaped by Christian influence
+
+=== 2.12 | Norse Cosmic Conflict and the Tradition | What does Ragnarok tell us about the Norse tradition? | Booklet 2 | 31–32
+## Making sense of the narrative | 31
+p Now make sense of the Norse cosmic conflict.
+q What happened during Ragnarok?
+q What are the consequences of Ragnarok?
+q What messages does this story give about Norse society?
+map KEY MESSAGES | Key messages | What does Ragnarok teach about fate, courage and honour? Write one key message in each box, stated or implied. | map-b2-31-420.png
+map TRADITION | Connect to the tradition | How does Ragnarok connect to what the tradition believes and does? For each key message, name the belief it supports and a practice or example that shows it. | map-b2-32-92.png
+map EVIDENCE | IQC evidence | Choose evidence from the sources on Ragnarok. I: introduce it (author, title, what it is). Q: quote it. C: comment on the key message it shows. | map-b2-32-358.png
+
+=== 2.13 | The Norse Myths in Practice | How did the Norse act out these myths in their religion? | Booklet 2 | 32–35
+## The temple at Uppsala | 32
+p Adam of Bremen, a German churchman writing in the 1070s, describes a temple at Uppsala in Sweden with statues of Thor in the middle and Odin and Freyr on either side.
+p He says the people sacrificed to Thor when plague or famine threatened, to Odin in war, and to Freyr for weddings.
+q What did Adam of Bremen say about the temple at Uppsala?
+p Every nine years a festival for all of Sweden was held there. Nine males of every kind of creature were sacrificed, their blood used to appease the gods, and their bodies hung in the sacred grove beside the temple.
+p Be careful with this source: Adam was a Christian writer relying on hearsay, and historians still debate how reliable his account is.
+q What happened at the nine-yearly festival, and why should we be careful with this source?
+## Thor’s hammer: protection from the giants | 33
+p In the myths Thor’s hammer, Mjölnir, protects gods and humans from the giants. More than a thousand hammer-shaped pendants have been found across the Viking world, and people wore them for protection.
+p Some hammer pendants have been found alongside Christian crosses, which suggests some people took protection from both religions.
+q How did Vikings use Thor's hammer, and what do the pendants found with crosses suggest?
+## Funerals: a ship for the dead | 33
+p Baldur’s ship was turned into a funeral pyre. In 922 the Arab traveller Ibn Fadlan described the funeral of a Rus chieftain on the Volga River: a ship burial with cremation, which included a human sacrifice.
+p Scholars agree some details match Norse custom, especially the ship, but the identity of the Rus is debated, so the account may not represent all Vikings.
+q What did Ibn Fadlan describe, and why might it not represent all Vikings?
+## Ragnarok carved in stone | 34
+p On Thorwald’s Cross from the Isle of Man, Odin is shown being devoured by the wolf Fenrir at Ragnarok. On the other side, Christ carries a cross and tramples a serpent.
+p The Gosforth Cross in Cumbria, England, from the 10th century, shows Loki bound while Sigyn catches the venom, Heimdall with his horn, and Vidar tearing apart Fenrir’s jaws. These scenes appear on a Christian cross.
+p These crosses show the old myths being remembered, and reread, as the Norse became Christian.
+q What do the Thorwald and Gosforth crosses show?
+## Who wrote the myths down? | 34
+p Iceland decided to convert to Christianity at its assembly, the Althing, in 999 or 1000. Snorri Sturluson, who compiled the Prose Edda around 1220, was a Christian writing two centuries later.
+p This is why the Edda can include Christian touches, such as the rebirth after Ragnarok.
+q Why can the Prose Edda include Christian touches?
+map TRADITION | Matrix | Link each myth to the practice or object that applies it. What key message does it show? | map-b2-34-484.png
+match Myth and practice | Match each Norse myth to the practice or object that applies it. | Odin, Thor and Freyr = Statues in the temple at Uppsala ;; Thor against the giants = Hammer pendants worn for protection ;; Baldur’s funeral = Ship burial and cremation described by Ibn Fadlan ;; Ragnarok and Loki bound = Scenes carved on the Gosforth and Thorwald crosses
+map EVIDENCE | Continuum | How reliable is each source on Norse practice? Place each one from 'less reliable' to 'more reliable'. | map-b2-35-92.png
+map TRADITION | Matrix | Summary of the Norse tradition. Bring your three narratives together. | map-b2-35-245.png
+
+
+
+
+
+
+
+
+
+
+
+
+
+
