@@ -189,7 +189,7 @@ class Page:
                 out.append(self.q(rest))
             elif kw == '>':
                 t, c, body = [x.strip() for x in rest.split('|', 2)]
-                out.append(f'<figure class="src"><figcaption><b>{inline(t)}</b><span>{inline(c)}</span></figcaption><blockquote>{inline(body)}</blockquote></figure>')
+                out.append(f'<figure class="src"><figcaption><b>{inline(t)}</b><span>{inline(c)}</span></figcaption><blockquote>{'<br>'.join(inline(x) for x in body.split(' // '))}</blockquote></figure>')  # ' // ' = new line (poetry)
             elif kw in ('sort', 'order', 'match'):
                 out.append(self.act(kw, rest))
             elif kw == 'map':
