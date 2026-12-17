@@ -74,7 +74,8 @@
         unit('y11-rr', 'Roman Religion', 'Beliefs', { terms: [2], folder: 'units/y11-rr/', v: 3 }),
         // Creation Myths is a folder unit (booklet pages + assessment Doc): see units/y11-cm/.
         unit('y11-cm', 'Creation Myth', 'Beliefs', { terms: [2], folder: 'units/y11-cm/', v: 1 }),
-        unit('y11-ar', 'Argonautika', 'Myth', { terms: [3], assess: null, exam: true }),
+        // Argonautika is a folder unit (booklet pages; exam unit, so no assessment Doc): see units/y11-ar/.
+        unit('y11-ar', 'Argonautika', 'Myth', { terms: [3], assess: null, exam: true, folder: 'units/y11-ar/', v: 1 }),
         unit('y11-gm', 'Gender and Myth', 'Myth', { terms: [3], mcq: { set: 'Retrieval set 1', qs: [
           { q: 'In Hesiod, who is the first woman?', o: ['Helen', 'Pandora', 'Penelope', 'Medea'], a: 1 },
           { q: 'Which goddess was born from the head of Zeus?', o: ['Hera', 'Aphrodite', 'Athena', 'Artemis'], a: 2 },

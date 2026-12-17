@@ -1,0 +1,673 @@
+# Apollonius' Argonautika (Year 11, Myth; the exam unit): the booklets as web pages.
+# SOURCE: Argonautika – Booklet 1 (v2) and Booklet 2 (v2) (Google Slides). The booklet stays the source:
+# if you change the booklet, change this file to match, then run:  python3 tools/unit-pages/build.py units/y11-ar
+# Each "===" line is one booklet section = one page = one tracker node (same order and numbers as the booklet).
+# Section 0 (Background) is in both booklets; it is built once, from Booklet 1.
+# Line types: see units/y11-rr/pages.txt. 'map Organise' = one of the booklet's organisers, already filled in,
+# shown as a picture cropped from the booklet (img/org-b<booklet>-<page>-<y>.png). Practice sort/order/match lines
+# are made from those organisers (the booklet gives the answers). @glossary = the booklet's glossary (unit home).
+
+@unit y11-ar | Argonautika | Year 11 | Ideas and values · external exam | y11/#t3/y11-ar/assessment
+@intro The story of Jason and the Argonauts, book by book: Apollonius’ text, the commentary, the scholars and the values that shape it. These pages follow your two booklets section by section, with the same numbers. Read each gobbet and the commentary, answer the short questions as you go, and send your answers to your teacher. The organisers from your booklet are shown as pictures, with practice activities beside some of them.
+@booklet Booklet 1: Background, Books 1 and 2 | The exam and Alexandria; proem, departure, Lemnos, Kyzikos, Hylas, the Bebrycians, Phineus, Idmon, the sons of Phrixus | 0-2.4
+@booklet Booklet 2: Books 3 and 4 | Hera and Aphrodite, Medea, Aietes, the meeting; flight, murder, purification, Alkinoos and the last adventures | 3.1-4.5
+@button Open the Assessment tab
+@glossary aidos = shame, humility; for Medea, loyalty to her parents ;; amechanos / amechanie = helpless, paralysed by anxiety; helplessness ;; amechanos amplakie = hapless error, unfortunate accident ;; aristos = the best man ;; atasthalia = recklessness ;; ate = blind recklessness, folly ;; auto-engyesis = a bride arranging her own betrothal ;; boutypos = ritual ox-slayer ;; charis = reciprocal loop of divine favour; gift exchange ;; dike = justice ;; do ut des = ‘I give so that you may give’ ;; doloktasia = murder by stealth ;; ekdosis = the handing over of the bride ;; ekklesia = assembly ;; enagismos = chthonic sacrifice to underworld powers ;; engyesis = the formal betrothal contract ;; erreto aidos = ‘hang shame’, let shame perish ;; euchē = prayer and vow ;; genos = family, kin ;; Hellenismos = Greek identity ;; himeros = desire; twin of Eros ;; homonoia = concord, ‘together-mindedness’ ;; hubris / hybris = excessive arrogance, especially towards the gods ;; hyperbasie = lack of respect for the gods, transgression ;; katharmos = purification, cleansing ;; kleos / klea andron = fame on the lips of men / glorious deeds of men ;; klēsis = invocation of a god by name and epithet ;; knisē = the gods' portion: savoury smoke of burnt thighs ;; maschalismos = cutting off a victim's extremities to prevent vengeance ;; menis = divine wrath ;; miasma = spiritual pollution, especially from kin-murder ;; moira = fate ;; neikea = quarrels ;; nemesis = divine vengeance, downfall ;; nephalia = wineless libations ;; nostos = homecoming ;; oikos = household ;; orchamos = leader ;; philotes = friendship, loyalty ;; phátis = oracle, rumour, utterance ;; synthesiai / synthesie = agreements, treaties; a deal ;; themis = the right way, sacred order ;; theodicy of Zeus = the justice of Zeus over mortal affairs ;; theoudes = god-fearing ;; thusia = animal sacrifice to the Olympian gods ;; tima tous theous = honour the gods ;; xenia / xenoi = guest-host friendship / guests and hosts ;; Zeus Xenios · Hicesius · Katharsios · Epopsios = protector of strangers · of suppliants · the purifier · the all-seeing
+
+@assessment The exam
+p The Argonautika is assessed in the external exam at the end of the year, so there is no assessment Doc. In the exam you choose ONE question and answer it about the ideas and values in the Argonautika.
+list The four themes: Leadership and/or heroism ;; Social and cultural traditions ;; Religious beliefs ;; Social relationships and/or the role of the individual
+p Questions may cover a combination of ideas and values. Section 0 (Background) has past exam questions from five papers to practise with.
+list The values in this booklet: Religious beliefs: honour the gods (tima tous theous), the theodicy of Zeus, acknowledging divine justice, hubris vs piety, thusia, sacred oaths, supplication, purification rites, stewardship of the divine ;; Social and cultural traditions: xenia, marriage and ekdosis ;; Social relationships: communal solidarity (homonoia), the leader as a diplomatic arbiter, reciprocal social bonds (xenia and philotes), the family unit (oikos and genos) and marriage
+
+=== 0 | Background | What will you be asked, and who was the poem written for? | Booklet 1 | 3–5
+## The four themes | 3
+p Candidates will be expected to have an understanding of: leadership and/or heroism · social and cultural traditions · religious beliefs · social relationships and/or the role of the individual. Questions may cover a combination of ideas and values.
+p This booklet follows the story book by book. Each section gives you the gobbets (the text itself), the commentary, and the key ideas and values as they come up, with a question and lines after every gobbet.
+## Past exam questions (choose ONE) | 3
+map Organise | Past exam questions (choose ONE) | Past exam questions (choose ONE) | org-b1-3-214.png
+## Writing for Alexandria | 4
+p Apollonius wrote the Argonautika in Hellenistic Alexandria, the capital of Ptolemaic Egypt. The Ptolemies were Greco-Macedonian kings, the political heirs of Alexander the Great, ruling over a city that fused Greek and Egyptian cultures. The poem is set in the generation before the Trojan War, but it speaks to its own audience: a Greek-speaking elite living in a foreign land.
+q Where and for whom did Apollonius write the Argonautika?
+p Keep this audience in mind on every page. When Jason prays, sacrifices, keeps xenia or seeks purification, Apollonius is also showing what a civilised Greek leader in a foreign land should look like. When tyrants such as Amycus, Aietes and Pelias ignore the gods, he is showing what a ruler should not be.
+q What is Apollonius showing his audience through Jason, and through tyrants like Amycus?
+## Mori | 4
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | Through a hegemonic typology that ranges from the just and theocratic to the duplicitous and lawless, Apollonius characterizes the political heirs of Alexander the Great as pious, civilized rulers.
+p Mori argues the poem sorts rulers on a scale from just and god-fearing (Alcinous) to lying and lawless (Amycus, Aietes). Good rulers look like the Ptolemies.
+q How does Mori say Apollonius sorts rulers? Give one example of each type.
+## Mori | 5
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | ...for an audience who viewed themselves as civilized conquerors: just towards allies and subjects, scrupulous with respect to ritual observance and the will of the gods, and called by destiny to rule in foreign lands.
+p Three expectations to look for: justice to others, careful religious ritual, and a sense of a divine right to rule abroad.
+q What three expectations did the Alexandrian audience have of good rulers?
+## Stephens | 5
+> Scholar | Stephens, quoted in Mori (2008), The Politics of Apollonius Rhodius' Argonautica | Apollonius sets up “competing centers of authority in his text by deploying Egyptian mythology in the epic as a conscious articulation of a new idea of kingship.”
+p Stephens reads the poem as mixing Greek and Egyptian ideas about what a king is.
+q What does Stephens say Apollonius does with Egyptian mythology?
+## Nelis | 5
+> Scholar | Nelis, quoted in Mori (2008), The Politics of Apollonius Rhodius' Argonautica | In the hands of Apollonius, the story of the Argonauts becomes a myth of foundation, the ultimate ktisis, an explanation and a history of the Greek cultural presence in North Africa.
+p A ktisis is a foundation story. The Argonauts' wanderings in Libya explain why Greeks belong in North Africa.
+q What is a ktisis, and how is the Argonauts' story one?
+
+=== 1.1 | Proem | Describe, with evidence, the key ideas and values in the proem. | Booklet 1 | 6–7
+## What is a proem? | 6
+p A proem is a short abstract at the start of epic poetry. It acts as a compass of the direction of the whole poem. It is a masterpiece of compression: every word is important.
+q What is a proem, and what does it do?
+## Klea andron: the glorious deeds of men | 6
+> Text | Argonautika, Book 1 (Proem) · Master Book translation | [Proem 1] Taking my start from you, Phoibus, I shall recall the glorious deeds of men [Klea Andron] of long ago who propelled the well-benched Argo through the mouth of the Pontos and between the Dark Rocks to gain the golden fleece.
+q Apollonius says his subject is klea andron. What does kleos mean, and how is his poem different from Homer's?
+p The proem pretends to be a hymn to Apollo, like the archaic Homeric Hymn to Delian Apollo which celebrates him.
+p But no, as the line continues it becomes clear that the poet's real subject is klea andron (glory of men). The root word for klea is kleos. This is roughly translated as glory but is more accurately fame on the lips of men.
+q What does the proem pretend to be, and what is its real subject? What does kleos mean?
+p The kleos of the great heroes Achilles and Odysseus (who you may learn about next year) is the subject of the two greatest Greek myths by Homer. Apollonius is different: he draws on this past and changes it. He is interested in multiple heroes and stories.
+q How is Apollonius' interest in heroes different from Homer's?
+## Phátis: oracle or rumour? | 7
+> Text | Argonautika, Book 1 (Proem) · Master Book translation | [Proem 2] For such was the oracle [phátis / utterance / oracle / rumour] which Pelias received, that a hateful fate awaited him in the future - destruction caused by a country man whom he should see wearing only one sandal. Not long after, in accordance with your prophecy, as Jason was crossing on foot the streams of the Anauros in winter, he saved one sandal from the mud but the other was caught by the current and he abandoned it to the depths.
+q Why might Apollonius choose a word (phátis) that could mean oracle or rumour? What does this suggest about fate in the poem?
+p The audience know the story that Apollo gave Pelias an oracle warning him about a one-sandaled man and that Pelias' moira (fate) was set.
+p Yet Apollonius chooses phátis to be deliberately confusing: it could mean oracle or it could mean rumour or utterance.
+p This gives the whole story an accidental tone. This is known as amechanos amplakie. This means hapless error or unfortunate accident.
+q Why is the word phátis deliberately confusing? What is amechanos amplakie?
+## Pelias, Hera and nostos | 7
+> Text | Argonautika, Book 1 (Proem) · Master Book translation | He hurried straight on to Pelias' palace, to take part in a sacred feast which the king was offering to his father Poseidon and all the other gods - except Pelasgian Hera to whom he paid no regard. As soon as Pelias saw Jason he realized, and devised for him the challenge of a voyage which would be full of suffering, so that either on the sea or among a foreign people he might lose all chance of [nostos].
+q Pelias honours every god except Hera. Which value has he broken, and what might happen to him?
+p Nostos means homecoming.
+p In a similar way there is a connection to suffering.
+p We see Pelias honouring the gods (tima tous theous) except Hera.
+
+=== 1.2 | Departure and pathos | Describe how Apollonius uses the departure to develop a sense of pathos. | Booklet 1 | 8–9
+## Departure and pathos | 8
+p In the original version of the myth, the departure is a giant celebration.
+p The departure of Jason and the Argonauts creates a heightened sense of pathos. Pathos is a literary technique that appeals to the audience's emotions.
+p The types of emotions evoked are despair and a sense of impending doom in the face of this impossible challenge.
+q How is the departure different from the original myth, and what is pathos?
+## The women pray for nostos | 8
+> Text | Argonautika, Book 1 (Departure) · Master Book translation | The women constantly raised their arms to the sky in supplication of the immortals, praying them to grant the safe return [nostos] their hearts desired. As she wept one would say to another in lamentation: ‘Wretched Alkimede, to you too has misery come …. Very bitter indeed is Aison's fate [moira]! Better for him would it have been if he were already wrapped in the shrouds of death and lay beneath the earth, still unaware of this awful challenge’.
+q The women pray for nostos and lament Aison's moira. What values do their prayers and fears show?
+p The following three scenes convey this sense of despair and the theme of powerlessness. It does not address the dangers but assumes the worst.
+p The first is an evocative simile, the second a speech by Alcimede (Jason's mother), and the kissing of the hand by an old priestess.
+q Which three scenes convey despair and powerlessness?
+## The simile | 9
+> Text | Argonautika 1.269–77 · Master Book translation | Just as his mother had at the very first thrown her arms around her son, so now she clung to him weeping bitterly. As a lonely girl falls with relief upon her grey-haired nurse and cries she has no longer anyone else to care for her, but drags out a wearisome life at the beck and call of a stepmother.
+q How does the simile of the girl and her nurse create pathos?
+## Alkimede's speech | 9
+> Text | Argonautika 1.278–91 · Master Book translation | “If only on that day, when to my sorrow I heard king Pelias announce his terrible command, I had on the spot given up my life and found oblivion from care, so that, my child, you could have buried me with your own dear hands. This alone was all I had left to hope from you …. now I, who before was admired among Achaean women, like a slave shall be left behind in the empty palace, wasting away in my wretchedness and longing for you …. What misery is mine!”
+q What does Alkimede's speech show about the oikos (family) and the cost of Jason's quest?
+## Iphias | 9
+> Text | Argonautika 1.311–16 · Master Book translation | Into his path came the aged Iphias … and she kissed his right hand; as the crowd pressed forward she could not speak to him though she wished to.
+q Why does Iphias' silence add to the sense of pathos and powerlessness?
+
+=== 1.3 | Departure: preparations | Describe, using these scenes, Hellenistic leadership and how a pious person should act. | Booklet 1 | 10–22
+## A new kind of leader | 10
+p Traditional Homeric heroism was focused on a hero's arete and this was measured by physical strength and individual combat. Hellenistic Alexandria was a bureaucratic court that valued negotiation, alliances, and managing factions. Jason exemplifies this expectation by prioritising diplomacy (synthesiai) and group solidarity (homonoia).
+p A leader in Hellenistic Alexandria is not defined by fighting but the ability to manage agreements (synthesiai) with foreign lands and the group's quarrels (neikea). These are foundations of xenia.
+q How is Jason a new kind of leader compared with the Homeric hero?
+p Traditional heroes like Herakles and Idas are contrasted with Jason as a cooperative style of leadership with a focus on group solidarity (homonoia).
+p A leader must be pious and honour the justice and laws of the gods. Xenia is grounded in the religious expectations of Zeus Xenios to show hospitality to strangers.
+q How are Herakles and Idas contrasted with Jason? Why must a leader be pious?
+p True xenia involves the host protecting guests but this is contrasted with uncivilised tyrants like Aietes who provides xenia but plots ruin and Amycus who forces guests to box him.
+p Homeric heroes demonstrate arete (martial excellence) to solve their issues but Jason uses xenia to attain help from Medea and it is through this help that he is able to succeed, through agreements.
+q How do Aietes and Amycus abuse xenia, and how does Jason succeed instead?
+p The cooperative style of leadership by Jason represents the shift in Hellenistic values away from individual heroism to group solidarity and political diplomacy valued in the Ptolemaic court that relied on groups of advisors.
+q What shift in Hellenistic values does Jason's leadership represent?
+## Electing a leader | 11
+p Jason calls an assembly [ekklesia] to elect a leader: he appeals to the notion of group solidarity in terms of the best man (aristos), responsible for the group's quarrels (neikea), and the ability to make agreements with others (synthesiai).
+> Text | Argonautika 1.329–62 · Master Book translation | …therefore now without other thoughts choose the very best man as your leader - the man who will be concerned with every detail in conducting both our quarrels and our agreements with men of foreign lands. … the young men immediately turned their eyes to the bold Herakles … and with one voice they all urged him to take command…. “I shall not accept it, and I shall not allow anyone else to be put forward: let he who gathered our band together lead the way.”
+q What qualities does Jason ask the crew to look for in a leader? Why does Herakles refuse?
+p Herakles' rejection reflects a tension in leadership. Herakles represents the traditional hero. An individual of exceptional talent. Herakles fits better in the old world of Homer rather than a group.
+p The election of Jason indicates the idea of group solidarity as the essential outcome of Hellenistic leadership.
+q Why is Herakles rejected as leader, and what does Jason's election show?
+## Hunter | 11
+> Scholar | Hunter, quoted in Mori (2008), The Politics of Apollonius Rhodius' Argonautica | Homer’s opening quarrel becomes the opening harmony of the Argonauts.
+p Mori adds that the Greek term for concord, or “together-mindedness,” is homonoia, which Vian calls “the quintessential Argonautic virtue”. The Iliad opens with a quarrel; the Argonautika opens with an election.
+q What is homonoia, and how does the Argonautika's opening differ from the Iliad's?
+## Mori | 12
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | ...the Argonauts prefer diplomacy to aggression and yet are shown to be as dangerous in combat as their Homeric counterparts; Jason reveres the gods and yet commits a murder that violates the laws of Zeus.
+p Mori warns that Jason is not simple. Keep both sides in your answers.
+q According to Mori, what two sides of the Argonauts and Jason must you keep in mind?
+## The mechanics of thusia | 12
+p The cultural tradition of thusia (animal sacrifice) is a highly formalised, multi-step contract between mortals and the divine, functioning on the principle of charis (a relational cycle of gift giving) to tima tous theous (honour the gods). It is the first of three types of ritual offerings to the gods. Thusia helps secure reciprocal gifts (amoibē/exchange) and avoid menis (divine wrath). This is the process for an Ouranic sacrifice through thusia (to gods of the sky).
+p The ritual process of thusia is carried out through several strict, mechanical steps in the text:
+q What is thusia, and what principle is it based on?
+## Thusia in eight steps | 13
+map Organise | Thusia in eight steps | Thusia in eight steps | org-b1-13-92.png
+order Thusia in eight steps | Put the eight steps of thusia in order. | Invocation, prayer and vow (euchē) ;; The barley-grains (oulochutai) ;; Stunning the victim ;; The slaughter (sphagē) ;; Butchering and portioning ;; The divine portion (knisē) ;; The libation ;; Reading the omen
+## Jason's prayer to Apollo | 13
+> Text | Argonautika 1.402–47 · Master Book translation | In his prayers Jason invoked his ancestral Apollo: ‘Hear me…. Guide the ship, I beseech you, both as we sail out and on the return to Hellas, and keep my comrades safe. As many of us as return, so will be the number of bulls which we will place upon your altar in glorious sacrifice….’
+q How does Jason's prayer show charis (do ut des)? What does he promise and what does he ask for?
+p Note the leadership focus on looking after the group to ensure nostos.
+## The sacrifice at Pagasae | 14
+> Text | Argonautika 1.411–449 · Master Book translation | With these words of prayer he threw the barley-grains. The two heroes responsible for the oxen, mighty Ankaios and Herakles, girded themselves in preparation. The latter crashed his club down on the middle of the forehead of one ox; in one movement its heavy body fell to the ground. Ankaios cut the other's broad neck with his bronze axe, slicing through the tendons; it fell sprawling over its two horns. Their comrades quickly slaughtered and flayed the oxen, chopping and cutting them up and removing the thigh pieces for sacrifice. These they covered all over with a thick layer of fat and burnt them on spits, while the son of Aison poured libations of unmixed wine. Idmon rejoiced as he gazed at the flame, which burnt brightly all around the sacrifices, and the favourable omen of murky smoke, darting up in dark spirals.
+q Which steps of thusia can you find in this gobbet? What does the murky smoke tell the Argonauts?
+## Thusia in the text | 14
+map Organise | Thusia in the text | Thusia in the text | org-b1-14-354.png
+## Thusia in the text (continued) | 15
+map Organise | Thusia in the text (continued) | Thusia in the text (continued) | org-b1-15-92.png
+match Thusia in the text | Match each scene to the sacrifice made there. | Book 1: Departure (Pagasae) = Two oxen to Apollo, to secure safe passage and gather prophecies ;; Book 1: Cyzicus = Sheep supplied by the king, to Apollo, protector of those who disembark ;; Book 2: Thynias = An altar on the shore, sacrifice and libations after Apollo's dawn epiphany ;; Book 3: Aietes' welcome = Servants sacrifice a great bull in the palace courtyard for a feast ;; Book 4: Wedding at Drepane = A mixing-bowl of wine and sheep at the altar to formalise the marriage
+## Mori | 15
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | Inasmuch as a sacrifice or the foundation of a shrine is a gift that signals honor to the recipient and the donor’s worthiness for future compensation, all such offerings enact a ritual formula: do ut des (“I give so that you may give”).
+p Do ut des is charis in three Latin words. Jason's prayer at Pagasae is the clearest example: bulls now, more bulls if we return.
+q What does 'do ut des' mean, and how does Jason's prayer at Pagasae show it?
+## Mori | 15
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | To make an offering to a foreign god, then, implicitly redefines and diminishes the differences between a foreign community and one’s own.
+p Sacrificing in foreign lands brings Greeks and locals closer, which mattered in Greek and Egyptian Alexandria.
+q Why did sacrificing to foreign gods matter in Alexandria?
+## The prophecy of Idmon | 16
+p Interpreting the prophecy, Idmon informs the group they will be successful but he will die in the process. This moira connects back to the theme of powerlessness. Of note is Idmon knew and chose to go for kleos.
+> Text | Argonautika, Book 1 (Idmon's prophecy) · Master Book translation | Idmon: “Your fate ordained by the gods is to return here with the fleece. Numberless are the challenges which lie before you on your journey there and on the return. I, however, am destined by the hateful allotment of a divinity to perish far away from here, somewhere on the Asian continent. Even before today birds of ill-omen had instructed me as to my fate, but I left my homeland to embark upon the ship, so that a glorious reputation might thus be left behind in my home.” So he spoke. On hearing his prophecies the young heroes rejoiced in their return, but the fate of Idmon brought them grief.
+q Idmon knows he will die but still sails. Which values (moira, kleos) explain his choice?
+## Honour the gods, tima tous theous | 16
+p In the Hellenistic world, honouring the gods is not just a personal belief; it is the ultimate measure of a character's civilised status and the absolute foundation of political authority. For Jason, maintaining divine goodwill through thusia (sacrifice) and prayer is the only way to protect his crew from menis (divine wrath) and ensure their nostos (homecoming). This is achieved through prayers, animal sacrifices, dedication of altars, obeying omens, and following the will of the gods.
+q Why was honouring the gods so important for a Hellenistic leader?
+p Tima tous theous for Alexandrians was a form of social control to create social stability and it was also an important marker of Greek identity (Hellenismos) in foreign lands. Religious correctness was a vital part of Hellenistic leadership. Neglecting to honour the gods was reckless (atasthalia).
+q How was tima tous theous a form of social control and a marker of Greek identity?
+p Religious beliefs are not passive; they are demonstrated through highly active, strictly defined ritual actions (thusia) to secure divine favour and charis (reciprocal loop of divine favour), as the cultural tradition of thusia demonstrates.
+p 1. The Pagasae sacrifice: before embarking Jason initiates a precise, traditional thusia of two clean bulls to Apollo Embasios. He pours libations of unmixed wine and has the prophet read the favourable omen of their success.
+q How do the Argonauts honour the gods at Pagasae?
+p 2. At Thynias the Argonauts witness a dawn epiphany of Apollo and they immediately build an altar on the shore and offer sacrifice and wine libations to please the god.
+p 3. At Anaphe, after Apollo rescues them from the deadly darkness with his golden bow of light, they show their gratitude by offering water libations.
+q How do the Argonauts honour Apollo at Thynias and Anaphe?
+p This has a leadership angle as Jason's religious beliefs are undertaken communally (homonoia) and to be protective. A good leader is a religious steward (stewardship of the divine) who seeks to honour the gods. Religious rites like thusia also help build community bonds.
+p This highlights an important social relationship between the gods and mortals. Jason has Apollo as his patron god who protects him on this trip. The gods control fate and through charis the goodwill of the gods is returned. The role of the individual in the social relationship with the gods is constantly tested between selfish desires and the sacred duty of tima tous theous.
+q Why is a good leader a 'religious steward'?
+## When the gods are not honoured | 18
+p There is the constant back story of Pelias' dishonouring of Hera and her nemesis towards Pelias prompts her to support and aid Jason. This reinforces the importance of honouring the gods. Hera is enraged at Pelias' insolent disrespect (hyperbasie) and this links to the idea that a ruler's political power is tied to their religious correctness. Failure leads to destruction.
+q Why does Hera support Jason against Pelias?
+p Failing to respect the goddess is a direct violation of sacred order (themis, the right way). In response, Hera conceives an intense, unyielding divine wrath (menis), and brings nemesis (divine vengeance) upon Pelias through her support of Jason. The ancient Greek idea of themis (the right way) highlights the importance of not violating the will of the gods or insulting them.
+q What are themis, menis and nemesis?
+p Idas' blasphemy and hubris shows the risk of this. This extreme act of insolence (atasthalia) is rightly rebuked by the Argonauts. The women of Lemnos are punished by Aphrodite because they failed to pay her honours and she cursed them to kill all of their men. Phineus was punished by Zeus for revealing the will of the gods too precisely (atrekeos) and disrespected the boundary between mortals and gods. He is punished with long life and suffering with Harpies swooping down and eating and fouling his food.
+q How are Idas, the women of Lemnos and Phineus punished or rebuked for dishonouring the gods?
+## Idas' blasphemy | 19
+p Jason and the men return back to a mood of despair and hopelessness at this news. In response Idas taunts Jason by calling him a coward.
+> Text | Argonautika 1.462–71 · Master Book translation | …the son of Aison pondered upon everything helpless and absorbed, like a man in despair. Idas observed him with scorn and abused him in a loud voice: “Has fear come over you and crushed you with its weight? It is this which panics men who are cowards. Be witness now my rushing spear with which above all other men I achieve glory in wars - for Zeus is not the source of so much strength as is my spear.”
+q Why is Idas' boast about his spear hubris? Who is put at risk by it?
+p Idas' statement is shocking and irreligious by claiming superiority to Zeus. Hybris is the Greek god of insolence and translates to our hubris. It means excessive arrogance or pride, particularly in relation to the gods.
+p The gods dish out the appropriate punishment for those who dishonour them. This downfall is called nemesis. Thus, these actions by Idas are atasthalia, which means recklessness, and Jason rebukes him.
+q What is hubris, and why is Idas' statement shocking?
+p Idmon and Jason publicly criticise Idas' comment for showing hubris (excessive arrogance) and recklessness (atasthalia). Such insults to the gods risk the nemesis (divine destruction) of the gods. Idas' behaviour threatened the whole community by risking the menis (divine wrath) of the gods and putting the quest at risk.
+q Why did Idas' behaviour threaten the whole group?
+## Jason's rebuke | 20
+> Text | Argonautika, Book 1 (Jason's rebuke) · Master Book translation | Jason: “Poor fool, have your thoughts always been your undoing, or is it the neat wine which causes the heart in your breast to swell with recklessness and leads you to spurn the gods....what you say is utterly outrageous. This is the kind of bluster with which we are told the sons of Aloeus used to attack the blessed gods: you are nothing like their equal in courage, but they were both destroyed, strong though they were, by the swift arrows of the son of Leto.”
+q How does Jason use the myth of the sons of Aloeus to defend tima tous theous?
+## Jason's rebuke | 20
+p Now, you need a brief history/myth lesson. The sons of Aloeus were Otus and Ephialtes. They wanted to storm Mt Olympus and Otus would take Artemis and Ephialtes Hera. They were killed by Apollo and bound in the underworld by snakes. These stories would have been very familiar to contemporaries.
+q Who were the sons of Aloeus, and why does Jason mention them?
+p Either way, the audience is meant to side with Jason in disapproving these comments about the gods. The quarrel itself is calmed by Orpheus' song to calm the dispute.
+q How is the quarrel with Idas calmed?
+## Mori | 21
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | ...the moral standing of authority figures is correlated with the narrative duration (and/or frequency) of descriptions of their ritual activity... The more arrogant a given ruler is, the less likely he is to be associated in the narrative with ritual contexts, while extended references to prayer and sacrifice consistently appear in connection with civilized societies. This correlation between ritual practice and the just exercise of power therefore creates a coded system for the denotation of a leader’s ethical temper.
+q How does Mori say ritual activity shows a ruler's moral standing?
+p Count the rituals: the more a ruler prays and sacrifices in the poem, the more just he is. Pelias neglects Hera; Amycus has no rituals at all.
+q How can counting rituals help you judge a ruler? Give two examples.
+## Mori | 21
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | Both the altars of Alexander and those of the Argonauts, his mythic “predecessors,” are left behind to imprint the foreign landscape with the signs of Hellenic piety, claiming the land for their gods and so, by implication, for themselves.
+q What did the altars of Alexander and the Argonauts claim?
+## Conclusions | 22
+p Kings who fail to honour the gods like Pelias and Amycus face destruction. Leaders who honour the gods like Jason receive divine guidance and protection. This provides a template for how Ptolemaic kings in Hellenistic Alexandria should rule: respect for the gods through public displays of piety.
+q What happens to kings who honour or fail to honour the gods?
+p Zeus and the gods actively monitor the actions of mortals and punish those who break those boundaries. This helped religion be used as a way to legitimise political power.
+p Hellenismos (Greek identity) was an important part to the Greco-Macedonians in multicultural Egypt and honouring the gods with altars and prayers helped express this identity.
+q How did religion legitimise political power and express Greek identity?
+p In multicultural Hellenistic Alexandria, honouring the gods involved looking after and respecting the religious beliefs of both cultures.
+p Honouring the gods was important for heroes to return home (nostos). Personal and political success required the aid of the gods.
+p Leadership: As an orchamos (diplomatic leader), Jason practices tima tous theous through prayer and thusia, following the customs of xenia, and when breaking such laws seeks purification.
+q Why was honouring the gods important for nostos and leadership?
+
+=== 1.4 | Lemnos | Describe how the visit to Lemnos connects to other themes and values in Book 1. | Booklet 1 | 23–24
+## Lemnos: the anger of the Cyprian goddess | 23
+p The women of Lemnos killed their husbands and Apollonius calls this action hyperbasie (lack of respect for the gods).
+> Text | Argonautika, Book 1 (Lemnos) · Master Book translation | There, in the year just passed, the whole people had been pitilessly killed at one stroke by the wickedness of the women. Spurning their lawful wives whom they had come to hate, the men conceived a violent desire for slave-girls whom they had brought over after pillaging raids …. The cause was the terrible anger of the Cyprian goddess, because they had for a long time denied her due honours. O wretched women whose grim jealousy knew no bounds! They destroyed not only their husbands together with the slave-girls in their beds, but also the entire male population with them, so that there could be no requital in the future for the awful murder.
+q Why were the women of Lemnos punished? What does this teach about honouring the gods?
+## Lemnos: Herakles reproaches the crew | 23
+p A plan is concocted to take in the Argonauts and take them as husbands.
+p Queen Hypsipyle explains away the disappearance of the husbands (allegedly working the fields of Thrace) and Jason is sucked in and forgets his mission. He constantly puts off leaving Lemnos.
+> Text | Argonautika 1.853–64 · Master Book translation | With this he touched her right hand and straightaway turned to go back…. Then the women invited the Argonauts to be entertained in their homes, and the men did not resist …. The son of Aison set off for the palace of Hypsipyle, and all the others went where chance led them, with the exception of Herakles…. The sailing was now continually deferred from one day to the next. They would have wasted a great deal of time remaining there, had not Herakles summoned his comrades together, without the women, and reproached them.
+q How does Herakles' reproach contrast with Jason's behaviour on Lemnos? What does this show about two kinds of hero?
+p Some scholars have argued that Herakles' action and lack of interest in the women could be related to his homosexual preferences.
+p Others have argued that his actions were because Herakles was a type of hero in the Homeric mould. Achilles, for example, would not have dallied in Lemnos. Therefore, from this, we might be able to say that Jason represents a changed attitude of heroism.
+q What are two explanations for Herakles' lack of interest in the women of Lemnos?
+
+=== 1.5 | Kyzikos | Describe, using examples, xenia. | Booklet 1 | 24–27
+## Mechanics of xenia (guest-host relationship) | 24
+p Xenia acts as a social contract between two xenoi, the guest and the host. It acted as a marker of civilisation and helped build social stability. It is a highly structured, reciprocal relationship that is governed by Zeus Xenios, the protector of strangers. The foundation of this social tradition is built on showing respect to strangers and helping out those in distress.
+q What is xenia, and who protects it?
+p In the Hellenistic world, xenia is a sacred, highly structured social contract governing the interactions between guests (xenoi) and hosts. It is not merely a polite custom but a divine law overseen by Zeus Xenios (Protector of Strangers). To violate xenia is to invite the direct wrath (menis) of the King of the Gods. The practice of xenia is a direct measure of a character's piety and fear of the gods. Even the most hostile characters are forced to respect hospitality rituals to avoid divine retribution (nemesis).
+q Why is xenia more than a polite custom?
+p Zeus had the epithet Xenios so he was the god who oversaw xenia. Theoxenia was common in myth tales where disguised gods would test xenia and provide rewards or punishments.
+q What is theoxenia?
+## Obligations of host and guest | 25
+map Organise | Obligations of host and guest | Obligations of host and guest | org-b1-25-226.png
+sort Obligations of host and guest | Sort each obligation: is it the host's or the guest's? | The host: Welcome guests warmly and without hesitation; Tend to their physical needs first: baths, clothing, food and drink; Ask their name, lineage and purpose only after they have eaten; Give a parting gift when the guest leaves | The guest: Be courteous and respect the host's household; Do not overstay or become a burden; Give or exchange a parting gift if you have the means
+## Kyzikos welcomes the Argonauts | 25
+p Next our heroes arrive at the island of the Doliones ruled by King Kyzicus. Kyzicus shows hospitality (xenia). Xenia is a reciprocal relationship between guest and hosts (known as xenoi). The host attends to the physical needs of the guests first (food, bath etc), once a meal is provided then they may ask questions, then give a parting gift. The guests must be courteous to the host and not be a burden and, if possible, exchange a gift when they leave.
+> Text | Argonautika 1.961–88 · Master Book translation | All the Doliones and Kyzikos himself came in friendship to greet the Argonauts hospitably when they learned of the purpose of the expedition and of the glorious families to which the heroes belonged…. There they set up on shore an altar to Apollo, the protector of those who disembark, and then prepared sacrifice. The king himself supplied their need for sweet wine and flocks.
+q Which parts of proper xenia do Kyzikos and the Doliones carry out?
+## The Earthborn | 26
+p Opposite Cyzicus. Instead of receiving a friendly welcome, they are attacked by giants. It requires Heracles and the younger crewmen to rout them. The Earthborn giants are monstrous, multi-armed beasts. They launch a savage unprovoked attack and trap the Argo. Heracles rescues them and this highlights the uncivilised, lawless nature of these creatures.
+> Text | Argonautika 1.989–1011 · Master Book translation | From the other side of the mountain the earth-born rushed down and tried to block off the mouth of the ‘Closed Harbour’ by throwing countless rocks to the bottom, as though trapping a large sea-creature in the port. But Herakles had remained there on the ship with the younger heroes and he quickly bent his bow at them and brought many down to the ground, one on top of the other …. No doubt these terrible monsters, too, had been kept by Zeus’ wife Hera as a labour for Herakles…. The other warrior heroes returned … and joined in the slaughter of the earth-born. They attacked with arrows and spears until they had wiped out all of them.
+q How are the Earthborn the opposite of a proper host?
+## The return: ‘a great net of doom’ | 26
+p At night the Argonauts returned to the Doliones and unknowingly both groups fought each other. King Kyzicus is killed and his wife commits suicide. This highlights amechanos amplakie and powerlessness. Pay attention to the last line.
+> Text | Argonautika 1.1001–38 · Master Book translation | No one, however, was clever enough to realize that they had landed on the same island. In the darkness the Doliones, too, failed clearly to understand that the heroes had returned …. With spears and shields they clashed together like a fierce blast of violent struggle …. The king himself was not destined to escape his fate ... the son of Aison struck him through the centre of the chest ... and he rolled over in the sand to meet his fated end. This mortals may never escape, and all around us is spread a great net of doom.
+q Why is the death of Kyzikos amechanos amplakie rather than a breach of xenia? Explain the 'great net of doom'.
+p The tragedy of King Cyzicus’ death, accidentally killed by Jason in the dark, is particularly painful because they had just established a strong bond of xenia. This “hapless error” (amechanos amplakie) demonstrates that individual intentions are easily crushed by fate, disrupting even the warmest social relationships.
+q Why is Cyzicus' death so tragic, and what does it show about fate?
+
+=== 1.6 | Hylas | Describe the key themes and values the trip to Mysia reflects. | Booklet 1 | 27–29
+## The broken oar | 27
+p As they look to move away there is no wind (powerlessness) so they row. Heracles breaks his oar in a humorous episode highlighting group leadership.
+> Text | Argonautika 1.1126–1175 · Master Book translation | Then the heroes engaged in keen competition to see who could keep rowing the longest…. the Argonauts rowed their ship forward with great force, and not even the storm-footed horses of Poseidon could have caught it … As the swell increased … the heroes yielded to tiredness and began to give up. Then when all the others were worn out and exhausted Herakles' strong arms pulled the boat along; his efforts shook the well-fitted planks of the ship … then Herakles' oar broke in the middle …. He fell sideways; one piece was left in his hands and the other was carried away by the eddying sea.
+q What does the rowing contest and Herakles' broken oar show about Herakles as a hero in a group?
+## Hylas and the nymph | 28
+p Next stop on the journey is the land of the Mysians and Heracles sets out to find a replacement oar. Heracles' handsome young servant, Hylas, set out to fetch some water. However, he arrives at a spring where there are some nymphs dancing.
+> Text | Argonautika 1.1207–39 · Master Book translation | He arrived just as the nymphs were arranging their dance…. and she saw ... how the sweet grace of his beauty …. Hylas leant over to dip the pitcher in the stream…. the nymph placed her left arm on his neck and she drew him down towards her, desiring to kiss his soft mouth. He fell into the ... water.
+q How is the loss of Hylas an example of amechanos amplakie?
+## Herakles' search | 28
+p Heracles becomes distraught and begins the search. This event also can be read as amechanos amplakie (hapless accident).
+> Text | Argonautika 1.1261–72 · Master Book translation | When Herakles heard this, sweat poured down over his temples in his body the dark blood boiled.... so in his rage did Herakles' legs move swiftly without pausing, but sometimes he would break off his labour and in a loud voice give off cries which reached far into the distance.
+q How does Apollonius show Herakles' grief and rage? What kind of hero does this make him?
+## Herakles left behind | 28
+p The next morning the Argo sets sail and they have got quite some distance before they realize that they have forgotten Heracles. This could be read as the absence of the traditional hero.
+> Text | Argonautika 1.1273–83 · Master Book translation | But when the shining brightness of dawn spread from the horizon over the sky and paths were clearly picked out and the dewy plains glittered in the bright gleam, then they realized that by mistake they had left Herakles .... They began to quarrel fiercely and squabble bitterly amongst themselves because they had abandoned the best of all the heroes; the son of Aison was so struck by helplessness that he could not speak in favour of any proposal but sat gnawing at his heart because of the grim disaster that had occurred.
+q How do the crew and Jason react to losing Herakles? What does this show about homonoia and amechanie?
+p Had Herakles not broken his oar, this would not have occurred and we return to powerlessness and despair.
+## Clauss | 29
+> Scholar | Clauss, quoted in Mori (2008), The Politics of Apollonius Rhodius' Argonautica | Heracles’ godlike strength and self-sufficiency are completely inappropriate for a group of highly talented, but interdependent, heroes engaged in a nautical aethlos.
+p An aethlos is a contest or labour. Herakles does not fit a team; the poem has to lose him.
+q Why does Clauss say Herakles does not fit the Argonauts?
+
+=== 2.1 | The Bebrycians | Describe the moral messages that we learn from the trip to the Bebrycians. | Booklet 1 | 29–33
+## The theodicy of Zeus | 29
+p The theodicy of Zeus, the absolute moral justice (dikē) of the King of the Gods, is the active, governing force of the Argonautika. Zeus is not a distant, uncaring entity; he is an all-seeing moral observer (Zeus Epopsios) who closely monitors human actions to reward the pious and inevitably punish the unjust. The gods establish clear boundaries, and those who overstep them face immediate divine anger (menis).
+q What is the theodicy of Zeus?
+p In simple terms the theodicy of Zeus relates to the religious belief that justice and morality come under the supreme authority of Zeus over mortal affairs. Zeus is the protector of strangers (Zeus Xenios), the protector of suppliants (Zeus Hicesius), and the purifier (Zeus Katharsios).
+q Name three of Zeus' roles and what each protects.
+p When welcoming the shipwrecked sons of Phrixus, Jason explicitly defines this religious belief, comforting them by stating: “In truth Zeus watches over everything, and it is not concealed from him forever who among us respects the gods and who is unjust”.
+p King Amycus of the Bebrycians is a brute who outrages the gods by forcing strangers into fatal boxing matches. When Polydeuces kills him in their duel, the narrator notes that “everything had come to pass through the plan of Zeus,” illustrating how his justice operates to destroy those who violate religious and human laws. The Argonauts were fated to act on behalf of the gods to see justice done.
+q What does Jason say about Zeus to the sons of Phrixus?
+p King Phineus is punished with blindness and the Harpies because he committed hubris by revealing the “holy mind” (noos) of Zeus too precisely to men. His eventual relief by the Argonauts shows that while Zeus’s theodicy is absolute, his wrath is measured and bounded, allowing repentant mortals to find restitution through correct, respectful action.
+q Why is Phineus punished, and what does his relief show?
+p Good leaders submit to the ordinances of Zeus to protect their collective, while arrogant tyrants who disregard his will invite fated destruction. King Alcinous of Drepane represents the ideal “god-fearing” (theoudes) monarch. When asked to arbitrate the dispute over Medea, he insists on making a decision based on the “straight justice” of Zeus, refusing to separate a wife from her husband. His leadership is validated because he uses sacred contracts rather than military violence to restore harmony (homonoia).
+q Why is Alcinous the ideal 'god-fearing' monarch?
+p Pelias’ downfall is catalysed by his direct disregard for divine order. By neglecting Pelasgian Hera in his sacrifices, he commits a reckless, sinful act (atasthalia). This violation of themis (divine law) ensures that under the watchful eye of Zeus, Pelias’ authority is undermined and his reign is fated to end in a miserable, home-wrecking destruction.
+q Why is Pelias' reign fated to end in destruction?
+## Amycus, ‘most outrageous of men’ | 31
+p Amycus, king of the Bebrycians, is a real Dark Ages villain. He is full of hybris. He is hyperpleestatos andron, ‘most arrogant of men’.
+> Text | Argonautika 2.4 · Master Book translation | He was the most outrageous of men, and even upon strangers he had imposed a shameful ordinance: no one might depart before trying his luck against the king in boxing, and many men ... met their end.
+q How does Amycus' 'shameful ordinance' break xenia and the laws of Zeus?
+p Amycus violently forces visitors to box with him and he usually kills them. Even worse, this violates the rules of xenia. So, like the earth-born giants, this is a violent bad example of proper cultural customs.
+q How does Amycus violate xenia?
+## Polydeukes takes up the challenge | 32
+> Text | Argonautika 2.11–24 · Master Book translation | “…choose the best man from among you all and set him to box against me here and now”…. Wild anger seized the Argonauts ... and the threats struck Polydeukes most of all …. “Enough! Do not practise your wretched brutishness upon us ... We shall fall within your laws, ... I myself now willingly undertake to fight you.”
+q How is the civilised Polydeukes contrasted with the brutish Amycus?
+p There is a contrast in characterisation between civilised Polydeuces and the brutish Amycus.
+## The boxing match | 32
+> Text | Argonautika 2.37–79 · Master Book translation | One was like the monstrous offspring of awful Typhoeus…. But the other … was like that star in the heavens whose sparkling rays are brightest as it rises through the darkness of evening…. He then stepped close to his opponent by swinging his leg forward, and with a sudden assault struck him above the ear, shattering the bones inside his head. Amykos fell forward on his knees in pain ... and Amykos’ life-spirit dissolved in an instant. The Bebrykians did not neglect their king, but in a great mass they advanced upon Polydeukes brandishing hard clubs and hunting-spears.
+q What do the similes (Typhoeus and the evening star) suggest about each fighter?
+## ‘The poor fools did not know’ | 32
+p The decision to fight the Argonauts is once again another hapless error.
+> Text | Argonautika 2.135–6 · Master Book translation | The poor fools did not know what other unexpected misfortune was close at hand! On that day their fields and villages were ravaged by [rivals].
+q Why does the narrator call the Bebrycians 'poor fools'? Which idea from Book 1 returns here?
+## ‘Through the plan of Zeus’ | 33
+p The lack of xenia and appropriateness of the actions is reaffirmed as we link back to the loss of Heracles.
+> Text | Argonautika 2.125–168 · Master Book translation | “Imagine what these cowards would have done, if by chance the gods had brought Herakles here with us! If he had been here, there would, I think, have been no boxing-match. .... Ah, thoughtlessly did we leave him on land … without him, each and every one of us will come to know grim destruction.”
+q The narrator says 'everything had come to pass through the plan of Zeus'. Explain how this shows dike.
+p Yet, Apollonius as the narrator adds this comment: So they spoke, but everything had come to pass through the plan of Zeus. This little scene reinforces the justice (dike) of the gods and the theodicy of Zeus.
+q What does the narrator's comment about 'the plan of Zeus' reinforce?
+## Mori | 33
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | Justice towards mortals (including foreigners) is synonymous with piety towards the gods: in effect, to be “god-fearing” is to be just.
+p Mori is writing about Alcinous. For Apollonius, being just to people and being pious to the gods are the same thing.
+q According to Mori, how are justice and piety linked?
+
+=== 2.2 | Phineus | Describe the role of the gods and the lessons we learn from the Phineus scenes. | Booklet 1 | 34–35
+## Phineus: punished for revealing Zeus' mind | 34
+p Phineus is gifted with foresight by his father Apollo, but he did not respect Zeus (hybris) and told too much of the future and went against Zeus’ will.
+> Text | Argonautika, Book 2 (Phineus) · Master Book translation | Phineus ... who of all men had endured the most grievous suffering because of the power of prophecy .... He had not the slightest thought even for Zeus himself as he unerringly revealed to men the god’s holy mind....Zeus sent a long old age upon him and took away the sweet light of his eyes.... without warning Harpies would swoop down through the clouds and with their claws snatch the food from his mouth and hands... they poured a foul stench over his food.
+q Why was Phineus punished? What does this teach about the boundary between gods and mortals?
+p Phineus provides a powerful instance of the powerlessness (amechanos) of the individual in relation to the will and justice (dike) of the gods.
+## Zetes and Calais | 34
+p Zetes and Calais agree to drive off the Harpies provided that the action will not bring down divine wrath by dishonouring the gods.
+> Text | Argonautika, Book 2 (Phineus) · Master Book translation | Zetes: “It was wretched thoughtlessness which led you to sin against the gods ...we shall not chase off the Harpies when they come until you swear that in so doing we will not incur the displeasure of the gods.”
+q Why do Zetes and Calais want an oath before they help? Which value does this show?
+## Paraebius and the Hamadryad | 35
+p Paraebius’ father had, in his youth, cut down a tree that was beloved of a Hamadryad (a forest nymph bonded to a tree) and was cursed.
+> Text | Argonautika, Book 2 (Paraebius) · Master Book translation | …he was paying a wretched penalty for his father’s mistake.... his father was alone in the mountains cutting down trees, he paid no heed to the pleas of a Hamadryad nymph who wept as she sorrowfully tried to persuade him not to cut the trunk of the ... oak in which she ... lived her long life. But in the insolence of youth he thoughtlessly felled it, and so the nymph sent a joyless fate upon him.
+q How did Paraebius' father offend a god, and how was the curse lifted?
+p Paraebius consulted Phineus who advised him to build an altar to the nymph, to make sacrifice and prayer on it. This averted the curse.
+p This story reinforced the message not to transgress the will of even minor deities and only through supplication could redress be made.
+q How did Paraebius avert the curse, and what is the message?
+## Thynias: the epiphany of Apollo | 35
+p Next they ventured to pass the Clashing Rocks (Symplegades) with the advice of Phineus. After this exciting scene is the island of Thynias and Apollo appears and the Argonauts are impressed and offer tima tous theous.
+> Text | Argonautika, Book 2 (Thynias) · Master Book translation | The son of Leto … appeared to them...in his left hand he carried a silver bow ....At the sight of him the Argonauts were struck helpless with amazement; no one dared to look directly into the god's brilliant eyes ...Orpheus ... addressed the heroes...: “Come, let us call this the holy island of Apollo of the Dawn ...let us build an altar to him on the shore and make what sacrifice we can.... I bid you seek to please him with ... sacrifice and libations.”
+q How do the Argonauts respond to Apollo's epiphany? Which values does this show?
+
+=== 2.3 | Death of Idmon | Describe how the deaths in Book 2 develop the theme of powerlessness. | Booklet 1 | 36–37
+## Lycus repays the Argonauts | 36
+p Lycus shows gratitude for the Argonauts’ help by sending his son Dascylus on the expedition.
+> Text | Argonautika, Book 2 (Lycus) · Master Book translation | …the Bebrykians and the outrages of Amykos have robbed me of this territory; for a long time now they have plundered so much land that they have extended their boundaries…. Now however they have met vengeance at your hands. It was not, I believe, without divine blessing that I made war on the Bebrykians on the very day … you slew the man …. Therefore I shall now happily offer whatever return I can, for this is what weak men should do when their betters provide assistance unasked. I shall send my son Daskylos to accompany all of you on your voyage, for with him on board you will enjoy a hospitable welcome all along the coast ….
+q Why does Lycus send his son Daskylos with the Argonauts? Which value is he repaying?
+## The death of Idmon, and Tiphys | 36
+p Lycus, king of the Mariandyni, and his army ravaged the Bebrycians after the death of the brutal Amycus. Lycus shows gratitude for the Argonauts' help by sending his son Dascylus on the expedition (see Xenia). Before the arrival of the Argonauts, Lycus also had a sense of powerlessness. So, we see a common trick that Apollonius uses: the use of antitheses and polar opposites. This section represents optimism and joy (embodied with the sending of Dascylus), but what comes to follow is emotional devastation.
+p Idmon is unexpectedly struck down by a wild boar (amechanos amplakie). The pathos (chance and helplessness) of the death of the seer Idmon is stressed.
+p The helmsman Tiphys, whose skill led them through the Clashing Rocks, also died from sickness.
+p Jason, once again, falls into a state of utter helplessness, amechaneon, and his comments raise the issue of kleos gained through nostos.
+> Text | Argonautika, Book 2 (Death of Idmon) · Master Book translation | Then it was that fated destiny overtook Idmon; his skill in prophecy did not save him, since necessity led him on to death …. the boar leapt up from his hidden lair and with a charge gored him in the thigh, cutting right through the sinews and the bone …. but Idmon - his life ebbing away - was carried by his grieving companions to the ship, and it was in his companions' arms he died. Who else died? …. Tiphys …. He too was laid to rest by a brief illness far from his home …. Jason: “I predict disaster for us no less grim than what has befallen those who have died….. Here a miserable fate will hide us from men's view, without glory, growing old and useless.”
+q Why are the deaths of Idmon and Tiphys amechanos amplakie? What does Jason fear about kleos and nostos?
+## The tomb of Sthenelos | 37
+p Sthenelus was a pathetic victim of an arrow wound on the way home from his expedition with Heracles to retrieve the belt of Hippolyte. This connects to concerns about kleos if no nostos is forthcoming.
+> Text | Argonautika, Book 2 (Sthenelos) · Master Book translation | Next they saw the tomb of Sthenelos who died there on the sea-shore from an arrow wound; he was returning from the bold expedition against the Amazons on which he had accompanied Herakles. The Argonauts proceeded no further, for Persephone herself sent up the tearful shade … who had begged her to be allowed to see his compatriots even for a short while.
+q How does the story of Sthenelos connect kleos and nostos?
+## Mori | 37
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | ...in the Argonautica it typically describes someone who is stunned, speechless, or paralyzed by anxiety. Since linguistic cognates of amechanos appear frequently in connection with Jason, the quality of helplessness (amechanie) may seem essential to his character in the same way that resourcefulness (polymechanie) is for Odysseus.
+p Amechanie (helplessness) is Jason's signature, as cleverness is Odysseus'. Look for it every time Jason sits silent.
+q What does amechanos describe, and why is it Jason's signature?
+
+=== 2.4 | Sons of Phrixus | Describe the key values that these scenes represent. How do they connect to 2.3? | Booklet 1 | 38
+## The sons of Phrixus supplicate | 38
+p As they reach the island of Aretias (where they chase away feather arrow-shooting birds), they meet the sons of Phrixus. They had another hapless accident and had been shipwrecked on their way to Greece. Interestingly enough, the two hapless groups meet and do appropriate xenia.
+> Text | Argonautika, Book 2 (Aretias) · Master Book translation | Argos, son of Phrixus: “We beg you, whoever you are, by Zeus the Observer, to show kindness and give assistance to those in distress. Harsh storm winds swept on to the sea and scattered all the planks of the wretched ship … show respect for suppliants and strangers, remembering Zeus the protector of strangers and suppliants: both suppliants and strangers belong to Zeus, and on our behalf he is also no doubt the observer.”
+q How does Argos use supplication and Zeus Xenios to ask for help?
+p This is particularly interesting in the sense that Zeus was actively involved and watching over the affairs of men. This is, once again, a key cultural expectation in relation to the role of the gods in mortal matters.
+## Jason replies | 38
+p When the stranded sons of Phrixus beg the Argonauts for aid, they appeal directly to “Zeus the Observer... the protector of strangers and suppliants”. Jason immediately provides them with food and dry clothing, validating his religious belief in the all-seeing theodicy of Zeus.
+> Text | Argonautika, Book 2 (Aretias) · Master Book translation | Jason replied: “We will in kindness give you all of these things here and now.” … Jason: “In truth Zeus watches over everything, and it is not concealed from him forever who among us respects the gods and who is unjust.” … Argos: “My friends, you will not lack any help whatsoever that our strength can provide. Nevertheless, Aietes is savage and cruel, and so this expedition causes me very great fear.”
+q How does Jason show proper xenia and belief in the theodicy of Zeus?
+## Jason replies | 38
+p Upon hearing of the Argonauts' designs on the fleece the reaction was both horror and appropriate reciprocation of xenia.
+
+=== 3.1 | Hera and Aphrodite | Describe how the interactions of the gods are depicted and what values these reflect. | Booklet 2 | 6–7
+## Invoking Erato | 6
+p An invocation of the muse Erato (not Phoibus) gives us an idea of what is next.
+> Text | Argonautika, Book 3 (Invocation) · Master Book translation | Come now, Erato, stand beside me and relate to me how it was that Jason brought the fleece from Colchis to Iolkos through the power of Medea’s love. I invoke you because you also have been allotted a share of Kypris’ power, and young girls, not yet mated, are bewitched by the cares you bring; for this reason a lovely name has been attached to you.
+q Why does Apollonius call on Erato, the Muse of love poetry, instead of Phoibos? What does this tell us about Book 3?
+## Amatory power replaces martial prowess | 6
+p Hera is powerful as the Queen of the gods, and Athena represents martial ability. They have no influence in this story. Rather, it is amatory power. We have domestic exchanges between Aphrodite and Eros that reflect middle-class Alexandria rather than a traditional heroic world.
+p Hera and Athena meet to discuss how the fleece should be transported back. Amatory (sexual love-desire) power has substituted Homer's traditional martial prowess. Eros will cause Aietes’ daughter, Medea, to fall in love with and assist Jason. Hera persuades Aphrodite by appealing to tima tous theous and dike (see section 3 for Hera's speech).
+q What kind of power replaces martial power in Book 3, and what does it reflect?
+## Hera: ‘unhonoured in sacrifices’ | 6
+p The proem told us Pelias sacrificed to all the gods ‘except Pelasgian Hera to whom he paid no regard’. In Book 3 Hera persuades Aphrodite by appealing to tima tous theous and dike.
+> Text | Argonautika, Book 3 (Hera and Aphrodite) · Master Book translation | “I would use all the strength in my body to protect him so that Pelias, whose insolence left me unhonoured in sacrifices, may not escape a miserable end and live to mock me …. Pelias will not pay for his outrage unless you grant the means of return.”
+q How does Hera use tima tous theous and dike to persuade Aphrodite?
+## Kypris answers Hera | 7
+> Text | Argonautika, Book 3 (Hera and Aphrodite) · Master Book translation | Kypris was struck dumb with amazement. She was filled with awe at the sight of Hera supplicating her, and finally replied with compliant words: “Let there be no creature more cursed than Kypris, if I fail to respond to your plea with whatever word I can utter and with any deed which these feeble arms of mine can achieve. I expect no gratitude in return.”
+q How does Kypris respond to Hera's supplication? What does this show about relationships between the gods?
+## Eros and Ganymede | 7
+> Text | Argonautika, Book 3 (Aphrodite and Eros) · Master Book translation | She found him in a remote spot... The two of them were playing with golden knucklebones, as young friends will. Greedy Eros’ left hand was already full... Ganymede, however, squatted nearby, silent and downcast; he only had two knucklebones left, and he constantly threw one after another without achieving anything in his fury at Eros’ cackling mockery. Very soon he lost these as well and went off empty-handed and distraught. She stood in front of her son, at once touched his chin and spoke to him: “Why are you grinning, you unspeakable horror? Have you pointlessly deceived him, unjustly getting the better of an innocent child? Please now, willingly do what I say. If you do, I will give you that lovely toy of Zeus which his dear nurse Adrasteia made for him when he was still a babbling baby in the Idaian cave. It is a round ball, and you will get no better plaything from the hands of Hephaistos.” He threw down all his toys and with both hands clutched hold firmly to the sides of the goddess’ tunic; he begged her to give the ball to him at once, there and then.
+q How are Aphrodite and Eros shown like an ordinary mother and child? What does Eros want?
+
+=== 3.2 | Eros and Medea | Describe the ideas and values reflected in these scenes. | Booklet 2 | 8
+## The assembly at Colchis | 8
+p Jason forms an assembly (ekklesia) to discuss next steps.
+> Text | Argonautika, Book 3 (Assembly) · Master Book translation | In a remote spot the heroes lurked in the river-marshes and held an assembly as they sat on the benches of their ship…. Jason: “Friends, I shall tell you the plan I favour myself, but it is for you to assent. Common is our need, and common all alike the right to speak. The man who holds back his view and opinion in silence should know that he alone deprives our expedition of its chance for safe return…. I shall go to Aietes' palace, together with the sons of Phrixos and two of our comrades as well, and I shall first speak to him to test whether he is willing in friendship to grant us the golden fleece or prefers to refuse and, trusting in his might, reject our quest…. Even Aietes once received the blameless Phrixos as he fled from his stepmother's deceit and the sacrifice designed by his father; all men, even the most outrageously shameless, always respect and observe the ordinance of Zeus, Protector of guests.”
+q 'Common is our need, and common all alike the right to speak.' How does Jason show homonoia and diplomacy?
+## Eros shoots Medea | 8
+p In Book 3 Medea is an innocent victim, a young teenage girl caught up in love. Things will change in Book 4 as she becomes bitter. Aietes’ palace is a wonderful place, and this is appropriate given the fact that he is the son of the sun and the brother of sorceress Circe.
+p Next Eros works his magic and completes his obligation to get his toy.
+> Text | Argonautika, Book 3 (Eros) · Master Book translation | Meanwhile Eros came unseen through the bright air, moving busily like the gadfly which attacks young heifers…. He quickly reached the foot of the door-post in the vestibule; he strung his bow, and selected from his quiver a new arrow destined to bring much grief…. He crouched down low at Jason’s feet, fitted the arrow-notch to the bowstring, and stretching the bow wide in his two hands shot straight at Medea. Her spirit was seized by speechless stupor. Eros darted back out of the high-roofed palace with a mocking laugh, but his arrow burned deep in the girl’s heart like a flame.
+q How does Apollonius show that Medea's love is caused by a god? Is she responsible for it?
+
+=== 3.3 | Aietes' reception | Describe how xenia shapes the interactions in this section. | Booklet 2 | 9–13
+## Aietes' reception | 9
+p Aietes’ reception shows appropriate xenia of physical needs before conversing.
+> Text | Argonautika, Book 3 (Aietes' palace) · Master Book translation | When the servants had prepared a banquet for them and they had refreshed themselves in warm baths, they gladly satisfied their spirits with food and drink…. “Tell me clearly what got in your way, and also who these men are.” Argos, son of Phrixus: “…fierce storms soon ripped apart our ship …. they gave us food in abundance and fresh clothes. ... This man has been sent here on a hopeless quest by someone, a king, who wishes to thrust him out of his homeland and possessions.... He claims that the family ... will not escape from the bitter wrath of implacable Zeus, from ... the punishment arising from Phrixos until the fleece comes to Hellas…. He has not come to use violent force, but wishes to pay fair recompense for the gift.”
+q Which parts of proper xenia does Aietes carry out before he asks questions?
+## Aietes' anger | 9
+> Text | Argonautika, Book 3 (Aietes' palace) · Master Book translation | He replied in rage…. “Get far away at once from my sight, you villains, and take your tricks with you! Quick, out of our land, before someone suffers wretchedly for this story of a fleece and Phrixos! You come here ... not for a fleece, but to gain my throne and royal power. If you had not already eaten at my table, I would have cut out your tongues and chopped off both your hands and sent you packing with only your feet left ... because you told such lies about the blessed gods.”
+q What stops Aietes from harming the Argonauts? What does this show about Zeus Xenios?
+p Note the restraint and that Aietes’ household will uphold xenia.
+p King Aietes is a tyrannical ruler, yet his murderous rage upon hearing the Argonauts' mission is temporarily held in check purely because they have already shared a banquet and warm baths at his table. He exclaims in fury that if they had not eaten at his table, he would have mutilated them, proving that the religious fear of Zeus Xenios acts as a universal check on mortal violence. When Aietes issues his impossible trial of the fire-breathing bulls, Jason accepts despite knowing he might die, because as a guest, it would be a severe breach of xenia to insult the host by declining.
+q Why does Aietes hold back his rage against the Argonauts?
+## Jason accepts the trial | 10
+p Aietes decides to give them a trial of might. Jason accepts but as per usual sinks, once again, into a deep depression.
+> Text | Argonautika, Book 3 (Aietes' trial) · Master Book translation | Aietes: “I shall give you the golden fleece to take away ... when I have tested you…. I have two bulls which graze the Plain of Ares; their hooves are bronze and flames flash from their mouths. I yoke them and drive them through Ares' tough ploughland, four measures great …. and into the furrows I throw not the seed of the grain of Demeter, but the teeth of a terrible serpent which give rise to a crop like in body to armed warriors. As they rise up all around to menace me I cut them down and harvest them with my spear. ... If you accomplish this task as I do, on that very same day you may carry away the fleece to the palace of your king.” Jason sat silent where he was, his eyes fixed on the ground before his feet, unable to speak, at a loss as to how to deal with his wretched situation.... it was impossible to accept with confidence, as the challenge seemed overwhelming. “Aietes, you have every right to place this hard constraint upon me. Therefore I shall risk the challenge, terrible though it is, even if I am fated to die.”
+q Why does Jason accept a challenge that he believes will kill him? Which values guide him?
+## Proper and violated xenia | 10
+map Organise | Proper and violated xenia | Proper and violated xenia | org-b2-10-409.png
+## Proper and violated xenia (continued) | 11
+map Organise | Proper and violated xenia (continued) | Proper and violated xenia (continued) | org-b2-11-92.png
+sort Proper and violated xenia | Sort each scene: is xenia kept or violated? | Proper xenia: Cyzicus and the Doliones (Book 1); Jason and the sons of Phrixus (Book 2); King Lycus and the Mariandyni (Book 2); King Aietes' initial reception (Book 3); Alcinous and Arete of Phaeacia (Book 4) | Violated xenia: Amycus and the Bebrycians (Book 2); The Earthborn (Book 1); Apsyrtos and the false gifts (Book 4)
+## Conclusions | 11
+p The proper execution of xenia demonstrates the need for a Hellenistic Alexandrian audience to have shared, mutual respect for cultural traditions. Hellenistic Alexandria was a place with shared Greek and Egyptian cultures.
+p The promotion of xenia acts as a message that legitimises the Greco-Macedonian colonisation of Egypt. The Argonauts are depicted as peace-loving adventurers who respect customs and hospitality. It acts as a justification for Ptolemaic rule.
+q How does xenia legitimise Ptolemaic rule?
+p As xenia is protected by the authority of Zeus Xenios, the examples highlight the prominence of the theodicy of Zeus and even the most tyrannical rulers must respect this or face divine wrath (menis).
+p The cooperative style of leadership by Jason represents the shift in Hellenistic values away from individual heroism to group solidarity and political diplomacy valued in the Ptolemaic court that relied on groups of advisors.
+q How do the xenia examples show the theodicy of Zeus?
+p It serves as a fundamental marker of Greek identity and piety; a crucial plot device that drives the hero Jason's quest; and a tool for social and political commentary relevant to the Hellenistic audience. Apollonius uses the custom to explore the ideals and anxieties of his contemporary world.
+q What three roles does xenia play in the poem?
+p Xenia was a vital mechanism for building trust, alliances, and a sense of shared civilisation in a world of sea-faring adventurers.
+p The epic acts as a cultural legitimisation for the Ptolemaic rule of Alexandria, a city that fused Greek and Egyptian cultures. The promotion of xenia in the text affirms the superiority and civilising nature of Greek values, which in turn justifies the presence and rule of the Greco-Macedonian elite in Egypt.
+q Why was xenia vital in a world of sea-faring adventurers?
+## Links to religious beliefs | 12
+p The theodicy of Zeus includes xenia: it is both social etiquette and a religious contract under Zeus Xenios.
+p Justice (dike) is a key component and those who breach the rules of xenia face divine wrath (menis). Purification is needed to help undo the violation from Apsyrtos’ murder.
+q How is xenia linked to the theodicy of Zeus and to purification?
+p Xenia includes significant interaction with sacrifices (thusia) to honour the gods (tima tous theous).
+p Fear of the gods shapes cultural expectations and decisions of leaders.
+q How does fear of the gods shape leaders' decisions?
+
+=== 3.4 | Jason and Medea | Describe the tension between amatory and martial prowess in driving events. | Booklet 2 | 13–14
+## Medea cannot forget him | 13
+p Medea can’t get Jason out of her mind as she fears for his safety and mourns him as if he was already dead. This highlights the theme of powerlessness.
+> Text | Argonautika, Book 3 (Medea) · Master Book translation | All the many cares that the Loves stir up tossed about her spirit. Everything still danced right before her eyes - how he looked, the clothes he wore, how he spoke, the way he sat on the chair, how he walked towards the door.... In her ears rang his voice and the honeyed words he spoke. She feared for him, lest the bulls and Aietes together should destroy him, and she grieved as though he were already dead and gone. Down her cheeks flowed soft tears of the most awful pity in her anguish for him. She wept softly and sobbed in lamentation: “Alas, why do I feel this grief? Whether he will die as the very best of all heroes or quite worthless…. Please, lady goddess, daughter of Perses [Hekate], let this happen, let him escape death and return home.”
+q How does Apollonius show Medea's powerlessness against her feelings?
+## Argos suggests Medea | 13
+p Argos suggests Jason should approach Medea for aid.
+> Text | Argonautika, Book 3 (The plan) · Master Book translation | To everyone the task seemed impossible; for a long time they sat in silence, unable to speak, and gazed at each other, depressed by the hopelessness of their wretched plight. … “You will not approve ... but we can hardly refuse to attempt it in our wretched plight. There is a young girl - you have already heard me tell you how Hekate ... inspires her powers with magic drugs; if we can win her over, I do believe that we need no longer worry about defeat in the contest.”
+q Why do the Argonauts turn to Medea rather than to force? What does this say about heroism?
+## The dove and the hawk | 14
+p The gods send a sign that they should follow this plan.
+> Text | Argonautika, Book 3 (A sign) · Master Book translation | A timid dove fled from the assault of a hawk and dropped in terror from the sky into the lap of the son of Aison, while the hawk impaled itself on the ship’s sternpost. Mopsos: “The will of the gods, my friends, has sent you this sign. There is no better way to interpret it than that we should by every possible means seek to persuade the maiden….. My friends, call upon Kythereia [goddess of love] to help.” … Idas: “Shame! It is women who have accompanied us here on this voyage; they call on Kypris to aid us.”
+q How do the gods show their will through the sign? Why does Idas object?
+p We have the active intervention of the will of the gods in the lives of mortals, reinforcing the theme of amatory > martial prowess. Idas acts as a lone voice for traditional heroism against this.
+p No one replied and they continued on with the plan. These heroes are no Heracles or Achilles, but objections like Idas' echo former traditional times.
+q How does Idas represent traditional heroism here?
+
+=== 3.5 | Medea's anguish | Describe the Greek values that are shaping Medea's anguish. | Booklet 2 | 14–16
+## Aietes plans to burn the ship | 14
+p Aietes’ anger continues as he calls an assembly and lays out his plans. After Jason fails the challenge, he wants to send a message by destroying the ship and murdering all of the crew.
+> Text | Argonautika, Book 3 (Aietes' assembly) · Master Book translation | …as the bulls had torn apart the man who had undertaken to carry out the dangerous challenge, he would break up the clump of trees above the wooded hillside and burn the ship, crew and all, so that those who laid insolent schemes would be made to splutter out their wretched presumption. He would never even have received in his palace the suppliant …. had not Zeus himself sent down Hermes from heaven with the message that Phrixos should receive a kindly welcome.
+q What does Aietes plan to do to the Argonauts? Why had he received Phrixos?
+## Aidos and himeros | 15
+p Aidos was the Greek goddess of shame and humility. Medea is balancing between aidos and her own desires (known as himeros).
+> Text | Argonautika, Book 3 (Medea's anguish) · Master Book translation | …shame would not allow her to go further. Then she turned around and went back in again, but then came out again, and then hid away inside again; her feet carried her this way and that, all to no purpose. Whenever longing gripped her, shame kept her inside; when she was held back by shame, reckless desire pushed her on.
+q Explain the struggle between aidos and himeros in this gobbet.
+p Aidos represents loyalty to her parents, while himeros represents her love of Jason. Now Himeros was the twin of Eros and represents sexual desire and this infected her dreams.
+q What do aidos and himeros represent for Medea?
+## Medea's dream | 15
+> Text | Argonautika, Book 3 (Medea's anguish) · Master Book translation | She imagined that the stranger undertook the challenge, not at all because he wanted to recover the fleece … but to take her back to his own home as his properly wedded wife. In her dream she herself easily accomplished the challenge of the bulls. … Chalkiope: “Why do you shed these tears?” … for a long time maidenly shame held her back.
+q What does Medea's dream reveal about her hopes for marriage?
+p Medea discusses her issues with her sister. Anyway, there is a lot of blubbering and woe is me sort of stuff. Eventually, like a bad rom com, we get to the eventual decision that she will betray her parents.
+q What does Medea finally decide?
+## Ate: ‘my mad folly’ | 16
+p This decision is named ate. This means blind recklessness, linked to the minor god Folly. The decision could also be described as erreto aidos (hang shame, or let shame perish).
+> Text | Argonautika, Book 3 (Medea's decision) · Master Book translation | Of what disgrace will I not be accused? Alas, for my mad folly! Much better would it be to end my life here in my room on this very night, in a death without explanation, and thus to escape all the bitter accusations before doing these awful, unimaginable things.
+q Why does Medea call her decision 'mad folly' (ate)? What is she giving up?
+
+=== 3.6 | Meeting | Describe the extent of amatory influence on Medea. | Booklet 2 | 16–20
+## The mechanics of enagismos: chthonic sacrifice | 16
+p Chthonic sacrifice is to the gods of the underworld. Thusia is a collaborative effort based on group solidarity (homonoia); chthonic sacrifice is intended to appease and enlist the dark powers of the underworld. It is solitary. In Book 3 Jason follows the precise magical instructions of Medea to prepare for his challenge.
+q How is chthonic sacrifice different from thusia?
+## Enagismos in seven steps | 17
+map Organise | Enagismos in seven steps | Enagismos in seven steps | org-b2-17-92.png
+order Enagismos in seven steps | Put the seven steps of Jason's sacrifice to Hecate in order. | Midnight, seclusion, dark clothing ;; Sacred purification by bathing ;; Digging the pit (bothros) ;; The victim: a female sheep ;; Holocaust pyre ;; Nephalia (honey libations) ;; Do not look back
+## Conclusions | 17
+p The precise recipe-like instructions for the Hecate sacrifice reflect an Alexandrian shift to the pharmacological. It is more like a scientific transaction.
+p The prominence of religious offerings highlights the Alexandrian need for a shared, mutual respect for cultural and religious traditions. Rituals can also help bridge cultural gaps.
+q What do the recipe-like Hecate instructions reflect about Alexandria?
+p The promotion of communal sacrifice through thusia acts as a message that legitimises Ptolemaic rule in Alexandria.
+p Sacred offerings highlight the importance of the theodicy of Zeus.
+p The precise performance of these rituals acts as a marker of Greek identity, particularly for Greeks in foreign lands.
+q How does communal sacrifice legitimise Ptolemaic rule and mark Greek identity?
+p The type of sacrifice, Ouranic communal offerings, and those of a darker nature provide a moral commentary and political commentary for a Hellenistic audience.
+p Dark traditions are used to reflect the anxieties of the Alexandrian world where court conspiracy, sibling rivalry, and political assassinations were part of Ptolemaic kingship.
+p Communal sacrifice was part of building community through shared philotes. This is particularly important in a world where sea travel was common.
+q What anxieties of the Alexandrian world do the darker rituals reflect?
+## The sacred betrothal oath as a tool for survival (Hecate's temple) | 18
+p To secure Medea's vital pharmacological assistance for Aietes' impossible trials, Jason binds their alliance at the temple of Hecate by swearing a solemn, holy oath of betrothal, invoking “Olympian Zeus himself, and Hera goddess of marriage” as witnesses. This strategic covenant transfers Medea's domestic allegiance from her father's household (oikos) to her future husband, highlighting a shift away from traditional, isolated epic masculinity toward a “gendered hegemonic binary” where heroic success is entirely contingent on marital cooperation. By grasping her hand, Jason legally and religiously binds himself to his foreign ally, demonstrating how Hellenistic leadership relies on sacred marital pacts rather than solitary physical prowess to navigate existential crises.
+q Why does Jason swear a betrothal oath to Medea, and what does it show about leadership?
+## Jason and Medea meet | 18
+p Jason and Medea meet in the temple of Hekate. Apollonius is quite insistent on Medea’s guilt for wrongdoing.
+> Text | Argonautika, Book 3 (Hekate's temple) · Master Book translation | Just so did the son of Aison approach her, brilliant to behold, but his appearance roused the sickening weariness of desire. Her heart within her breast dropped, her eyes grew misty, and a hot flush seized her cheeks; she had no strength at all to move her legs, but her feet were held fast beneath her.
+q How does Apollonius describe the physical effects of desire on Medea?
+## Jason supplicates Medea | 19
+> Text | Argonautika, Book 3 (Hekate's temple) · Master Book translation | Jason: “I beseech you, by Hekate herself and your parents and Zeus who holds his hand over guests and suppliants: I have come here, both your suppliant and your guest, forced by necessity to clasp your knees; without you I shall not accomplish the grievous challenge. In return for your help I shall show my gratitude to you in the future … by spreading your name in glorious repute.” She turned her eyes aside and smiled a heavenly sweet smile; her heart melted as she soared in his praise, and she looked directly into his face…. Without hesitation she took the drug from her fragrant breast-band, and his hands grasped it quickly and joyfully. She would have drawn off her whole soul from her chest and granted it to him in the thrill of his need for her.
+q How does Jason use supplication and the promise of kleos to win Medea's help?
+p Even this lovely touching moment is not enough to make Medea get over her wickedness in her betrayal of her family.
+## ‘Remember the name of Medea’ | 19
+p Medea asks him to remember her and then Jason pretty much promises to marry her as he starts to fall in love. I know, I know, it is almost sickening.
+> Text | Argonautika, Book 3 (Hekate's temple) · Master Book translation | “If ever you return home safe, remember the name of Medea, as I shall remember you ….” Jason: “…they will pay court to you reverently like a god …. In our lawful marriage-chamber you shall share my bed, and nothing will separate us in our love until the appointed death enshrouds us.” Her spirit within was flooded at his words, but she shuddered to contemplate the terrible things she had done. Poor girl!
+q What does Jason promise Medea? Why does she shudder at what she has done?
+p She is like a victim, doing wrong, but still innocent. Soon enough, she will be portrayed as a villain.
+p Jason must collect the dragon’s teeth from Aietes, sacrifice a ewe to Hecate, and sprinkle himself and his weapons in water that Medea’s charm has been soaked in. Our good friend Idas, the voice of the Homeric warrior, pops up as Jason returns: only Idas sat apart, biting back his anger... The anger of Idas … had not abated, and he beat at the end of the spear with his great sword. Jason yokes the oxen, ploughs the field, and slaughters the earth-born warriors (3.1278–407).
+q What must Jason do to complete Aietes' trial?
+
+=== 4.1 | Medea flees | How does the idea of powerlessness manifest itself during Medea's escape? | Booklet 2 | 20–22
+## Medea flees: the invocation | 20
+p We continue with Erato but have a tension between ates pema dysimerou [woe resulting from ill-desired ate (reckless folly)] and phyzan aeikelien [unseemly panic].
+> Text | Argonautika, Book 4 (Invocation) · Master Book translation | You yourself, goddess, tell of the suffering and thoughts of the Colchian girl, you Muse, child of Zeus; within me my mind whirls in silent helplessness, as I ponder whether I should call it the mad sickening burden of desire or a shameful panic which caused her to abandon the tribes of the Colchians.
+q Why does the narrator say his mind 'whirls in silent helplessness'? What two causes does he weigh?
+## Fire filled her eyes | 21
+p In an almost anatomical description, Apollonius outlines the physical manifestation of her psychological condition.
+> Text | Argonautika, Book 4 (Medea flees) · Master Book translation | Fire filled her eyes, and in her ears was a terrible roaring; often she felt her throat, often she screamed in pain and lamentation, pulling her hair out by its roots. There and then the young girl would have killed herself with poisons, before her due time and bringing Hera’s plans to naught, had not the goddess made her decide to flee in terror with Phrixos’ sons. In her chest her fluttering heart was calmed.
+q How does Apollonius show Medea's distress through her body? Who saves her?
+p Divine intervention ensured the will of the gods, at least until she is no longer of any use. Her sense of powerlessness is emphasised.
+## Like a young girl taken prisoner | 21
+> Text | Argonautika, Book 4 (Medea flees) · Master Book translation | Like a young girl, recently separated by fate from her homeland, who was torn as a prisoner from a rich house and who has not yet tasted wearying labour, but unused to wretchedness and the work of slaves, she goes in terror into the harsh control of a mistress …. The door-bolts yielded to her of their own accord: they sprang back at the rapid sound of her magic incantations. On naked feet she ran through the narrow streets; with her left hand she held up her robe above her eyes to conceal her forehead and lovely cheeks, and with her right she lifted the hem of her tunic off the ground. Swiftly she passed in terror out of the walls of the broad city by a lonely path.
+q What does the simile of the young prisoner suggest about Medea's position?
+## Medea supplicates the Argonauts; Jason's oath | 22
+> Text | Argonautika, Book 4 (Medea flees) · Master Book translation | With both arms she embraced their knees and said to them: “Friends save me in my wretchedness, and save yourselves from Aietes! Everything that we did is in the open - the situation cannot be salvaged! Let us flee on the ship before he has the chance to mount his swift horses. I shall give you the golden fleece by putting to sleep the dragon which guards it … do not turn me into an object of scorn and disgrace because I have no one to protect me.” Jason: “Dear girl, may Olympian Zeus himself, and Hera goddess of marriage, who shares Zeus’ bed, witness my oath that I shall make you my lawful wedded wife in my home, when we return safely to Hellas.”
+q How does Medea use supplication? Which gods does Jason call to witness his oath, and why?
+p Through the help of Medea Jason successfully snatches the fleece.
+
+=== 4.2 | Escape and murder | Describe how the reader is meant to interpret the actions in this scene. | Booklet 2 | 22–29
+## Marriage as a suppliant’s shield against betrayal (the Adriatic crisis) | 22
+p The moral and legal weight of this contract is tested when the Argonauts are trapped by the Colchian fleet and a desperate Jason contemplates a treaty (synthesie) to surrender Medea to her pursuers. Medea uses her status as a betrothed suppliant to fiercely shield herself from political betrayal, demanding: “Where are your oaths by Zeus, protector of Suppliants? Where have all the sweet promises gone?”. By asserting that their sacred marriage accord is valid forever under the watchful eyes of Zeus and Hera, she successfully forces the compromised leader to honour his word. This conflict proves that marriage vows are not mere empty romantic gestures, but binding cosmic treaties that even a desperate leader cannot violate without inviting divine retribution and the wrath of the Furies.
+q How does Medea use her betrothal to shield herself?
+## Aietes' threats | 23
+p Much like the best car chases in modern movies, there is a lot of drama in the efforts to regain Medea. Aietes has his son Apsyrtus lead the expedition and commands them on pain of death to bring her back.
+> Text | Argonautika, Book 4 (Chase) · Master Book translation | In his grievous distress the king raised his arms to Helios and Zeus, and called them to witness the wrongs he had suffered. He shouted terrible threats against his whole people: if they did not bring back their daughter there and then … so that he could sate his anger which demanded revenge for all that had happened, they would take the full weight of his rage and distress on their heads.
+q Which gods does Aietes call on? What does he threaten his people with?
+## The synthesie on Artemis' islands | 23
+p The Argonauts get caught in the chase as Apsyrtus gets ahead of them and blocks the way except two islands sacred to Artemis. On one sacred island they strike a synthesie (a deal) to keep the fleece but leave Medea on the other island with the priests of Artemis. So much for Jason’s sacred promise of marriage and protection.
+> Text | Argonautika, Book 4 (Deal) · Master Book translation | [They] would have succumbed in grievous war, a small force overcome by a large one. But they avoided this great strife by first reaching an agreement that since Aietes had promised them the golden fleece if they should complete the challenges, they should keep it .... but that Medea - for this was the point of dispute - should be entrusted to the maiden daughter of Leto and separated from everyone else.
+q What is the synthesie (deal)? How does it break Jason's oath to Medea?
+## Medea confronts Jason | 24
+p Medea confronts Jason and he backtracks. He claims that the synthesie will allow him to murder Apsyrtus, a moral compromise and breach of xenia.
+> Text | Argonautika, Book 4 (Deal) · Master Book translation | Medea: “Do you care nothing for all you said when hard pressed by necessity? Where are your oaths by Zeus, protector of Suppliants? Where have all the sweet promises gone?.... This is not how I should have behaved - from shameless desire! …. Consider the agreement and the sacred accord, to which we both pledged ourselves, valid forever. If not, then right now use your sword to slash here, through the centre of my throat, so that my wantonness can receive its fitting reward. Cruel man! …. May the all-ruling wife of Zeus, on whom you pride yourself, not bring this to fulfilment!”
+q How does Medea use the oaths sworn by Zeus to hold Jason to his word?
+## Jason's ‘trick’ | 24
+> Text | Argonautika, Book 4 (Deal) · Master Book translation | Jason: “Calm down, poor lady...we are looking for some way to put off the battle, so large is the horde of the enemy blazing around us... this agreement is a trick by which we will lead Apsyrtos to destruction. For the local peoples will not be so hostile to us in their desire to please the Colchians, when the leader who is your guardian and brother is not there.”
+q How does Jason's 'trick' turn xenia into a weapon?
+p False xenia with deceitful gifts and agreements is pursued.
+## Mori | 24
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | Medea’s fear is tied to her powerlessness: this treaty (synthesias, 4.378) with the Colchians was made without her consent, and she has no more influence over “this king” (houtos anax, 4.377), as she dismissively refers to him, than she does over Aeëtes.
+p The synthesie is made about Medea, not with her. Her only weapon is the oath.
+q Why does Mori say Medea is powerless in the synthesie?
+## Purification and maschalismos: from transgression to restitution | 25
+p These sequential scenes trace the journey from horrific transgression (miasma) to ritual expiation and final cosmic restitution.
+p The desecration of Artemis' temple: To escape the pursuing Colchian fleet, Jason and Medea commit “false xenia” by sending deceptive friendship gifts to lure her brother, Apsyrtus, into a fatal trap. Jason leaps from a cunning ambush and stabs the unarmed prince in the vestibule of Artemis' sacred temple. The narrator highlights the impiety of this kin-slaying by comparing Jason to a ritual ox-slayer (boutypos) striking down a great, horned bull on holy ground. As Apsyrtus dies, his dark blood splatters across Medea's silver veil, and the pitiless, all-conquering Fury watches the treacherous deed.
+q How do Jason and Medea lure Apsyrtus, and where is he killed?
+p The primitive rite of maschalismos: To ward off the dead man's vengeance and appease the gods of the underworld, Jason immediately performs the archaic rite of maschalismos, cutting off the extremities of the corpse. To remove his immediate blood-guilt and prevent the victim's ghost from seeking retribution, Jason licks the blood three times and spits the pollution out from his teeth three times. The narrator notes that this grisly process was considered the proper, customary way (themis) for slayers to expiate stealthy murders (doloktasias).
+q What is maschalismos, and why does Jason perform it?
+p The divine anger of Zeus and the prophetic keel: Though Jason performs these immediate physical rites, the horrific crime severely outrages Zeus, the Protector of Suppliants, who is “seized by great anger” at the murder. The divine disapproval is dramatically manifested when the Argo's sacred keel, fashioned by Athena from an oak of Dodona, unexpectedly speaks with a human voice. The keel strikes the crew with deathly fear, warning them that they are doomed to endure storms and “numberless sufferings” on the vast ocean until they are cleansed of the blood of murder by Circe.
+q How does Zeus show his anger at the murder?
+p The silent supplication at Circe’s hearth: Upon arriving at Aeaea, the couple behaves strictly according to the laws of supplication. They refuse Circe's invitation to sit on sumptuous chairs and instead rush silently to the hearth as is proper for wretched, silent suppliants. Medea buries her face in her hands, and Jason plants the hilted, blood-stained sword with which he committed the murder directly into the ground. By adopting this silent, submissive posture, they acknowledge their powerlessness and submit fully to the authority of Zeus, the Respecter of Supplications.
+q How do Jason and Medea behave as suppliants at Circe's hearth?
+p Circe’s expiatory sacrifice: Recognising them as kinsmen-slayers, Circe respects the ordinance of Zeus and performs the cleansing sacrifice. She stretches the offspring of a young sow (whose teats still swell with milk) over their heads, slits its throat, and douses their hands in the blood to cleanse the pollution. She then burns wineless cakes at her hearth (specifically omitting wine to avoid provoking the Furies) and offers propitiatory prayers to Zeus the Purifier (Zeus Katharsios) to calm the Furies' wrath and restore the couple's standing.
+q How does Circe purify them?
+p Cosmic reintegration and nostos: By submitting to this raw, bloody purification and enduring the fated, painful wanderings decreed by Zeus, the couple eventually expiates the murder. Their successful homecoming (nostos) to Greece at the end of Book 4 confirms that they have successfully recovered the goodwill of Zeus, proving that even the most severe human transgressions can find resolution when proper purification rituals are strictly observed.
+q What does their eventual nostos confirm?
+## False gifts | 26
+> Text | Argonautika, Book 4 (Murder) · Master Book translation | So the two of them reached an agreement and prepared a terrible deceit against Apsyrtos. They sent many gifts of friendship, including the holy, purple robe of Hypsipyle…..
+q Why is sending 'gifts of friendship' to Apsyrtos false xenia?
+p Apollonius himself intrudes on the story and denounces the power of love and by association the plan to murder Apsyrtus.
+## ‘Reckless Eros, great curse’ | 27
+> Text | Argonautika, Book 4 (Murder) · Master Book translation | Reckless Eros, great curse, greatly loathed by men, from you come deadly strifes and grieving and troubles, and countless other pains on top of these swirl up. Rear up, divine spirit, against my enemies' children as you were when you threw hateful folly into Medea’s heart.
+q How does the narrator judge Eros and Medea here?
+## The murder of Apsyrtos | 27
+p The bloody murder of Apsyrtus follows. Jason lies in wait, cuts him down while Medea shields her eyes, and some blood splatters on Medea’s veil.
+> Text | Argonautika, Book 4 (Murder) · Master Book translation | Jason however hid in ambush to await the arrival of Apsyrtos and then his companions …. the son of Aison leapt from his cunning ambush, the naked sword-blade raised in his hands. The maiden turned her eyes away and covered her face with her veil so that she should not have to look upon the blood which marked her brother’s death by the sword blow. As the slaughterer at a sacrifice kills a great, horned bull, so did Jason strike down his prey near the temple …. In the vestibule of the temple he sank to his knees, and his life ebbed away...; with it he stained red Medea’s silver veil.
+q How does the sacrifice simile (the slaughterer and the bull) make the murder seem worse?
+p The Spiritual Pollution (Miasma) of Kin-Murder: By luring Medea’s brother, Apsyrtus, into an ambush using deceptive “gifts of friendship,” the couple commits a horrific transgression of xenia and familial duty (pietas). The individual “hero” is morally degraded; Jason stabs the unarmed prince on sacred ground, staining Medea’s veil with kindred blood.
+q Why is the murder of Apsyrtus a horrific transgression?
+## The Fury watches: maschalismos | 28
+p Creepily and ominously the divine avenger of such deeds, the Fury, watches as this atrocious action takes place. Zeus’ disapproval is also indicated clearly. This scene of extraordinary slaughter represents the acme of a series of events. Acme means the best of something, or the zenith or peak. A chain of events including sin, hybris, betrayal, and love built up to this conclusion. The Argonauts attack the Colchians accompanying Apsyrtus and slaughter all of them.
+> Text | Argonautika, Book 4 (Murder) · Master Book translation | With disapproving eye the pitiless Fury, subduer of all, saw clearly the deadly deed they had done. The hero, son of Aison, cut off the dead man’s extremities; three times he licked the blood, and three times he spat the pollution out from his teeth, as is the proper way for slayers to expiate treacherous murders.
+q What is the purpose of maschalismos? Why does the Fury watch?
+p This is the religious rite of maschalismos, to prevent vengeance from the dead man, and offers the corpse to the gods of the underworld. The second rite of licking and spitting out the dead man’s blood is intended to remove blood-guilt.
+q What two rites does Jason perform after the murder, and why?
+## Zeus is seized by anger | 28
+> Text | Argonautika, Book 4 (Murder) · Master Book translation | When the tall body of Apsyrtos crashes to the ground in death, Zeus himself, the king of the gods, was no doubt seized by anger at what they had done. He devised that they should be cleansed of the blood of murder by the skill of Aiaian Kirke [Circe], and return home after enduring numberless sufferings.
+q Why is Zeus angry, and how must the Argonauts make up for the murder?
+## Mori | 29
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | The location of the trap in the sacred temple precinct (temenos) of Artemis (4.468–70) is thought to reinforce the impiety of kin-murder, while other religious features of the scene, such as the comparison of Jason to a “ritual ox-slayer” (boutypos), recall the tragic representation of murder as a “corrupted sacrifice,” particularly the deaths of Agamemnon and his family.
+p The murder is written like a sacrifice gone wrong: thusia turned inside out.
+q How is the murder written like a sacrifice gone wrong?
+## Mori | 29
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | ...the dreadful shedding of kindred blood; neither the treacherous manner of death nor the defilement of sacred ground enter into consideration here.
+p Mori argues that for Zeus the crime is kin-murder itself: the shedding of family blood.
+q According to Mori, what is the crime for Zeus?
+
+=== 4.3 | Wrath of Zeus and purification | What can we learn about divine intervention and ritual? | Booklet 2 | 30–32
+## Hera's lightning and the speaking keel | 30
+p The Colchians do not persist in pursuing the Argo. Hera dissuades them with a display of lightning.
+> Text | Argonautika, Book 4 (Wrath of Zeus) · Master Book translation | Hera restrained them by terrible lightning flashes from the sky. … It was then that Hera realized Zeus’ plans for them and his great anger. So that they might complete the voyage ... As they rushed along, there was a sudden shout from the plank of the hollow ship which Athena had fashioned from an oak … and set in the middle of the keel. It spoke with a human voice, and deathly fear seized them as they heard the voice and heavy anger of Zeus. It said that they could not escape from their suffering on the vast ocean and the terrible storms until Kirke had cleansed them for the pitiless murder of Apsyrtos.
+q How do the gods make the anger of Zeus known to the Argonauts?
+## Suppliants at Circe's hearth | 30
+p So the heroes eventually reach Circe to receive their purification.
+> Text | Argonautika, Book 4 (Circe) · Master Book translation | In her ignorance of why they had come, she bade them to be seated upon sumptuous chairs; but silent and unable to speak they rushed to take position at the hearth as is proper for wretched suppliants. Medea buried her face in her hands, and Jason planted in the ground the great hilted sword with which he had killed Aietes’ son. Neither raised their lowered eyes to look directly at Kirke, but she immediately understood that they were suppliants who had committed sinful murder. Therefore she respected the ordinance of Zeus, Protector of Suppliants, whose anger against murderers is as great as the help he offers them, and she performed the sacrifice by which suppliants who have committed outrage are cleansed when they make their request at the hearth.
+q How do Jason and Medea behave as proper suppliants at Circe's hearth?
+## Circe's purification | 31
+> Text | Argonautika, Book 4 (Purification) · Master Book translation | First of all, to expiate a murder which could not be undone, she stretched over them the offspring of a sow whose teats still swelled with milk from just giving birth, and slitting its throat she soaked their hands with blood. Then she made other propitiatory offerings, calling upon Zeus the Purifier, the Avenger of Murder, the Respecter of Supplications. Her Naiad servants who had prepared everything for her carried all the impure waste out of the house, while at the hearth Kirke burnt cakes and, without wine [no wine to appease a Fury], made propitiatory offerings and prayers; she prayed that the anger of the awful Furies might be calmed, and that Zeus might be well disposed and kindly towards both of them, whether it was the blood of a stranger or of a kinsman which stained the hands of her anguished suppliants.
+q Which steps of katharmos can you find? Why does Circe make offerings without wine?
+p So they are now purified. Next Hera sends Iris [a divine messenger, goddess of the rainbow] to approach Thetis, Hephaestus, and Aeolus for help to get past Charybdis and the Wandering Rocks.
+## Katharmos in six steps | 31
+map Organise | Katharmos in six steps | Katharmos in six steps | org-b2-31-398.png
+order Katharmos in six steps | Put the six steps of Circe's purification in order. | Refuse the seat ;; The host recognises the guilt ;; Blood for blood ;; Remove the waste ;; Nephalia (wineless offerings) ;; Prayer and invocation of Zeus the Purifier
+## Mori | 32
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | Circe purges Jason and Medea of the miasma of kin-murder, but the Argonauts will not be fully restored to human society until they come under the influence of the Phaeacian king Alcinous, whose wisdom is demonstrated by his unyielding respect for the justice of Zeus.
+q When are the Argonauts fully restored to human society, and why?
+
+=== 4.4 | Alkinoos negotiates | What values do Medea's pleas and Alkinoos' decisions connect to? | Booklet 2 | 32–34
+## Marriage as a diplomatic mechanism for peace (Drepane, Macris' cave) | 32
+p On the island of Drepane, traditional marriage is utilised by “god-fearing” leaders as a vital political mechanism to resolve an international military crisis without bloodshed. To satisfy King Alcinous' legal ruling regarding Medea's virginity, Queen Arete bypasses traditional patriarchal authority to orchestrate a rushed midnight wedding in the Cave of Medea, actively executing the ekdosis (handing over of the bride). By executing proper sacrifices at the altar and bringing the marriage to fulfilment, the Phaeacian sovereigns force the Colchian pursuers to stand down, demonstrating that the structural stability of the marriage contract is the ultimate civilised tool to restore communal harmony (homonoia) and resolve violent political strife.
+q How is marriage used to resolve the crisis on Drepane?
+## The Colchians reach Drepane | 33
+p On the island of Drepane, one of the islands of the Phaeacians, trouble is afoot. Some Colchians arrive and want Medea back. Note, xenia.
+> Text | Argonautika, Book 4 (Negotiations) · Master Book translation | Alkinoos and his people welcomed them warmly with sacrifices pleasing to the gods and the whole city smiled with delight upon them; ...for right close at hand appeared a huge force of Colchians…. with grim determination they threatened terrible conflict then and there …. Despite their thirst for war, King Alkinoos held them back, for he wanted to resolve this.
+q Why does Alkinoos hold back the Colchians instead of fighting?
+p Alcinous did not want to incur the wrath of Aietes nor did he want to offend against the custom of xenia by handing over Medea. Medea wanted Jason to honour his vows, synthesiai kai orkia [putting together and oath, i.e. the marriage or union between the two of them].
+q Why did Alcinous not want to hand Medea over, and what did Medea want from Jason?
+## Medea's pleas | 33
+> Text | Argonautika, Book 4 (Pleas) · Master Book translation | Gripped by deadly fear, the young girl offered many pleas to the comrades of the son of Aison, and many times she touched the knees of Arete, wife of Alkinoos: “I beg you by your knees, queen! Show kindness to me! Do not give me over to the Colchians to be taken back to my father! ... so it was that prudence and reason deserted me - it was not through lust…. My virgin’s belt remains unstained and untouched, just as it was in my father’s house. Take pity on me.” To each of the heroes: “It is because of you and the tasks ... that I am prey to this terror; it was thanks to me that you yoked the bulls and reaped the deadly harvest of earth-born men, and through me that you will return safely …. Be fearful of your agreements and oaths, be fearful of the Fury who protects suppliants and of the revenge of the gods, should I fall into Aietes’ hands to be put to death in the most horrible pain.”
+q Which values does Medea appeal to when she supplicates Arete and the heroes?
+## Alkinoos' judgement and the Cave of Medea | 34
+p Alcinous decides if Medea shares Jason’s bed, then she must stay. As a result a rushed marriage is undertaken.
+> Text | Argonautika, Book 4 (Marriage?) · Master Book translation | Alcinous: “I am afraid, however, of outraging the straight justice of Zeus... Therefore I must produce a judgement which all men will consider excellent …. If she is a virgin, I direct that she be conveyed back to her father; if, however, she is sharing a husband’s bed, I shall not separate her.” … Without delay they prepared a mixing-bowl of wine in honour of the blessed gods, as is proper, and with correct ritual brought sheep to the altar…. That holy cave is called to this day ‘The Cave of Medea’; it was there that they stretched out fragrant cloths and brought the marriage of Jason and Medea to fulfilment.
+q How does Alkinoos' judgement respect both the justice of Zeus and xenia?
+p The news was passed on by a herald and the heroes' response was to get the rituals underway.
+## Mori | 34
+> Scholar | Mori (2008), The Politics of Apollonius Rhodius' Argonautica | ...the episode is better understood as Medea’s auto-engyesis, her independent arrangement of the terms of her betrothal… The abduction of Medea, like the theft of the Golden Fleece and the murder of Apsyrtus, is politically expedient, but socially and morally subversive.
+p Engyesis was the betrothal contract a father normally made. Medea makes her own, which was shocking.
+q What is auto-engyesis, and why was it shocking?
+
+=== 4.5 | Last adventures | What do the last adventures reveal about heroism? | Booklet 2 | 35–36
+## Stranded in Libya | 35
+p So our brave? adventurers ran away and found themselves beached on North Africa. Some Libyan nymphs in a night vision help them get to Lake Tritonis. The theme of powerlessness continues.
+> Text | Argonautika, Book 4 (Stranded) · Master Book translation | “Surely the most awful death awaits us; there is no way to escape disaster. Now that we have been thrust ashore into this desert, we shall have to endure the most terrible sufferings.” Thus he spoke as he wept...All their hearts went cold and the colour drained from their cheeks. ...There and then they would have all departed from life, the best of heroes with their task uncompleted, leaving no name or trace by which mortal men might know of them; but as they wasted away in helplessness, the heroines, guardians of Libya, took pity on them.... placed the ship and all that your ship contained aloft upon your shoulders, and carried it for twelve whole days and an equal number of nights through the sandy deserts of Libya.
+q How are the Argonauts saved in Libya? What does this show about their heroism?
+## Kanthos and Mopsos | 35
+p When they arrive at the lake, they go in search of water. The very day before Heracles had gone to the same place and killed the monstrous snake that protected the silver apples hanging in the tree. He stole these and, in need of water, created a spring. Wishing to thank Herakles, the Argonauts went off after him. During this search Canthus and Mopsus die (Mopsus is killed by a serpent, linked to Medusa's head). There are some more hapless accidents: Kanthos is killed by a shepherd who was defending his flocks.
+> Text | Argonautika, Book 4 (Deaths) · Master Book translation | In defending his sheep which you wished to take back to your comrades who were in need, he hurled a stone at you and killed you. … There on that same day pitiless fate overtook Mopsos …. His prophetic skill did not help him escape the bitterness of his allotted end, for death cannot be bought off. Lying in the sand and trying to avoid the midday sun was a terrible serpent. It was too sluggish to bite of its own accord, nor would it directly attack someone who retreated from it.….Mopsos stepped on the very tip of the snake’s spine with the sole of his left foot.
+q How do the deaths of Kanthos and Mopsos show amechanos amplakie?
+## Talos | 36
+p Talos, the bronze monster, blocked the Argonauts from landing and seeking supplies, and Medea helps destroy him.
+> Text | Argonautika, Book 4 (Talos) · Master Book translation | Bronze Talos broke rocks off a great cliff and prevented them …. His whole body and all his limbs were of unbreakable bronze, but below the ankle-tendon there was a vein which carried blood…Then in her incantation she sought to win over the magic help of Keres, devourers of the spirit, swift dogs of Hades which prowl through all the sky and are set upon mortal men. ...Her mind set upon evil, she cast a spell upon bronze Talos’ eyes with her malevolent glances; against him her teeth ground out bitter fury, and she sent out dark phantoms.... As he was heaving up great boulders ... he knocked his ankle on the sharp point of a rock, and from it flowed ichor like melting lead.
+q How is Talos defeated? Whose power wins, Medea's or the heroes'?
+## The darkness and Apollo | 36
+p The Argonauts were trapped on the Cretan sea in a pall of darkness until they are rescued by Apollo. Euphemus has a prophetic dream, casts a clod into the ocean and the island of Calliste springs from it.
+> Text | Argonautika, Book 4 (Darkness) · Master Book translation | Suddenly, however, as they raced over the great expanse of the Cretan sea they were terrified by the darkness which men call katoulas [enshrouding or deadly]; no stars penetrated the deadly darkness, …. Jason, however, raised up his hands and in a loud voice called upon Phoibos, summoning him to save them…. Son of Leto, you heard his prayer and swiftly descended from heaven ... You leapt to the top of one and held aloft your golden bow … in all directions it shone with gleaming brilliance.
+q How does Jason respond to the darkness? Which value saves the Argonauts?
+## The ending | 36
+> Text | Argonautika, Book 4 (Ending) · Master Book translation | Be gracious, heroes, children of the blessed gods, and may these songs be from year to year ever sweeter for me to sing. For now I have reached the glorious conclusion of your struggles, since no other challenge confronted you as you sailed up … nor did wind-storms block your path … and gladly you stepped out on to the shores of Pagasai.
+q How does the ending link back to the proem (klea andron, nostos, Pagasai)?

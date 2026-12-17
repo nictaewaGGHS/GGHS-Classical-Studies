@@ -56,6 +56,10 @@ def parse(text):
         if line.startswith('@cover '):
             f = [x.strip() for x in line[7:].split('|')]
             unit['cover'] = (f[0], f[1] if len(f) > 1 else ''); continue
+        if line.startswith('@glossary '):
+            unit.setdefault('glossary', []).extend(split2(line[10:])); continue
+        if line.startswith('@button '):
+            unit['button'] = line[8:].strip(); continue
         if line.startswith('@intro '):
             unit['intro'] = line[7:].strip(); continue
         if line.startswith('@booklet '):
@@ -124,12 +128,15 @@ class Page:
 
     def map(self, rest):
         """One of the booklet's thinking maps (tree, double spray, matrix...): the prompt only. It is done in the paper booklet."""
-        self.maps += 1
         f = [x.strip() for x in rest.split('|')]
         kind, name, how = f[0], f[1], f[2]
         img = f[3] if len(f) > 3 else ''
         body = (f'<img src="../img/{esc(img)}" alt="{esc(plain(name))}: {esc(plain(how))}">' if img else f'<p>{inline(how)}</p>')
-        return (f'<div class="tmap"><p class="ak">Thinking map · {esc(kind.title())} · fill it in in your booklet</p>'
+        # 'Organise' = an organiser the booklet has already filled in (Argonautika): read it, nothing to fill in.
+        label = 'Organiser · from your booklet' if kind.lower() == 'organise' else f'Thinking map · {esc(kind.title())} · fill it in in your booklet'
+        if kind.lower() != 'organise':
+            self.maps += 1
+        return (f'<div class="tmap"><p class="ak">{label}</p>'
                 + ('' if img else f'<h4>{inline(name)}</h4>') + f'{body}</div>')
 
     def q(self, text, cls='qa'):
@@ -207,6 +214,22 @@ class Page:
         return ('<section class="sum"><p class="ak">Summary questions</p><h3>Capture the key points</h3>'
                 '<p class="ah">A few words or a sentence for each. These are sent with your answers.</p>'
                 + ''.join(self.q(x, 'qa sq') for x in split2(rest)) + '</section>')
+
+
+def glossary(unit):
+    """@glossary term = meaning ;; ... -> the booklet's glossary on the unit home: the full list, then matching practice in sets of 8."""
+    g = unit.get('glossary')
+    if not g:
+        return ''
+    pairs = [tuple(x.strip() for x in p.split(' = ', 1)) for p in g]
+    P = Page({'n': 'glossary'})
+    sets = [pairs[i:i + 8] for i in range(0, len(pairs), 8)]
+    acts = ''.join(P.act('match', f'Glossary match {k + 1} of {len(sets)} | Choose the meaning of each Greek term. | ' + ' ;; '.join(f'{t} = {m}' for t, m in st))
+                   for k, st in enumerate(sets))
+    return ('<article class="sec" id="glossary"><div class="sh"><h3>Glossary: key Greek terms</h3></div>'
+            '<p>The Greek terms used in your booklets. Practise them with the matching sets below (just for you, nothing is sent).</p>'
+            '<details><summary>Show the full glossary</summary><ul>' + ''.join(f'<li><b>{inline(t)}</b>: {inline(m)}</li>' for t, m in pairs) + '</ul></details>'
+            + acts + '</article>')
 
 
 def node_bar(unit, sections, here):
@@ -324,7 +347,8 @@ def build(folder):
             + ''.join(groups)
             + checklist(unit, sections, None, '')
             + f'<section class="focus" id="assessment"><p class="ak">{esc(unit.get("assess_label", "Your assessment"))}</p><h3>The Assessment</h3>{"".join(ass)}'
-            + f'<p><a class="btn alt out" href="{"../" * depth}{esc(unit["back"])}" target="_top">Open the Assessment tab for your Doc</a></p></section>'
+            + f'<p><a class="btn alt out" href="{"../" * depth}{esc(unit["back"])}" target="_top">{esc(unit.get("button", "Open the Assessment tab for your Doc"))}</a></p></section>'
+            + glossary(unit)
             + '</main>' + tail(unit, depth, unit['id'], dict(meta, page=None)))
     (folder / 'index.html').write_text(home, encoding='utf-8')
     print(f'Built {len(sections)} pages + home in {folder}')

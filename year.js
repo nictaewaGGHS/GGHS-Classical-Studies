@@ -99,9 +99,19 @@
   }
   function about(u, kind) { const S = curSet(u, kind); return unitSets(u).length > 1 && S.about ? `<p class="msg">${esc(S.about)}</p>` : ''; }
   function cardDoc(u) {
-    if (!unitAssess(u).length) return u.exam ? `<section class="card exam" id="c-doc"><h2>Exam unit</h2><p>${esc(u.name)} is assessed in the external exam, so there is no assessment Doc. Use the questions below to practise.</p></section>` : '';
+    if (!unitAssess(u).length) return u.exam ? (u.examInfo ? cardExam(u) : `<section class="card exam" id="c-doc"><h2>Exam unit</h2><p>${esc(u.name)} is assessed in the external exam, so there is no assessment Doc. Use the questions below to practise.</p></section>`) : '';
     const S = curSet(u, 'doc');
     return `<section class="card" id="c-doc"><h2>${KINDS.doc}</h2>${setTabs(u, 'doc')}<div id="docin">${S.assess ? docHtml(u, S.assess) : '<p class="wait">This set has no assessment Doc.</p>'}</div></section>`;
+  }
+  // Exam unit with examInfo (themes + past papers) in its tasks.js: what the exam asks, for practice. Nothing is sent.
+  function cardExam(u) {
+    const x = u.examInfo;
+    return `<section class="card exam" id="c-doc"><h2>Exam unit</h2>
+      <p>${esc(u.name)} is assessed in the external exam, so there is no assessment Doc. In the exam you choose ONE question. Your short answers in Coursework build the evidence you will use.</p>
+      <p><b>The four themes</b></p><ul>${x.themes.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+      <p style="margin-top:14px"><b>Past exam questions</b> (practise planning an answer to one from each paper)</p>
+      ${x.papers.map(p => `<details style="margin-top:6px"><summary>${esc(p.name)}</summary><ol>${p.qs.map(q => `<li>${esc(q)}</li>`).join('')}</ol></details>`).join('')}
+    </section>`;
   }
   function cardMcq(u) {
     const m = curSet(u, 'mcq').mcq;
