@@ -150,6 +150,40 @@ courseUnit('y13-id', {
         { id: "y13-id-ovid-i-8", url: "i-8/", name: "I.8 Art and authority", path: "Ideologies" },
         { id: "y13-id-ovid-i-9", url: "i-9/", name: "I.9 Heroism and masculinity", path: "Ideologies" },
         { id: "y13-id-ovid-i-10", url: "i-10/", name: "I.10 Connecting the ideologies", path: "Ideologies" }
+      ] },
+    { id: 'aristophanes', name: 'Aristophanes', about: 'Study political ideas (democracy, demagogues, war, empire, class and citizenship) through the comedies of Aristophanes, using the Aristophanes booklet pages.',
+      site: 'units/y13-id-aristophanes/', siteName: 'Aristophanes booklet pages',
+      paths: { 'Part 0': 'Approaching Aristophanes', 'Parts 1–2': 'Democracy and demagogues', 'Parts 3–5': 'War, empire and class', 'Parts 6–8 and Synthesis': 'New ideas, utopia, saving the city' },
+      booklet: ['Part 0', 'Parts 1–2', 'Parts 3–5', 'Parts 6–8 and Synthesis'],
+      sets: [{ id: 'a1', name: 'Assignment', assess: 'y13-id-aristophanes', mcq: null, sa: [], dnd: null }],
+      // Mini tasks: each booklet page's answers (task 'Page answers', saved under the page id y13-id-aristophanes-<n>).
+      miniNote: 'Each Aristophanes booklet page has questions to answer and send to your teacher (the organisers are done in your paper booklet).',
+      pages: [
+        { id: "y13-id-aristophanes-0-1", url: "0-1/", name: "0.1 Can We Understand an Ancient Comedy?", path: "Part 0" },
+        { id: "y13-id-aristophanes-0-2", url: "0-2/", name: "0.2 Festivals, Judges and Audience", path: "Part 0" },
+        { id: "y13-id-aristophanes-0-3", url: "0-3/", name: "0.3 The Comic Toolkit", path: "Part 0" },
+        { id: "y13-id-aristophanes-0-4", url: "0-4/", name: "0.4 Serious or Joking?", path: "Part 0" },
+        { id: "y13-id-aristophanes-0-5", url: "0-5/", name: "0.5 Political Ideologies in Athens", path: "Part 0" },
+        { id: "y13-id-aristophanes-1-1", url: "1-1/", name: "1.1 Democracy at Work: the Assembly", path: "Parts 1–2" },
+        { id: "y13-id-aristophanes-1-2", url: "1-2/", name: "1.2 The Council and the Dēmos", path: "Parts 1–2" },
+        { id: "y13-id-aristophanes-1-3", url: "1-3/", name: "1.3 The Courts", path: "Parts 1–2" },
+        { id: "y13-id-aristophanes-1-4", url: "1-4/", name: "1.4 Tyranny and Conspiracy", path: "Parts 1–2" },
+        { id: "y13-id-aristophanes-2-1", url: "2-1/", name: "2.1 Demagogues: Kleon", path: "Parts 1–2" },
+        { id: "y13-id-aristophanes-2-2", url: "2-2/", name: "2.2 The Sausage-seller", path: "Parts 1–2" },
+        { id: "y13-id-aristophanes-2-3", url: "2-3/", name: "2.3 The Faults of Kleon", path: "Parts 1–2" },
+        { id: "y13-id-aristophanes-2-4", url: "2-4/", name: "2.4 Free Speech and the Comic Poet", path: "Parts 1–2" },
+        { id: "y13-id-aristophanes-3-1", url: "3-1/", name: "3.1 War and Peace: Akharnians", path: "Parts 3–5" },
+        { id: "y13-id-aristophanes-3-2", url: "3-2/", name: "3.2 Peace: Pulling Together", path: "Parts 3–5" },
+        { id: "y13-id-aristophanes-3-3", url: "3-3/", name: "3.3 Lysistrata: Women Seize the Treasury", path: "Parts 3–5" },
+        { id: "y13-id-aristophanes-4-1", url: "4-1/", name: "4.1 Empire and Tribute", path: "Parts 3–5" },
+        { id: "y13-id-aristophanes-4-2", url: "4-2/", name: "4.2 Kleon and Diodotus: Empire and Rhetoric", path: "Parts 3–5" },
+        { id: "y13-id-aristophanes-5-1", url: "5-1/", name: "5.1 Class: Farmers, Jurors and Snobs", path: "Parts 3–5" },
+        { id: "y13-id-aristophanes-6-1", url: "6-1/", name: "6.1 New Ideas: Clouds", path: "Parts 6–8 and Synthesis" },
+        { id: "y13-id-aristophanes-7-1", url: "7-1/", name: "7.1 Utopia: Birds", path: "Parts 6–8 and Synthesis" },
+        { id: "y13-id-aristophanes-7-2", url: "7-2/", name: "7.2 Who Should Be a Citizen?", path: "Parts 6–8 and Synthesis" },
+        { id: "y13-id-aristophanes-8-1", url: "8-1/", name: "8.1 Saving the City: Frogs", path: "Parts 6–8 and Synthesis" },
+        { id: "y13-id-aristophanes-8-2", url: "8-2/", name: "8.2 Who Is to Blame? Kleophon and the End", path: "Parts 6–8 and Synthesis" },
+        { id: "y13-id-aristophanes-s-1", url: "s-1/", name: "S.1 What Were Aristophanes' Politics?", path: "Parts 6–8 and Synthesis" }
       ] }
   ]
 });
