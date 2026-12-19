@@ -264,7 +264,7 @@
     const done = ps.filter(p => miniSubs(p).length).length, marked = ps.filter(p => st(p).c === 'm3').length;
     const groups = [...new Set(ps.map(p => p.path))];
     return `<section class="card" id="c-minis"><h2>Mini tasks: ${esc(o.siteName || o.name)}</h2>
-      <p>Each page of ${esc(o.siteName || o.name)} has a thick description box at the bottom. You have submitted <b>${done} of ${ps.length}</b>${marked ? `, and <b>${marked}</b> have feedback` : ''}. Tap a page to open it in Content.</p>
+      <p>${o.miniNote ? esc(o.miniNote) : `Each page of ${esc(o.siteName || o.name)} has a thick description box at the bottom.`} You have submitted <b>${done} of ${ps.length}</b>${marked ? `, and <b>${marked}</b> have feedback` : ''}. Tap a page to open it in Content.</p>
       <div class="mbar"><span style="width:${ps.length ? Math.round(100 * done / ps.length) : 0}%"></span></div>
       ${groups.map(g => `<div class="grp">${esc(g)}${o.paths && o.paths[g] ? ' · ' + esc(o.paths[g]) : ''}</div><div class="minis">${ps.filter(p => p.path === g).map(p => { const x = st(p); return `<button class="mini ${x.c}" data-url="${esc(p.url)}"><b>${esc(p.name)}</b><span>${esc(x.t)}</span></button>`; }).join('')}</div>`).join('')}
       <p class="msg" style="margin-top:12px">Your teacher’s comments are on <a href="${MW}#${v.id}">My work</a>.</p></section>`;

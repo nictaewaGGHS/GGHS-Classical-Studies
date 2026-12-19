@@ -29,19 +29,20 @@ const ASSESS = {
   // Ideologies topic options (test): one Doc per topic.
   'y13-id-pots': { course: 'Year 13', unit: 'Ideologies', part: 'Greek vase painting', title: 'Ideologies: Greek vase painting', due: '' },
   'y13-id-pompeii': { course: 'Year 13', unit: 'Ideologies', part: 'Pompeii', title: 'Ideologies: Pompeii', due: '' },
+  'y13-id-ovid': { course: 'Year 13', unit: 'Ideologies', part: 'Ovid’s Metamorphoses', title: 'Ideologies: Ovid’s Metamorphoses', due: '' },
   'y13-al': { course: 'Year 13', unit: 'Alexander the Great', title: 'Alexander the Great internal assessment', due: '' }
 };
 const YEARS = ['y11', 'y12', 'y13'];
 // Units where each student chooses a topic (option ids must match the unit's options in its tasks.js).
 // Course selector (Year 13 pilot): pick groups work the same way, with unit ids as the options.
 // Students can change a choice until the teacher closes it (a row with Email '*' and Topic 'closed').
-const OPTIONS = { 'y13-id': ['pots', 'pompeii'], 'y13-t1': ['y13-me', 'y13-ot'] };
+const OPTIONS = { 'y13-id': ['pots', 'pompeii', 'ovid'], 'y13-t1': ['y13-me', 'y13-ot'] };
 const ROOT_FOLDER = 'GGHS Classics';
 
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 7: course selector.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 8: Ovid topic.');
 }
 
 function doPost(e) {
