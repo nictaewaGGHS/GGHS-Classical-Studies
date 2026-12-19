@@ -184,6 +184,35 @@ courseUnit('y13-id', {
         { id: "y13-id-aristophanes-8-1", url: "8-1/", name: "8.1 Saving the City: Frogs", path: "Parts 6–8 and Synthesis" },
         { id: "y13-id-aristophanes-8-2", url: "8-2/", name: "8.2 Who Is to Blame? Kleophon and the End", path: "Parts 6–8 and Synthesis" },
         { id: "y13-id-aristophanes-s-1", url: "s-1/", name: "S.1 What Were Aristophanes' Politics?", path: "Parts 6–8 and Synthesis" }
+      ] },
+    { id: 'plato', name: 'Plato', about: 'Study ideas about knowledge, religion, virtue and justice through Plato’s Euthyphro, Meno and Republic Book 1, using the Plato booklet pages.',
+      site: 'units/y13-id-plato/', siteName: 'Plato booklet pages',
+      paths: { 'Booklet 1': 'Ways of Knowing', 'Booklet 2': 'Euthyphro', 'Booklet 3': 'Meno', 'Booklet 4': 'Republic Book 1' },
+      booklet: ['Booklet 1: Ways of Knowing', 'Booklet 2: Euthyphro', 'Booklet 3: Meno', 'Booklet 4: Republic Book 1'],
+      sets: [{ id: 'l1', name: 'Assignment', assess: 'y13-id-plato', mcq: null, sa: [], dnd: null }],
+      // Mini tasks: each booklet page's answers (task 'Page answers', saved under the page id y13-id-plato-<n>).
+      miniNote: 'Each Plato booklet page has questions to answer and send to your teacher (the organisers are done in your paper booklet).',
+      pages: [
+        { id: "y13-id-plato-0-1", url: "0-1/", name: "0.1 Masks: Whose Knowledge?", path: "Booklet 1" },
+        { id: "y13-id-plato-0-2", url: "0-2/", name: "0.2 Socrates: The Gadfly of Athens", path: "Booklet 1" },
+        { id: "y13-id-plato-0-3", url: "0-3/", name: "0.3 Arguments: Proof or Bar Fight?", path: "Booklet 1" },
+        { id: "y13-id-plato-0-4", url: "0-4/", name: "0.4 Out of the Cave: Belief and Knowledge", path: "Booklet 1" },
+        { id: "y13-id-plato-0-5", url: "0-5/", name: "0.5 Reason versus Persuasion", path: "Booklet 1" },
+        { id: "y13-id-plato-1-1", url: "1-1/", name: "1.1 The Man in the Ditch", path: "Booklet 2" },
+        { id: "y13-id-plato-1-2", url: "1-2/", name: "1.2 Robes, Giants and Robots", path: "Booklet 2" },
+        { id: "y13-id-plato-1-3", url: "1-3/", name: "1.3 Euthyphro’s Dilemma", path: "Booklet 2" },
+        { id: "y13-id-plato-1-4", url: "1-4/", name: "1.4 Miasma and the Divine Service Industry", path: "Booklet 2" },
+        { id: "y13-id-plato-1-5", url: "1-5/", name: "1.5 Orestes, the Courts and the Cave", path: "Booklet 2" },
+        { id: "y13-id-plato-2-1", url: "2-1/", name: "2.1 Can You Teach Success?", path: "Booklet 3" },
+        { id: "y13-id-plato-2-2", url: "2-2/", name: "2.2 Know-It-All, Know-Nothing", path: "Booklet 3" },
+        { id: "y13-id-plato-2-3", url: "2-3/", name: "2.3 A Swarm of Bees", path: "Booklet 3" },
+        { id: "y13-id-plato-2-4", url: "2-4/", name: "2.4 The Stingray and the Slave Boy", path: "Booklet 3" },
+        { id: "y13-id-plato-2-5", url: "2-5/", name: "2.5 True Belief and Lucky Generals", path: "Booklet 3" },
+        { id: "y13-id-plato-3-1", url: "3-1/", name: "3.1 Going Down to the Piraeus", path: "Booklet 4" },
+        { id: "y13-id-plato-3-2", url: "3-2/", name: "3.2 Cephalus: Paying Your Debts", path: "Booklet 4" },
+        { id: "y13-id-plato-3-3", url: "3-3/", name: "3.3 Polemarchus: Friends and Enemies", path: "Booklet 4" },
+        { id: "y13-id-plato-3-4", url: "3-4/", name: "3.4 Thrasymachus: The Beast Unleashed", path: "Booklet 4" },
+        { id: "y13-id-plato-3-5", url: "3-5/", name: "3.5 The Ring of Gyges", path: "Booklet 4" }
       ] }
   ]
 });
