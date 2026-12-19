@@ -136,3 +136,7 @@ button:focus-visible,a:focus-visible,.bin:focus-visible{outline:3px solid var(--
 /* click-to-zoom on every picture */
 img.zoomable{cursor:zoom-in}
 img.zoomable:hover,img.zoomable:focus{outline:3px solid var(--clay);outline-offset:2px}
+
+/* booklet tables (table line in pages.txt) */
+.btab{overflow-x:auto;margin:14px 0}.btab table{border-collapse:collapse;width:100%;font-size:.95em;background:#fff}
+.btab th,.btab td{border:1px solid #e3d6bd;padding:8px 10px;text-align:left;vertical-align:top}.btab th{background:#f3ecdc}

@@ -10,7 +10,7 @@ units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y1
 import html, json, random, re, sys
 from pathlib import Path
 
-V = 8  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 9  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -122,6 +122,15 @@ def pic(rest, prefix):
             + (f'<figcaption>{inline(cap)}</figcaption>' if cap else '') + '</figure>')
 
 
+def table(rest):
+    """table a ;; b || c ;; d  ->  one of the booklet's tables (first row = headings). '·' = an empty cell, ' // ' = a new line."""
+    rows = [[x.strip() for x in r.split(';;')] for r in rest.split('||')]
+    cell = lambda x: '' if x == '·' else '<br>'.join(inline(y) for y in x.split(' // '))
+    head, body = rows[0], rows[1:]
+    return ('<div class="btab"><table><thead><tr>' + ''.join(f'<th>{cell(x)}</th>' for x in head) + '</tr></thead><tbody>'
+            + ''.join('<tr>' + ''.join(f'<td>{cell(x)}</td>' for x in r) + '</tr>' for r in body) + '</tbody></table></div>')
+
+
 class Page:
     def __init__(self, sec):
         self.sec, self.qn, self.an, self.maps = sec, 0, 0, 0
@@ -133,7 +142,9 @@ class Page:
         img = f[3] if len(f) > 3 else ''
         body = (f'<img src="../img/{esc(img)}" alt="{esc(plain(name))}: {esc(plain(how))}">' if img else f'<p>{inline(how)}</p>')
         # 'Organise' = an organiser the booklet has already filled in (Argonautika): read it, nothing to fill in.
-        label = 'Organiser · from your booklet' if kind.lower() == 'organise' else f'Thinking map · {esc(kind.title())} · fill it in in your booklet'
+        label = ('Organiser · from your booklet' if kind.lower() == 'organise'
+                 else 'Organiser · fill it in in your booklet' if kind.lower() == 'organiser'
+                 else f'Thinking map · {esc(kind.title())} · fill it in in your booklet')
         if kind.lower() != 'organise':
             self.maps += 1
         return (f'<div class="tmap"><p class="ak">{label}</p>'
@@ -196,6 +207,8 @@ class Page:
                 out.append(self.map(rest))
             elif kw == 'img':
                 out.append(pic(rest, '../'))
+            elif kw == 'table':
+                out.append(table(rest))
             else:
                 raise SystemExit('Unknown line type ' + kw)
         out.append('</article>')

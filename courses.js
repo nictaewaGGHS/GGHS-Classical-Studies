@@ -84,10 +84,11 @@
       id: 'y12', year: 'Year 12', title: 'Year 12 Classical Studies', folder: 'y12',
       overview: 'Placeholder overview. This year we study Greek belief systems, Homeric epic and the fall of the Roman Republic.',
       units: [
-        unit('y12-gr', 'Greek Religion', 'Belief Systems', { terms: [1] }),
-        unit('y12-dv', 'Deviance', 'Belief Systems', { terms: [1] }),
-        unit('y12-il', 'Iliad vs Troy', 'Homeric Epic', { terms: [2] }),
-        unit('y12-dr', 'Death of the Roman Republic', 'Death of the Roman Republic', { terms: [2, 3] })
+        // Every Year 12 unit is a folder unit (booklet pages + assessment Doc): see units/y12-gr/, y12-dv/, y12-il/, y12-dr/.
+        unit('y12-gr', 'Greek Religion', 'Belief Systems', { terms: [1], folder: 'units/y12-gr/', v: 1 }),
+        unit('y12-dv', 'Deviance', 'Belief Systems', { terms: [1], folder: 'units/y12-dv/', v: 1 }),
+        unit('y12-il', 'Iliad vs Troy', 'Homeric Epic', { terms: [2], folder: 'units/y12-il/', v: 1 }),
+        unit('y12-dr', 'Death of the Roman Republic', 'Death of the Roman Republic', { terms: [2, 3], folder: 'units/y12-dr/', v: 1 })
       ]
     },
     y13: {
