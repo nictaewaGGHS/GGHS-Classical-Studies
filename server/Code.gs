@@ -32,19 +32,20 @@ const ASSESS = {
   'y13-id-ovid': { course: 'Year 13', unit: 'Ideologies', part: 'Ovid’s Metamorphoses', title: 'Ideologies: Ovid’s Metamorphoses', due: '' },
   'y13-id-aristophanes': { course: 'Year 13', unit: 'Ideologies', part: 'Aristophanes', title: 'Ideologies: Aristophanes', due: '' },
   'y13-id-plato': { course: 'Year 13', unit: 'Ideologies', part: 'Plato', title: 'Ideologies: Plato', due: '' },
+  'y13-id-greece': { course: 'Year 13', unit: 'Ideologies', part: 'Ancient Greece', title: 'Ideologies: Ancient Greece', due: '' },
   'y13-al': { course: 'Year 13', unit: 'Alexander the Great', title: 'Alexander the Great internal assessment', due: '' }
 };
 const YEARS = ['y11', 'y12', 'y13'];
 // Units where each student chooses a topic (option ids must match the unit's options in its tasks.js).
 // Course selector (Year 13 pilot): pick groups work the same way, with unit ids as the options.
 // Students can change a choice until the teacher closes it (a row with Email '*' and Topic 'closed').
-const OPTIONS = { 'y13-id': ['pots', 'pompeii', 'ovid', 'aristophanes', 'plato'], 'y13-t1': ['y13-me', 'y13-ot'] };
+const OPTIONS = { 'y13-id': ['pots', 'pompeii', 'ovid', 'aristophanes', 'plato', 'greece'], 'y13-t1': ['y13-me', 'y13-ot'] };
 const ROOT_FOLDER = 'GGHS Classics';
 
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 10: Plato topic.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11: Ancient Greece topic.');
 }
 
 function doPost(e) {
