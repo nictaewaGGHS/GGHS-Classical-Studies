@@ -134,6 +134,11 @@ def table(rest):
 class Page:
     def __init__(self, sec):
         self.sec, self.qn, self.an, self.maps = sec, 0, 0, 0
+        # Questions asked more than once on this page (e.g. under several artworks). Answers are saved by question text,
+        # so each repeat is saved with its subsection title, which also tells the teacher which one it is.
+        qs = [plain(r) for part in sec.get('parts', []) for kw, it in part['items']
+              for r in ([r for k, r in it['items'] if k == 'q'] if kw == 'sub' else split2(it) if kw == 'sum' else [])]
+        self.repeats, self.used, self.where = {q for q in qs if qs.count(q) > 1}, set(), ''
 
     def map(self, rest):
         """One of the booklet's thinking maps (tree, double spray, matrix...): the prompt only. It is done in the paper booklet."""
@@ -153,8 +158,15 @@ class Page:
     def q(self, text, cls='qa'):
         self.qn += 1
         k = f"q{self.qn}"
+        name = plain(text)
+        if name in self.repeats:
+            name = base = f'{name} ({self.where})'
+            n = 2
+            while name in self.used:
+                name, n = f'{base} {n}', n + 1
+            self.used.add(name)
         return (f'<div class="{cls}" data-k="{k}"><label for="{k}">{inline(text)}</label>'
-                f'<textarea id="{k}" rows="2" data-q="{esc(plain(text))}" placeholder="Your answer"></textarea>'
+                f'<textarea id="{k}" rows="2" data-q="{esc(name)}" placeholder="Your answer"></textarea>'
                 '<div class="qs"><span class="qst">Not answered yet</span><button type="button" class="qsend">Send to my teacher</button></div></div>')
 
     def act(self, kind, rest):
@@ -191,6 +203,7 @@ class Page:
         raise SystemExit('Unknown activity ' + kind)
 
     def sub(self, s, sid):
+        self.where = plain(s['title'])
         out = [f'<article class="sec" id="{sid}"><div class="sh"><h3>{inline(s["title"])}</h3>'
                + (f'<span class="bp">Booklet p. {esc(s["pages"])}</span>' if s['pages'] else '') + '</div>']
         for kw, rest in s['items']:
@@ -224,6 +237,7 @@ class Page:
                 f'<div class="rcs">{"".join(cards)}</div></section>')
 
     def summary(self, rest):
+        self.where = 'summary'
         return ('<section class="sum"><p class="ak">Summary questions</p><h3>Capture the key points</h3>'
                 '<p class="ah">A few words or a sentence for each. These are sent with your answers.</p>'
                 + ''.join(self.q(x, 'qa sq') for x in split2(rest)) + '</section>')

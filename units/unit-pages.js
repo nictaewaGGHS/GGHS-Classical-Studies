@@ -38,7 +38,7 @@
   if (window.SP) { SP.ready.push(() => checklist()); if (SP.user) checklist(); }
   window.UPchecklist = checklist;
 
-  if (!UP.page) return;  // the unit home has no answers
+  if (UP.page) (() => {  // the unit home has no answers (but it can have activities and pictures: see below)
 
   // ---- answer boxes
   const DK = 'up_draft_' + UP.page;
@@ -110,6 +110,8 @@
     } catch (e) {}
   }
   if (window.SP) { SP.ready.push(() => load()); if (SP.user) load(); }
+
+  })();
 
   // ---- practice activities
   document.querySelectorAll('.act').forEach(A => {
