@@ -93,7 +93,7 @@
     },
     y13: {
       id: 'y13', year: 'Year 13', title: 'Year 13 Classical Studies', folder: 'y13',
-      overview: 'Placeholder overview. In Term 1 you choose Medusa or the Odyssey through time. In Term 2 everyone studies ideologies, through Greek vase painting or Pompeii. Term 3 is Alexander the Great, for the exam.',
+      overview: 'Placeholder overview. In Term 1 you choose Medusa or the Odyssey through time. In Term 2 everyone studies ideologies, through a topic you choose: Greek vase painting, Pompeii, Ovid, Aristophanes, Plato or Ancient Greece. Term 3 is Alexander the Great, for the exam.',
       // Course selector hub (pilot): picks lists the choices students make on the "Choose my units" tab.
       // Units in a pick group appear on a student's page only if they picked them; every other unit is compulsory.
       // A unit with options (Ideologies) also shows its topic choice on the hub.

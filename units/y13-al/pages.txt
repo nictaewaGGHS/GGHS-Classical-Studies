@@ -439,7 +439,8 @@ q What does the banquet riot suggest about Philip and Alexander’s relationship
 ## The Pixodarus Affair | 35
 p Alexander was soon back at court, but he still felt the ground moving under him. Philip arranged for Alexander’s half-brother, Philip Arrhidaeus, to marry the daughter of Pixodarus, the Persian-appointed governor of Caria in south-west Asia Minor. Caria lay right on the road Philip’s army would take into Persia, so this was another clever diplomatic move. Olympias and her friends told Alexander he was being pushed aside.
 p So Alexander stepped in. He sent his friend Thettalus, an actor, to Pixodarus with a message: why marry your daughter to my dim-witted brother, when you could have me? Philip was furious. He stormed into Alexander’s rooms and scolded him for wanting to marry the daughter of a mere Carian. Thettalus was put in chains and Alexander’s friends were exiled, among them Nearchus, Harpalus, Erigyius and Ptolemy. Keep an eye on these men. Once Alexander was king, they rose to the highest posts in his army.
-q Why did Attalus’ toast anger Alexander? Circle one. A It mocked Philip’s drinking. B It hinted Alexander was not a fully legitimate heir. C It announced Philip would divorce Olympias. D It revealed the Pixodarus plan. Why was Philip so angry about the Pixodarus affair?
+q Why did Attalus’ toast anger Alexander? Choose one. A: It mocked Philip’s drinking. B: It hinted Alexander was not a fully legitimate heir. C: It announced Philip would divorce Olympias. D: It revealed the Pixodarus plan.
+q Why was Philip so angry about the Pixodarus affair?
 ## The road to Aegae, 337–336 BCE | 35
 p Boxes 1, 3 and 4 give the event. Box 1 is done for you. Complete the rest from the story.
 map Organiser | The road to Aegae, 337–336 BCE | Boxes 1, 3 and 4 give the event. Box 1 is done for you. Complete the rest from the story. | org-al1-36-567.png
@@ -574,8 +575,7 @@ map Organiser | Why was Thebes destroyed? Place the views on the line | Mark Car
 q Lane Fox says Alexander won his “rightful acknowledgement”. What does he think gave Alexander the right to lead Greece?
 q Cartledge calls Arrian’s account “spin”. Do you agree? Use Sources D and F.
 ## Rank Alexander’s methods | 46
-p Methods: speed · force · terror · removing rivals · diplomacy and legitimacy · winning the Macedonians’ support Put the most important method at the top. Add one piece of evidence to each box.
-> Methods: speed | · force · terror · removing rivals · diplomacy and legitimacy · winning the Macedonians’ support | Put the most important method at the top. Add one piece of evidence to each box.
+p Methods: speed · force · terror · removing rivals · diplomacy and legitimacy · winning the Macedonians’ support. Put the most important method at the top. Add one piece of evidence to each box.
 ## How did Alexander secure his position as king? | 46
 q Which method mattered most in securing Alexander’s throne? Explain.
 q Was the destruction of Thebes calculated terror or anger? Use the historians.
@@ -1369,7 +1369,7 @@ q Why did Philotas’ silence look so suspicious?
 ## The Trial of Philotas | 55
 p Cebalinus tried again, through Metron, the young officer in charge of the armoury. Metron hid him there and brought Alexander in. Alexander sent guards to arrest Dimnus, who killed himself or was killed resisting. Then the king called Philotas in. Why had he said nothing? Philotas said he feared being laughed at for reporting a lovers’ quarrel. Alexander let him go, but that evening his closest friends, led by Craterus, heard Nicomachus repeat the story. Unless Philotas was involved, they said, he would have reported it at once. They urged torture.
 p Philotas was tried before the army, with the king as prosecutor, as Macedonian custom required. Alexander accused Parmenio of heading the plot and Philotas of recruiting others. He produced a letter from Parmenio to his sons, telling them to look after themselves; even Curtius thought it showed little sign of a conspiracy. Philotas argued that Dimnus had never named him. That night, under torture led by Craterus, Philotas implicated his father.
-p The Death of Parmenio
+## The Death of Parmenio | 55
 p All those named were stoned to death in the traditional Macedonian way; Arrian says Philotas was speared. Parmenio, now about 70, was far away in Media with a large army. Alexander sent a fast messenger with letters to three of Parmenio’s own officers, ordering his death. As Parmenio was reading a letter from Alexander and then a forged one from his dead son, they stabbed him. Alexander had chosen his own safety over his father’s greatest general.
 q Was the evidence against Philotas strong enough? Explain.
 q Why might Craterus and others push for torture?
@@ -1579,7 +1579,7 @@ q Why would public flogging be such an insult to a Macedonian noble’s son?
 ## The Plot Unravels | 14
 p On the chosen night, the pages stood at the door while Alexander dined. But the king drank later than usual and did not come out before dawn, when their watch ended and others took over. The moment had passed. Next day one plotter, Epimenes, told his lover Charicles, who told Epimenes’ brother Eurylochus. Eurylochus told the bodyguard Ptolemy, who told Alexander. The boys were arrested and, questioned under torture, confessed and named others. Eurylochus was rewarded with 50 talents and his brother’s life.
 p At his trial Hermolaus confessed, but said a free man could no longer bear Alexander’s arrogance. He listed the king’s crimes: the killing of Philotas, the execution of Parmenio, the murder of Cleitus, Persian dress, proskynesis, the drinking and the long sleeps afterwards. The pages were stoned to death, or, in another version, tortured to death by their own units. We know that at least two of their fathers had been demoted in the previous two years.
-p And Callisthenes?
+## And Callisthenes? | 14
 p Ptolemy and Aristobulus both say the pages named Callisthenes as the man who inspired them. Most writers disagreed: Plutarch and Curtius say that even under torture no page named him. Arrian reports that most historians thought Alexander was ready to believe the worst because he already hated him. How he died is just as uncertain. Ptolemy says he was tortured and hanged. Aristobulus says he was chained, dragged along with the army, and died of disease. Chares says he was held for seven months for a trial in Greece and died in India.
 q Hermolaus listed the king’s crimes. What do they have in common?
 q Why might the pages’ fathers’ demotions matter to the plot?

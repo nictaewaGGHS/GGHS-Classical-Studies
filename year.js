@@ -99,7 +99,7 @@
   }
   function about(u, kind) { const S = curSet(u, kind); return unitSets(u).length > 1 && S.about ? `<p class="msg">${esc(S.about)}</p>` : ''; }
   function cardDoc(u) {
-    if (!unitAssess(u).length) return u.exam ? (u.examInfo ? cardExam(u) : `<section class="card exam" id="c-doc"><h2>Exam unit</h2><p>${esc(u.name)} is assessed in the external exam, so there is no assessment Doc. Use the questions below to practise.</p></section>`) : '';
+    if (!unitAssess(u).length) return u.exam ? (u.examInfo ? cardExam(u) : `<section class="card exam" id="c-doc"><h2>Exam unit</h2><p>${esc(u.name)} is assessed in the external exam, so there is no assessment Doc. Use the questions in Coursework to practise.</p></section>`) : '';
     const S = curSet(u, 'doc');
     return `<section class="card" id="c-doc"><h2>${KINDS.doc}</h2>${setTabs(u, 'doc')}<div id="docin">${S.assess ? docHtml(u, S.assess) : '<p class="wait">This set has no assessment Doc.</p>'}</div></section>`;
   }
