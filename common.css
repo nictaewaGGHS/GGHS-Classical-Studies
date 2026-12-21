@@ -10,6 +10,8 @@ main{max-width:980px;margin:0 auto;padding:20px 20px 60px}
 .tabs button[aria-selected=true]{color:#fffaf2}
 .tabs:not(.slid) button[aria-selected=true]{background:#140e0b}
 .tabs .pill{position:absolute;z-index:0;top:4px;left:0;height:0;border-radius:999px;background:#140e0b;transition:transform .3s ease,width .3s ease,background .3s}
+/* wide screens: a long row of tabs wraps so no tab is hidden off the edge (phones still swipe) */
+@media (min-width:760px){.tabs{flex-wrap:wrap;border-radius:26px}}
 .tabs.sm{border-color:#7a6a5a}
 .tabs.sm button{font-size:15px;padding:6px 14px}
 .tabs button:focus-visible{outline:3px solid #cf7a3c;outline-offset:1px}
