@@ -66,7 +66,8 @@
       ] }
   ];
   const rankAt = d => RANKS.reduce((r, x) => d >= x.at ? x : r, RANKS[0]);
-  const KEY = () => 'dg_' + UNIT + '_' + ((window.SP && SP.who && SP.who()) || 'guest');
+  let preview = null;  // "Try it" slider on the dignitas page: a pretend total, so anyone (the teacher too) can see every rank
+  const KEY = () => 'dg_' + UNIT + '_' + (preview != null ? 'try' : ((window.SP && SP.who && SP.who()) || 'guest'));
   const picks = () => { try { return JSON.parse(localStorage.getItem(KEY()) || '{}') || {}; } catch (e) { return {}; } };
   const savePicks = p => { try { localStorage.setItem(KEY(), JSON.stringify(p)); } catch (e) {} };
 
@@ -118,9 +119,16 @@
   const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   // ---- the strip on every Roman Society page (under the page title)
-  function strip(s) {
-    const hero = document.querySelector('main section.hero'); if (!hero) return;
+  function stripEl() {
+    const hero = document.querySelector('main section.hero'); if (!hero) return null;
     let el = $('dg-strip'); if (!el) { el = document.createElement('div'); el.id = 'dg-strip'; el.className = 'dg-strip'; hero.insertAdjacentElement('afterend', el); }
+    return el;
+  }
+  // No score to show (not signed in, or the server didn't answer): the strip still shows, with the way in.
+  function stripNote(t) { const el = stripEl(); if (!el) return;
+    el.innerHTML = `<span class="dg-s" aria-hidden="true">⛓</span><span><b>Dignitas</b> · a game for this unit<br><span style="font-size:14px;opacity:.85">${esc(t)}</span></span><span class="dg-bar" aria-hidden="true"><i style="width:0"></i></span><a href="${root}dignitas/">See the game →</a>`; }
+  function strip(s) {
+    const el = stripEl(); if (!el) return;
     const r = rankAt(s.total), nx = RANKS[RANKS.indexOf(r) + 1];
     const pct = nx ? Math.round(100 * (s.total - r.at) / (nx.at - r.at)) : 100;
     const open = MARRY.filter(m => RANKS.findIndex(x => x.id === m.at) <= RANKS.indexOf(r) && !picks()[m.id]).length;
@@ -131,6 +139,7 @@
   }
 
   // ---- the full page (dignitas/index.html)
+  let real = 0;
   function full(s) {
     const box = $('dg-full'); if (!box) return;
     const r = rankAt(s.total), ri = RANKS.indexOf(r), nx = RANKS[ri + 1], pk = picks();
@@ -156,20 +165,44 @@
       + s.parts.map(p => `<tr><td>${esc(p.what)}${p.each && p.n > 1 ? ` <span class="dg-msg">(${p.n} × ${p.each})</span>` : ''}</td><td>${p.n * p.each}</td></tr>`).join('')
       + `<tr><td><b>Total</b></td><td>${s.total}</td></tr></table>`
       + `<div class="dg-note">Only you and your teacher can see this. There is no leaderboard, and you never lose dignitas. Only men could hold office in Rome: in this game you climb as a Roman family would, generation by generation. Food prices are a rough guide. Sample: your marriage choices are saved on this device only.</div></section>`;
+    box.insertAdjacentHTML('beforeend', `<section class="dg-card" id="dg-try"><h2>Try it</h2><p class="dg-msg">Drag to see each rank and try the marriage prospects. This is pretend: it doesn’t change your real dignitas.</p>`
+      + `<input type="range" id="dg-range" min="0" max="660" step="10" value="${preview != null ? preview : real}" style="width:100%" aria-label="Pretend dignitas">`
+      + `<div class="row" style="margin-top:8px"><span id="dg-rv" class="dg-msg">${preview != null ? 'Pretend dignitas: ' + preview : 'Showing your real dignitas'}</span>`
+      + (preview != null ? ` <button type="button" class="btn ghost" id="dg-real" style="padding:6px 14px;font-size:15px">Back to my real dignitas</button>` : '') + `</div></section>`);
+    const rg = $('dg-range');
+    rg.addEventListener('input', () => { $('dg-rv').textContent = 'Pretend dignitas: ' + rg.value; });
+    rg.addEventListener('change', () => { if (preview == null) { try { localStorage.removeItem('dg_' + UNIT + '_try'); } catch (e) {} } preview = +rg.value; run(true); });
+    const back = $('dg-real'); if (back) back.addEventListener('click', () => { preview = null; run(true); });
     box.querySelectorAll('button[data-m]').forEach(b => b.addEventListener('click', () => {
       const p = picks(); if (p[b.dataset.m]) return; p[b.dataset.m] = b.dataset.o; savePicks(p); run(true);
     }));
   }
 
-  let last = null;
+  let last = null, autoTry = false;
+  const pretend = () => { const parts = [{ what: 'Pretend dignitas (Try it)', n: 1, each: preview }], pk = picks();
+    MARRY.forEach(m => { const o = m.opts.find(o => o.id === pk[m.id]); if (o) parts.push({ what: 'Marriage: ' + o.label, n: 1, each: o.bonus }); });
+    return { parts, total: parts.reduce((a, p) => a + p.n * p.each, 0) }; };
   async function run(cached) {
-    if (!window.SP || !SP.user) { const box = $('dg-full'); if (box) box.innerHTML = '<section class="dg-card"><p>Sign in with your school Google account (top right) to see your dignitas.</p></section>'; const el = $('dg-strip'); if (el) el.remove(); return; }
+    const box = $('dg-full');
+    if (!window.SP || !SP.user) {
+      stripNote('Sign in with your school Google account to see your rank.');
+      if (box) { if (preview == null) { preview = 0; autoTry = true; } full(pretend());
+        box.insertAdjacentHTML('afterbegin', '<section class="dg-card"><p style="margin:0"><b>Sign in</b> with your school Google account (top right) to see your own dignitas. Until then, use Try it at the bottom to look around.</p></section>'); }
+      return;
+    }
+    if (autoTry) { preview = null; autoTry = false; }
     try {
       if (!cached || !last) last = await SP.portal();
-      const s = score(last); strip(s); full(s);
-    } catch (e) { const box = $('dg-full'); if (box) box.innerHTML = '<section class="dg-card"><p>Couldn’t load your dignitas: ' + esc(e.message) + '</p></section>'; }
+      const s = score(last); real = s.total;
+      if (preview == null) strip(s);
+      full(preview != null ? pretend() : s);
+    } catch (e) {
+      stripNote('Couldn’t load your dignitas just now: ' + e.message);
+      if (box) box.innerHTML = '<section class="dg-card"><p>Couldn’t load your dignitas: ' + esc(e.message) + '</p></section>';
+    }
   }
-  if (window.SP) { SP.ready.push(() => run()); if (SP.user) run(); }
+  if (window.SP) SP.ready.push(() => run());  // every sign-in and sign-out
+  run();
   // After "Send my answers" works, count the new page.
   const g = $('gmsg'); if (g) new MutationObserver(() => { if (/^Sent /.test(g.textContent)) run(); }).observe(g, { childList: true, characterData: true, subtree: true });
 })();
