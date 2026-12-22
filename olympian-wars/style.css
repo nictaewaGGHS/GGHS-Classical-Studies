@@ -31,7 +31,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
 .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:10px}.btns .b{min-width:128px}
 .b small{display:block;font-weight:400;font-size:14px}
 .tiles{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;width:100%;margin-top:6px}
-.tiles.g12{grid-template-columns:repeat(6,minmax(0,1fr))}
+.tiles.g12{grid-template-columns:repeat(5,minmax(0,1fr))}
 .tile{display:grid;grid-template-columns:44px 1fr;gap:0 8px;text-align:left;align-items:start;background:#042a33;border:2px solid #1f7d83;border-radius:8px;padding:5px 6px;min-height:82px;line-height:1.2;font-size:13.5px}.tile>div{line-height:1.2}
 .tile img{width:44px;height:44px;object-fit:cover;border-radius:5px}.tile b{font-size:15px;overflow-wrap:anywhere}.tile span{font-size:13.5px;color:#d3efec}.tile em{grid-column:1/-1;font:700 12.5px Arial;color:var(--dim);margin-top:3px}
 .tile.have{border-color:var(--gold)}.tile.have em{color:var(--gold)}.tile.common{background:#17202a;border-color:#61717a}.tile:hover:not(:disabled){background:#0b4853}.tile:disabled{opacity:.42;cursor:default}
@@ -59,7 +59,7 @@ dialog{max-width:min(1180px,94vw);max-height:90vh;background:#02171d;color:var(-
 .rank{list-style:none;padding:0;margin:8px 0;text-align:left}.rank li{padding:3px 0}
 @media(max-width:1099px){#game{grid-template-columns:minmax(0,1fr)}aside{grid-column:1;grid-row:auto;max-height:220px}}
 @media(max-width:820px){#game{padding:8px;min-height:0;grid-template-rows:auto auto auto}#foes{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}.tiles,.tiles.g12{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:0}#mine{flex-wrap:wrap}#mine .me{width:100%}.foe{min-height:0}.minis{gap:4px}.mini{width:42px;height:38px}}
-@media(max-height:700px) and (min-width:821px){#game{gap:7px;padding-top:7px;grid-template-rows:auto minmax(270px,1fr) auto}#stage{padding:9px 14px}#mine .card,.two .card{zoom:.84}#mine{padding:5px 12px}#game:has(.tiles) #mine .card{zoom:.62}.foe{min-height:106px;padding:5px 10px}.tile{min-height:76px}.tile span{font-size:13px}}
+@media(max-height:700px) and (min-width:821px){#game{gap:7px;padding-top:7px;grid-template-rows:auto minmax(270px,1fr) auto}#stage{padding:9px 14px}#mine .card,.two .card{zoom:.84}#mine{padding:5px 12px}#game:has(.tiles) #mine .card{zoom:.62}.foe{min-height:106px;padding:5px 10px}.tile{min-height:72px;padding-top:4px;padding-bottom:4px}.tile span{font-size:13px}.tile em{margin-top:1px}.turn2 h3{margin:0}.com .note{display:none}}
 @media(prefers-reduced-motion:reduce){.flip .in{transition:none}}
 .two>.ans{max-width:700px}.ans .btns .b{padding:10px 18px}.b.fake{background:#06323b;color:var(--ink);border:2px dashed var(--gold)}.b.fake:hover{background:#0b4853}
 .turn2{display:grid;grid-template-columns:236px minmax(0,1fr);gap:14px;width:100%;margin-top:4px}.turn2 h3{margin:0 0 4px;font-size:15px;color:var(--neon);text-align:left}.turn2 .tiles{grid-template-columns:repeat(5,minmax(0,1fr));margin:0}

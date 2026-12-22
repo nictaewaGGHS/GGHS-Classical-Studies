@@ -22,6 +22,7 @@
     ares: { n: 9, name: 'Ares', title: 'God of war', power: 'To battle!', cost: 1, text: 'Pay 1 obol. Roll the dice, count from your right, assassinate a god.', kill: 1 },
     demeter: { n: 10, name: 'Demeter', title: 'Goddess of agriculture', power: 'Harvest festival', text: 'Take 3 obols.' },
     hephaestus: { n: 11, name: 'Hephaestus', title: 'God of the forge', power: 'Achilles’ shield', text: 'Block only: defend yourself from any action that loses you obols.', guard: 1 },
+    artemis: { n: 12, name: 'Artemis', title: 'Goddess of the hunt', power: 'The hunt', text: 'Destroy 3 obols belonging to one player.', aim: 1, coins: 1 },
     aphrodite: { n: 13, name: 'Aphrodite', title: 'Goddess of love', power: 'Cupid’s arrow', text: 'Take 2 obols from one player.', aim: 1, coins: 1 }
   };
   const COMMON = {
@@ -29,12 +30,17 @@
     offering: { name: 'A Lavish Offering', text: 'Swap one of your gods with the top card of the deck.' },
     wrath: { name: 'Divine Wrath', cost: 5, text: 'Pay 5 obols and destroy a god. This cannot be blocked.', aim: 1 }
   };
-  const IDS = Object.keys(GODS), START = 4, HAND = 3, COPIES = 2;
+  const IDS = Object.keys(GODS), START = 4, HAND = 3, LEAST = 7;   // LEAST: fewest gods a game can be played with
   const card = id => GODS[id] || COMMON[id];
   // Which gods can answer this one: the same god, plus the two defenders.
   const blockers = god => [god].concat(GODS[god].kill ? ['athena'] : [], GODS[god].coins ? ['hephaestus'] : []);
 
+  // Two of each god, or more when gods are left out and there would not be enough to deal and still leave a deck.
+  const copies = (gods, players) => Math.max(2, Math.ceil((players * HAND + 2) / gods));
+
   function make(s) {
+    if (!s.gods) { s.gods = IDS.filter(g => g !== 'artemis'); s.copies = 2; }   // a game saved before Artemis was added
+    const guards = god => blockers(god).filter(g => s.gods.includes(g));
     let out = [];
     const P = s.players;
     const rnd = () => { let t = s.seed = (s.seed + 0x6D2B79F5) | 0; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
@@ -50,7 +56,7 @@
     const wait = (phase, who) => { s.phase = phase; s.wait = who; };
 
     if (!s.phase) {   // deal
-      s.deck = shuffle(IDS.flatMap(g => Array(COPIES).fill(g)));
+      s.deck = shuffle(s.gods.flatMap(g => Array(s.copies).fill(g)));
       P.forEach(p => { p.hand = s.deck.splice(0, HAND); });
       s.open = { round: 1, claims: {}, used: {} };
       wait('open', alive());
@@ -58,15 +64,15 @@
 
     function playable(p, id) {   // '' if allowed, or the reason it is not
       const c = card(id), me = P[p];
-      if (!c) return 'No such card';
+      if (!c || (GODS[id] && !s.gods.includes(id))) return 'No such card';
       if (c.guard) return 'Only for blocking';
       if ((c.cost || 0) > me.obols) return `Costs ${c.cost} obols`;
       if (id === 'hades' && !me.down.length) return 'None of your gods have fallen';
       if (id === 'hades' && s.opt.hadesOnce && me.risen) return 'Only once a game';
-      if (['hera', 'poseidon', 'aphrodite'].includes(id) && !others(p).some(i => P[i].obols)) return 'Nobody has any obols';
+      if (['hera', 'poseidon', 'artemis', 'aphrodite'].includes(id) && !others(p).some(i => P[i].obols)) return 'Nobody has any obols';
       return '';
     }
-    const targets = (p, id) => !card(id).aim ? [] : others(p).filter(i => !['poseidon', 'aphrodite'].includes(id) || P[i].obols);
+    const targets = (p, id) => !card(id).aim ? [] : others(p).filter(i => !['poseidon', 'artemis', 'aphrodite'].includes(id) || P[i].obols);
 
     /* The opening: everyone claims a god at once and the lowest number leads. */
     function leaders() {
@@ -171,7 +177,7 @@
       if (you.out) return;
       if (GODS[a.god].kill) return s.todo.unshift({ t: 'lose', p, why: 'killed', by: a.by });
       if (a.god === 'hermes') { you.skip = true; return say('skip', { p, by: a.by }); }
-      if (a.god === 'poseidon') { const n = you.obols; you.obols = 0; say('washed', { p, n }); return; }
+      if (a.god === 'poseidon' || a.god === 'artemis') { const n = a.god === 'artemis' ? Math.min(3, you.obols) : you.obols; you.obols -= n; say('destroyed', { p, n, god: a.god }); return; }   // back to the bank, nobody gets them
       if (me.out) return;
       const n = Math.min(you.obols, a.god === 'aphrodite' ? 2 : 1);
       you.obols -= n; me.obols += n; say('paid', { p, by: a.by, n });
@@ -197,7 +203,7 @@
       const callOk = m.a === 'call';
       switch (s.phase) {
         case 'open': {
-          if (!GODS[m.claim] || s.open.used[p] === m.claim) return false;
+          if (!s.gods.includes(m.claim) || s.open.used[p] === m.claim) return false;
           s.open.claims[p] = m.claim; done(); say('ready', { p });
           if (!s.wait.length) { Object.keys(s.open.claims).forEach(i => claimed(+i, s.open.claims[i])); say('claims', { claims: Object.assign({}, s.open.claims) }); openWindow(); }
           return true;
@@ -251,7 +257,7 @@
             else { s.todo = [{ t: 'lose', p: a.by, why: 'caught', by: p }]; say('fails', { p: a.by, god: a.god }); }
             run(); return true;
           }
-          if (m.a === 'block') { if (!a.targets.includes(p) || !blockers(a.god).includes(m.god)) return false; a.answers[p] = { a: 'block', god: m.god }; say('willBlock', { p, god: m.god }); }
+          if (m.a === 'block') { if (!a.targets.includes(p) || !guards(a.god).includes(m.god)) return false; a.answers[p] = { a: 'block', god: m.god }; say('willBlock', { p, god: m.god }); }
           else if (m.a === 'pass') { a.answers[p] = { a: 'pass' }; say('passes', { p }); }
           else return false;
           done(); if (!s.wait.length) { resolve(); run(); } return true;
@@ -270,7 +276,7 @@
           return true;
         }
         case 'redirect': {
-          if (m.a === 'block') { if (m.god !== 'athena') return false; s.wait = []; s.todo.unshift({ t: 'block', p, god: 'athena', last: true }); }
+          if (m.a === 'block') { if (m.god !== 'athena' || !s.gods.includes('athena')) return false; s.wait = []; s.todo.unshift({ t: 'block', p, god: 'athena', last: true }); }
           else if (m.a === 'pass') { s.wait = []; s.todo.unshift({ t: 'hit', p }); }
           else return false;
           run(); return true;
@@ -294,7 +300,7 @@
 
     function auto(p) {
       switch (s.phase) {
-        case 'open': return { claim: P[p].hand.find(g => g !== s.open.used[p]) || IDS.find(g => g !== s.open.used[p]) };
+        case 'open': return { claim: P[p].hand.find(g => g !== s.open.used[p]) || s.gods.find(g => g !== s.open.used[p]) };
         case 'turn': return s.forced ? { play: s.forced, target: targets(p, s.forced)[0] } : { play: 'sacrifice' };
         case 'lose': return { lose: Math.floor(Math.random() * P[p].hand.length) };
         case 'apollo': return { take: -1 };
@@ -304,7 +310,7 @@
 
     function view(p) {
       const a = s.act, o = s.open, mine = s.wait.includes(p), v = {
-        me: p, phase: s.phase, wait: s.wait.slice(), turn: s.turn, count: s.count, deck: s.deck.length, winner: s.winner, forced: mine && s.phase === 'turn' ? s.forced : null,
+        me: p, phase: s.phase, wait: s.wait.slice(), turn: s.turn, count: s.count, deck: s.deck.length, gods: s.gods.slice(), copies: s.copies, winner: s.winner, forced: mine && s.phase === 'turn' ? s.forced : null,
         hand: p >= 0 ? P[p].hand.slice() : [],
         players: table(), lies: s.phase === 'over' ? P.map(x => x.lies || 0) : null,
         act: a && { by: a.by, god: a.god, targets: a.targets.slice(), dice: a.dice, common: !!a.common, proven: !!a.proven, answers: JSON.parse(JSON.stringify(a.answers || {})), block: a.block && { p: a.block.p, god: a.block.god, last: !!a.block.last }, redirect: a.redirect && Object.assign({}, a.redirect) },
@@ -312,9 +318,9 @@
       };
       if (mine) {
         const y = v.can = {};
-        if (s.phase === 'turn') { y.play = {}; IDS.concat(Object.keys(COMMON)).forEach(id => { y.play[id] = { no: s.forced && s.forced !== id ? 'Your first turn must use the god you claimed' : playable(p, id), targets: targets(p, id) }; }); }
+        if (s.phase === 'turn') { y.play = {}; s.gods.concat(Object.keys(COMMON)).forEach(id => { y.play[id] = { no: s.forced && s.forced !== id ? 'Your first turn must use the god you claimed' : playable(p, id), targets: targets(p, id) }; }); }
         if (s.phase === 'openCall') { y.pass = true; y.call = o.lead.filter(i => i !== p); }
-        if (s.phase === 'respond') { y.pass = true; y.call = a.proven ? [] : [a.by]; y.block = a.targets.includes(p) ? blockers(a.god) : []; }
+        if (s.phase === 'respond') { y.pass = true; y.call = a.proven ? [] : [a.by]; y.block = a.targets.includes(p) ? guards(a.god) : []; }
         if (s.phase === 'blockCall') { y.pass = true; y.call = [a.block.p]; }
         if (s.phase === 'redirect') { y.pass = true; y.block = ['athena']; }
         if (s.phase === 'apollo') y.top = s.deck.slice(0, 2);
@@ -325,7 +331,8 @@
   }
 
   // opt.hadesOnce: each player may resurrect only once a game (off = Nic's rules). opt.obols: how many to start with
-  const create = (names, seed, opt) => make({ opt: opt || {}, seed: seed === undefined ? (Math.random() * 4294967296) | 0 : seed | 0, count: 0, todo: [], wait: [], players: names.map(name => ({ name, hand: [], down: [], obols: opt && opt.obols >= 0 ? opt.obols : START, shown: [], claims: [] })) });
-  root.OW = { GODS, COMMON, IDS, card, blockers, create, load: json => make(JSON.parse(json)) };
+  // opt.out: gods left out of this game, such as ['athena']
+  const create = (names, seed, opt) => { let gods = IDS.filter(g => !((opt || {}).out || []).includes(g)); if (gods.length < LEAST) gods = IDS.slice(); return make({ gods, copies: copies(gods.length, names.length), opt: opt || {}, seed: seed === undefined ? (Math.random() * 4294967296) | 0 : seed | 0, count: 0, todo: [], wait: [], players: names.map(name => ({ name, hand: [], down: [], obols: opt && opt.obols >= 0 ? opt.obols : START, shown: [], claims: [] })) }); };
+  root.OW = { GODS, COMMON, IDS, LEAST, card, blockers, copies, create, load: json => make(JSON.parse(json)) };
   if (typeof module !== 'undefined') module.exports = root.OW;
 })(typeof window !== 'undefined' ? window : globalThis);

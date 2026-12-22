@@ -53,7 +53,15 @@ const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c) bad++; };
   await p.evaluate(() => { window.OW_TEST_SPEED = .02; const s = OWScreen.game.s; s.players.forEach((x, i) => { if (i > 1) { x.down.push(...x.hand.splice(0)); x.out = true; } }); s.players[1].down.push(...s.players[1].hand.splice(0, 2)); });
   for (let i = 0; i < 2000 && !(await p.$('[data-again]')); i++) { await p.evaluate(() => { const b = [...document.querySelectorAll('#stage button:not(:disabled):not([data-back])')]; if (b.length) b[Math.floor(Math.random() * b.length)].click(); }); await p.waitForTimeout(15); }
   await p.click('[data-again]'); ok(await p.evaluate(() => OWScreen.game.s.players.map(x => x.obols).join()) === '7,7,7,7', 'Play again uses changed settings');
-  await t.click('[data-normal]'); await p.reload(); ok(JSON.stringify(await p.evaluate(() => OWSettings.read())) === '{"timer":true,"turn":30,"answer":10,"pause":2,"players":4,"obols":4,"hadesOnce":false}', 'back to normal');
+  await t.click('[data-normal]'); await p.reload(); ok(JSON.stringify(await p.evaluate(() => OWSettings.read())) === '{"timer":true,"turn":30,"answer":10,"pause":2,"players":4,"obols":4,"hadesOnce":false,"out":[]}', 'back to normal');
+  // gods left out
+  for (const x of ['athena', 'hera', 'apollo', 'hephaestus', 'hades', 'hermes']) await t.uncheck(`[data-god=${x}]`); await put('players', '6');
+  await t.click('[data-god=zeus]'); ok(await t.isChecked('[data-god=zeus]') && /at least 7/.test(await t.textContent('[data-said]')), 'cannot go below seven gods');
+  console.log('     says:', await t.textContent('[data-fx]')); await t.locator('fieldset').screenshot({ path: `${OUT}/ow-gods-out.png` });
+  await p.reload(); await p.evaluate(() => { window.OW_TEST_SPEED = .02; }); await p.screenshot({ path: `${OUT}/ow-setup-out.png` }); await p.click('#go'); let shown = '', end = false;
+  for (let i = 0; i < 3000 && !end; i++) { const h = await p.evaluate(() => { const s = document.getElementById('stage'), h = document.getElementById('game').innerText + [...s.querySelectorAll('button')].map(b => b.dataset.v).join(' '), b = [...s.querySelectorAll('button:not(:disabled):not([data-back])')]; if (s.querySelector('[data-again]')) return ''; if (b.length) b[Math.floor(Math.random() * b.length)].click(); return h; }); if (!h) end = true; else shown += h; await p.waitForTimeout(12); }
+  ok(end, 'a 6-player game with six gods out plays to the end'); ok(!/athena|hera\b|apollo|hephaestus|hades|hermes/i.test(shown) && /ares/i.test(shown), 'the six never appear'); ok(!p.errs.length, 'no errors ' + p.errs);
+  await t.click('[data-normal]'); ok(await t.locator('[data-god]:checked').count() === 13 && await p.evaluate(() => OWSettings.read().out.length) === 0, 'Back to normal ticks all thirteen');
   await t.click('[data-y=all]'); ok(await t.locator('.res a').count() > 5, 'All booklets still works'); await t.click('[data-y=y12]'); ok(await t.locator('#tabs button').count() > 4 && !terr.length, 'year tabs still work ' + terr);
   await br.close(); console.log(bad ? bad + ' FAILED' : 'all good'); process.exit(bad ? 1 : 0);
 })();

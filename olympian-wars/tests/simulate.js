@@ -7,16 +7,17 @@ let bad = 0, endless = 0; const must = (c, m) => { if (!c) { bad++; if (bad < 10
 let seed = 7; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
 function whole(g) {   // the cards must always add up
   const all = g.s.deck.concat(...g.s.players.map(p => p.hand.concat(p.down))).sort().join();
-  must(all === OW.IDS.flatMap(x => [x, x]).sort().join(), 'cards'); must(g.s.players.every(p => p.obols >= 0 && p.hand.length + p.down.length === 3), 'counts');
+  must(all === g.s.gods.flatMap(x => Array(g.s.copies).fill(x)).sort().join(), 'cards'); must(g.s.players.every(p => p.obols >= 0 && p.hand.length + p.down.length === 3), 'counts');
 }
 function game(names, opt = {}) {
-  let g = OW.create(names, Math.floor(rnd() * 4e9), RULE); const deal = g.s.players.map(p => p.hand.slice()), ev = []; let steps = 0, windows = 0, ph = '';
+  let g = OW.create(names, Math.floor(rnd() * 4e9), opt.rule || RULE); const deal = g.s.players.map(p => p.hand.slice()), ev = []; let steps = 0, windows = 0, ph = '';
   while (g.s.phase !== 'over') {
     if (++steps > 5000) { endless++; return null; }
     const w = g.waiting(); must(w.length > 0, 'stuck in ' + g.s.phase); if (!w.length) return null;
     const p = w[Math.floor(rnd() * w.length)];
     if (g.s.phase + g.s.count !== ph) { ph = g.s.phase + g.s.count; windows++; }
     const v = g.view(p); must(!v.players.some(x => x.hand), 'leak');
+    const no = opt.rule ? opt.rule.out : []; must(!JSON.stringify([v.can, v.hand]).match(new RegExp('"(' + (no.join('|') || 'none') + ')"')), 'a god left out is offered');
     const m = opt.auto && rnd() < opt.auto ? g.auto(p) : AI.decide(v, names[p], rnd);
     must(g.act(p, m), 'illegal ' + JSON.stringify(m) + ' in ' + g.s.phase); if (opt.check) { whole(g); if (rnd() < .05) g = OW.load(g.save()); }
     ev.push(...g.take());
@@ -24,7 +25,12 @@ function game(names, opt = {}) {
   return { g, deal, ev, windows };
 }
 for (let i = 0; i < 1500; i++) game(['Odysseus', 'Cassandra', 'Ajax', 'Achilles', 'Penelope', 'Plain'].slice(0, 3 + i % 4), { check: 1, auto: i % 2 ? .2 : 0 });
-console.log('Rule check over 1500 games:', bad ? bad + ' problems' : 'no problems');
+for (let i = 0; i < 1500; i++) {   // any 0 to 5 gods left out, any table size
+  const out = OW.IDS.slice().sort(() => rnd() - .5).slice(0, i % 6), n = 3 + i % 4, r = game(['Odysseus', 'Cassandra', 'Ajax', 'Achilles', 'Penelope', 'Plain'].slice(0, n), { check: 1, auto: i % 3 ? 0 : .2, rule: { out } });
+  if (r) must(r.g.s.gods.length === 13 - out.length && !r.ev.some(e => out.includes(e.god)), 'left-out god turned up');
+}
+must(!endless, 'a game never ended'); console.log('Games that never ended:', endless); endless = 0;
+console.log('Rule check over 3000 games:', bad ? bad + ' problems' : 'no problems');
 for (const n of [3, 4, 5, 6]) {
   const turns = [], wins = {}, held = {}, use = {}, lead = [0, 0], fo = [0, 0]; let blocks = 0, W = 0;
   for (let i = 0; i < N; i++) {
