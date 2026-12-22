@@ -98,10 +98,10 @@ quiz According to Scullard, what did the Gracchi bring on? | The revolution that
 ?+ How did Sulla rob Marius of glory (Source 1), and why would this matter later?
 = Jugurtha surrendered to Sulla, not to Marius. This made them personal enemies, and later they fought each other for power in Rome.
 + I mentioned Jugurtha’s surrender ;; I mentioned the later conflict
-?+ Why was Marius elected consul against the lex Villia Annalis?
+?+ Why was Marius elected consul against the law on repeat consulships?
 = Germanic tribes were invading Italy and the Senate’s generals had been beaten. The people wanted the best general, even though the law said that he had to wait ten years.
 + I mentioned the Germanic tribes ;; I said why they wanted Marius
-? How did Marius break the lex Villia Annalis, and why did the people allow it?
+? How did Marius break the law on repeat consulships, and why did the people allow it?
 = The law said that a man could not hold the consulship twice within ten years, but Marius was elected year after year. The people allowed it because Germanic tribes were threatening Italy, and other commanders had been defeated.
 + I explained the ten-year rule ;; I said he was consul year after year ;; I mentioned the German threat
 ?+ What does Plutarch mean by “like an instrument of war in time of peace”?
@@ -170,7 +170,7 @@ quiz According to Scullard, what did the Gracchi bring on? | The revolution that
 quiz What does _novus homo_ mean? | A new man | A young soldier ;; A freed slave ;; A foreign ally | Marius was one. | Marius and Numidia
 quiz What did Marius change about joining the army? | Soldiers no longer needed to own land | Soldiers had to be Italian allies ;; Soldiers served for only one year ;; Soldiers were chosen by the Senate | They became known as _muli Mariani_. | Marius and Numidia
 quiz Who accepted Jugurtha’s surrender? | Sulla | Marius ;; Metellus ;; Pompey | This took some of the glory from Marius. | Marius and Numidia
-quiz What did the _lex Villia Annalis_ limit? | How often a man could be consul | How much land a man could own ;; How many slaves a man could free ;; How long a war could last | There had to be ten years between consulships. | Marius and Italy
+quiz What did the law that Marius broke limit? | How often a man could be consul | How much land a man could own ;; How many slaves a man could free ;; How long a war could last | There had to be ten years between consulships. | Marius and Italy
 quiz What did Sulla do when he lost the eastern command? | Marched on Rome | Left for Spain ;; Appealed to the Senate ;; Retired to his villa | No general was supposed to do this. | Marching on Rome
 quiz How many times was Marius elected consul? | Seven | Two ;; Three ;; Five | He died only days after his last consulship began. | Marching on Rome
 quiz What were proscriptions? | Lists of people to be killed | Laws about land ;; Payments to soldiers ;; Trials in the Forum | Some people were listed only for their property. | A new Rome
