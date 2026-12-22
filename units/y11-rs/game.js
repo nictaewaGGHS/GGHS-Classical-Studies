@@ -15,15 +15,15 @@
   // week: a rough weekly food bill in sesterces (HS). foods: what you would get. Prices are a rough guide from Pompeii around AD 79
   // (1 sesterce = 4 asses; wheat about 3 HS a modius) and from Cato, Plutarch and Suetonius (src).
   const RANKS = [
-    { id: 'servus', name: 'Servus', en: 'slave', at: 0, sym: '⛓', about: 'You belong to a master and have no rights of your own. Save your peculium (your own money) and serve well: freedom may be the reward (3.1–3.3).',
+    { id: 'servus', name: 'Serva', en: 'slave', at: 0, sym: '⛓', about: 'You belong to a master and have no rights of your own. Save your peculium (your own money) and serve well: freedom may be the reward (3.1–3.3).',
       week: 'about 3 HS a week', foods: ['Wheat ration (about 4 modii a month)', 'Puls (wheat porridge)', 'Windfall olives', 'Fish-pickle dregs', 'Salt', 'Sour wine (lora)'], src: 'Cato, On Agriculture 56–58' },
-    { id: 'libertus', name: 'Libertus', en: 'freedperson', at: 45, sym: '✦', about: 'Manumitted! You can vote, but you cannot stand for office or join the equestrian or senatorial orders. Your old master is now your patron: you owe him obsequium and operae (4.1).',
+    { id: 'libertus', name: 'Liberta', en: 'freedwoman', at: 45, sym: '✦', about: 'Manumitted! Freedpersons could not stand for office or join the equestrian or senatorial orders, and your old master is now your patron: you owe him obsequium and operae (4.1).',
       week: 'about 8 HS a week', foods: ['Bakery loaf (2 asses)', 'Lentils', 'Chickpeas', 'Onions', 'Cheap wine from the bar (1 as a cup)'], src: 'Pompeii bar notice' },
-    { id: 'plebeius', name: 'Plebeius', en: 'free-born citizen', at: 90, sym: 'P', about: 'The stain of slavery lasted only one generation. Your family’s next generation is born free: citizens who owe the patron nothing and can run for office (4.1).',
-      week: 'about 10 HS a week', foods: ['Free grain from the state grain dole', 'Puls (wheat porridge)', 'Cabbage', 'Garlic and onions', 'Cheese', 'Pork sausage (festivals only)'] },
+    { id: 'plebeius', name: 'Plebeia', en: 'free-born citizen', at: 90, sym: 'P', about: 'The stain of slavery lasted only one generation. Your family’s next generation is born free: citizens who owe the patron nothing and can run for office (4.1).',
+      week: 'about 10 HS a week', foods: ['Free grain from the state dole (it goes to the men of the family)', 'Puls (wheat porridge)', 'Cabbage', 'Garlic and onions', 'Cheese', 'Pork sausage (festivals only)'] },
     { id: 'eques', name: 'Eques', en: 'equestrian', at: 135, sym: '♘', about: 'Your family has land or income worth 400,000 sesterces. You wear the narrow purple stripe and can grow rich in business (2.3).',
       week: 'about 100 HS a week', foods: ['Fresh fish', 'Roast pork', 'White bread', 'Figs and honey', 'Garum (fish sauce)', 'Falernian wine (4 asses a cup)'], src: 'Pompeii bar notice' },
-    { id: 'patricius', name: 'Patricius', en: 'patrician', at: 180, sym: '❦', about: 'Patricians were born, not made. But emperors such as Augustus and Claudius could raise a family to patrician rank, so the emperor has done you a favour (2.1).',
+    { id: 'patricius', name: 'Patricia', en: 'patrician', at: 180, sym: '❦', about: 'Patricians were born, not made. But emperors such as Augustus and Claudius could raise a family to patrician rank, so the emperor has done you a favour (2.1).',
       week: 'about 300 HS a week', foods: ['Eggs to start', 'Honeyed dormice', 'Sow’s udder', 'Roast hare', 'Stuffed dates', 'Apples to finish'], src: '“From the egg to the apples” (Horace)' },
     { id: 'quaestor', name: 'Quaestor', en: 'first office', at: 225, sym: 'Q', about: 'First step on the cursus honorum: one of 20 quaestors who look after Rome’s money, with automatic entry to the Senate (2.2).',
       week: 'about 500 HS a week', foods: ['Roast boar', 'Stuffed thrushes', 'Sea bream', 'Honey cakes', 'Plenty extra for your clients (2.4)'] },
@@ -36,50 +36,50 @@
     { id: 'proconsul', name: 'Proconsul', en: 'governor', at: 450, sym: '♛', about: 'Sent out to govern a province, sometimes with a large army. The top of the ladder, and your family’s dignitas is secure (2.2).',
       week: 'about 200,000 HS a dinner', foods: ['Whatever you like', 'Fish from your own fish ponds', 'Exotic birds', 'A dinner in your “Apollo room”'], src: 'Lucullus’ Apollo-room dinner cost 50,000 drachmas, about 200,000 HS (Plutarch, Lucullus 41)' }
   ];
-  // Marriage prospects: a joke detail. Each set opens at a rank. The bonus is small on purpose, so the work still does the climbing.
-  // bust: which drawn portrait bust to show (bust() below: original drawings in the style of Roman hairstyles, not real people).
+  // Marriage prospects: a joke detail (the players are girls, so every prospect is a man). Each set opens at a rank.
+  // The bonus is small on purpose, so the work still does the climbing. bust: which drawn bust to show (bust() below).
   const MARRY = [
     { id: 'm1', at: 'libertus', title: 'Now you are free to marry',
       why: 'As a slave you could only live in contubernium, an unofficial union. Now you can marry under Roman law (4.1). Your prospects:',
       opts: [
-        { id: 'baker', bust: 'bun', name: 'Fortunata', label: 'The baker’s widow, who smells permanently of warm bread', bonus: 5, note: 'You will never pay 2 asses for a loaf again. Your patron sends his congratulations, and his laundry.' },
-        { id: 'first', bust: 'plain', name: 'Prima', label: 'A freedwoman from your old household, who reminds everyone she was freed first', bonus: 5, note: 'She was. She was freed in a will, which she says is the classy way (4.1).' },
-        { id: 'bar', bust: 'scarf', name: 'Asellina', label: 'The woman who runs the bar where wine costs 1 as', bonus: 5, note: 'A real bar-keeper called Asellina painted election notices on her wall in Pompeii. Your wine is now free. Your liver is worried.' }
+        { id: 'partner', bust: 'manbeard', name: 'Felix', label: 'Your partner from slavery, freed at the same time as you', bonus: 5, note: 'Some masters freed slaves so that they could marry (4.1). After years of contubernium, it is finally official.' },
+        { id: 'baker', bust: 'man', name: 'Eurysaces', label: 'A freedman baker who has already built his tomb in the shape of a bread oven', bonus: 5, note: 'A real one! The tomb of Eurysaces the freedman baker still stands in Rome. Romantic dinners are always bread.' },
+        { id: 'boaster', bust: 'manfat', name: 'Trimalchio', label: 'A rich freedman who never stops telling you how rich he is', bonus: 5, note: 'Named after the show-off freedman in Petronius’ novel, who has a clock and a trumpeter in his dining room so he knows how much of his life has gone.' }
       ] },
     { id: 'm2', at: 'plebeius', title: 'A match in the neighbourhood',
-      why: 'Marriages were arranged by the two families for social or financial gain, and the bride came with a dowry (G3.2).',
+      why: 'Marriages were arranged by the two families for social or financial gain, and you would bring a dowry (G3.2).',
       opts: [
-        { id: 'garum', bust: 'bun', name: 'Umbricia', label: 'The fishmonger’s daughter: the dowry is three jars of garum', bonus: 5, note: 'Fish sauce was a luxury, so this is a real dowry. Nobody visits you in summer.' },
-        { id: 'fuller', bust: 'plain', name: 'Fullonia', label: 'The fuller’s daughter: her family cleans togas with urine', bonus: 5, note: 'True: fullers really did. Your toga has never been whiter, and the family business has never smelt worse.' },
-        { id: 'gladfan', bust: 'scarf', name: 'Vibia', label: 'A girl who sighs over the gladiator Celadus', bonus: 5, note: 'A Pompeii graffito calls the gladiator Celadus “the girls’ heart-throb”. You will be second best, but you will get free seats.' }
+        { id: 'fish', bust: 'manbeard', name: 'Umbricius', label: 'A fishmonger: a lovely man who smells permanently of garum', bonus: 5, note: 'Fish sauce was a luxury, so the family is doing well. Nobody visits you in summer.' },
+        { id: 'fuller', bust: 'man', name: 'Fullo', label: 'A fuller, whose family cleans togas with urine', bonus: 5, note: 'True: fullers really did. Your clothes have never been whiter, and the house has never smelt worse.' },
+        { id: 'glad', bust: 'mancurly', name: 'Celadus', label: 'Celadus the gladiator, “the girls’ heart-throb”', bonus: 5, note: 'A real Pompeii graffito. Gladiators were famous but infamis (disgraced): your mother faints, but you get free seats at the games.' }
       ] },
     { id: 'm3', at: 'eques', title: 'Money is calling',
       why: 'The dowry stays “in the husband’s possession”, and it is in the interest of the state that dowries are safe (Digest 23.3.1–2).',
       opts: [
-        { id: 'tax', bust: 'curls', name: 'Publicia', label: 'A tax-collector’s daughter: dowry one million sesterces, conversation none', bonus: 5, note: 'You are now rich enough for the Senate (800,000 HS) with change to spare. Dinner is very quiet.' },
-        { id: 'poet', bust: 'bun', name: 'Postumia', label: 'A senator’s daughter who writes love poems like Sulpicia', bonus: 5, note: 'They are mostly about someone else (G3.4). Her father is impressed with your 400,000 sesterces.' },
-        { id: 'widow', bust: 'veil', name: 'Aemilia', label: 'A rich widow with three villas, who keeps outliving her husbands', bonus: 5, note: 'Remember the 10 months of mourning before a widow could remarry (G3.1)? She has done it three times. Taste your food carefully.' }
+        { id: 'tax', bust: 'manfat', name: 'Publicius', label: 'A tax-collector worth one million sesterces. Conversation: none', bonus: 5, note: 'He is rich enough for the Senate (800,000 HS) with change to spare. Dinner is very quiet, apart from the chewing.' },
+        { id: 'poet', bust: 'mancurly', name: 'Lucius', label: 'A young poet who writes love poems about you. Badly', bonus: 5, note: 'He rhymes your name with “Vesuvius”. His father is impressed by your family’s 400,000 sesterces.' },
+        { id: 'sailor', bust: 'manbeard', name: 'Navius', label: 'A wine merchant who is away at sea eleven months a year', bonus: 5, note: 'Honestly, perfect. As matrona you run the household while he is away (G3.3), and the wine is free.' }
       ] },
     { id: 'm4', at: 'patricius', title: 'Into the old families',
-      why: 'Marriage tended to be arranged by the parents, for influence and connection. Patrician brides brought ancient names (G3.2).',
+      why: 'Marriage was arranged for influence and connection, and a patrician husband brings an ancient name (G3.2).',
       opts: [
-        { id: 'aeneas', bust: 'diadem', name: 'Cornelia', label: 'A patrician girl whose family tree goes back to Aeneas, and she will tell you every branch', bonus: 10, note: 'Pliny calls a match good because “his is a patrician domus” (Letters 6.26). You have now heard about Aeneas 400 times.' },
-        { id: 'hair', bust: 'curls', name: 'Flavia', label: 'A girl whose curls take four slaves three hours every morning', bonus: 10, note: 'Tall rows of curls were the fashion in the Flavian period. Breakfast is at noon.' },
-        { id: 'vestal', bust: 'veil', name: 'Rubria', label: 'A retired Vestal Virgin, free to marry at last after 30 years', bonus: 10, note: 'True: Vestals served for 30 years and could then marry, though few did. She keeps checking the kitchen fire.' }
+        { id: 'oldfat', bust: 'manoldfat', name: 'Appius', label: 'An old, fat patrician whose family tree goes back to Aeneas, and he will tell you every branch', bonus: 10, note: 'Husbands could be “considerably older” for political reasons (G3.4). He snores like a war elephant and has eaten all the dormice.' },
+        { id: 'widower', bust: 'manold', name: 'Servius', label: 'A patrician widower with six children who all need new sandals', bonus: 10, note: 'Sons to carry on the family were the point of marriage (G3.2). Good news: he already has plenty.' },
+        { id: 'flamen', bust: 'manpriest', name: 'Quintus', label: 'The priest of Jupiter, who may not ride a horse or touch raw meat', bonus: 10, note: 'True rules for the flamen Dialis (Aulus Gellius 10.15), and he cannot divorce. You are doing all the cooking, forever.' }
       ] },
     { id: 'm5', at: 'praetor', title: 'A marriage for your career',
-      why: 'For political reasons, the husband could be much older than his bride, and the elite divorced and remarried for advantage (G3.4).',
+      why: 'The elite divorced and remarried for political advantage, and a husband could be much older than his wife (G3.4).',
       opts: [
-        { id: 'stay', bust: 'bun', name: 'Your wife', label: 'Stay with your wife and win a name for fides', bonus: 10, note: 'Pliny praised his wife Calpurnia as a model of pietas (Letters 4.19). Your rivals call you boring. Your wife calls you sensible.' },
-        { id: 'consul', bust: 'curls', name: 'Julia', label: 'A consul’s daughter, whose father has married her off four times already', bonus: 10, note: 'Political marriages could be short. Her last three husbands send you a sympathy card.' },
-        { id: 'niece', bust: 'diadem', name: 'Antonia', label: 'The emperor’s niece. He has not asked you; he has told you', bonus: 10, note: 'Augustus made Tiberius divorce the wife he loved to marry Julia. Say yes.' }
+        { id: 'stay', bust: 'man', name: 'Your husband', label: 'Stay with your husband and win a name for fides', bonus: 10, note: 'Pliny praised a wife who was a model of pietas and loved her husband (Letters 4.19). Your rivals call you boring. He calls you sensible.' },
+        { id: 'twice', bust: 'manold', name: 'Gnaeus', label: 'A former consul three times your age, who has been married four times', bonus: 10, note: 'Political marriages could be short. His last four wives send you a sympathy card.' },
+        { id: 'nephew', bust: 'manwreath', name: 'Drusus', label: 'The emperor’s nephew. The emperor has not asked you; he has told you', bonus: 10, note: 'Augustus made Tiberius divorce the wife he loved to marry Julia. Say yes.' }
       ] },
     { id: 'm6', at: 'consul', title: 'Your daughter’s turn',
-      why: 'Now you are the paterfamilias choosing a husband for your daughter, as Pliny helped his friends do (G2.2, G3.4).',
+      why: 'Now you choose a husband for your daughter. Catullus says a bride’s mother owns a third of the choice (G3.2), and Pliny helped his friends pick sons-in-law (G3.4).',
       opts: [
-        { id: 'scholar', bust: 'man', name: 'Fuscus', label: 'A young patrician who is “scholarly, well read and eloquent”', bonus: 10, note: 'Pliny’s words about Fuscus Salinator (Letters 6.26). He will bore your dinner guests, but beautifully.' },
+        { id: 'scholar', bust: 'mancurly', name: 'Fuscus', label: 'A young patrician who is “scholarly, well read and eloquent”', bonus: 10, note: 'Pliny’s words about Fuscus Salinator (Letters 6.26). He will bore your dinner guests, but beautifully.' },
         { id: 'general', bust: 'manbeard', name: 'Marcus', label: 'A general with a triumph, three scars and no small talk', bonus: 10, note: 'Military glory brings auctoritas (2.2). He salutes your daughter at breakfast.' },
-        { id: 'oldsen', bust: 'manold', name: 'Gaius', label: 'A very old, very rich senator, for the inheritance', bonus: 10, note: 'The booklet says husbands could be “considerably older” for political reasons (G3.4). Your daughter is not amused.' }
+        { id: 'oldsen', bust: 'manoldfat', name: 'Gaius', label: 'A very old, very rich senator, for the inheritance', bonus: 10, note: 'The booklet says husbands could be “considerably older” (G3.4). Your daughter is not amused, and neither are his nephews.' }
       ] }
   ];
   // Drawn marble portrait busts (original drawings, not photos of real people). Hairstyles follow Roman fashions.
@@ -94,14 +94,21 @@
       diadem: '<path d="M33 40c0-15 9-23 21-23s21 8 21 23c-4-7-11-11-21-11s-17 4-21 11z" fill="#d9d1c4" stroke="' + ln + '"/><path d="M37 27l17-9 17 9" fill="none" stroke="#b08a3a" stroke-width="4"/>',
       man: '<path d="M33 38c0-12 9-20 21-20s21 8 21 20c-3-5-6-7-8-7l-3 3-3-4-4 4-3-4-4 4-3-3c-3 0-6 2-9 7z" fill="#d9d1c4" stroke="' + ln + '"/>',
       manbeard: '<path d="M33 38c0-12 9-20 21-20s21 8 21 20c-4-5-11-8-21-8s-17 3-21 8z" fill="#d9d1c4" stroke="' + ln + '"/><path d="M36 50c2 14 9 20 18 20s16-6 18-20c-4 6-10 8-18 8s-14-2-18-8z" fill="#d9d1c4" stroke="' + ln + '"/>',
-      manold: '<path d="M34 36c2-6 6-9 10-10M74 36c-2-6-6-9-10-10" fill="none" stroke="' + ln + '" stroke-width="3"/><path d="M42 40q4-2 8 0M58 40q4-2 8 0M44 58q10 5 20 0" fill="none" stroke="' + ln + '"/>'
+      manold: '<path d="M34 40c1-7 5-11 9-12M74 40c-1-7-5-11-9-12" fill="none" stroke="' + ln + '" stroke-width="3"/><path d="M44 28q10-3 20 0M42 37q4-2 8 0M58 37q4-2 8 0M44 58q10 5 20 0" fill="none" stroke="' + ln + '"/>',
+      mancurly: '<g fill="#d9d1c4" stroke="' + ln + '">' + [38, 46, 54, 62, 70].map(x => '<circle cx="' + x + '" cy="24" r="5"/>').join('') + [42, 50, 58, 66].map(x => '<circle cx="' + x + '" cy="19" r="5"/>').join('') + '</g>',
+      manwreath: '<path d="M33 38c0-12 9-20 21-20s21 8 21 20c-4-5-11-8-21-8s-17 3-21 8z" fill="#d9d1c4" stroke="' + ln + '"/><g fill="#9aa56a" stroke="#5f6b3a">' + [36, 42, 48, 54, 60, 66, 72].map((x, i) => '<ellipse cx="' + x + '" cy="' + (30 - Math.sin(i / 6 * Math.PI) * 5) + '" rx="4" ry="2.4" transform="rotate(-25 ' + x + ' 28)"/>').join('') + '</g>',
+      manpriest: '<path d="M33 32q21-14 42 0v4H33z" fill="#d9d1c4" stroke="' + ln + '"/><path d="M54 18v-10" stroke="' + ln + '" stroke-width="3"/><circle cx="54" cy="7" r="3" fill="#d9d1c4" stroke="' + ln + '"/>',
+      manfat: '<path d="M30 40c0-13 10-21 24-21s24 8 24 21c-5-6-13-9-24-9s-19 3-24 9z" fill="#d9d1c4" stroke="' + ln + '"/>',
+      manoldfat: '<path d="M30 42c1-7 5-11 9-12M78 42c-1-7-5-11-9-12" fill="none" stroke="' + ln + '" stroke-width="3"/><path d="M44 28q10-3 20 0" fill="none" stroke="' + ln + '"/>'
     }[kind] || '';
-    const face = kind === 'manold' ? '<path d="M38 52q-2 10 4 14" fill="none" stroke="' + ln + '"/>' : '';
+    const fat = /fat/.test(kind);
+    const face = (/old/.test(kind) ? '<path d="M38 50q-2 10 4 14M70 50q2 10-4 14" fill="none" stroke="' + ln + '"/>' : '')
+      + (fat ? '<path d="M38 60q16 14 32 0M42 66q12 8 24 0" fill="none" stroke="' + ln + '" stroke-width="1.5"/>' : '');
     return '<svg viewBox="0 0 108 120" width="120" height="133" aria-hidden="true">'
       + '<rect x="30" y="104" width="48" height="12" rx="2" fill="' + sh + '" stroke="' + ln + '"/><rect x="40" y="96" width="28" height="9" fill="' + sh + '" stroke="' + ln + '"/>'
       + '<path d="M14 98c4-16 18-24 40-24s36 8 40 24z" fill="' + m + '" stroke="' + ln + '"/><path d="M30 80q24 14 48 0M40 77q14 10 28 0" fill="none" stroke="' + sh + '" stroke-width="2"/>'
       + '<rect x="46" y="60" width="16" height="18" fill="' + m + '" stroke="' + ln + '"/>'
-      + '<ellipse cx="54" cy="44" rx="20" ry="24" fill="' + m + '" stroke="' + ln + '"/>'
+      + '<ellipse cx="54" cy="' + (fat ? 46 : 44) + '" rx="' + (fat ? 27 : 20) + '" ry="' + (fat ? 26 : 24) + '" fill="' + m + '" stroke="' + ln + '"/>'
       + '<path d="M45 42q3-2 6 0M57 42q3-2 6 0M54 44v9l-3 2M49 60q5 3 10 0" fill="none" stroke="' + ln + '" stroke-width="1.5"/>'
       + face + hair + '</svg>';
   }
@@ -208,7 +215,7 @@
       + `<section class="dg-card"><h2>Where your dignitas comes from</h2><table class="dg-tbl">`
       + s.parts.map(p => `<tr><td>${esc(p.what)}${p.each && p.n > 1 ? ` <span class="dg-msg">(${p.n} × ${p.each})</span>` : ''}</td><td>${p.n * p.each}</td></tr>`).join('')
       + `<tr><td><b>Total</b></td><td>${s.total}</td></tr></table>`
-      + `<div class="dg-note">Only you and your teacher can see this. There is no leaderboard, and you never lose dignitas. Only men could hold office in Rome: in this game you climb as a Roman family would, generation by generation. Food prices are a rough guide. Sample: your marriage choices are saved on this device only.</div></section>`;
+      + `<div class="dg-note">Only you and your teacher can see this. There is no leaderboard, and you never lose dignitas. Roman women could not hold these offices: this game bends history so that you can climb the whole ladder. Food prices are a rough guide. Sample: your marriage choices are saved on this device only.</div></section>`;
     box.insertAdjacentHTML('beforeend', `<section class="dg-card" id="dg-try"><h2>Try it</h2><p class="dg-msg">Drag to see each rank and try the marriage prospects. This is pretend: it doesn’t change your real dignitas.</p>`
       + `<input type="range" id="dg-range" min="0" max="500" step="10" value="${preview != null ? preview : real}" style="width:100%" aria-label="Pretend dignitas">`
       + `<div class="row" style="margin-top:8px"><span id="dg-rv" class="dg-msg">${preview != null ? 'Pretend dignitas: ' + preview : 'Showing your real dignitas'}</span>`
