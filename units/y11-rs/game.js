@@ -165,7 +165,13 @@
 .dg-lad li>div{flex:1;min-width:0}.dg-lad li b{font:400 21px Georgia,serif}.dg-lad li .at{margin-left:auto;font-size:14px;color:#5a4636;white-space:nowrap}.dg-lad li p{margin:2px 0 0;font-size:15px;color:#3a2e26}
 .dg-lad li:not(.done) p{color:#8a7a6a}
 .dg-tbl{width:100%;border-collapse:collapse;font-size:16px}.dg-tbl td{padding:6px 4px;border-bottom:1px solid #e3d6c2}.dg-tbl td:last-child{text-align:right;font-weight:700}
-.dg-m{border:2px solid #e3d6c2;border-radius:12px;padding:12px 14px;margin:12px 0;background:#fff}.dg-m.locked{background:#f6f1e8}.dg-hid{display:flex;flex-direction:column;align-items:center;gap:7px;padding:10px 12px 14px;border-radius:12px;border:2px dashed #b9a88f;background:#efe6d6;user-select:none}.dg-hid i{display:block;height:11px;width:90%;border-radius:6px;background:#d6cab8}.dg-m .lk{font:700 13px Arial,sans-serif;background:#140e0b;color:#f3ecdc;border-radius:999px;padding:3px 10px;margin-left:8px;vertical-align:middle}.dg-m .lkw{color:#3a2e26}.dg-m .lkw a{color:#8a4a1c;font-weight:700}
+.dg-m{border:2px solid #e3d6c2;border-radius:12px;padding:12px 14px;margin:12px 0;background:#fff}.dg-m.locked{background:#f6f1e8}.dg-back{min-height:250px;justify-content:center;background:repeating-linear-gradient(45deg,#140e0b 0 10px,#2a1f18 10px 20px)!important;color:#f3ecdc!important;border:3px solid #cf7a3c!important}.dg-back .bk{display:block;line-height:0;opacity:.85}.dg-back .bk b{display:none}.dg-back:hover,.dg-back:focus-visible{transform:translateY(-4px);outline:3px solid #cf7a3c;outline-offset:2px}
+.dg-face{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:10px 12px;border-radius:12px;border:2px solid #b9a88f;background:#fff;font-size:15px;line-height:1.35}.dg-face b{font:400 20px Georgia,serif}.dg-face em{font-style:normal;font-size:14px;font-weight:700;border-radius:999px;padding:2px 10px;background:#f0d9b5;color:#8a4a1c}
+.dg-face.mine{border:3px solid #cf7a3c;background:#fff3e2;box-shadow:0 0 0 3px #140e0b}.dg-face.missed{opacity:.75}.dg-face .miss{font-size:13px;font-weight:700;color:#5a4636}.dg-face .wed{color:#8a4a1c;font-weight:700}
+.flip .dg-face{animation:dgflip .6s ease both}.flip .dg-face.missed{animation-delay:.5s}@keyframes dgflip{from{transform:perspective(600px) rotateY(90deg)}to{transform:perspective(600px) rotateY(0)}}
+@media (prefers-reduced-motion:reduce){.flip .dg-face{animation:none}.dg-back:hover,.dg-back:focus-visible{transform:none}}
+.dg-m .stayb{display:inline-block;width:auto;padding:8px 16px;border-radius:999px;border:2px solid #140e0b;background:#fffaf2;font:700 15px Arial,sans-serif;cursor:pointer}
+.dg-hid{display:flex;flex-direction:column;align-items:center;gap:7px;padding:10px 12px 14px;border-radius:12px;border:2px dashed #b9a88f;background:#efe6d6;user-select:none}.dg-hid i{display:block;height:11px;width:90%;border-radius:6px;background:#d6cab8}.dg-m .lk{font:700 13px Arial,sans-serif;background:#140e0b;color:#f3ecdc;border-radius:999px;padding:3px 10px;margin-left:8px;vertical-align:middle}.dg-m .lkw{color:#3a2e26}.dg-m .lkw a{color:#8a4a1c;font-weight:700}
 .dg-m .chosen.just{box-shadow:0 0 0 4px #cf7a3c}.dg-m .wed{display:block;color:#e08a4c;font-weight:700;margin-bottom:4px}.dg-m .undo{margin-top:8px;background:#f3ecdc;color:#140e0b;border:0;border-radius:999px;padding:5px 12px;font:700 14px Arial,sans-serif;cursor:pointer;width:auto;display:inline-block}
 .dg-m h3{margin:0 0 4px;font:400 21px Georgia,serif}.dg-m .why{font-size:15px;color:#5a4636;margin:0 0 8px}
 .dg-opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
@@ -205,6 +211,32 @@
   // ---- the full page (dignitas/index.html)
   const foodBox = r => `<div class="dg-food"><b>🍞 What you eat this week</b> <span class="dg-msg">(food costs ${esc(r.week)})</span><ul>${r.foods.map(f => `<li>${esc(f)}</li>`).join('')}</ul>${r.src ? `<small>From ${esc(r.src)}.</small>` : ''}</div>`;
   let real = 0, justPicked = null, hashDone = false;
+  // ---- marriage as a card game: an open set shows its husbands face down, in a shuffled order. Click one and he is yours.
+  // "Stay with your husband" (set m5) is a separate choice made before you turn a card. Then every card turns over.
+  const decks = {};
+  function deck(m) {
+    if (!decks[m.id]) { const a = m.opts.filter(o => o.id !== 'stay'); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } decks[m.id] = a; }
+    return decks[m.id];
+  }
+  const face = (o, cls, tag) => `<div class="dg-face ${cls}"><span class="bz">${bust(o.bust)}</span>${tag}<b>${esc(o.name)}</b><span>${esc(o.label)}</span><em>+${o.bonus} dignitas</em></div>`;
+  function setHtml(m, ri, pk) {
+    const need = RANKS.find(x => x.id === m.at), ok = RANKS.indexOf(need) <= ri, got = m.opts.find(o => o.id === pk[m.id]), just = justPicked === m.id;
+    const pretendNote = preview != null ? ' (pretend)' : '';
+    let h = `<div class="dg-m${ok ? '' : ' locked'}" id="dg-${m.id}"><h3>${esc(m.title)}${ok ? '' : ' <span class="lk">🔒 Locked</span>'}</h3>`
+      + (ok ? `<p class="why">${esc(m.why)}</p>` : `<p class="why lkw">These husbands open when you reach <b>${esc(need.name)}</b> (${need.at} dignitas). Want a look now? Use <a href="#dg-try">Try it</a>.</p>`);
+    if (!ok && !got) return h + `<div class="dg-opts" aria-label="${m.opts.length} husbands, hidden until this opens">` + m.opts.map(() => `<div class="dg-hid" aria-hidden="true"><span class="bz">${mystery()}</span><i style="width:55%"></i><i></i><i style="width:80%"></i><i style="width:40%"></i></div>`).join('') + `</div></div>`;
+    if (got) {  // turned over: your husband first, then the ones you missed
+      const others = m.opts.filter(o => o !== got && o.id !== 'stay');
+      return h + `<div class="dg-opts${just ? ' flip' : ''}" role="status">`
+        + face(got, 'mine', `<span class="wed">💍 ${got.id === 'stay' ? (just ? 'You stayed! ' : 'You stayed · ') : just ? 'Married! ' : 'Your husband · '}+${got.bonus} dignitas${pretendNote}</span>`)
+        + others.map(o => face(o, 'missed', '<span class="miss">You missed</span>')).join('') + `</div>`
+        + `<p class="dg-msg" style="margin:8px 0 0"><small>${esc(got.note)}</small></p>`
+        + (preview != null ? `<button type="button" class="undo" data-undo="${m.id}">Undo and shuffle again (Try it only)</button>` : '') + `</div>`;
+    }
+    const d = deck(m), stay = m.opts.find(o => o.id === 'stay');
+    return h + (stay ? `<p style="margin:0 0 8px"><button type="button" class="stayb" data-stay="${m.id}">${esc(stay.label)} (+${stay.bonus} dignitas)</button> <span class="dg-msg">or take a chance on a card:</span></p>` : `<p class="dg-msg" style="margin:0 0 8px">Pick a card. You can’t see who is behind it, and once you turn it over he is your husband.</p>`)
+      + `<div class="dg-opts">` + d.map((o, i) => `<button type="button" class="dg-back" data-m="${m.id}" data-c="${i}" aria-label="Face-down husband card ${i + 1} of ${d.length}"><span class="bk" aria-hidden="true">${mystery()}<b>?</b></span><span>Turn me over</span></button>`).join('') + `</div></div>`;
+  }
   function full(s) {
     const box = $('dg-full'); if (!box) return;
     const r = rankAt(s.total), ri = RANKS.indexOf(r), nx = RANKS[ri + 1], pk = picks();
@@ -214,19 +246,9 @@
       + `<h2>You are ${/^[AEIOU]/.test(r.name) ? 'an' : 'a'} ${esc(r.name)} <span class="dg-msg">(${esc(r.en)})</span></h2><div><b>${s.total}</b> dignitas` + (nx ? ` · ${nx.at - s.total} more to <b>${esc(nx.name)}</b>` : ' · the top of the ladder!') + `</div>`
       + `<div class="dg-pbar"><i style="width:${pct}%"></i></div><p style="margin:6px 0 0">${esc(r.about)}</p>`
       + foodBox(r) + `<div style="margin-top:10px">${ri > 0 ? husBtn(pk, '', false) : '<span class="dg-hus none"><span>💍 No husband: a slave cannot marry</span></span>'}</div></div></div></section>`
-      + `<section class="dg-card" id="dg-marry"><h2>Marriage prospects</h2><p class="dg-msg">Just for fun: new prospects turn up as your family rises. The worse the husband, the more dignitas he brings: status or happiness? Once you choose, it stays chosen.</p>`
+      + `<section class="dg-card" id="dg-marry"><h2>Marriage prospects</h2><p class="dg-msg">Just for fun: new prospects turn up as your family rises. The husbands are face-down cards: pick one and he is yours. The worse the husband, the more dignitas he brings, so it is a gamble. Once you turn a card, it stays turned.</p>`
       + (ri === 0 ? `<div class="dg-m"><h3>No prospects</h3><p class="why" style="margin:0">A slave cannot marry under Roman law: the best you can hope for is contubernium, an unofficial union that your master can break up by selling one of you (3.1–3.3). Earn your freedom first.</p></div>` : '')
-      + MARRY.map(m => {
-          const need = RANKS.find(x => x.id === m.at), ok = RANKS.indexOf(need) <= ri, got = m.opts.find(o => o.id === pk[m.id]);
-          const hi = Math.max(...m.opts.map(o => o.bonus)), lo = Math.min(...m.opts.map(o => o.bonus));  // labels are relative to the set
-          return `<div class="dg-m${ok ? '' : ' locked'}" id="dg-${m.id}"><h3>${esc(m.title)}${ok ? '' : ' <span class="lk">🔒 Locked</span>'}</h3>`
-            + (ok ? `<p class="why">${esc(m.why)}</p>` : `<p class="why lkw">These husbands open when you reach <b>${esc(need.name)}</b> (${need.at} dignitas). Want a look now? Use <a href="#dg-try">Try it</a>.</p>`)
-            + (got ? `<div class="chosen${justPicked === m.id ? ' just' : ''}"><span class="bz">${bust(got.bust)}</span><span>${justPicked === m.id ? `<span class="wed">💍 Married! +${got.bonus} dignitas${preview != null ? ' (pretend)' : ''}</span>` : ''}<b>${esc(got.name)}</b> · ${esc(got.label)} (+${got.bonus})<small>${esc(got.note)}</small>`
-              + (preview != null ? `<button type="button" class="undo" data-undo="${m.id}">Undo (Try it only)</button>` : '') + `</span></div>`
-              : !ok ? `<div class="dg-opts" aria-label="${m.opts.length} husbands, hidden until this opens">` + m.opts.map(() => `<div class="dg-hid" aria-hidden="true"><span class="bz">${mystery()}</span><i style="width:55%"></i><i></i><i style="width:80%"></i><i style="width:40%"></i></div>`).join('') + `</div>`
-              : `<div class="dg-opts">` + m.opts.map(o => `<button type="button" data-m="${m.id}" data-o="${o.id}"><span class="bz">${bust(o.bust)}</span><b>${esc(o.name)}</b><span>${esc(o.label)}</span><em class="b${o.bonus === hi ? 'hi' : o.bonus === lo ? 'lo' : 'mid'}">+${o.bonus} dignitas${o.bonus === hi ? ' · most status' : o.bonus === lo ? ' · least status' : ''}</em></button>`).join('') + `</div>`)
-            + `</div>`;
-        }).join('')
+      + MARRY.map(m => setHtml(m, ri, pk)).join('')
       + `</section>`
       + `<section class="dg-card"><h2>The ladder</h2><p class="dg-msg">From slave to proconsul. Your work on the Roman Society booklet pages moves you up.</p><ol class="dg-lad">`
       + RANKS.map((x, i) => `<li class="${i <= ri ? 'done' : ''}${i === ri ? ' now' : ''}"><span class="s" aria-hidden="true">${esc(x.sym)}</span><div><b>${esc(x.name)}</b> <span class="dg-msg">${esc(x.en)}</span><p>${esc(x.about)}</p><p class="fd">🍞 ${esc(x.week)}: ${esc(x.foods.join(' · '))}</p></div><span class="at">${x.at} dignitas</span></li>`).join('')
@@ -243,11 +265,16 @@
     rg.addEventListener('input', () => { $('dg-rv').textContent = 'Pretend dignitas: ' + rg.value; });
     rg.addEventListener('change', () => { if (preview == null) { try { localStorage.removeItem('dg_' + UNIT + '_try'); } catch (e) {} } preview = +rg.value; run(true); });
     const back = $('dg-real'); if (back) back.addEventListener('click', () => { preview = null; run(true); });
-    box.querySelectorAll('button[data-m]').forEach(b => b.addEventListener('click', () => {
-      const p = picks(); if (p[b.dataset.m]) return; p[b.dataset.m] = b.dataset.o; savePicks(p); justPicked = b.dataset.m; run(true);
+    // Face-down cards: the page only knows the card's place (data-c); which husband is behind it lives in deck() in this script.
+    box.querySelectorAll('button[data-c]').forEach(b => b.addEventListener('click', () => {
+      const id = b.dataset.m, p = picks(); if (p[id]) return;
+      const o = deck(MARRY.find(m => m.id === id))[+b.dataset.c]; p[id] = o.id; savePicks(p); justPicked = id; run(true);
+    }));
+    box.querySelectorAll('button[data-stay]').forEach(b => b.addEventListener('click', () => {
+      const p = picks(); if (p[b.dataset.stay]) return; p[b.dataset.stay] = 'stay'; savePicks(p); justPicked = b.dataset.stay; run(true);
     }));
     box.querySelectorAll('button[data-undo]').forEach(b => b.addEventListener('click', () => {
-      const p = picks(); delete p[b.dataset.undo]; savePicks(p); justPicked = null; run(true);
+      const p = picks(); delete p[b.dataset.undo]; savePicks(p); delete decks[b.dataset.undo]; justPicked = null; run(true);
     }));
     if (!hashDone && /^#dg-/.test(location.hash)) { const el = document.querySelector(location.hash); if (el) { el.scrollIntoView({ block: 'center' }); hashDone = true; } }
     if (justPicked) { const el = $('dg-' + justPicked); if (el) el.scrollIntoView({ block: 'center' }); justPicked = null; }
