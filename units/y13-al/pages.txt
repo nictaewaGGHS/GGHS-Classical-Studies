@@ -5,7 +5,7 @@
 # Line types: see units/y11-rr/pages.txt.
 # 'map Organiser' = one of the booklet's organisers, shown as a picture cropped from the booklet (img/org-<booklet>-<page>-<y>.png);
 # it is filled in on paper, not sent. 'table' = one of the booklet's tables (a ;; b || c ;; d, first row = headings; · = blank to fill in).
-# The booklets have no pictures.
+# The booklets have no pictures. The maps (img/map-*.png, 22 Dec 2026) were drawn for these pages from Natural Earth (public domain map data).
 # Generated from the Slides by /mnt/project-files/tools/y13_*_booklet_to_pages.py, then checked by hand.
 
 @unit y13-al | Alexander the Great | Year 13 | AS 91396 A significant historical figure · external exam | y13/#t3/y13-al/assessment
@@ -620,6 +620,7 @@ table Name ;; Who were they? ;; Link to Alexander || Achilles ;; Greatest Greek 
 ## Crossing the Hellespont | 48
 p While the main army crossed from Sestus to Abydos, Alexander peeled off south to Elaeus. In legend, this was where the Greeks had set sail for Troy, and it was the site of the tomb of Protesilaus, the first Greek to leap ashore at Troy and the first to be killed. Alexander sacrificed at the tomb, hoping his own landing would go rather better.
 p Then he took the helm of his flagship himself. Halfway across the strait he sacrificed a bull to Poseidon and the Nereids, the sea nymphs, and poured wine into the water from a golden bowl. Compare that with Xerxes whipping the sea. As the coast of Asia drew near, Alexander stood in the bows in full armour and hurled his spear into the beach. He leapt ashore, the first of the Macedonians to touch Asian soil, and declared that he accepted Asia from the gods as “spear-won” land. Altars went up on both shores to Zeus, Athena and Heracles, the three gods he would honour again and again on the campaign.
+img map-1-2.png | Alexander’s route from Pella to the Hellespont, Troy and beyond
 q Why sacrifice at the tomb of Protesilaus?
 q Compare Alexander’s crossing with Xerxes’. What was the message?
 ## The Pilgrimage to Troy | 48
@@ -692,6 +693,7 @@ map Organiser | Alexander’s supply problem | Alexander’s supply problem | or
 ## At the River | 54
 p Alexander reached the Granicus late in the afternoon, probably on a day in May 334 BCE. The river was not wide, but its banks were steep and slippery, and lined with Persian cavalry. According to Arrian, the cautious old general Parmenio advised waiting: camp for the night, cross at dawn before the Persians were ready. Alexander would have none of it. He would be ashamed, he said, if after crossing the Hellespont so easily, a little stream like this held him up. In Plutarch, he says the Hellespont would blush for shame.
 p It’s a great story. But Diodorus tells it differently. In his version there is no argument at all. Alexander camps opposite the Persians, crosses at dawn, and has his army drawn up before the enemy can stop him. So which is right? One clue: Arrian’s account here probably goes back to Callisthenes, the official historian Alexander had brought along to record his deeds. Callisthenes had every reason to make Alexander look bold.
+img map-1-3.png | The Granicus: the first battle in Asia
 q Why might Callisthenes want Alexander to look bold at the river?
 q Arrian and Diodorus disagree. Which version seems more likely? Why?
 ## Lining Up for Battle | 54
@@ -892,6 +894,7 @@ q Which city surrendered to Alexander after the Granicus?
 p After the Granicus, Alexander had to decide how to rule what he had won. In Hellespontine Phrygia he simply replaced the Persian governor, Arsites, with one of his own men, Calas, and kept the taxes exactly where the Persians had set them. Zelea, the Greek city that had served as the Persian base, might have expected punishment. It got none.
 p At Sardis, once the capital of the old Lydian kingdom and then a Persian provincial capital, the Persian commander surrendered without a fight. The Lydians kept their ancient customs, but paid tribute and got a Macedonian garrison. Next came Ephesus, the oldest and largest Greek city on the coast. Here, as across the region, Alexander threw out the pro-Persian oligarchies and set up democracies. When the Ephesian democrats started killing their political opponents, he stopped them.
 p Miletus was different. It was a centre of Persian power, and it resisted. Alexander brought up his siege engines, knocked down a section of the wall and took the city. This time, though, he spared the 300 Greek mercenaries he captured. It seems he had learned his lesson from the Granicus.
+img map-2-1.png | City by city down the coast of Asia Minor, then inland to Gordium
 q Alexander kept Persian taxes but replaced the governor. What does this say about his aims?
 q Why set up democracies in the Greek cities, then stop the democrats killing opponents?
 q Why spare the mercenaries at Miletus after killing them at the Granicus?
@@ -973,6 +976,7 @@ q Why was a narrow coastal plain good for Alexander’s smaller army?
 ## Behind the Lines | 20
 p Darius had chosen his ground well: a wide plain, open on all sides, where his enormous army and cavalry could spread out. Alexander, meanwhile, stayed down on the narrow coastal strip. Each side wanted to fight on its own terms, so for two or three weeks the armies just sat where they were.
 p In the end it was Darius who moved. He took his army north, through a pass in the mountains, and came down to the coast at Issus, behind Alexander. There he found the sick and wounded Macedonians Alexander had left in the town. Darius had their hands cut off, the stumps sealed with fire, and sent them on to tell Alexander that the Persians were now sitting across his line of retreat. But Darius had given up his open plain. The two armies would fight on a narrow strip between the mountains and the sea, beside the River Pinarus, where his numbers counted for far less.
+img map-2-2.png | The road to Issos, where the mountains meet the sea
 q Why was leaving the open plain such a serious mistake for Darius?
 q Why might Darius mutilate the wounded Macedonians? What message did he intend?
 ## Four Battles in One | 20
@@ -1046,6 +1050,7 @@ q Look back at 0.4. Which suspect for Philip’s murder does Alexander blame her
 ## Why Tyre? | 26
 p After Issos, Alexander could have chased Darius into the heart of Persia. Instead he turned south, down the coast of Phoenicia. As Arrian tells it, he explained why to his officers: an advance on Egypt was not safe while the Persians controlled the sea, and neither was chasing Darius with Tyre, Egypt and Cyprus still in Persian hands behind them. Take Tyre, and all of Phoenicia would be his. It was the same plan as before: beat the Persian navy by capturing its home ports.
 p Tyre was an island fortress, about 800 metres off the coast. When Alexander asked to sacrifice in the temple of its god Melqart, whom Greeks called Heracles, the Tyrians said no. According to Diodorus, they wanted to please Darius and drag Alexander into a long siege to give the Persian king time to raise a new army. Alexander dreamed that Heracles reached out his hand and led him into the city. The siege began.
+img map-2-3.png | South from Issos: Tyre and Gaza on the way to Egypt
 q Was taking Tyre the right strategy, or should Alexander have chased Darius? Explain.
 q Why might the Tyrians refuse Alexander’s request to sacrifice to Melqart?
 ## Seven Months | 26
@@ -1117,6 +1122,7 @@ table What Alexander did ;; Who was it aimed at? ;; What message did it send? ||
 ## Into the Desert | 32
 p From Memphis, Alexander was seized by a desire to visit the oracle of Zeus Ammon at the oasis of Siwah, deep in the desert between Egypt and Libya. Greeks had long identified the Egyptian god Ammon with Zeus, and the oracle was said never to be wrong. His ancestors Perseus and Heracles were said to have consulted it. Some modern scholars explain the trip as politics, but it was long, hard and dangerous. He would hardly have gone without a real, passionate wish to ask the god something.
 p In the dunes they ran out of water. Then a black cloud appeared and a sudden downpour saved them; Alexander gladly credited Zeus Ammon. Next they got lost. According to Ptolemy, two hissing snakes led them to the oracle and back. Aristobulus and Callisthenes say it was two crows. Ptolemy wrote years later, when he was ruler of Egypt, where snakes were sacred.
+img map-2-4.png | Memphis, Alexandria and the desert road to Siwah. The way back from Siwah is not shown, because the sources disagree about it
 q Was the trip to Siwah politics or a personal quest? Use the story.
 q Ptolemy says snakes guided them; others say crows. Why might Ptolemy’s version differ?
 ## Son of Zeus? | 32
@@ -1176,6 +1182,7 @@ q Give one reason Alexander went to Siwah.
 ## A Second Offer | 37
 p On 1 October 331 BCE, near modern Mosul in Iraq, a greatly outnumbered Alexander defeated Darius’ Persian army at Gaugamela. On his way there from Egypt, he stopped again at Tyre and sacrificed to Heracles, the hero of great labours. There were plenty still to come.
 p Darius made a second offer. He thanked Alexander for his generous treatment of his mother and family, and offered him all the lands west of the Euphrates, 30,000 talents and one of his daughters in marriage, in return for peace. Alexander called a council. No one dared speak until Parmenio said: “If I were Alexander, I would accept this offer.” Alexander replied: “So would I, if I were Parmenio.” If Darius wanted to be supreme, he must fight. Guy Maclean Rogers argues that since the Granicus Alexander had wanted to conquer the whole Persian Empire and become king of Asia. Darius was only offering him what he had already won.
+img map-2-5.png | From Tyre across the Euphrates and Tigris to Gaugamela
 q Why did Alexander reject Darius’ offer? What does it reveal about his aims?
 q What does the exchange with Parmenio suggest about their relationship?
 ## Darius’ offer: accept or refuse? | 37
@@ -1254,6 +1261,7 @@ table What Alexander did ;; Who was it aimed at? ;; What message did it send? ||
 ## Into Persis | 44
 p By late December 331, Alexander was heading into Persis, the heartland of the empire, through snow-bound mountain passes. The Uxian hill tribes made a living charging travellers, even Persian kings, for safe passage, and they demanded gifts from Alexander too. He told them to meet him in the pass and they would get what they asked for. Then he sacked their villages, reached the pass first, and sent Craterus to the heights where they would flee. They were slaughtered almost to a man.
 p At the Persian Gates, the governor Ariobarzanes blocked the road with a large army. It is a myth that Persia welcomed Alexander. His first attack into the gorge was mauled, so he led a group round the mountain and fell on Ariobarzanes from behind and above. There were few survivors.
+img map-2-6.png | From Babylon to Susa, the Persian Gates and Persepolis
 q What does the treatment of the Uxians show about Alexander’s methods?
 q The story calls a welcoming Persia a myth. What evidence supports this?
 ## Persepolis | 44
@@ -1314,6 +1322,7 @@ q Why might Ptolemy leave Thais out of his account?
 ## The Hunt | 49
 p After Gaugamela, Darius fled to Ecbatana, one of the royal residences of the Persian kings. If reinforcements arrived from Scythia or Cadusia, he meant to face Alexander once more. But Alexander was quicker. Stripping his army down to a fast, light force, he raced after Darius.
 p Then came news: Darius had been arrested by his own men, his cavalry commander Nabarzanes and Bessus, the governor of Bactria. Bessus had taken power and received the royal salute. As Alexander closed in, Nabarzanes and another conspirator, Barsaentes, stabbed Darius and left him. The Great King died of his wounds before Alexander reached him. Alexander gave him a lavish funeral and sent his body to be buried in the royal tombs at Persepolis.
+img map-3-1.png | The chase after Darius, from Ecbatana to the place where he was found dead
 q Why did Alexander race after Darius with a light force?
 q Why give the murdered Darius a lavish royal funeral?
 ## Who’s who after Gaugamela | 49
@@ -1378,6 +1387,7 @@ q How did Alexander treat Darius’ body?
 ## A Plot Is Overheard | 54
 p At Phrada, in October 330 BCE, Alexander learned of a plot against his life. Every main source reports it, but Curtius gives the fullest account. Remember that Curtius wrote in early imperial Rome, a time of ghastly treason trials, and he knew how such stories went.
 p In Curtius’ version, a minor figure named Dimnus told his young lover Nicomachus that Alexander would be assassinated in two days’ time. Dimnus admitted he was in the plot and named eight others, including Demetrius, one of Alexander’s own bodyguards. Nicomachus swore secrecy, then told his brother Cebalinus at once. Cebalinus could not get in to see the king, but he met Philotas, Parmenio’s son and commander of the Companion cavalry, and begged him to pass it on. Philotas promised. The next day he said he had not had the chance. He saw the king twice a day, yet still said nothing.
+img map-3-2.png | Phrada, where the plot was uncovered, and Ecbatana in Media, far behind the army
 q Why does it matter that Curtius wrote in a time of treason trials?
 q Why might Philotas have failed to pass on the warning?
 q Does the chain of messengers make the plot more or less believable?
@@ -1463,6 +1473,7 @@ q What does the treatment of Bessus suggest about how Alexander saw himself?
 ## Two Hard Years in the North-East | 2
 p It took almost two years to crush the Scythians, Bactrians and Sogdians. Alexander was shot through the leg with an arrow and hit on the head by a rock. When Scythians taunted him from across a river, he ignored bad omens and crossed under covering fire from catapults, which may be the first time artillery was used this way in battle. He then fell ill with dysentery. Meanwhile, Spitamenes ambushed a Macedonian force and almost wiped it out.
 p In 328 the Sogdians held a sheer rock fortress. Their commander, Arimazes, asked whether the Macedonians could fly. That night 300 volunteers climbed the cliff, and 30 fell to their deaths. At dawn the survivors waved linen cloths from the summit, above the defenders. Alexander’s messenger told Arimazes that the Macedonians had wings after all. Arimazes surrendered.
+img map-3-3.png | Over the Hindu Kush and the Oxus into Bactria and Sogdiana
 q What do the two years of fighting reveal about resistance to Alexander?
 q Why might the “winged” soldiers story have been told and retold?
 ## Pause and check | 2
@@ -1662,6 +1673,7 @@ q Why might it help Alexander’s army to believe Dionysus had been here first?
 p Alexander crossed the Indus after sacrifices and athletic contests. On the far side of the Hydaspes (the modern Jhelum) waited Porus, ruler of the land as far as the Chenab. Alexander had demanded tribute; Porus came with an army instead, including 85 war elephants. Alexander’s army had swollen to about 75,000. Porus guarded every possible crossing point, aiming to stop Alexander crossing at all.
 p Alexander tired him out. Every night, troops marched noisily up and down the bank, and Porus’ men followed until they stopped bothering. Porus expected an attack when the river fell in September. Instead Alexander crossed at its highest, in May or June 326. Craterus stayed at the base camp to pin Porus in place. Alexander led about 6,000 infantry and 5,000 cavalry, including Bactrians, Sogdians and Scythians, 17 miles upstream to a wooded headland. A rainstorm covered the noise.
 p Scouts spotted them, but they crossed anyway, only to find they had landed on another island. The men waded the last channel up to their armpits, the horses up to their necks, then formed up dripping on the bank. Porus’ son came to stop them; Ptolemy says he brought 120 chariots and 2,000 horsemen, lost 400 men and was killed.
+img map-3-6.png | The invasion of India: Nysa and the battle at the Hydaspes
 q How did Alexander use deception to cross the Hydaspes?
 q Why cross when the river was at its highest?
 q What does using Bactrian, Sogdian and Scythian cavalry show about the army now?
@@ -1731,6 +1743,7 @@ q Why does it matter that the army’s discipline “held” through all this?
 p At the Hyphasis, a local ruler named Phegeus told Alexander it was a 12-day march to the Ganges. The river was four miles wide, the deepest in India, and beyond it waited the kings of the Gandaridae and Praesii with 80,000 cavalry, 200,000 infantry, 8,000 chariots and 6,000 elephants. Alexander doubted him, but Porus confirmed it all. Alexander was undeterred. His soldiers were not.
 p He called an assembly and told them they would conquer India, turn to the Persian Gulf, then Libya and the Pillars of Heracles, and not stop until they had conquered the whole world Zeus ruled. The speech was a spectacular flop. For a long time no one spoke. Then Coenus, a phalanx commander, urged him to set a limit and go home. The men applauded; some wept.
 p Next day Alexander told them to go home if they wished, and to tell everyone they had abandoned their king among his enemies. Then he sulked in his tent for three days. No one came. At last he held sacrifices to ask whether the gods wanted him to cross. Conveniently, they were unfavourable. The gods, not the Macedonians, had stopped him. The soldiers crowded round his tent, weeping and blessing him. It was the only defeat Alexander ever suffered.
+img map-4-1.png | The farthest point east: Sangala and the Hyphasis
 q Why was the speech at the Hyphasis such a flop?
 q Why might Coenus speak up when no one else would?
 q Why did Alexander sulk in his tent? What was he hoping for?
@@ -1790,6 +1803,7 @@ q What happened to Coenus?
 ## Down the Indus | 30
 p Alexander now commanded about 120,000 men, one of the largest Greek and Macedonian forces ever assembled. To carry its horses and supplies down the rivers to the Indus, he built a fleet of 30 eighty-oared galleys and nearly 2,000 boats in all. His boyhood friend Nearchus commanded it. Alexander poured a libation from a golden cup into the Hydaspes, and more to Ammon and Heracles, perhaps expecting another great labour.
 p He got one. The Mallians resisted fiercely, and the Macedonians answered with fire and devastation. At a town of the Brahmins, Alexander was first up the wall; ashamed to see their king in front, his men followed and stormed it. At least 5,000 Indians were killed. The largest Mallian towns were abandoned, and their people retreated to their strongest fortress.
+img map-4-2.png | Down the rivers to the Indian Ocean, and the Mallian fortress
 q Why might Alexander expect “another great labour” on the rivers?
 q Why did his men follow him up the wall at the Brahmin town?
 q What does the Mallians’ resistance suggest about Indian views of Alexander?
@@ -1872,6 +1886,7 @@ q Why is the third reason (punishment) so hard to prove?
 p The plan fell apart. The army marched mostly at night, a long way from the sea, and could not dig the wells. At last they reached somewhere a little more fertile, probably the oasis of Turbat in modern Pakistan. Alexander loaded what grain they could find onto pack animals, sealed it with his own seal, and sent it to the coast for the fleet. On the way the starving guards broke the seals, ate the grain and shared it with others. When Alexander found out why, he pardoned them.
 p One night the army camped by a small stream at the foot of a hill to be near its water. A storm broke on the other side of the hill, the stream flooded, and many of the women and children travelling with the army were drowned.
 p Alexander had outdone Semiramis and Cyrus, but at a dreadful cost, and the non-combatants suffered most. Plutarch claims the army came out a quarter of its size. That can’t be right: about 18,000 Macedonian infantry later reached Mesopotamia.
+img map-4-3.png | Three routes home: the army through Gedrosia, Nearchus and the fleet along the coast, and Craterus by the northern road
 q Why did Alexander pardon the guards who ate the sealed grain?
 q Who suffered most in the Gedrosian desert, and why?
 q Why can Plutarch’s figure for the losses not be right?
@@ -1931,6 +1946,7 @@ q What did Cartledge call the period after Gedrosia?
 ## Pretenders and a Plundered Tomb | 42
 p In the winter of 325/324 Alexander gave thanks for his Indian victory and for the army’s safe passage through Gedrosia. At the border of Persia he found that the satrap had died and a man named Orxines, a descendant of Cyrus the Great, had taken his place. Orxines met him with gifts. Meanwhile a Mede called Baryaxes had been wearing the royal tiara upright and calling himself King of the Medes and Persians. Alexander had him and his followers executed.
 p At Pasargadae, Alexander found the tomb of Cyrus the Great robbed. The treasures were gone, and Cyrus’ body had been thrown out of its coffin. Alexander had the Magi who guarded the tomb tortured, but they confessed nothing, and he released them. He put Aristobulus in charge of restoring the tomb exactly as it had been. He had good political reasons: he was claiming to be the heir of the Persian kings.
+img map-4-4.png | Back in Persia: Pasargadae and Susa
 q Why execute Baryaxes for wearing the royal tiara upright?
 q Why did Alexander care so much about Cyrus’ tomb?
 q What does restoring the tomb tell us about how Alexander saw himself?
@@ -2001,6 +2017,7 @@ q How did Alexander respond to the robbing of Cyrus’ tomb?
 ## Opis | 48
 p By midsummer 324 the army had reached Opis on the Tigris. Alexander gathered the Macedonians and announced that anyone unfit for service through age or wounds would be discharged and sent home with enough to make them the envy of everyone there.
 p It went badly wrong. The men being discharged shouted that he thought them useless. Those told to stay took up the cry: send us all home. Then they told him to go on fighting by himself, with his “father” Ammon, since he no longer respected his soldiers. For the first time, the Macedonians faced an enraged Alexander. He leapt down from the platform, pointed out thirteen ringleaders and had them led away to execution. In the stunned silence he made a furious speech: Philip had found them as shepherds dressed in animal skins; Alexander had made them rich. “Since you all wish to depart, depart all of you!”
+img map-4-5.png | From Susa to Opis, and on to Ecbatana
 q Why did the discharge announcement go so badly wrong?
 q Why taunt Alexander with his “father” Ammon?
 q What did Alexander’s speech about Philip and the shepherds aim to do?
@@ -2078,6 +2095,7 @@ table Plan ;; Details ;; What it tells us || Arabia ;; 1,000 ships; Arabs sent n
 q Why do some scholars doubt the “last plans” were real?
 ## Babylon, 323 | 55
 p By late spring 323 Alexander was back in Babylon, receiving embassies. A huge fleet stood ready for Arabia, and a strong land army, now with mixed Macedonian and Persian infantry units, had been gathered. After Arabia he looked to the western Mediterranean; expeditions were planned to explore the Caspian and Black Seas. He had been wounded eight times, had lost his closest friend, and was drinking heavily. But his appetite for conquest was greater than ever. Then, just days before the campaign was due to begin, he died. He was 32.
+img map-4-6.png | Alexander’s last journey, from Ecbatana to Babylon
 q What do the last plans suggest Alexander wanted next?
 q Why might the Royal Diaries be both valuable and suspect?
 ## Fever or Poison? | 55
