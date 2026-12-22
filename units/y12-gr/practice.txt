@@ -608,7 +608,7 @@ quiz What did Prometheus wrap in shining fat? | White bones | The best meat ;; B
 ?+ Discuss the significance of the Greater Panathenaea.
 = It honoured Athena, who protected the city and brought it victory. The contests and rich prizes also showed how great Athens was.
 + I mentioned honouring Athena ;; I mentioned Athens’ greatness
-? Social cohesion. Slaves were freed at dawn, and “everyone including slaves and foreigners” joined the procession with offerings. How does including every group in one procession strengthen the city?
+? Social cohesion. “Everyone including slaves and foreigners” joined the procession with offerings. How does including every group in one procession strengthen the city?
 = It gathered every group in one place, doing one thing, for one goddess. Even people without political rights had a part. This gave them a sense of belonging, and showed Athens as one community.
 + I said every group took part, even slaves and foreigners ;; I said it gave a sense of belonging ;; I linked it to unity or cohesion
 ? Durkheim’s key idea. Durkheim said that when people worship, they are really worshipping their own society. The festival is Athena’s birthday, but she is Athena Polias, “Of the City.” Use the Panathenaea to explain what Durkheim meant.
@@ -649,7 +649,7 @@ quiz What did Prometheus wrap in shining fat? | White bones | The best meat ;; B
 + I gave a reason ;; I gave evidence
 quiz What was the peplos? | A robe for Athena | A type of vase ;; A basket for offerings ;; A hymn for a chorus | Young girls helped to weave it. | Athena Polias priestesses
 quiz Whose birthday did the Panathenaea celebrate? | Athena’s | Zeus’ ;; Erechtheus’ ;; Poseidon’s | It fell on Hekatombaion 28. | The Panathenaea
-quiz What happened to slaves at dawn on the 28th? | They were freed | They were sold ;; They were locked in ;; They were sent home | They could join in the procession. | The Panathenaea
+quiz Where did the procession on the 28th end? | The Great Altar | The Agora ;; The main gate ;; The stadium | It went through the Agora and up the Acropolis. | The Panathenaea
 quiz How many girls carried baskets? | One hundred | Four ;; Ten ;; Three hundred | They were a key part of the procession. | The Panathenaea
 quiz How often was the Greater Panathenaea held? | Every four years | Every year ;; Every two years ;; Every ten years | It had a large number of contests. | The Greater Panathenaea
 quiz What did rhapsodes do at the festival? | Recite Homer | Race chariots ;; Weave cloth ;; Kill the cattle | They performed episodes from the _Iliad_ and _Odyssey_. | The Greater Panathenaea
