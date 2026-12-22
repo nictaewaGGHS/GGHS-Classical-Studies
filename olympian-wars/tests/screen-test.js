@@ -38,7 +38,7 @@ const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c) bad++; };
   // timer, pause, reload
   const p = await open(1366, 650); await p.click('#go'); await p.waitForSelector('.tile'); await p.waitForTimeout(1500);
   const w1 = await p.evaluate(() => parseFloat(document.querySelector('.bar i').style.width)); ok(w1 < 99 && w1 > 80, 'timer runs ' + w1);
-  await p.click('#b-gods'); await p.waitForTimeout(400); await p.screenshot({ path: `${OUT}/ow-gods.png` }); const a = await p.evaluate(() => document.querySelector('.bar i').style.width); await p.waitForTimeout(800); ok(a === await p.evaluate(() => document.querySelector('.bar i').style.width), 'timer stops while reading the cards'); await p.click('#dlg-x');
+  await p.click('#b-rules'); await p.waitForTimeout(400); await p.screenshot({ path: `${OUT}/ow-rules.png` }); const a = await p.evaluate(() => document.querySelector('.bar i').style.width); await p.waitForTimeout(800); ok(a === await p.evaluate(() => document.querySelector('.bar i').style.width), 'timer stops while reading the rules'); await p.click('#dlg-x');
   const hand = await p.evaluate(() => OWScreen.game.s.players[0].hand.join()); await p.reload(); await p.click('#carry'); await p.waitForSelector('.tile'); ok(hand === await p.evaluate(() => OWScreen.game.s.players[0].hand.join()), 'a reload carries on with the same cards');
   const leak = await p.evaluate(() => document.getElementById('foes').innerHTML.match(/zeus|hera\b|ares/i)); ok(!leak, 'nothing on the page gives away a hidden god');
   // settings: change them in the game, and on the teacher page in another tab of the same browser
@@ -54,10 +54,10 @@ const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c) bad++; };
   for (let i = 0; i < 2000 && !(await p.$('[data-again]')); i++) { await p.evaluate(() => { const b = [...document.querySelectorAll('#stage button:not(:disabled):not([data-back])')]; if (b.length) b[Math.floor(Math.random() * b.length)].click(); }); await p.waitForTimeout(15); }
   await p.click('[data-again]'); ok(await p.evaluate(() => OWScreen.game.s.players.map(x => x.obols).join()) === '7,7,7,7', 'Play again uses changed settings');
   await t.click('[data-normal]'); await p.reload(); ok(JSON.stringify(await p.evaluate(() => OWSettings.read())) === '{"timer":true,"turn":30,"answer":10,"pause":2,"players":4,"obols":4,"hadesOnce":false,"out":[]}', 'back to normal');
-  // gods left out: chosen in Settings, and "The gods" only shows the cards in play
-  await p.click('#b-gods'); ok(await p.locator('#dlg input').count() === 0 && await p.locator('#dlg .card').count() === 16, 'The gods shows thirteen gods and three common cards, no ticks'); await p.click('#dlg-x');
+  // gods left out: chosen in Settings, where every card shows its power and what blocks it
+  ok(await p.locator('#b-gods').count() === 0, 'no separate gods button');
   await p.click('#b-settings'); await p.focus('#dlg [data-god=hera]'); await p.keyboard.press('Space'); await p.screenshot({ path: `${OUT}/ow-settings-gods.png` }); await p.click('#dlg-x'); ok(/Left out: Hera/.test(await p.textContent('#left')), 'leaving Hera out in the game settings');
-  await p.click('#b-gods'); ok(await p.locator('#dlg .card').count() === 15 && !/hera(?!c)/i.test(await p.textContent('#dlg .cards')), 'and her card is not shown'); await p.click('#dlg-x'); await p.click('#b-settings'); await p.click('#dlg [data-normal]'); await p.click('#dlg-x');
+  await p.click('#b-settings'); const q = await p.locator('.owc').allTextContents(); ok(q.length === 13 && /Blocked by Zeus or Athena/.test(q[0]) && /Can’t be blocked/.test(q[3]) && /Blocked by Artemis or Hephaestus/.test(q[11]), 'each card says what blocks it'); await p.click('#dlg [data-normal]'); await p.click('#dlg-x');
   for (const x of ['athena', 'hera', 'apollo', 'hephaestus', 'hades', 'hermes']) await t.uncheck(`[data-god=${x}]`); await put('players', '6');
   await t.click('[data-god=zeus]'); await t.waitForTimeout(100); await t.screenshot({ path: `${OUT}/ow-teacher-gods.png` }); ok(await t.isChecked('[data-god=zeus]') && /at least 7/.test(await t.textContent('[data-fx]')), 'cannot go below seven gods');
   console.log('     says:', await t.textContent('[data-fx]')); await t.locator('fieldset.owf').screenshot({ path: `${OUT}/ow-gods-out.png` });

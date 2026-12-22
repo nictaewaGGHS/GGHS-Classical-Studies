@@ -235,7 +235,6 @@
     show('<h2>Settings</h2><p>Saved on this computer.</p>');
     OWSettings.form($('dlg-in'), 'b alt', () => { if (!$('setup').hidden) redoSetup(); if (g && !$('game').hidden && drawn && g.waiting().includes(ME) && !busy) { const b = document.querySelector('.bar'); if (b) b.remove(); startClock(g.view(ME)); } });
   });
-  $('b-gods').addEventListener('click', () => show(`<h2>The gods</h2><p>There are ${num(inPlay().copies)} of each god in the deck.${inPlay().out.length ? ' Left out of this game: ' + list(inPlay().out.map(god)) + '.' : ''} Everyone can always use the three common cards.</p><div class="cards">${inPlay().gods.concat(Object.keys(COMMON)).map(id => card(id)).join('')}</div>`));
   $('b-rules').addEventListener('click', () => show(`<h2>How to play</h2><ul>
     <li><b>Start.</b> Everyone gets three secret gods and ${obols(set().obols)}. You all claim a god, true or not, and the lowest number leads with that power.</li>
     <li><b>Your turn.</b> Call on any god, truly or as a bluff, or use a common card.</li>
