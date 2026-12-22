@@ -12,14 +12,14 @@
   const temple = '<svg viewBox="0 0 34 30" fill="none" stroke="#35e0d2" stroke-width="2" aria-hidden="true"><path d="M3 11 17 3l14 8zM5 26h24M3 29h28M8 13v11M14 13v11M20 13v11M26 13v11"/></svg>';
   function card(id, tag, attr) {
     const c = OW.card(id), t = tag || 'div';
-    return `<${t} class="card" ${attr || ''}>${temple}<div class="txt"><h3 class="${c.name.length > 9 ? 'lo' : ''}"><span class="${c.name.length > 8 ? 'l' : ''}">${c.n ? c.n + '. ' : ''}${c.name}</span></h3><div class="ti">${c.title || 'Common card'}</div>${c.power ? `<div class="pw">${c.power}</div>` : ''}<div class="tx">${c.text}</div></div><img class="art" src="img/${id}.webp" alt=""></${t}>`;
+    return `<${t} class="card" ${attr || ''}>${temple}<div class="txt"><h3 class="${c.name.length > 9 ? 'lo' : ''}"><span class="${c.name.length > 8 ? 'l' : ''}">${c.n ? c.n + '. ' : ''}${c.name}</span></h3><div class="ti">${c.title || 'Common card'}</div>${c.power ? `<div class="pw">${c.power}</div>` : ''}<div class="tx">${c.text}</div></div><img class="art" src="${OWArt.src(id)}" data-art="${id}" alt=""><div class="cr" data-by="${id}">${esc(OWArt.by(id))}</div></${t}>`;
   }
 
   /* ---------- the table ---------- */
   function drawTable(hot) {
     const v = g.view(ME), turn = v.phase === 'open' || v.phase === 'openCall' ? -1 : v.turn; hot = hot || [];
     $('foes').innerHTML = table.map((p, i) => i === ME ? '' : `<div class="foe ${i === turn && !p.out ? 'turn' : ''} ${hot.includes(i) ? 'hit' : ''} ${p.out ? 'out' : ''}" title="${esc(AI.WHO[names[i]].about)}"><h3><span>${esc(names[i])}</span><span class="ob"><i></i>${p.obols}</span></h3>
-      <div class="minis">${'<div class="mini"></div>'.repeat(p.cards)}${p.down.map(d => `<div class="mini down"><img src="img/${d}.webp" alt=""><span class="${god(d).length > 8 ? 'lg' : ''}">${god(d)}</span></div>`).join('')}</div>
+      <div class="minis">${'<div class="mini"></div>'.repeat(p.cards)}${p.down.map(d => `<div class="mini down"><img src="${OWArt.src(d)}" data-art="${d}" alt=""><span class="${god(d).length > 8 ? 'lg' : ''}">${god(d)}</span></div>`).join('')}</div>
       <div class="note">${p.out ? 'Out of the game' : bubbles[i] ? `<span class="say ${/bluff/i.test(bubbles[i]) ? 'red' : ''}">${bubbles[i]}</span>` : [p.skip ? 'Misses next turn' : '', p.shown.length ? 'Has shown <b>' + list(p.shown.map(god)) + '</b>' : ''].filter(Boolean).join('. ')}</div></div>`).join('');
     const me = table[ME];
     $('mine').className = (turn === ME && !me.out ? 'turn ' : '') + (hot.includes(ME) ? 'hit' : '');
@@ -144,7 +144,7 @@
   function controls(v) {
     const c = v.can, st = $('stage'), on = (sel, fn) => st.querySelectorAll(sel).forEach(b => b.addEventListener('click', () => fn(b.dataset.v)));
     const redraw = h => { const b = st.querySelector('.bar'); stage(h); if (b) st.append(b); drawn = true; };
-    const tile = (id, no, tag, cls) => `<button class="tile ${cls}" data-v="${id}" ${no ? 'disabled' : ''} title="${esc(OW.card(id).text)}"><img src="img/${id}.webp" alt=""><div><b>${GODS[id] ? GODS[id].n + '. ' : ''}${god(id)}</b><br><span>${OW.card(id).cost && !/^Needs/.test(no) ? '<b style="color:var(--gold);font-size:13.5px">' + obols(OW.card(id).cost) + ':</b> ' : ''}${SHORT[id]}</span></div><em>${no || tag}</em></button>`;
+    const tile = (id, no, tag, cls) => `<button class="tile ${cls}" data-v="${id}" ${no ? 'disabled' : ''} title="${esc(OW.card(id).text)}"><img src="${OWArt.src(id)}" data-art="${id}" alt=""><div><b>${GODS[id] ? GODS[id].n + '. ' : ''}${god(id)}</b><br><span>${OW.card(id).cost && !/^Needs/.test(no) ? '<b style="color:var(--gold);font-size:13.5px">' + obols(OW.card(id).cost) + ':</b> ' : ''}${SHORT[id]}</span></div><em>${no || tag}</em></button>`;
     if (v.phase === 'open') {
       redraw(`<h2>${v.open.round === 2 ? 'You tied. Claim a second god' : 'Claim a god'}</h2><p style="margin:0">The lowest number leads and uses that power first. It can be true or a bluff.</p><div class="tiles g12">${v.gods.map(id => tile(id, v.open.used === id ? 'You just claimed this' : '', v.hand.includes(id) ? 'You have this' : 'Bluff', v.hand.includes(id) ? 'have' : '')).join('')}</div>`);
       return on('.tile', id => move(ME, { claim: id }));

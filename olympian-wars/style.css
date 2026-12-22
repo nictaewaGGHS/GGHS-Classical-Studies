@@ -39,6 +39,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
 .card::before{content:"";position:absolute;left:10px;top:11px;width:140px;height:7px;border-top:2px solid var(--neon);border-right:2px solid var(--neon);transform:skewX(40deg);opacity:.8}
 .card .txt{width:140px}.card h3{margin:0;font-size:15px;line-height:1.15;text-transform:uppercase}.card h3 .l{font-size:13px}.card .ti{font:600 9.5px Orbitron,Arial;text-transform:uppercase;color:#cfeeea;margin:2px 0 5px;letter-spacing:.6px}.card .pw{font-size:12px;color:var(--neon);font-weight:700}.card .tx{font-size:13.5px;line-height:1.25}
 .card .art{position:absolute;right:10px;top:36px;width:104px;height:104px;border:3px solid var(--neon);border-radius:12px;object-fit:cover}
+.card .cr{position:absolute;right:6px;top:143px;width:118px;text-align:center;font:9px/1.2 Arial;color:#cfeeea;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.card .cr:not(:empty)::before{content:'Art: '}
 .card svg{position:absolute;right:46px;top:5px;width:30px;height:27px}
 .card.back{background:#021b22 url(img/back.webp) center/cover}
 button.card:hover{box-shadow:0 0 0 3px var(--gold)}

@@ -1,4 +1,4 @@
-// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page. ../Code.gs also has the class lists and gradebook, which
+// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page and card pictures. ../Code.gs also has the class lists and gradebook, which
 // are waiting for Nic. When ../Code.gs is deployed, delete this copy.
 // Stupid Pots: answers server (Google Apps Script; writes to the "Stupid Pots answers" Sheet)
 // Deploy > New deployment > Web app > Execute as: Me > Who has access: Anyone
@@ -47,7 +47,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2 and card pictures.');
 }
 
 function doPost(e) {
@@ -56,6 +56,14 @@ function doPost(e) {
     const u = verify_(q.token);
     const teacher = TEACHERS.indexOf(u.email) >= 0;
     const S = sheet_('Students', ['Email', 'Name', 'Class', 'First seen', 'Last seen', 'Visits']);
+    // Olympian Wars: the teacher's own pictures for the cards. Anyone signed in may see them, only the teacher may change them.
+    if (/^cardart(save|remove)?$/.test(q.action)) {
+      if (q.action !== 'cardart') {
+        if (!teacher) throw new Error('Teachers only.');
+        cardArtSet_(String(q.god), q.action === 'cardartsave' ? String(q.img) : '', String(q.by || ''));
+      }
+      return out_({ ok: true, teacher: teacher, art: cardArt_(q.have || {}) });
+    }
     const W = sheet_('Submissions', ['Time', 'Email', 'Name', 'Page', 'Page title', 'Task', 'Answer', 'Mark', 'Comment', 'Marked']);
 
     if (q.action === 'hello') {
@@ -313,6 +321,39 @@ function doPost(e) {
   } catch (err) {
     return out_({ ok: false, error: String(err && err.message || err) });
   }
+}
+
+// Olympian Wars card pictures: one row for each god, on a hidden tab. A cell holds 50,000 characters at most, so a picture is cut into pieces;
+// each piece starts with x so the Sheet never reads it as a formula. The list of gods is in olympian-wars/rules.js: change both together.
+const CARD_GODS = ['zeus', 'hera', 'poseidon', 'hades', 'apollo', 'athena', 'hermes', 'dionysus', 'ares', 'demeter', 'hephaestus', 'artemis', 'aphrodite'];
+const CARD_PIECE = 45000, CARD_PIECES = 4;
+function cardSheet_() {
+  const sh = sheet_('Card pictures', ['God', 'Version', 'Art by', 'Picture', 'Picture 2', 'Picture 3', 'Picture 4']);
+  if (!sh.isSheetHidden()) sh.hideSheet();
+  return sh;
+}
+// Every card's version, with the picture only where this computer does not have that version yet.
+function cardArt_(have) {
+  const sh = cardSheet_(), n = sh.getLastRow(), r = {};
+  if (n < 2) return r;
+  sh.getRange(2, 1, n - 1, 3).getValues().forEach((x, i) => {
+    const god = String(x[0]), v = Number(x[1]);
+    r[god] = { v: v, by: String(x[2]) };
+    if (Number(have[god]) !== v) r[god].img = sh.getRange(i + 2, 4, 1, CARD_PIECES).getValues()[0].map(p => String(p).slice(1)).join('');
+  });
+  return r;
+}
+function cardArtSet_(god, img, by) {
+  if (CARD_GODS.indexOf(god) < 0) throw new Error('Unknown card.');
+  if (img && (img.length > CARD_PIECE * CARD_PIECES || !/^data:image\/jpeg;base64,[A-Za-z0-9+\/]+=*$/.test(img))) throw new Error('That picture could not be saved. Try another one.');
+  withLock_(() => {
+    const sh = cardSheet_(), v = sh.getDataRange().getValues();
+    for (let i = v.length - 1; i > 0; i--) if (v[i][0] === god) sh.deleteRow(i + 1);
+    if (!img) return;
+    const row = [god, Date.now(), safe_(by.slice(0, 40))];
+    for (let k = 0; k < CARD_PIECES; k++) row.push('x' + img.slice(k * CARD_PIECE, (k + 1) * CARD_PIECE));
+    sh.appendRow(row);
+  });
 }
 
 // The Spartan mother game. The same two lists of names are in units/y11-ss/game.js: change both together.

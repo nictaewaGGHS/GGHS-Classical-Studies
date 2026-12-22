@@ -41,7 +41,7 @@ main{max-width:1200px}
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
 <script src="../courses.js?v=48"></script>
-<script src="../olympian-wars/rules.js?v=4"></script><script src="../olympian-wars/settings.js?v=5"></script>
+<script src="../olympian-wars/rules.js?v=4"></script><script src="../olympian-wars/art.js?v=1"></script><script src="../olympian-wars/settings.js?v=6"></script>
 <script src="resources.js?v=3"></script>
 <script src="classes.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=10"></script>
@@ -64,7 +64,7 @@ main{max-width:1200px}
   }
   function gameSettings() {   // the settings themselves are in ../olympian-wars/settings.js
     if ($('ow-set')) return;   // already open: a late answer from the server must not redraw it
-    out.innerHTML = `<section class="card" id="ow-set"><h2>Olympian Wars settings</h2><p>These save on this computer and apply when you play here. They don’t change anyone else’s game yet. When the class version is ready, your computer will deal the cards, so everyone will play with these.</p></section><p class="row"><a class="btn" href="../olympian-wars/" target="_blank">Open the game</a></p>`;
+    out.innerHTML = `<section class="card" id="ow-set"><h2>Olympian Wars settings</h2><p>These save on this computer and apply when you play here. They don’t change anyone else’s game yet, except the card pictures, which everyone sees. When the class version is ready, your computer will deal the cards, so everyone will play with these.</p></section><p class="row"><a class="btn" href="../olympian-wars/" target="_blank">Open the game</a></p>`;
     OWSettings.form($('ow-set'), 'btn ghost');
   }
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.id; draw(); } };
