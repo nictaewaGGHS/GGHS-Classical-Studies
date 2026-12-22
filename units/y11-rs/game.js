@@ -83,7 +83,7 @@
       ] }
   ];
   // Drawn marble portrait busts (original drawings, not photos of real people). Hairstyles follow Roman fashions.
-  function bust(kind) {
+  function bust(kind, w) {
     const m = '#ece7dd', sh = '#cbc2b3', ln = '#7d7264';
     const hair = {
       bun: '<path d="M33 40c0-15 9-23 21-23s21 8 21 23c-4-7-11-11-21-11s-17 4-21 11z" fill="#d9d1c4" stroke="' + ln + '"/><ellipse cx="54" cy="16" rx="8" ry="6" fill="#d9d1c4" stroke="' + ln + '"/><path d="M38 31q16-9 32 0" fill="none" stroke="' + ln + '"/>',
@@ -104,7 +104,7 @@
     const fat = /fat/.test(kind);
     const face = (/old/.test(kind) ? '<path d="M38 50q-2 10 4 14M70 50q2 10-4 14" fill="none" stroke="' + ln + '"/>' : '')
       + (fat ? '<path d="M38 60q16 14 32 0M42 66q12 8 24 0" fill="none" stroke="' + ln + '" stroke-width="1.5"/>' : '');
-    return '<svg viewBox="0 0 108 120" width="120" height="133" aria-hidden="true">'
+    return '<svg viewBox="0 0 108 120" width="' + (w || 120) + '" height="' + Math.round((w || 120) * 1.11) + '" aria-hidden="true">'
       + '<rect x="30" y="104" width="48" height="12" rx="2" fill="' + sh + '" stroke="' + ln + '"/><rect x="40" y="96" width="28" height="9" fill="' + sh + '" stroke="' + ln + '"/>'
       + '<path d="M14 98c4-16 18-24 40-24s36 8 40 24z" fill="' + m + '" stroke="' + ln + '"/><path d="M30 80q24 14 48 0M40 77q14 10 28 0" fill="none" stroke="' + sh + '" stroke-width="2"/>'
       + '<rect x="46" y="60" width="16" height="18" fill="' + m + '" stroke="' + ln + '"/>'
@@ -112,6 +112,15 @@
       + '<path d="M45 42q3-2 6 0M57 42q3-2 6 0M54 44v9l-3 2M49 60q5 3 10 0" fill="none" stroke="' + ln + '" stroke-width="1.5"/>'
       + face + hair + '</svg>';
   }
+  // Her current husband: the latest of her own marriages (sets m1 to m5; m6 is her daughter's). "Stay with your husband" keeps the one before.
+  function husband(pk) {
+    let h = null;
+    MARRY.filter(m => m.id !== 'm6').forEach(m => { const o = m.opts.find(o => o.id === pk[m.id]); if (o && o.id !== 'stay') h = { o, m }; });
+    return h;
+  }
+  const husBtn = (pk, href, small) => { const h = husband(pk);
+    return h ? `<a class="dg-hus${small ? ' sm' : ''}" href="${href}#dg-${h.m.id}" title="See your husband"><span class="bz">${bust(h.o.bust, small ? 34 : 54)}</span><span>💍 ${small ? '' : 'Current husband: '}<b>${esc(h.o.name)}</b>${small ? '' : `<br><small>${esc(h.o.label)}</small>`}</span></a>`
+      : `<a class="dg-hus none${small ? ' sm' : ''}" href="${href}#dg-marry"><span>💍 No husband yet</span></a>`; };
   const rankAt = d => RANKS.reduce((r, x) => d >= x.at ? x : r, RANKS[0]);
   let preview = null;  // "Try it" slider on the dignitas page: a pretend total, so anyone (the teacher too) can see every rank
   const KEY = () => 'dg_' + UNIT + '_' + (preview != null ? 'try' : ((window.SP && SP.who && SP.who()) || 'guest'));
@@ -163,6 +172,8 @@
 .dg-m button:hover{background:#f3ecdc}.dg-m button:disabled{cursor:default;opacity:.55}
 .dg-m .chosen{display:flex;gap:14px;align-items:center;background:#140e0b;color:#f3ecdc;border-radius:10px;padding:10px 14px}.dg-m .chosen .bz{background:#f3ecdc;border-radius:10px;padding:4px}.dg-m .chosen small{display:block;font-weight:400;margin-top:4px;color:#f0d9b5}
 .dg-food{margin:10px 0 0;font-size:16px;background:#f3ecdc;border-radius:10px;padding:10px 14px}.dg-food ul{margin:6px 0 4px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}.dg-food li{background:#fff;border:1px solid #d9c9b0;border-radius:999px;padding:3px 12px;font-size:15px}.dg-food small{color:#5a4636}.dg-lad li p.fd{font-size:14px;color:#5a3a14}.dg-lad li:not(.done) p.fd{color:#a89a8a}
+.dg-hus{display:inline-flex;align-items:center;gap:10px;background:#fffaf2;color:#140e0b;border:2px solid #cf7a3c;border-radius:14px;padding:6px 14px 6px 8px;text-decoration:none;font-size:16px;line-height:1.3}.dg-hus b{font:400 19px Georgia,serif}.dg-hus small{color:#5a4636}.dg-hus .bz{background:#f3ecdc;border-radius:10px}
+.dg-hus.none{padding:8px 14px;border-style:dashed}.dg-strip .dg-hus{background:#f3ecdc;color:#140e0b;padding:3px 12px 3px 4px;font-size:15px;font-weight:400}.dg-strip .dg-hus b{color:#8a4a1c;font-size:17px}.dg-strip .dg-hus.none{padding:6px 12px}
 .dg-note{font-size:14px;background:#fff3e2;border-left:4px solid #cf7a3c;padding:8px 12px;margin-top:12px}
 .dg-msg{font-size:16px;color:#5a4636}`;
   const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
@@ -185,12 +196,13 @@
     el.innerHTML = `<span class="dg-s" aria-hidden="true">${esc(r.sym)}</span><span>Dignitas <b>${s.total}</b> · you are ${/^[AEIOU]/.test(r.name) ? 'an' : 'a'} <b>${esc(r.name)}</b> (${esc(r.en)})`
       + `<br><span style="font-size:14px;opacity:.85">Food: ${esc(r.week)}` + (nx ? ` · ${nx.at - s.total} more dignitas to ${esc(nx.name)}` : '') + `</span></span>`
       + `<span class="dg-bar" aria-hidden="true"><i style="width:${pct}%"></i></span>`
+      + (RANKS.indexOf(r) > 0 ? husBtn(picks(), root + 'dignitas/', true) : '')
       + `<a href="${root}dignitas/">${open ? 'A marriage prospect is waiting →' : 'My path →'}</a>`;
   }
 
   // ---- the full page (dignitas/index.html)
   const foodBox = r => `<div class="dg-food"><b>🍞 What you eat this week</b> <span class="dg-msg">(food costs ${esc(r.week)})</span><ul>${r.foods.map(f => `<li>${esc(f)}</li>`).join('')}</ul>${r.src ? `<small>From ${esc(r.src)}.</small>` : ''}</div>`;
-  let real = 0, justPicked = null;
+  let real = 0, justPicked = null, hashDone = false;
   function full(s) {
     const box = $('dg-full'); if (!box) return;
     const r = rankAt(s.total), ri = RANKS.indexOf(r), nx = RANKS[ri + 1], pk = picks();
@@ -199,8 +211,8 @@
       `<section class="dg-card"><div class="dg-now"><div class="dg-big" aria-hidden="true">${esc(r.sym)}</div><div style="flex:1;min-width:240px">`
       + `<h2>You are ${/^[AEIOU]/.test(r.name) ? 'an' : 'a'} ${esc(r.name)} <span class="dg-msg">(${esc(r.en)})</span></h2><div><b>${s.total}</b> dignitas` + (nx ? ` · ${nx.at - s.total} more to <b>${esc(nx.name)}</b>` : ' · the top of the ladder!') + `</div>`
       + `<div class="dg-pbar"><i style="width:${pct}%"></i></div><p style="margin:6px 0 0">${esc(r.about)}</p>`
-      + foodBox(r) + `</div></div></section>`
-      + `<section class="dg-card"><h2>Marriage prospects</h2><p class="dg-msg">Just for fun: new prospects turn up as your family rises. The worse the husband, the more dignitas he brings: status or happiness? Once you choose, it stays chosen.</p>`
+      + foodBox(r) + `<div style="margin-top:10px">${ri > 0 ? husBtn(pk, '', false) : '<span class="dg-hus none"><span>💍 No husband: a slave cannot marry</span></span>'}</div></div></div></section>`
+      + `<section class="dg-card" id="dg-marry"><h2>Marriage prospects</h2><p class="dg-msg">Just for fun: new prospects turn up as your family rises. The worse the husband, the more dignitas he brings: status or happiness? Once you choose, it stays chosen.</p>`
       + (ri === 0 ? `<div class="dg-m"><h3>No prospects</h3><p class="why" style="margin:0">A slave cannot marry under Roman law: the best you can hope for is contubernium, an unofficial union that your master can break up by selling one of you (3.1–3.3). Earn your freedom first.</p></div>` : '')
       + MARRY.map(m => {
           const need = RANKS.find(x => x.id === m.at), ok = RANKS.indexOf(need) <= ri, got = m.opts.find(o => o.id === pk[m.id]);
@@ -234,6 +246,7 @@
     box.querySelectorAll('button[data-undo]').forEach(b => b.addEventListener('click', () => {
       const p = picks(); delete p[b.dataset.undo]; savePicks(p); justPicked = null; run(true);
     }));
+    if (!hashDone && /^#dg-/.test(location.hash)) { const el = document.querySelector(location.hash); if (el) { el.scrollIntoView({ block: 'center' }); hashDone = true; } }
     if (justPicked) { const el = $('dg-' + justPicked); if (el) el.scrollIntoView({ block: 'center' }); justPicked = null; }
   }
 
