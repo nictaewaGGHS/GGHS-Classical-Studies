@@ -3,6 +3,7 @@
      pages.txt     the booklet, section by section (the source for the pages below)
      index.html, 1/ to 8/   the booklet pages, built from pages.txt by tools/unit-pages/build.py. The year page shows
                    them in the unit's Coursework tab (site: below); the assessment Docs are in its Assessment tab.
+     practice.txt  the practice quizzes, model answers and tick-lists (built into 1/practice.json and so on).
      content.html  old unit page address: now forwards to the booklet pages.
      tasks.js      this file: booklet sections (tracker nodes) and the sets of tasks.
    Sign-in, marks and comments stay in the LMS (courses.js, lms.js and the server), so a unit folder only
@@ -12,6 +13,8 @@ courseUnit('y11-rr', {
   booklet: ['1 What is Religion?', '2 Early Beliefs', '3 Roman Gods', '4 Prayer', '5 Sacrifice', '6 Divination', '7 Public Religion', '8 Private Religion'],
   // The booklet as web pages: one page per booklet section, in the same order as the tracker nodes above.
   // Built from pages.txt by tools/unit-pages/build.py. Each page sends one 'Page answers' submission saved under its id.
+  // practice: true = pages have a practice quiz and model answers (practice.txt); the teacher page then has a view to check them.
+  practice: true,
   site: 'units/y11-rr/', siteName: 'Roman Religion: booklet pages',
   pages: [
     { id: 'y11-rr-1', url: '1/', name: '1 What is Religion?' }, { id: 'y11-rr-2', url: '2/', name: '2 Early Beliefs' },

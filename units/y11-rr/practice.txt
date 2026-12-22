@@ -1,0 +1,434 @@
+# Roman Religion (Year 11): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (22 Dec 2026). After any change run:
+#   python3 tools/unit-pages/build.py units/y11-rr
+#   ===    section number, the same as in pages.txt
+#   ?      a short question, word for word as in pages.txt     =  its model answer     +  its tick-list
+#          A question with no model answer just has no self-check. Students see the model only after sending their own answer.
+#   quiz   question | right answer | wrong ;; wrong ;; wrong | why (shown after they choose) | the part of the page to look back at
+# _word_ = italics.
+# Left out while Nic decides (Year 11 facts to check): ox blood 17, blindfolded augur 18, Julia 19, which king 20, Parentalia dates 21,
+# white bulls 22, Purification of Arms 23 (that question has no model answer yet), Saturn as blight god 24.
+
+=== 1
+? Where does the word ‘religion’ come from, and what does religion describe?
+= The word ‘religion’ comes from the Latin _religio_ (respect for what is sacred) and _religare_ (to bind, like an obligation). It describes the beliefs, values and practices that people consider sacred or spiritual.
++ I gave a Latin word it comes from (_religio_ or _religare_) and its meaning ;; I said religion is about beliefs, values and practices ;; I linked these to what is sacred or spiritual
+? What can the practice of religion include? Name six practices, then say which ones you see in Aotearoa today.
+= The practice of religion can include feasts and festivals, prayers, marriage and funeral services, music and art, meditation or initiation, and sacrifice or service. In Aotearoa today I see prayers, weddings and funerals, and festivals such as Christmas.
++ I named six practices ;; I said which ones I see in Aotearoa today
+? What are religious experience and religious beliefs? Give an example of each.
+= Religious experience is the feeling of being connected to the divine, for example when someone prays or meditates. Religious beliefs are the specific ideas a faith holds to be true, for example that reincarnation exists, or a creation story.
++ I explained religious experience as feeling connected to the divine ;; I explained religious beliefs as ideas a faith holds to be true ;; I gave an example of each
+? What are religious rituals? Give an example.
+= Religious rituals are behaviours or practices that are required or expected of the members of a group. An example is a bar mitzvah, or confession of sins.
++ I said rituals are behaviours or practices ;; I said they are required or expected of members ;; I gave an example
+? What are the sacred and the profane? How do functionalists see religion?
+= Something sacred relates to the supernatural world. Something profane is from the ordinary world. Functionalists see religion as serving a function in society: it answers life’s great questions, gives comfort, and encourages norms, which promotes social control.
++ I explained both sacred and profane ;; I said functionalists think religion serves a function in society ;; I gave an example of a function, such as comfort or encouraging norms
+? How do conflict theory and symbolic interactionism see religion?
+= Conflict theorists see religion as an institution that maintains inequality, because the powerful use it to control the lower classes or women. Symbolic interactionists look at how people act in everyday life, including their one-on-one interactions with the spiritual.
++ I linked conflict theory to inequality or control by the powerful ;; I linked symbolic interactionism to everyday life and one-on-one interactions
+? What did Durkheim believe about religion? Use the headstone example.
+= Durkheim believed religion happens when something profane (ordinary) is given a sacred explanation. A rock is profane, but when it becomes a headstone it takes on a different meaning. He saw religion as binding communities to key values and building social stability.
++ I said something profane is given a sacred explanation ;; I used the example of a rock becoming a headstone ;; I said religion binds communities or builds stability
+? How did Max Weber see religion?
+= Weber saw religion as a human response to key parts of life: birth, death, illness and tragedy. He believed it could be a force for both social change and social control, and that different religions have different meanings for individuals.
++ I said religion responds to key parts of life, with an example ;; I said it can bring social change ;; I said it can bring social control
+? Why did Karl Marx call religion the ‘opium of the people’?
+= Marx saw religion as a tool that maintained inequality. He called it the ‘opium of the people’ because he argued it kept the lower classes under the power of the dominant classes.
++ I said Marx saw religion as maintaining inequality ;; I said it kept the lower classes under the power of the dominant classes
+quiz What does the Latin word _religare_ mean? | To bind | To pray ;; To sacrifice ;; To believe | _Religare_ means to bind, in the sense of an obligation. | (i) What is Religion?
+quiz Someone feels connected to the divine while meditating. What is this an example of? | Religious experience | Religious belief ;; Religious ritual ;; Social control | Religious experience is the feeling that we are connected to the divine. | (ii) Types of Religion
+quiz Which of these is a religious ritual? | A bar mitzvah | A creation story ;; The idea of reincarnation ;; A feeling of the divine | Rituals are practices required or expected of a group’s members. The others are beliefs or experiences. | (ii) Types of Religion
+quiz What does ‘profane’ mean to a sociologist? | From the ordinary world | Rude or offensive ;; From the supernatural world ;; Forbidden by priests | The profane is ordinary. The sacred relates to the supernatural world. | (iii) Sociology and Religion
+quiz Which theory says religion maintains inequality? | Conflict theory | Functionalism ;; Symbolic interactionism ;; Polytheism | Conflict theorists see religion as used by the powerful to control others. | (iii) Sociology and Religion
+quiz A sociologist says religion gives people comfort and encourages norms. Which theory is this? | Functionalism | Conflict theory ;; Symbolic interactionism ;; Monotheism | Functionalists look at what religion does for society. | (iii) Sociology and Religion
+quiz What did Durkheim use a headstone to show? | Something ordinary can become sacred | The rich have better graves than the poor ;; Religion begins with a fear of death ;; Rituals are passed down in families | A headstone is only a rock until it is given a sacred meaning. | (iv) Key Theorists
+quiz Who called religion the ‘opium of the people’? | Karl Marx | Max Weber ;; Emile Durkheim ;; Rodney Stark | Marx argued that religion kept the lower classes under the power of the dominant classes. | (iv) Key Theorists
+
+=== 2
+? What questions led early societies to believe in unseen forces?
+= Early societies asked how life begins, what makes crops grow, why it rains, and where people go when they die. The more they thought about these questions, the more they believed unseen forces or spirits controlled everything around them.
++ I gave at least two of the questions ;; I said they came to believe that unseen forces or spirits were in control
+? How did early civilisations try to control spirits, and what was early Rome like?
+= Early civilisations repeated magic spells and charms, to get good spirits on side and to stop bad spirits doing harm. Around the 8th century BCE Rome was not yet a great city. It was a farming community on the banks of the river Tiber.
++ I mentioned spells and charms ;; I explained what they were for (good spirits on side, bad spirits kept away) ;; I described early Rome as a farming community by the Tiber
+? What were numina, and how did farmers keep them on side?
+= Numina were spirits that early Romans believed controlled harvests, success in trade and war, and health. Farmers kept them on side with offerings of wine and food, and on special days by killing an animal and offering its body. This was called sacrifice.
++ I said numina were spirits ;; I named something they controlled ;; I described the offerings or sacrifice
+? Why does Horace offer wine and a young goat to the spring of Bandusia?
+= Horace offers wine, garlands and a young goat to show his gratitude to the spirit of the spring. Its cool water never changes, even on the hottest days, and it refreshes tired bulls and wandering sheep.
++ I said he is showing gratitude ;; I said the offering is to the spirit of the spring ;; I used a detail from the poem, such as the cool water
+? What must a farmer do when he arrives at a new farm, and who must not be present at the sacrifice to Mars Silvanus?
+= When he arrives at a new farm, the head of the household must first pay his respects to the spirits of the household, and then make an immediate tour of the farm. No woman should be present at the sacrifice to Mars Silvanus, or see how it is done.
++ I said he pays his respects to the spirits of the household ;; I said he then tours the farm ;; I said women must not be present
+? Why were women excluded from the sacrifice, and what does ‘religio’ mean?
+= The Romans thought the presence of women would affect the success of the sacrifice, or that only men should carry out ceremonies like this. This let men maintain their power over women, which shows how patriarchal Roman society was. _Religio_ means binding oneself to a spirit or god.
++ I gave the Romans’ own reason ;; I explained what this shows about power or patriarchy ;; I explained _religio_ as binding oneself to a spirit or god
+quiz What were numina? | Spirits or divine powers | Roman priests ;; Animals for sacrifice ;; Songs of praise | Early Romans believed numina controlled harvests, trade, war and health. | (i) Early Roman Religion
+quiz What was Rome like around the 8th century BCE? | A farming community by the Tiber | A great city ruling Italy ;; A Greek trading port ;; A camp for the army | Before it was a great city, Rome was a farming community on the banks of the river Tiber. | (i) Early Roman Religion
+quiz Why did early people repeat spells and charms? | To control the spirits | To entertain their children ;; To remember their laws ;; To frighten their enemies | They wanted good spirits on side and bad spirits kept from doing harm. | (i) Early Roman Religion
+quiz What does Horace promise the spring of Bandusia? | A young goat | A white bull ;; A gold statue ;; A new temple | He offers wine and garlands, and tomorrow a young goat. | (ii) Document: The Spring of Bandusia
+quiz Why does Horace honour the spring? | He is grateful for its cool water | He is afraid it will flood ;; He wants to win a war ;; He has broken a vow | The hottest days cannot change the coolness of its stream. | (ii) Document: The Spring of Bandusia
+quiz According to Cato, what comes first when you arrive at a new farm? | Paying respects to the household spirits | Counting the oxen and slaves ;; Sacrificing a pig to Ceres ;; Walking around the boundary | The tour of the farm comes as soon as he has paid his respects to the spirits of the household. | (iii) Document: Making Offerings
+quiz Who could not be present at the offering to Mars Silvanus? | Women | Slaves ;; Children ;; Priests | Cato says either a slave or a free man could make the offering, but no woman could be there. | (iii) Document: Making Offerings
+quiz What does excluding women from the sacrifice show about Roman society? | It was patriarchal | It was democratic ;; It was peaceful ;; It was monotheistic | Keeping women out of ceremonies helped men maintain power over them. | (iv) Meanings Behind the Offerings
+
+=== 3
+? What things did Romans believe were controlled by supernatural powers?
+= Romans believed that supernatural powers controlled harvests, trade, war, pregnancy and health. These things were so important and mysterious to them that they saw them as supernatural, not natural.
++ I named at least three things ;; I said they were seen as supernatural because they were important or mysterious
+? What was the main function of Roman religion? According to Polybius, when should events be attributed to the gods?
+= The main function of Roman religion was the belief that all important things in the world were activated by the gods, with different gods in charge of different areas. Polybius says events should be put down to the gods when no cause can easily be found.
++ I said important things were believed to be caused by the gods ;; I said different gods had different areas ;; I gave Polybius’ point: when no cause can be found
+? What is polytheism? Name three early agricultural gods and what they controlled.
+= Polytheism is belief in many gods. Three early agricultural gods were Flora, who controlled plant life, Pomona, who controlled fruit, and Ceres, who controlled growth.
++ I explained polytheism ;; I named three gods, such as Flora, Pomona, Consus, Robigus or Ceres ;; I matched each god to the right area
+? Why did Romans name so many minor gods? Give the Jupiter example.
+= The Romans wanted to consult the right god for the right thing, so every small job had its own god or name. Jupiter, for example, had several names: Jupiter Leucetius controlled light, Jupiter Fulgur sent lightning, and Jupiter Elicius controlled rainfall.
++ I said each god or name had its own function ;; I said you had to consult the right one ;; I gave at least two of Jupiter’s names and what they controlled
+? How were newborn babies protected from harmful spirits?
+= Three men came to the house at night with an axe, a pestle and a broom. They stood for the gods Itercidona (cutting), Pilumnus (crushing) and Deverra (sweeping), who helped keep evil spirits away from the baby.
++ I said three men came to the house at night ;; I named the three objects ;; I linked them to gods who kept evil spirits away
+? Where did numina live?
+= Numina lived in woods, springs, rivers, lakes and caves: anywhere with a supernatural feeling. A particularly beautiful place, such as a grove of trees, was probably sacred.
++ I named at least three places ;; I said these places felt supernatural or sacred
+? What do Ovid and Pliny say about sacred groves and trees?
+= Ovid says that when you saw the dark, shady grove below the Aventine you would say a deity was there. Pliny says trees were the temples of spirits, that simple farming communities still dedicate an outstanding tree to a god, and that people worship groves and their silences.
++ I said Ovid’s grove feels as if a god is in it ;; I said Pliny calls trees the temples of spirits, or says a tree is dedicated to a god ;; I used words from the source
+? What is divine intervention? What did Aeneas pray for, and how was his prayer answered?
+= Divine intervention is the belief that the gods can act, if they choose, to help or hinder human effort. Aeneas prayed to his mother Venus for help to find the golden bough. She answered by sending two doves to guide him to it.
++ I explained divine intervention ;; I said Aeneas prayed to Venus for help to find the golden bough ;; I said two doves were sent to guide him
+quiz What is polytheism? | Belief in many gods | Belief in one god ;; Belief in no gods ;; Belief in spirits of the dead | _Mono_ means one and _poly_ means many. Roman religion was polytheistic. | (ii) The Many Roman Gods
+quiz When does Polybius say events may be put down to the gods? | When no cause can easily be found | When a priest says a prayer ;; When an animal has been sacrificed ;; When the Senate has voted | He says things whose causes cannot be found may be attributed to god. | (i) Roman Religious View
+quiz Which goddess controlled fruit? | Pomona | Flora ;; Ceres ;; Deverra | Flora controlled plant life and Ceres controlled growth. | (ii) The Many Roman Gods
+quiz Which god would a Roman consult about a business deal? | Mercury | Apollo ;; Vulcan ;; Robigus | You consulted the right god for the right thing: Mercury for business, Apollo for healing. | (ii) The Many Roman Gods
+quiz What did Jupiter Elicius control? | Rainfall | Light ;; Lightning ;; Harvests | Jupiter Leucetius controlled light and Jupiter Fulgur sent lightning. | (ii) The Many Roman Gods
+quiz Why did three men visit the house of a new-born baby? | To keep evil spirits away | To choose the baby’s name ;; To bring gifts from Juno ;; To add the baby to the citizen list | They carried an axe, a pestle and a broom to stand for three protecting gods. | (iii) Gods in the Roman World
+quiz Where were you most likely to find a numen? | In a shady grove of trees | In a busy market ;; In the Senate house ;; In a soldier’s tent | Numina inhabited woods, springs, rivers, lakes and caves. | (iii) Gods in the Roman World
+quiz How did Venus help Aeneas find the golden bough? | She sent two doves | She lit up the forest ;; She spoke in a dream ;; She sent an eagle | This is divine intervention: a god acting to help human effort. | (iv) Divine Intervention
+
+=== 4
+? What is an invocation? What mistake does Varro warn against?
+= An invocation is when you call upon a god or gods by name to ask for help. Varro warns against calling on the wrong god, like the comedians who ask Bacchus (the god of wine) for water and the Nymphs for wine.
++ I said an invocation is calling upon a god ;; I said the mistake is calling on the wrong god ;; I used Varro’s example
+? Who were the pontifices, and what was the Indigitamenta? Why did Rome keep the name of its protecting god secret?
+= The _pontifices_ were elected Roman priests. They looked after the _Indigitamenta_, the lists of deities used to help with invocation. The name of Rome’s protecting god was kept secret because the Romans feared enemies could use it to entice the god away.
++ I said the _pontifices_ were elected priests ;; I said the _Indigitamenta_ was a list of deities ;; I explained the fear that the god would be enticed away
+? What two techniques did Romans use to get a god’s name right?
+= The first technique was listing: giving all of a god’s names, as Catullus does with Juno Lucina, Trivia and Luna. The second was adding a general comment that covered everything, such as “or by whatever other style you wish to be addressed”.
++ I described listing ;; I described adding a general comment ;; I gave an example of one of them
+? How did Valerius react to the raven, and why?
+= A raven landed on the Gaul’s helmet and put him off his attack. Valerius saw this as divine intervention. He did not know which deity had sent it, so he asked for the favour of whatever deity it was, “whether it be a god or a goddess”.
++ I said what the raven did ;; I said Valerius saw it as divine intervention ;; I explained that he used general words because he did not know which deity it was
+? Why were all the gods named in important prayers for Rome?
+= These prayers were made for the whole of Rome, so nothing could be left to chance. Naming all the gods of heaven, earth and the underworld made sure no god was missed out.
++ I said the prayers were for all of Rome ;; I said naming every god was to be safe, so none was left out
+? What does the farmer ask Mars for, and what does he offer?
+= The farmer asks Mars to be favourable to him, his home and his household, and to keep away disease, barrenness, waste, accidents and bad water. In return he offers a pig, a sheep and an ox, led around his land.
++ I said he asks for favour or protection for his home and farm ;; I gave an example of what he wants kept away ;; I named the pig, sheep and ox
+? What does this prayer ask the Fates for on behalf of Rome?
+= The prayer asks the Fates to grant everlasting safety, victory and health to the Roman people. It offers a sacrifice of nine ewes and nine female goats.
++ I named safety, victory and health ;; I said it is for the Roman people as a whole
+? What does the prayer to Proserpine ask for, and why?
+= The person asks Proserpine for revenge, because someone has stolen from them. The stolen things include six tunics and two cloaks, and they want the thief punished with a terrible death.
++ I said the prayer asks for revenge or punishment ;; I said it is because of a theft ;; I used a detail, such as the six tunics
+? How do these prayers ask for protection from evil?
+= Each prayer asks the god to send the evil away, often to someone else. Catullus asks the goddess to keep her frenzy away from his house and make others mad. The Romans ask the gods to send destruction to Veii instead of Rome. Horace asks for war, pestilence and famine to be turned away.
++ I said they ask for the evil to be sent away or sent to others ;; I used at least two of the examples
+? What did Rose and Jones’ model of prayer categorise?
+= Rose and Jones’ model categorised how intense prayer is, and the social sources and outcomes of prayer. It measures intensity in four parts: quantity, style, purpose and prayer target.
++ I said it categorises the intensity of prayer ;; I mentioned its social sources or its outcomes ;; I named some of the four parts
+? Using the Rose-Jones model, describe Roman prayer: its quantity, style, purpose and target.
+= Roman prayer was high in quantity, because families prayed to their household gods every day. Its style was bounded, with many rules about using the right god and the right name. Its purpose was outer, because Romans asked for changes in the world, such as good crops or victory. Its target was engaged, because each god was distinct and expected to act.
++ I covered all four: quantity, style, purpose and target ;; I chose a side for each one, such as bounded or free ;; I gave a Roman example as evidence
+? What are the social sources of Roman prayer (inputs), and what were its outcomes (outputs)?
+= The social sources of Roman prayer were the family, religious institutions such as the _pontifices_, and the state, which prayed for all of Rome. The outcomes included health, group identity and solidarity, and a feeling of security for individuals.
++ I named at least two social sources ;; I named at least two outcomes ;; I linked one of them to a Roman example
+? How is Roman prayer characterised sociologically? What is its most important characteristic?
+= Roman prayer was high intensity: frequent, bound by many rules, aimed at changing the outside world, and spoken to gods who could act. Its most important characteristic was that it was exact. The right god had to be called by the right name, or the prayer might fail.
++ I used the model’s words, such as bounded, outer or engaged ;; I chose one most important characteristic ;; I gave a reason for my choice
+quiz What is an invocation? | Calling upon a god by name | Thanking a god with a gift ;; Reading a sign from a god ;; Building a temple for a god | Getting the god’s name right was important in Roman prayer. | (i) Step 1: Invocation
+quiz What was the _Indigitamenta_? | A list of deities | A book of prophecies ;; A calendar of festivals ;; A set of prayers for the dead | The _pontifices_ looked after it to help with invocation. | (i) Step 1: Invocation
+quiz Why was the name of Rome’s protecting god kept secret? | So enemies could not entice the god away | So the god would not be bothered by prayers ;; So only the emperor could pray to it ;; So the people would not argue about it | Servius says the Romans feared their gods might be enticed away. | (i) Step 1: Invocation
+quiz “Or by whatever other style you wish to be addressed” is an example of what? | Adding a general comment | Listing a god’s names ;; Naming all the gods ;; Cursing an enemy | A general comment covered any name the person had missed. | (ii) Getting the name right
+quiz Why did Valerius say “whether it be a god or a goddess”? | He did not know who had sent the raven | He was praying to two gods at once ;; He did not believe in the gods ;; He had forgotten the prayer | He used general words so that he thanked the right deity. | (ii) Getting the name right
+quiz What does Cato’s farmer offer to Mars? | A pig, a sheep and an ox | Nine ewes and nine goats ;; Six tunics and two cloaks ;; Wine and a young goat | They are led around his land before the sacrifice. | (iii) Prayer Types
+quiz What has happened to the person praying to Proserpine? | They have been robbed | They have lost a battle ;; They have fallen ill ;; They have had a bad harvest | They want revenge on whoever took their tunics and cloaks. | (iii) Prayer Types
+quiz Roman prayer had many rules. What do Rose and Jones call this style? | Bounded | Free ;; Distant ;; Inner | In their model, a free style has few rules and a bounded style has many. | (i) Prayer Experience Model
+
+=== 5
+? What does ‘sacrifice’ mean, and what was the worst sanction a criminal could face?
+= ‘Sacrifice’ means making something holier (_sacer_ means holy) and handing it over to the gods. One of the worst sanctions was to declare a criminal holy. They were cut off from humanity and could be killed by anyone.
++ I said it means making something holier ;; I said it is handed over to the gods ;; I explained the sanction: cut off, and could be killed by anyone
+? How was a sacrifice different from an offering? List three things that could be sacrificed.
+= A sacrifice had to have something to do with life, while an offering could be something like jewellery. Things that could be sacrificed include animals, cereal cakes (_strues_) and flour mixed with salt (_mola salsa_).
++ I said a sacrifice had to do with life ;; I gave an example of an offering, such as jewellery ;; I listed three things that could be sacrificed
+? What was the purpose of sacrifice, and which animal parts were best?
+= The purpose of sacrifice was to restore the gods’ vitality, or _numen_, so that they could answer the request. The vital parts of an animal, such as the heart, liver and kidneys, were considered best.
++ I said sacrifice restored the gods’ vitality or _numen_ ;; I linked this to the god answering the request ;; I named the heart, liver or kidneys
+? How common was animal sacrifice, and how was the victim chosen?
+= Animal sacrifice was commonplace at public festivals, and private people also paid for sacrifices to complete a vow. The victim depended on the god and the reason. Male animals went to male gods and female to female. White was for Juno and Jupiter, and black for gods of the underworld.
++ I said it was common in both public and private life ;; I said the choice depended on the god or the reason ;; I gave a rule about sex or colour, or a festival example
+? Who did you need to arrange for a sacrifice after a vow came true?
+= You went to the custodian (_aedituus_) of the temple to arrange the professionals: a _popa_ (attendant), the _victimarii_ (sacrificers) and a flute player (_tibicen_). You paid a fee for their services.
++ I named the _aedituus_ (custodian) ;; I named at least two of the _popa_, _victimarii_ and _tibicen_ ;; I said there was a fee
+? How was the animal chosen and prepared, and what happened if it was not perfect?
+= You bought a perfect animal at the cattle market, tied ribbons to its horns and tail, and led it through the streets to the temple in your clean toga. Any defect was an insult to the god. If the animal tried to get away it was a bad sign, so you had to sell it, buy another and start again.
++ I said the animal had to be perfect, from the cattle market ;; I described the ribbons or the walk to the temple ;; I said a defect insulted the god, or a bad sign meant starting again
+? List three reasons a sacrifice might be made. Where were animal sacrifices performed?
+= A sacrifice could be a routine part of prayer to keep the god going, a way to put pressure on a god to grant a request, or a thank you for a request already granted. Animal sacrifices were performed on an altar in front of a temple.
++ I gave three reasons: routine, request and thank you ;; I said animal sacrifices were on an altar in front of a temple
+? What was the main purpose of a temple, and what was the cella?
+= The main purpose of a temple was to house the statue of the god or goddess, because temples were the homes of the gods. The _cella_ was the walled room at the centre, which held the statue and a small altar for incense.
++ I said a temple housed the god’s statue ;; I said the _cella_ was the central walled room ;; I gave a detail about the _cella_, such as the incense altar
+? What other rooms did larger temples have, and where was the altar?
+= Larger temples had a sacristy for sacred books and objects, and a vestry, which was like an office and changing room for priests. There was also an ante-room in front of the _cella_. The stone altar for blood sacrifices was outside, in front of the temple steps.
++ I named the sacristy and what it was for ;; I named the vestry and what it was for ;; I said the altar was in front of the temple, before the steps
+? What happened before the sacrifice to keep it pure?
+= First they checked that no intruders were present. The priests and those offering the sacrifice washed their hands with holy water and wore clean clothes. Then a call told anyone with unclean hands, or who should not be there, to go.
++ I said intruders were kept out ;; I said hands were washed or clothes were clean ;; I mentioned the call for the unclean to go (_procul, o procul, este profani_)
+? What was the immolare?
+= The _immolare_ was when the priests sprinkled _mola salsa_, a sacred mix of salt and flour, between the animal’s horns and on the sacrificial knife. Sometimes they poured wine as well.
++ I said _mola salsa_ (salt and flour) was sprinkled ;; I said it went between the horns and on the knife
+? What happened before the prayer, and why was Camillus’ slip a bad omen?
+= The animal’s ribbons were taken off, and the attendant symbolically drew a knife from its head to its tail. Then the prayer was said, facing the statue in the _cella_. Everything had to be done exactly right, so when Camillus slipped as he turned to pray, it seemed a sign that something was wrong.
++ I said the ribbons were removed ;; I mentioned the knife drawn from head to tail ;; I explained that a slip broke a ritual that had to be exact
+? How was the animal killed?
+= The _popa_ asked “Do I strike?” (_agone?_) and, when told yes, stunned the animal with a hammer. Then the _cultrarius_ (knife man) held its head up to the heavenly gods and down to the underworld gods, and cut its throat.
++ I said the _popa_ stunned it with a hammer ;; I said the _cultrarius_ cut its throat ;; I included a ritual detail, such as “_agone?_” or the head held up and then down
+? Why was a clean kill important?
+= A clean kill was a sign that the sacrifice had gone well. An unclean kill, or a half kill where the beast tried to escape, could ruin the whole sacrifice.
++ I said a bad kill could ruin the sacrifice ;; I gave an example, such as the beast trying to escape
+? What happened to the internal organs after the kill?
+= The internal organs were examined to make sure the inside was as perfect as the outside, because any fault made the ritual invalid. These organs (the _exta_) were cut into small pieces (_prosecta_) and put on the altar for the god.
++ I said they were examined for faults ;; I said they were cut into small pieces ;; I said they were put on the altar for the god
+? Who ate the meat, and where was it cooked?
+= The meat was usually eaten on the spot by the priests, the man who made the offering and his friends. It could be cooked in a kitchen near the temple, and some temples had a dining room (_cenaculum_).
++ I said the priests, the offerer and his friends ate it ;; I mentioned a kitchen near the temple or the _cenaculum_
+? What were instauratio, piaculum and praecidanea?
+= _Instauratio_ was repeating a ceremony that had not been done properly. _Piaculum_ was an additional offering to make up for the error. _Praecidanea_ was a pre-sacrifice, made in case something went wrong.
++ I explained _instauratio_ as repeating the ceremony ;; I explained _piaculum_ as an extra offering to make up for an error ;; I explained _praecidanea_ as a sacrifice made beforehand
+? What does Ovid say early sacrifices were, and why was the pig first sacrificed?
+= Ovid says that long ago people won the gods’ favour with grain and a pinch of pure salt, and that adding violets to a garland was a sign of wealth. The pig was the first animal sacrificed because it had harmed the crops of Ceres, and she took revenge.
++ I named grain and salt ;; I said the pig had harmed Ceres’ crops
+? What was the suovetaurilia, and when was it used?
+= The _suovetaurilia_ was the sacrifice of a pig (_sus_), a ram (_ovis_) and a bull (_taurus_). It was commonly used to renew farmland, and also for armies before a battle.
++ I named the pig, ram and bull ;; I said it was used to renew farmland ;; I said it was used by armies before battle
+? How was human sacrifice viewed, and what did Decius do in his devotio?
+= Human sacrifice was seen as the ultimate sacrifice, but it was generally linked with barbarian cultures. In his _devotio_, the Roman general Decius prayed to the gods, devoted himself and the enemy to the dead and to Earth, then rode fully armed into the middle of the enemy, giving his life in exchange for victory.
++ I said it was the ultimate sacrifice but linked with barbarians ;; I said Decius offered himself in exchange for victory ;; I described what he did, such as the prayer or the charge into the enemy
+quiz What did a sacrifice need that an offering did not? | Something to do with life | Something made of gold ;; Something with writing on it ;; Something bought by the state | Jewellery could be an offering, but a sacrifice was food or an animal. | (i) What is Sacrifice?
+quiz What did sacrifice do for a god? | Restored its _numen_ | Punished it ;; Told it a secret ;; Gave it a new name | The words “be you increased” (_macte_) went with the sacrifice. | (ii) What is the role of sacrifice?
+quiz Which animal suited a god of the underworld? | A black one | A white one ;; A red one ;; A spotted one | White was for Juno and Jupiter, deities of the air. | (ii) What is the role of sacrifice?
+quiz Who was the _tibicen_? | The flute player | The temple custodian ;; The knife man ;; The chief priest | The flute was the only sound allowed once silence was commanded. | (iii) How to arrange a sacrifice
+quiz What was a good sign on the way to the temple? | The animal went willingly | The animal tried to escape ;; The animal lay down ;; The animal ate its ribbons | Juvenal’s ox tugged at its rope to get to the priest’s knife. | (iii) How to arrange a sacrifice
+quiz What was the _cella_ of a temple? | The room with the god’s statue | The altar outside the steps ;; The priests’ changing room ;; The row of columns in front | Temples were the homes of the gods, and the _cella_ was at the centre. | (ii) Ancient Temples
+quiz Where did a blood sacrifice take place? | On an altar in front of the temple | Beside the statue in the _cella_ ;; In the sacristy ;; In the owner’s house | It was messy, so it was done outside, before the steps. | (ii) Ancient Temples
+quiz What was sprinkled between the animal’s horns? | _Mola salsa_ | Holy water ;; Milk and honey ;; Ashes | This mix of salt and flour also went on the knife. The action was the _immolare_. | (iii) Sacrifice Process
+quiz What did the _popa_ do? | Stunned the animal with a hammer | Cut the animal’s throat ;; Played the flute ;; Inspected the liver | He asked “_agone?_” (Do I strike?) first. The _cultrarius_ cut the throat. | (iii) Sacrifice Process
+quiz What was an _instauratio_? | Repeating a ceremony that went wrong | A sacrifice made in advance ;; A dining room at a temple ;; An extra gift to make up for an error | The Latin Festival was repeated because one tribe had been forgotten. | (i) After the kill
+quiz Which animals were in a _suovetaurilia_? | A pig, a ram and a bull | A goat, a dog and a horse ;; A cow, a goat and a hen ;; A pig, a goose and a lamb | The name joins _sus_ (pig), _ovis_ (sheep) and _taurus_ (bull). | (iii) Suovetaurilia
+quiz What was a _devotio_? | A general offering himself for victory | A farmer’s prayer for rain ;; A feast after a sacrifice ;; A vow made by a priestess | Decius rode into the middle of the enemy after devoting himself. | (iv) Human Sacrifice
+
+=== 6
+? What two things did Romans believe about the will of the gods?
+= The Romans believed that the will of the gods could be found out, and that the gods sent signs to humanity.
++ I said the gods’ will could be found out ;; I said the gods sent signs
+? Who were the augurs, and what are the two types of signs?
+= The augurs were professionals whose job was to advise on and explain signs from the gods. The two types of signs were _impetrativa_, which were deliberately asked for, and _oblativa_, which were sent without being asked for.
++ I said augurs advised on and explained signs ;; I explained _impetrativa_ as asked for ;; I explained _oblativa_ as sent unasked
+? How did augury decide the founding of Rome, and how were birds read?
+= Romulus and Remus left the decision over who would found Rome to the gods. Romulus saw 12 vultures and Remus only 6, so Romulus won. Augurs read birds by the pitch and frequency of their cries, and by their height and speed.
++ I said Romulus saw 12 vultures and Remus 6 ;; I said the gods decided through this sign ;; I gave a way birds were read, such as cries, height or speed
+? Who were the pullarii, and why did the army take chickens?
+= The _pullarii_ were the licensed handlers of the sacred chickens. The army took chickens on campaign because catching a wild bird to read was not always easy.
++ I said the _pullarii_ handled the sacred chickens ;; I said chickens were easier than catching a bird on campaign
+? How were the sacred chickens consulted, and what happened to Claudius Pulcher?
+= The handler opened the cage and threw in a piece of cake. It was a bad sign if the chickens did not come out and eat, flew away or flapped their wings. Claudius Pulcher threw his into the sea when they would not eat, saying ‘let them drink’, and his expedition was a disaster.
++ I said they were offered cake ;; I described a bad sign, such as not eating ;; I said Pulcher threw them into the sea and his expedition was a disaster
+? Why was lightning significant, and how was it used to stop business?
+= Lightning was a sign from Jupiter, and any place it struck became holy. If lightning was seen at the start of the day, meetings and elections were stopped. This could be abused: Bibulus always claimed to see lightning, so that all business was suspended.
++ I said lightning was a sign from Jupiter ;; I said it could stop or postpone meetings or elections ;; I used Bibulus as an example of abuse
+? Why did Livy record signs from the gods? Give one example.
+= Livy recorded signs because they showed the gods’ pleasure or displeasure, which was important enough to take note of and act on. For example, in 169 BCE the statue of Apollo at Cumae wept for three days.
++ I said signs showed the gods’ pleasure or displeasure ;; I said they mattered enough to act on ;; I gave one example from Livy
+? Who decided the worth of a sign, and when were the Sibylline books consulted?
+= If a private person saw a sign, he reported it to the _pontifices_, who decided its worth. A sign that came to an augur was respected. The Sibylline books were consulted when signs were particularly difficult or important, and only when the Senate called for it.
++ I said the _pontifices_ decided the worth of a private person’s sign ;; I said the books were for difficult or important signs ;; I said the Senate called for them
+? How were the gods consulted in private life, such as marriage?
+= In private life, decisions were not made without consulting the will of the gods. Before a marriage, the auspices were taken by observing birds, and the marriage was then declared to be ‘with the blessing of the bird’.
++ I said the gods were consulted before private decisions ;; I said birds were observed before a marriage
+? What private signs does Horace list?
+= Horace lists the cry of an owl, the sight of a wild wolf, a pregnant dog or fox, a snake crossing your path, and the flight of a woodpecker or crow.
++ I listed at least three signs from Horace ;; I noticed that they are all animals or birds
+? What was haruspicy?
+= Haruspicy was the science of the internal organs. The organs of a sacrificed animal were inspected in detail, because Romans believed they could show the will of the gods.
++ I said it was inspecting the internal organs of sacrificed animals ;; I said it was to learn the will of the gods
+? What signs could haruspices interpret, and why was the liver important?
+= Haruspices could also interpret floods, talking cows, comets and lightning. The liver was important because the gods were thought to send signs through it. It was divided into 16 regions linked to the names of gods, so a diseased part showed which god was angry.
++ I named at least two other signs ;; I said the liver was divided into 16 regions ;; I said a diseased part showed which god was angry
+? What is an omen? Why did Augustus build the temple of Apollo where he did?
+= An omen was a sign that something needed to happen. Augustus built the temple of Apollo in the part of his house that lightning had struck, because the soothsayers said the lightning showed that the god had chosen that place.
++ I explained what an omen is ;; I said lightning had struck that part of his house ;; I said this showed the god had chosen the place
+? What happened when T. Latinius ignored his dream?
+= T. Latinius dreamed that Jupiter disapproved of a dancer who opened some games. He told no one at first, and a series of personal disasters followed. He then told the Senate, and the games were held again.
++ I said what he dreamed ;; I said personal disasters followed when he kept quiet ;; I said he told the Senate and the games were held again
+? What does Artemidorus say a dream of a house on fire means?
+= It depends on the fire. If the house burns with pure flames and does not collapse, it means wealth for a poor person or power for a rich person. If the fire is smoky and destroys the house, it is bad for everyone connected to it.
++ I gave the good meaning: wealth or power ;; I gave the bad meaning: a smoky fire that ruins the house ;; I said the meaning depends on the details of the dream
+? When did astrology reach Rome, and what was it founded on?
+= Astrology reached Rome in about the second century BCE. It was founded on the belief that the planets were gods, whose light fell on the earth and shaped the lives and fortunes of the people born under them.
++ I said about the second century BCE ;; I said it was based on the planets being gods ;; I said they influenced people’s lives and fortunes
+? How were the planets believed to influence people, and what did astrologers do when they were wrong?
+= The planets’ power depended on their position in the sky and in the zodiac at the moment someone was born. From this, astrologers worked out a person’s possible destinies. When a prediction turned out to be wrong, they blamed incorrect data.
++ I said the planets’ position mattered ;; I mentioned the zodiac or a person’s birth ;; I said astrologers blamed incorrect data
+? How devoted was Tiberius to astrology, and how did he test his astrologers?
+= Tiberius was so devoted to astrology that he ignored the standard religion. He had each astrologer led along a steep path to the top of his house on the rocks. If he suspected a fraud, his freedman threw the man into the sea on the way back.
++ I said he ignored the standard religion ;; I described the test, such as the steep path or the house on the rocks ;; I said suspected frauds were thrown into the sea
+? Choose Woodhead’s type and an input type for augury, haruspicy, omens and astrology. Give a reason for one of them.
+= This is one possible answer. Augury is wisdom divination with a random input, because birds appear naturally and the augur decodes the pattern. Haruspicy is wisdom divination with a randomised input: people start the sacrifice, but no one controls what the liver looks like. Omens are intuitive with a random input. Astrology is wisdom divination with a non-random input, because the planets move in ways that can be predicted.
++ I chose one of Woodhead’s types for each practice ;; I chose an input type for each practice ;; I gave a reason that fits the meaning of the type
+quiz What is divination? | Seeking to know the will of the gods | Asking the gods for forgiveness ;; Feeding the spirits of the dead ;; Telling stories about the gods | The Romans believed the gods sent signs that could be read. | (i) What is divination?
+quiz A sign arrives that no one asked for. What is it called? | _Oblativa_ | _Impetrativa_ ;; _Auspicia_ ;; _Exta_ | _Impetrativa_ were signs deliberately asked for. | (ii) Augury
+quiz How did the gods show that Romulus should found Rome? | He saw more vultures than Remus | He was struck by lightning ;; He dreamed of Jupiter ;; He found a sacred chicken | Romulus saw 12 and Remus saw 6. | (ii) Augury
+quiz The sacred chickens will not eat. What does this mean? | It is a bad sign | It is a good sign ;; The gods are asleep ;; The cake was stale | Claudius Pulcher ignored this sign, and his expedition was a disaster. | (iii) Consulting chickens and other signs
+quiz How did Bibulus abuse the system of signs? | He always claimed to see lightning | He bribed the augurs ;; He hid the Sibylline books ;; He fed the chickens in secret | Watching the sky meant that all business was suspended. | (iii) Consulting chickens and other signs
+quiz A private person sees a strange sign. Who decided its worth? | The _pontifices_ | The _haruspices_ ;; The _pullarii_ ;; The _victimarii_ | The sign was reported to them, and they decided what it was worth. | (i) The importance of divination
+quiz Who could order the Sibylline books to be consulted? | The Senate | Any citizen ;; The Vestals ;; The army | This happened when signs were particularly difficult or important. | (i) The importance of divination
+quiz Which organ did haruspices mainly read? | The liver | The heart ;; The kidneys ;; The lungs | It was divided into 16 regions, each linked to the gods. | (ii) Haruspices
+quiz What did a diseased part of the liver show? | Which god was angry | Who would win the election ;; When it would rain ;; How old the animal was | The names of the gods were written on the regions of the liver. | (ii) Haruspices
+quiz What happened after T. Latinius kept his dream secret? | He suffered personal disasters | He became rich ;; He was made a priest ;; He lost his memory | He finally told the Senate, and the games were held again. | (ii) Dreams
+quiz What did astrologers believe the planets were? | Gods | Ghosts ;; Animals ;; Ancestors | Because they were divine, they could influence whatever their light shone on. | (iii) Astrology
+quiz A priestess speaks the god’s words to the people. Which of Woodhead’s types is this? | Possessive divination | Wisdom divination ;; Intuitive divination ;; Random divination | In possessive divination, an intermediary is used to communicate. | (iv) A model of prediction
+
+=== 7
+? How were religion and politics linked in Rome?
+= Political and religious ideas had the same purpose: the prosperity of Rome. Priests were elected by the people and were state officials, and sacrifice was also used for political purposes.
++ I said both aimed at the prosperity of Rome ;; I gave an example, such as priests being elected state officials
+? Why were state festivals important? Why did Servius Tullius persuade the Latins to build a temple of Diana at Rome?
+= State festivals showed the power and wealth of Rome, kept people together, and gave a feeling of continuity and stability. Servius Tullius persuaded the Latins to build the temple because it won their cities over to the Latin League and was an acknowledgement that Rome was the head of it.
++ I gave a reason festivals mattered, such as power, unity or stability ;; I said Servius wanted to win over the Latin cities ;; I said the temple showed Rome was in charge
+? Who were the Vestal Virgins, and what were their duties?
+= The Vestal Virgins were six priestesses who looked after the state cult of Vesta, goddess of the hearth. They were appointed between the ages of 6 and 10 and served for 30 years. They tended the sacred fire of Vesta and oversaw the formal religion.
++ I said they were six priestesses of Vesta ;; I said they tended the sacred fire ;; I gave a detail of their service, such as the 30 years
+? What were the duties of the Pontifex Maximus, and what happened to a Vestal who broke her vow?
+= The Pontifex Maximus declared and interpreted divine law, set the rules for public ceremony, regulated private sacrifices, and was the guardian of the Vestals. A Vestal who broke her vow was tied down in a covered litter, carried through the forum, and buried alive.
++ I gave at least two duties of the Pontifex Maximus ;; I said the Vestal was buried alive ;; I used a detail from Plutarch
+? Why were Vestals punished so severely for breaking their vow?
+= Vesta was considered the guardian of the Roman people, so the Vestals’ service protected the whole city. A Vestal who broke her vow put Rome’s relationship with the gods, and so its safety, at risk. The public punishment also showed how seriously the vow was taken.
++ I linked the Vestals to the safety of Rome ;; I said a broken vow put Rome at risk with the gods ;; I gave another reason, such as a warning to others
+? What were the Sibylline books, and when were they consulted?
+= The Sibylline books were collections of the prophetic sayings (oracles) of the Sibyl. They were a last resort, consulted in a great crisis when every other way of finding out what the gods intended had failed. Only the Senate could order it.
++ I said they held the oracles of the Sibyl ;; I said they were used in a great crisis, as a last resort ;; I said only the Senate could order it
+? Who was the Sibyl, and why were her prophecies hard to understand?
+= The Sibyl was a priestess of Apollo, the god of prophecy, who lived at Cumae. Her sayings were written on leaves, which were tossed in the wind. When they were collected, no one knew the correct order.
++ I said she was a priestess of Apollo at Cumae ;; I said her sayings were written on leaves ;; I said the order was lost
+? Why did Aeneas visit the Sibyl at Cumae, and how does Virgil describe her trance?
+= Aeneas went to ask what his future in Italy would be. Virgil says the Sibyl’s face and colour changed, her hair came loose, her chest heaved and her heart swelled with wild frenzy. She seemed taller and did not sound human, as the power of the god came closer.
++ I said he wanted to know his future in Italy ;; I gave at least two details of the trance ;; I said the god’s power was causing it
+? How did King Tarquinius come to buy the Sibylline books?
+= The Sibyl offered the king nine books, and he refused. She burnt three and asked the same price for the other six. He refused again, so she burnt three more. Now curious, he bought the last three for the price of all nine, and the Sibyl vanished.
++ I said she offered nine books and the king refused ;; I said she burnt three, then three more ;; I said he bought the last three at the full price
+? What were the two types of calendar festival?
+= The two types were _feriae stativae_, which were fixed festivals, and _feriae conceptivae_, which were movable festivals.
++ I explained _feriae stativae_ as fixed ;; I explained _feriae conceptivae_ as movable
+? What did the letters N, NP, F and C mean on the calendar?
+= N (_nefastus_) meant a day with restrictions on business or sports. NP (_nefastus publicus_) was a holiday marking a significant state festival. F (_fastus_) was an ordinary working day. C (_comitialis_) meant assemblies and other legal meetings could be held.
++ I explained N and NP ;; I explained F ;; I explained C
+? What were the Kalends, Nones and Ides, and which gods were they sacred to?
+= The Kalends were the first of the month, sacred to Juno. The Nones were the 5th to 7th. The Ides were the 13th to 15th, sacred to Jupiter. They were meant to match the moon.
++ I gave the date of each one ;; I said the Kalends were sacred to Juno ;; I said the Ides were sacred to Jupiter
+? How did families keep their own calendars?
+= Most families had their own calendar to mark important dates and festivals. In Petronius’ _Satyricon_, Trimalchio had two on his door: one for when to go out to dinner and one for lucky and unlucky days. Pliny says a white stone or mark meant a good day and a black one a bad day.
++ I said families marked important dates or festivals ;; I used Trimalchio’s two calendars or Pliny’s white and black marks
+? Did everyone need to attend a state ceremony? What happened on 1 January, and what happened when the Romans neglected the Feralia?
+= No, it only mattered that the ceremony was carried out correctly. On 1 January the consuls put on their purple-bordered togas, processed down the Sacred Way and made their first sacrifice for the state. When the Feralia was neglected, Ovid says Rome grew hot with funeral fires and ghosts came out of the tombs and howled in the streets.
++ I said not everyone had to attend, but it had to be done correctly ;; I described the consuls on 1 January ;; I described the ghosts or the funeral fires
+? What happened at the Compitalia, and what was its purpose?
+= At the Compitalia, farmers hung a plough on the shrine, with a wooden doll for every free person and a woollen ball for every slave. The next day there was a sacrifice and a holiday. Cities had plays, dances and games. It marked the end of the agricultural year, and was meant to reinvigorate the farm and build a sense of identity among local people.
++ I described the plough, dolls or woollen balls ;; I mentioned the sacrifice, holiday or games ;; I gave a purpose, such as renewing the farm or local identity
+? What was the Parentalia, what were the Manes, and what simple gifts does Ovid say the dead want?
+= The Parentalia was a February festival for caring for dead parents. The temples were closed and no marriages were allowed. The _Manes_ were the spirits of the dead, who needed regular feeding. Ovid says they want only simple gifts: a tile with garlands, some corn, a few grains of salt, bread soaked in wine and loose violets.
++ I said the Parentalia was for dead parents ;; I said the _Manes_ were spirits of the dead ;; I named at least two of Ovid’s gifts
+? What happened at the Lupercalia, and what was it thought to promote?
+= Two groups of young men met at a cave called the Lupercal and sacrificed goats and a dog. The leaders had blood smeared on their foreheads, which was wiped off with wool dipped in milk, and they had to laugh. After a feast they ran a race in goatskins, whipping people with strips of goatskin. This was thought to promote fertility.
++ I mentioned the sacrifice of goats and a dog ;; I described the race and the goatskin strips ;; I said it was thought to promote fertility
+? What happened in March in honour of Mars, and at the festival of Anna Perenna?
+= In March there was a feast to Mars and a horse race at the Campus Martius. The _Salii_, young sons of patricians, danced through the city in bright uniforms, singing and banging their shields. At the festival of Anna Perenna, couples picnicked by the Tiber, and it was believed you would live as many years as the cups of wine you drank.
++ I described an event for Mars, such as the horse race or the _Salii_ ;; I described the picnic by the Tiber ;; I mentioned the cups of wine and years of life
+? What was the purpose of the Parilia, and what happened at it?
+= The Parilia was a shepherds’ festival to purify the sheep and prevent disease in the flocks. Horses were decorated with greenery, large bonfires were built, and people sprinkled their hands with holy water and jumped three times through the fire. It was also the birthday of Rome.
++ I said it purified the sheep or prevented disease ;; I described the bonfires or jumping through the fire ;; I said it was also the birthday of Rome
+? How did the festival of Flora change over time?
+= The festival of Flora began with a focus on flowers and growth, but over time it became focused on sex.
++ I said it began with flowers and growth ;; I said what its focus became
+? What were the Lemures, and how were they driven away? What does the proverb ‘off the bridge with the sixty-year-olds’ refer to?
+= The _Lemures_ were the terrifying shades of people who had died before their time. To drive them away you got up at midnight, washed your hands, and spat out nine black beans while walking barefoot, saying “with these I ransom me and mine”. A loud gong ended the ritual. The proverb refers to human sacrifice in times of famine, later replaced by puppets.
++ I said who the _Lemures_ were ;; I described the ritual with the beans or the gong ;; I linked the proverb to human sacrifice in famine
+? Describe the Saturnalia. What does Statius say about the Saturnalia banquet?
+= The Saturnalia was a great holiday of peace and goodwill that began on 17 December. Courts and shops shut, people wore casual clothes, gambling was allowed in public, and masters waited on their slaves at meals. Statius says that rich or poor, everyone can boast that they share the emperor’s table, and that it brings happiness to the whole people.
++ I said it was a December holiday of peace and goodwill ;; I described at least two customs ;; I said Statius shows rich and poor sharing the emperor’s table
+quiz What did religion and politics both aim for in Rome? | The prosperity of Rome | Freedom for slaves ;; Peace with every city ;; Equality for all | Political and religious ideas had the same purpose. | (i) The role of religion in public life
+quiz How did Julius Caesar become Pontifex Maximus? | Through bribery and alliances | By the choice of the Vestals ;; By reading the Sibylline books ;; By winning a chariot race | Priests were often politicians using the role to advance their careers. | (i) The role of religion in public life
+quiz How long did a Vestal Virgin serve? | 30 years | 6 years ;; 10 years ;; Her whole life | She spent 10 years learning, 10 doing and 10 teaching. | (ii) Vestal Virgins
+quiz What was the main duty of the Vestals? | Tending the sacred fire | Reading the livers of animals ;; Leading the army’s prayers ;; Writing the calendar | It was the fire of Vesta, the guardian of the Roman people. | (ii) Vestal Virgins
+quiz When were the Sibylline books used? | In a great crisis | On the first of each month ;; Before every wedding ;; At the start of the harvest | They were a last resort, ordered only by the Senate. | (i) Sibylline Books
+quiz Which god spoke through the Sibyl? | Apollo | Mars ;; Jupiter ;; Janus | She was a priestess of Apollo, the god of prophecy. | (i) Sibylline Books
+quiz What did F (_fastus_) mean on the calendar? | An ordinary working day | A holiday for a state festival ;; A day when assemblies met ;; A day split into parts | N days had restrictions, and C days allowed assemblies. | (i) The Religious Year
+quiz Which god were the Ides sacred to? | Jupiter | Juno ;; Mars ;; Vesta | The Kalends were sacred to Juno. | (i) The Religious Year
+quiz What mattered most about a state ceremony? | That it was done correctly | That everyone attended ;; That it was cheap ;; That it was held at night | It was not necessary for everyone to be there. | (ii) State Ceremony
+quiz Which festival was thought to promote fertility? | The Lupercalia | The Lemuria ;; The Parentalia ;; The Parilia | Runners whipped people with thin strips of goatskin. | (iii) Festivals through the year
+quiz How were the _Lemures_ driven from the house? | By spitting out black beans | By lighting a bonfire ;; By sacrificing a goat ;; By hanging up a garland | You said “with these I ransom me and mine”, and a gong sent the ghosts away. | (iii) Festivals through the year
+quiz What was unusual about the Saturnalia? | Masters waited on their slaves | No food could be eaten ;; Women led the sacrifices ;; The Senate wore masks | It was a holiday of peace and goodwill, with the normal rules relaxed. | (iii) Festivals through the year
+
+=== 8
+? Who was responsible for the family’s relationship with the gods, and how?
+= The head of the family (_paterfamilias_) was responsible. He made sure the gods co-operated by carrying out certain regular ceremonies, just as the state did in public religion.
++ I said the head of the family was responsible ;; I said he did it through regular ceremonies
+? What was personal religion for the Romans?
+= Personal religion was mainly belief in the protection given by a particular god. Few Romans would make an important private decision without first finding out the god’s will by divination.
++ I said it was belief in the protection of a particular god ;; I mentioned divination before important decisions
+? Who were the Lares, and what was the lararium?
+= The Lares were the deified spirits of dead ancestors, who still took an interest in the family. The _lararium_ was their shrine. It was like a cupboard in the corner of the main room, held small statuettes of the Lares, and was where offerings were made.
++ I said the Lares were spirits of dead ancestors ;; I said the _lararium_ was their shrine in the house ;; I gave a detail, such as the statuettes or the offerings
+? What does the household god in Plautus say about his role? How does each generation treat him, and what does he do in return?
+= The household god says he has watched over this family for generations, and guarded a treasure of gold for the grandfather. The grandfather’s son honoured him less and less, and he died without knowing about the gold. Now Euclio’s only daughter makes offerings to him every day, so he lets Euclio find the treasure to help her marry.
++ I said he watches over the family and its treasure ;; I said the son honoured him less and less, and what followed ;; I said the daughter makes daily offerings and is rewarded
+? Who were the Penates, and how were they honoured?
+= The Penates were the powers that watched over the larder or store-house and made sure the family had enough food. Families prayed to Vesta before the main meal, and on festivals they placed a garland of flowers beside the hearth.
++ I said the Penates watched over the larder or food ;; I described how they were honoured, such as prayers or the garland
+? When should a garland be hung over the hearth, and what was a good sign?
+= Cato says a garland should be hung over the hearth on the Kalends, Ides and Nones, and whenever a holy day comes. When a piece of cake was thrown on the fire for Vesta, it was a good sign if it crackled as it burnt.
++ I named the Kalends, Ides and Nones, or holy days ;; I said the good sign was the cake crackling
+? What simple offerings does Horace recommend, and what principle does his poem show?
+= Horace recommends corn from this year’s harvest, a pig, and crowns of rosemary and myrtle for the gods’ small statues. His poem shows the principle that the gods respect simple offerings from humble people as much as rich and extravagant gifts.
++ I named at least two of the offerings ;; I explained that simple gifts count as much as rich ones
+? How was childbirth made safe, and why was Nero’s birth ominous?
+= Families needed the co-operation of Juno Lucina. As soon as the baby was born, evil spirits were expelled from the house, and the child was laid on the ground until its father lifted it up. Nero’s birth was ominous because the sun’s rays touched him almost before he could be laid on the ground.
++ I mentioned Juno Lucina, or expelling evil spirits ;; I said the baby was laid on the ground and lifted by its father ;; I said the sun touched Nero before he touched the earth
+? What thank-offerings were made after a birth?
+= For a girl, a couch was spread for Juno. For a boy, a table was laid for Hercules. This stayed for eight or nine days, until the mother and child were purified and the child was named.
++ I said a couch for Juno for a girl ;; I said a table for Hercules for a boy ;; I said it lasted eight or nine days, until the naming
+? What happened when a boy came of age?
+= At about fourteen a boy dedicated his childhood amulet (_bulla_) and put on the plain toga of manhood in front of his family and friends. He was escorted to the Forum and his name was enrolled on the list of citizens. Sacrifices were made for his safe arrival at manhood.
++ I mentioned giving up the _bulla_ ;; I mentioned the plain toga of manhood (_toga virilis_) ;; I mentioned the Forum, the list of citizens or the sacrifices
+? What does Pliny the Younger show about religious family events?
+= Pliny shows that these events were a normal, busy part of Roman social life. His day is filled with a coming-of-age function, a betrothal or a wedding, so attending other families’ events was expected.
++ I named an event Pliny mentions ;; I said they were a common or expected part of life
+? How were the gods involved in a Roman marriage?
+= The Romans used divination to find out whether the gods approved, and sacrifice to ask for their help. In the procession the bridegroom carried the bride over the threshold, because a stumble would be a very unlucky sign for their married life.
++ I mentioned divination to find out the gods’ will ;; I mentioned sacrifice to ask for their help ;; I gave a custom, such as carrying the bride over the threshold
+? How did Romans deal with death and the dead?
+= The body was washed, anointed, dressed in fine clothes and carried in procession to be burned on a pyre. A relative lit it with his face turned away. The ashes were put in an urn in the family vault with things the soul might need. After eight days of mourning, a sacrifice was made to the Lares and the house was purified.
++ I described preparing the body or the procession ;; I described the pyre and the urn ;; I mentioned the sacrifice to the Lares or purifying the house after eight days
+quiz Who was responsible for private religion in a family? | The head of the family | The oldest child ;; The nearest priest ;; The household slaves | He carried out the regular ceremonies that secured the gods’ co-operation. | (i) What was the role of private religion?
+quiz Who were the Lares? | Spirits of dead ancestors | Gods of the sky ;; Ghosts who haunted the house ;; Priests of the family | They still took an interest in the family, and were worshipped in the home. | (ii) The Household Gods: Lares
+quiz Where would you find the _lararium_? | In the main room of the house | On the altar of a temple ;; In the Forum ;; Beside the family tomb | It was a shrine like a cupboard, with statuettes of the Lares. | (ii) The Household Gods: Lares
+quiz In Plautus, why does the household god reveal the treasure? | The daughter honours him every day | Euclio threatens him ;; The grandfather asks for it back ;; A priest makes a sacrifice | He rewards her offerings of incense, wine and garlands. | (ii) The Household Gods: Lares
+quiz What did the Penates watch over? | The larder | The front door ;; The family tomb ;; The garden | They made sure the family had enough food. | (iii) Household gods: Penates
+quiz What does Horace’s poem say about offerings? | Simple gifts please the gods | Only animals please the gods ;; Bigger gifts bring more luck ;; Gifts are a waste of money | The gods respect simple offerings as much as extravagant ones. | (iii) Household gods: Penates
+quiz What was laid out after the birth of a boy? | A table for Hercules | A couch for Juno ;; A toga for Mars ;; A garland for Vesta | The couch for Juno was for a girl. | (iv) Life Stages
+quiz What did a boy dedicate when he came of age? | His _bulla_ | His first beard ;; His sandals ;; His schoolbooks | He gave up this amulet and put on the plain toga of manhood. | (iv) Life Stages
+quiz Why was a bride carried over the threshold? | Stumbling would be unlucky | The floor was sacred ;; She was not allowed to walk ;; It was the law | Her entry to her new home showed how her married life would go. | (iv) Life Stages
+quiz What happened eight days after a death? | A sacrifice to the Lares | A second funeral pyre ;; A feast in the Forum ;; A prayer to Mercury | The house was also ritually purified, and mourning ended. | (iv) Life Stages

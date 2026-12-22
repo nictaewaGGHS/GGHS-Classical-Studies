@@ -6,11 +6,13 @@
 Writes <unit>/index.html (the unit home: every section as a node) and <unit>/<n>/index.html (one page per booklet
 section). The look and the behaviour (answer boxes, activities, sending answers, the class tracker) live in
 units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y11-rr/pages.txt for the format.
+A unit with a practice.txt (see units/y11-rr/practice.txt) also gets a practice quiz on each page, and a model answer and
+tick-list for its short questions: both go into <unit>/<n>/practice.json, which unit-pages.js reads.
 """
-import html, json, random, re, sys, unicodedata
+import hashlib, html, json, random, re, sys, unicodedata
 from pathlib import Path
 
-V = 13  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 14  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -104,6 +106,51 @@ def parse(text):
                 raise SystemExit('Line outside a ## subsection: ' + line)
             sub['items'].append((kw, rest))
     return unit, sections
+
+
+def practice(folder, sections):
+    """practice.txt -> {section number: {'quiz': [...], 'models': [...]}}. Items are numbered through the unit (M1, M2... and
+    Q1, Q2...) so a teacher can say which one to change. Stops if a question or a part's title isn't on the page."""
+    path = folder / 'practice.txt'
+    if not path.exists():
+        return {}
+    secs = {s['n']: s for s in sections}
+    out, cur, item, m, q = {}, None, None, 0, 0
+    for line in path.read_text(encoding='utf-8').splitlines():
+        if not line.strip() or line.startswith('#'):
+            continue
+        kw, _, rest = line.partition(' ')
+        rest = rest.strip()
+        if kw == '===':
+            cur = out[rest] = {'quiz': [], 'models': []}
+            subs = [it for part in secs[rest]['parts'] for k, it in part['items'] if k == 'sub']
+            asked = [plain(r) for it in subs for k, r in it['items'] if k == 'q']
+            ids = {plain(it['title']): f's{i + 1}' for i, it in enumerate(subs)}
+        elif kw == '?':
+            if asked.count(plain(rest)) != 1:
+                raise SystemExit('practice.txt: not (or more than once) a short question on this page: ' + rest)
+            m += 1
+            item = {'n': m, 'q': plain(rest)}
+            cur['models'].append(item)
+        elif kw == '=':
+            item['m'] = inline(rest)
+        elif kw == '+':
+            item['c'] = [inline(x) for x in split2(rest)]
+        elif kw == 'quiz':
+            f = [x.strip() for x in rest.split(' | ')]
+            if len(f) != 5 or plain(f[4]) not in ids:
+                raise SystemExit('practice.txt: quiz line needs question | right | wrong ;; wrong | why | part title: ' + rest)
+            q += 1
+            cur['quiz'].append({'n': q, 'q': inline(f[0]), 'a': [inline(x) for x in [f[1]] + split2(f[2])], 'w': inline(f[3]), 's': ids[plain(f[4])], 't': plain(f[4])})
+        else:
+            raise SystemExit('practice.txt: unknown line ' + line)
+    for n, x in out.items():
+        for i in x['models']:
+            if not i.get('m') or not i.get('c'):
+                raise SystemExit('practice.txt: model answer or tick-list missing: ' + i['q'])
+        if len({i['q'][:60] for i in x['models']}) < len(x['models']):  # saved ticks are matched on this (unit-pages.js)
+            raise SystemExit(f'practice.txt: two questions in section {n} start with the same 60 letters')
+    return out
 
 
 def shuffled(xs, seed):
@@ -392,6 +439,8 @@ def course_menu(unit, sections, here, prefix):
     def box(key, inner, is_open):
         return f'<div class="cm-box{" open" if is_open else ""}" id="cm-{key}"><div class="cm-in">{inner}</div></div>'
 
+    extra = practice(Path(__file__).resolve().parents[2] / 'units' / unit['id'], sections)
+
     def section(i, s):
         on, url, k = s['n'] == here, f'{prefix}{s["slug"]}/', 0
         links = [f'<a href="{url}">Start of section</a>']
@@ -402,6 +451,8 @@ def course_menu(unit, sections, here, prefix):
             for it in subs:
                 k += 1  # same numbering as the s1, s2... ids on the page
                 links.append(f'<a href="{url}#s{k}" data-s="s{k}">{inline(it["title"])}</a>')
+        if extra.get(s['n'], {}).get('quiz'):
+            links.append(f'<a href="{url}#quiz" data-s="quiz">Practice quiz</a>')
         links.append(f'<a href="{url}#send" data-s="send">Send my answers</a>')
         return (f'<li class="cm-sec{" here" if on else ""}" data-i="{i}" data-p="{esc(unit["id"])}-{esc(s["slug"])}">'
                 f'<button type="button" class="cm-t" aria-expanded="{str(on).lower()}" aria-controls="cm-{s["slug"]}">'
@@ -467,6 +518,7 @@ def build(folder):
     meta = {'unit': unit['id'], 'name': unit['name'], 'year': unit['id'].split('-')[0], 'back': unit['back'],
             'nodes': [{'n': s['n'], 'title': s['title']} for s in sections]}
     keys = Keys(*key_words(unit))
+    extra = practice(folder, sections)
     # ---- one page per section
     for i, s in enumerate(sections):
         P = Page(s, keys)
@@ -486,12 +538,18 @@ def build(folder):
                     body.append(P.recall(it))
                 elif kw == 'sum':
                     body.append(P.summary(it))
+        X = extra.get(s['n'])
+        if X and X['quiz']:
+            body.append(f'<article class="sec quiz" id="quiz"><p class="ak">Practice quiz</p><h3>How much do you remember?</h3>'
+                        f'<p class="ah">{len(X["quiz"])} questions on this section, marked as you go. This is just for you: nothing is sent to your teacher.</p>'
+                        '<div id="quizbox"><button type="button" class="btn alt" id="quizgo" disabled>Start the quiz</button></div></article>')
         if s['focus']:
             name, qs = s['focus']
             body.append(f'<section class="focus"><p class="ak">Assessment focus</p><h3>{inline(name)}</h3>'
                         '<p>Use a range of appropriate and specific examples. These are the prompts for this characteristic in your assessment Doc.</p>'
                         f'<ul>{"".join(f"<li>{inline(q)}</li>" for q in qs)}</ul>'
                         f'<p><a class="btn alt out" href="{"../" * depth}{esc(unit["back"])}" target="_top">Open the Assessment tab for your Doc</a></p></section>')
+        pj = json.dumps(X, ensure_ascii=False, separators=(',', ':')) if X else ''
         prev = sections[i - 1] if i else None
         nxt = sections[i + 1] if i + 1 < len(sections) else None
         pid = f'{unit["id"]}-{s["slug"]}'
@@ -504,9 +562,9 @@ def build(folder):
                 + f'<section class="hero"><p class="eyebrow">{esc(bk)} · Section {esc(s["n"])} · booklet pages {esc(s["pages"])}</p>'
                 + f'<h1>{num(s["n"])} {inline(s["title"])}</h1><p class="lead">{inline(s["tag"])}</p>'
                 + '<div class="how"><b>How this page works</b> Read each part and answer the short questions as you go (your answers save on this device). '
-                  'The practice activities are just for you.' + (' The thinking maps stay in your paper booklet.' if P.maps else '') + ' When you are done, send your answers to your teacher at the bottom of the page.'
+                  'The practice activities are just for you.' + (' The thinking maps stay in your paper booklet.' if P.maps else '') + (' Once you have sent an answer, you can check it against a model answer.' if X and X['models'] else '') + ' When you are done, send your answers to your teacher at the bottom of the page.'
                   f'<button type="button" class="prog" id="prog" title="Go to the next question you haven’t answered">0 of {P.qn} answered · next question ↓</button></div>'
-                + '<nav class="subnav" aria-label="Parts of this section">' + ''.join(f'<a href="#{sid}">{inline(t)}</a>' for sid, t in subs) + '<a href="#send">Send my answers</a></nav></section>'
+                + '<nav class="subnav" aria-label="Parts of this section">' + ''.join(f'<a href="#{sid}">{inline(t)}</a>' for sid, t in subs) + ('<a href="#quiz">Practice quiz</a>' if X and X['quiz'] else '') + '<a href="#send">Send my answers</a></nav></section>'
                 + ''.join(body)
                 + '<section class="send" id="send"><h3>Send my answers to my teacher</h3>'
                   f'<p>This sends every answer on this page in one go. You can come back, change them and send again. Feedback shows here and on My work.</p>'
@@ -514,10 +572,12 @@ def build(folder):
                 + checklist(unit, sections, s['n'], '../')
                 + '<nav class="pn">' + (f'<a href="../{prev["slug"]}/">← {num(prev["n"])} {inline(prev["title"])}</a>' if prev else f'<a href="../">← {esc(unit["name"])} home</a>')
                 + (f'<a href="../{nxt["slug"]}/">{num(nxt["n"])} {inline(nxt["title"])} →</a>' if nxt else f'<a href="../">{esc(unit["name"])} home →</a>') + '</nav>'
-                + '</main>' + menu_close + tail(unit, depth, pid, dict(meta, page=pid, n=s['n'], title=f'{num(s["n"])} {plain(s["title"])}')))
+                + '</main>' + menu_close + tail(unit, depth, pid, dict(meta, page=pid, n=s['n'], title=f'{num(s["n"])} {plain(s["title"])}', **({'practice': hashlib.md5(pj.encode()).hexdigest()[:8]} if X else {}))))
         out = folder / s['slug'] / 'index.html'
         out.parent.mkdir(exist_ok=True)
         out.write_text(page, encoding='utf-8')
+        if X:
+            (out.parent / 'practice.json').write_text(pj, encoding='utf-8')
     # ---- unit home
     depth = depth_unit
     groups = []

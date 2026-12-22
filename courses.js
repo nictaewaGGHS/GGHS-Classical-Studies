@@ -71,7 +71,7 @@
         // Spartan Society is a folder unit (booklet pages + assessment Doc): see units/y11-ss/.
         unit('y11-ss', 'Spartan Society', 'Social Life', { terms: [1], folder: 'units/y11-ss/', v: 1 }),
         // Roman Religion is a folder unit: its unit page and task list live in units/y11-rr/.
-        unit('y11-rr', 'Roman Religion', 'Beliefs', { terms: [2], folder: 'units/y11-rr/', v: 3 }),
+        unit('y11-rr', 'Roman Religion', 'Beliefs', { terms: [2], folder: 'units/y11-rr/', v: 4 }),
         // Creation Myths is a folder unit (booklet pages + assessment Doc): see units/y11-cm/.
         unit('y11-cm', 'Creation Myth', 'Beliefs', { terms: [2], folder: 'units/y11-cm/', v: 1 }),
         // Argonautika is a folder unit (booklet pages; exam unit, so no assessment Doc): see units/y11-ar/.

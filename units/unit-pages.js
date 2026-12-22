@@ -2,6 +2,8 @@
    Loads after stupid-pots/lms.js (Google sign-in, SP.call). window.UP = { unit, year, page, n, title, nodes, back }.
    - Answer boxes save on the device as you type; "Send my answers" sends all of them as one submission
      (page = UP.page, task 'Page answers') that the teacher marks on the teacher page; feedback shows here and on My work.
+   - After an answer has been sent, its model answer and tick-list open under it (practice.json, from the unit's practice.txt).
+     Ticks are saved with that submission ('selfcheck'), so the teacher sees them. The practice quiz is never sent.
    - Practice activities (sort, order, match) and recall cards are just for practice: nothing is sent.
    - The node path shows where the class is up to (the public tracker: GET /exec?track=1). */
 (() => {
@@ -27,6 +29,7 @@
     try {
       const j = await SP.call('portal'), subs = (j.subs || []).filter(x => x.task === 'Page answers');
       if (window.UPmenu) window.UPmenu(j.choices || {});
+      const own = subs.filter(x => String(x.page) === UP.page).pop(); window.UPselfText = (own && own.self) || ''; if (window.UPself) window.UPself(window.UPselfText);
       let n = 0;
       box.querySelectorAll('li[data-p]').forEach(li => {
         const it = subs.filter(x => String(x.page) === li.dataset.p), l = it[it.length - 1], fb = it.filter(x => x.mark || x.comment).pop();
@@ -52,11 +55,11 @@
   const prog = () => { const n = boxes.filter(t => t.value.trim()).length; const p = $('prog'); if (p) p.textContent = n + ' of ' + boxes.length + ' answered · ' + (n < boxes.length ? 'next question ↓' : 'send my answers ↓');
     boxes.forEach(t => t.parentNode.classList.toggle('has', !!t.value.trim())); status(); };
   // Each answer box says whether that answer has reached the teacher, and has its own Send button (it sends the whole page).
-  let lastSent = {};
-  const status = () => boxes.forEach(t => { const q = t.parentNode, v = t.value.trim(), st = q.querySelector('.qst'); if (!st) return;
+  let lastSent = {}, checks = () => {};
+  const status = () => { boxes.forEach(t => { const q = t.parentNode, v = t.value.trim(), st = q.querySelector('.qst'); if (!st) return;
     const ok = v && lastSent[t.dataset.q] === v;
     q.classList.toggle('sent', !!ok); q.classList.toggle('unsent', !!v && !ok);
-    st.textContent = !v ? 'Not answered yet' : ok ? 'Sent to your teacher ✓' : 'Saved on this device only: not sent yet'; });
+    st.textContent = !v ? 'Not answered yet' : ok ? 'Sent to your teacher ✓' : 'Saved on this device only: not sent yet'; }); checks(); };
   let dirty = false;
   boxes.forEach(ta => {
     const k = ta.parentNode.dataset.k; if (draft[k]) ta.value = draft[k];
@@ -86,6 +89,7 @@
       try { localStorage.removeItem(DK); } catch (e) {}
       dirty = false; sent = true; go.textContent = 'Send again';
       lastSent = {}; boxes.forEach(t => { if (t.value.trim()) lastSent[t.dataset.q] = t.value.trim(); }); status();
+      resaveTicks();
       checklist();
       msg('Sent ' + when(new Date()) + '. You can change your answers and send again.');
       load(true);
@@ -97,8 +101,87 @@
     const st = b.parentNode.querySelector('.qst'), ta = b.closest('.qa').querySelector('textarea');
     if (!ta.value.trim()) { st.textContent = 'Write your answer first.'; return; }
     b.disabled = true; st.textContent = 'Sending…'; await go.onclick(); b.disabled = false;
+    const box = b.closest('.qa').querySelector('.selfchk'); if (box && b.closest('.qa').classList.contains('sent')) box.open = true;
     if (!b.closest('.qa').classList.contains('sent')) st.textContent = $('gmsg').textContent;
   });
+  // ---- self-check: once an answer has been sent, its model answer and a tick-list appear under it. The ticks are kept on the
+  // device and saved on this page's latest submission (column K, one line per question: ✓✗✓ and the start of the question).
+  const TK = 'up_ticks_' + UP.page, KEY = 60;
+  let models = null, ticks = {}, unsaved = false, tickTimer = 0, who = '';
+  // Ticks belong to the student who made them: on a shared computer the next student starts with none.
+  const mine = () => { const me = (window.SP && SP.user && SP.user.email) || ''; if (!me || me === who) return; who = me; ticks = {}; unsaved = false;
+    try { const t = JSON.parse(localStorage.getItem(TK) || '{}') || {}; if (t.who === me) { ticks = t.ticks || {}; unsaved = !!t.unsaved; } } catch (e) {} };
+  const keep = () => { try { localStorage.setItem(TK, JSON.stringify({ who, ticks, unsaved })); } catch (e) {} };
+  const tickText = () => { const rows = (models || []).filter(x => ticks[x.q] && lastSent[x.q]), all = rows.flatMap(x => x.c.map((c, i) => !!ticks[x.q][i]));
+    return rows.length ? 'Self-check: ' + all.filter(Boolean).length + ' of ' + all.length + ' points ticked\n' + rows.map(x => x.c.map((c, i) => ticks[x.q][i] ? '✓' : '✗').join('') + ' ' + x.q.slice(0, KEY) + (x.q.length > KEY ? '…' : '')).join('\n') : ''; };
+  const tickMsg = t => document.querySelectorAll('.selfchk .tmsg').forEach(m => { m.textContent = ticks[m.closest('.qa').querySelector('textarea').dataset.q] ? t : ''; });
+  async function saveTicks() {
+    clearTimeout(tickTimer); const self = tickText(); if (!self || !window.SP || !SP.user) return;
+    try { await SP.call('selfcheck', { page: UP.page, task: TASK, self }); if (tickText() === self) { unsaved = false; keep(); tickMsg('Saved. Your teacher can see your ticks.'); } }
+    catch (e) { tickMsg('Your ticks are only on this device for now: ' + e.message); }
+  }
+  // A new submission starts without ticks, so put them on it straight away.
+  const resaveTicks = () => { mine(); if (Object.keys(ticks).length) { unsaved = true; keep(); saveTicks(); } };
+  // Ticks made on another device come back with the checklist's 'portal' call.
+  window.UPself = text => { mine(); if (!models || unsaved || !text) return;
+    String(text).split('\n').slice(1).forEach(l => { const m = /^([✓✗]+) (.*?)…?$/.exec(l), x = m && models.find(y => y.q.slice(0, KEY) === m[2]); if (x) ticks[x.q] = [...m[1]].map(c => c === '✓'); });
+    keep(); checks(); };
+  checks = () => { if (!models) return; mine(); boxes.forEach(ta => {
+    const q = ta.dataset.q, qa = ta.parentNode, x = models.find(y => y.q === q); if (!x) return;
+    let d = qa.querySelector('.selfchk');
+    if (!lastSent[q]) { if (d) d.remove(); return; }
+    if (!d) {
+      d = document.createElement('details'); d.className = 'selfchk';
+      d.innerHTML = `<summary>Check your answer</summary><p class="ak">Model answer</p><p class="mod">${x.m}</p><p class="ak">Tick what your answer covered</p>`
+        + x.c.map((c, i) => `<label><input type="checkbox" data-i="${i}"><span>${c}</span></label>`).join('') + '<p class="tn"></p><p class="tmsg" role="status"></p>';
+      d.addEventListener('change', () => { ticks[q] = [...d.querySelectorAll('input')].map(c => c.checked); unsaved = true; keep(); show(); tickMsg('Saving…'); clearTimeout(tickTimer); tickTimer = setTimeout(saveTicks, 1200); });
+      qa.appendChild(d);
+    }
+    const show = () => { const t = ticks[q] || [], n = x.c.filter((c, i) => t[i]).length;
+      d.querySelectorAll('input').forEach((c, i) => { c.checked = !!t[i]; });
+      d.querySelector('summary').textContent = 'Check your answer' + (ticks[q] ? ' · ' + n + ' of ' + x.c.length : '');
+      d.querySelector('.tn').textContent = !ticks[q] ? 'Your words can be different from the model: it is the ideas that count.' : n === x.c.length ? 'You covered everything. Ka pai!' : 'Something missing? Add it to your answer above, then send it again.'; };
+    show();
+  }); };
+  if (UP.practice) fetch('practice.json?v=' + UP.practice).then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => {
+    models = j.models; checks(); mine(); if (unsaved) saveTicks(); if (window.UPselfText) window.UPself(window.UPselfText); quiz(j.quiz);
+  }).catch(() => { const b = $('quizbox'); if (b) b.innerHTML = '<p>Couldn’t load the quiz. Refresh the page to try again.</p>'; });
+
+  // ---- practice quiz: one question at a time, marked at once, with the reason and a link back to the part it came from.
+  // The best score is kept on this device only.
+  function quiz(all) {
+    const box = $('quizbox'), QK = 'up_quiz_' + UP.page + '_' + (() => { for (const k of ['sp_tok', 'gghs_pass']) try { const e = JSON.parse(localStorage.getItem(k)).email; if (e) return e; } catch (e) {} return ''; })(); if (!box || !all.length) return;
+    const mix = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    let best = -1; try { const v = localStorage.getItem(QK); if (v !== null) best = Number(v); } catch (e) {}
+    const start = () => { box.innerHTML = `<div class="arow"><button type="button" class="btn alt" id="quizgo">${best < 0 ? 'Start the quiz' : 'Try the quiz again'}</button>${best < 0 ? '' : `<span class="amsg">Your best score: ${best} of ${all.length}</span>`}</div>`; $('quizgo').onclick = () => run(all); };
+    function run(list) {
+      let i = 0; const missed = [];
+      const ask = () => {
+        const x = list[i];
+        box.innerHTML = `<p class="qzn">Question ${i + 1} of ${list.length}</p><div class="qzbar"><i style="width:${i / list.length * 100}%"></i></div><h4 class="qzq" tabindex="-1">${x.q}</h4><div class="qzo">`
+          + mix(x.a.map((t, k) => ({ t, k }))).map(o => `<button type="button" data-k="${o.k}">${o.t}</button>`).join('') + '</div><div class="qzf" role="status"></div>';
+        box.querySelector('.qzq').focus({ preventScroll: true });
+        const bs = [...box.querySelectorAll('.qzo button')];
+        bs.forEach(b => b.onclick = () => {
+          const right = b.dataset.k === '0'; if (!right) missed.push(x);
+          bs.forEach(c => { c.disabled = true; if (c.dataset.k === '0') c.classList.add('ok'); }); if (!right) b.classList.add('no');
+          box.querySelector('.qzf').innerHTML = `<p><b>${right ? 'Correct.' : 'Not quite. The answer is “' + x.a[0] + '”.'}</b> ${x.w}</p>${right ? '' : `<p><a href="#${esc(x.s)}">Read this part again: ${esc(x.t)}</a></p>`}<button type="button" class="btn" id="quiznext">${i + 1 < list.length ? 'Next question' : 'See my score'}</button>`;
+          $('quiznext').onclick = () => { i++; if (i < list.length) ask(); else end(); }; $('quiznext').focus({ preventScroll: true });
+        });
+      };
+      const end = () => {
+        const n = list.length - missed.length, whole = list.length === all.length;
+        if (whole && n > best) { best = n; try { localStorage.setItem(QK, n); } catch (e) {} }
+        box.innerHTML = `<p class="qzs" tabindex="-1">${n} of ${list.length}</p><p>${!missed.length ? (whole ? 'All correct. Ka pai!' : 'You got them all this time. Ka pai!') : 'Look back at the parts you missed, then practise those questions again.'}</p>`
+          + (missed.length ? '<ul>' + [...new Map(missed.map(x => [x.s, x])).values()].map(x => `<li><a href="#${esc(x.s)}">${esc(x.t)}</a></li>`).join('') + '</ul>' : '')
+          + `<div class="arow">${missed.length ? '<button type="button" class="btn alt" id="quizmiss">Practise the ones I missed</button>' : ''}<button type="button" class="btn ghost" id="quizall">Start again</button></div>`;
+        if (missed.length) $('quizmiss').onclick = () => run(missed); $('quizall').onclick = () => run(all);
+        box.querySelector('.qzs').focus({ preventScroll: true });
+      };
+      ask();
+    }
+    start();
+  }
   async function load(justSent) {
     if (!window.SP || !SP.user) return;
     try {

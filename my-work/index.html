@@ -10,7 +10,7 @@
 <div id="out"><p class="empty">Sign in with your school account to see your work.</p></div>
 </main>
 <script>window.SP_MYWORK = './';</script>
-<script src="../courses.js?v=26"></script>
+<script src="../courses.js?v=27"></script>
 <script src="../stupid-pots/lms.js?v=9"></script>
 <script>
 (() => {
@@ -59,7 +59,7 @@
     // Units with their own booklet pages: the answers sent from each page, with feedback.
     const pagesHtml = !u.pages ? '' : (() => { const done = u.pages.map(p => ({ p, it: data.subs.filter(x => String(x.page) === p.id) })).filter(r => r.it.length);
       return `<section class="card"><h2>Booklet pages</h2><p class="msg">Your answers from each section of the booklet pages. Send them from the bottom of each page.</p>` + (done.length ? done.map(({ p, it }) => { const l = it[it.length - 1], fb = it.filter(x => x.mark || x.comment).pop();
-        return `<h3>${esc(p.name)}</h3><div class="msg">Last sent ${esc(when(l.time))}${it.length > 1 ? ' · ' + it.length + ' versions' : ''}</div><details><summary>See my answers</summary><div class="q" style="white-space:pre-wrap;font-family:Georgia,serif">${esc(l.answer)}</div></details>${fb ? `<div class="fb">${fb.mark ? '<b>Mark:</b> ' + esc(fb.mark) + '<br>' : ''}${esc(fb.comment)}</div>` : '<p class="wait">No feedback yet.</p>'}`; }).join('') : '<p class="wait">No booklet pages sent yet.</p>') + '</section>'; })();
+        return `<h3>${esc(p.name)}</h3><div class="msg">Last sent ${esc(when(l.time))}${it.length > 1 ? ' · ' + it.length + ' versions' : ''}</div><details><summary>See my answers</summary><div class="q" style="white-space:pre-wrap;font-family:Georgia,serif">${esc(l.answer)}</div>${l.self ? `<div class="selfx" style="white-space:pre-line">${esc(l.self)}</div>` : ''}</details>${fb ? `<div class="fb">${fb.mark ? '<b>Mark:</b> ' + esc(fb.mark) + '<br>' : ''}${esc(fb.comment)}</div>` : '<p class="wait">No feedback yet.</p>'}`; }).join('') : '<p class="wait">No booklet pages sent yet.</p>') + '</section>'; })();
     const workHtml = pagesHtml + `
       <section class="card"><h2>Short answers</h2>
         ${ss.map(S => (multi ? `<div class="grp">${esc(S.name)}</div>` : '') + S.sa.map(s => { const it = subs.filter(x => x.task === s.task), last = it[it.length - 1], fb = it.filter(x => x.mark || x.comment);

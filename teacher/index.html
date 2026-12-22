@@ -29,17 +29,18 @@ main{max-width:1200px}
 .gb .gc:hover,.gb .gc.on{border-color:#cf7a3c;background:#fff}.gb .gc b{display:block;font-size:18px;color:#140e0b}.gb .gc .nm{display:block;font-size:13px}
 .clist select{font:16px Arial;padding:5px}.btn.s{padding:6px 14px;font-size:15px}.btn.bad{background:#b5332a;color:#fff}
 .sample{border:3px dashed #cf7a3c;background:#fdeedd}
+.mchk{border-top:1px solid #d9c9b0;padding:6px 0}.mchk summary{cursor:pointer;font:700 19px Arial;padding:10px 0}.mq{padding:10px 0 14px;border-top:1px solid #efe3cc}.mq h3{font:700 18px/1.4 Arial;margin:0 0 6px}.mq p{margin:0 0 6px;font-size:18px}.mq ul{margin:0;padding-left:24px}.mq li{margin:3px 0}
 </style>
 </head><body>
 <header class="top"><div><h1><a href="../" style="color:inherit;text-decoration:none">GGHS <b>Classics</b></a> · Teacher</h1><div class="sub"><a href="../">← Home</a> · Only your teacher account can load this. <a href="https://docs.google.com/spreadsheets/d/1X0dhPh3MNI4Z8yZOIB1F7gCkzYl_sld3D5T7FH3eumk/edit" target="_blank" rel="noopener">Open the master mark spreadsheet</a></div></div><div id="spauth"></div></header>
 <main>
 <div class="tabs" id="years"></div>
 <div class="tabs sm" id="tabs"></div>
-<div class="tabs sm views" id="views" hidden><button data-v="grid">Progress grid</button><button data-v="work">Work</button><button data-v="assess">Assessment</button></div>
+<div class="tabs sm views" id="views" hidden><button data-v="grid">Progress grid</button><button data-v="work">Work</button><button data-v="assess">Assessment</button><button data-v="models" hidden>Quiz and model answers</button></div>
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=26"></script>
+<script src="../courses.js?v=27"></script>
 <script src="resources.js?v=3"></script>
 <script src="classes.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=9"></script>
@@ -131,18 +132,34 @@ main{max-width:1200px}
     out.querySelectorAll('select[data-g]').forEach(sel => sel.onchange = () => save({ email: sel.dataset.e, name: sel.dataset.n, unit: sel.dataset.g, option: sel.value }, 'Saved.'));
     out.querySelectorAll('.tog').forEach(b => b.onclick = () => save({ email: '*', unit: b.dataset.g, option: closed.indexOf(b.dataset.g) >= 0 ? '' : 'closed' }, closed.indexOf(b.dataset.g) >= 0 ? 'Opened: students can change their pick.' : 'Closed: students can no longer change their pick.'));
   }
+  // Quiz and model answers: everything students can check themselves against, numbered so changes are easy to ask for.
+  async function modelsView(u) {
+    out.innerHTML = '<p class="empty">Loading…</p>';
+    const here = () => tab === u.id && view === 'models' && !allRes;
+    try {
+      const day = '?v=' + Date.now(), S = await Promise.all(u.pages.map(p => fetch('../' + u.site + p.url + 'practice.json' + day).then(r => { if (!r.ok) throw new Error('Couldn’t load ' + p.name + '.'); return r.json(); })));
+      if (!here()) return;
+      out.innerHTML = `<section class="card"><h2>${esc(u.name)}: quiz and model answers</h2>
+        <p>Written from your booklets for you to check. Each one has a number, so you can say which to change (for example “change M12”). Students see a model answer only after they have sent their own.</p></section>` +
+        u.pages.map((p, i) => `<section class="card"><h2>${esc(p.name)}</h2>
+          <details class="mchk"><summary>Model answers (${S[i].models.length})</summary>${S[i].models.map(x => `<div class="mq"><h3>M${x.n}. ${esc(x.q)}</h3><p>${x.m}</p><ul>${x.c.map(c => `<li>${c}</li>`).join('')}</ul></div>`).join('')}</details>
+          <details class="mchk"><summary>Practice quiz (${S[i].quiz.length} questions)</summary>${S[i].quiz.map(x => `<div class="mq"><h3>Q${x.n}. ${x.q}</h3><p><b>Right answer:</b> ${x.a[0]}<br><b>Wrong answers:</b> ${x.a.slice(1).join(' · ')}<br><b>Explanation:</b> ${x.w}</p></div>`).join('')}</details></section>`).join('');
+    } catch (e) { if (here()) out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
+  }
   function draw() {
     $('years').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', allRes ? b.dataset.y === 'all' : b.dataset.y === C.id));
     $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; allBooklets(); return; }
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === tab));
     $('views').hidden = tab === 'tracker' || tab === 'choices' || mine();
-    if (['grid', 'work', 'assess', 'sa', 'minis', 'mcq'].indexOf(view) < 0) view = 'grid';
+    if (['grid', 'work', 'assess', 'sa', 'minis', 'mcq', 'models'].indexOf(view) < 0) view = 'grid';
     $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === view));
     if (mine()) return classTools.show();
     if (!D) { if (SP.user) out.innerHTML = '<p class="empty">Loading…</p>'; return; }
     if (tab === 'tracker') return tracker();
     if (tab === 'choices') return choicesView();
     const u = C.units.find(x => x.id === tab), ss = unitSetsAll(u), aids = unitAssess(u), sas = unitSa(u), multi = ss.length > 1;
+    $('views').querySelector('[data-v=models]').hidden = !u.practice;
+    if (view === 'models') { if (u.practice) return modelsView(u); view = 'grid'; $('views').querySelector('[data-v=grid]').setAttribute('aria-selected', true); }
     const subs = D.subs.filter(x => x.page === u.id), all = D.mcq.filter(x => x.page === u.id), docs = D.docs.filter(x => aids.indexOf(x.aid) >= 0);
     const setName = aid => { const x = ss.find(y => y.assess === aid); return multi && x ? x.name : 'Assessment Doc'; };
     const docCell = d => !d ? '<span class="status s0">Not started</span>' : d.marked ? '<span class="status s3">Marked</span>' : d.submitted ? '<span class="status s2">Submitted</span>' : `<span class="status s1">In progress</span> <span class="sm">${d.words || 0} words</span>`;
@@ -161,7 +178,7 @@ main{max-width:1200px}
       let detail = '';
       if (openPg.page) { const pg = u.pages.find(x => x.id === openPg.page), it = pg ? got(openPg.email, pg) : [], x = it[it.length - 1];
         if (x) detail = `<section class="card" data-row="${x.row}"><h2>${esc(m[openPg.email] || x.name)} · ${esc(pg.name)}</h2><div class="msg">Sent ${esc(when(x.time))}${it.length > 1 ? ' · version ' + it.length : ''}</div>
-          <div class="ans">${esc(x.answer)}</div>
+          <div class="ans">${esc(x.answer)}</div>${x.self ? `<div class="selfx" style="white-space:pre-line"><b>The student’s own check</b> (✓ = they say they covered it)<br>${esc(x.self)}</div>` : ''}
           <div class="mk"><input placeholder="Mark" value="${esc(x.mark)}"><textarea placeholder="Comment">${esc(x.comment)}</textarea><button class="btn sv">Save</button></div><div class="msg st"></div></section>`; }
       out.innerHTML = `<section class="card"><h2>${esc(u.name)}: coursework</h2>
         <p class="msg">✓ = the student has sent that section’s answers (solid green once you’ve marked it); ✗ = not yet. Click a ✓ to read and mark the answers.</p>
