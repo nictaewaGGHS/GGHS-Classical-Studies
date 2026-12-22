@@ -39,8 +39,12 @@ for (let i = 0; i < 1500; i++) {   // any 0 to 6 gods left out, any table size, 
   };
   const real = run(['hades', 'zeus'], ['demeter', 'athena', 'apollo']), deck = run(['zeus', 'poseidon'], ['demeter', 'athena', 'apollo']), held = run(['zeus', 'poseidon'], ['hades', 'hades', 'apollo']);
   must(real.pub() === deck.pub() && deck.pub() === held.pub(), 'the table can tell a Hades bluff from the truth'); must([real, deck, held].every(r => r.s.hades === 1 && r.s.players[0].hand.length === 3 && !r.s.players[0].down.length), 'Hades cards after one use');
-  must(real.say.some(e => e.e === 'hadesLeft' && e.to === 0 && e.mine) && !deck.say.some(e => e.e === 'hadesLeft') && held.say.some(e => e.e === 'hadesLeft' && e.to === 1 && !e.mine), 'who is told');
+  must([real, deck, held].every(r => r.s.players[0].obols === 2), 'Hades costs 2'); must(real.say.some(e => e.e === 'hadesLeft' && e.to === 0 && e.mine) && !deck.say.some(e => e.e === 'hadesLeft') && held.say.some(e => e.e === 'hadesLeft' && e.to === 1 && !e.mine), 'who is told');
   held.s.players[2].down = ['demeter']; held.s.deck.splice(held.s.deck.indexOf('demeter'), 1); held.claim(2); must(held.s.hades === 0 && !held.s.gods.includes('hades') && !JSON.stringify([held.s.deck, held.s.players.map(p => p.hand)]).includes('hades') && held.g.view(held.s.turn).can.play.hades === undefined, 'Hades gone after two');
+}
+for (const n of [1, 2]) {   // Athena costs 2 obols when she works, so she can't be used with fewer
+  const g = OW.create(['A', 'B', 'C'], 5), s = g.s; s.open = null; s.phase = 'turn'; s.wait = [1]; s.turn = 1; g.act(1, { play: 'zeus', target: 0 }); s.players[0].obols = n; g.act(2, { a: 'pass' });
+  const did = g.act(0, { a: 'block', god: 'athena' }); must(did === (n === 2) && !!g.view(0).can === !did && (did || g.view(0).can.poor), 'Athena with ' + n); if (did) { [1, 2].forEach(p => g.act(p, { a: 'pass' })); must(s.players[0].obols === 0 && s.players[1].obols === 1, 'Athena paid'); }
 }
 for (const hand of [2, 3, 4]) for (const call of ['block', 'attack']) {   // the two ways to lose two gods to one Zeus: a block that is a lie, or wrongly calling the attack
   const g = OW.create(['A', 'B', 'C'], 5, { hand }), s = g.s, pool = s.gods.flatMap(x => Array(s.copies).fill(x)), get = x => pool.splice(pool.indexOf(x), 1)[0];

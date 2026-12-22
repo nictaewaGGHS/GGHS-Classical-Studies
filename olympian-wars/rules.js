@@ -14,9 +14,9 @@
     zeus: { n: 1, name: 'Zeus', title: 'God of thunder', power: 'Thunder strike', cost: 3, text: 'Pay 3 obols and assassinate a god.', aim: 1, kill: 1 },
     hera: { n: 2, name: 'Hera', title: 'Goddess of marriage', power: 'Wedding gift', text: 'Three random players each pay you 1 obol.', coins: 1 },
     poseidon: { n: 3, name: 'Poseidon', title: 'God of the sea', power: 'Tidal wave', text: 'One player must return all their obols.', aim: 1, coins: 1 },
-    hades: { n: 4, name: 'Hades', title: 'God of the underworld', power: 'Katabasis', text: 'Swap a fallen god for a new one from the deck. This Hades then leaves the game.' },
+    hades: { n: 4, name: 'Hades', title: 'God of the underworld', power: 'Katabasis', cost: 2, text: 'Pay 2 obols to swap a fallen god for a new one. This Hades then leaves the game.' },
     apollo: { n: 5, name: 'Apollo', title: 'God of prophecy', power: 'Consult the oracle', text: 'Look at the top two cards of the deck. You may swap one.' },
-    athena: { n: 6, name: 'Athena', title: 'Goddess of wisdom', power: 'Strategic planning', text: 'Block only: send Zeus or Ares on to a random other player.', guard: 1 },
+    athena: { n: 6, name: 'Athena', title: 'Goddess of wisdom', power: 'Strategic planning', cost: 2, text: 'Block only: pay 2 obols to send Zeus or Ares on to a random other player.', guard: 1 },
     hermes: { n: 7, name: 'Hermes', title: 'Messenger god', power: 'Divine courier', text: 'Name a player to miss their next turn.', aim: 1 },
     dionysus: { n: 8, name: 'Dionysus', title: 'God of wine', power: 'Bacchanalia', text: 'Swap one random card with another player and take 1 obol from them.', aim: 1, coins: 1 },
     ares: { n: 9, name: 'Ares', title: 'God of war', power: 'To battle!', cost: 1, text: 'Pay 1 obol. Roll the dice, count from your right, assassinate a god.', kill: 1 },
@@ -42,6 +42,7 @@
     if (!s.gods) { s.gods = IDS.filter(g => g !== 'artemis'); s.copies = 2; }   // a game saved before Artemis was added
     if (s.hades === undefined) s.hades = s.gods.includes('hades') ? s.copies : 0;   // how many more times Hades can be used, by anyone
     const guards = god => blockers(god).filter(g => s.gods.includes(g));
+    const blocks = (p, god) => guards(god).filter(g => g !== 'athena' || P[p].obols >= GODS.athena.cost);   // Athena is the only block that costs anything
     let out = [];
     const P = s.players;
     const rnd = () => { let t = s.seed = (s.seed + 0x6D2B79F5) | 0; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
@@ -159,6 +160,7 @@
         wait('blockCall', others(t.p));
       } else if (t.t === 'stands') {
         a.block = null;
+        if (t.god === 'athena') { const n = Math.min(P[t.p].obols, GODS.athena.cost); P[t.p].obols -= n; say('pays', { p: t.p, n }); }   // a lie that is caught costs no obols
         if (t.god === 'athena' && !t.last) {
           const v = pick(others(t.p)); a.redirect = { from: t.p, to: v };
           say('redirect', { from: t.p, to: v, god: a.god });
@@ -269,7 +271,7 @@
             else { s.todo = [{ t: 'lose', p: a.by, why: 'caught', by: p }]; say('fails', { p: a.by, god: a.god }); }
             run(); return true;
           }
-          if (m.a === 'block') { if (!a.targets.includes(p) || !guards(a.god).includes(m.god)) return false; a.answers[p] = { a: 'block', god: m.god }; say('willBlock', { p, god: m.god }); }
+          if (m.a === 'block') { if (!a.targets.includes(p) || !blocks(p, a.god).includes(m.god)) return false; a.answers[p] = { a: 'block', god: m.god }; say('willBlock', { p, god: m.god }); }
           else if (m.a === 'pass') { a.answers[p] = { a: 'pass' }; say('passes', { p }); }
           else return false;
           done(); if (!s.wait.length) { resolve(); run(); } return true;
@@ -288,7 +290,7 @@
           return true;
         }
         case 'redirect': {
-          if (m.a === 'block') { if (m.god !== 'athena' || !s.gods.includes('athena')) return false; s.wait = []; s.todo.unshift({ t: 'block', p, god: 'athena', last: true }); }
+          if (m.a === 'block') { if (m.god !== 'athena' || !blocks(p, a.god).includes('athena')) return false; s.wait = []; s.todo.unshift({ t: 'block', p, god: 'athena', last: true }); }
           else if (m.a === 'pass') { s.wait = []; s.todo.unshift({ t: 'hit', p }); }
           else return false;
           run(); return true;
@@ -332,9 +334,9 @@
         const y = v.can = {};
         if (s.phase === 'turn') { y.play = {}; s.gods.concat(Object.keys(COMMON)).forEach(id => { y.play[id] = { no: s.forced && s.forced !== id ? 'Not on this turn' : playable(p, id), targets: targets(p, id) }; }); }
         if (s.phase === 'openCall') { y.pass = true; y.call = o.lead.filter(i => i !== p); }
-        if (s.phase === 'respond') { y.pass = true; y.call = a.proven ? [] : [a.by]; y.block = a.targets.includes(p) ? guards(a.god) : []; }
+        if (s.phase === 'respond') { y.pass = true; y.call = a.proven ? [] : [a.by]; y.block = a.targets.includes(p) ? blocks(p, a.god) : []; y.poor = a.targets.includes(p) && guards(a.god).length > y.block.length; }
         if (s.phase === 'blockCall') { y.pass = true; y.call = [a.block.p]; }
-        if (s.phase === 'redirect') { y.pass = true; y.block = ['athena']; }
+        if (s.phase === 'redirect') { y.pass = true; y.block = blocks(p, a.god).filter(g => g === 'athena'); y.poor = s.gods.includes('athena') && !y.block.length; }
         if (s.phase === 'apollo') y.top = s.deck.slice(0, 2);
       }
       return v;

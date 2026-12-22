@@ -37,6 +37,11 @@ const proven = hand => { const g = attack(hand); g.act(3, { a: 'call' }); g.act(
       } catch (e) { ok(false, m + ': ' + (await p.textContent('#stage h2'))); }
       await p.context().close();
     });
+  for (const hand of [HAVE, NOT]) for (const make of [attack, bounced]) jobs.push(async () => {   // not enough obols for Athena
+    const g = make(hand); g.s.players[0].obols = 1; const p = await open(g, '0'), m = `one obol, ${make.name}, ${hand === HAVE ? 'holding' : 'bluffing'} Athena`;
+    try { await p.waitForSelector('[data-pass]', { timeout: 4000 }); const b = p.locator('#stage .btns .b', { hasText: 'Athena' }); ok(await b.count() === 1 && await b.isDisabled() && /needs 2 obols, you have 1/.test(await b.textContent()), m); await p.screenshot({ path: `${OUT}/block-poor-${make.name}-${hand === HAVE ? 'have' : 'bluff'}.png` }); await p.click('[data-pass]'); } catch (e) { ok(false, m + ': ' + e.message.slice(0, 200)); }
+    await p.context().close();
+  });
   while (jobs.length) await Promise.all(jobs.splice(0, 4).map(j => j()));
   await br.close(); console.log(bad ? bad + ' FAILED' : 'all good'); process.exit(bad ? 1 : 0);
 })();
