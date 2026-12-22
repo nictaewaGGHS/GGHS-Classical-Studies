@@ -11,6 +11,7 @@ courseUnit('y13-al', {
   booklet: ["0.1 The Sources", "0.2 Background", "0.3 Philip’s Rise", "0.4 Philip and the Greeks", "0.5 Chaeronea and the League of Corinth", "0.6 The Young Alexander", "0.7 The Murder of Philip", "1.1 Response to Murder", "1.2 Spear-Won Asia", "1.3 Granicus Prelude", "1.4 The Battle of the Granicus", "1.5 Granicus Aftermath", "2.1 Cities of Asia Minor", "2.2 Issos", "2.3 Master of Sieges", "2.4 Siwah", "2.5 Gaugamela", "2.6 Persepolis", "3.1 Death of Darius", "3.2 Conspiracy", "3.3 Massacres", "3.4 Proskynesis", "3.5 Conspiracy of the Pages", "3.6 Invasion of India", "4.1 Mutiny", "4.2 The Mallians", "4.3 Gedrosia", "4.4 Susa Weddings", "4.5 Mutiny at Opis", "4.6 Death and Last Plans"],
   // The booklets as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y13-al/', siteName: "Alexander the Great: booklet pages",
+  practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
   pages: [
     { id: 'y13-al-0-1', url: '0-1/', name: "0.1 The Sources" },
     { id: 'y13-al-0-2', url: '0-2/', name: "0.2 Background" },

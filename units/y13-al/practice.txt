@@ -1,0 +1,1209 @@
+# Alexander the Great (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
+# After any change run: python3 tools/unit-pages/build.py units/y13-al
+# Left out while Nic decides: 1.1 Source G by Curtius, 1.2 the Greeks setting sail from Elaeus, 4.2 Eudamus, 4.3 the last questions on the reign of terror. Only the key questions have model answers, up to ten a page
+
+=== 0.1
+? Why does it matter that every eyewitness account of Alexander is lost?
+= We can’t check what the eyewitnesses really wrote. We only have later writers’ versions of them, written hundreds of years afterwards, and those writers chose, changed or misunderstood things.
++ I said we can’t check the eyewitnesses ;; I said later writers may have changed things
+? Which lost writer would you trust least, and why?
+= _If you chose Onesicritus:_ I would trust him least because he was known as a spinner of tall tales. _If you chose Callisthenes:_ he was the official historian, and his job was to glorify Alexander.
++ I named a writer ;; I gave a reason about that writer’s job or reputation
+? Why might Ptolemy, later king of Egypt, boost his own part in the story?
+= A king wants to look important. If he had been one of Alexander’s greatest generals, it helped to show that he deserved to rule Egypt.
++ I said he wanted to look important ;; I linked it to his rule in Egypt
+? Why can we only reach these writers through later books?
+= The original books are all lost. We only know what they said because later writers, such as Arrian and Plutarch, used or quoted them.
++ I said the original books are lost ;; I said later writers used or quoted them
+? Why is Arrian often seen as the most reliable source? What is the catch?
+= Arrian used Ptolemy and Aristobulus, who were both there, and he explains how he chose between them. The catch is that both were close to Alexander, so his account is very favourable.
++ I said he used eyewitnesses ;; I said he explains his method ;; I said the account favours Alexander
+? Why might the Vulgate keep stories that Arrian leaves out?
+= The Vulgate writers used Cleitarchus, who liked drama and was not one of Alexander’s officers. Arrian’s sources had reasons to leave out stories that made Alexander look bad.
++ I mentioned Cleitarchus ;; I said Arrian’s sources would leave out bad stories
+? The traditions agree on facts but not on why. Why does the “why” matter most?
+= The “why” tells us what kind of man Alexander was. If he burned Persepolis as planned revenge, he was a politician, but if he was drunk, he had lost control.
++ I said the “why” changes how we judge him ;; I used an example such as Persepolis
+? Give one reason to trust Ptolemy and one reason to doubt him. Then say why the Vulgate might keep stories Arrian leaves out.
+= We can trust Ptolemy because he was there as a general. We can doubt him because he was a king who wanted to look good. The Vulgate had less reason to protect Alexander, so it kept stories like his drinking.
++ I gave a reason to trust Ptolemy ;; I gave a reason to doubt him ;; I explained why the Vulgate is different
+? Which surviving source would you trust most for Alexander, and why?
+= _For example:_ I would trust Arrian most, because he used two men who were there and explains his method. But I would check him against the Vulgate, because he favours Alexander.
++ I named a source and gave a reason ;; I gave a weakness or a way to check it
+? Why do historians compare the official and Vulgate traditions?
+= When both agree, the event probably happened. When they disagree, the differences show us what each writer wanted readers to think.
++ I said what agreement tells us ;; I said what disagreement tells us
+quiz Who was Alexander’s official historian? | Callisthenes | Cleitarchus ;; Nearchus ;; Aristobulus | He wrote to glorify Alexander. | The Lost Writers
+quiz Who commanded Alexander’s fleet and wrote about it? | Nearchus | Ptolemy ;; Plutarch ;; Justin | His book is lost. | The Lost Writers
+quiz Which two writers did Arrian trust most? | Ptolemy and Aristobulus | Cleitarchus and Justin ;; Curtius and Plutarch ;; Callisthenes and Nearchus | Both served with Alexander. | The Surviving Five
+quiz Which writers belong to the Vulgate tradition? | Diodorus, Curtius and Justin | Arrian, Ptolemy and Aristobulus ;; Arrian, Plutarch and Nearchus ;; Homer, Herodotus and Plutarch | They drew on Cleitarchus. | The Surviving Five
+quiz What kind of book did Plutarch write? | A moral biography | A world history ;; A military handbook ;; A travel guide | It is full of anecdotes. | The Surviving Five
+quiz Why did Arrian think that Ptolemy would not lie? | He was a king | He was a priest ;; He was Greek ;; He was very old | Arrian thought that lying would disgrace a king. | Worked example: how Arrian chose his sources
+quiz According to the Vulgate, who urged Alexander to burn Persepolis? | Thais | Olympias ;; Ada ;; Roxane | It says that a drunken party led to the fire. | One event, two traditions: the burning of Persepolis
+quiz On what do the two traditions usually disagree? | Why things happened | Where battles were fought ;; Who the king was ;; When Alexander died | They usually agree on the facts. | The Surviving Five
+
+=== 0.2
+? Why should we be careful with Herodotus’ figures for Xerxes’ army?
+= Herodotus claims that over five million people marched with Xerxes, but modern historians suggest 100,000 to 200,000 soldiers. He was a Greek, and a huge enemy made the Greek victory look greater.
++ I compared his figure with modern ones ;; I gave a reason for exaggerating
+? Why did the burning of the Acropolis matter so much to the Greeks?
+= The temples belonged to the gods, so burning them was a crime against religion as well as against Athens. The Greeks felt that it had never been punished.
++ I said the temples were sacred ;; I said it had never been punished
+? How could events of 480 BCE shape a war 150 years later?
+= The Greeks remembered the invasion and passed on the story. A later leader could use this old anger to unite them and call a new war “revenge”.
++ I said the Greeks did not forget ;; I said a leader could use it as a reason for war
+? What made Macedonia a potential superpower?
+= It was large and had rich resources: grain from the plains, timber and minerals from the mountains, and gold and silver mines worth about 1,000 talents a year.
++ I mentioned its size ;; I gave at least two resources
+? Why had it never become one before Philip?
+= It was divided. The lowland kings could not control the princes of Upper Macedonia, and tribes such as the Illyrians raided its borders.
++ I said it was divided inside ;; I said it was raided from outside
+? Why might southern Greeks look down on Macedonians?
+= Macedonia had a king and not a citizen assembly, and it was less urban than cities like Athens. Many southern Greeks saw it as wild and half-barbarian.
++ I mentioned kings or a different way of life ;; I said they were seen as half-barbarian
+? What could a ruler do with 1,000 talents a year?
+= He could pay soldiers all year round, buy weapons and ships, and bribe or reward allies. One talent was 6,000 days’ pay, so 1,000 talents was a huge income.
++ I mentioned paying soldiers ;; I gave another use ;; I said how large the sum was
+? Which grievances in Source A go back to 480, and which are recent?
+= The invasion of Macedonia and Greece goes back to 480. The recent ones are the help for Perinthus, the force sent into Thrace, and the claim that Persia was behind Philip’s murder.
++ I gave the 480 grievance ;; I gave at least two recent ones
+? Why would “revenge for 480” be useful to a Macedonian king leading Greeks?
+= It let him look like the champion of all the Greeks and not their conqueror. A shared enemy and a religious cause would unite the cities behind him.
++ I said it made him look like a Greek leader ;; I said a shared enemy unites people
+? Cartledge stresses Macedonia’s divisions. Why did they hold it back?
+= The kings of the lowlands could not use the resources of the mountains, or call on all the people for an army. Energy was spent on fighting each other and not on growing.
++ I said the kings could not use all the resources ;; I said they fought each other
+quiz Which Persian king burned the temples in Athens? | Xerxes | Darius III ;; Cyrus ;; Ochus | It happened in 480 BCE. | Greeks and Persians
+quiz What did earth and water stand for? | Surrender | Friendship ;; War ;; Marriage | Xerxes demanded them from the Greek cities. | Greeks and Persians
+quiz What was special about Upper Macedonia? | It had minerals and forests | It had the best harbours ;; It had a citizen assembly ;; It had no tribes | Its timber built ships. | The Sleeping Giant
+quiz Where were the silver and gold mines? | Around Mount Pangaion | Near Pella ;; On Mount Olympus ;; In Attica | They were in the east. | The Sleeping Giant
+quiz How many drachmas were in a talent? | 6,000 | 60 ;; 600 ;; 1,000,000 | A drachma was a skilled worker’s daily pay. | The Sleeping Giant
+quiz Who did Alexander’s letter blame for Philip’s murder? | The Persian king | The Athenians ;; The Thebans ;; The Spartans | He used it as a reason for war. | Worked example: the case for war
+quiz In Source B, who threw a torch into the palace after the king? | A woman from Athens | A Persian slave ;; A Macedonian general ;; A Theban priest | Diodorus says that she repaid Xerxes. | Your turn: Source B
+quiz To what does Robin Lane Fox compare Philip’s Macedonia? | A patchwork | A giant ;; A ship ;; A chain | It was stitched together from many kingdoms. | What made Macedonia different?
+
+=== 0.3
+? How serious was Macedonia’s crisis in 359? Rank the threats.
+= It was very serious. The Illyrians were the worst threat, because they had just killed the king and 4,000 men and were ready to invade. Next came the rivals backed by Athens and Thrace, and then the Paeonian raids.
++ I said what the Illyrians had done ;; I named two other threats ;; I ranked them
+? What might Philip have learned as a hostage in Thebes?
+= Thebes was the strongest power in Greece, so he could watch its famous generals train and fight. He would learn about tactics, training and Greek politics.
++ I said Thebes was very powerful ;; I said he learned about armies or tactics
+? Why were rivals for the throne such a danger to a new king?
+= A rival could split the nobles and the army, and enemies such as Athens and Thrace backed them for their own purposes. A new king had not yet proved himself.
++ I said rivals divide support ;; I said foreign enemies backed them
+? Why deal with enemies one at a time, and with gold before force?
+= He could not beat them all at once with a shattered army. Gold bought him time to rebuild and train, so when he did fight, he won.
++ I said the army was too weak to fight everyone ;; I said gold bought time
+? Why give up Amphipolis, a city he wanted?
+= It took away Athens’ reason to support his rival Argaeus, and bought peace while he was weak. He could take it back later, and he did so in 357.
++ I said it bought peace with Athens ;; I said he took it back later
+? How did the sarissa change the way Macedonians fought?
+= The sarissa was about 5.5 metres long, more than twice a hoplite’s spear. A deep, tight phalanx could hit the enemy before they were close enough to strike.
++ I said it was very long ;; I mentioned the tight phalanx ;; I said the enemy could not get close
+? Why was a standing army such an advantage?
+= Citizen soldiers had to go home to farm, but Philip’s men were paid all year. They could train constantly and fight in any season.
++ I said they were paid all year ;; I said they could train or fight at any time
+? How did Philip use marriage as a weapon?
+= He married women from Illyria, Upper Macedonia, Thessaly and Epirus. Each marriage made an ally of a neighbour, so he had fewer enemies to fight.
++ I gave an example of a marriage ;; I said it made an alliance
+? Source B: what was Philip’s strategy against his many enemies? Put it in your own words.
+= He dealt with his enemies separately. He made deals with some and paid off others, and he attacked the easiest ones first.
++ I said he dealt with them separately ;; I mentioned deals or money ;; I mentioned attacking the easiest
+? Alexander gave this speech to angry soldiers. How might that shape how he describes Philip?
+= Alexander wants the soldiers to feel ungrateful, so he makes them sound poor and helpless before Philip. He may exaggerate how bad things were and how much his family did for them.
++ I said he wants to win over angry soldiers ;; I said he may exaggerate
+quiz Who killed King Perdiccas III? | The Illyrians | The Athenians ;; The Thebans ;; The Persians | More than 4,000 men died with him. | The Crisis of 359
+quiz Where was Philip a hostage as a teenager? | Thebes | Athens ;; Sparta ;; Olynthus | He watched its famous generals. | The Crisis of 359
+quiz What was a sarissa? | A very long pike | A cavalry sword ;; A round shield ;; A siege tower | It was about 5.5 metres long. | One Enemy at a Time
+quiz What were the infantry now called? | Foot Companions | Royal Pages ;; Sacred Band ;; Silver Shields | They fought in a phalanx. | One Enemy at a Time
+quiz What did Philip rename Crenides? | Philippi | Pella ;; Alexandria ;; Aegae | He developed its gold mines. | Gold, Wives and Thessaly
+quiz What did Philip lose at the siege of Methone? | His right eye | His brother ;; His horse ;; His left hand | An arrow hit him. | Gold, Wives and Thessaly
+quiz What did Thessaly give Philip? | Superb cavalry | A large fleet ;; Gold mines ;; A new wife from Athens | He became the leader of its league. | Gold, Wives and Thessaly
+quiz Where did Athens block Philip in 352? | Thermopylae | Chaeronea ;; Corinth ;; Delphi | It was the gateway to central Greece. | Gold, Wives and Thessaly
+quiz Who chose a new Macedonian king, according to Hammond? | The King’s Men under arms | The old king’s wives ;; The cities of Greece ;; The priests of Zeus | They met in assembly. | What do historians think?
+
+=== 0.4
+? Why were the Greek city-states unable to unite?
+= Each city wanted to lead, and they were jealous of each other. Athens, Thebes and Sparta had all tried to control Greece and had worn themselves out.
++ I said each city wanted to lead ;; I said they were worn out or jealous
+? How did the Sacred War give Philip his opening?
+= The Phocians had seized Apollo’s sanctuary at Delphi. By fighting them, Philip could march south as the defender of the god, and not as an invader.
++ I said the Phocians seized Delphi ;; I said he looked like a defender of the god
+? Why did the laurel wreaths matter? What image did they create?
+= Laurel was Apollo’s symbol, so the wreaths showed that the army was fighting for the god. Philip looked like a pious Greek and not a barbarian.
++ I linked laurel to Apollo ;; I said it made him look pious or Greek
+? Why did the destruction of Olynthus matter to the other Greeks?
+= It showed that Philip would destroy a whole Greek city and sell its people. It also showed that help from Athens came too late to save anyone.
++ I said the city was razed or its people sold ;; I said what other Greeks would fear or learn
+? How did Philip outplay the Athenian embassy in 346?
+= He charmed the ambassadors, agreed terms, and then took his time over the oaths. While Athens waited, he marched through Thermopylae and defeated Phocis.
++ I said he delayed the oaths ;; I said he passed Thermopylae
+? Why was presiding at the Pythian Games such a victory for Philip?
+= The Pythian Games were one of the great Greek festivals, held for Apollo at Delphi. Presiding over them showed that the Greeks accepted him as one of them.
++ I said they were a great Greek festival ;; I said it showed that he was accepted
+? Why was the Hellespont grain route so important to Athens?
+= Athens depended on grain that came by ship from the Black Sea. Whoever controlled the narrow strait could starve the city.
++ I said Athens needed the grain ;; I said the strait could be blocked
+? Demosthenes or Phocion: whose advice was wiser? Explain.
+= _If you chose Demosthenes:_ he was right that Philip was a danger to Greek freedom. _If you chose Phocion:_ he was right that Athens could not win, and the war cost Athens its independence.
++ I chose one ;; I supported it with evidence
+? Why might Demosthenes call Philip a “barbarian” even if it was untrue?
+= “Barbarian” was an insult that made Philip sound foreign and dangerous. It helped to persuade Athenians to fight him.
++ I said it was an insult ;; I said it helped to win support for war
+? Perinthus and Byzantium resisted. What does that show about Philip’s limits?
+= Philip was not unbeatable. Strong walls, brave defenders and help from Athens and Persia could stop him, so force and gold did not always work.
++ I said he could be stopped ;; I mentioned the walls, the defenders or outside help
+quiz What did the Phocians seize in 356? | The sanctuary at Delphi | The city of Thebes ;; The port of Athens ;; The mines at Philippi | They used its treasures to hire soldiers. | A Sacred War
+quiz What did Philip’s soldiers wear against the Phocians? | Laurel wreaths | White plumes ;; Lion skins ;; Purple cloaks | Laurel was the symbol of Apollo. | A Sacred War
+quiz How did Philip take Olynthus? | Two commanders betrayed it | Its people opened the gates in joy ;; He starved it for ten years ;; The Athenians sold it to him | He had bribed them. | The Fall of Olynthus
+quiz What did the _Olynthiacs_ urge Athens to do? | Act before it was too late | Make peace at once ;; Give up its navy ;; Move the grain route | They were speeches by Demosthenes. | The Fall of Olynthus
+quiz What did Philip seize near the Hellespont in 340? | The Athenian grain fleet | The Persian treasury ;; The city of Byzantium ;; The Theban army | There were about 230 ships. | Demosthenes against Philip
+quiz Who wanted Philip to lead the Greeks against Persia? | Isocrates | Demosthenes ;; Lasthenes ;; Aeschines | He was an Athenian orator. | Demosthenes against Philip
+quiz Which old enemy became Athens’ ally in 339? | Thebes | Sparta ;; Phocis ;; Thessaly | Demosthenes persuaded Athens to do it. | Demosthenes against Philip
+quiz Why does Cartledge say that “barbarian” was wrong? | Philip spoke and read Greek | Philip was born in Athens ;; Philip hated war ;; Philip had never left Greece | He could talk in standard Greek. | What do historians think?
+
+=== 0.5
+? Why did training and experience matter more than numbers at Chaeronea?
+= The two armies were about the same size. But Philip’s men had been drilled for twenty years, so they could pull back in order and attack together, while the Greeks were part-time citizen soldiers.
++ I said the numbers were about equal ;; I said Philip’s men were professionals ;; I gave an example of their skill
+? What does the role given to the 18-year-old Alexander tell us?
+= Philip trusted him with the Companion cavalry, facing the best Theban soldiers. He was treating Alexander as his heir and as a real commander.
++ I said Philip trusted him ;; I mentioned the cavalry or the Sacred Band
+? Why might Philip’s retreat have been a deliberate trick?
+= Pulling back drew the eager Athenians forward and stretched the allied line. A gap opened, and Alexander could charge into it.
++ I said the Athenians were drawn forward ;; I said a gap opened for Alexander
+? What does the Demades story suggest about Philip’s character?
+= He could be coarse and boastful when he was drunk, but he could also listen to criticism. He sobered up, freed Demades and changed his behaviour.
++ I gave something bad ;; I gave something good
+? Why treat Athens generously but punish Thebes?
+= Athens had a navy and a great name, and its friendship would be useful against Persia. Thebes was a former ally that had turned against him, so he made an example of it.
++ I gave a reason for being kind to Athens ;; I gave a reason for punishing Thebes
+? Why were the garrisons called the “fetters of Greece”?
+= Fetters are chains. Macedonian soldiers at key points such as Thebes and Corinth could stop the Greeks from moving against Philip.
++ I said fetters are chains ;; I said the soldiers kept the Greeks under control
+? Was the Common Peace real freedom for the Greeks? Explain.
+= _For example:_ it was not real freedom. The states were called free, but Philip led the council, his garrisons stayed, and governments that he had set up could not be changed.
++ I gave my view ;; I gave evidence, such as the garrisons or Philip’s leadership
+? Why use a war of revenge against Persia to unite the Greeks?
+= The Greeks already hated Persia for burning the temples in 480. A shared enemy gave them a cause in common, and turned attention away from Philip’s control of Greece.
++ I mentioned 480 or the temples ;; I said a shared enemy unites people
+? Source C: why might Philip punish Thebes more than his “bitterest foes”?
+= Thebes had been his ally, so its change of side was a betrayal. Athens had always been an open enemy, and it was more useful as a friend.
++ I said Thebes had been his ally ;; I compared it with Athens
+? Explain the Spartans’ view in Source D in your own words. Were they right?
+= The Spartans thought that a peace forced on people by a conqueror is really slavery. They had a point, because Philip had won by force and set the terms himself.
++ I explained their view ;; I judged if they were right
+quiz When was the Battle of Chaeronea? | 338 BCE | 480 BCE ;; 359 BCE ;; 323 BCE | Philip beat Athens and Thebes. | Chaeronea, August 338
+quiz What was the Sacred Band? | An elite Theban force of 300 | A group of Delphic priests ;; Philip’s own bodyguard ;; A league of Greek cities | It fought where it stood. | Chaeronea, August 338
+quiz Who told Philip off for acting like Thersites? | Demades | Demosthenes ;; Parmenio ;; Aristotle | He was an Athenian prisoner. | After the Battle
+quiz What did Thebes have to do after the battle? | Pay for its prisoners and its dead | Give up its walls and temples ;; Send its army to Sparta ;; Elect Alexander as king | Athens got its prisoners back free. | After the Battle
+quiz What does _hegemon_ mean? | Leader | Enemy ;; Judge ;; Priest | Philip was hegemon of the League. | The League of Corinth
+quiz Which state refused to join the League of Corinth? | Sparta | Athens ;; Corinth ;; Thessaly | It said that the peace was servitude. | The League of Corinth
+quiz Who took the advance force into Asia in 336? | Parmenio and Attalus | Alexander and Antipater ;; Philip and Demades ;; Ptolemy and Nearchus | Philip never followed it. | The League of Corinth
+quiz What was the League’s council called? | The synedrion | The sarissa ;; The Cadmea ;; The assembly | It settled disputes. | The League of Corinth
+
+=== 0.6
+? Why does it matter that Plutarch wrote lives, not histories?
+= He chose stories that show character, whether or not they were accurate. So a good story about Alexander may be there to teach a lesson, and not because it really happened.
++ I said he wanted to show character ;; I said the stories may not be accurate
+? Why might stories of omens gather around Alexander’s birth?
+= Once Alexander was famous, people wanted signs that he had always been meant for greatness. Alexander and his mother could also use the stories to make him seem chosen by the gods.
++ I said the stories fit his later fame ;; I said they made him seem special or divine
+? What did descent from Heracles and Achilles offer Alexander?
+= It gave him a claim to be more than an ordinary man, and to rule. It also gave him heroes to copy: Heracles for his labours, and Achilles for glory in war.
++ I said it gave him status ;; I said it gave him heroes to copy
+? What qualities does the Bucephalas story show in the young Alexander?
+= He is observant, because he sees that the horse fears its shadow. He is also confident and brave, because he challenges his elders and risks paying the price.
++ I gave one quality with evidence ;; I gave a second quality with evidence
+? Why might this story be told and retold, true or not?
+= It shows in one scene what people wanted to believe about Alexander: a boy who could master what grown men could not. It also hints at his future empire.
++ I said it shows his character ;; I said it points to his future
+? What does Philip’s reaction suggest about father and son?
+= Philip challenges him at first, but then he weeps with pride. There is rivalry between them, but also love and respect.
++ I mentioned rivalry or challenge ;; I mentioned pride or love
+? How might Aristotle have shaped Alexander’s outlook?
+= Aristotle gave him a love of medicine, learning and literature, and a copy of the _Iliad_. He may also have given him his curiosity about new lands and animals.
++ I gave one influence ;; I gave a second influence
+? Why was the Iliad such a powerful model for Alexander?
+= It showed a war against a power in Asia that the gods supported. It also gave him Achilles, his own ancestor, who fought at the front and chose glory over a long life.
++ I mentioned a war in Asia ;; I mentioned Achilles and glory
+? What does founding Alexandroupolis at 16 suggest about his ambitions?
+= He wanted fame of his own, and copied his father, who had named Philippi after himself. Even at 16 he was acting like a king.
++ I said he wanted fame ;; I compared him with Philip or a king
+? Why might Philip pay so much for Aristotle, and even rebuild his city?
+= Philip wanted the best teacher in Greece for his heir, and a famous philosopher made the Macedonian court look cultured. Rebuilding Stageira was a way to win Aristotle over.
++ I said he wanted the best for his heir ;; I said it helped Philip’s image, or won over Aristotle
+quiz Who was Alexander’s mother? | Olympias | Cleopatra ;; Ada ;; Roxane | She was a princess of Epirus. | A Son of Heroes
+quiz Through his mother, whose descendant did he claim to be? | Achilles | Heracles ;; Agamemnon ;; Apollo | His link to Heracles came through Philip. | A Son of Heroes
+quiz What frightened Bucephalas? | Its own shadow | Philip’s armour ;; A snake ;; The crowd’s cheers | Alexander turned it to face the sun. | Bucephalas
+quiz Who taught Alexander at Mieza? | Aristotle | Plato ;; Isocrates ;; Demosthenes | Hephaestion was a pupil too. | Aristotle and the Iliad
+quiz What did Alexander keep under his pillow? | The _Iliad_ and a dagger | A map and a lamp ;; His father’s crown ;; A letter from Olympias | He saw it as a guide to war. | Teacher and textbook
+quiz What was the first city to be named after Alexander? | Alexandroupolis | Alexandria ;; Philippi ;; Bucephala | He was 16. | Aristotle and the Iliad
+quiz In Philip’s dream, what was on the seal? | A lion | An eagle ;; A snake ;; A horse | The diviner said the child would be lion-like. | Your turn: Sources B and C
+quiz What does Lane Fox say about most childhood stories? | They are invented | They are eyewitness reports ;; They come from Aristotle ;; They are too dull | They are colourful, though. | What do historians think?
+
+=== 0.7
+? How did several royal wives make politics more dangerous?
+= Each wife wanted her own son to be the next king. That made half-brothers into rivals, and the nobles took sides.
++ I said the wives backed their own sons ;; I said it made rivals or sides
+? Why did new kings so often remove their rivals?
+= Any man in the royal family could claim the throne, so a living rival was always a danger. Killing them early stopped plots from growing.
++ I said any royal male could claim the throne ;; I said it stopped plots
+? Why does it matter that Pausanias was killed before he could speak?
+= He could have said whether he was working alone. Now nobody can know for certain, and people suspect that he was silenced on purpose.
++ I said he could not be questioned ;; I said it leaves doubt or suspicion
+? Why did Attalus’ toast threaten Alexander’s position?
+= A “legitimate heir” meant a boy who was Macedonian on both sides. That said that Alexander was not a proper heir, because his mother was from Epirus, and Cleopatra’s son might replace him.
++ I explained the insult about his mother ;; I said a new son could replace him
+? Why was Philip so angry about the Pixodarus affair?
+= Philip had made a careful plan to win over Caria, and Alexander interfered in secret. Philip also thought that the daughter of a Carian governor was not good enough for his heir.
++ I said Alexander spoiled his plan ;; I said the match was beneath his heir
+? Would someone wait eight years for revenge? What else might explain the timing?
+= He may have waited for a chance, or only turned to murder when Attalus rose higher through Philip’s new marriage. Or somebody else may have used his grudge at the right moment.
++ I gave one possible reason ;; I gave a second one, such as somebody else using him
+? Why is Aristotle a valuable witness? Give two reasons.
+= He lived at Philip’s court and was writing within a few years of the murder. He also knew Alexander and the people involved.
++ I said he lived at the court ;; I said he wrote soon after, or knew the people
+? Aristotle names a motive, but does his evidence rule out a wider plot? Explain.
+= No. Pausanias could have had a personal reason and still have been encouraged by others. Aristotle says nothing about helpers, and he was close to Alexander.
++ I said a motive does not rule out a plot ;; I mentioned what Aristotle leaves out or his link to Alexander
+? Why might the Persians have wanted Philip dead in 336? Does Alexander’s letter prove they were involved?
+= Macedonian troops were already attacking in Asia Minor, and Philip was about to follow. The letter does not prove it, because it was written in wartime by an enemy, and some doubt that it is real.
++ I gave the Persians’ reason ;; I said why the letter is not proof
+? Why is it so hard to prove Alexander’s involvement?
+= He clearly gained from the murder, but gaining is not proof. The assassin was killed at once, and the writers who blame Alexander lived centuries later.
++ I said motive is not proof ;; I mentioned the dead assassin or late sources
+quiz Where was Philip murdered? | In the theatre at Aegae | On the battlefield at Chaeronea ;; In his palace at Pella ;; At a banquet in Corinth | It was at his daughter’s wedding. | Death at Sunrise
+quiz Who killed Philip? | Pausanias | Attalus ;; Antipater ;; Hecataeus | He was one of his bodyguards. | Death at Sunrise
+quiz Who prayed for a “legitimate heir”? | Attalus | Parmenio ;; Pixodarus ;; Demosthenes | He was the uncle of Philip’s new wife. | A Legitimate Heir
+quiz What did Alexander throw at Attalus? | His cup | His spear ;; A stool ;; A letter | Philip then drew his sword and fell over. | A Legitimate Heir
+quiz Who was Thettalus? | An actor who carried a message | A general who led the cavalry ;; A doctor who saved Alexander ;; A priest who read the omens | Alexander sent him to Pixodarus. | The Pixodarus Affair
+quiz What reason did Aristotle give for the murder? | Philip had not punished a wrong | Persia had paid the killer ;; Olympias had ordered it ;; Alexander wanted the throne | It was done by “those with Attalus”. | Worked example: reading a source
+quiz What did Olympias put on the killer’s body, in Justin’s story? | A golden crown | A purple robe ;; A curse tablet ;; A Persian helmet | Only Justin says so. | Alexander and Olympias
+quiz What question did Badian ask? | Who benefits? | Who was there? ;; Who wrote it down? ;; Who ran away? | It led him to blame Alexander. | What do historians think?
+quiz Which group had Philip sent ahead to Asia? | An advance force under Parmenio | A fleet under Nearchus ;; A band of Greek hostages ;; An embassy to the Persian king | This gave the Persians a reason to want him dead. | New Marriage Problems
+
+=== 1.1
+? Why did Alexander act so quickly after Philip’s death?
+= A new king was in danger from rivals at home and revolts abroad. Acting quickly gave his enemies no time to organise.
++ I mentioned rivals or revolts ;; I said speed gave them no time
+? Why spare Alexander of Lyncestis but kill his brothers?
+= He had been the first to hail Alexander as king, so sparing him showed that loyalty was rewarded. His brothers were a possible threat and a warning to others.
++ I said he hailed Alexander first ;; I said it showed that loyalty is rewarded
+? Why was removing Attalus so important for winning the army?
+= Attalus was a popular general with the army in Asia, and he was in touch with Athens. If he had rebelled, Alexander could have lost part of his army.
++ I said he had soldiers in Asia ;; I mentioned his contact with Athens or the risk of revolt
+? Source B: Why would this help secure his position?
+= People who paid nothing but military service had a reason to support him. They said that only the king’s name had changed, so they stayed loyal.
++ I said they were freed from other duties ;; I said this won their loyalty
+? Was Alexander punishing his father’s murderers, or removing his rivals? Use Sources A–C.
+= _For example:_ both. Punishing the murderers was his duty as a son, but it also gave him an excuse to kill people who were rivals, such as Caranus and Attalus, whether they were guilty or not.
++ I gave a judgement ;; I used an example from the sources
+? Why did the Greeks vote Alexander hegemon? Were they persuaded or pressured?
+= The word “persuaded” is a joke, because a large army was standing nearby. The office was his by his father’s agreement, but fear made them vote quickly.
++ I mentioned the army ;; I made a judgement about pressure
+? Why did the rumour of Alexander’s death spark the Theban revolt?
+= With Alexander dead there would be no strong king, so it seemed a good time to win back freedom. Thebes attacked the garrison in its own citadel.
++ I said Macedon would have no leader ;; I said Thebes wanted its freedom
+? What did the Thebans’ appeal to the Great King reveal?
+= It showed that they saw Persia as a friend against Alexander. That made it easy for him to call them traitors to Greece.
++ I said they were ready to side with Persia ;; I said it made them look like traitors
+? Who was really responsible for destroying Thebes: Alexander or the allies?
+= The allies voted for it, and Arrian puts the blame on them. But Alexander had the army and let them decide, and Diodorus and Plutarch say that he wanted to terrify Greece, so he was really responsible.
++ I explained the allies’ part ;; I explained Alexander’s part ;; I made a judgement
+? Arrian used the memoirs of Ptolemy, one of Alexander’s generals. How might that affect his account?
+= Ptolemy was Alexander’s friend and general, so he would want him to look fair. Arrian may repeat this version, in which the allies and not Alexander destroy Thebes.
++ I said Ptolemy was on Alexander’s side ;; I said how it changes the account
+quiz How old was Alexander when he became king? | 20 | 14 ;; 26 ;; 33 | It was in 336 BCE. | Clearing the Decks
+quiz Who arranged the murder of Attalus? | Hecataeus | Pausanias ;; Antipater ;; Diogenes | Parmenio agreed to it. | Clearing the Decks
+quiz What was the Cadmea? | The citadel of Thebes | A Macedonian law ;; The council at Delphi ;; A river in Illyria | A garrison was trapped there. | Greece Revolts
+quiz Whose house was spared in Thebes? | Pindar’s | Demosthenes’ ;; Homer’s ;; Attalus’ | He was a famous poet. | The Destruction of Thebes
+quiz About how many Thebans were sold as slaves? | 30,000 | 300 ;; 3,000 ;; 600,000 | About 6,000 more were killed. | The Destruction of Thebes
+quiz Who voted to destroy Thebes? | Its old neighbours | The Athenians alone ;; The Persians ;; Alexander’s soldiers | They had old grudges. | The Destruction of Thebes
+quiz What did Timokleia do to the Thracian leader? | She pushed him into a well | She poisoned his wine ;; She sold him as a slave ;; She stabbed him in his sleep | Alexander set her free. | More sources: rivals, Thebes and Corinth
+quiz What did Diogenes ask Alexander to do? | Stand out of his sun | Free the Thebans ;; Give him some gold ;; Teach him to fight | Alexander admired him for it. | More sources: rivals, Thebes and Corinth
+quiz What does Cartledge call the official version of Thebes? | Spin | Truth ;; Poetry ;; Law | He believes Diodorus instead. | What do historians think?
+
+=== 1.2
+? Why did Alexander honour the gods at Dium before setting out?
+= He wanted the gods’ favour before a dangerous war, and he always honoured them before a great undertaking. It also showed the army that the gods were on their side.
++ I said he wanted the gods’ favour ;; I mentioned his piety or the army’s confidence
+? Was the army large or small for conquering Persia? Explain.
+= About 37,000 men was very large for a Greek army. But it was small for conquering an empire as huge as Persia, so he had to win by skill and speed.
++ I said it was large for Greeks ;; I said it was small compared with Persia
+? Why does the story stress Xerxes whipping the Hellespont?
+= Xerxes punished the sea, which was an insult to the gods. This makes Alexander, who gives the sea gifts, look pious.
++ I said Xerxes was disrespectful ;; I compared him with Alexander
+? Why sacrifice at the tomb of Protesilaus?
+= Protesilaus was the first Greek to land at Troy and the first to be killed. Alexander hoped that his own landing would be luckier.
++ I said who Protesilaus was ;; I said Alexander wanted better luck
+? Compare Alexander’s crossing with Xerxes’. What was the message?
+= Xerxes whipped the sea, but Alexander sacrificed a bull and poured wine from a golden bowl. The message was that he respected the gods, so they would support him.
++ I said what each man did ;; I gave the message about the gods
+? What did throwing the spear and claiming “spear-won” land mean?
+= It meant that Asia was his by conquest, and that the gods had given it to him. He was claiming the land before he had fought a battle.
++ I said he claimed Asia by conquest ;; I said it was a gift from the gods
+? Why might visiting Troy matter so much to Alexander?
+= It was the setting of the _Iliad_, his favourite book. He claimed descent from Achilles, and wanted to begin his own war as a new Achilles.
++ I mentioned the _Iliad_ ;; I mentioned Achilles
+? Why did Alexander sacrifice to the ghost of Priam?
+= Priam was killed at an altar by Neoptolemus, Alexander’s own ancestor. The sacrifice was to calm Priam’s angry spirit.
++ I said who killed Priam ;; I said it was to calm his spirit
+? Find two phrases that show Arrian is reporting what others said. Why does this matter?
+= “The prevailing consensus is…” and “They also say that…” show that he was repeating other people’s stories. So he is careful, and we should not treat them as certain facts.
++ I gave two phrases ;; I said why they matter
+? If all four sources agree, does that prove it happened? (Hint: where did they get their information?)
+= No. The writers lived centuries later, and may all have used the same earlier book. Four copies of one story are not four separate witnesses.
++ I said no ;; I said they may share one source
+quiz Who was left in charge of Greece? | Antipater | Parmenio ;; Hephaestion ;; Ptolemy | He had 12,000 infantry and 1,500 cavalry. | Mustering the Army
+quiz What did Alexander throw onto the beach? | His spear | His crown ;; His shield ;; A golden bowl | He claimed Asia as “spear-won”. | Crossing the Hellespont
+quiz What did Alexander sacrifice in the middle of the strait? | A bull | A horse ;; A lamb ;; A white goat | It was for Poseidon and the Nereids. | Crossing the Hellespont
+quiz What did Alexander exchange for old Trojan weapons? | His own armour | His horse ;; A chest of gold ;; A copy of the _Iliad_ | He left it in Athena’s temple. | The Pilgrimage to Troy
+quiz On whose tomb did Hephaestion lay a wreath? | Patroclus’ | Priam’s ;; Ajax’s ;; Hector’s | Alexander honoured Achilles. | The Pilgrimage to Troy
+quiz Why did Alexander call Achilles lucky? | He had Homer to make him famous | He had lived to be old ;; He had conquered Persia ;; He had two sons | He also had a faithful friend. | The Pilgrimage to Troy
+quiz Whose lyre did Alexander want to see? | Achilles’ | Paris’ ;; Homer’s ;; Apollo’s | He was not interested in the lyre that he was offered. | The Pilgrimage to Troy
+quiz According to Hammond, what did Alexander want for himself? | To be King of Asia | To live in Troy ;; To become a poet ;; To rule only Greece | He was also leading a Greek war of revenge. | What do historians think?
+
+=== 1.3
+? Why was Memnon’s plan probably the Persians’ best option?
+= Alexander had few supplies, so burning the crops would have forced him to go home without a battle. It used his weakest point, and it avoided his strongest one, his army.
++ I said Alexander was short of supplies ;; I said it avoided a battle
+? Why did the satraps reject it? Was pride the only reason?
+= Pride was part of it: Arsites would not let his people’s houses be burned. But they also did not trust Memnon, and thought he was dragging out the war to keep his job.
++ I mentioned Arsites or pride ;; I mentioned their suspicion of Memnon
+? Why did Alexander need to fight soon?
+= He could not feed or pay his army for long. A quick victory would open up the rich cities of Asia Minor and prove that he could win.
++ I said his supplies or money were short ;; I said what a victory would bring
+? Why might Callisthenes want Alexander to look bold at the river?
+= He was the official historian, and his job was to make Alexander look heroic. A bold king who ignores a cautious old general makes a good story.
++ I said it was his job ;; I said how the story makes Alexander look
+? Arrian and Diodorus disagree. Which version seems more likely? Why?
+= _If you chose Diodorus:_ a dawn crossing is safer and makes better military sense. _If you chose Arrian:_ he used men who were there, and the statues of the dead suggest a costly first attack.
++ I chose one ;; I gave a reason
+? What does it suggest that Parmenio’s sons held key commands?
+= Parmenio’s family was very powerful, and Alexander depended on them. That could become a threat to a king who wanted full control.
++ I said the family was powerful ;; I said it could be a threat
+? Why might it be a mistake to place cavalry along the top of a riverbank?
+= Cavalry are best when they can charge. On top of a bank they had to stand still, and could be attacked by men with long pikes.
++ I said cavalry need to charge ;; I said they had to stand still
+? Why might Callisthenes, Alexander’s own historian, show Parmenio giving cautious advice that Alexander ignores?
+= It makes Alexander look bold and Parmenio look timid. Parmenio was later executed, so it was useful to make him look like a man of poor judgement.
++ I said how it makes each man look ;; I mentioned Parmenio’s later death
+? List two ways Diodorus’ account of the crossing differs from Arrian’s.
+= In Diodorus, Parmenio gives no advice and there is no argument. The army also crosses at dawn, before the Persians can stop it, and not in the late afternoon under attack.
++ I gave one difference ;; I gave a second difference
+? In Plutarch, Alexander simply renames the unlucky month. What does that story suggest about him?
+= He is confident, quick-thinking and not willing to let a superstition stop him. He respects custom enough to rename the month, but he bends the rule to suit himself.
++ I called him confident or determined ;; I said he bends the rule
+quiz Who advised the Persians to burn the crops? | Memnon | Arsites ;; Spithridates ;; Mithridates | He was a Greek from Rhodes. | A Council of War
+quiz Who refused to let any houses be burned? | Arsites | Memnon ;; Darius ;; Parmenio | He governed Hellespontine Phrygia. | A Council of War
+quiz What was a satrap? | A Persian governor | A Greek mercenary ;; A royal bodyguard ;; A Macedonian scout | They ruled the provinces. | A Council of War
+quiz At what time does Diodorus say Alexander crossed? | At dawn | At midday ;; In the late afternoon ;; At midnight | Arrian says it was late in the day. | At the River
+quiz Who commanded the left wing? | Parmenio | Philotas ;; Nicanor ;; Cleitus | Alexander took the right. | Lining Up for Battle
+quiz Who were Philotas and Nicanor? | Parmenio’s sons | Alexander’s brothers ;; Persian princes ;; Darius’ generals | The family held key commands. | Lining Up for Battle
+quiz Where did the Persians place their cavalry? | Along the top of the bank | In the middle of the river ;; Behind the infantry ;; Hidden in the woods | It was an unusual choice. | Lining Up for Battle
+quiz How did Alexander deal with the unlucky month? | He gave it another name | He waited for it to end ;; He sacrificed to Zeus ;; He sent Parmenio instead | He called it a second Artemisius. | Your turn: Sources C and D
+quiz For how long did Alexander have supplies, according to Duris? | Thirty days | Three days ;; One year ;; Six months | He needed a battle soon. | What do historians think?
+
+=== 1.4
+? Alexander made himself the most conspicuous target in the army. What does this suggest about how he led?
+= He led from the front and shared the danger, like a hero in the _Iliad_. It inspired his men, but it was risky, because his death would have ended the war.
++ I said he led from the front ;; I gave an advantage or a risk
+? Amyntas’ attack is called a pawn sacrifice. Was it brilliant planning or a gamble with his men’s lives?
+= _For example:_ both. It worked, because it drew the Persians down and gave the Companions time to cross. But Amyntas’ men were badly hurt, and Alexander knew that they would be.
++ I said how the plan worked ;; I said what it cost ;; I made a judgement
+? Cleitus saved Alexander “by a hair”. Does this moment point to luck or brilliance at the Granicus? Explain.
+= It shows luck, because if Cleitus had been a second late, Alexander would have died. But his plan was already working, so the victory was not only luck.
++ I used the Cleitus moment as luck ;; I also considered his planning
+? Why might Alexander refuse quarter to the Greek mercenaries? What message did it send?
+= They were Greeks who fought for Persia, so he treated them as traitors. The message to others was: do not fight against the League.
++ I said they were seen as traitors ;; I gave the message
+? Why would Alexander pay Lysippus to make statues of the 25 Companions? Who were they meant for?
+= He honoured the dead, but he also showed the living that he would remember them if they died for him. The statues at Dium were meant for the army and for people at home.
++ I said they honoured the dead ;; I said they were a message to soldiers or people at home
+? Our sources say Macedonian losses were remarkably light. Why should we be cautious about these numbers?
+= The figures come from writers on Alexander’s side, who wanted the victory to look easy. The sources also disagree, with 34 dead in one and over 100 in another.
++ I said the sources favour Alexander ;; I said the numbers disagree
+? Why do the statues at Dium support Arrian’s version more than Diodorus’?
+= The statues were for 25 Companions who died in the first attack. If the army had crossed quietly at dawn, there would have been no costly first attack to remember.
++ I said who the statues were for ;; I said a quiet crossing does not explain them
+? In Diodorus, whose arm does Cleitus cut off? How is that different from Arrian?
+= In Diodorus he cuts off Rhosaces’ arm. In Arrian he cuts off Spithridates’ arm, and Alexander kills Rhoesaces himself.
++ I named the man in Diodorus ;; I named the man in Arrian
+? Why might ancient writers make the enemy army bigger and their own losses smaller?
+= A huge enemy and few losses make the victory look like a miracle. It pleased Alexander, and it made a better story.
++ I said it makes the victory look greater ;; I said who gains from it
+? The sources disagree on who struck whom, yet all agree Cleitus saved Alexander. What does that suggest?
+= The main event is probably true, because all the sources agree on it. The details were mixed up in the confusion of battle, or as the story was retold.
++ I said the main event is probably true ;; I said why details differ
+quiz What made Alexander easy to see? | White plumes on his helmet | A purple flag ;; A golden chariot ;; A lion skin | His armour gleamed too. | Into the River
+quiz Who led the first attack into the river? | Amyntas | Cleitus ;; Parmenio ;; Memnon | It drew the Persians down the bank. | Into the River
+quiz Who saved Alexander’s life? | Cleitus the Black | Hephaestion ;; Philotas ;; Ptolemy | He cut off an attacker’s arm. | Saved by Cleitus
+quiz What happened to most of the Greek mercenaries? | They were killed | They joined Alexander ;; They escaped by sea ;; They were sent to Athens | About 2,000 lived and were put in chains. | Massacre and Memory
+quiz Who made the bronze statues? | Lysippus | Callisthenes ;; Aristobulus ;; Diogenes | They were set up at Dium. | Massacre and Memory
+quiz How many Persian infantry does Diodorus give? | At least 100,000 | About 2,000 ;; Exactly 20,000 ;; Over a million | The number is hard to believe. | The numbers game
+quiz What was Amyntas’ attack compared to? | A pawn sacrifice in chess | A lion’s leap ;; A race at the games ;; A storm at sea | Some pieces are given up to win. | Into the River
+quiz What does Hammond say won the battle? | Alexander’s military genius | Persian cowardice ;; The help of the gods ;; Good luck with the weather | Cartledge stresses how close it was. | What do historians think?
+
+=== 1.5
+? Why would Alexander free the families of the dead from taxes? What did he gain?
+= It showed that he would look after the families of men who died for him. He gained loyalty, because his soldiers would fight more willingly.
++ I said it cared for the families ;; I said it won loyalty
+? What does visiting the wounded one by one suggest about Alexander as a leader?
+= He cared about his men as people, and knew that they needed to tell their stories. It also made them feel close to him and ready to follow him.
++ I said he cared or listened ;; I said it built loyalty
+? He buried Greek mercenaries but chained the survivors. Is this mercy, punishment or both?
+= It was both. Burial respected the dead and the gods, but the living were punished with hard labour because they were Greeks who had fought against Greece.
++ I explained the mercy ;; I explained the punishment ;; I made a judgement
+? Why send Persian armour to Athens, of all cities? What message did it carry?
+= The Persians had burned the temples on the Acropolis in 480. Sending Persian armour there showed that revenge had begun, and reminded Athens whose side it should be on.
++ I mentioned 480 ;; I gave the message of revenge or loyalty
+? The inscription has no royal title. What image of himself was Alexander creating?
+= He called himself only “son of Philip”, side by side with the Greeks. It made him look like the leader of equals in a Greek war, and not a king who had conquered them.
++ I said he appears as an equal ;; I said it hides his power over the Greeks
+? Why name the Spartans in the inscription at all?
+= Sparta was the only state that had refused to join the League. Naming it shamed the Spartans in front of all the Greeks.
++ I said Sparta had refused to join ;; I said it was meant to shame them
+? Why was the Xanthus tablet “exactly the kind of story” the campaign wanted told?
+= It said that the gods had foretold the end of the Persian empire. That made his victory seem certain and right, and encouraged soldiers and allies.
++ I said it foretold Persia’s fall ;; I said it encouraged his side
+? According to Plutarch, why did Alexander send the shields to Athens?
+= Plutarch says that he wanted to give the other Greeks a share in the victory.
++ I said he wanted to share the victory ;; I said it was with the other Greeks
+? Source C: What reason does Diodorus give for the burials?
+= Diodorus says that he wanted to encourage his soldiers to face the dangers of war.
++ I said it was to encourage the soldiers ;; I mentioned the dangers of war
+? Diodorus says the burials were meant to encourage the soldiers. Was Alexander’s care for his men genuine, or calculated? Could it be both?
+= It could be both. Visiting every wounded man took time and seems genuine, but Alexander also knew that men who feel cared for fight harder.
++ I gave evidence that it was genuine ;; I gave evidence that it was calculated
+quiz What did the families of the dead no longer have to pay? | Taxes | Funeral costs ;; Rent to the temple ;; A ransom | They were freed from state service as well. | Caring for the Dead
+quiz How many suits of armour were sent to Athens? | 300 | 25 ;; 2,000 ;; 34 | They were for Athena. | Gifts for Athens
+quiz Whom did the inscription leave out? | The Spartans | The Thebans ;; The Athenians ;; The Thessalians | They had not joined the League. | Gifts for Athens
+quiz What title did Alexander give himself in the inscription? | Son of Philip | King of Asia ;; Leader of the Greeks ;; Son of Zeus | There is no royal title. | Gifts for Athens
+quiz Which city surrendered without a fight? | Sardis | Miletus ;; Halicarnassus ;; Thebes | Mithrenes handed over its treasury. | The Road Opens
+quiz What did the spring near Xanthus throw up? | A bronze tablet | A golden cup ;; A sacred snake ;; An old sword | It foretold the end of the Persian empire. | The Road Opens
+quiz Where were the captured mercenaries sent? | To hard labour in Macedonia | To prison in Athens ;; To the army in Asia ;; To a temple at Delphi | They were seen as traitors. | Caring for the Dead
+quiz What does Hammond say their punishment showed? | Treason to the League would be punished | Alexander had lost his temper ;; Alexander needed more soldiers ;; The Greeks wanted peace | It was a warning to other Greeks. | What do historians think?
+
+=== 2.1
+? Alexander kept Persian taxes but replaced the governor. What does this say about his aims?
+= He wanted to rule the land, not just to raid it. Keeping the same system was easy and kept the money coming in, but now the governor was loyal to him.
++ I said he wanted to rule, not raid ;; I said the money now came to him
+? Why set up democracies in the Greek cities, then stop the democrats killing opponents?
+= Democracies would be grateful to him, because Persia had supported the oligarchs. But he wanted order, and too much killing would make new enemies.
++ I said democrats would support him ;; I said he wanted order
+? Why spare the mercenaries at Miletus after killing them at the Granicus?
+= At the Granicus, killing them had taught others to fight to the death. Sparing them made it more likely that mercenaries would surrender, and he could use them himself.
++ I said harshness made mercenaries fight harder ;; I said mercy encouraged surrender
+? Was disbanding the fleet bold strategy or a dangerous gamble? Use the story.
+= _For example:_ it was bold, but it was a gamble. He had no money for the crews and could not beat the Persian navy, so it made sense. But when Memnon attacked by sea, he had to build a fleet again.
++ I gave a reason for it ;; I gave a risk ;; I made a judgement
+? What did Arrian mean by conquering the ships “from dry land”?
+= Ships in those days had to land for water and food. If he took all the coastal cities, the Persian fleet would have no bases, so he could beat it without a sea battle.
++ I said ships needed bases ;; I said he would capture the coastal cities
+? Why was Memnon at Halicarnassus such a threat?
+= He was the best general on the Persian side, and he could get supplies by sea. The city was also very well fortified.
++ I said he was a skilled general ;; I mentioned supplies or strong walls
+? Why might Alexander choose Ada as governor of Caria? Think about loyalty and local support.
+= She was from the local ruling family, so the Carians would accept her. She had been pushed out and owed her power to Alexander, so she would be loyal.
++ I mentioned local support ;; I mentioned loyalty to Alexander
+? How far was Alexander’s success here down to luck rather than planning?
+= Luck mattered a lot, because Memnon died and Darius chose to fight on land. But Alexander had already taken the coast, so he was ready to use his luck.
++ I gave the luck ;; I gave the planning ;; I made a judgement
+? What extra reason does Diodorus give for dismissing the fleet that Arrian does not?
+= Diodorus says that some thought he did it so the Macedonians would fight harder, because they could not escape by sea.
++ I said they would fight harder ;; I said they could not escape
+? Why could Alexander not walk away from the Gordian knot? What did he risk?
+= The legend said that whoever undid the knot would rule Asia. If he had failed in public, people would think that his campaign was doomed.
++ I explained the legend ;; I said failure would be a bad omen
+quiz Whom did Alexander make governor in place of Arsites? | Calas | Ada ;; Memnon ;; Antipater | He kept the Persian taxes. | Winning the Coast
+quiz What government did he set up in the Greek cities? | Democracy | Monarchy ;; Oligarchy ;; Rule by priests | Persia had backed the oligarchs. | Winning the Coast
+quiz After which city did Alexander disband his fleet? | Miletus | Sardis ;; Tarsus ;; Tyre | He could not afford the crews. | Sinking His Own Navy
+quiz Who organised the defence of Halicarnassus? | Memnon | Pixodarus ;; Mithrenes ;; Darius | Its citadels held out until 332. | Halicarnassus and Ada
+quiz What did Ada do for Alexander? | She adopted him as her son | She married him ;; She gave him a fleet ;; She taught him Persian | He made her governor of Caria. | Halicarnassus and Ada
+quiz How did Memnon die? | He fell ill during a siege | Cleitus killed him ;; Darius executed him ;; He drowned in a storm | He was besieging Mytilene. | Memnon Strikes Back
+quiz What would the man who undid the knot do? | Rule Asia | Live for ever ;; Marry a princess ;; Find lost treasure | Plutarch says the whole world. | The Gordian Knot
+quiz How did Aristobulus say the knot was undone? | By taking out the pin | By cutting it with a sword ;; By burning the rope ;; By asking the priests | Others said that he cut it. | The Gordian Knot
+quiz What did Alexander call the money that Greek cities paid? | A contribution | A tribute ;; A fine ;; A gift to Zeus | Lane Fox says that he only changed the name. | What do historians think?
+
+=== 2.2
+? Why did Alexander drink the drug while Philip read the letter? What image does this story create?
+= He showed that he trusted Philip completely, because he drank before he knew how Philip would react. The story makes him look brave and loyal to his friends.
++ I said it showed trust ;; I described the image, such as bravery or loyalty
+? Why was a narrow coastal plain good for Alexander’s smaller army?
+= Darius’ huge army could not spread out between the mountains and the sea. His numbers counted for less, and Alexander was less likely to be surrounded.
++ I said there was no room for Darius’ army ;; I said Alexander could not easily be surrounded
+? Why was leaving the open plain such a serious mistake for Darius?
+= On the plain he could have used his great numbers and his cavalry. On the narrow coast most of his army could not fight.
++ I said the plain suited his large army ;; I said the coast took that advantage away
+? Why might Darius mutilate the wounded Macedonians? What message did he intend?
+= He wanted to frighten the Macedonians, and to show that he was behind them and could cut them off. But cruelty could also make them angrier.
++ I said he wanted to cause fear ;; I said it showed that he had cut them off
+? Darius stood in the centre of his line. Why did that make him a target?
+= Everybody knew where the king would be. If Alexander could reach him and kill him or make him flee, the whole army would collapse.
++ I said his place was known ;; I said the army depended on him
+? Arrian says Darius fled at once; Diodorus and Curtius disagree. Why might the versions differ?
+= Arrian used Alexander’s own officers, who wanted Darius to look like a coward. Diodorus and Curtius used other writers, and they describe a hard fight around his chariot.
++ I said Arrian’s sources were on Alexander’s side ;; I said the others used different sources
+? How believable are the casualty figures? Explain.
+= They are hard to believe. 110,000 dead against fewer than 200 is too neat, and the winners’ writers wanted the victory to look amazing.
++ I said they are hard to believe ;; I gave a reason
+? Why treat Darius’ family with such honour? What did Alexander gain?
+= It showed that he was merciful and a true king, not just a conqueror. It helped his claim to rule Asia, and the family were also valuable hostages.
++ I said it improved his image ;; I gave another gain, such as his claim to Asia or hostages
+? Lane Fox says the victory was not due to better weapons. What does he credit instead?
+= He credits the charge of the Companion cavalry: their training, speed and high morale, and Alexander’s leadership.
++ I mentioned the cavalry charge ;; I mentioned training, morale or leadership
+? Arrian sees supernatural influence. Why might an ancient writer explain the battle this way?
+= Ancient writers often believed that the gods guided events. It seemed so strange that Darius gave up his good position that a god must have caused it.
++ I said ancient people believed that gods guided events ;; I said Darius’ mistake seemed strange
+quiz What was Alexander doing just before he fell ill? | Swimming in an icy river | Climbing a mountain ;; Drinking with his friends ;; Hunting a wild boar | It happened at Tarsus. | The Doctor’s Cup
+quiz What did Parmenio’s letter say? | The doctor had been bribed | Darius was behind them ;; The fleet had been lost ;; Olympias was ill | He said it was a plot by Darius. | The Doctor’s Cup
+quiz Beside which river was the Battle of Issus fought? | The Pinarus | The Granicus ;; The Hydaspes ;; The Tigris | It ran between the mountains and the sea. | Behind the Lines
+quiz Who held off the Persian cavalry by the sea? | The Thessalian cavalry | The Sacred Band ;; The mountain troops ;; The Greek mercenaries | Alexander had sent them there in secret. | Four Battles in One
+quiz Where did a Persian king stand in battle? | In the middle of his line | On a hill behind the army ;; On the far right wing ;; In front of the cavalry | It was the traditional place. | Four Battles in One
+quiz In Arrian, what did Darius do when his left wing broke? | He fled at once | He attacked Alexander ;; He asked for peace ;; He called for his guards | Arrian calls him “one of the first to flee”. | Worked example: reading a source
+quiz Whom did the Macedonians find in the Persian camp? | Darius’ family | Memnon’s soldiers ;; Greek ambassadors only ;; The Persian treasurer | They kept their royal titles. | The Fruits of Victory
+quiz Which side had more men at Issus? | The Persians | The Macedonians ;; They were equal ;; Nobody records it | Cartledge calls it “overwhelming”. | What do historians think?
+
+=== 2.3
+? Alexander claims he acted in self-defence. How convincing is this? Explain.
+= It is only partly convincing. Persia had invaded Greece, but that was 150 years earlier, and there was no proof that Persia had killed Philip. Alexander was the one who invaded Asia.
++ I gave a point in his favour ;; I gave a point against
+? Why did the title “King” matter so much to Alexander?
+= It was about power. If Darius called only himself “King”, he was treating Alexander as less important. Alexander wanted to be seen as King of Asia.
++ I said it was about status ;; I mentioned King of Asia
+? Was taking Tyre the right strategy, or should Alexander have chased Darius? Explain.
+= _For example:_ it was right, because the Persian fleet could have used Tyre to attack behind him or stir up Greece. But it gave Darius time to gather a new army.
++ I gave a reason for taking Tyre ;; I gave a reason for chasing Darius ;; I made a judgement
+? Why might the Tyrians refuse Alexander’s request to sacrifice to Melqart?
+= They wanted to stay loyal to Darius and expected rewards from him. Letting Alexander sacrifice in their temple would have looked like accepting him as their ruler.
++ I mentioned loyalty to Darius ;; I said it would look like giving in
+? How did the Phoenician and Cypriot ships change the siege?
+= Now he had a fleet of his own. He could attack the island by sea as well as from the mole, and the Tyrians could not control the water.
++ I said he now had a fleet ;; I said how it helped the attack
+? What does the treatment of Tyre’s people suggest about Alexander’s methods?
+= He could be extremely harsh to those who resisted: thousands were killed, enslaved or crucified. It punished Tyre and warned other cities not to hold out.
++ I described the treatment ;; I said it was a warning or a punishment
+? Curtius says Alexander dragged Batis like Achilles dragged Hector. Why might this story be doubted?
+= Curtius used writers such as Cleitarchus, who liked dramatic stories. It is also very like a scene in the _Iliad_, so it may have been made up to fit.
++ I said the source liked drama ;; I said it copies the _Iliad_
+? Arrian does not mention the crucifixions. Why might his sources leave them out?
+= They were close to Alexander, and crucifying 2,000 men makes him look cruel. Arrian blames the soldiers’ anger instead.
++ I said they wanted to protect Alexander ;; I said the crucifixions look cruel
+? Curtius links Batis to Achilles and Hector. Is he praising or criticising Alexander?
+= He is criticising him. He says that Alexander’s anger “turned to fury” and that he “gloated”, so he copies the cruel side of Achilles.
++ I said he is criticising ;; I gave a phrase as evidence
+? Lane Fox says anger was not Alexander’s main motive at Tyre. What was?
+= Tyre was a home port for the Persian fleet, and lay on his main route. He could not safely leave it behind him when he went to Egypt.
++ I mentioned the Persian fleet ;; I mentioned his route or his safety
+quiz What did Alexander want Darius to call him? | King of Asia | Son of Philip ;; Leader of the Greeks ;; Friend of Persia | He was angry about the title. | A Letter from the King
+quiz How far was Tyre from the coast? | About 800 metres | About 80 metres ;; About 8 kilometres ;; It was on the coast | It was an island fortress. | Why Tyre?
+quiz What is a mole? | A causeway built into the sea | A tunnel under a wall ;; A tower on wheels ;; A ship full of fire | Alexander had to build two. | Seven Months
+quiz Which god told Alexander to enter Tyre in a dream? | Heracles | Zeus ;; Apollo ;; Poseidon | The Tyrians called him Melqart. | Why Tyre?
+quiz How long did the siege of Tyre last? | Seven months | Seven weeks ;; Two months ;; Two years | The rams then broke the wall. | Seven Months
+quiz Where was Batis the commander? | Gaza | Tyre ;; Sidon ;; Memphis | It was the last city before Egypt. | Gaza
+quiz Whom was Alexander copying when he dragged Batis? | Achilles | Heracles ;; Hector ;; Agamemnon | Achilles had dragged Hector’s body. | Gaza
+quiz What did the siege give Darius? | Time to raise a new army | A chance to take Greece ;; Control of Egypt ;; The return of his family | Cartledge calls the delay a major boon for him. | What do historians think?
+
+=== 2.4
+? Why did the Egyptians welcome Alexander without a fight?
+= They had hated Persian rule as greedy and arrogant, and hoped that Alexander would be better. The Persian governor also had no wish to fight.
++ I said they hated Persian rule ;; I said they hoped for better
+? Why was sacrificing to the Apis bull a clever political act?
+= It showed the Egyptians that he respected their gods. It also made a contrast with Cambyses, the Persian king who was said to have stabbed the Apis bull.
++ I said it showed respect ;; I compared him with the Persians
+? What does founding Alexandria suggest about Alexander’s plans?
+= He planned to stay and rule, not only to win battles. The city, with Greek and Egyptian temples, would mix the two peoples and carry his name.
++ I said he planned to stay or rule ;; I mentioned his name or the two kinds of temple
+? Was the trip to Siwah politics or a personal quest? Use the story.
+= _For example:_ mostly personal, because the desert was long and dangerous and he had a real wish to ask the god. But being called the son of Zeus was also very useful.
++ I gave evidence that it was personal ;; I gave evidence that it was political ;; I made a judgement
+? Ptolemy says snakes guided them; others say crows. Why might Ptolemy’s version differ?
+= Ptolemy later ruled Egypt, where snakes were sacred. A story in which snakes helped Alexander suited an Egyptian audience and his own rule.
++ I said Ptolemy ruled Egypt ;; I said snakes were sacred there
+? How might the priest’s greeting have helped Alexander’s image?
+= It let him claim to be the son of a god, like the heroes. That made him seem more than human to his soldiers and to the people he ruled.
++ I said he could claim to be a god’s son ;; I said how this helped him
+? Why do the later writers’ versions of his questions match exactly what he wanted?
+= They were probably invented later, to fit what people already knew about his success. Nobody else was with him, so no writer could really know.
++ I said they may be invented ;; I said nobody could know
+? Find two words or phrases that show Curtius disapproves of Alexander.
+= He says that Alexander was “dissatisfied with elevation on the mortal level”, and that he had “pretensions to immortality”.
++ I gave one phrase ;; I gave a second phrase
+? Plutarch’s story turns “son of Zeus” into a slip of the tongue. Why might he include it?
+= It is a clever, amusing story that explains the legend without a miracle. It lets readers decide whether Alexander was fooled or made use of a mistake.
++ I said it explains the legend simply ;; I said what it suggests about Alexander
+? Rogers sees the sacrifice to Apis as piety. Could it also be politics? Explain.
+= Yes. A real act of worship can also be useful. Doing it in public showed the Egyptians that he was not like the Persians.
++ I said it can be both ;; I said how it helped him politically
+quiz Who welcomed Alexander to Egypt? | Mazaces | Cambyses ;; Batis ;; Mazaeus | He was the Persian governor. | Welcome to Egypt
+quiz To which god was the Apis bull sacred? | Ptah | Amun ;; Zeus ;; Ra | Alexander sacrificed to it at Memphis. | Welcome to Egypt
+quiz Which new city did Alexander lay out? | Alexandria | Philippi ;; Nicaea ;; Memphis | He chose where its temples would go. | Welcome to Egypt
+quiz Which god’s oracle was at Siwah? | Zeus Ammon | Apollo ;; Athena ;; Ptah | Greeks thought that Ammon was Zeus. | Into the Desert
+quiz In Ptolemy’s version, what led them to the oracle? | Two snakes | Two crows ;; An eagle ;; A bright star | Others say that it was crows. | Into the Desert
+quiz What does “O pai Dios” mean? | Oh, son of Zeus | Oh, my child ;; Oh, great king ;; Oh, lost traveller | The priest may have made a slip. | Son of Zeus?
+quiz What does Arrian say about Alexander’s questions? | He heard what he had hoped for | He asked about Darius ;; He refused to ask any ;; He was told to turn back | Arrian does not say what they were. | Son of Zeus?
+quiz Which ancestors were said to have visited Siwah? | Perseus and Heracles | Achilles and Priam ;; Dionysus and Apollo ;; Philip and Perdiccas | Alexander wanted to copy them. | Into the Desert
+
+=== 2.5
+? Why did Alexander reject Darius’ offer? What does it reveal about his aims?
+= Darius was offering him land that he had mostly won already. It shows that Alexander wanted the whole Persian empire, and not just revenge or a share of it.
++ I said he already had most of it ;; I said he wanted the whole empire
+? What does the exchange with Parmenio suggest about their relationship?
+= Parmenio is cautious and speaks his mind, but Alexander puts him down with a clever answer. It suggests tension between them.
++ I said Parmenio is cautious ;; I said Alexander puts him down, or there is tension
+? Why did Alexander refuse a night attack? Was this honour, good sense or both?
+= It was both. He said that it would be shameful to steal a victory, but fighting in the dark is also confused and risky, and he needed to find Darius.
++ I mentioned honour ;; I mentioned a practical reason
+? How did Alexander’s refusal end up helping him the next day?
+= The Persians expected a night attack, so they stood in arms all night without food or rest. They were tired in the morning, and his men were fresh.
++ I said the Persians waited all night ;; I said they were tired
+? What does the second phalanx show about Alexander’s planning?
+= He knew that a larger army could surround him, so he prepared for an attack from behind. It shows that he planned for danger before it came.
++ I said it protected the rear ;; I said he planned ahead
+? Why would Aristander point out the eagle? How might it affect the army?
+= The eagle was the bird of Zeus, and it was flying towards the enemy. It told the men that Zeus was with them, so it gave them courage.
++ I linked the eagle to Zeus ;; I said it gave the men courage
+? How believable are Diodorus’ casualty figures? Explain.
+= They are not very believable. 90,000 dead against 500 makes the victory look like a miracle, and nobody could have counted so many bodies exactly.
++ I said they are doubtful ;; I gave a reason
+? Alexander failed to catch Darius. How does version 2 explain that failure, and who gets the blame?
+= It says that Alexander had to stop chasing Darius to help Parmenio. So Parmenio gets the blame for Darius’ escape.
++ I said he turned back to help ;; I said Parmenio is blamed
+? Arrian’s account here may come from Callisthenes. Why does that matter?
+= Callisthenes was the official historian, and his job was to make Alexander look good. So this version may be unfair to Parmenio.
++ I said Callisthenes was on Alexander’s side ;; I said it may be unfair to Parmenio
+? Hammond says the Persian cavalry rode to the camp instead of wheeling. How did this help Alexander?
+= They went to rob the camp and did not turn on the back of the Macedonian line. This gave Alexander’s second phalanx time to turn and beat them.
++ I said they missed the chance to attack from behind ;; I said the second phalanx beat them
+quiz When was the Battle of Gaugamela? | 331 BCE | 338 BCE ;; 326 BCE ;; 323 BCE | It was fought on 1 October. | A Second Offer
+quiz What did Parmenio say about Darius’ offer? | He would accept it | He would burn the letter ;; He would ask for more gold ;; He would send it to Athens | Alexander said, “So would I, if I were Parmenio.” | A Second Offer
+quiz Which god did Alexander sacrifice to on the night before? | Phobos | Dionysus ;; Hermes ;; Ares | He is the god of Fear. | The Night Before
+quiz What did Alexander do on the morning of the battle? | He overslept | He attacked before dawn ;; He fell from his horse ;; He sent Darius a gift | Parmenio had to wake him. | The Night Before
+quiz What was new about the army’s formation? | A second phalanx behind the first | Elephants on the right wing ;; Ships on the river ;; Archers in chariots | It could turn to face the rear. | Lining Up
+quiz Which bird appeared above Alexander? | An eagle | A crow ;; A dove ;; A swan | It is the bird of Zeus. | The Battle
+quiz Who led the Persians against Parmenio’s wing? | Mazaeus | Bessus ;; Ariobarzanes ;; Batis | Parmenio was in serious trouble. | The Battle
+quiz What does Lane Fox call Parmenio in this story? | A scapegoat | A hero ;; A traitor ;; A coward | He was blamed for the failed chase. | What do historians think?
+
+=== 2.6
+? Why did Alexander honour Bel Marduk at Babylon? What did he gain?
+= He showed the Babylonians that he respected their god, unlike Xerxes. They would accept him as their king, and not see him as a foreign conqueror.
++ I said it showed respect ;; I said it won their support
+? Why give every soldier a large bonus at this point?
+= They had won the great battle and risked their lives, so it rewarded them and kept them loyal. It also encouraged them to go on, because the war was not over.
++ I said it was a reward ;; I said it kept them loyal for more fighting
+? Why send the statues of Harmodius and Aristogeiton home to Athens?
+= They were Athenian heroes who had helped to overthrow a tyrant, and Xerxes had stolen them in 480. Sending them back proved that he was avenging Greece.
++ I said Xerxes had taken them ;; I said it showed revenge or pleased Athens
+? What does the treatment of the Uxians show about Alexander’s methods?
+= He was willing to trick people and to kill almost everyone to make an example of them. He refused to pay for a safe passage, as Persian kings had done.
++ I described the trick or the slaughter ;; I said it was to make an example
+? The story calls a welcoming Persia a myth. What evidence supports this?
+= At the Persian Gates, Ariobarzanes blocked the road with a large army and beat back the first attack. The Uxians also demanded payment.
++ I mentioned Ariobarzanes ;; I mentioned the failed first attack or the Uxians
+? How might the sight of the mutilated Greeks have shaped Alexander’s actions at Persepolis?
+= It made him and his men furious, and seemed to prove that the Persians were cruel. It gave him a reason to punish Persepolis.
++ I said it caused anger ;; I said it gave a reason for revenge
+? Why would Arrian’s sources prefer the “deliberate policy” version?
+= It makes Alexander look like a serious leader with a plan, and not a drunk who had lost control. It also fits the official aim of revenge for Greece.
++ I said it makes him look in control ;; I mentioned revenge as the official aim
+? Why might Arrian leave Thais out of his account?
+= Thais was the mistress of Ptolemy, one of Arrian’s main sources. Ptolemy may have wanted to hide her part in the burning.
++ I said she was linked to Ptolemy ;; I said he may have hidden it
+? Find two words or phrases that show Diodorus or Curtius disapprove.
+= Diodorus says “a fit of madness” and “addled minds”. Curtius says that Thais “had had too much to drink”.
++ I gave one phrase ;; I gave a second phrase
+? Could both versions be partly true? Explain how.
+= Yes. He may have already wanted to punish Persepolis, and the party may have been the moment when it happened. Both versions give revenge for Greece as the reason.
++ I said how both could be true ;; I mentioned revenge
+quiz What did Alexander order to be rebuilt in Babylon? | The temple of Bel Marduk | The walls of the city ;; The palace of Xerxes ;; The tomb of Cyrus | Xerxes was said to have destroyed it. | The Spoils of Victory
+quiz What happened when Alexander sat on Darius’ throne? | His feet did not reach the floor | It broke under him ;; The crowd laughed at him ;; He gave it to Parmenio | It was at Susa. | The Spoils of Victory
+quiz Which hill tribe demanded gifts from Alexander? | The Uxians | The Mallians ;; The Cossaeans ;; The Triballians | They were killed almost to a man. | Into Persis
+quiz Who blocked the Persian Gates? | Ariobarzanes | Mazaeus ;; Nabarzanes ;; Orxines | He was the governor. | Into Persis
+quiz Whom did the army meet outside Persepolis? | Mutilated Greeks | Persian priests ;; Athenian envoys ;; Darius’ daughters | Earlier kings had carried them off. | Persepolis
+quiz Who was Thais? | An Athenian courtesan | A Persian queen ;; A priestess of Zeus ;; Darius’ sister | She urged the burning of the palace. | Fire
+quiz What did Parmenio say about burning the palace? | He should not destroy his own property | He should burn the city as well ;; He should wait for Darius ;; He should ask the gods first | He thought that it would turn people against Alexander. | Worked example: reading a source
+quiz What does Hammond think of Cleitarchus? | He made things up | He was the best eyewitness ;; He was too kind to Darius ;; He never existed | Hammond prefers Ptolemy and Aristobulus. | What do historians think?
+
+=== 3.1
+? Why did Alexander race after Darius with a light force?
+= Darius was gathering a new army in the east, so Alexander had to reach him quickly. A small, light force could move faster than the whole army.
++ I said he had to be quick ;; I said a light force is faster
+? Why give the murdered Darius a lavish royal funeral?
+= It showed the Persians that he respected their king. It also made him look like Darius’ rightful successor.
++ I said it showed respect ;; I said it helped him look like the successor
+? Why might Alexander have wanted to capture Darius alive?
+= A living Darius could have handed over the empire and made Alexander’s rule legal in the eyes of the Persians. His death left Bessus free to claim the throne.
++ I said Darius could have accepted his rule ;; I mentioned another claimant
+? How did Darius’ death change the purpose of the war?
+= It had been a Greek war of revenge against the Persian king. Now it was a war to avenge that king and to rule his empire.
++ I gave the old purpose ;; I gave the new purpose
+? Why release the allied Greeks, then pay them to re-enlist?
+= The League’s war was finished, so he had to let them go. But he still needed good soldiers, and those who came back for pay now served him and not the League.
++ I said the Greek war was over ;; I said he still needed soldiers, now serving him
+? Why might the Amazon story have been told, even if untrue?
+= It made Alexander seem like a hero of myth, such as Heracles or Achilles. It was also a good story to tell.
++ I said it made him look like a hero ;; I said it was entertaining
+? What does the Xerxes statue story suggest about Alexander’s view of the Persians?
+= He was in two minds. Xerxes was the enemy of Greece, but he was also a great king whose empire Alexander now ruled.
++ I said Xerxes was the old enemy ;; I said Alexander also respected him
+? Why might Alexander’s soldiers be “amazed” by his treatment of Darius’ body?
+= Only days before, Darius had been the enemy whom they were hunting. Now Alexander covered him with his own cloak and gave him a royal burial, and this was a complete change.
++ I said Darius had been their enemy ;; I described how the body was treated
+? How does Curtius make Darius look in his final moments? Find a phrase.
+= Curtius makes him brave and dignified. He says that the gods had come to avenge him, and he “refused to go along with the traitors”.
++ I said he looks brave or noble ;; I gave a phrase
+? Hammond asks why Alexander wanted Darius alive. What is his answer, and is it convincing?
+= Hammond says that Alexander wanted Darius to go on as a king under his authority, to win over the Persians. It is convincing because he treated the royal family well, but we can’t know what he would have done.
++ I gave Hammond’s answer ;; I judged if it is convincing
+quiz Who took power from Darius? | Bessus | Artabazus ;; Spitamenes ;; Orxines | He was the governor of Bactria. | The Hunt
+quiz What had happened when Alexander reached Darius? | He was already dead | He had escaped by boat ;; He was ready to fight ;; He had gone mad | His own men had stabbed him. | The Hunt
+quiz Where was Darius buried? | Persepolis | Babylon ;; Susa ;; Ecbatana | It was in the royal tombs. | The Hunt
+quiz What did the soldiers expect after Darius’ death? | To go home | To attack India ;; To share his land ;; To choose a new king | The war of revenge was over. | A New War of Revenge
+quiz Which horse was stolen and returned? | Bucephalas | Xanthus ;; Pegasus ;; Balius | Alexander threatened the whole tribe. | Amazons, Horses and a Fallen Statue
+quiz Who was Thalestris? | The queen of the Amazons | The mother of Darius ;; The wife of Bessus ;; A Scythian goddess | Most historians doubt the story. | Amazons, Horses and a Fallen Statue
+quiz Who had stayed loyal to Darius to the end? | Artabazus | Nabarzanes ;; Barsaentes ;; Bessus | Alexander honoured him for it. | Amazons, Horses and a Fallen Statue
+quiz What did Arrian call Darius in war? | A coward and incompetent | A brave and clever leader ;; A cruel tyrant ;; An unlucky genius | The lesson notes call this too harsh. | Worked example: reading a source
+
+=== 3.2
+? Why does it matter that Curtius wrote in a time of treason trials?
+= He had seen how accusations and trials could be used against innocent people. So he might show the trial as unfair, or describe it like one in his own Rome.
++ I said he had seen unfair trials ;; I said it might shape his account
+? Why might Philotas have failed to pass on the warning?
+= _For example:_ he may have thought that it was only a lovers’ quarrel, as he said. Or he may have been part of the plot, or not minded if it worked.
++ I gave an innocent reason ;; I gave a guilty reason
+? Why did Philotas’ silence look so suspicious?
+= He saw the king twice a day and had promised to pass on the warning. Any loyal officer would have reported a threat to the king’s life at once.
++ I said he had many chances ;; I said a loyal man would have reported it
+? Was the evidence against Philotas strong enough? Explain.
+= _For example:_ no. His silence was suspicious, but Dimnus had never named him, the letter proved little, and his confession came under torture.
++ I gave evidence against him ;; I gave a weakness in that evidence ;; I made a judgement
+? Why might Craterus and others push for torture?
+= Craterus was a rival who could gain from Philotas’ fall. Torture was a way to get a confession when there was little proof.
++ I mentioned rivalry ;; I said it would produce a confession
+? Why did Alexander have Parmenio killed when there was no proof?
+= Parmenio had a large army and was greatly respected. Once his son had been killed, he might have taken revenge, so it was too dangerous to leave him alive.
++ I said he was powerful ;; I said he might have taken revenge
+? What does this episode suggest about Alexander’s court in 330 BCE?
+= It was full of rivalry, fear and suspicion. Even the most important families were not safe.
++ I mentioned rivalry or suspicion ;; I said nobody was safe
+? Arrian gives two possible reasons. Which one is more damaging to Alexander? Why?
+= The second is worse. If Parmenio was killed only because he was dangerous, then Alexander murdered an innocent man for the sake of power.
++ I chose one ;; I explained why it is damaging
+? Why does the Refractory Regiment suggest the army was not happy about Parmenio’s death?
+= Alexander put soldiers who had criticised him, or who were angry about Parmenio’s death, into one unit. If the army had been content, he would not have needed it.
++ I explained what the regiment was ;; I said it shows that many were angry
+? Hammond trusts Ptolemy. Why might Ptolemy’s account be both valuable and suspect?
+= It is valuable because he was there, and wrote while other witnesses were still alive. It is suspect because he was promoted after the affair and was Alexander’s friend.
++ I said why it is valuable ;; I said why it is suspect
+quiz Who first told someone about the plot? | Dimnus | Philotas ;; Craterus ;; Metron | He told Nicomachus. | A Plot Is Overheard
+quiz What was Philotas’ job? | Commander of the Companion cavalry | Governor of Media ;; Head of the armoury ;; Leader of the fleet | He was Parmenio’s son. | A Plot Is Overheard
+quiz How often did Philotas see the king? | Twice a day | Once a week ;; Once a month ;; Never | He still said nothing. | A Plot Is Overheard
+quiz What excuse did Philotas give? | He feared being laughed at | He had been ill ;; He had forgotten the name ;; He was protecting his father | He thought it was a lovers’ quarrel. | The Trial of Philotas
+quiz Who led the torture of Philotas? | Craterus | Ptolemy ;; Cleitus ;; Hephaestion | He was a rival. | The Trial of Philotas
+quiz Where was Parmenio when he was killed? | In Media | In Macedonia ;; In Egypt ;; At Phrada | His own officers stabbed him. | The Death of Parmenio
+quiz What was the Refractory Regiment? | A unit of soldiers who had criticised Alexander | A band of Persian nobles ;; The king’s bodyguard ;; Troops who guarded the treasure | Diodorus tells us about it. | Why did Parmenio have to die?
+quiz What does Cartledge call the affair? | A conspiracy against Philotas | A fair trial ;; A complete invention ;; A soldiers’ mutiny | He thinks that Alexander supported it. | What do historians think?
+
+=== 3.3
+? Why did Alexander punish the Branchidae for a crime about 150 years old?
+= Their ancestors had given Apollo’s treasure to Xerxes. The Greeks believed that guilt for a crime against a god passed down to children, and Alexander was leading a war of revenge for such crimes.
++ I said what their ancestors did ;; I said guilt was passed down
+? The story calls the massacre calculated. Who was it meant to impress?
+= It was meant to impress the Greeks, especially Miletus. It showed that Alexander really was avenging the gods.
++ I said it was meant for the Greeks ;; I said it showed revenge for the gods
+? Does religious tradition excuse the massacre? Explain.
+= _For example:_ no. It explains why Alexander thought it was just, but the people whom he killed had not committed the crime, and they had asked for mercy.
++ I explained the tradition ;; I gave a judgement with a reason
+? Why punish Bessus in the traditional Persian way, not the Macedonian way?
+= Bessus had betrayed a Persian king, so Alexander punished him as a Persian king would. It showed the Persians that he was Darius’ lawful successor.
++ I said he had betrayed a Persian king ;; I said Alexander was acting as a Persian king
+? What do the two years of fighting reveal about resistance to Alexander?
+= The people of the north-east did not accept him, and small, fast attacks were hard to beat. It was one of his hardest wars.
++ I said the people resisted strongly ;; I gave an example of the difficulty
+? What does the Sogdian Rock show about Alexander as a leader?
+= He knew how to inspire men to do what seemed impossible. He also used a trick to make the enemy give up without a battle, though it cost 30 lives.
++ I said he inspired his men ;; I mentioned the trick or the cost
+? Why did the flatterers’ praise of Alexander make Cleitus so angry?
+= They praised Alexander by insulting his father, Philip, under whom Cleitus had fought. Cleitus had also saved Alexander’s life, and felt that the soldiers’ part was being forgotten.
++ I said they insulted Philip ;; I mentioned Cleitus’ own service
+? Why was Cleitus’ line from Euripides such an insult?
+= The line complains that soldiers do the fighting and the general takes the glory. Cleitus was saying that Alexander’s victories belonged to his men.
++ I explained the line ;; I said how it insulted Alexander
+? Find two words or phrases in Source B that show Curtius disapproves of the massacre.
+= Curtius says the people were “unarmed” and were “butchered”, and he calls it “savagery”.
++ I gave one word or phrase ;; I gave a second one
+? Was the death of Cleitus a drunken accident or a sign of deeper problems? Use Carney’s views.
+= It was both. They were drunk and angry, but the quarrel was about Persian ways and how a king should treat his nobles. Carney says that personal and political life could not be separated at court.
++ I mentioned the drink ;; I gave the deeper problem ;; I used Carney
+quiz Who were the ancestors of the Branchidae? | Priests of Apollo | Soldiers of Philip ;; Sailors from Tyre ;; Princes of Persia | They had given the god’s treasure to Xerxes. | The Branchidae
+quiz Who handed over Bessus? | His own allies | His brother ;; Greek mercenaries ;; The Branchidae | They were Spitamenes and Dataphernes. | The Fate of Bessus
+quiz What crime was Bessus punished for? | Betraying his king | Robbing a temple ;; Killing Parmenio ;; Burning Persepolis | He had taken power from Darius. | The Fate of Bessus
+quiz What did Arimazes ask about the Macedonians? | If they could fly | If they were gods ;; If they had food ;; If they feared the dark | 300 men then climbed his cliff. | Two Hard Years in the North-East
+quiz At which battle had Cleitus saved Alexander? | The Granicus | Issus ;; Gaugamela ;; Chaeronea | He reminded the king of it. | The Death of Cleitus
+quiz How did Alexander kill Cleitus? | With a spear | With poison ;; With his bare hands ;; With an arrow | He took it from a guard. | The Death of Cleitus
+quiz What did Alexander do after killing Cleitus? | He refused food for three days | He held a victory feast ;; He sent for the doctor ;; He left for India at once | He had tried to kill himself too. | The Death of Cleitus
+quiz Which law of Zeus did he break, according to Carney? | Hospitality | Burial ;; Marriage ;; Truth | Cleitus was a guest at his table. | What do historians think?
+
+=== 3.4
+? Why did the Macedonians declare the killing of Cleitus justified?
+= They depended on Alexander to lead them home from a distant land. It was safer to blame Cleitus than to accuse the king of murder.
++ I said they needed Alexander ;; I said it was safer to blame Cleitus
+? What does training 30,000 Epigoni suggest about Alexander’s plans?
+= He was planning for a future army and empire that did not depend only on Macedonians. The young men would know Greek and fight in the Macedonian way.
++ I said he wanted a new, mixed army ;; I said he would depend less on Macedonians
+? How might the Macedonian veterans feel about the Epigoni?
+= They might feel that they were being replaced. They had won the empire, and now the sons of the enemy were getting their weapons and training.
++ I said they might feel replaced ;; I said the youths came from the enemy
+? Why did proskynesis mean such different things to Persians and Greeks?
+= In Persia it was a normal way to greet someone more important. In Greece it was only done for gods, so doing it for a man seemed wrong or shameful.
++ I gave the Persian meaning ;; I gave the Greek meaning
+? Why is Chares’ account especially valuable?
+= Chares was Alexander’s chamberlain, so he was at court and may have seen it himself.
++ I said who Chares was ;; I said he may have seen it
+? What does the arranged bowing suggest about Alexander’s planning?
+= He had not just thought of it on the spot. He planned it carefully, and used his friends to set an example, because he knew that some people would object.
++ I said it was planned ;; I said he expected objections
+? Why did Callisthenes refuse to bow? Give two reasons from his speech.
+= He says that prostration belongs to the gods, and must not be given to a man. He also says that Greeks are free people who should not follow a barbarian custom.
++ I gave the religious reason ;; I gave the reason about freedom or Greek custom
+? Why might Curtius include the detail that Alexander was listening behind a curtain?
+= It makes Alexander look sly, because he was spying on his own friends. It also adds drama, because we know that Callisthenes is in danger.
++ I said it makes Alexander look bad ;; I said it adds drama or danger
+? Lane Fox explains why Alexander wanted the Macedonians to bow too. What was his reason?
+= The Persians might think that he was not a proper king if the Macedonians did not bow to him. Everybody at court should follow the same custom.
++ I mentioned what the Persians would think ;; I said everyone should do the same
+? Arrian says Callisthenes caught the mood of the Macedonians. Why did that make him dangerous?
+= He had said in public what many people were thinking. If others followed him, the king’s authority would be weakened.
++ I said he spoke for many ;; I said it threatened the king’s authority
+quiz What does _Epigoni_ mean? | Successors | Kinsmen ;; Bodyguards ;; Strangers | They were 30,000 local youths. | After Cleitus
+quiz For whom did Greeks keep proskynesis? | The gods | Their parents ;; Their kings ;; Their guests | They thought it was a sacred act. | Proskynesis
+quiz What did each guest receive after bowing? | A kiss from the king | A golden cup ;; A Persian robe ;; A new horse | Callisthenes went away without one. | Two Stories
+quiz Who was Callisthenes? | The court historian | A Persian noble ;; The king’s doctor ;; A cavalry officer | He refused to bow. | Two Stories
+quiz Who argued that Alexander deserved divine honours? | Anaxarchus | Polyperchon ;; Chares ;; Demetrius | He was a philosopher. | Two Stories
+quiz Why was Alexander furious at the banquet? | An officer laughed at a Persian | A cup was stolen ;; The wine ran out ;; Callisthenes had left early | A noble had bowed clumsily. | Two Stories
+quiz Who had to bow from then on? | Only his non-Greek subjects | Everyone at court ;; Only the Macedonians ;; Only the soldiers | He dropped the idea for the Macedonians. | Two Stories
+quiz What do the lesson notes say Alexander really wanted? | Recognition as a god’s son | A quieter court ;; Peace with the Greeks ;; A return to old customs | They call it a “misstep along the road”. | What do historians think?
+
+=== 3.5
+? Why was Alexander so angry about losing his kill?
+= Killing the boar was an honour, and it belonged to the king. Being beaten to it by a boy hurt his pride in front of the others.
++ I said the kill was the king’s honour ;; I said it hurt his pride
+? Was the flogging a fair punishment? How might the other pages see it?
+= _For example:_ flogging was a usual punishment for pages, so Alexander might think it was fair. But the others might see it as a public insult to a noble’s son.
++ I gave Alexander’s view ;; I gave the pages’ view
+? What does the 32-day plan tell us about how serious the plot was?
+= It was carefully planned, and they had to keep the secret for a month. It was not just a moment of anger.
++ I said it was carefully planned ;; I said it was more than a moment of anger
+? Hermolaus listed the king’s crimes. What do they have in common?
+= They all show Alexander acting like an absolute ruler. He killed leading Macedonians, copied Persian ways and expected to be treated as more than a man.
++ I said they show him as a tyrant ;; I gave an example
+? Why might the pages’ fathers’ demotions matter to the plot?
+= Their families had lost honour and power because of the king. So the pages may have acted for their families, as well as for Hermolaus.
++ I said the families had lost power ;; I said this gave another motive
+? Why might Ptolemy and Aristobulus blame Callisthenes when others did not?
+= They were close to Alexander, and wanted his treatment of Callisthenes to look like justice. If he was guilty, the king was not a murderer.
++ I said they were close to Alexander ;; I said it makes his action look fair
+? Why do the accounts of Callisthenes’ death differ so much?
+= He died far away, and the people who knew had reasons to hide or change the story. Each writer used a different source.
++ I said some people had reasons to change it ;; I said the writers used different sources
+? Hammond separates “a conspirator” from “a persuasive figure in the background”. Which was Callisthenes more likely to be?
+= He was more likely a persuasive figure in the background. The pages were his pupils or friends and heard his ideas, but most writers say that nobody named him.
++ I chose one ;; I gave evidence
+? Hermolaus said Alexander acted “not as a king with free-born subjects but as a master with his slaves”. Was he right?
+= There is some truth in it, because Alexander had killed Cleitus and tried to make the Macedonians bow. But Hermolaus was angry and on trial for his life, so he wanted to justify himself.
++ I gave evidence for it ;; I gave a reason to doubt him
+? Source C: how does Curtius explain Callisthenes’ death if he was innocent?
+= Curtius says that he died under torture although he was innocent. He says that Callisthenes did not suit court life, because he would not flatter the king.
++ I said Curtius thinks he was innocent ;; I said he would not flatter
+quiz Who were the royal pages? | Teenage sons of Macedonian nobles | Persian slaves ;; Greek philosophers ;; Young priests of Zeus | They guarded the king’s tent. | The Boar Hunt
+quiz What did Hermolaus do on the hunt? | He killed the boar first | He fell off his horse ;; He wounded the king ;; He ran away | It was the king’s kill. | The Boar Hunt
+quiz How long did it take to arrange the guard rota? | 32 days | One night ;; Seven months ;; Two years | All the plotters had to be on duty together. | The Boar Hunt
+quiz Why did the plot fail on the night? | Alexander drank until dawn | A guard woke up ;; The pages fell asleep ;; Hermolaus was ill | Their watch had ended. | The Plot Unravels
+quiz Who told Alexander about the plot? | Ptolemy | Callisthenes ;; Craterus ;; Chares | He had heard it from Eurylochus. | The Plot Unravels
+quiz What reward did Eurylochus get? | 50 talents | A kingdom ;; A golden crown ;; A place in the cavalry | His brother’s life was spared as well. | The Plot Unravels
+quiz How did Aristobulus say Callisthenes died? | Of disease, in chains | He was hanged ;; He was stoned ;; He was poisoned | Ptolemy says that he was hanged. | And Callisthenes?
+quiz What did Hermolaus say Alexander acted like? | A master with his slaves | A father with his sons ;; A god among men ;; A thief in the night | He should have ruled free people. | Your turn: Sources B and C
+
+=== 3.6
+? Why might Alexander accept the Nysans’ story about Dionysus?
+= He liked to think that he was following a god, and might go further than him. It also gave him a friendly town without a fight.
++ I said he wanted to follow or beat Dionysus ;; I gave a practical gain
+? Why might it help Alexander’s army to believe Dionysus had been here first?
+= If a god had been there, the land seemed less strange. The men would feel that they were on a holy path, and would want to go beyond the god.
++ I said it made the land less frightening ;; I said it encouraged them to go on
+? How did Alexander use deception to cross the Hydaspes?
+= Every night he marched troops noisily along the bank until Porus stopped reacting. Then he left Craterus at the camp and crossed secretly further up the river.
++ I mentioned the noisy marches ;; I mentioned Craterus or the secret crossing
+? Why cross when the river was at its highest?
+= Porus did not expect it. He thought that Alexander would wait until the river fell in September, so it was a surprise.
++ I said Porus did not expect it ;; I said it was a surprise
+? What does using Bactrian, Sogdian and Scythian cavalry show about the army now?
+= The army was no longer just Macedonian and Greek. Alexander was now using the skills of peoples whom he had recently conquered.
++ I said it was a mixed army ;; I said they were conquered peoples
+? Why did Alexander give Porus back his kingdom, and more?
+= He admired Porus’ courage. It was also useful, because a loyal local king could rule a distant land for him.
++ I said he admired him ;; I said it was useful for ruling
+? What did naming cities Nicaea and Bucephala say about Alexander?
+= Nicaea means “Victory”, so it celebrated his success. Bucephala honoured his horse, which shows his affection and how he wanted everything of his to be remembered.
++ I explained Nicaea ;; I explained Bucephala
+? In Source B, how does Arrian make Porus look? Find two phrases.
+= Arrian makes him look noble. He was “quite unbroken in spirit”, and it was like “one brave man meeting another”.
++ I gave one phrase ;; I gave a second phrase
+? Plutarch says his source is Alexander’s own letters. Is that a strength or a limit? Explain.
+= It is both. A letter from Alexander is close to the event, but Alexander would want to make himself look good, and the letters may not be genuine.
++ I gave the strength ;; I gave the limit
+? Tarn and Narain disagree about Alexander’s aims in India. Which view is more convincing?
+= _For example:_ Narain is more convincing, because Alexander went beyond the old Persian frontier and wanted to go on at the Hyphasis. Tarn’s idea explains only the start of the invasion.
++ I explained one view ;; I explained the other view ;; I chose, with evidence
+quiz Who did the people of Nysa say had founded their town? | Dionysus | Heracles ;; Zeus ;; Achilles | It was named after his nurse. | In the Footsteps of Dionysus
+quiz Who ruled the land beyond the Hydaspes? | Porus | Acuphis ;; Phegeus ;; Arimazes | He had 85 war elephants. | The Hydaspes
+quiz Who stayed at the base camp to trick Porus? | Craterus | Coenus ;; Nearchus ;; Ptolemy | Alexander went upstream. | The Hydaspes
+quiz What covered the noise of the crossing? | A rainstorm | A festival ;; A herd of elephants ;; Beating drums | It was a stormy night. | The Hydaspes
+quiz How did Porus ask to be treated? | Like a king | Like a friend ;; Like a soldier ;; Like a guest | Alexander gave him back his kingdom. | The Fate of Porus
+quiz After what was Bucephala named? | Alexander’s horse | Alexander’s mother ;; An Indian river ;; A famous battle | He died after the battle. | The Fate of Porus
+quiz What does _aniketos_ mean? | Unconquerable | Merciful ;; Divine ;; Homesick | Alexander may have seen it in Porus. | The Fate of Porus
+quiz Why did Tarn think Alexander invaded India? | It had been part of the Persian empire | He wanted to conquer the world ;; He was looking for gold ;; Porus had attacked him | Narain disagrees. | What do historians think?
+
+=== 4.1
+? Why put an Indian elephant and archer on his coins?
+= They showed off his victory over Porus and his exotic army. Coins travelled everywhere, so they told people across the empire that he had conquered India.
++ I said they showed his victory ;; I said coins spread the message
+? What does the story of the 70-day rain suggest about the army’s mood?
+= The men were worn out, wet and miserable. The rain helps us to understand why they refused to go on.
++ I said they were tired or miserable ;; I linked it to the refusal
+? Why hand the conquered towns to Porus?
+= Porus was a loyal local ruler who knew the area. Alexander could control the towns without leaving many of his own men.
++ I said Porus was loyal or local ;; I said it saved Alexander’s own soldiers
+? Why was the speech at the Hyphasis such a flop?
+= The men were exhausted after years of marching and 70 days of rain. He offered them more wars with no end, when all they wanted was to go home.
++ I said the men were exhausted ;; I said he offered them endless war
+? Why might Coenus speak up when no one else would?
+= He was a senior commander with a fine record, so the men trusted him and the king would listen. He may have felt a duty to speak for the army.
++ I said he was senior or respected ;; I said he spoke for the army
+? Why did Alexander sulk in his tent? What was he hoping for?
+= He was angry, and he hoped that the men would feel ashamed and beg him to go on, as Achilles’ anger had moved the Greeks. This time nobody came.
++ I said he was angry ;; I said he hoped they would change their minds
+? How did the unfavourable sacrifices help Alexander save face?
+= He could say that the gods, and not his own men, had stopped him. He did not have to admit that he had lost.
++ I said he blamed the gods ;; I said he did not have to admit defeat
+? Why build huge altars and an oversized camp before turning back?
+= They marked the furthest point of his journey and thanked the gods. The giant camp was meant to make later people think that his men had been larger than life.
++ I said they marked how far he had gone ;; I said they were meant to impress
+? Why do some suspect Alexander over Coenus’ death? Is it fair?
+= Coenus died only weeks after opposing him, and others who had opposed him had been killed. But there is no evidence, and he was given a fine funeral, so it is not really fair.
++ I explained the suspicion ;; I said there is no evidence
+? How does Coenus protect himself while disagreeing with the king (Source B)?
+= He says that he is not speaking for the officers, but for the army. He also praises their loyalty to the king and reminds him that he allows free speech.
++ I said he speaks for the army ;; I mentioned loyalty or his polite words
+quiz For how many days did it rain? | 70 | 7 ;; 17 ;; 365 | The army still marched on. | Rain, Snakes and Monkeys
+quiz At which river did the men refuse to go on? | The Hyphasis | The Indus ;; The Hydaspes ;; The Oxus | It is now called the Beas. | The Hyphasis
+quiz Which river did Alexander want to reach next? | The Ganges | The Nile ;; The Tigris ;; The Danube | It was said to be 12 days away. | The Hyphasis
+quiz Who spoke for the soldiers? | Coenus | Craterus ;; Nearchus ;; Porus | He was a phalanx commander. | The Hyphasis
+quiz How long did Alexander stay in his tent? | Three days | One night ;; Two weeks ;; A month | Nobody came to him. | The Hyphasis
+quiz How many altars did he build? | Twelve | Three ;; Seven ;; Seventy | Each was 75 feet high. | Altars, Giant Beds and the Death of Coenus
+quiz What do the lesson notes find surprising about the mutiny? | It took so long to happen | It happened in India ;; Coenus was forgiven ;; It was so violent | The men had marched for years. | What do historians think?
+quiz What does Lane Fox say finally broke the men’s spirit? | The weather | The elephants ;; Homesickness for Greece ;; The lack of pay | He calls it despair, not mutiny. | What do historians think?
+
+=== 4.2
+? Why did his men follow him up the wall at the Brahmin town?
+= A king should not have to fight alone. They were ashamed to see him in front while they stayed behind, so they followed him.
++ I said they were ashamed ;; I said the king was ahead of them
+? What does the Mallians’ resistance suggest about Indian views of Alexander?
+= They saw him as an invader, not as a liberator. Many preferred to fight or to leave their homes rather than accept his rule.
++ I said they saw him as an invader ;; I said they fought or fled
+? Was jumping into the citadel brave leadership or reckless? Explain.
+= _For example:_ it was brave, but reckless. It inspired his men, but he was nearly killed, and his death would have left the army lost in a foreign land.
++ I said how it was brave ;; I said how it was reckless ;; I made a judgement
+? Why might the sources stress that the ladders broke?
+= It explains why he was alone, so nobody can blame his guards for leaving him. It also makes his danger and courage more dramatic.
++ I said it explains why he was alone ;; I said it adds drama or excuses the guards
+? Why is the shield from Troy an important detail in the story?
+= It came from Athena’s temple at Troy, so it links him to Achilles and the heroes of the _Iliad_. It also suggests that the goddess protected him.
++ I linked it to Troy or Achilles ;; I mentioned Athena’s protection
+? What does the slaughter that followed suggest about the army’s mood?
+= They thought that their king was dead or dying. Their fear and rage turned into revenge on everybody, even women and children.
++ I said they thought he was dying ;; I said they wanted revenge
+? Why did Alexander wave away the stretcher and call for a horse?
+= He wanted the whole army to see that he was alive and strong. If they had thought that he was dying, there could have been panic.
++ I said he wanted to show he was well ;; I mentioned panic or morale
+? The campaign is called astonishing but brutal. Can it be both?
+= Yes. It was a great feat of planning and fighting, finished in just over six months. But tens of thousands were killed or enslaved because they resisted.
++ I said why it was astonishing ;; I said why it was brutal
+? What does the “shape of gleaming fire” in Source B add to the story? Why include it?
+= It makes Alexander look like a god or a hero, whose armour shines like fire. It adds wonder, and explains why the enemy ran away at first.
++ I said it makes him seem godlike ;; I said it explains the enemy’s fear
+? Lane Fox says a cautious man would have jumped back. What does this reveal about Alexander?
+= He could not bear to lose glory, even to save his life. Lane Fox admires the feat but calls it irresponsible, because an army needs its king.
++ I said glory mattered more than safety ;; I mentioned that it was irresponsible
+quiz Who commanded the river fleet? | Nearchus | Peucestas ;; Craterus ;; Porus | He was a boyhood friend. | Down the Indus
+quiz About how many boats were there? | Nearly 2,000 | About 80 ;; About 300 ;; Over 10,000 | They carried horses and supplies. | Down the Indus
+quiz Why was Alexander left alone on the wall? | The ladders broke | His guards ran away ;; He had sent the others back ;; It was too dark to see | Too many men had climbed them. | Alone on the Wall
+quiz Who stood over the wounded king? | Peucestas | Hephaestion ;; Coenus ;; Eudamus | He held the sacred shield. | Alone on the Wall
+quiz Where was Alexander wounded? | In the chest | In the leg ;; In the eye ;; In the hand | An arrow went through his breastplate. | Alone on the Wall
+quiz What did Alexander ask for instead of a stretcher? | A horse | A chariot ;; His sword ;; A cup of wine | The army cheered. | Back from the Dead
+quiz Which people surrendered along with the Mallians? | The Oxydracae | The Uxians ;; The Branchidae ;; The Sogdians | They were neighbours. | Back from the Dead
+quiz What does Cartledge think caused the bloodshed? | Alexander’s frustration at turning back | A shortage of food ;; The advice of Porus ;; A dream sent by Zeus | He links it to the mutiny. | What do historians think?
+
+=== 4.3
+? Why might Alexander want to beat Semiramis and Cyrus?
+= He always wanted to do what no one had done before. If he brought an army through safely, he would be greater than two famous rulers.
++ I said he wanted to do better than others ;; I named or described the two rulers
+? Was the plan for the army and fleet sensible? Explain.
+= It was sensible on paper, because the army would dig wells for the ships and the ships would bring food. But it depended on the two staying close together, and in the desert they could not.
++ I said why it made sense ;; I said why it was risky
+? Why is the third reason (punishment) so hard to prove?
+= No source says so, and nobody could know what Alexander was thinking. It is only a guess from the timing.
++ I said there is no direct evidence ;; I said we can’t know his thoughts
+? Why did Alexander pardon the guards who ate the sealed grain?
+= He understood that they were starving and had acted out of need. Punishing starving men would have made the army hate him.
++ I said they were starving ;; I said punishment would have hurt morale
+? Who suffered most in the Gedrosian desert, and why?
+= The women, children and others who followed the army suffered most. Many drowned when the stream flooded, and they were the least able to stand the march.
++ I named the women and children ;; I gave a reason, such as the flood
+? Why can Plutarch’s figure for the losses not be right?
+= Plutarch says that only a quarter of the army came out. But about 18,000 Macedonian infantry later reached Mesopotamia, so the losses among the soldiers were not so great.
++ I gave Plutarch’s claim ;; I gave the number of infantry who survived
+? Why did the generals in Media assume Alexander would never return?
+= He was a long way off, in India and then in a deadly desert. They thought that he would die there, so nobody would punish them.
++ I said he was far away ;; I said they expected him to die
+? Why might it matter that these were the men who killed Parmenio?
+= They had killed Parmenio on Alexander’s orders. He may have wanted them out of the way, and the army, which had loved Parmenio, would be pleased.
++ I said they had acted on his orders ;; I gave a reason why he might want them dead
+? Why did pouring away the water “re-invigorate” the army (Source B)?
+= He refused to drink when his men could not. They felt that he shared their suffering, and it gave them new strength.
++ I said he shared their thirst ;; I said it raised morale
+? How does Arrian present the executions in Source C: as justice or as terror? Find a phrase.
+= Arrian presents them as justice. He lists real crimes, such as “plundering temples”, and calls the deaths a “stern warning”.
++ I chose justice or terror ;; I gave a phrase
+quiz What is the desert of Gedrosia now called? | The Makran | The Sahara ;; The Negev ;; The Gobi | It was known for its heat. | Into the Makran
+quiz Which queen was said to have crossed it? | Semiramis | Thalestris ;; Olympias ;; Ada | Only twenty of her men survived. | Into the Makran
+quiz What was the army meant to do for the fleet? | Dig wells | Build harbours ;; Catch fish ;; Mend the sails | The ships would carry food. | Into the Makran
+quiz What did the starving guards eat? | The sealed grain | The king’s horses ;; Poisonous plants ;; The sailors’ fish | Alexander pardoned them. | The March
+quiz What drowned many of the women and children? | A flooded stream | A high tide ;; A sinking ship ;; A broken well | There had been a storm behind the hill. | The March
+quiz What did Alexander do with the water in the helmet? | He poured it away | He drank it all ;; He gave it to his horse ;; He offered it to Ammon | The whole army took heart. | Your turn: Sources B and C
+quiz Who ran away with the king’s money? | Harpalus | Cleander ;; Sitalces ;; Nearchus | He had been a friend since boyhood. | The Reckoning
+quiz Why were Cleander and Sitalces executed? | They had robbed temples and tombs | They had lost a battle ;; They had refused to bow ;; They had sunk the fleet | It was a warning to other governors. | The Reckoning
+
+=== 4.4
+? Why execute Baryaxes for wearing the royal tiara upright?
+= Only the king could wear the tiara upright. Baryaxes was claiming to be King of the Medes and Persians, so he was a rival.
++ I said only the king wore it like that ;; I said he was a rival
+? Why did Alexander care so much about Cyrus’ tomb?
+= Cyrus had founded the Persian empire, and Alexander claimed to be his heir. Damage to the tomb was an insult to the throne that he now held.
++ I said who Cyrus was ;; I said Alexander claimed to be his heir
+? What does restoring the tomb tell us about how Alexander saw himself?
+= He saw himself as a lawful Persian king with a duty to look after earlier kings, and not only as a foreign conqueror.
++ I said he saw himself as a Persian king ;; I contrasted it with a conqueror
+? Did the Susa weddings keep Alexander’s promise to Sisygambis? Explain.
+= In a way it did, because the granddaughters married the most powerful men in the world. But they had no choice, and they were married to the enemies of their family.
++ I said how it kept the promise ;; I said how it might not have
+? Why have Hephaestion marry Drypetis in particular?
+= Drypetis was the sister of Alexander’s own bride. Their children would be cousins, so it made his closest friend part of the family.
++ I said she was the sister of his wife ;; I said the children would be cousins
+? Why did only Macedonian men marry Persian women?
+= It showed who had won. The children would belong to Macedonian fathers, so power stayed with the Macedonians.
++ I said it showed who had power ;; I mentioned the children or their fathers
+? Fusion of equals or one aristocracy absorbing another? Explain.
+= _For example:_ absorption. The ceremony was Persian, but only Macedonian men took Persian wives, so one group was taking over the other.
++ I made a judgement ;; I used evidence about who married whom
+? Why did the veterans mock the Epigoni as “ballet soldiers”?
+= They were insulting them as men who could only show off and not really fight. Really they were afraid of being replaced.
++ I explained the insult ;; I said they feared being replaced
+? Plutarch’s phrase “assigned the noblest women”: what does it suggest about the brides’ choice?
+= It suggests that the women had no choice. Alexander handed them out as rewards, and nobody asked what they wanted.
++ I said they had no choice ;; I explained the word “assigned”
+? Compare the tomb of Cyrus with the burning of Persepolis (2.6). What had changed?
+= At Persepolis he destroyed a Persian palace as an enemy. At the tomb he protected a Persian king as his heir, because he now ruled Persia and needed its people.
++ I described Persepolis ;; I described the tomb ;; I explained the change
+quiz Who called himself King of the Medes and Persians? | Baryaxes | Orxines ;; Bessus ;; Peucestas | Alexander had him executed. | Pretenders and a Plundered Tomb
+quiz Whose tomb had been robbed? | Cyrus the Great’s | Darius III’s ;; Xerxes’ ;; Hephaestion’s | It was at Pasargadae. | Pretenders and a Plundered Tomb
+quiz Who repaired the tomb? | Aristobulus | Ptolemy ;; Nearchus ;; Lysippus | He later wrote about it. | Pretenders and a Plundered Tomb
+quiz Whom did Alexander marry at Susa? | Stateira and Parysatis | Drypetis and Sisygambis ;; Roxane and Ada ;; Thais and Cleopatra | Both were daughters of Persian kings. | The Weddings at Susa
+quiz Whose customs did the wedding ceremony follow? | Persian | Macedonian ;; Athenian ;; Egyptian | Nobody would have missed this. | The Weddings at Susa
+quiz What did the veterans call the Epigoni? | Ballet soldiers | Silver shields ;; Lost sons ;; Paper kings | They had put on a display. | The “Ballet Soldiers”
+quiz What do the lesson notes call the weddings? | Absorption, not fusion | Friendship, not politics ;; A mistake, not a plan ;; Romance, not power | One aristocracy took in the other. | What do historians think?
+quiz What did Alexander pay for every couple? | The dowry | The house ;; The journey home ;; The army tax | He gave gifts to 10,000 soldiers too. | The Weddings at Susa
+
+=== 4.5
+? Why did the discharge announcement go so badly wrong?
+= The veterans felt that they were being thrown away as useless after years of fighting. With the Epigoni there, it looked as if Persians were replacing them.
++ I said they felt useless ;; I said they felt replaced
+? Why taunt Alexander with his “father” Ammon?
+= They were mocking his claim to be a god’s son. It meant: if you are so special, fight without us.
++ I said it mocked his claim to be a god’s son ;; I said it meant that he should fight without them
+? What did Alexander’s speech about Philip and the shepherds aim to do?
+= He wanted to shame them by reminding them how poor they had been, and how much Philip and he had done for them.
++ I said it was meant to shame them ;; I said what the kings had done for them
+? Why did giving Persians Macedonian unit names hurt the soldiers?
+= The names, such as Foot Companions, were a mark of honour that Macedonians had earned. Now their old enemies had them, so they were not special any more.
++ I said the names were an honour ;; I said they were given to former enemies
+? Why did the Epigoni make Opis different from the Hyphasis?
+= At the Hyphasis he had no other army, so he had to give in. At Opis he had 30,000 trained young men who could take the Macedonians’ place.
++ I said he had no replacements before ;; I said he could replace them now
+? Why is the kiss at the end so significant?
+= Kissing the king was a Persian custom for kinsmen. In 327 they had refused Persian customs, but now they were happy to use one, so Alexander had won.
++ I said it was a Persian custom ;; I compared it with 327
+? What do Alexander’s orders after Hephaestion’s death suggest about his state of mind?
+= He was overwhelmed and hardly in control. Cutting horses’ manes, tearing down walls and planning a huge pyre went far beyond normal mourning.
++ I gave an example ;; I said it was extreme
+? How does Alexander try to shame the men in Source B? Find two techniques.
+= He reminds them that Philip found them poor and dressed in skins. He also tells them to go home and say that they left their king with conquered foreigners.
++ I gave one technique ;; I gave a second technique
+? What finally broke the Macedonians, according to Source C? Why?
+= The news that commands were being given to Persians and Medes broke them. They were jealous, and afraid of losing their place beside the king.
++ I mentioned the Persian commanders ;; I said why it hurt
+? Cartledge calls Alexander’s grief Homeric. What does this comparison suggest?
+= It compares him to Achilles, who grieved wildly for Patroclus in the _Iliad_. It suggests that he was living like his hero, and that he might not recover.
++ I mentioned Achilles and Patroclus ;; I said what this suggests about him
+quiz How many ringleaders were executed? | Thirteen | Three ;; Thirty ;; Three hundred | Alexander pointed them out himself. | Opis
+quiz What had the men worn before Philip helped them, in the speech? | Animal skins | Persian robes ;; Bronze armour ;; White cloaks | He said that they had been poor shepherds. | Opis
+quiz Who told Alexander what had hurt the men? | Callines | Coenus ;; Craterus ;; Hermolaus | He was an old cavalry officer. | Persian Commanders
+quiz What did Alexander say all the Macedonians were? | His kinsmen | His servants ;; His teachers ;; His sons | Callines then kissed him. | Persian Commanders
+quiz Where did Hephaestion die? | Ecbatana | Babylon ;; Opis ;; Susa | He had a fever. | The Death of Hephaestion
+quiz Whom did Alexander ask about honours for Hephaestion? | The oracle of Ammon | The priests of Delphi ;; The Persian Magi ;; The army’s assembly | He wanted him honoured as a hero. | The Death of Hephaestion
+quiz For what did Alexander pray at the banquet? | Unity between Macedonians and Persians | Victory over the Athenians ;; The return of Hephaestion ;; A safe journey to India | About 9,000 people were there. | Reconciliation, and what came next
+quiz What does Lane Fox call Alexander’s handling of the mutiny? | Masterly | Shameful ;; Lucky ;; Weak | He praises his flair for leading men. | What do historians think?
+
+=== 4.6
+? Why might one tradition say the Cossaeans were an offering to Hephaestion?
+= It copies the _Iliad_, in which Achilles kills Trojans at Patroclus’ funeral. A hostile writer could use it to make Alexander look cruel and mad with grief.
++ I linked it to grief or to Achilles ;; I said the tradition was hostile
+? Was the Arabian campaign about honour, profit or both?
+= It could be both. The official reason was that the Arabs had not sent an embassy. But Arabia was rich in spices, so profit mattered too.
++ I mentioned honour ;; I mentioned profit
+? What does planning new conquests suggest about Alexander’s aims?
+= He never wanted to stop. Ruling what he already had was not enough for him, and he always looked for the next war.
++ I said he never wanted to stop ;; I said ruling was not enough
+? Why might the Royal Diaries be both valuable and suspect?
+= They are valuable because they seem to be a day-by-day record with plain details. They are suspect because we do not know who wrote them, and they could hide a murder.
++ I said why they are valuable ;; I said why they are suspect
+? Who might have wanted the poison story told, and why?
+= Enemies of Antipater and his family would gain, because they were blamed. A murder is also a more exciting end for a great king than a fever.
++ I named someone who could gain, or an enemy of Antipater ;; I said murder is a better story
+? Why did legends of wonders grow up around his death?
+= People could not believe that such a great man had died in an ordinary way. Wonders in the sky made him seem like a god.
++ I said his death seemed too ordinary ;; I said the wonders made him godlike
+? Where do the two stories of Alexander’s death agree, and where do they split?
+= Both begin with heavy drinking at Medius’ house. Then one has a fever that grows worse over about a week, and the other has a sudden pain from poison.
++ I said where they agree ;; I explained the fever ;; I explained the poison
+? How does Arrian signal that he doubts the poison story in Source B?
+= He calls it a “story”, and says that “some have even written” about the mule’s hoof. He is reporting it without believing it.
++ I gave a phrase ;; I said he is keeping his distance
+? What does Source C suggest about the army’s feelings for Alexander after Opis?
+= They still loved him, although they had mutinied. They insisted on filing past to see him one last time.
++ I said they still loved him ;; I mentioned filing past his bed
+? Why might Perdiccas want the army to hear such huge and expensive plans after Alexander’s death?
+= If the army heard how expensive and difficult the plans were, it would vote to cancel them. Then Perdiccas could stop them without being blamed.
++ I said the army would reject them ;; I said how this helped Perdiccas
+quiz How old was Alexander when he died? | 32 | 22 ;; 45 ;; 60 | It was in 323 BCE. | Babylon, 323
+quiz In which city did Alexander die? | Babylon | Susa ;; Pella ;; Alexandria | He was about to attack Arabia. | Babylon, 323
+quiz What was the official reason for attacking Arabia? | The Arabs had sent no embassy | The Arabs had killed Hephaestion ;; The Arabs had burned his ships ;; The Arabs had helped Darius | It was also rich in spices. | Back to Conquering
+quiz At whose house did Alexander drink before he fell ill? | Medius’ | Antipater’s ;; Ptolemy’s ;; Callines’ | A fever began after the second night. | Fever or Poison?
+quiz Who was said to have sent the poison? | Antipater | Perdiccas ;; Roxane ;; Aristobulus | His son Cassander was said to have brought it. | Your turn: Sources B and C
+quiz In what was the poison said to be carried? | A mule’s hoof | A golden ring ;; A hollow spear ;; An ivory box | Arrian does not believe it. | Your turn: Sources B and C
+quiz What does Lane Fox think killed Alexander? | Fever | Drink ;; Poison ;; An arrow wound | Malaria was common near Babylon. | What do historians think?
+quiz Which writer is the only evidence for the last plans? | Diodorus | Arrian ;; Curtius ;; Plutarch | Perdiccas had produced them. | The last plans #2
