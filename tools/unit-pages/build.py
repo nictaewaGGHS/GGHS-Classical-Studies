@@ -12,7 +12,7 @@ tick-list for its short questions: both go into <unit>/<n>/practice.json, which 
 import hashlib, html, json, random, re, sys, unicodedata
 from pathlib import Path
 
-V = 15  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 16  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -510,7 +510,7 @@ def course_menu(unit, sections, here, prefix):
 
 def head(title, depth, unit, extra=''):
     up = '../' * depth
-    return (f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><script src="{up}gate.js?v=1"></script>'
+    return (f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><script src="{up}gate.js?v=2"></script>'
             '<meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
             f'<title>{esc(title)}</title>\n<link rel="stylesheet" href="{up}units/unit-pages.css?v={V}">{extra}\n</head>')
 
@@ -526,7 +526,7 @@ def tail(unit, depth, page_id, data):
     up = '../' * depth
     return (f'<script>window.UP={json.dumps(data, ensure_ascii=False)};'
             f'if(window.parent===window)window.SP_MYWORK=new URL("{up}my-work/#{unit["id"]}",location.href).href;</script>\n'
-            f'<script src="{up}stupid-pots/lms.js?v=9" data-prefix="{unit["id"]}-"></script>\n'
+            f'<script src="{up}stupid-pots/lms.js?v=10" data-prefix="{unit["id"]}-"></script>\n'
             f'<script src="{up}units/unit-pages.js?v={V}"></script>\n</body></html>\n')
 
 

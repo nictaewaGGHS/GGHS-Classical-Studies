@@ -145,7 +145,7 @@ function doPost(e) {
 
     if (q.action === 'mcq') {
       const R = sheet_('Retrieval', ['Time', 'Email', 'Name', 'Page', 'Set', 'Score', 'Total', 'Answers']);
-      withLock_(() => R.appendRow([new Date(), u.email, safe_(u.name), String(q.page), safe_(q.set || ''), Number(q.score) || 0, Number(q.total) || 0, safe_(JSON.stringify(q.answers || []))]));
+      withLock_(() => R.appendRow([new Date(), u.email, safe_(u.name), safe_(q.page), safe_(q.set || ''), Number(q.score) || 0, Number(q.total) || 0, safe_(JSON.stringify(q.answers || []))]));
       return out_({ ok: true });
     }
 
@@ -408,16 +408,17 @@ function sheet_(name, headers) {
   return sh;
 }
 
-// Stop typed text being read as a spreadsheet formula.
+// Keep typed text exactly as typed: not read as a spreadsheet formula, date or percentage.
 function safe_(s) {
   s = String(s);
-  return /^[=+\-@]/.test(s) ? "'" + s : s;
+  const short = s.length <= 60 && /\d/.test(s) && !/^\d+(\.\d+)?$/.test(s);   // 8/10, 3-4 and 75% would become dates and numbers
+  return /^[=+\-@]/.test(s) || (short && s[0] !== "'") ? "'" + s : s;
 }
 
 function withLock_(fn) {
   const l = LockService.getScriptLock();
   l.waitLock(15000);
-  try { return fn(); } finally { l.releaseLock(); }
+  try { return fn(); } finally { SpreadsheetApp.flush(); l.releaseLock(); }   // write before the next request reads
 }
 
 function out_(o) {

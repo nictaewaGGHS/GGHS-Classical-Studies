@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=1"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=2"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>My work · GGHS Classics</title>
 <link rel="stylesheet" href="../common.css?v=16"><script src="../tabs.js?v=1" defer></script>
 </head><body>
@@ -11,7 +11,7 @@
 </main>
 <script>window.SP_MYWORK = './';</script>
 <script src="../courses.js?v=41"></script>
-<script src="../stupid-pots/lms.js?v=9"></script>
+<script src="../stupid-pots/lms.js?v=10"></script>
 <script>
 (() => {
   const ALL = window.COURSES, $ = id => document.getElementById(id), out = $('out');
@@ -61,20 +61,20 @@
       return `<section class="card"><h2>Booklet pages</h2><p class="msg">Your answers from each section of the booklet pages. Send them from the bottom of each page.</p>` + (done.length ? done.map(({ p, it }) => { const l = it[it.length - 1], fb = it.filter(x => x.mark || x.comment).pop();
         return `<h3>${esc(p.name)}</h3><div class="msg">Last sent ${esc(when(l.time))}${it.length > 1 ? ' · ' + it.length + ' versions' : ''}</div><details><summary>See my answers</summary><div class="q" style="white-space:pre-wrap;font-family:Georgia,serif">${esc(l.answer)}</div>${l.self ? `<div class="selfx" style="white-space:pre-line">${esc(l.self)}</div>` : ''}</details>${fb ? `<div class="fb">${fb.mark ? '<b>Mark:</b> ' + esc(fb.mark) + '<br>' : ''}${esc(fb.comment)}</div>` : '<p class="wait">No feedback yet.</p>'}`; }).join('') : '<p class="wait">No booklet pages sent yet.</p>') + '</section>'; })();
     const workHtml = pagesHtml + `
-      <section class="card"><h2>Short answers</h2>
+      ${!ss.some(S => S.sa.length) ? '' : `<section class="card"><h2>Short answers</h2>
         ${ss.map(S => (multi ? `<div class="grp">${esc(S.name)}</div>` : '') + S.sa.map(s => { const it = subs.filter(x => x.task === s.task), last = it[it.length - 1], fb = it.filter(x => x.mark || x.comment);
           return `<h3>${esc(s.q)}</h3>${last ? `<div class="msg">Last sent ${esc(when(last.time))}${it.length > 1 ? ' · ' + it.length + ' versions' : ''}</div><div class="q" style="white-space:pre-wrap;font-family:Georgia,serif">${esc(last.answer)}</div>${last.self ? `<div class="selfx"><b>Your self-check:</b> ${esc(last.self)}</div>` : ''}` : '<p class="wait">Not answered yet. <a href="../' + C.folder + '/#' + u.id + '">Answer it on the course page</a>.</p>'}
           ${fb.length ? fb.slice(-1).map(x => `<div class="fb">${x.mark ? '<b>Mark:</b> ' + esc(x.mark) + '<br>' : ''}${esc(x.comment)}</div>`).join('') : (last ? '<p class="wait">No feedback yet.</p>' : '')}`; }).join('')).join('')}
-      </section>
+      </section>`}
       ${(() => { const o = (u.options || []).find(x => x.id === (data.choices || {})[u.id]); if (!o) return '';
         const done = (o.pages || []).map(p => ({ p, it: data.subs.filter(x => String(x.page) === p.id) })).filter(r => r.it.length);
         return `<section class="card"><h2>Mini tasks: ${esc(o.siteName || o.name)}</h2>` + (done.length ? done.map(({ p, it }) => { const l = it[it.length - 1], fb = it.filter(x => x.mark || x.comment).pop();
           return `<h3>${esc(p.name)}</h3><div class="msg">Last sent ${esc(when(l.time))}</div><div class="q" style="white-space:pre-wrap;font-family:Georgia,serif">${esc(l.answer)}</div>${fb ? `<div class="fb">${fb.mark ? '<b>Mark:</b> ' + esc(fb.mark) + '<br>' : ''}${esc(fb.comment)}</div>` : '<p class="wait">No feedback yet.</p>'}`; }).join('') : '<p class="wait">No mini tasks submitted yet.</p>') + '</section>'; })()}
-      <section class="card"><h2>Multiple choice and drag and drop scores</h2>
+      ${!ss.some(S => S.mcq || S.dnd) ? '' : `<section class="card"><h2>Multiple choice and drag and drop scores</h2>
         ${(() => { const rows = [].concat(...ss.map(S => [[S, 'Multiple choice', S.mcq && S.mcq.set], [S, 'Drag and drop', S.dnd && S.dnd.set]].filter(r => r[2])));
           return '<table><tr>' + (multi ? '<th>Set</th>' : '') + '<th>Activity</th><th>Best</th><th>Tries</th><th>Last done</th></tr>' + rows.map(([S, kind, set]) => { const m = mcq.filter(x => x.set === set);
             return `<tr>${multi ? `<td>${esc(S.name)}</td>` : ''}<td>${kind}</td><td>${m.length ? Math.max(...m.map(x => x.score)) + ' / ' + m[0].total : '<span class="wait">Not done yet</span>'}</td><td>${m.length || ''}</td><td>${m.length ? esc(when(m[m.length - 1].time)) : ''}</td></tr>`; }).join('') + '</table>'; })()}
-      </section>`;
+      </section>`}`;
     // Progress: the student's own row of the teacher's progress grid, set by set.
     const best = set => { const m = mcq.filter(x => x.set === set); return m.length ? Math.max(...m.map(x => x.score)) + ' / ' + m[0].total : '<span class="wait">Not done yet</span>'; };
     const saSt = t => { const it = subs.filter(x => x.task === t); return !it.length ? '<span class="wait">Not done yet</span>' : it.some(x => x.mark || x.comment) ? '<span class="status s3">Marked</span>' : '<span class="status s2">Submitted</span>'; };

@@ -21,13 +21,13 @@
   // Ask the server if this student may come in. Calls back true or false, or null when there is no clear answer.
   function ask(tok, cb) {
     fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'access', token: tok }) })
-      .then(r => r.json()).then(j => cb(j.ok && typeof j.allowed === 'boolean' ? j.allowed : null)).catch(() => cb(null));
+      .then(r => r.json()).then(j => cb(j.ok && typeof j.allowed === 'boolean' ? j.allowed : null, j.error === 'Unknown action.')).catch(() => cb(null));
   }
   function check() {   // at most once an hour, in the background
     const t = get(TOK), l = get(LISTED);
     if (!t || !t.tok || t.exp <= now() || (l && l.email === t.email && l.until > now())) return;
-    ask(t.tok, a => {
-      if (a === true) localStorage.setItem(LISTED, JSON.stringify({ email: t.email, until: now() + 36e5 }));
+    ask(t.tok, (a, old) => {   // old: the server has no class lists yet, so there is no need to ask again on every page
+      if (a === true || old) localStorage.setItem(LISTED, JSON.stringify({ email: t.email, until: now() + 36e5 }));
       if (a === false) { localStorage.setItem(BLOCK, JSON.stringify({ email: t.email })); localStorage.removeItem(PASS); localStorage.removeItem(LISTED); location.reload(); }
     });
   }

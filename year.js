@@ -514,12 +514,12 @@
       // Don't reload the embedded site if the student is reading it and their topic hasn't changed.
       if (U.options) { if (!(f && o && f.dataset.opt === o.id && partOf(U) === 'content')) draw(); } else if (!(U.site && part[U.id] !== 'tasks')) wireDoc(U); }
   }
-  let loaded = false;
+  let loaded = '';   // the student whose work is on the page
   SP.ready.push(() => {
-    if (!SP.user) { portal = null; loaded = false; draw(); return; }
-    if (loaded) return; loaded = true;
+    if (!SP.user) { portal = null; loaded = ''; draw(); return; }
+    if (loaded === SP.user.email) return; loaded = SP.user.email; portal = null;
     draw(); loadPortal();
   });
   draw(); loadTrack();
-  if (SP.user) { loaded = true; loadPortal(); }
+  if (SP.user) { loaded = SP.user.email; loadPortal(); }
 })();

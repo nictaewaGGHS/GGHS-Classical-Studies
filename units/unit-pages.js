@@ -27,7 +27,7 @@
   async function checklist() {
     const box = $('checklist'); if (!box || !window.SP || !SP.user) return;
     try {
-      const j = await SP.call('portal'), subs = (j.subs || []).filter(x => x.task === 'Page answers');
+      const j = await SP.portal(), subs = (j.subs || []).filter(x => x.task === 'Page answers');
       if (window.UPmenu) window.UPmenu(j.choices || {});
       const own = subs.filter(x => String(x.page) === UP.page).pop(); window.UPselfText = (own && own.self) || ''; if (window.UPself) window.UPself(window.UPselfText);
       let n = 0;
@@ -50,7 +50,9 @@
   // ---- answer boxes
   const DK = 'up_draft_' + UP.page;
   const boxes = [...document.querySelectorAll('.qa textarea')];
-  let draft = {}; try { draft = JSON.parse(localStorage.getItem(DK) || '{}') || {}; } catch (e) {}
+  // Drafts belong to the student who typed them (SP.draft), so on a shared computer the next student starts with their own.
+  const stored = () => { try { return JSON.parse(SP.draft(DK) || '{}') || {}; } catch (e) { return {}; } };
+  let draft = stored(), owner = SP.who();
   const grow = ta => { ta.style.height = 'auto'; ta.style.height = Math.max(64, ta.scrollHeight + 4) + 'px'; };
   const prog = () => { const n = boxes.filter(t => t.value.trim()).length; const p = $('prog'); if (p) p.textContent = n + ' of ' + boxes.length + ' answered · ' + (n < boxes.length ? 'next question ↓' : 'send my answers ↓');
     boxes.forEach(t => t.parentNode.classList.toggle('has', !!t.value.trim())); status(); };
@@ -63,7 +65,7 @@
   let dirty = false;
   boxes.forEach(ta => {
     const k = ta.parentNode.dataset.k; if (draft[k]) ta.value = draft[k];
-    ta.addEventListener('input', () => { draft[k] = ta.value; dirty = true; try { localStorage.setItem(DK, JSON.stringify(draft)); } catch (e) {} grow(ta); prog(); if (sent) msg('You have changes you haven’t sent yet.'); });
+    ta.addEventListener('input', () => { draft[k] = ta.value; dirty = true; SP.draft(DK, JSON.stringify(draft)); grow(ta); prog(); if (sent) msg('You have changes you haven’t sent yet.'); });
     grow(ta);
   });
   prog();
@@ -82,20 +84,31 @@
   go.onclick = async () => {
     const text = pack();
     if (!text) { msg('Answer at least one question first.'); return; }
-    if (!window.SP || !SP.user) { msg('Please sign in first (the Google button at the top of the page, or on your year page).'); try { SP.signinPrompt(); } catch (e) {} return; }
+    if (!window.SP || !SP.user) { msg('Please sign in first. What you typed is still here.'); signin(); try { SP.signinPrompt(); } catch (e) {} return; }
     go.disabled = true; msg('Sending…');
     try {
       await SP.call('submit', { page: UP.page, title: (UP.name ? UP.name + ' ' : '') + UP.title, task: TASK, text });
-      try { localStorage.removeItem(DK); } catch (e) {}
+      SP.draft(DK, ''); draft = {};
       dirty = false; sent = true; go.textContent = 'Send again';
       lastSent = {}; boxes.forEach(t => { if (t.value.trim()) lastSent[t.dataset.q] = t.value.trim(); }); status();
       resaveTicks();
       checklist();
       msg('Sent ' + when(new Date()) + '. You can change your answers and send again.');
       load(true);
-    } catch (e) { msg(e.message); }
+    } catch (e) { msg(e.message); if (e.signin) signin(); }
     go.disabled = false;
   };
+  // Not signed in, or the hour has run out: a Google button right here (the page's own is hidden inside the year page).
+  function signin() { if ($('again')) return; const a = document.createElement('div'); a.id = 'again'; a.style.margin = '12px 0'; go.parentNode.insertAdjacentElement('afterend', a); SP.button(a); }
+  // Called on every sign-in and sign-out. A different student gets a clean page with their own draft; words typed before signing in are kept.
+  function swap() {
+    const a = $('again'); if (a && SP.token()) { a.remove(); msg('You’re signed in. Now press Send.'); }
+    const me = SP.who(); if (me === owner) return;
+    const typed = owner ? {} : draft; owner = me; draft = Object.assign(stored(), typed);
+    if (Object.keys(typed).length) { SP.draft(DK, JSON.stringify(draft)); try { sessionStorage.removeItem(DK); } catch (e) {} }
+    dirty = Object.keys(draft).some(k => draft[k]); sent = false; lastSent = {}; go.textContent = 'Send my answers'; $('fb').innerHTML = ''; if (!a) msg('');
+    boxes.forEach(t => { t.value = draft[t.parentNode.dataset.k] || ''; grow(t); }); prog();
+  }
   // Send buttons under each answer send the whole page, then show the result next to that answer.
   document.querySelectorAll('.qsend').forEach(b => b.onclick = async () => {
     const st = b.parentNode.querySelector('.qst'), ta = b.closest('.qa').querySelector('textarea');
@@ -188,8 +201,8 @@
   async function load(justSent) {
     if (!window.SP || !SP.user) return;
     try {
-      const j = await SP.call('mine', { page: UP.page });
-      const it = (j.items || []).filter(x => x.task === TASK); if (!it.length) return;
+      const j = await SP.portal();
+      const it = (j.subs || []).filter(x => String(x.page) === UP.page && x.task === TASK); if (!it.length) return;
       const last = it[it.length - 1]; sent = true; go.textContent = 'Send again';
       lastSent = {}; const ls = unpack(last.answer); Object.keys(ls).forEach(q => lastSent[q] = String(ls[q]).trim());
       if (!dirty && !justSent) { const m = unpack(last.answer); boxes.forEach(t => { if (m[t.dataset.q] != null) { t.value = m[t.dataset.q]; grow(t); } }); prog(); }
@@ -199,7 +212,7 @@
       $('fb').innerHTML = fb ? `<div class="fb"><b>Feedback from your teacher</b><br>${fb.mark ? '<b>Mark:</b> ' + esc(fb.mark) + '<br>' : ''}${esc(fb.comment)}</div>` : (mw ? `<p class="ah" style="margin-top:10px"><a href="${esc(mw)}" target="_top">See all your work on My work →</a></p>` : '');
     } catch (e) {}
   }
-  if (window.SP) { SP.ready.push(() => load()); if (SP.user) load(); }
+  if (window.SP) { SP.ready.push(() => { swap(); load(); }); if (SP.user) load(); }
 
   })();
 

@@ -47,15 +47,43 @@
     return { tok, exp: p.exp * 1000, name: p.given_name || p.name || p.email, full: p.name, email: p.email, hd: p.hd };
   }
   SP.token = () => { const o = saved(); return o && o.tok; };
+  // Whose work this is: the signed-in student, or the last one to sign in if their hour has run out ('' after signing out).
+  // Drafts are kept under this name, so on a shared computer the next student never sees them. With no name they last only as long as the tab.
+  SP.who = () => { if (SP.user && SP.user.email) return SP.user.email; try { return JSON.parse(localStorage.getItem(K)).email || ''; } catch (e) { return ''; } };
+  SP.draft = (key, val) => { const w = SP.who(), st = w ? localStorage : sessionStorage, k = key + (w ? '_' + w : '');
+    try { if (val === undefined) return st.getItem(k); if (val) st.setItem(k, val); else st.removeItem(k); } catch (e) {} return null; };
+  // The Sheet turns short typed text such as 8/10, 3-4 or 75% into dates and numbers. A leading ' keeps it exactly as typed (the Sheet doesn't show it).
+  const asTyped = v => typeof v === 'string' && v.length <= 60 && /\d/.test(v) && !/^\d+(\.\d+)?$/.test(v) && v[0] !== "'" ? "'" + v : v;
+  const LONGEST = 20000;   // the server keeps this many characters of one answer (server/Code.gs, 'submit')
+  const READS = ['portal', 'mine', 'myall', 'track', 'course', 'list', 'classes', 'gradebook'];   // safe to ask again if the server is busy
   SP.call = async (action, data) => {
     if (!ENDPOINT) throw new Error('The answers server is not connected yet.');
     const tok = SP.token();
-    if (!tok) { SP.signinPrompt(); throw new Error('Please sign in first.'); }
-    const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ action, token: tok }, data || {})) });
-    const j = await r.json();
+    if (!tok) {   // a Google sign-in lasts about an hour
+      const e = new Error(SP.user ? 'Your sign-in has run out (it lasts about an hour). Sign in again, then try again. What you typed is still here.' : 'Please sign in first.');
+      e.signin = true; renew(); SP.signinPrompt(); throw e;
+    }
+    const d = Object.assign({}, data || {});
+    if (action === 'submit' && String(d.text || '').trim().length > LONGEST) throw new Error('Not sent: this is ' + (String(d.text).trim().length - LONGEST) + ' characters too long to send in one go. Shorten some answers, then send again.');
+    ['mark', 'comment', 'text'].forEach(k => { if (k in d) d[k] = asTyped(d[k]); });
+    const body = JSON.stringify(Object.assign({ action, token: tok }, d));
+    let j = null;
+    for (let go = READS.indexOf(action) >= 0 ? 3 : 1; go > 0 && !j; go--) {
+      try { j = await (await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body })).json(); }
+      catch (e) { if (go > 1) await new Promise(r => setTimeout(r, 700 + Math.random() * 1500)); }
+    }
+    if (!j) throw new Error('Couldn’t reach the answers server. Check your connection, then try again.');
     if (!j.ok) throw new Error(j.error || 'Something went wrong.');
     return j;
   };
+  // Everything of this student's in one go. Parts of a page that ask at the same moment share one request.
+  let asking = null, askedFor = '';
+  SP.portal = () => { const t = SP.token(); if (asking && askedFor === t) return asking;
+    const p = SP.call('portal'); asking = p; askedFor = t; const done = () => { if (asking === p) asking = null; }; p.then(done, done); return p; };
+  SP.button = el => { if (el && window.google && google.accounts) google.accounts.id.renderButton(el, { theme: 'filled_black', size: 'large', text: 'signin_with', shape: 'pill' }); };
+  // The sign-in ran out while the page was open: bring the Google button back.
+  function renew() { if (!box || !SP.user || box.querySelector('.again')) return;
+    const a = document.createElement('div'); a.className = 'again'; a.innerHTML = '<p style="margin:0 0 6px">Your sign-in has run out.</p><div></div>'; box.prepend(a); SP.button(a.lastChild); }
 
   // where the sign-in sits: under the site title, or in a #spauth box on special pages
   let box = document.getElementById('spauth');
@@ -88,6 +116,8 @@
     if (o.hd !== 'gghs.school.nz') { alert('Please sign in with your GGHS school account.'); return; }
     localStorage.setItem(K, JSON.stringify(o));
     SP.user = o; draw(); fire();
+    // Signed in from inside the year page's frame as someone the year page doesn't know yet: refresh the year page to match.
+    try { if (window.parent !== window && parent.SP && (!parent.SP.user || parent.SP.user.email !== o.email)) setTimeout(() => parent.location.reload(), 300); } catch (e) {}
     if (ENDPOINT) SP.call('hello', { page }).then(j => { SP.user.teacher = j.teacher; fire(); }).catch(() => {});
   }
   SP.signinPrompt = () => { try { google.accounts.id.prompt(); } catch (e) {} };
@@ -122,8 +152,12 @@
     if (before) anchor.insertAdjacentElement('beforebegin', d); else if (anchor.tagName === 'MAIN') anchor.appendChild(d); else anchor.insertAdjacentElement('afterend', d);
     const ta = d.querySelector('textarea'), go = d.querySelector('.go'), msg = d.querySelector('.msg'), past = d.querySelector('.past');
     const dk = 'sp_draft_' + page;
-    try { ta.value = localStorage.getItem(dk) || ''; } catch (e) {}
-    ta.addEventListener('input', () => { try { localStorage.setItem(dk, ta.value); } catch (e) {} });
+    let owner = SP.who();
+    ta.value = SP.draft(dk) || '';
+    ta.addEventListener('input', () => SP.draft(dk, ta.value));
+    // Someone else has signed in (or this student has signed out): put their own draft in the box. Words typed before signing in are kept.
+    const swap = () => { const me = SP.who(); if (me === owner) return; const typed = owner ? '' : ta.value;
+      owner = me; if (typed.trim()) { SP.draft(dk, typed); try { sessionStorage.removeItem(dk); } catch (e) {} } else ta.value = SP.draft(dk) || ''; msg.textContent = ''; };
     const setBtn = n => { go.textContent = n ? 'Resubmit' : 'Submit to my teacher'; };
     go.onclick = async () => {
       if (!ta.value.trim()) { msg.textContent = 'Write something first.'; return; }
@@ -131,7 +165,7 @@
       go.disabled = true; msg.textContent = 'Sending…';
       try {
         await SP.call('submit', { page, title, task: 'Thick description', text: ta.value });
-        try { localStorage.removeItem(dk); } catch (e) {}
+        SP.draft(dk, '');
         msg.textContent = 'Submitted ' + when(new Date()) + '. You can keep editing and resubmit.';
         load(true);
       } catch (e) { msg.textContent = e.message; }
@@ -145,7 +179,7 @@
         setBtn(n);
         if (!n) { past.innerHTML = ''; return; }
         const last = it[n - 1];
-        let draft = null; try { draft = localStorage.getItem(dk); } catch (e) {}
+        const draft = SP.draft(dk);
         if (!draft && !justSent) ta.value = last.answer;
         if (!justSent && !draft) msg.textContent = 'Submitted ' + when(last.time) + (n > 1 ? ' (version ' + n + ')' : '') + '. Edit and resubmit any time.';
         if (draft && !justSent) msg.textContent = 'You have unsent changes. Press Resubmit to send them.';
@@ -153,7 +187,7 @@
         past.innerHTML = `<a href="${window.SP_MYWORK ? window.SP_MYWORK.split('#')[0] + '#' + (window.parent !== window ? (() => { try { return parent.location.hash.split('/').pop().replace('#', ''); } catch (e) { return ''; } })() : encodeURIComponent(page)) : ROOT + 'my-work/#' + encodeURIComponent(page)}">${nf ? 'You have feedback: see it on My work →' : 'See all your work on My work →'}</a>`;
       } catch (e) { past.innerHTML = ''; }
     }
-    SP.ready.push(() => load());
+    SP.ready.push(() => { swap(); load(); });
     if (SP.user) load();
   }
 })();

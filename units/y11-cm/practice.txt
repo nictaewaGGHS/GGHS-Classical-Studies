@@ -419,7 +419,7 @@ quiz Who stayed beside Loki to help him? | Sigyn | Frigg ;; Hel ;; Skadi | She h
 + I said he betrayed the gods ;; I described the punishment ;; I explained what it shows about loyalty
 quiz How did Loki bring about Baldur’s death? | By tricking another god | By fighting him alone ;; By poisoning his food ;; By sending a wolf | Hodr threw the mistletoe without knowing. | Making sense of the narrative
 quiz What was Loki’s worst crime against the gods? | Betrayal | Laziness ;; Greed ;; Cowardice | He was one of their own group. | Making sense of the narrative
-quiz Who suffered because of Loki’s punishment? | One son killed the other | Odin lost his eye ;; Hodr was sent to Hel ;; Frigg was turned to stone | The gods turned one son into a wolf. | Making sense of the narrative
+quiz What happened to Loki’s sons as part of his punishment? | One son killed the other | Odin lost his eye ;; Hodr was sent to Hel ;; Frigg was turned to stone | The gods turned one son into a wolf. | Making sense of the narrative
 quiz How does evil enter the world in both myths? | Through a trick | Through a storm ;; Through a famine ;; Through a wedding | Pandora was a trick by Zeus, and Baldur’s death was a trick by Loki. | Making sense of the narrative
 
 === 2.9
