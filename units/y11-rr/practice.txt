@@ -4,6 +4,7 @@
 #   ===    section number, the same as in pages.txt
 #   ?      a short question, word for word as in pages.txt     =  its model answer     +  its tick-list
 #          A question with no model answer just has no self-check. Students see the model only after sending their own answer.
+#   ?+     the same as ?, but added later: numbered after all the others, so the numbers Nic already knows don't move
 #   quiz   question | right answer | wrong ;; wrong ;; wrong | why (shown after they choose) | the part of the page to look back at
 # _word_ = italics.
 # Left out while Nic decides (Year 11 facts to check): ox blood 17, blindfolded augur 18, Julia 19, which king 20, Parentalia dates 21,

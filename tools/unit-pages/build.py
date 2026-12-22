@@ -110,13 +110,16 @@ def parse(text):
 
 def practice(folder, sections):
     """practice.txt -> {section number: {'quiz': [...], 'models': [...]}}. Items are numbered through the unit (M1, M2... and
-    Q1, Q2...) so a teacher can say which one to change. Stops if a question or a part's title isn't on the page."""
+    Q1, Q2...) so a teacher can say which one to change. A '?+' item was added later: it is numbered after all the '?' ones, so
+    the numbers a teacher already knows don't move. Stops if a question or a part's title isn't on the page."""
     path = folder / 'practice.txt'
     if not path.exists():
         return {}
     secs = {s['n']: s for s in sections}
     out, cur, item, m, q = {}, None, None, 0, 0
-    for line in path.read_text(encoding='utf-8').splitlines():
+    lines = path.read_text(encoding='utf-8').splitlines()
+    added = sum(line.startswith('? ') for line in lines)
+    for line in lines:
         if not line.strip() or line.startswith('#'):
             continue
         kw, _, rest = line.partition(' ')
@@ -138,11 +141,14 @@ def practice(folder, sections):
                 t = plain(it['title'])
                 seen[t] = seen.get(t, 0) + 1
                 ids[t if seen[t] == 1 else f'{t} #{seen[t]}'] = f's{i + 1}'
-        elif kw == '?':
+        elif kw in ('?', '?+'):
             if plain(rest) not in asked:
                 raise SystemExit('practice.txt: not a short question on this page (or answered twice): ' + rest)
-            m += 1
-            item = {'n': m, 'q': asked.pop(plain(rest))}
+            if kw == '?':
+                m += 1
+            else:
+                added += 1
+            item = {'n': m if kw == '?' else added, 'q': asked.pop(plain(rest))}
             cur['models'].append(item)
         elif kw == '=':
             item['m'] = inline(rest)

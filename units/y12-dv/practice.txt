@@ -1,7 +1,7 @@
 # Deviance (Year 12): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y12-dv
-# Left out while Nic decides: 3 warm milk quotation and the name of phase 3, 4 date of the oldest manuscript, 9 Tzenetch and Ragha, 10 Fargards 8 and 16 (sensitive), 13 and 14 some strong or sexual sources, 15 the missing meanings of the ingredients, 16 date of the first curse tablets (Year 12 facts to check). Only the key questions have model answers, up to ten a page
+# Left out while Nic decides: 3 warm milk quotation and the name of phase 3, 4 date of the oldest manuscript, 9 Tzenetch and Ragha, 10 Fargards 8 and 16 (sensitive), 13 and 14 some strong or sexual sources, 15 the missing meanings of the ingredients, 16 date of the first curse tablets (Year 12 facts to check). Every other short question has a model answer
 
 === 0
 ? What is deviance, and why do sociologists say it is socially constructed?
@@ -83,6 +83,9 @@ quiz What is the Visperad? | An extra collection connected to the Yasna | A list
 ? What happens to the soul after death, and how is it judged?
 = The soul meets a tribunal led by Mithra, and its thoughts are weighed on the scales of justice. If the good side is heavier, it crosses the bridge to paradise. If not, the bridge shrinks to a blade edge and a hag drags the soul down to hell. Those in the middle go to a grey place with no joy or sorrow.
 + I mentioned the tribunal and scales ;; I said what happens to good souls ;; I said what happens to bad souls
+?+ Describe the key phases in the Avesta.
+= First, good spirits and a good world are created, and Angra Mainyu attacks. Then good and evil are mixed, and people must choose the good side. After death each soul is judged, and at the end evil is destroyed and the world is perfect again.
++ I described creation ;; I described the mixing of good and evil ;; I described death or the last judgement
 ? Pollution and danger. Angra Mainyu turned the water to salt, withered plants and “put out sacred fires by sullying them with smoke.” How does Douglas’s idea of pollution help explain how evil is described?
 = For Douglas, pollution happens when things that should be kept apart are mixed. Angra Mainyu spoils pure things: salt gets into fresh water, and smoke into sacred fire. So evil is described as dirt that has crossed into a clean and ordered world.
 + I explained Douglas’s idea of pollution ;; I gave an example, such as salt in water or smoke in fire ;; I said evil is shown as something out of place
@@ -107,6 +110,9 @@ quiz What finally happens to Angra Mainyu? | He is slain | He is forgiven ;; He 
 ? Who were the ahuras and the daevas, and what were the daevas' worshippers like?
 = The ahuras were Ahura Mazda’s divine representatives, and the daevas were their opponents. People who worshipped the daevas were said to be violent, and to bring suffering and oppression to everyone.
 + I described the ahuras ;; I described the daevas ;; I said how their worshippers were described
+?+ According to Yasna 32.3–4, where do the daevas come from?
+= They come from Evil Thought, and from Wrong and Contempt.
++ I named Evil Thought ;; I named Wrong or Contempt
 ? Describe the daevas.
 = The daevas are supernatural beings who fell under the power of Angra Mainyu. They come from Evil Thought, are too deluded to tell good from evil, and choose violence. They lead mortals into the worst acts.
 + I said they are under Angra Mainyu’s power ;; I said they cannot tell good from evil ;; I mentioned violence, or leading mortals astray
@@ -159,6 +165,12 @@ quiz What does the hymn say should happen to the daevas’ teachings? | They sho
 ? Who were the karpans and the kavis, and why were they seen as evil?
 = The karpans were priests of the daeva religion, and the kavis were an aristocratic ruling class. They were seen as evil because the priests led people into daeva-worship, and influenced the powerful kavis to do great harm.
 + I described the karpans ;; I described the kavis ;; I said how they caused evil
+?+ What happens to the kavis and karpans who assist the wrongful one?
+= They lose their reason and dignity and lose their way.
++ I said that they lose their reason ;; I said that they lose their way
+?+ What will torment the kavis and karpans?
+= Their own souls and their own morality.
++ I mentioned their soul ;; I mentioned their morality
 ? How did the Zoroastrian Creed work against the daevas?
 = It was read aloud in a ceremony that was meant to stop the daevas from spreading. It began “I curse the daevas”, so those who said it rejected the daevas in public.
 + I said it was read aloud ;; I said it was to stop the daevas from spreading ;; I mentioned cursing or rejecting them
@@ -188,6 +200,9 @@ quiz What does cursing the daevas together do for the community? | Marks out who
 ? How is Azi Dahaka described, and who made him?
 = He is “three-jawed and triple headed, six-eyed”, very strong, and a lie-demon. Angra Mainyu made him, for the murder of settlements.
 + I gave two details of his description ;; I named Angra Mainyu
+?+ What weapon does Aeshma carry, and what does it symbolise?
+= A bloody spear. It stands for violence and destruction.
++ I named the spear ;; I said what it stands for
 ? Who is Sraosha, and who is his chief foe?
 = Sraosha is a Yazata whose name means Obedience. He fights the daevas all day and all night, and his chief foe is Aeshma, or Wrath.
 + I said he is a Yazata, or means Obedience ;; I said he fights the daevas ;; I named Aeshma
@@ -243,6 +258,9 @@ quiz Which demon is fought in Fargard 19? | Buiti | Aeshma ;; Azi Dahaka ;; Indr
 ? What is counter-creation? Give two examples from Fargard 1.
 = Counter-creation is when Angra Mainyu makes something evil to spoil each good land that Ahura Mazda creates. For example, he made winter and a serpent in the river for Airyana Vaeja, and the locust for the plain of the Sughdhas.
 + I explained counter-creation ;; I gave two examples
+?+ Which counter-creation sins stand out to you, and why?
+= _For example:_ “Tears and wailing” and pride stand out, because we wouldn’t call them crimes today. It shows how much this society thought could be evil.
++ I named one or two of them ;; I gave a reason
 ? How does Angra Mainyu's counter-creation show the theme of evil in the Vendidad?
 = For every good land, Angra Mainyu creates something harmful, such as winter, locusts, plunder or witchcraft. This shows that evil is an attack on something good, and that it can appear in nature, in people’s behaviour and in their beliefs.
 + I said each good land is spoiled by something evil ;; I gave examples ;; I said evil appears in both nature and people
@@ -279,6 +297,9 @@ quiz Where does the earth feel its sorest grief? | At the gate of hell | At a we
 ? Matter out of place. Fargard 17 says hair combings and nail parings dropped in a crack produce daevas, and must be taken “ten paces from the faithful, twenty paces from the fire.” How does Douglas’s “matter out of place” explain this?
 = Hair and nails are harmless on the body, but once they are cut off they are neither part of the person nor separate from them. They are out of place, so they become dangerous, and must be kept away from pure things such as people, fire and water.
 + I said they have left the body where they belong ;; I explained matter out of place ;; I said they are kept away from pure things
+?+ Danger at the margins. Fargard 16 concerns bleeding after childbirth, and Fargard 10 a body “defiled by the dead.” Why are birth, blood and death treated as dangerous?
+= These are times when a person is between life and death or when something leaves the body. People were afraid of losing control at these times, so they made rules to keep everyone safe.
++ I said that they are close to life or death ;; I said that rules help people to deal with danger
 ? The labelled are expendable. Fargard 7 says a healer should first prove his skill “on worshippers of the Daevas.” What does this show about how the labelled were valued?
 = It shows that they were treated as expendable. If a patient died, only the healer’s record mattered, not the person’s life. The label had taken away their value as human beings.
 + I said their lives were treated as less important ;; I used the detail about the healer ;; I linked it to the label or stigma
@@ -303,24 +324,45 @@ quiz Which theorist best explains the purity laws? | Mary Douglas | Robert Merto
 ? Where does the word 'magic' come from, and how did sceptical writers view magicians?
 = It comes from _magikos_, the art of the _magos_, who was often linked with followers of Zoroaster. Sceptical writers saw magicians as charlatans and frauds.
 + I named _magikos_ or _magos_ ;; I said they were seen as frauds or charlatans
+?+ What could ancient Greek practitioners of magic do?
+= They could send their souls out of their bodies to talk to gods or visit the dead. They could also see the future, control the weather and drive away pollution or disease.
++ I gave one power ;; I gave a second power
+?+ List three of Pythagoras' supposed magical feats.
+= He was seen in two cities at the same hour, a river greeted him, and he bit a poisonous snake to death.
++ I gave two feats ;; I gave a third
 ? What do we learn about Pythagoras’ occult practices from Document #1?
 = He was said to have gone down into an underground chamber while his mother wrote down events for him. He came up thin and wasted, claimed to have come from Hades, and people believed that he was divine. Hermippus explains it as a trick.
 + I mentioned the underground chamber ;; I said he claimed to come from Hades ;; I said people believed him, or that Hermippus saw a trick
 ? What is bilocation, and why did it matter for a Greek sorcerer?
 = Bilocation is being in two places at once. It mattered because it was a key skill for an accomplished sorcerer: Pythagoras was said to have appeared in two cities on the same day and at the same hour.
 + I said being in two places at once ;; I said it was a key skill ;; I gave the example of Pythagoras
+?+ List the miraculous achievements of Pythagoras in Documents 2 & 3.
+= He killed a deadly snake by biting it, was in two places at once and had a golden thigh. He also predicted earthquakes, stopped plagues and winds, and calmed rivers and seas.
++ I gave two from Document 2 ;; I gave two from Document 3
 ? What is a sorcerer and what problems are there with our sources?
 = A sorcerer is a male magic professional, linked with controlling souls, purifications, incantations and binding spells. Most of our sources are written by outsiders who were hostile to them, so they may be unfair.
 + I said a male professional in magic ;; I said what sorcerers did ;; I said the sources are external and hostile
+?+ Name four negative images of sorcerers that Plato constructs.
+= They are beggars at the doors of the rich, they work for a small fee, they trick people, and they harm just and unjust people alike.
++ I gave two images ;; I gave two more
+?+ How have external Greek sources portrayed sorcerers? What things do they do? What is the tone?
+= They are shown as greedy frauds and as people who wander at night. They sell spells, curses and purifications. The tone is hostile.
++ I said how they are shown ;; I said what they do ;; I said that the tone is hostile
 ? List three key points about how Greek writers portrayed sorcerers, with one piece of evidence for each.
 = Writers show sorcerers as greedy, because Plato says that they go to the doors of the rich and work for a fee. They show them as dangerous, because they would harm “a just man or an unjust man alike”. They show them as irreligious, because Heraclitus threatens mages and night-wanderers with fire after death.
 + I gave three points ;; I gave evidence from Plato ;; I gave evidence from Heraclitus or another source
+?+ What beliefs about the occult are evident in these sources?
+= People believed that some men could control spirits, gods and the weather, and could harm others with spells. They also believed that rituals could clean away wrongs.
++ I gave one belief ;; I gave a second belief
 ? Socially constructed. Magic “was frowned upon by many” and “lies outside of normal religious ideologies.” The content says it can be hard to tell magic and religion apart. If the acts are similar, what decides which label is used?
 = The label depends on who does the act, why, and who is judging. A priest who sacrifices for the city is religious, but a beggar-priest who does so for a private fee is a sorcerer. So magic is a label more than a different kind of act.
 + I said it depends on who is judging or acting ;; I compared two similar acts ;; I said the label is socially constructed
 ? Moral entrepreneurs. Plato says beggar-priests will harm an enemy “for a small fee.” How does a powerful writer turn sorcerers into frauds?
 = Plato was a respected writer, so people took his view seriously. By pointing out that they took money and would harm anyone, he made all sorcerers look like greedy cheats. He was acting as a moral entrepreneur.
 + I said Plato had status or a public voice ;; I used the small fee, or harming enemies ;; I used the term moral entrepreneur
+?+ Strain and innovation. Beggar-priests “go to the doors of the rich” and sell their services. How might Merton explain why someone would become a sorcerer?
+= They wanted money or respect but had no normal way to get it. So they found a new way, by selling magic to rich people.
++ I said what they wanted ;; I said that they used a way that wasn’t accepted
 ? Whose voice survives? Most allusions to sorcerers are “external” and hostile. What problem does this cause for our evidence?
 = We almost never hear from sorcerers themselves. Their enemies chose what to write down, so we don’t know what sorcerers believed or why people trusted them. We should treat the evidence as one side of the story.
 + I said the sorcerers’ own voices are missing ;; I said hostile writers may be unfair ;; I said what this means for how we use the evidence
@@ -338,6 +380,9 @@ quiz What does ‘external’ mean when we describe a source? | Written by an ou
 ? What does it mean that the Greeks 'invented the barbarian'?
 = They took qualities that they thought were bad or strange in free Greeks, and projected them onto foreign peoples. This made foreigners seem to be the opposite of Greeks.
 + I said they projected bad or strange qualities onto foreigners ;; I said it made foreigners seem different from Greeks
+?+ How did the Greeks view foreign sorcery?
+= They linked it above all with the Persians, and saw it as strange, powerful and dangerous. This made foreigners look different from “normal” Greeks.
++ I mentioned the Persians or another people ;; I said how they judged it
 ? How does Herodotus portray the Persian mages?
 = Herodotus shows the mages as powerful: they poured libations to dead heroes, sacrificed white horses, buried local children alive, and tried to calm a storm. He also doubts them, because he adds that the storm may have stopped by itself.
 + I said what the mages did ;; I said they control the dead or the elements ;; I mentioned his doubt about the storm
@@ -350,9 +395,15 @@ quiz What does ‘external’ mean when we describe a source? | Written by an ou
 ? What is the nature of the beliefs from the tale of the Syrian from Palestine?
 = People believed that illness could be caused by a demon or ghost inside the body. The Syrian asked the demon where it had come from, told it to leave, and then threatened it until it came out, black and smoky.
 + I said a demon was blamed for illness ;; I described the steps, such as questions and threats ;; I described the demon leaving
+?+ How were Egyptian magicians said to gain their wisdom?
+= They lived for a long time in rooms or crypts under the ground. Pancrates was said to have spent twenty-three years there, taught by Isis.
++ I mentioned living underground ;; I gave a detail
 ? What did the sorcerer's apprentice do, and what went wrong?
 = He overheard Pancrates’ three-syllable spell and used it to make a pestle carry water. He did not know how to stop it, so it flooded the house, and when he chopped it in half he had two water-carriers instead of one.
 + I said he used a spell that he had overheard ;; I said he could not stop it ;; I mentioned the flood or the two pestles
+?+ What is the nature of the beliefs in the tale of Pankrates of Egypt?
+= An expert can make objects come alive with a few secret words. The tale also warns that magic is dangerous if you don’t fully understand it.
++ I said what the magic can do ;; I said what goes wrong or what it warns us about
 ? Group stigma. The Greeks “tended to identify the Persians as the fount of alien magic.” How does linking magic to foreigners stigmatise a whole people?
 = It turns magic from something that a person does into something that a whole nation is. Any Persian could then be thought suspicious or dangerous, whatever they had done. This is Goffman’s group stigma.
 + I said the label covers a whole people ;; I said individuals are judged for belonging to it ;; I used the term group stigma
@@ -382,12 +433,18 @@ quiz What does “invent the barbarian” mean? | Project bad qualities onto for
 ? What was the basis of Medea’s power?
 = The goddess Hecate taught her to use drugs that grow on land and in water. With these she could put out fire, stop rivers, and bind the stars and the moon.
 + I said Hecate taught her ;; I mentioned drugs, or _pharmaka_ ;; I gave an example of what they could do
+?+ Outline a step by step guide to this ritual.
+= Bathe alone in a river and put on dark clothes. Dig a round pit, sacrifice a sheep whole and pour honey for Hecate. Walk away without looking back. At dawn, put the drug on your body and weapons.
++ I began with washing ;; I put the pit and sacrifice next ;; I ended with the drug at dawn
 ? What forms of witchcraft did Medea use to defeat the dragon?
 = She called on Sleep and on Hecate, sang spells, and sprinkled drugs on the dragon’s eyes with a fresh sprig of juniper. The smell of the drug sent it to sleep.
 + I said she called on Sleep or Hecate ;; I mentioned songs or spells ;; I mentioned the drugs or juniper
 ? What forms of witchcraft did Medea use to defeat Talos?
 = She called on the Deaths, the dogs of Hades, three times with songs and three times with prayers. Then she used her hating eyes and sent phantoms to bewitch Talos, so that he scratched his ankle and his ichor flowed out.
 + I said she called on the Deaths ;; I mentioned her eyes or the phantoms ;; I said how Talos fell
+?+ What specific details about Medea’s craft do we learn from Ovid?
+= She works at full moon with loose hair and bare feet, and calls on Night and Hecate. She does things three times, and boils herbs, stones and parts of animals in a cauldron. She makes Aeson young again.
++ I said how or when she works ;; I gave some ingredients ;; I said what the magic did
 ? What types of magic and rituals does Circe use and how are they combatted?
 = Circe uses drugs mixed into food and wine, and her wand, to make men forget their homes and turn into pigs. Their minds stay human. The passage here does not show how her magic is beaten.
 + I mentioned drugs in the food ;; I mentioned the wand ;; I said the men became pigs but kept their minds
@@ -397,12 +454,21 @@ quiz What does “invent the barbarian” mean? | Project bad qualities onto for
 ? What is the nature and purpose of Simaetha's erotic magic?
 = Simaetha wants to bring back Delphis, who has not visited her for eleven days. She burns barley and bay leaves, melts a wax doll and whirls a bull-roarer, and calls on Hecate and the Moon, so that he will burn with love for her.
 + I said she wants Delphis back ;; I described two of her actions ;; I said she calls on Hecate or the Moon
+?+ What is the nature and purpose of the magic used by Canidia and her companions?
+= They starve a boy to death with food in front of him, so that his body fills with longing. Then they use his liver and marrow for a love potion to make Varus want Canidia.
++ I said what they do to the boy ;; I said that it is for a love potion
 ? How would you characterise Erictho's witchcraft?
 = Erictho’s witchcraft is horrifying. She tears pieces from corpses with her own hands and teeth, steals from wolves, and kills when she needs fresh blood. She breaks the strongest rules about the dead and about human life.
 + I said it is horrifying or extreme ;; I gave an example with corpses ;; I said she breaks society’s strongest rules
 ? Gender and stigma. Female sorcerers, or “witches,” are “far more prominent than their male” counterparts. Why might writers attach the label of witch to women in particular?
 = The writers were men in a society where women were expected to be controlled by fathers and husbands. A woman with secret knowledge and power seemed out of place, so calling her a witch explained and condemned her power.
 + I said the writers were men ;; I said powerful women broke expectations ;; I said the label condemns that power
+?+ Folk devils. Lucan’s Erictho gnaws “at the pale nails” of corpses and snatches pieces from bodies. How does Lucan turn her into a folk devil?
+= He makes her do the most disgusting things that people can imagine, with dead bodies and babies. She seems more like a monster than a person, so readers fear everything a witch stands for.
++ I gave something horrible that she does ;; I said how this makes people afraid
+?+ Who writes the witch? Medea, Circe, Simaetha, Canidia and Erictho were all written by male poets. Whose fears do these witches carry?
+= They carry the fears of men, who worried about women with power that they couldn’t control. We don’t hear what real women thought.
++ I said that they are men’s fears ;; I said what men were afraid of
 ? Strain and innovation. Simaetha uses erotic magic to win back Delphis, and Deianeira a love potion to keep Heracles. What goals were these women pursuing, and why by magic?
 = Both wanted love and a secure place with a man, which their society approved of. But women had few accepted ways to make a man stay. Merton would say that they accepted the goal but used a different route, which was magic.
 + I said the goal was love or keeping a man ;; I said women had few approved means ;; I linked it to Merton’s innovation
@@ -426,9 +492,15 @@ quiz Which witch did Lucan write about? | Erictho | Medea ;; Circe ;; Simaetha |
 ? Describe the restless dead.
 = They are stuck between the living and the dead. In Virgil, the unburied wander on the bank of the Styx for a hundred years, because Charon will not take them across until their bones are at rest.
 + I said they are stuck between two worlds ;; I mentioned Charon or the river ;; I said the unburied wait for a hundred years
+?+ Describe the nature of the ghost’s summoning and what the ghost’s visage was like.
+= The wife paid an old witch, who sent the ghost of a woman killed by violence. The ghost was thin and yellow, with bare feet, ragged clothes and grey hair full of ash over her face.
++ I said how the ghost was sent ;; I gave two details of how she looked
 ? Describe the ritual of purifying an attacking ghost.
 = The person welcomes the ghost and gives it water, bread, wine and salt, then sacrifices a piglet to Zeus. Later they sacrifice a full-grown victim, mark off the area with salt, and let the blood flow into the earth.
 + I mentioned the meal of bread, wine or salt ;; I mentioned the piglet ;; I mentioned another step, such as the blood or the salt
+?+ Where does most of the evidence for exorcism come from?
+= From Jewish and Christian writings. The idea probably came from Jewish culture.
++ I mentioned Jewish tradition ;; I mentioned Christian tradition
 ? List the steps in a typical exorcism.
 = The demon is ordered to leave but refuses. It is ordered again with threats, often in the name of someone powerful such as Solomon. It is made to give its name, and then gives a sign that it has gone, such as knocking something over.
 + I said it is ordered out, then threatened ;; I said it must give its name ;; I said it gives a sign as it leaves
@@ -438,9 +510,21 @@ quiz Which witch did Lucan write about? | Erictho | Medea ;; Circe ;; Simaetha |
 ? How did Jesus deal with the possessed man of Gerasa?
 = Jesus ordered the unclean spirit to leave and asked its name, and it answered “Legion, because we are many”. He let the spirits go into a herd of pigs, which rushed into the lake and drowned.
 + I said he ordered it out ;; I mentioned the name Legion ;; I mentioned the pigs
+?+ Describe the demon.
+= It is really many spirits, called Legion. It makes the man so strong that he breaks chains, and he lives among tombs and hurts himself. It is afraid of Jesus.
++ I said that there are many ;; I said what it does to the man
+?+ How were werewolves connected to ghosts?
+= Some stories treat a werewolf as a kind of ghost. But living sorcerers and witches could also change people into wolves.
++ I said that some were a kind of ghost ;; I said that this isn’t always clear
+?+ How does this connect to ghosts?
+= The sailor died by violence, so he became a restless ghost. He came back and killed people from the town that had stoned him.
++ I said how he died ;; I said that he came back for revenge
 ? Danger at the margins. The aôroi, biaiothanatoi, agamoi and ataphoi all died before their time, by violence, unmarried or unburied. How does Douglas explain why these ghosts were feared?
 = They did not fit where they should. They were dead, but they had not finished their lives or been properly sent away. Douglas says that things which don’t fit a category are seen as polluting and dangerous, so these ghosts were feared.
 + I said these ghosts did not fit a clear category ;; I explained Douglas’s idea ;; I used one of the four types
+?+ Liminality. For Virgil “all categories of the restless dead remain liminal.” Why are those stuck between life and death seen as dangerous?
+= They don’t belong to either world, so the normal rules don’t hold them. People were afraid of what they might do.
++ I said that they are between two worlds ;; I said why this frightens people
 ? Social control. The Selinus law sets out how to purify yourself of an attacking ghost. Why would a community write rules for dealing with ghosts?
 = A ghost could frighten a whole community, so it needed an agreed way to deal with the danger. Rules made people less afraid, told them exactly what to do, and brought the polluted person back into the group.
 + I said ghosts were a danger to the community ;; I said rules gave people control or calm ;; I said the person became pure again
@@ -473,6 +557,9 @@ quiz Who drove the werewolf of Temesa into the sea? | Euthymus | Odysseus ;; Ele
 ? How does Erictho choose and prepare her corpse?
 = She searches the battlefield among unburied soldiers and tests their lungs, because she needs one that can still speak. She chooses one with its throat cut, and drags it by a hook to her mountain cave.
 + I said she searches the unburied soldiers ;; I said she tests the lungs so that it can speak ;; I said she drags it to her cave
+?+ Analyse Erictho's necromantic ritual by breaking it down into its key components.
+= First she chooses a body with good lungs and drags it to her cave. She fills it with hot blood and a mix of strange ingredients and calls on the powers of the underworld. When the ghost won’t go in, she beats the body with a snake, and it stands up.
++ I mentioned choosing the body ;; I mentioned the ingredients or the prayers ;; I mentioned forcing the ghost back
 ? What similarities are there with Erictho's ritual?
 = Both choose a dead body and force it to stand up and speak. Both use blood and incantations, and use stronger force when the dead man does not co-operate at first.
 + I said both raise a corpse upright ;; I mentioned blood or incantations ;; I said both have to use more force
@@ -505,9 +592,21 @@ quiz Which two places are linked with reanimation? | Egypt and Thessaly | Athens
 ? Describe the intent of the curses in documents #1 and #2.
 = The first binds in return anyone who has put a curse on the writer, so it is a defence. The second asks powers to bring Cardelus to a “bed of punishment” and kill him within five days.
 + I said the first is a counter-curse ;; I said the second is meant to harm or kill Cardelus
+?+ Describe the powers that are invoked to bind.
+= Document 1 calls on Hermes, who restrains people. Document 2 calls on powers from many cultures, such as archangels, Osiris and a nymph goddess.
++ I named the power in the first curse ;; I named one in the second
+?+ Describe any interesting features in these curses.
+= The first curse protects the writer by cursing back anyone who has cursed him. The second is full of magic words, names the victim’s mother, has pictures and has some lines written upside down.
++ I gave a feature of the first ;; I gave a feature of the second
 ? Why might someone curse rival shopkeepers, and which god is called on?
 = They may have wanted to do better than the other shops, or they may have been a customer who felt cheated. The tablet calls on Hermes the Restrainer.
 + I gave a reason, such as competition or being cheated ;; I named Hermes
+?+ What is the intent of the curses in documents 3 and 4?
+= To stop rivals from doing good business. They bind the victims’ work, bodies and speech, so that they can’t win customers.
++ I said that they harm a business ;; I said what they bind
+?+ How are these similar to the previous curses?
+= They also “bind” their victims, are written on lead and call on Hermes or other powers of the underworld.
++ I gave one similarity ;; I gave a second similarity
 ? What is the evil eye and what power does it draw on or use?
 = The evil eye is a harmful look from a person full of envy. Envy fills the body with evil, which passes out through the eyes and harms the person looked at, especially children. Amulets were worn as protection.
 + I said it is a harmful look ;; I said it is powered by envy ;; I mentioned children or amulets
@@ -517,6 +616,12 @@ quiz Which two places are linked with reanimation? | Egypt and Thessaly | Athens
 ? Discuss the nature of separation curses.
 = Separation curses try to keep a person away from other lovers. The Aristocydes tablet binds him and “the women who show off to him”, so that he will never be with anyone else, and it was probably made by his partner.
 + I said they keep someone away from other lovers ;; I used Aristocydes as an example
+?+ How did the curse affect the virgin, and how was it discovered?
+= She went mad. She threw off her veil, swung her hair, gnashed her teeth and shouted the young man’s name. Saint Hilarion drove out the demon, and the curse tablets were buried under her door.
++ I described how she behaved ;; I said something about the tablets or Saint Hilarion
+?+ Discuss the nature of attraction curses.
+= They try to make somebody love the person who cast the spell. The victim can’t sleep or rest until she comes. They use force and strange objects, not kindness.
++ I said what they are for ;; I said how they affect the victim
 ? Strain and innovation. Curses were “often made between rivals in a competitive context”: in the law courts, trade, love and the circus. How might Merton explain why people turned to curses?
 = Everyone wanted to win a trial, a race, a customer or a lover, which are normal goals. But only some could succeed by approved means. Merton would say that people who felt blocked innovated, by using secret curses to reach the same goal.
 + I named an approved goal, such as winning ;; I said some people were blocked ;; I linked it to Merton’s innovation
@@ -540,6 +645,9 @@ quiz What did amulets do against the evil eye? | Drew the gaze away | Blinded th
 quiz What are the two groups of erotic curse tablet? | Separation and attraction | Public and private ;; Legal and athletic ;; Good and evil | One keeps rivals away, and one draws a lover in. | Context: Erotic Magic
 
 === 17
+?+ Choose one case from the Zoroastrian half and one from the Greek and Roman half. Which did you choose?
+= _For example:_ I chose the daevas and the witches, because both were turned into monsters by the people who wrote about them.
++ I chose one from each half ;; I gave a reason
 ? For each case, who applied the label, and why?
 = _If you chose the daevas and the witches:_ Zoroaster labelled the daevas, because he wanted people to worship Ahura Mazda alone. Male Greek and Roman writers labelled witches, because women with secret power seemed dangerous. In both cases the label came from people with authority.
 + I named who applied the label in each case ;; I gave a reason for each ;; I linked them to power or moral entrepreneurs

@@ -1,7 +1,7 @@
 # Iliad vs Troy (Year 12): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y12-il
-# Left out while Nic decides: 0.1 and T0.1 number of days and year of the war, T7.1 scene numbers (Year 12 facts to check), and the 'find the line' questions, which need the film. Only the key questions have model answers, up to ten a page
+# Left out while Nic decides: 0.1 and T0.1 number of days and year of the war, T7.1 scene numbers (Year 12 facts to check), and the 'find the line' questions, which need the film. Every other short question has a model answer
 
 === 0.1
 ? What is an epic, and why are the Iliad and Odyssey important?
@@ -54,6 +54,9 @@ quiz What does _hybris_ mean? | Excessive pride | Deep sorrow ;; Fair judgement 
 quiz What does _eleos_ mean? | Pity | Honour ;; Household ;; Friendship | It wins in the last book of the _Iliad_. | The core values
 
 === 1.0
+?+ What is the subject of the Iliad, according to the proem?
+= The anger (_mēnis_) of Achilles and the suffering that it caused. It killed many Greeks as part of the plan of Zeus.
++ I mentioned the anger of Achilles ;; I mentioned the deaths or suffering
 ? What is mēnis, and why is it the first word?
 = _Mēnis_ is wrath, but a divine, absolute anger that punishes. It is the first word because the anger of Achilles, and the harm that it does, is the subject of the whole poem.
 + I said it is a divine or absolute anger ;; I said it is the subject of the poem ;; I mentioned the harm it causes
@@ -75,12 +78,30 @@ quiz What does _eleos_ mean? | Pity | Honour ;; Household ;; Friendship | It win
 ? Why is Agamemnon's action not justified?
 = Agamemnon lost his prize because the god Apollo demanded it. Achilles was dishonoured by another man, directly and for no good reason. Agamemnon could also have waited for a new prize when Troy fell.
 + I said Apollo required Agamemnon’s loss ;; I said the insult to Achilles was unnecessary ;; I said Agamemnon could have waited
+?+ What does Achilles swear by the sceptre?
+= He swears that the Greeks will look for him one day and won’t find him. When Hektor is killing them, they will be sorry that they insulted their best fighter.
++ I said that the Greeks will need him ;; I mentioned Hektor or their regret
 ? How does Achilles respond to Agamemnon's actions?
 = He withdraws from the fighting and threatens to go home. He asks his mother Thetis to persuade Zeus to let the Trojans win until the Greeks honour him again.
 + I said he stops fighting ;; I said he asks Thetis for help ;; I said he wants the Greeks to lose for a time
+?+ Why does Achilles' withdrawal seem to reject kleos?
+= _Kleos_ comes from winning or dying in battle. If he doesn’t fight, he can’t win it.
++ I said how a hero wins _kleos_ ;; I said that he has stopped fighting
+?+ What does Achilles say to his mother about Agamemnon?
+= He says that Agamemnon has dishonoured him by taking his prize by force. He thinks that Zeus owes him honour, because his life will be short.
++ I mentioned the dishonour ;; I mentioned the prize
 ? Why is the prize so important to Achilles? What are his two lives?
 = The prize is proof of his honour: no prize, no _timē_, and so no reason to fight. He can have a long life at home without fame, or die young at Troy and have fame that never fades.
 + I said the prize proves his honour ;; I gave the long life without fame ;; I gave the short life with fame
+?+ How does Muellner define mēnis?
+= It is a rage as big as a god’s. It starts when somebody breaks the rules for sharing things out in the group, and it ends only when that order is put right.
++ I said that it is more than normal anger ;; I said what causes it or ends it
+?+ What does Ready say the proem announces?
+= Not a poem about Achilles, but a poem about his anger and what it does to both armies.
++ I mentioned his anger ;; I mentioned both armies
+?+ Why does Toohey say 'the maintenance of timē is central'?
+= A warrior’s place in his group depends on his _timē_. People can see it in his prizes, gifts and followers, so if he loses a prize, everyone doubts his worth.
++ I said that _timē_ shows his place in the group ;; I said how people see it
 quiz What is the first word of the _Iliad_? | Wrath | War ;; Honour ;; Troy | The Greek word is _mēnis_. | Wrath: the first word
 quiz Who does the bard ask to sing? | The goddess | Achilles ;; The king ;; The army | The poem opens with this request. | Proem
 quiz What is a _geras_? | A prize of honour | A funeral song ;; A royal sceptre ;; A sacred oath | Briseis is Achilles’ _geras_. | Timē and kleos
@@ -98,15 +119,33 @@ quiz What does Ready say the poem is about? | Achilles’ wrath and its effects 
 ? How does Agamemnon react to Kalkhas' remedy?
 = He is furious. He agrees to give her back to save the army, but demands another prize straight away, and this causes a new crisis.
 + I said he is angry ;; I said he agrees to return her ;; I said he demands a replacement prize
+?+ What does Chryses ask for, and what does he offer?
+= He asks for his daughter back. He offers a fine ransom and wishes the Greeks victory and a safe trip home.
++ I said what he asks for ;; I said what he offers
+?+ How does Agamemnon dishonour Chryses, and how does Apollo respond?
+= He sends the old man away with threats and says that he will keep the girl. Chryses prays, and Apollo shoots the Greeks with arrows that bring a plague.
++ I said how Agamemnon treats him ;; I mentioned the plague
 ? What insults does Achilles use, and why is the geras so important?
 = He calls Agamemnon greedy, shameless, dog-faced and a king who devours his people. A _geras_ matters because it is given by the community as a public sign of worth, so taking it breaks the system that holds the warriors together.
 + I gave two insults ;; I said the community gives the geras ;; I said taking it damages honour or the group
 ? Why does Achilles say he has no quarrel with the Trojans?
 = The Trojans have never harmed him. He only came to win satisfaction for Agamemnon and Menelaus, and now Agamemnon is threatening to take his prize.
 + I said the Trojans have not harmed him ;; I said he came for Agamemnon and Menelaus
+?+ What does timē mean in cult?
+= It means the honour that people pay to gods and heroes with rituals, such as sacrifices and athletic festivals.
++ I said that it is honour for gods or heroes ;; I gave an example of a ritual
+?+ What are Achilles' reasons for fighting at Troy?
+= He has no quarrel of his own with the Trojans. He came to win back _timē_ for Agamemnon and Menelaus.
++ I said that the Trojans hadn’t harmed him ;; I mentioned _timē_
 ? What does Achilles ask Thetis to do?
 = He asks her to beg Zeus to help the Trojans and trap the Greeks by their ships, so that Agamemnon will see how blind he was to dishonour the best of the Greeks.
 + I said she must ask Zeus ;; I said to help the Trojans or harm the Greeks ;; I said so that Agamemnon will see his mistake
+?+ What does Thetis ask Zeus, and how does he respond?
+= She asks him to let the Trojans win until the Greeks honour her son. Zeus is worried that Hera will be angry, but he nods, and his nod can’t be taken back.
++ I said what she asks for ;; I said that Zeus agrees with a nod
+?+ What three cosmic themes does Nagy link?
+= _Mēnis_ (anger), _timē_ (honour) and _akhos_ (grief).
++ I named two ;; I named the third
 ? How did Finley say honour was measured?
 = It was measured in public and in things, such as prizes, the best cuts of meat and shares of booty. It was competitive, so one man’s gain was another man’s loss.
 + I said it was public ;; I gave examples of things ;; I said it was competitive
@@ -116,6 +155,9 @@ quiz What does Ready say the poem is about? | Achilles’ wrath and its effects 
 ? What does the army's response to Chryses (1.22–23) show about what the community expects of a king?
 = The army shouts that the priest should be respected and the ransom accepted. It shows that people expect a king to respect the gods, their priests and the views of the community. Agamemnon ignores all of these.
 + I said the army wants the priest respected ;; I said a king should listen or respect the gods ;; I said Agamemnon ignores them
+?+ Explain why the loss of a géras is a loss of timē, not just of property. Use one gobbit.
+= The army gives a _geras_ to a hero to show how much it respects him. When it is taken, everybody sees that he is worth less. Achilles says that Agamemnon “has done me dishonour, and has robbed me of my prize” (1.356).
++ I said that the prize is a public sign of respect ;; I said that everyone sees the loss ;; I used a gobbit
 ? How do the gods mirror the human quarrel in Book 1? Consider Apollo's mēnis and Thetis' request.
 = Apollo is angry because his priest was dishonoured, as Achilles is angry when his prize is taken. Thetis asks Zeus to restore her son’s honour. So gods and humans both react to a loss of _timē_, and both make others suffer for it.
 + I compared Apollo’s anger with Achilles’ ;; I mentioned Thetis’ request ;; I said both are about honour
@@ -138,15 +180,33 @@ quiz What does Finley say taking Briseis states in public? | Achilles is worth l
 ? How does Odysseus use the sceptre differently with nobles and commoners?
 = With nobles he speaks gently and warns them about the king’s anger. With common soldiers he hits them with the sceptre, and tells them to listen to their betters.
 + I said he uses words with nobles ;; I said he strikes common soldiers ;; I said this shows a class difference
+?+ Why does Zeus send a false dream to Agamemnon?
+= He wants to trick Agamemnon into attacking Troy. Then the Greeks will suffer, and Achilles will get his honour back.
++ I said that it is a trick ;; I said why Zeus wants it
+?+ How does the army react to Agamemnon's test?
+= They believe him and run to the ships with a great roar, because they want to go home.
++ I said that they run to the ships ;; I said what this shows
+?+ How does Odysseus restrain the army?
+= He speaks gently to the important men, but he hits the common soldiers with the sceptre and tells them to sit down and listen to their betters.
++ I mentioned the important men ;; I mentioned the common soldiers
 ? What does Thersites say, and how is he punished?
 = Thersites says that Agamemnon is greedy, has plenty of prizes, and insulted Achilles, a better man. He tells the Greeks to go home. Odysseus beats him with the sceptre until he cries.
 + I said he calls Agamemnon greedy ;; I said he tells the army to leave ;; I said Odysseus beats him
 ? What does the Thersites scene show about Agamemnon's leadership?
 = It shows that Agamemnon cannot keep order himself: Odysseus has to use violence for him. The complaint is the same as Achilles’, so the criticism is fair, but it is silenced and not answered.
 + I said Odysseus has to act for him ;; I said the complaint is similar to Achilles’ ;; I said this shows weak leadership
+?+ How do Diomedes and Nestor speak to Agamemnon in Book 9?
+= Diomedes tells the king openly that he is being foolish, and says that this is allowed in assembly. Nestor tells him politely that a king should listen as well as speak.
++ I described how Diomedes speaks ;; I described how Nestor speaks
 ? What happens at the meeting in Book 14?
 = Agamemnon wants to give up and sail away. Odysseus angrily rejects this as shameful. Diomedes suggests that, although they are wounded, they should go to the field and encourage the men, and everyone agrees.
 + I said Agamemnon wants to flee ;; I said Odysseus objects ;; I gave Diomedes’ advice
+?+ What does Agamemnon propose in Book 14?
+= He wants to launch the ships and escape by night. He says that there is no shame in running from ruin.
++ I said that he wants to leave ;; I gave his reason
+?+ How does Odysseus reproach Agamemnon?
+= He says that this is “wretched talk” and that Agamemnon should lead cowards, not them. He tells him to be quiet before the soldiers hear.
++ I said that he insults or criticises him ;; I gave a detail
 ? How does Aristotle use Agamemnon as an example of a Homeric king?
 = Aristotle says that Agamemnon had to put up with abuse in the assembly, but had the power of life and death in battle. So a Homeric king had to win support by persuasion, except in war.
 + I said he could be abused in assembly ;; I said he had full power in battle
@@ -156,6 +216,9 @@ quiz What does Finley say taking Briseis states in public? | Achilles is worth l
 ? What does the stampede to the ships (2.142–154) tell us about Agamemnon as a leader?
 = It shows that he has misjudged his army. He expects them to refuse to leave, but they run for the ships at once, so he has lost touch with how they feel, and has little real control.
 + I said he misjudged his men ;; I said they ran at once ;; I said he lacks control or respect
+?+ Compare Odysseus' treatment of “men of birth or rank” with his treatment of “some common soldier” (2.188–210). What values does this reveal?
+= He reasons with men of rank, but hits and insults common soldiers and calls them worthless. This shows that people were valued by birth, and that one king should rule over everyone.
++ I described both treatments ;; I said what this shows about rank ;; I mentioned obeying one king
 ? Thersites and Achilles make the same criticism of Agamemnon. Why is one heard and the other beaten?
 = Achilles is a king, the best fighter and the son of a goddess, so the community listens to him. Thersites is a commoner without status. In this society, who is speaking matters more than whether the words are true.
 + I said Achilles has high status ;; I said Thersites is a commoner ;; I said status matters more than truth
@@ -178,6 +241,9 @@ quiz What does Shay call the harm done by a leader who betrays “what’s right
 ? What do both sides pray for, and why does the duel add futility?
 = Both sides ask Zeus to kill whoever is to blame for the war, and even the Trojans know that this is Paris. But he survives, and Helen herself despises him, so the war goes on for a man whom nobody wants to defend.
 + I said they pray for the guilty man to die ;; I said the Trojans blame Paris ;; I said why the war seems pointless
+?+ How is Paris described as he challenges the Greeks?
+= He steps out like a champion, with a panther skin, a bow, a sword and two spears. He looks like a god, but he runs away as soon as he sees Menelaus.
++ I described how he looks ;; I mentioned his fear
 ? What happens in the duel?
 = Paris’ spear does not go through Menelaus’ shield. Menelaus’ sword breaks on Paris’ helmet, so he drags him by the helmet strap. Aphrodite breaks the strap, hides Paris in mist and carries him to his bedroom.
 + I described how the weapons fail ;; I said Menelaus was winning ;; I said Aphrodite rescues Paris
@@ -210,12 +276,27 @@ quiz How do most Trojans feel about Paris? | They hate him | They admire him ;; 
 ? What parallel is created between Paris and Agamemnon?
 = Both men refuse to give up a woman although their community wants them to, and both cause many deaths by doing so.
 + I said both refuse to return a woman ;; I said both ignore their community ;; I said both cause deaths
+?+ What does Antenor argue?
+= The Trojans should give Helen and her treasure back. They have broken their oath, so nothing will go well for them if they keep fighting.
++ I said that he wants to give Helen back ;; I mentioned the oath
+?+ What does Paris offer, and how do the Greeks respond?
+= He offers the treasure and some of his own, but not Helen. Diomedes refuses, because the Trojans are already close to ruin.
++ I said what Paris offers ;; I said that the Greeks refuse
 ? How does Menelaus express Zeus' promise in terms of justice?
 = Menelaus says that Zeus Xenios, who protects guests and hosts, will destroy Troy because the Trojans broke the laws of guest-friendship. So the fall of Troy will be a punishment that they deserve.
 + I named Zeus Xenios ;; I said the Trojans broke guest-friendship ;; I said the fall of Troy is a just punishment
+?+ What does Menelaus say as he kills Peisander?
+= He says that the Trojans have no respect for Zeus, who protects guests. They stole his wife when they were his guests, so Zeus will destroy their city.
++ I mentioned the broken guest laws ;; I said that Zeus will punish them
+?+ What did Dodds argue about Zeus and justice?
+= He said that nothing in the story shows that Zeus cares about justice. The gods act because of favourites, grudges and bargains.
++ I said that Zeus doesn’t care about justice ;; I said why the gods act
 ? How did Lloyd-Jones argue against Dodds?
 = Lloyd-Jones says that Zeus does uphold a moral order: he punishes broken oaths and crimes against xenia. The fall of Troy pays for Paris’ crime, even if the punishment comes late and falls on everyone. Dodds had said that Zeus does not care about justice.
 + I gave Dodds’ view ;; I said Lloyd-Jones thinks Zeus upholds a moral order ;; I used Troy as his example
+?+ What does Farron argue about the gods' morality?
+= The gods behave worse than the humans. Zeus rules because he is stronger, so people have to live by their own moral rules.
++ I said that the gods are worse than humans ;; I mentioned force or the human code
 ? How does Pratt read the divine council of Book 4?
 = Pratt says that it shows the gods are amoral, because they trade cities over personal grudges. Justice is left to humans, who keep or break their own oaths.
 + I said the gods act from grudges ;; I said justice is left to humans
@@ -238,12 +319,18 @@ quiz What does Diomedes say about Paris’ offer? | No one should accept it | It
 ? What does Glaucus compare the generations of men to?
 = He compares them to leaves. The wind scatters some, and new ones grow in spring, so one generation of men ends as another begins.
 + I said leaves ;; I said generations come and go in the same way
+?+ What exchange do Glaucus and Diomedes make?
+= They swap armour as a sign of friendship. Glaucus gives gold armour worth a hundred oxen, and Diomedes gives bronze worth nine.
++ I said that they swap armour ;; I said that it isn’t an equal swap
 ? What does the 'gold for bronze' exchange suggest about Troy?
 = Glaucus gives gold for bronze, which is a terrible bargain. In the same way, Troy has given up peace, and is risking the whole city, for Helen.
 + I said it is a very bad exchange ;; I compared it to Troy keeping Helen ;; I said what Troy is risking
 ? How do Ajax and Hector part?
 = They stop because night is falling. They exchange gifts, a sword from Hector and a belt from Ajax, so that people will say that they fought hard but parted as friends.
 + I said they stop at nightfall ;; I said they exchange gifts ;; I said they part as friends
+?+ Why does Agamemnon refuse mercy to Adrastus?
+= He wants revenge on all the Trojans. He says that none of them should live, not even unborn babies.
++ I mentioned revenge ;; I said that no Trojan should live
 ? How does Adrastus beg for his life, and what happens to him?
 = He clasps Menelaus’ knees and offers a ransom. Menelaus is about to spare him, but Agamemnon says that no Trojan should live, not even an unborn child, and kills him with a spear.
 + I said he begs and offers a ransom ;; I said Menelaus nearly agrees ;; I said Agamemnon kills him
@@ -274,6 +361,9 @@ quiz What did poor treatment of a guest risk? | The anger of Zeus | The loss of 
 ? What does Hektor's name mean, and what keeps him fighting?
 = His name means Protector. He keeps fighting because of _aidōs_: he feels an obligation to his family and city, and would be ashamed before the Trojans if he held back.
 + I said it means Protector ;; I named aidōs or shame ;; I mentioned family or city
+?+ What does Hektor's meeting with his family show?
+= It shows what the Trojans are fighting for: their wives, children and homes. It also shows that he has to choose between his family and his duty.
++ I said what the Trojans are fighting for ;; I mentioned his choice or his duty
 ? Why does Hector refuse to stay away from the fighting?
 = He would be ashamed before the Trojans and their wives if he hid like a coward. He has also learned always to fight at the front, to win glory for his father and himself.
 + I said he would feel shame ;; I said he wants glory for his father and himself ;; I said he has learned to fight at the front
@@ -346,6 +436,12 @@ quiz What is a _locus classicus_? | A classic example | A place of worship ;; A 
 ? Why is Diomedes compared to a lion?
 = A wounded lion fights more fiercely. When Pandarus’ arrow wounds Diomedes, his rage is tripled, and he tears into the Trojans like a lion among sheep. The lion was also a symbol of a great warrior.
 + I mentioned the wounded lion ;; I said his rage or strength grows ;; I said the lion stands for a great warrior
+?+ How is Diomedes described in his aristeia?
+= He is like a winter flood that sweeps everything away and like a wounded lion. Athena gives him three times his courage.
++ I gave one comparison ;; I mentioned Athena’s help or his strength
+?+ How does Pandarus die?
+= He boasts that he has hit Diomedes. Then Diomedes throws his spear and Athena guides it into his face, through his teeth and tongue.
++ I said that Diomedes’ spear hits him in the face ;; I mentioned Athena
 ? Why does Diomedes attack Aphrodite, and what does he say to her?
 = He knows that Aphrodite is not a goddess of war, and Athena has told him that he may strike her. He tells her to leave battle to others and to be content with tricking women.
 + I said she is a gentle goddess, not a warrior ;; I mentioned Athena’s permission ;; I said he tells her to leave the battle
@@ -382,6 +478,12 @@ quiz What is a paragon? | A model of excellence | A trusted squire ;; A shameful
 ? How does Patroclus die, and who is responsible?
 = Patroclus ignores Achilles’ advice and drives on to the walls. Apollo stuns him and strips off his armour, Euphorbus wounds him, and Hector kills him. All three share responsibility, and so does Patroclus for going too far.
 + I said Apollo strikes first ;; I named Euphorbus and Hector ;; I mentioned that Patroclus went too far
+?+ How does Patroclus rout the Trojans?
+= He cuts off the Trojans as they run away and kills them between the ships, the wall and the river. The horses of Achilles jump the trench as he hunts for Hector.
++ I said that he cuts them off ;; I gave another detail
+?+ What happens when Patroclus charges a fourth time?
+= Apollo comes hidden in mist, hits him on the back and knocks off his helmet. He is dazed. A Trojan wounds him, and then Hector kills him with a spear in the belly.
++ I said what Apollo does ;; I said how Hector kills him
 ? Why did Hector overstep the mortal mark?
 = He stripped Patroclus’ body and put on armour that was made for the son of a goddess. He was only the son of mortals, so he acted as if he were more than he was.
 + I said he took the armour ;; I said it belonged to the son of an immortal ;; I said he was only mortal
@@ -427,18 +529,42 @@ quiz According to Griffin, when is a hero most god-like? | When he is closest to
 ? What two arguments does Phoinix use, and what is the Meleagros story?
 = He appeals to Achilles’ love and duty to him, and then tells the story of Meleagros. Meleagros was also angry and refused gifts, and helped his people only when it was too late to receive them.
 + I mentioned affection or duty ;; I told the main point of Meleagros’ story ;; I said it is a warning to Achilles
+?+ Why does Achilles refuse the gifts?
+= Agamemnon took his prize and cheated him, so he doesn’t trust him. He says that no gifts are enough until Agamemnon pays for the shame he caused.
++ I said that Agamemnon cheated him ;; I mentioned the shame
 ? What does Ajax accuse Achilles of?
 = Ajax says that Achilles is proud and pitiless. He has forgotten his comrades’ love and is letting them die because of one girl, although he is being offered seven.
 + I said he is pitiless or proud ;; I said he has forgotten his comrades
+?+ Why does Achilles refuse to be a 'mercenary'?
+= If he takes the gifts, he agrees that Agamemnon is above him and is paying him to fight. He wants to fight for honour, not for pay.
++ I said that he would have to give in to Agamemnon ;; I said that he won’t fight for pay
+?+ Why does Achilles say possessions are not worth his life?
+= He can win more possessions, but he has only one life. And brave men and cowards now get the same _timē_, so there is no reason to risk it.
++ I said that a life can’t be replaced ;; I said that the brave and the coward get the same
 ? What is kleos aphthiton, and how is it linked to the Iliad itself?
 = _Kleos aphthiton_ is “undying glory”. The _Iliad_ itself gives Achilles this glory, because people are still hearing about him in the poem.
 + I translated it ;; I said the poem itself is his glory
+?+ What does Adam Parry say Achilles is trying to express?
+= He is questioning the whole system of honour and gifts. But he has only the words of that system, so he can’t quite say what he means.
++ I said that he questions the system ;; I said that he doesn’t have the words
+?+ How does Wilson read the quarrel?
+= It is about who makes the rules for sharing out _timē_. Achilles still wants _timē_, but he won’t accept payment from Agamemnon as if he were a lesser man.
++ I said that it is about sharing out _timē_ ;; I said why he refuses the offer
+?+ What is Phoinix's allegory of Atē and the Prayers?
+= Ruin (_Atē_) runs ahead and hurts people, and the slow, lame Prayers come after to heal them. If you refuse the Prayers, Ruin follows you. It is a warning to Achilles.
++ I said what Ruin and the Prayers do ;; I said that it is a warning
+?+ Why does Plato object to Achilles as a model?
+= Achilles takes gifts and ransoms, and he doesn’t respect the gods or the dead. Plato thinks that young people will copy him.
++ I gave a bad thing that Achilles does ;; I said that it’s a bad example for the young
 ? Why does it matter that Odysseus repeats Agamemnon's words exactly, but leaves out “let him yield to me”?
 = If Achilles heard those words, he would know that Agamemnon still wants to be treated as the greater man, and that it is not a real apology. Leaving them out shows that Odysseus is clever, and knows what the real problem is.
 + I said the words show that Agamemnon wants to be superior ;; I said it is not a true apology ;; I said it shows Odysseus’ skill
 ? Explain Achilles' claim that “the coward and the brave man win like honour”. What has broken in the system of timē?
 = Achilles has fought hardest, but Agamemnon took his prize. If brave men and cowards end with the same honour and the same death, then honour no longer rewards what a man does. The link between effort and _timē_ is broken.
 + I said honour should reward bravery ;; I said Agamemnon took his prize ;; I said the link has been broken
+?+ How does Phoinix use myth (Meleager) as a moral paradigm? Why might this mirror how the Greeks used the Iliad itself?
+= Meleager stayed angry and wouldn’t fight, and when he came back it was too late to get his gifts. Phoinix wants Achilles to learn from him. The Greeks used the _Iliad_ in the same way, as stories about how to live.
++ I said what Meleager did ;; I said what Achilles should learn ;; I made a link with how the Greeks used the _Iliad_
 ? Plato thought Achilles a bad model for the young. Using Book 9, argue for or against Plato's view.
 = _If you argue for Plato:_ Achilles lets his own friends die because of a personal insult, and will not give in even when Ajax and Phoinix plead with him, so he is a poor example of self-control. _If you argue against:_ he asks an important question about fairness, and stands up to a greedy leader.
 + I made a clear argument for or against ;; I used evidence from Book 9 ;; I linked it to what young people might learn
@@ -488,6 +614,9 @@ quiz Who persuades Poseidon to give way? | Iris | Athena ;; Thetis ;; Hera | She
 ? How is Zeus deceived?
 = Hera comes to him with the power of the belt. He is overcome with desire, sleeps with her, and is then sent into a deep slumber by Sleep, so that he does not see what is happening in the battle.
 + I said Hera seduces him ;; I said Sleep makes him sleep ;; I said he misses the battle
+?+ What happens in the comic Battle of the Gods?
+= Athena knocks down Ares and Aphrodite, and Hera boxes Artemis’ ears. It gives a short break from the killing.
++ I gave one event ;; I said why it is there
 ? How do the gods behave in their quarrel, and how does Zeus react?
 = They behave like squabbling children: Athena knocks Ares down with a stone and laughs. Apollo refuses to fight over “wretched mortals”. Zeus finds it all funny.
 + I described their fighting ;; I mentioned Apollo’s refusal ;; I said Zeus laughs
@@ -541,9 +670,15 @@ quiz What is ‘double motivation’? | A god and a human both cause an act | Tw
 quiz What does Agamemnon do as well as blaming the gods? | He pays compensation | He leaves Troy ;; He gives up his sceptre ;; He challenges Achilles | He accepts the consequences. | E. R. Dodds
 
 === 8.1
+?+ How does Achilles reveal himself to the Trojans?
+= He stands at the ditch with fire around his head and roars. The Trojans are so frightened that they retreat, and he gets Patroclus’ body back.
++ I mentioned the fire or the roar ;; I said what the Trojans do
 ? What drives Achilles back into battle?
 = Grief and rage at Patroclus’ death drive him. He wants to kill Hector in revenge, and does not care that he will die soon afterwards.
 + I named Patroclus’ death ;; I said he wants revenge on Hector ;; I said he accepts his own death
+?+ How does Achilles accept his fate?
+= He gives up his anger with Agamemnon. He will kill Hector and then accept death whenever the gods decide.
++ I said that he lets go of his old anger ;; I said that he accepts death
 ? What is the effect of Achilles' shout?
 = Three times he shouts, with Athena’s help and fire around his head, and three times the Trojans panic. They fall back, and the Greeks can bring Patroclus’ body to safety.
 + I said the Trojans panic or retreat ;; I said Patroclus’ body is saved
@@ -553,24 +688,48 @@ quiz What does Agamemnon do as well as blaming the gods? | He pays compensation 
 ? How does Achilles shift away from humanity in Book 19?
 = He cares only about killing, takes no interest in the gifts, and refuses to eat. Athena has to feed him with nectar and ambrosia, the food of the gods, and he is described with images of fire.
 + I said he refuses food ;; I said he cares only for killing ;; I mentioned nectar and ambrosia, or fire
+?+ Why does Achilles refuse to eat?
+= He is full of grief and wants only revenge. He thinks that it’s wrong to eat while his dead friends lie on the ground.
++ I mentioned grief or the dead ;; I mentioned revenge
 ? How has Achilles changed by Book 21?
 = He used to show mercy: he had once ransomed Lycaon back to his parents. Now he kills him when he begs, and takes twelve Trojans alive to be sacrificed.
 + I said he once spared or ransomed Lycaon ;; I said he now refuses mercy ;; I mentioned the twelve Trojans
+?+ How do the gods react to Achilles' aristeia?
+= They have to step in more than ever. The river attacks him, and Hephaistos saves him by burning its water with fire.
++ I mentioned the river ;; I mentioned Hephaistos
+?+ What does the river say to Achilles?
+= It says that its water is full of bodies and can’t flow to the sea. It asks him to stop, or to kill on the plain instead.
++ I mentioned the bodies in the water ;; I said what the river asks for
 ? How does the lion simile show Achilles' change?
 = Achilles says that there can be no oaths between lions and men, so he compares himself to a wild beast. He rejects the rules of civilised people, and even wishes that he could eat Hector raw.
 + I said he compares himself to a lion ;; I said he rejects oaths or rules ;; I mentioned the wish to eat Hector
 ? What oath does Hector ask for, and how does Achilles reply?
 = Hector asks them both to swear that the winner will return the loser’s body. Achilles refuses, because lions and men, or wolves and lambs, make no agreements.
 + I said the winner should return the body ;; I said Achilles refuses ;; I used his comparison
+?+ How is Hector deceived, and how does he die?
+= Athena makes him think that his brother Deiphobus is beside him. When he sees that he is alone, he charges, and Achilles puts a spear through his neck.
++ I said how Athena tricks him ;; I said how he dies
 ? What does Weil say is the true subject of the Iliad?
 = Weil says that it is force. Force turns people into things, most clearly when it makes them corpses, and it harms the winner as well as the loser.
 + I said force ;; I said it turns people into things
+?+ How does Shay compare Achilles to veterans?
+= Some soldiers went “berserk” after a close friend died. Like Achilles, they didn’t eat or rest, killed prisoners, harmed the dead and stopped caring about their own lives.
++ I said that both lost a friend ;; I gave something that they both did
+?+ How does Achilles' motive for fighting change between Book 9 and Book 18?
+= In Book 9 he cares about his honour and refuses to fight. In Book 18 he goes back only because Patroclus is dead and he wants revenge on Hector.
++ I gave his reason in Book 9 ;; I gave his reason in Book 18
 ? Explain the double meaning of Athena feeding Achilles with nectar and ambrosia (19.352–354).
 = It shows that he is still human, because his body needs food. But nectar and ambrosia are what the gods eat, so it also suggests that he is moving away from human beings.
 + I said he still needs food like a human ;; I said it is the food of the gods ;; I said he is moving away from humanity
+?+ Why is the killing of Lycaon a turning point for the value of mercy in the poem?
+= Before, he took a ransom for Lycaon and let him live. Now he kills him when he begs. This shows that his anger has pushed out all mercy.
++ I said what he did before ;; I said what he does now ;; I said what this shows
 ? Compare the duel agreement of 7.76–91 with Achilles' answer at 22.261–267. Which values does Achilles reject?
 = In Book 7 the fighters agree that the winner will give back the loser’s body, which shows respect for the dead and trust between enemies. Achilles rejects this in Book 22. He gives up oaths, shame and pity, which are the values that make war human.
 + I described the agreement in Book 7 ;; I said Achilles refuses it ;; I named a value he rejects, such as aidōs or pity
+?+ Weil says the Iliad treats victor and victim with the same pity. Does the death of Hector support her reading?
+= _For example:_ Yes. We see Hector tricked, alone and begging, so we pity him. But Achilles isn’t happy either, because he is full of pain and will die soon too.
++ I took a side ;; I gave evidence about Hector ;; I said something about Achilles
 quiz Who makes Achilles’ new armour? | Hephaestus | Ares ;; Athena ;; Apollo | Thetis asks him for it. | Book 18: Achilles revealed
 quiz What surrounds Achilles’ head when he shouts? | Fire | Mist ;; Eagles ;; Water | The Trojans retreat in terror. | Book 18: Achilles revealed
 quiz What does Thetis tell Achilles? | He will die soon after Hector | He will be king of Troy ;; He can save Patroclus ;; He must leave Troy at once | He says that he wishes he could die immediately. | Book 18: Achilles revealed
@@ -587,27 +746,48 @@ quiz What does Shay compare Achilles with? | Veterans in a “berserk” state |
 ? How do the gods intervene in Book 24?
 = Apollo protects Hector’s body and tells the gods that Achilles has no pity. Zeus sends for Thetis, so that she can tell Achilles to accept a ransom, and sends Iris to Priam. Hermes guides Priam to Achilles.
 + I mentioned Apollo ;; I mentioned Zeus’ orders ;; I mentioned Iris or Hermes
+?+ How does Achilles treat Hector's body, and what do the gods decide?
+= He drags it three times around Patroclus’ mound every day and leaves it in the dust. Apollo protects the body, and Zeus decides that Achilles must take a ransom and give it back.
++ I said what Achilles does ;; I said what Zeus decides
 ? How does Priam move Achilles?
 = Priam kneels and kisses the hands that killed his sons, and asks Achilles to remember his own father. Achilles weeps, takes pity on him and lifts him up.
 + I said Priam kisses his hands ;; I said he reminds Achilles of his father ;; I said Achilles weeps or feels pity
 ? What are the two jars, and why does Achilles think of his father?
 = One jar holds evils and the other blessings. Some people receive a mixture and others only evils, so every human life has some suffering. Achilles thinks of Peleus because he, like Priam, will be an old man who has lost his son.
 + I described the two jars ;; I said all humans suffer ;; I linked Peleus with Priam
+?+ How does Achilles agree to release Hector's body?
+= He says that he has already decided, because Zeus ordered it, and he warns Priam not to push him. Then he puts the body on a bier and gives it back.
++ I mentioned Zeus or his warning ;; I said that he gives the body back
 ? How does Achilles regain his humanity?
 = He sees his own father in Priam, and they weep together. He gives back Hector’s body, cooks a meal and shares it, and grants a truce for the funeral. He accepts death and grief as part of being human.
 + I said he feels pity for Priam ;; I mentioned the body, meal or truce ;; I said he accepts human mortality
 ? Why does Macleod see Book 24 as the moral climax?
 = Macleod says that pity grows out of shared suffering. Achilles and Priam are enemies, but each understands the other’s loss, and the audience learns to pity both sides.
 + I said pity comes from shared suffering ;; I mentioned Achilles and Priam ;; I mentioned the audience
+?+ How does Kim trace Achilles' change?
+= His rage makes him pitiless and cuts him off from other people. When he and Priam share their grief, his pity comes back and is stronger than his anger.
++ I said that he begins without pity ;; I said that shared grief brings it back
+?+ How does the epic absorb the women's laments, according to Murnaghan?
+= The laments criticise war, but the poem uses the tears to honour Hector. They become part of his _kleos_.
++ I said that the laments criticise war ;; I said that they add to Hector’s glory
+?+ How does Achilles speak like a mourner in Book 24?
+= He talks about the pain that war brings to people and never about his own _kleos_.
++ I said that he talks about loss ;; I said that he doesn’t mention glory
 ? Why does Redfield stress that the poem ends with a funeral?
 = The poem ends with grief and a proper burial, not with a victory. The funeral puts back the customs that war and Achilles’ rage had broken, and brings the community together.
 + I said it does not end with a victory ;; I said the funeral restores order ;; I mentioned the community
+?+ Why is it significant that Apollo, not a mortal, accuses Achilles of lacking aidōs?
+= Apollo is a god, so his words carry more weight than a man’s. It shows that Achilles has gone past the limits that even the gods accept.
++ I said why a god’s words matter more ;; I said that Achilles has gone too far
 ? How does Priam use the memory of Peleus to move Achilles? Which value is he appealing to?
 = Priam asks Achilles to think of his father Peleus, who is also old and waiting for his son. He is appealing to pity (_eleos_), and to the respect that is owed to fathers and suppliants.
 + I said he compares himself with Peleus ;; I named pity ;; I explained how this moves Achilles
 ? Explain why the shared meal matters. Compare it with Achilles' refusal to eat in Book 19.
 = In Book 19 Achilles refused to eat, because he cared only for revenge, and this cut him off from other people. In Book 24 he cooks and eats with his enemy, so he has joined human life again.
 + I said he refused food in Book 19 ;; I said he eats with Priam in Book 24 ;; I said it shows his return to humanity
+?+ Achilles warns Priam not to push him further (24.560–570). What does this show about how complete his change is?
+= His change isn’t complete. He feels pity now, but his anger is still close, and he knows that he could still kill Priam.
++ I said that the change isn’t complete ;; I gave evidence
 ? Compare the ransom scenes of Book 1 (Chryses) and Book 24 (Priam). How does the Iliad's ending answer its beginning?
 = In Book 1 a father, Chryses, begs for his child, and Agamemnon insults him and refuses the ransom. In Book 24 another father begs, and Achilles pities him and accepts. The poem moves from refusal and wrath to pity.
 + I compared the two fathers ;; I said Agamemnon refuses and Achilles accepts ;; I said what has changed by the end
@@ -621,18 +801,30 @@ quiz What do both of Zeus’ jars hold? | Things given to mortals | Food for the
 quiz What does Warwick say Achilles never mentions in Book 24? | His own glory | His father ;; The gods ;; The war | He speaks like a mourner. | Celsiana Warwick
 
 === 10.1
+?+ What does Helen tell Priam from the walls?
+= She tells him who the Greek leaders are, such as Agamemnon.
++ I said that she names the Greek leaders ;; I gave an example or a detail
 ? What is Helen weaving, and why is it significant?
 = Helen is weaving a great cloth that shows the battles between the Trojans and Greeks. It is significant because she is telling the story of the war in cloth, as the poet does in song.
 + I said she weaves the battles ;; I compared her with the poet
+?+ How does Helen feel about her past?
+= She is sorry and ashamed. She wishes that she had died before she left her daughter and friends, and calls herself a “dog-face”.
++ I said that she is ashamed ;; I gave evidence
 ? How does Helen describe herself and Paris to Hector?
 = She calls herself a dog and a source of evil, and wishes that she had died at birth. She despises Paris because he has no sense or shame.
 + I said how she describes herself ;; I said how she describes Paris
 ? Why does Andromache ask Hector not to fight?
 = Achilles killed her father and brothers, and her mother is dead too, so Hector is all the family that she has. If he dies, she will be a widow and her son an orphan.
 + I said she has lost her family ;; I said Hector is everything to her ;; I mentioned a widow or an orphan
+?+ Why does Hector reject Andromache's request?
+= He feels pity for her, but he has a duty to the Trojans and to his father.
++ I mentioned his duty ;; I mentioned the Trojans or his father
 ? Why does Briseis mourn Patroclus?
 = Patroclus was the only one who was kind to her. He promised to make her Achilles’ lawful wife.
 + I said he was kind ;; I mentioned his promise
+?+ How does Andromache imagine her son's future?
+= He will be an orphan with nobody to protect him. Other people will push him away from their feasts.
++ I said that he will be an orphan ;; I gave a detail
 ? What does Helen say about Hector in her lament?
 = She says that Hector never spoke unkindly to her and stopped others from insulting her. Now nobody in Troy is kind to her.
 + I said Hector was kind or protected her ;; I said she is now alone
@@ -642,15 +834,30 @@ quiz What does Warwick say Achilles never mentions in Book 24? | His own glory |
 ? How are women the 'currency' of male competition, according to Hall?
 = Men compete for status by winning, taking and giving away women, such as Chryseis and Briseis. So the women work like money that shows how much a man is worth.
 + I said men gain status through women ;; I used Chryseis or Briseis
+?+ What two kinds of kleos does Warwick describe?
+= A male kind, which men win by killing and dying, and a female kind, which comes from weaving, children and keeping life going.
++ I described the male kind ;; I described the female kind
+?+ How are women's lives limited, according to Monsacré?
+= They stay in the house or on the walls and do women’s work, such as weaving. Men swap them as signs of status.
++ I said where they stay or what they do ;; I said that men swap them
+?+ How does Arthur read Book 6 as a divided world?
+= There is a world of men, where heroes swap gifts, and a world of home and family inside Troy. Hector goes between them and doesn’t fully belong to either.
++ I described both worlds ;; I said where Hector fits
 ? In Book 1, Chryseis and Briseis never speak. What does this show about the value placed on women in the heroic system of timē?
 = Their silence shows that in the system of _timē_ they count as prizes, not as people. The men argue about what the women are worth to them, and nobody asks what the women want.
 + I said they are treated as prizes ;; I said nobody asks what they want ;; I linked it to men’s honour
 ? Compare Hector's reasons for fighting (6.440–446) with Andromache's reasons for him to stay (6.407–432). Which values clash?
 = Hector fights because of shame before the Trojans and to win glory for his father and himself. Andromache wants him to stay because he is her whole family, and their son needs him. Public honour clashes with care for the family.
 + I gave Hector’s reasons ;; I gave Andromache’s reasons ;; I named the clash between honour and family
+?+ Why might Homer give Briseis her only speech as a lament for Patroclus, not for her own losses alone?
+= Patroclus was kind to her, so we see how rare kindness was for a captive. Her lament also lets us see all that she has lost, and she can say it only because a hero has died.
++ I mentioned that Patroclus was kind ;; I said what we learn about her or other captives
 ? Helen says Zeus made them topics of a singer's tale. How does this connect to kleos?
 = _Kleos_ is what people say about you after you are dead. Helen knows that she will be remembered in songs, but for the suffering that she caused. So fame may last for ever, and still not be something that a person wants.
 + I explained kleos ;; I said Helen will be remembered in song ;; I said her fame is unhappy
+?+ Warwick says female lament offers a critique of male warrior values. Using two laments, do you agree?
+= _For example:_ Yes. Andromache sees that her son will suffer as an orphan, and Briseis cries for the kindest man she knew. Both show what a hero’s glory costs other people.
++ I took a side ;; I used one lament ;; I used a second lament
 quiz What does Priam call Helen? | “Dear child” | “Dog-face” ;; “False queen” ;; “Daughter of Zeus” | He blames the gods, not her. | Helen within the walls
 quiz Who forces Helen to go to Paris after the duel? | Aphrodite | Hera ;; Hecuba ;; Hector | She threatens Helen when she resists. | Helen within the walls
 quiz What is Helen doing when Iris finds her? | Weaving | Singing ;; Praying ;; Sleeping | The cloth shows the battles of the war. | Helen at the loom
@@ -707,6 +914,9 @@ quiz What was happening when the film was released? | The Iraq War | The Second 
 ? Why does Winkler say complaining about faithfulness is a dead end?
 = A film-maker who adapts a book becomes a new author, not a translator. Myths have always changed with each teller, so it is more useful to ask why something was changed.
 + I said the film-maker is a new author ;; I said myths always change
+?+ Choose one of the four moves (kept, changed, cut, added). Give an example from the film and a reason for it.
+= _For example:_ Changed: in the film Patroclus is Achilles’ young cousin. This gives a modern audience a simple reason for Achilles’ grief.
++ I named one of the four moves ;; I gave an example from the film ;; I gave a reason
 quiz What is the _last_ part of a good comparison point? | The reason | The aspect ;; The line reference ;; The title | It explains why the film kept, changed, cut or added something. | Similarity, difference, reason
 quiz Which is one of Petersen’s main patterns of change? | No gods appear and act | All of the heroes survive ;; The story has no villains ;; The war lasts longer | Others are romance, and a war about power. | Similarity, difference, reason
 quiz What should you do before you quote a line from the script? | Check it against the film | Translate it into Greek ;; Shorten it ;; Ask who the actor was | Some lines were changed on set. | The limits of your sources
@@ -732,6 +942,9 @@ quiz What was the Epic Cycle? | Lost epics about the rest of the war | Homer’s
 ? List three ways the gods act in the Iliad. Do they excuse the humans?
 = Apollo sends the plague, Aphrodite rescues Paris, and Athena tricks Hector. The gods do not excuse the humans, who still make their own choices and pay for them.
 + I listed three actions ;; I said humans are still responsible
+?+ How does Aphrodite rescue Paris?
+= She breaks the strap of his helmet, hides him in mist and puts him down in his own bedroom.
++ I mentioned the strap or the mist ;; I said where she takes him
 ? What does Achilles do to Apollo's statue, and what happens to him?
 = He climbs the statue of Apollo at the temple on the beach, and cuts off its head. Nothing happens to him, which suggests that in the film the gods do not act.
 + I said he beheads the statue ;; I said he is not punished ;; I said what this suggests
