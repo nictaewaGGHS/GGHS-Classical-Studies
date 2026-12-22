@@ -63,6 +63,9 @@ def parse(text):
             unit.setdefault('glossary', []).extend(split2(line[10:])); continue
         if line.startswith(('@key ', '@key-check ', '@key-skip ')):
             unit.setdefault('keylines', []).append(line); continue
+        if line.startswith('@minigame '):  # section | address, from the unit folder | name | one line about it
+            f = [x.strip() for x in line[10:].split('|')]
+            unit.setdefault('minigames', {})[f[0]] = f[1:]; continue
         if line.startswith('@button '):
             unit['button'] = line[8:].strip(); continue
         if line.startswith('@intro '):
@@ -533,6 +536,15 @@ def tail(unit, depth, page_id, data):
             + '</body></html>\n')
 
 
+def minigame(unit, n):
+    """@minigame lines: a button to this section's mini-game, just above Send my answers."""
+    if n not in unit.get('minigames', {}):
+        return ''
+    url, name, about = unit['minigames'][n]
+    return (f'<section class="focus" id="minigame"><p class="ak">🎲 Mini-game</p><h3>{esc(name)}</h3><p>{inline(about)}</p>'
+            f'<p><a class="btn alt" href="../{esc(url)}" target="_blank">Play</a></p></section>')
+
+
 def build(folder):
     folder = Path(folder)
     unit, sections = parse((folder / 'pages.txt').read_text(encoding='utf-8'))
@@ -588,8 +600,9 @@ def build(folder):
                 + '<div class="how"><b>How this page works</b> Read each part and answer the short questions as you go (your answers save on this device). '
                   'The practice activities are just for you.' + (' The thinking maps stay in your paper booklet.' if P.maps else '') + (' Once you have sent an answer, you can check it against a model answer.' if X and X['models'] else '') + ' When you are done, send your answers to your teacher at the bottom of the page.'
                   f'<button type="button" class="prog" id="prog" title="Go to the next question you haven’t answered">0 of {P.qn} answered · next question ↓</button></div>'
-                + '<nav class="subnav" aria-label="Parts of this section">' + ''.join(f'<a href="#{sid}">{inline(t)}</a>' for sid, t in subs) + ('<a href="#quiz">Practice quiz</a>' if X and X['quiz'] else '') + '<a href="#send">Send my answers</a></nav></section>'
+                + '<nav class="subnav" aria-label="Parts of this section">' + ''.join(f'<a href="#{sid}">{inline(t)}</a>' for sid, t in subs) + ('<a href="#quiz">Practice quiz</a>' if X and X['quiz'] else '') + ('<a href="#minigame">🎲 Mini-game</a>' if s['n'] in unit.get('minigames', {}) else '') + '<a href="#send">Send my answers</a></nav></section>'
                 + ''.join(body)
+                + minigame(unit, s['n'])
                 + '<section class="send" id="send"><h3>Send my answers to my teacher</h3>'
                   f'<p>This sends every answer on this page in one go. You can come back, change them and send again. Feedback shows here and on My work.</p>'
                   '<div class="arow"><button type="button" class="btn go" id="go">Send my answers</button><span class="amsg" id="gmsg" role="status"></span></div><div id="fb"></div></section>'

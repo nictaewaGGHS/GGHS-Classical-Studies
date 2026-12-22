@@ -119,6 +119,16 @@
 @key toga virilis = the plain toga of manhood, put on when a boy came of age
 @key ustrina = a public crematorium
 
+# A mini-game for each section (all in pontifex/game.js): section | address | name | one line about it
+@minigame 1 | pontifex/#rock | Sacred, Profane or Just a Rock? | One of them bites.
+@minigame 2 | pontifex/#gods | There’s a God for That | One real god, two made-up ones. Please be careful with the manure.
+@minigame 3 | pontifex/#which | Which God? | Help a queue of ridiculous Romans to find the right god.
+@minigame 4 | pontifex/#prayer | Say It Exactly | Jupiter is listening, and he is in a bit of a mood.
+@minigame 5 | pontifex/#sacrifice | Perfect Sacrifice | Do everything in the right order. The bull is watching.
+@minigame 6 | pontifex/#chickens | Sacred Chickens | Get the chickens to eat, but don’t overdo it.
+@minigame 7 | pontifex/#politicians | Difficult Politicians | Caligula’s horse has a new job.
+@minigame 8 | pontifex/#beans | Beans at Midnight | It is dark, there are ghosts, and you have some beans.
+
 @assessment Booklet pages 3–4
 p Unit Standard 8993, version 5: Describe a Social Institution (4 credits), NCEA Level 1 / Curriculum Level 6.
 p This assessment requires you to describe the social institution of religion using ancient Rome as a case study. You will write an introduction that outlines sociological thinking about religion. You will then select three characteristics of religion that unpack how it influenced individuals and society. You will use a range of appropriate evidence to support your response. Use the question prompts for each characteristic to guide your response.
