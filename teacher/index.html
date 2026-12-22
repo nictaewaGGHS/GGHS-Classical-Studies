@@ -24,6 +24,11 @@ main{max-width:1200px}
 .wk{font:400 28px Georgia,serif;margin:26px 0 4px;padding-top:10px;border-top:3px solid #cf7a3c}.wk:first-child{border-top:0;margin-top:0}
 .rl{font-size:15px;margin-top:6px}.rl a{color:#8a4a1a;font-weight:700;margin-right:14px}
 @media(max-width:700px){.mk{grid-template-columns:1fr}}
+.gb td{min-width:120px}.gb td:first-child{position:sticky;left:0;background:#fffaf2;min-width:150px;z-index:1}.gb th:first-child{position:sticky;left:0;z-index:1}
+.gb .gc{display:block;width:100%;text-align:left;font:15px/1.4 Arial,sans-serif;color:#5a4636;background:none;border:2px solid transparent;border-radius:10px;padding:6px 8px;cursor:pointer}
+.gb .gc:hover,.gb .gc.on{border-color:#cf7a3c;background:#fff}.gb .gc b{display:block;font-size:18px;color:#140e0b}.gb .gc .nm{display:block;font-size:13px}
+.clist select{font:16px Arial;padding:5px}.btn.s{padding:6px 14px;font-size:15px}.btn.bad{background:#b5332a;color:#fff}
+.sample{border:3px dashed #cf7a3c;background:#fdeedd}
 </style>
 </head><body>
 <header class="top"><div><h1><a href="../" style="color:inherit;text-decoration:none">GGHS <b>Classics</b></a> · Teacher</h1><div class="sub"><a href="../">← Home</a> · Only your teacher account can load this. <a href="https://docs.google.com/spreadsheets/d/1X0dhPh3MNI4Z8yZOIB1F7gCkzYl_sld3D5T7FH3eumk/edit" target="_blank" rel="noopener">Open the master mark spreadsheet</a></div></div><div id="spauth"></div></header>
@@ -36,6 +41,7 @@ main{max-width:1200px}
 <script>window.SP_MYWORK = '../my-work/';</script>
 <script src="../courses.js?v=26"></script>
 <script src="resources.js?v=3"></script>
+<script src="classes.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=9"></script>
 <script>
 (() => {
@@ -56,18 +62,22 @@ main{max-width:1200px}
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.id; draw(); } };
   $('views').onclick = e => { const b = e.target.closest('button'); if (b) { view = b.dataset.v; draw(); } };
   function drawTabs() {
-    $('tabs').innerHTML = `<button class="trk" data-id="tracker">Booklet tracker</button>` + (C.picks ? `<button class="trk" data-id="choices">Choices</button>` : '') + C.units.map(u => `<button data-id="${u.id}" title="${esc(termLabel(u))}">${esc(u.name)} <span class="tt">${esc(termLabel(u).replace(/^Terms? /, 'T').replace(' to ', '–'))}</span></button>`).join('');
+    $('tabs').innerHTML = `<button class="trk" data-id="tracker">Booklet tracker</button><button class="trk" data-id="classlist">Class list</button><button class="trk" data-id="gradebook">Gradebook</button>` + (C.picks ? `<button class="trk" data-id="choices">Choices</button>` : '') + C.units.map(u => `<button data-id="${u.id}" title="${esc(termLabel(u))}">${esc(u.name)} <span class="tt">${esc(termLabel(u).replace(/^Terms? /, 'T').replace(' to ', '–'))}</span></button>`).join('');
   }
+  // Class list and Gradebook tabs (classes.js). They load their own data, so they don't wait for the unit answers.
+  const mine = () => !allRes && (tab === 'classlist' || tab === 'gradebook');
+  const classTools = ClassTools({ out, esc, when, course: () => C, all: ALL, pages: () => yearPages(), tab: () => mine() ? tab : '', open: (id, v) => { tab = id; view = v; load(); draw(); } });
   let openPg = {};  // booklet-pages grid: the answers open for marking
+  const yearPages = () => [].concat(...C.units.map(u => [u.id].concat(unitAssess(u), (u.pages || []).map(p => p.id), ...(u.options || []).map(o => (o.pages || []).map(p => p.id)))));
   async function load() {
     if (!SP.user) return;
-    out.innerHTML = '<p class="empty">Loading…</p>';
+    if (!mine()) out.innerHTML = '<p class="empty">Loading…</p>';
     const y = C.id;
     try {
-      const [d, t] = await Promise.all([SP.call('course', { pages: [].concat(...C.units.map(u => [u.id].concat(unitAssess(u), (u.pages || []).map(p => p.id), ...(u.options || []).map(o => (o.pages || []).map(p => p.id))))) }), SP.call('track')]);
+      const [d, t] = await Promise.all([SP.call('course', { pages: yearPages() }), SP.call('track')]);
       if (y !== C.id) return;
-      D = d; T = t.track || {}; draw();
-    } catch (e) { out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
+      D = d; T = t.track || {}; if (!mine()) draw();
+    } catch (e) { if (!mine()) out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
   }
   const people = () => { const m = {}; [...D.subs, ...D.mcq, ...D.docs].forEach(x => { m[x.email] = x.name || x.email; }); return Object.keys(m).sort((a, b) => m[a].localeCompare(m[b])).map(e => ({ email: e, name: m[e] })); };
   const best = m => m.length ? Math.max(...m.map(x => x.score)) + ' / ' + m[0].total + (m.length > 1 ? ` <span class="sm">(${m.length} tries)</span>` : '') : '–';
@@ -125,10 +135,11 @@ main{max-width:1200px}
     $('years').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', allRes ? b.dataset.y === 'all' : b.dataset.y === C.id));
     $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; allBooklets(); return; }
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === tab));
-    $('views').hidden = tab === 'tracker' || tab === 'choices';
+    $('views').hidden = tab === 'tracker' || tab === 'choices' || mine();
     if (['grid', 'work', 'assess', 'sa', 'minis', 'mcq'].indexOf(view) < 0) view = 'grid';
     $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === view));
-    if (!D) return;
+    if (mine()) return classTools.show();
+    if (!D) { if (SP.user) out.innerHTML = '<p class="empty">Loading…</p>'; return; }
     if (tab === 'tracker') return tracker();
     if (tab === 'choices') return choicesView();
     const u = C.units.find(x => x.id === tab), ss = unitSetsAll(u), aids = unitAssess(u), sas = unitSa(u), multi = ss.length > 1;
@@ -248,7 +259,7 @@ main{max-width:1200px}
     }
   }
   let loaded = false;
-  SP.ready.push(() => { if (!SP.user) { loaded = false; D = null; out.innerHTML = '<p class="empty">Sign in with your teacher account.</p>'; return; } if (!loaded) { loaded = true; load(); } });
+  SP.ready.push(() => { if (!SP.user) { loaded = false; D = null; classTools.reset(); out.innerHTML = '<p class="empty">Sign in with your teacher account.</p>'; return; } if (!loaded) { loaded = true; load(); } });
   drawTabs(); draw();
   if (SP.user) { loaded = true; load(); }
 })();

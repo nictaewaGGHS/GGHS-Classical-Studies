@@ -45,7 +45,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 11: Ancient Greece topic.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 12: class lists and gradebook.');
 }
 
 function doPost(e) {
@@ -54,6 +54,17 @@ function doPost(e) {
     const u = verify_(q.token);
     const teacher = TEACHERS.indexOf(u.email) >= 0;
     const S = sheet_('Students', ['Email', 'Name', 'Class', 'First seen', 'Last seen', 'Visits']);
+
+    // Can this person come in? Asked by gate.js. Also notes a first sign-in, so the teacher can see who is waiting to be added.
+    if (q.action === 'access') {
+      withLock_(() => {
+        if (!S.getDataRange().getValues().some((x, i) => i && String(x[0]).toLowerCase() === u.email)) S.appendRow([u.email, safe_(u.name), '', new Date(), new Date(), 1]);
+      });
+      return out_({ ok: true, allowed: teacher || allowed_(u.email) });
+    }
+    // With "class list only" switched on, students who are not on a list get nothing else. Teachers are never locked out.
+    if (!teacher && q.action !== 'hello' && !allowed_(u.email)) throw new Error('You are not on a class list yet. Ask your teacher to add you.');
+
     const W = sheet_('Submissions', ['Time', 'Email', 'Name', 'Page', 'Page title', 'Task', 'Answer', 'Mark', 'Comment', 'Marked']);
 
     if (q.action === 'hello') {
@@ -222,6 +233,49 @@ function doPost(e) {
       return out_({ ok: true, subs, mcq, docs, students, assess: ASSESS, choices: allChoices_(), closed: closed_() });
     }
 
+    // Class lists: one row per student in the 'Class list' tab. Removing a student only takes them off the list; their work stays.
+    if (['classes', 'addstudents', 'removestudent', 'setlistonly'].indexOf(q.action) >= 0) {
+      if (!teacher) throw new Error('Teachers only.');
+      if (q.action === 'addstudents') {   // adds new students, and moves any who are already in another class
+        const cls = String(q.cls), list = (q.students || []).slice(0, 200);
+        if (YEARS.indexOf(cls) < 0) throw new Error('Unknown class.');
+        const good = list.map(x => ({ email: String(x.email || '').trim().toLowerCase(), name: String(x.name || '').trim().slice(0, 100) }));
+        if (!good.length) throw new Error('No students to add.');
+        good.forEach(x => { if (!/^[^\s@,;<>]+@gghs\.school\.nz$/.test(x.email)) throw new Error('Not a school email: ' + x.email); });
+        withLock_(() => {
+          const L = classSheet_(), v = L.getDataRange().getValues(), at = {};
+          for (let i = 1; i < v.length; i++) at[String(v[i][0]).trim().toLowerCase()] = i + 1;
+          good.forEach(x => {
+            const row = at[x.email];
+            if (row) { L.getRange(row, 3).setValue(cls); if (x.name) L.getRange(row, 2).setValue(safe_(x.name)); }
+            else { L.appendRow([safe_(x.email), safe_(x.name), cls, new Date()]); at[x.email] = L.getLastRow(); }
+          });
+        });
+      }
+      if (q.action === 'removestudent') {
+        const email = String(q.email || '').toLowerCase();
+        withLock_(() => {
+          const L = classSheet_(), v = L.getDataRange().getValues();
+          for (let i = v.length - 1; i >= 1; i--) if (String(v[i][0]).trim().toLowerCase() === email) L.deleteRow(i + 1);
+        });
+      }
+      if (q.action === 'setlistonly') {
+        if (q.on && !classList_().length) throw new Error('Add your students first. Nobody is on a class list yet.');
+        PropertiesService.getScriptProperties().setProperty('classListOnly', q.on ? '1' : '0');
+      }
+      return out_(classes_(S));
+    }
+
+    // Gradebook: marks and progress for one year's pages, without the answers themselves (so it loads quickly).
+    if (q.action === 'gradebook') {
+      if (!teacher) throw new Error('Teachers only.');
+      const pages = q.pages || [], r = classes_(S);
+      r.subs = W.getDataRange().getValues().slice(1).map(x => ({ time: x[0], email: String(x[1]).toLowerCase(), page: pg_(x[3]), task: x[5], mark: x[7], comment: x[8], marked: x[9] })).filter(x => pages.indexOf(x.page) >= 0);
+      r.docs = docsSheet_().getDataRange().getValues().slice(1).filter(x => pages.indexOf(x[2]) >= 0).map(x => Object.assign(docRow_(x), { email: String(x[0]).toLowerCase() }));
+      r.choices = allChoices_();
+      return out_(r);
+    }
+
     if (q.action === 'unlock' || q.action === 'markdoc') {
       if (!teacher) throw new Error('Teachers only.');
       const D = docsSheet_(), row = Number(q.row);
@@ -267,6 +321,20 @@ function doPost(e) {
   }
 }
 
+function classSheet_() { return sheet_('Class list', ['Email', 'Name', 'Class', 'Added']); }
+// Class is saved as y11, y12 or y13; "Year 11" or 11 typed straight into the Sheet also works.
+function classList_() {
+  return classSheet_().getDataRange().getValues().slice(1).map(x => {
+    const m = /1[123]/.exec(String(x[2]));
+    return { email: String(x[0]).trim().toLowerCase(), name: String(x[1]), cls: m ? 'y' + m[0] : '', added: x[3] };
+  }).filter(x => x.email && x.cls);
+}
+function listOnly_() { return PropertiesService.getScriptProperties().getProperty('classListOnly') === '1'; }
+function allowed_(email) { return !listOnly_() || classList_().some(x => x.email === email); }
+function classes_(S) {
+  const seen = S.getDataRange().getValues().slice(1).map(x => ({ email: String(x[0]).toLowerCase(), name: x[1], last: x[4] })).filter(x => x.email && TEACHERS.indexOf(x.email) < 0);
+  return { ok: true, list: classList_(), seen: seen, only: listOnly_() };
+}
 function trackSheet_() { return sheet_('Tracker', ['Year', 'Unit', 'Step', 'Updated']); }
 function track_() { const r = {}; trackSheet_().getDataRange().getValues().slice(1).forEach(x => { r[String(x[0])] = { unit: String(x[1]), step: Number(x[2]) || 0, updated: x[3] }; }); return r; }
 function choicesSheet_() { return sheet_('Choices', ['Email', 'Name', 'Unit', 'Topic', 'Updated', 'Set by']); }
@@ -305,7 +373,7 @@ function template_(aid) {
 }
 
 // Run once from the editor to approve the Drive and Docs permissions.
-function setup() { folder_(['Templates']); Object.keys(ASSESS).forEach(template_); trackSheet_(); choicesSheet_(); }
+function setup() { folder_(['Templates']); Object.keys(ASSESS).forEach(template_); trackSheet_(); choicesSheet_(); classSheet_(); }
 
 function verify_(tok) {
   if (!tok) throw new Error('Please sign in.');
