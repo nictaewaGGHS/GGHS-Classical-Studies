@@ -10,6 +10,7 @@ courseUnit('y12-dr', {
   booklet: ["0.1 Sources and Values", "1.1 The Gracchi", "1.2 Marius and Sulla", "1.3 Pompey, Crassus and the Consulship of 70", "1.4 Young Caesar", "1.5 The First Triumvirate", "1.6 Caesar’s Consulship, 59 BCE", "1.7 Gaul and Luca, 58–55 BCE", "1.8 The Battle of Alesia, 52 BCE", "1.9 Things Fall Apart, 54–50 BCE", "1.10 Crossing the Rubicon, 49 BCE", "2.1 Civil War and Clementia, 49–45 BCE", "2.2 Dictatorship and the Ides of March", "2.3 After the Ides", "2.4 Caesar’s Heir", "2.5 Mutina and the March on Rome", "2.6 The Second Triumvirate", "2.7 Philippi, 42 BCE", "2.8 Perusia to Naulochus, 41–36 BCE", "2.9 Antony, Cleopatra and Actium", "2.10 The Settlements, 29–23 BCE"],
   // The booklets as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y12-dr/', siteName: "Death of the Roman Republic: booklet pages",
+  practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
   pages: [
     { id: 'y12-dr-0-1', url: '0-1/', name: "0.1 Sources and Values" },
     { id: 'y12-dr-1-1', url: '1-1/', name: "1.1 The Gracchi" },

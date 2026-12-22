@@ -1,0 +1,773 @@
+# Death of the Roman Republic (Year 12): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
+# After any change run: python3 tools/unit-pages/build.py units/y12-dr
+# Left out while Nic decides: 1.2 Mithridates in 90 BCE and Sulla's laws, 1.3 Catiline, 1.4 Isauricus, 1.9 Julia's baby, 1.10 Pompey's illness (not in the source), 2.5 Cicero reference, 2.8 Lucius Antonius' year as consul and whom Octavian married, 2.9 twenty talents, 2.10 the sestertius (Year 12 facts to check). Only the key questions have model answers, up to ten a page
+
+=== 0.1
+? What positions in society are our sources from?
+= Most came from the top of society. Cassius Dio, Cicero, Sallust and Velleius were senators, Appian and Suetonius were equestrians, and Caesar and Augustus ruled Rome. So we hear little from ordinary people.
++ I said most were senators or equestrians ;; I gave an example ;; I said ordinary people are missing
+? What bias might be evident in the sources?
+= Some writers supported one side: Velleius was pro-Augustus, Sallust was a supporter of Caesar, and Plutarch was anti-Caesar. Caesar and Augustus wrote about their own achievements, so they made themselves look good.
++ I gave an example of a writer with a bias ;; I said which way the bias goes ;; I mentioned people writing about themselves
+? What strengths are there with the sources?
+= Some were eyewitnesses, such as Caesar and Cicero, and Cicero’s letters are private thoughts that were not meant to be published. Others could use documents that are now lost: Suetonius had access to the imperial archives, and Dio to Senate records.
++ I mentioned eyewitnesses ;; I mentioned letters or records ;; I named a writer for each strength
+? Choose two values. Which Roman in this course would you expect to show them most, and why?
+= _If you chose severitas and dignitas:_ Cato showed _severitas_, or sternness, because he would not make deals with powerful men. Caesar showed _dignitas_, because he said that he fought to defend his own honour.
++ I chose two values and explained them ;; I named a Roman who shows them ;; I gave a reason
+? Why might dignitas and auctoritas lead to conflict between powerful men?
+= _Dignitas_ is personal pride, and _auctoritas_ is social standing. If two men both believe that they should be first, neither can step back without losing face, so rivalry can turn into war.
++ I explained both values ;; I said only one man can be first ;; I said backing down would mean losing face
+quiz Which value means mercy? | _Clementia_ | _Gravitas_ ;; _Industria_ ;; _Firmitas_ | Caesar became famous for it. | Roman values
+quiz What does _pietas_ include? | Duty to gods, family and country | Skill in making money ;; Jokes and good manners ;; Physical strength and health | It is more than religious piety. | Roman values
+quiz Who wrote about himself in the third person? | Caesar | Cicero ;; Plutarch ;; Appian | Readers can forget that he is writing about himself. | Who wrote our sources?
+quiz What was Plutarch most interested in? | People’s characters | Exact dates ;; Army supplies ;; Roman law | He wrote biography, not history. | Who wrote our sources?
+quiz Why are Cicero’s letters so useful? | They were not meant for publication | They were written for the Senate ;; They were checked by Caesar ;; They were read out in public | They give his thoughts without the spin. | Who wrote our sources?
+quiz What is the _Res Gestae_? | Augustus’ account of his achievements | Cicero’s speeches against Antony ;; A history of the Gallic Wars ;; A list of Rome’s laws | He wrote and commissioned it himself. | Who wrote our sources?
+quiz What does _auctoritas_ mean? | Authority from social standing | Skill as a public speaker ;; The right to lead an army ;; Being careful with money | It is built up through experience. | Roman values
+
+=== 1.1
+? What did Tiberius Gracchus' Land Bill propose, and how did his tribunate end?
+= It gave portions of public land to landless citizens at a low price, and they could not sell it on. When Tiberius tried to be re-elected, Scipio Nasica led a group of senators who murdered him.
++ I said it gave public land to landless citizens ;; I said he sought re-election ;; I said senators killed him
+? Why did the Senate oppose Tiberius’ Land Bill so strongly?
+= Many senators had taken over public land for themselves, and had even built tombs on it. The bill would take away land that they were using, and Tiberius would become popular.
++ I said senators were using the land ;; I said they would lose it or lose power
+? Tiberius’ methods were “unconventional but legal”. Which of his actions were unconventional?
+= He took his bill straight to the Assembly without the Senate, used the Assembly to find the money, removed the tribune Octavius, and tried to be tribune twice in a row.
++ I said he bypassed the Senate ;; I gave another action, such as removing Octavius or seeking re-election
+? Why was one tribune’s veto so powerful (Source 3)? Why did removing Octavius shock the Senate?
+= One tribune could stop any law, even when most people wanted it. Removing Octavius was shocking because tribunes were elected and protected, so if one could be removed for disagreeing, no veto was safe.
++ I said one veto could stop a law ;; I said tribunes were specially protected or elected ;; I said why his removal was dangerous
+? What reforms did Gaius Gracchus pass, and who were the populares?
+= Gaius passed laws such as cheap grain for the people, and proposed citizenship for the Italian allies. The _populares_ were senators who followed the Gracchi’s aims and methods, and looked to the people for support.
++ I gave a reform ;; I explained the populares
+? What was the senatus consultum ultimum, and why was it dangerous?
+= It was an emergency decree that let the consuls do whatever was needed to save Rome. It was dangerous because it could be used to kill political opponents without a trial, as happened to about 3,000 of Gaius’ supporters.
++ I said it gave the consuls emergency powers ;; I said people were killed without trial ;; I used Gaius as an example
+? What does the reward for Gaius’ head (Source 7) show about how far Roman politics had fallen?
+= A Roman leader’s head was worth its weight in gold. Politics had moved from debate and voting to paying people for murder, and there was no respect even for the dead.
++ I mentioned the gold for his head ;; I said violence had replaced debate ;; I said there was no respect for law or the dead
+? Explain the difference between populares and optimates in your own words.
+= _Populares_ won power by appealing to the people, through the Assembly and the tribunes. _Optimates_ relied on the traditional aristocrats, and wanted to protect the power of the Senate.
++ I explained populares ;; I explained optimates
+? Why do historians see 133 BCE as the beginning of the end of the Republic?
+= In 133 BCE a tribune was killed by senators, and it was the first political bloodshed since the kings. After this, violence became a way to settle arguments, and Rome divided into two sides.
++ I mentioned the murder of Tiberius ;; I said political violence began ;; I said Rome was divided
+? Scullard blames both the Senate and the People for Tiberius’ death. Explain each part of his argument.
+= The Senate was selfish because it refused to deal with the needs of the poor, and protected its own land. The people were selfish because they would not support his generous plans for the rest of Italy.
++ I explained the Senate’s part ;; I explained the people’s part
+quiz What office did Tiberius Gracchus hold in 133 BCE? | Tribune | Consul ;; Praetor ;; Censor | This meant that he could not be prosecuted. | Tiberius Gracchus
+quiz Who led the attack on Tiberius? | Scipio Nasica | Marcus Octavius ;; Lucius Opimius ;; Gaius Marius | He was the pontifex maximus. | Tiberius Gracchus
+quiz Which tribune tried to veto the Land Bill? | Marcus Octavius | Publius Satyreius ;; Gaius Gracchus ;; Publius Crassus | One veto was enough to stop a law. | Tiberius Gracchus
+quiz What did Gaius Gracchus provide for the people? | Cheap grain | Free baths ;; New temples ;; Lower rents | He also proposed citizenship for Rome’s allies. | Gaius Gracchus
+quiz What was the _senatus consultum ultimum_? | An emergency decree | A land law ;; A peace treaty ;; A final appeal | It let the consuls do whatever was needed to restore order. | Gaius Gracchus
+quiz Who drew support from the traditional aristocrats? | Optimates | Populares ;; Tribunes ;; Equites | The name means “best men”. | Populares vs Optimates
+quiz How were Tiberius and his supporters killed? | With sticks and stones | With swords ;; With poison ;; By crucifixion | Plutarch says that not one was killed by the sword. | Tiberius Gracchus
+quiz According to Scullard, what did the Gracchi bring on? | The revolution that ended the Republic | A war with the Italian allies ;; A long period of peace ;; The return of the kings | He says that they “precipitated” it. | What do historians think?
+
+=== 1.2
+? Why was it “unheard of” for a novus homo like Marius to become consul?
+= A _novus homo_ came from a family that had never reached high office. The consulship usually went to a few noble families, who thought that it belonged to them.
++ I explained novus homo ;; I said noble families controlled the consulship
+? Source 2 says property was “a pledge of loyalty”. Who would landless soldiers be loyal to instead?
+= They would be loyal to their general, because he gave them pay, spoils of war and land, which the Senate refused to provide.
++ I said loyal to their general ;; I said he gave them rewards or land
+? How did Marius break the lex Villia Annalis, and why did the people allow it?
+= The law said that a man could not hold the consulship twice within ten years, but Marius was elected year after year. The people allowed it because Germanic tribes were threatening Italy, and other commanders had been defeated.
++ I explained the ten-year rule ;; I said he was consul year after year ;; I mentioned the German threat
+? Using Scullard and Syme, explain how Marius’ reforms created a “client army”.
+= Scullard says that landless soldiers looked to their general for spoils and for help when they left the army. Syme says that they were like clients with the general as their patron. So the army’s loyalty was to one man and not to the state.
++ I used Scullard’s point ;; I used Syme’s idea of clients ;; I said they were loyal to the general, not Rome
+? Why was crossing the pomerium with an army such a shocking breach of the mos maiorum?
+= The _pomerium_ was the sacred boundary of Rome, and no general could bring an army across it. Sulla broke both religious law and custom, and showed that a commander could use Roman soldiers against Rome itself.
++ I said it was the sacred boundary ;; I said armies were not allowed inside ;; I said it set a dangerous example
+? Compare Sulla in Source 5 with Marius in Source 6. What do both show about civil war?
+= Both were cruel to their own people: Sulla set fire to houses in anger, without thinking of friends or relations, and Marius killed everyone whom he suspected. Civil war made leaders put revenge before the good of Rome.
++ I described Sulla’s actions ;; I described Marius’ actions ;; I said what this shows about civil war
+? In Source 4, Sulla’s soldiers followed him against Rome. Link this to Marius’ army reforms.
+= Sulla’s men wanted to win the rewards of the eastern war under their own general. Because of Marius’ reforms soldiers relied on their commander, so they followed Sulla even against Rome, and Marius suffered from the change that he had made himself.
++ I said soldiers depended on their general ;; I said they followed Sulla against Rome ;; I linked this to the reforms
+? Compare how Sulla treated Scipio with how he treated the six thousand. What does this show?
+= Sulla let Scipio go, which made him look merciful. But he had 6,000 prisoners killed while he calmly spoke to the Senate. It shows that he used both mercy and terror to get what he wanted.
++ I mentioned his mercy to Scipio ;; I mentioned the 6,000 ;; I said both were ways to gain power
+? Why did Sulla weaken the tribunes? Use Velleius’ phrase in your answer.
+= Tribunes could stop the Senate and give power to the people, as the Gracchi had done. Sulla wanted the Senate in control, so he left their power “a shadow without a substance”.
++ I said tribunes could challenge the Senate ;; I used the phrase “a shadow without a substance”
+? Sources 8 and 11 describe the proscriptions. Why would the memory of them shape Roman politics for decades?
+= People had been killed for their money, and neighbours, friends and even family were not safe. After this, Romans feared that any leader who won a civil war might do the same, so they were quick to fear anyone who became too powerful.
++ I described the proscriptions ;; I mentioned killing for property ;; I said people feared that it would happen again
+quiz What does _novus homo_ mean? | A new man | A young soldier ;; A freed slave ;; A foreign ally | Marius was one. | Marius and Numidia
+quiz What did Marius change about joining the army? | Soldiers no longer needed to own land | Soldiers had to be Italian allies ;; Soldiers served for only one year ;; Soldiers were chosen by the Senate | They became known as _muli Mariani_. | Marius and Numidia
+quiz Who accepted Jugurtha’s surrender? | Sulla | Marius ;; Metellus ;; Pompey | This took some of the glory from Marius. | Marius and Numidia
+quiz What did the _lex Villia Annalis_ limit? | How often a man could be consul | How much land a man could own ;; How many slaves a man could free ;; How long a war could last | There had to be ten years between consulships. | Marius and Italy
+quiz What did Sulla do when he lost the eastern command? | Marched on Rome | Left for Spain ;; Appealed to the Senate ;; Retired to his villa | No general was supposed to do this. | Marching on Rome
+quiz How many times was Marius elected consul? | Seven | Two ;; Three ;; Five | He died only days after his last consulship began. | Marching on Rome
+quiz What were proscriptions? | Lists of people to be killed | Laws about land ;; Payments to soldiers ;; Trials in the Forum | Some people were listed only for their property. | A new Rome
+quiz What power did Sulla take away from the tribunes? | The veto | The right to vote ;; Their guards ;; Their houses | He also stopped the office from leading to higher ones. | A new Rome
+quiz How did the young Pompey join Sulla? | With a private army | As a prisoner ;; As a senator ;; With a fleet | He had raised three legions from his clients. | The Return of Sulla
+
+=== 1.3
+? List three ways Pompey’s early career broke the normal rules of the cursus honorum.
+= He commanded an army while he was only twenty-four, he was not a senator, and he had held none of the usual offices. He also had a triumph while he was still an equestrian.
++ I gave two rules that he broke ;; I gave a third
+? Why did Sulla back down when Pompey refused to disband his army?
+= Pompey’s soldiers were loyal to him, and Sulla did not want another civil war against a strong young general. It was safer to flatter him with a title and a triumph.
++ I said Pompey had a loyal army ;; I said Sulla wanted to avoid conflict ;; I mentioned the title or triumph
+? Scullard says the Senate was “blinded”. What were the “political consequences” it failed to see?
+= The Senate gave a great command to a man who had refused to disband his army. It taught Pompey and others that threats worked, and it made him even stronger and harder to control.
++ I said Pompey had refused to disband ;; I said this rewarded a threat ;; I said he became more powerful
+? According to Plutarch, why did the gladiators rebel? Is he sympathetic to them?
+= They rebelled because they were forced to fight by unjust owners, although they had committed no crimes. Plutarch is quite sympathetic, because he blames the owners and not the slaves.
++ I said they were treated unjustly ;; I said they had committed no crime ;; I said Plutarch is sympathetic, with a reason
+? What does decimation (Source 7) tell us about Crassus as a commander?
+= It shows that he was very harsh and expected complete discipline. He brought back an old punishment, and wanted his men to fear him more than they feared the enemy.
++ I explained the punishment ;; I said he was harsh or strict ;; I said he used fear
+? How did Pompey take the credit for ending the war (Source 11)?
+= Crassus won the main battle, but 5,000 slaves who were running away met Pompey’s army and were killed. Pompey then wrote to the Senate that he had finished the war “to its very roots”.
++ I said Crassus won the main battle ;; I said Pompey killed 5,000 who were fleeing ;; I mentioned his letter
+? Choose one source on Spartacus and explain how its writer was “using him for their own ends”.
+= _If you chose Cicero:_ he praised Crassus as “that bravest of men” in a speech against Verres, whom he was prosecuting. He was using the story to win his case, not to tell us about Spartacus.
++ I named a source ;; I said what the writer wanted ;; I used a detail as evidence
+? Why does the heading call this “holding Rome hostage”?
+= Both men kept their armies near Rome while they were asking for the consulship. The Senate was afraid of another civil war, so it gave them what they wanted.
++ I said both kept their armies ;; I said the Senate was afraid ;; I said they got the consulship
+? Who gained most from restoring the tribunes’ powers, and who lost?
+= Pompey gained most, because he became very popular with the people, and tribunes later gave him great commands. The people had their protectors back. The optimates lost, because tribunes could challenge the Senate again.
++ I said who gained, with a reason ;; I said the optimates or Senate lost, with a reason
+? Catulus said the command was “not forbidden by the laws”. So what exactly was his objection?
+= He admitted that the law did not forbid it, and he praised Pompey’s skill. His objection was that experience, from Marius and Sulla, showed that it is dangerous to give one man so much power for so long.
++ I said it was about one man having too much power ;; I mentioned Marius and Sulla, or experience
+quiz What does the title _Magnus_ mean? | The Great | The Rich ;; The Young ;; The Brave | Sulla gave it to Pompey. | Sulla and Pompey
+quiz What stopped Pompey’s plan for his first triumph? | His elephants did not fit through the gate | His soldiers refused to march ;; The Senate cancelled the parade ;; Sulla took the elephants away | The gates were too narrow. | Sulla and Pompey
+quiz Where did Sertorius run an alternative government? | Spain | Sicily ;; Africa ;; Gaul | He was a last supporter of the Marians. | Revolt of Sertorius
+quiz Where did the revolt of Spartacus begin? | Capua | Rome ;; Ostia ;; Messana | He escaped from a gladiatorial school. | Spartacus
+quiz What did Crassus do with 6,000 captured slaves? | Crucified them along the road | Sent them to the mines ;; Set them free ;; Gave them to Pompey | The road ran from Capua to Rome. | Spartacus
+quiz Why was Crassus given only an ovation? | He had defeated slaves | He had lost the battle ;; He was too young ;; He had refused a triumph | It was less than a full triumph. | Spartacus
+quiz What did the consuls of 70 BCE restore? | The powers of the tribunes | The proscriptions ;; The kings ;; Sulla’s dictatorship | It was very popular with the people. | The Consulship of Crassus and Pompey
+quiz Who proposed Pompey’s command against the pirates? | Gabinius | Catulus ;; Crassus ;; Lucullus | He was a tribune. | Optimate Opposition
+quiz Whose eastern command did Pompey take over? | Lucullus’ | Crassus’ ;; Caesar’s ;; Sertorius’ | He felt robbed of his glory. | Pompey and Lucullus
+quiz How did Crassus build influence in Rome? | He lent money without interest | He won foreign wars ;; He became a priest ;; He wrote speeches | He supported “promising” young men. | Crassus back in Rome
+
+=== 1.4
+? Why was Caesar in danger after Sulla won the civil war?
+= Caesar was linked to the losing side: his aunt was married to Marius, and his wife was the daughter of Cinna. He also refused to divorce her when Sulla told him to.
++ I mentioned Marius ;; I mentioned Cinna or Caesar’s wife ;; I said he refused Sulla’s order
+? What does Sulla’s warning in Source 1 suggest about how Caesar would later be seen?
+= Sulla saw “many Mariuses” in Caesar. It suggests that he would become a _popularis_, use the people’s support, and be seen as a danger to the optimates.
++ I used the phrase about Mariuses ;; I said he would threaten the optimates
+? How did Caesar behave as a prisoner of the pirates?
+= He behaved as if he were in charge. He laughed at the ransom and said that he was worth more, told the pirates to be quiet when he wanted to sleep, and promised to crucify them, and later he did.
++ I said he was confident or bossy ;; I gave a detail about the ransom or sleep ;; I said he carried out his threat
+? Use Osgood to explain why the pirate story was retold so often.
+= Osgood says that the story shows what Caesar would become. He is brave, proud, quick to act and ruthless, so biographers used it as an early sign of the great general and dictator.
++ I used Osgood’s point ;; I gave qualities that the story shows ;; I linked them to the later Caesar
+? Why would Caesar remind the people that his family descended from kings and from Venus?
+= It made his family seem better than other noble families. If he was descended from kings and a goddess, then he seemed born to lead, and people might see his rise as natural.
++ I said it raised his family’s status ;; I said it suggested that he was born to lead
+? What does the statue of Alexander (Source 10) reveal about Caesar’s ambition?
+= He was upset because he had done nothing great at an age when Alexander had already conquered the world. It shows that he compared himself with the greatest conqueror, and wanted the same kind of glory.
++ I said he felt that he had achieved little ;; I said he wanted glory like Alexander’s
+? Why did displaying images of Marius matter politically?
+= Marius had been declared an enemy, and his images had not been seen since Sulla. By showing them, Caesar honoured his own family, won over Marius’ supporters, and challenged the optimates.
++ I said Marius’ images had been banned or hidden ;; I said it won popular support ;; I said it challenged Sulla’s party
+? How did Caesar use his aedileship to win popular support (Sources 11 and 12)?
+= He paid for lavish games, with wild beast hunts, plays, banquets and 320 pairs of gladiators. He borrowed huge sums for this, and took all the credit, even for what he shared with Bibulus.
++ I mentioned the games or gladiators ;; I mentioned borrowing or spending ;; I said it made him popular
+? Why was Caesar’s election as pontifex maximus such a gamble (Sources 16 and 17)?
+= He had borrowed enormous sums for bribes, and his rivals were older and more respected. If he lost, he could not pay his debts, so he told his mother that he would return as chief priest or not at all.
++ I mentioned his debts or bribes ;; I mentioned his senior rivals ;; I said what would happen if he lost
+? Gruen says Caesar’s climb was “conventional”. Find one piece of evidence for and one against.
+= _For:_ he held the usual offices, such as quaestor and aedile, in the right order, and came from a patrician family. _Against:_ he became pontifex maximus while still quite young, by means of huge bribes, when the post usually went to a senior man.
++ I gave evidence that it was conventional ;; I gave evidence that it was not
+quiz Who was married to Caesar’s aunt Julia? | Marius | Sulla ;; Cinna ;; Crassus | This put him on the losing side. | Early Life
+quiz What did Sulla order Caesar to do? | Divorce his wife | Leave the army ;; Pay a fine ;; Marry his daughter | He refused. | Early Life
+quiz What award did Caesar win as a young soldier? | The civic crown | A golden shield ;; A triumph ;; The title _Magnus_ | It was the second highest award. | Early Life
+quiz What did Caesar do to the pirates in the end? | Crucified them | Joined them ;; Set them free ;; Sold them as slaves | He had told them that he would. | Pirates
+quiz Which goddess did Caesar’s family claim as an ancestor? | Venus | Juno ;; Minerva ;; Diana | He said so in a speech at his aunt’s funeral. | Cursus Honorum: To Aedileship
+quiz Whose statue upset Caesar in Spain? | Alexander’s | Marius’ ;; Hercules’ ;; Sulla’s | Alexander had conquered so much while still young. | Cursus Honorum: To Aedileship
+quiz Which post did Caesar win in 63 BCE by a risky election? | Pontifex maximus | Censor ;; Tribune ;; Dictator | He defeated Catulus. | Pontifex Maximus
+quiz Who lent Caesar money? | Crassus | Cato ;; Catulus ;; Pompey | He was the richest man in Rome. | Cursus Honorum: To Aedileship
+quiz What did Caesar argue about Catiline’s followers? | They should not be executed | They were all innocent ;; They should join the army ;; They should be judged by priests | Cato argued against him. | Pontifex Maximus
+
+=== 1.5
+? List the two things Pompey needed from the Senate.
+= He needed the Senate to approve his Eastern Settlement, and to give land to his veterans.
++ I gave the Eastern Settlement ;; I gave land for his veterans
+? Why did Cato reject Pompey’s marriage offer, and what did it cost Pompey?
+= Cato saw the offer as a kind of bribe. Pompey had already divorced his wife, so he lost the support of her family, the Metelli, and gained nothing in return.
++ I said Cato saw it as a bribe ;; I said Pompey lost the Metelli’s support
+? Dio says Pompey “had no power at all”. How could the greatest general in Rome have no power?
+= His power came from his army, but he had to follow the rules in Rome. Optimates such as Lucullus and Cato were jealous or afraid of him, and blocked what he wanted.
++ I said fame or armies did not give him votes ;; I said the optimates blocked him
+? Explain Caesar’s choice between a triumph and the consulship. Why did Cato expect him to choose the triumph?
+= A general had to wait outside the city until his triumph, but a candidate for consul had to enter the city. Cato blocked Caesar’s request to stand without being there. He expected Caesar to choose the triumph because it was so prestigious, but Caesar chose the consulship.
++ I explained the two rules ;; I said why Cato expected the triumph ;; I said Caesar chose the consulship
+? According to Plutarch, how did reconciling Pompey and Crassus channel power to Caesar?
+= Pompey and Crassus were the two most powerful men in Rome. By making them friends, Caesar had the support of both, and both owed him something, so he became the most important of the three.
++ I said they were the most powerful men ;; I said both supported Caesar ;; I said he gained most
+? Syme and Gruen disagree about the Triumvirate. Explain each view.
+= Syme says that it was the end of the free state, because three men took control of the constitution, and dictatorship was the next step. Gruen says that it was only an informal political friendship, like many before it.
++ I explained Syme’s view ;; I explained Gruen’s view
+? Which view is better supported by the ancient sources in this section? Use one source.
+= _If you chose Syme:_ Plutarch says that the three men formed “an irresistible power” that overthrew the Senate and people, which supports the idea that the free state had ended. _If you chose Gruen:_ Suetonius says only that Caesar made an agreement with each man, which sounds like a private deal.
++ I chose a view ;; I used an ancient source ;; I explained how it supports the view
+? Cato said the “concord” of the three men was the greatest evil. Why would their friendship be more dangerous than their rivalry?
+= While they were rivals, each man stopped the others from becoming too powerful. When they joined together, nobody was strong enough to stop them, so they could ignore the Senate.
++ I said rivals balanced each other ;; I said together they could not be stopped
+? Complete: Pompey joined because … Crassus joined because … Caesar joined because …
+= Pompey joined because he wanted land for his veterans and approval of his Eastern Settlement. Crassus joined because he wanted help for the equites and did not want to be left behind. Caesar joined because he needed powerful friends to gain a good province and an army.
++ I gave Pompey’s reason ;; I gave Crassus’ reason ;; I gave Caesar’s reason
+? Marshall calls the coalition “basically unstable”. Find one piece of evidence that supports him.
+= Plutarch says that Pompey and Crassus had been enemies until Caesar made peace between them. Dio adds that Pompey joined partly because he was afraid of the other two, so there was little real trust.
++ I gave a piece of evidence ;; I explained why it shows that the alliance was unstable
+quiz What did Pompey want for his veterans? | Land | Citizenship ;; Slaves ;; A second triumph | The Senate refused to help. | Pompey’s Problems
+quiz Who took over from Catulus as leader of the optimates? | Cato | Cicero ;; Crassus ;; Bibulus | He rejected Pompey’s marriage offer. | Pompey’s Problems
+quiz Which group did Crassus want to help? | The equites | The veterans ;; The slaves ;; The pirates | He was losing credibility because he could not. | Crassus’s Problems
+quiz How did Cato block debates in the Senate? | By making long speeches | By calling in soldiers ;; By locking the doors ;; By bribing the consuls | This is called a filibuster. | Crassus’s Problems
+quiz What did Caesar give up to stand for consul? | A triumph | His marriage ;; His priesthood ;; His villa | He had to enter the city to be a candidate. | Caesar’s Problems
+quiz What does _amicitia_ mean? | Political friendship | Military law ;; Secret plot ;; Public duty | It was informal. | Triumvirate Motivations
+quiz Which marriage strengthened the alliance? | Pompey and Julia | Caesar and Pompeia ;; Crassus and Julia ;; Cato and Aemilia | She was Caesar’s only child. | Triumvirate Motivations
+quiz What did the optimates offer the new consuls as provinces? | Woodland and pastures | Gaul and Spain ;; Egypt and Syria ;; Sicily and Africa | It was an insult to Caesar. | What do historians think? #3
+
+=== 1.6
+? How did Caesar pass his Land Bill?
+= Caesar first offered to change anything in the Bill, but Cato blocked it with long speeches. So he took it to the Assembly, with Pompey and Crassus beside him. Bibulus and Cato were driven out by force, and the Bill passed.
++ I said the Senate or Cato blocked it ;; I said he took it to the Assembly ;; I mentioned violence or the triumvirs’ support
+? Why did Caesar offer to amend any clause of the Land Bill?
+= It made him look reasonable, and made it hard for anyone to object. When the optimates still refused, they looked stubborn and selfish.
++ I said it made him look fair ;; I said it made his opponents look unreasonable
+? What did Pompey’s “sword and shield” comment signal to the Senate?
+= It told the Senate that Pompey was on Caesar’s side, and would use force if they used force. Behind the words were all his veterans.
++ I said Pompey was supporting Caesar ;; I said it was a threat of force
+? Why did Caesar back down over imprisoning Cato (Source 2)?
+= Many senators followed Cato, and one said that he would rather be in prison with him than there with Caesar. It was making Cato a hero and Caesar a bully.
++ I said senators supported Cato ;; I said it made Caesar look bad
+? How did Bibulus try to obstruct Caesar?
+= Bibulus was an augur, so he said that he was watching the sky for bad omens, which should have stopped public meetings. Later he stayed at home and kept announcing bad omens.
++ I mentioned omens or watching the sky ;; I said they should have stopped the meetings
+? Was Bibulus defending the mos maiorum or abusing it? Explain.
+= He was using a traditional religious rule, so he could say that he was defending custom. But he used it again and again only for politics, which was unprecedented, so it was also an abuse.
++ I gave a reason why he was defending it ;; I gave a reason why it was abuse ;; I gave my own judgement
+? What does the joke about “the consulship of Julius and Caesar” (Source 5) tell us?
+= It tells us that Bibulus had disappeared from public life and Caesar was running everything alone. There were meant to be two consuls to share power, so the joke shows that this safeguard had failed.
++ I said Bibulus did nothing ;; I said Caesar ruled alone ;; I said consuls were meant to share power
+? Why were the marriages of Julia and Calpurnia political moves?
+= Julia’s marriage tied Pompey to Caesar as his son-in-law. Calpurnia’s father, Piso, was to be the next consul, so he could protect Caesar’s laws in the following year.
++ I explained Julia’s marriage ;; I explained Calpurnia’s marriage
+? Why did Caesar need a proconsular province so badly?
+= As a proconsul he could not be prosecuted for what he had done as consul. He could also win glory, money and a loyal army, which he needed to pay his debts and match Pompey.
++ I said it protected him from prosecution ;; I mentioned money, glory or an army
+? Did Caesar’s consulship strengthen or weaken the Republic? Use two sources.
+= _Weaken:_ Plutarch says that Bibulus was attacked and his fasces broken, and Dio says that Caesar ignored the religious ban on meetings. So violence and power mattered more than law. _You could also argue_ that he passed a useful land law which the Senate was blocking unfairly.
++ I made a judgement ;; I used two sources ;; I explained how they support it
+quiz Who was the other consul in 59 BCE? | Bibulus | Cato ;; Crassus ;; Vatinius | He opposed Caesar all year. | Holding the fasces
+quiz What was thrown over Bibulus’ head? | Dung | Wine ;; Water ;; Oil | The crowd supported Caesar. | The Land Bill
+quiz What did Caesar’s Land Bill do? | Gave land to Pompey’s veterans | Taxed the optimates’ villas ;; Sold land in Gaul to equites ;; Returned farms to the allies | It helped some of the urban poor too. | The Land Bill
+quiz What did Pompey say he would bring to help Caesar? | His sword and shield | His elephants ;; His lawyers ;; A chest of gold | It alarmed the Senate. | The Land Bill
+quiz What did Bibulus use to try to stop Caesar? | Bad omens | A private army ;; A tax ;; A forged letter | He said that he was watching the skies. | Divine Opposition
+quiz What did people jokingly call the year? | The consulship of Julius and Caesar | The year of two Catos ;; The consulship of nobody ;; The year without laws | Bibulus had shut himself in his house. | Bullying
+quiz For how many years was Caesar first given his provinces? | Five | One ;; Two ;; Ten | One year was more usual. | Setting up the future
+quiz Which province did Pompey suggest adding to Caesar’s command? | Transalpine Gaul | Further Spain ;; Syria ;; Macedonia | The governor-elect had died. | Setting up the future
+
+=== 1.7
+? Why should we treat Caesar’s Commentaries “with some caution”?
+= Caesar wrote them himself, and we have no other version of these events. He wanted people in Rome to admire him, so he may have made his victories look greater and left out his mistakes.
++ I said he wrote about himself ;; I said there is no other version ;; I said he wanted to look good
+? Plutarch’s figures in Source 1 are huge. Why might he (or Caesar) exaggerate them?
+= Bigger numbers made Caesar’s victories more impressive. Plutarch also wanted to show that Caesar was greater than other generals, and he may have copied Caesar’s own figures.
++ I said big numbers bring more glory ;; I gave a reason for Plutarch or Caesar
+? According to Source 1, why were Caesar’s soldiers so loyal? Give two reasons.
+= He was generous with gifts and rewards, and he shared the danger and hard work with them.
++ I said he gave rewards ;; I said he shared danger or hard work
+? Why would invading Britain (Source 3) impress people in Rome?
+= Britain was so far away that some writers doubted that it existed. Caesar was the first to take an army there, so it looked as if he had gone beyond the edge of the known world.
++ I said it was unknown or thought to be a myth ;; I said he was the first to go there
+? List the three things Scullard says Caesar gained in Gaul. Which mattered most for the future?
+= He gained a devoted army, wealth, and a military reputation to equal Pompey’s. I think that the army mattered most, because without it he could not have marched on Rome.
++ I listed the army, wealth and reputation ;; I chose one ;; I gave a reason
+? Why was Caesar running out of time in 56, and what was agreed at Luca?
+= Ahenobarbus planned to recall Caesar and prosecute him, and his command was coming to an end. At Luca they agreed that Caesar would have more time in Gaul, and that Pompey and Crassus would be consuls in 55 and then receive provinces.
++ I said he might be recalled or prosecuted ;; I said Caesar’s command would be renewed ;; I said Pompey and Crassus would be consuls
+? Why did Caesar need Pompey more than Pompey needed Caesar in 56?
+= Caesar was far from Rome, the war was not finished, and his enemies wanted to put him on trial. Pompey was already powerful in Rome, and could protect him or abandon him.
++ I said Caesar was in danger of losing his command ;; I said Pompey could protect him
+? What does the number of lictors and senators at Luca (Source 4) tell us about where power now lay?
+= There were 120 lictors and more than 200 senators at a private meeting. It shows that real decisions were being made by three men in a small town, and not by the Senate in Rome.
++ I used the numbers ;; I said power had moved away from the Senate
+? How did Pompey and Crassus win the consulship of 55? Was this lawful?
+= Clodius used violence to delay the elections until a new official was in charge. Armed gangs then stopped Ahenobarbus and wounded Cato. It was not lawful, because the election was won by force.
++ I mentioned the delay to the elections ;; I mentioned armed gangs ;; I judged whether it was lawful
+? Was the Republic still working in 55? Use evidence from this section.
+= The forms were still there, because elections were held and laws were passed. But three men had decided the results at Luca, and gangs kept other candidates away, so the Republic was not really working.
++ I gave something that still worked ;; I gave evidence that it did not work ;; I made a judgement
+quiz What did Caesar call his own account of the war in Gaul? | The _Commentaries_ | The _Res Gestae_ ;; The _Philippics_ ;; The _Histories_ | He wrote it in the third person. | Caesar in Gaul
+quiz What did _imperium_ protect Caesar from? | Prosecution | Taxes ;; Disease ;; Rebellion | The optimates were waiting for it to end. | Caesar in Gaul
+quiz Which river was Caesar the first Roman to bridge? | The Rhine | The Rubicon ;; The Tiber ;; The Nile | He used the bridge to attack the Germans. | Caesar in Gaul
+quiz Where did the triumvirs renew their agreement? | Luca | Rome ;; Ravenna ;; Capua | Two hundred senators came too. | Renewal: the meeting at Luca
+quiz Who wanted to recall Caesar and prosecute him? | Ahenobarbus | Clodius ;; Crassus ;; Piso | He was Cato’s brother-in-law. | Renewal: the meeting at Luca
+quiz What did Crassus get after the consulship of 55? | A command against the Parthians | The province of Gaul ;; A priesthood for life ;; Control of the grain supply | Pompey got Spain. | The consulship of 55
+quiz What did the _lex Pompeia Licinia_ do? | Extended Caesar’s command | Ended the tribunes’ veto ;; Gave land to veterans ;; Made Pompey dictator | It gave him another five years. | The consulship of 55
+
+=== 1.8
+? Why is Alesia seen as the climax of the Gallic Wars?
+= Vercingetorix had united the Gauls in the greatest challenge that Caesar had met. When Caesar won, all of Gaul came under Roman control, so it was the victory that decided the war.
++ I mentioned Vercingetorix or the united Gauls ;; I said Gaul came under Roman control
+? Why did Caesar build two walls at Alesia?
+= One wall faced inwards, to keep Vercingetorix trapped in the town and starve him out. The other faced outwards, to protect the Romans from the army that came to rescue him.
++ I explained the inner wall ;; I explained the outer wall
+? Compare Plutarch’s numbers in Source 1 with the modern estimate. Why might the figures differ?
+= Plutarch gives 300,000 men in the relief army, but modern historians think that it was about 100,000. Caesar may have had wrong information, or may have made the number bigger so that his victory looked greater.
++ I gave both numbers ;; I gave a reason for the difference
+? How did victory at Alesia help Caesar politically in Rome?
+= It made him a famous general with a reputation like Pompey’s. This increased his influence in Rome, and made it harder for his enemies to attack him.
++ I said it raised his military reputation ;; I said it increased his political influence
+quiz Who led the Gauls at Alesia? | Vercingetorix | Ahenobarbus ;; Mithridates ;; Sertorius | He was a young nobleman of the Arverni. | Battle of Alesia (based on Caesar’s own book, the Gallic Wars)
+quiz What is an _oppidum_? | A fortified town | A siege tower ;; A Roman camp ;; A cavalry unit | Alesia was one. | Battle of Alesia (based on Caesar’s own book, the Gallic Wars)
+quiz How did Caesar plan to defeat the town? | By starving it out | By setting it on fire ;; By digging under it ;; By bribing its leaders | He built a wall around it. | Battle of Alesia (based on Caesar’s own book, the Gallic Wars)
+quiz About how long were Caesar’s two walls together? | 25 miles | 2 miles ;; 8 miles ;; 100 miles | One faced in, and one faced out. | Battle of Alesia (based on Caesar’s own book, the Gallic Wars)
+quiz What did Vercingetorix try to cut off? | The Romans’ food and water | Caesar’s letters to Rome ;; The road to Spain ;; The bridge over the Rhine | He used his cavalry. | Battle of Alesia (based on Caesar’s own book, the Gallic Wars)
+quiz Whose book is the main account of the battle based on? | Caesar’s own | Pompey’s ;; Cicero’s ;; Vercingetorix’s | This is why the numbers need care. | Battle of Alesia (based on Caesar’s own book, the Gallic Wars)
+
+=== 1.9
+? Why was Julia’s death so important? Use Plutarch’s phrase “distempered state”.
+= Julia was Caesar’s daughter and Pompey’s wife, so she was the personal bond between them. Plutarch says that her marriage kept the “distempered”, or sick, state in harmony. Without her, there was less to stop them from becoming enemies.
++ I said she linked Caesar and Pompey ;; I explained “distempered state” ;; I said they were more likely to become enemies
+? Scullard and Gruen disagree about Julia’s death. Explain the difference.
+= Scullard says that her death helped to destroy the triumvirate, because it broke a chief bond. Gruen says that both men grieved, but still had good political reasons to work together.
++ I explained Scullard’s view ;; I explained Gruen’s view
+? Why was a sole consul “fundamentally un-Republican”?
+= The Republic always had two consuls, so that each could stop the other from having too much power. One consul alone was too much like a king.
++ I said there were meant to be two ;; I said they balanced each other ;; I said one alone was like a king
+? Why did Cato and Bibulus, Pompey’s old enemies, now support him?
+= There were riots after the murder of Clodius, and only Pompey had the authority to restore order. They also thought that it was better to have him as sole consul than as dictator, and wanted him on their side against Caesar.
++ I mentioned the riots ;; I said only Pompey could restore order ;; I mentioned using him against Caesar, or avoiding a dictator
+? Why did Caesar need to stand for consul in absentia?
+= If he came to Rome to stand in person, he would have to give up his command, and with it his protection. His enemies could then prosecute him for what he had done as consul.
++ I said he would lose his command ;; I said he would be prosecuted
+? Plutarch compares Crassus to a “fresh wrestler” (Source 3). What does he mean?
+= In wrestling, a fresh wrestler waits to fight the winner. While Crassus was alive, neither Pompey nor Caesar could safely attack the other, because Crassus could join in. After he died, there was nobody to hold them back.
++ I explained the image ;; I said Crassus kept the balance ;; I said his death left two rivals
+? What did Curio propose, and how did it help Caesar?
+= Curio said that both Caesar and Pompey should give up their armies. It sounded fair, so Caesar looked reasonable, and when Pompey refused, he looked as if he wanted to be a tyrant.
++ I said both should lay down their arms ;; I said it made Caesar look fair ;; I said it made Pompey look bad
+? Was Curio’s proposal fair? Compare Appian’s and Dio’s views.
+= Appian says that people cheered because it looked reasonable, and thought that Curio was brave. Dio says that Curio knew that Pompey would refuse, so that Caesar would have an excuse. The idea was fair, but the reason behind it probably was not.
++ I gave Appian’s view ;; I gave Dio’s view ;; I made my own judgement
+? How did Pompey use the Parthian threat “artfully”?
+= The Senate wanted one legion from each man for a war against Parthia. Pompey gave the one that he had lent to Caesar, so Caesar lost two legions and Pompey lost none.
++ I said each had to give a legion ;; I said Caesar lost two
+? Cicero’s letter (August 50) shows a deadlock. Explain each man’s position in your own words.
+= Pompey would not let Caesar become consul until he had given up his army and provinces. Caesar believed that he would not be safe if he gave up his army. Neither could give way without losing.
++ I gave Pompey’s position ;; I gave Caesar’s position
+quiz Where was Crassus defeated and killed? | Carrhae | Alesia ;; Luca ;; Mutina | He was fighting the Parthians. | Cracks in the Triumvirate
+quiz Whose murder led to riots in Rome? | Clodius’ | Milo’s ;; Curio’s ;; Marcellus’ | Milo’s men were involved in the clash. | Sole Consulship of 52
+quiz What unusual post was Pompey given in 52 BCE? | Sole consul | Dictator for life ;; King of Rome ;; Chief priest | Consuls were meant to share power. | Sole Consulship of 52
+quiz What did the Law of the Ten Tribunes let Caesar do? | Stand for consul without coming to Rome | Keep his army for the rest of his life ;; Choose the governor of Spain ;; Veto any decision of the Senate | He needed to keep his protection. | The Law of the Ten Tribunes
+quiz Who had paid Curio’s debts? | Caesar | Pompey ;; Crassus ;; Cato | Curio then spoke in his favour. | 50 BCE
+quiz What did Caesar give the soldiers he had to hand over? | A year’s wages | A piece of land ;; Roman citizenship ;; A new general | He wanted them to remember him. | Pompey vs Caesar
+quiz Which enemy were the two legions meant to fight? | The Parthians | The Gauls ;; The Germans ;; The Britons | They were never sent. | Pompey vs Caesar
+
+=== 1.10
+? What did Caesar mean by being pushed “from the first place to the second” (Source 1)?
+= Caesar believed that he was now the leading man in Rome. He meant that once he lost first place his enemies would soon push him all the way down, so he had to resist at the start.
++ I said he was in first place ;; I said losing it would lead to losing everything
+? Caesar offered a compromise in Source 1. Was it reasonable? Why was it rejected?
+= Caesar offered to give up eight legions and most of Gaul, and to keep only one or two legions until he was consul. This was a reasonable offer. The optimates rejected it because they hated him, and did not want him to become consul safely.
++ I described the offer ;; I judged if it was fair ;; I said why it was rejected
+? Cicero said no one wanted to fight. Why did war happen anyway?
+= Most people wanted peace, but the leaders did not trust each other. Caesar would not give up his army while Pompey kept his, and the optimates would not compromise, so a small group pushed Rome into war.
++ I said the leaders would not trust each other ;; I mentioned the optimates ;; I said neither side would give way
+? Why was threatening the tribunes such a mistake by the optimates?
+= Tribunes were sacred, and stood for the rights of the people. When Lentulus threatened them, Caesar could claim that he was defending the tribunes and the Republic, and not just himself.
++ I said tribunes were sacred or protected ;; I said it gave Caesar an excuse
+? Suetonius gives several reasons for the war in Source 7. List them.
+= He was afraid that he would be prosecuted for what he had done as consul. Pompey said that Caesar could not finish his projects or keep his promises to the people, so he wanted confusion. Caesar himself said that he would have been condemned if his army had not helped him.
++ I gave the fear of prosecution ;; I gave Pompey’s explanation ;; I mentioned what Caesar said at Pharsalus
+? Why was crossing the Rubicon a point of no return?
+= A general was not allowed to bring his army out of his province into Italy. Once Caesar crossed the river he was an enemy of the state, so he had to win the war or be destroyed.
++ I said it was illegal to bring an army into Italy ;; I said he became an enemy ;; I said he could not go back
+? What did “the die is cast” mean, and why was it a gambler’s phrase?
+= It meant that the decision had been made and could not be taken back. A gambler throws the dice and must accept the result, and Caesar was risking everything in the same way.
++ I said it could not be undone ;; I linked it to risk or gambling
+? How did Caesar persuade his soldiers to follow him (Source 11)?
+= He wept, tore his clothes and showed them the tribunes who had been driven out of Rome. He begged for their loyalty, and said that he would give his own ring to those who defended his honour.
++ I mentioned his emotion ;; I mentioned the tribunes or their loyalty ;; I mentioned promises of reward
+? Why did Rome panic (Sources 12 and 13), and why did Pompey abandon the city?
+= Caesar moved faster than anyone had expected. Pompey did not have enough reliable soldiers in Italy to defend Rome, so he left to gather forces elsewhere.
++ I said Caesar came quickly ;; I said Pompey did not have enough troops
+? What did it mean for the Republic in the long run?
+= It showed that an army could decide who ruled Rome. It led to civil war and to Caesar’s dictatorship, and the old system never fully recovered.
++ I said it led to civil war or dictatorship ;; I said armies now decided who had power
+quiz Which river did Caesar cross in 49 BCE? | The Rubicon | The Rhine ;; The Tiber ;; The Po | It was the boundary of his province. | Crossing the Rubicon
+quiz Who fled to Caesar disguised as slaves? | Antony and Cassius | Cicero and Cato ;; Pompey and Lentulus ;; Curio and Bibulus | They were tribunes. | To the Rubicon
+quiz What did Caesar show his soldiers to win them over? | The tribunes who had fled | A letter from Cicero ;; The treasury’s gold ;; Pompey’s signet ring | He said that he was defending their rights. | To the Rubicon
+quiz What does “the die is cast” come from? | Gambling | Religion ;; Farming ;; Law | Caesar was taking a huge risk. | Crossing the Rubicon
+quiz In Suetonius, what appeared at the river? | A figure playing a reed pipe | An eagle with a snake ;; The ghost of Marius ;; A burning bush | It took a trumpet and crossed over. | Crossing the Rubicon
+quiz What did the Pompeians forget when they left Rome? | To empty the treasury | To close the city gates ;; To warn the Senate ;; To free the prisoners | They left in a panic. | Crossing the Rubicon
+quiz What did Lentulus say was needed against “a robber”? | Arms, not votes | Money, not men ;; Patience, not anger ;; Prayers, not laws | He refused to compromise with Caesar. | To the Rubicon
+quiz What did Favonius mockingly tell Pompey to do? | Stamp his foot to raise armies | Swim across the Rubicon ;; Ask Caesar for a loan ;; Hide in the temple | Pompey had promised armies. | Crossing the Rubicon
+
+=== 2.1
+? Why was Corfinium “a propaganda coup”?
+= Caesar let important enemies go free when people expected a massacre like Sulla’s. It made him look merciful and the war look less frightening, so others were more willing to surrender.
++ I said he freed his enemies ;; I compared people’s fears, or Sulla ;; I said it won support
+? How did Caesar treat the tribune Metellus (Source 2)? Was this clementia?
+= Caesar threatened him and told him that war had no use for free speech, then broke down the treasury doors. It was not really clementia. It also looks odd from a man who said that he was defending the tribunes.
++ I described how he treated Metellus ;; I judged if it was clementia ;; I mentioned his claim to defend tribunes
+? Why did the optimates push Pompey to fight when he knew it was unwise?
+= They had more soldiers than Caesar, and wanted a quick victory so that they could go home. Pompey knew that Caesar’s men were experienced and that waiting would weaken them, but he gave in to the pressure.
++ I said they were confident in their numbers ;; I said Pompey knew it was risky ;; I said he gave in
+? Why should we be careful with Caesar’s casualty figures?
+= Caesar wrote the account himself. He said that he had lost only 200 men and killed 15,000, but Pollio, who was there, says about 6,000. Caesar’s figures make his victory look greater.
++ I said Caesar wrote it ;; I compared the figures ;; I gave a reason to doubt them
+? What did Caesar mean in Source 5? Who does he blame for the deaths?
+= He meant that his enemies had left him no choice: if he had given up his army, he would have been condemned in court. He blames the Pompeians and not himself.
++ I said he blames his enemies ;; I mentioned the threat of the courts
+? How does Plutarch make Pompey’s death dignified (Source 6)?
+= Pompey covers his face with his toga, does not speak or beg, and does nothing unworthy of himself. This makes him look brave, and his killers look shameful.
++ I mentioned the toga or his silence ;; I said he accepts death bravely
+? Were Caesar’s tears genuine (Source 7)? Use Scullard in your answer.
+= They may have been partly real, because Pompey had been his friend and son-in-law. But Scullard says that his death made things easier for Caesar, who could hardly have pardoned such a powerful rival, so the tears were useful as well.
++ I gave a reason why they were genuine ;; I used Scullard ;; I made a judgement
+? Why did Cato refuse Caesar’s clementia?
+= To accept mercy would have meant accepting that Caesar had the right to give it, like a master to a slave. Cato believed that Caesar was breaking the law, so he chose to die free.
++ I said mercy meant accepting Caesar as master ;; I said Caesar had no legal right ;; I said he chose freedom
+? Syme gives two reasons for Caesar’s clemency. What are they?
+= One reason was to make his enemies look bad, because they reminded people of Sulla’s cruelty. The other was to reduce the guilt of having started a civil war.
++ I gave the contrast with Sulla ;; I gave the guilt of civil war
+? Was clementia a virtue or a weapon? Use two sources and one historian.
+= _Both, for example:_ Suetonius says that Caesar spared citizens and let former enemies hold office, which sounds like real kindness. But at Corfinium it was good propaganda, and Syme says that he used mercy to discredit his enemies. So it was a virtue that he also used as a weapon.
++ I used two sources ;; I used a historian ;; I made a judgement
+quiz What does _clementia_ mean? | Mercy | Courage ;; Honour ;; Wealth | It was first seen at Corfinium. | Early Moves
+quiz Where did Caesar find money for his troops? | The treasury in Rome | Pompey’s house ;; The mines of Spain ;; The temple of Venus | He had the doors broken down. | Early Moves
+quiz Where did Caesar defeat Pompey in 48 BCE? | Pharsalus | Munda ;; Zela ;; Corfinium | Pompey then fled to Egypt. | Battle of Pharsalus
+quiz Where was Pompey killed? | Egypt | Spain ;; Greece ;; Africa | He was stabbed as he left a small boat. | Death of Pompey
+quiz What did Caesar’s hungry soldiers make bread from? | A root | Acorns ;; Fish ;; Grass seed | It frightened Pompey’s men. | Dyrrachium
+quiz Which battle did Caesar describe with ‘Veni, vidi, vici’? | Zela | Pharsalus ;; Munda ;; Alesia | He won it quickly against Pharnaces. | “Veni, vidi, vici”, June 47–June 46
+quiz Who took Cleopatra’s side in Egypt? | Caesar | Pompey ;; Cato ;; Antony | She had a son with him called Caesarion. | Caesar in Egypt
+quiz What was the final battle of the war? | Munda | Dyrrachium ;; Zela ;; Utica | It was fought in Spain in 45 BCE. | Final Battle
+quiz Who killed himself rather than accept Caesar’s mercy? | Cato | Cicero ;; Ahenobarbus ;; Brutus | He was in command of Utica. | Death of Cato
+
+=== 2.2
+? Why would some honours offend the nobility more than his powers did?
+= Powers such as dictator had been given before in an emergency. But honours such as a golden seat, temples and statues beside the gods made Caesar seem more than human, and showed other nobles that they were no longer his equals.
++ I said the honours were like those of a god or king ;; I gave an example ;; I said nobles were no longer his equals
+? Syme compares Caesar to Sulla and the Gracchi. How was he like and unlike each?
+= Like Sulla, he won a civil war and became dictator, but he pardoned his enemies. Like the Gracchi, he helped the people, but he did not have a full plan to change Rome.
++ I compared him with Sulla ;; I compared him with the Gracchi ;; I gave a difference for each
+? According to Plutarch (Source 4), why did the dictatorship for life make Caesar a tyrant?
+= A dictator was meant to serve for a short time in an emergency. If the power was for life, there was no limit, and nobody could remove him, so it was the same as being a king or tyrant.
++ I said a dictatorship was meant to be temporary ;; I said power for life has no limit
+? Why was refusing to stand for the senators (Source 5) so offensive?
+= Senators expected to be treated with respect, as his colleagues. By staying in his seat while they brought him honours, he treated them like servants, and made them feel that the Republic was dead.
++ I said senators expected respect ;; I said he treated them as inferior
+? Did Caesar want to be king? Use Sources 6, 7 and 8.
+= _If you think yes:_ he sat on a golden throne in triumphal dress, and Antony may have been testing the crowd by offering the crown. _If you think no:_ he refused it and said, “I am Caesar and no king.” The crowd cheered only when he refused, so he may have wanted it but seen that it was unwise.
++ I used evidence from the sources ;; I looked at both sides ;; I made a judgement
+? Explain the difference between primus inter pares and dominatio.
+= _Primus inter pares_ means first among equals: one man leads, but others share the power. _Dominatio_ is the power of a master over slaves. Romans accepted the first, but not the second.
++ I explained primus inter pares ;; I explained dominatio
+? Why did the conspirators include so many men Caesar had pardoned?
+= They were still proud nobles who wanted to compete for high office. Being pardoned made them owe Caesar something, and reminded them that he was their master.
++ I said they had lost their freedom or status ;; I said being pardoned was humiliating
+? Compare Sources 12 and 13. What details do they share, and how do they differ?
+= Both have Caesar surrounded and stabbed, and in both he covers his head with his toga. Suetonius gives more detail about Cimber and Casca, and says that Caesar stabbed Casca’s arm. Plutarch compares him to a wild beast, and says that he gave up when he saw Brutus.
++ I gave something that they share ;; I gave a detail from Plutarch ;; I gave a detail from Suetonius
+? Source 14 shows the people’s reaction. Did the conspirators misjudge Rome?
+= Yes. They expected people to thank them for freedom, but the crowd was angry when it saw the body and heard that Caesar had left them money. People burned his body in the Forum and attacked the killers’ houses.
++ I said they expected support ;; I described the people’s reaction ;; I made a judgement
+? Did the conspirators save the Republic? Give your judgement.
+= No, for most historians. They killed Caesar, but had no plan for what to do next. His death led to more civil wars, and in the end one man, Augustus, ruled alone.
++ I made a judgement ;; I said they had no plan ;; I said what followed
+quiz What did Caesar reform so that festivals fell in the right season? | The calendar | The army ;; The courts ;; The alphabet | He added an extra day every fourth year. | Triumphs and rewards
+quiz Which month was named after Caesar? | July | March ;; August ;; January | It had been called Quintilis. | The Ides of March: Why?
+quiz What did Antony offer Caesar at the Lupercalia? | A diadem | A dagger ;; A golden shield ;; A letter | The crowd cheered when he refused it. | The Ides of March: Why?
+quiz Which position did Caesar hold ‘for life’? | Dictator | Consul ;; Tribune ;; Augur | It ended hope of a return to normal government. | The Ides of March: Why?
+quiz Who recruited Brutus to the plot? | Cassius | Antony ;; Casca ;; Cicero | They were brothers-in-law. | Preparations
+quiz What was Brutus’ ancestor famous for? | Ending the monarchy | Defeating Hannibal ;; Writing Rome’s laws ;; Building the Forum | This made people look to him. | The Ides of March: Why?
+quiz Where was Caesar killed? | In Pompey’s Theatre | In the Forum ;; At his own house ;; On the Capitol | The Senate House had burned down. | Preparations
+quiz What was the signal for the attack? | Cimber pulled Caesar’s toga | Brutus read out a poem ;; A trumpet sounded ;; Casca dropped a pen | He had pretended to ask for a favour. | The Deed
+quiz What angered the crowd after Caesar’s will was read? | He had left money to every citizen | He had left everything to Cleopatra ;; He had named Antony as king ;; He had insulted the poor | They also saw his wounds. | The Deed
+
+=== 2.3
+? Why does the story say the order of events after the Ides is so hard to reconstruct?
+= The different sources agree on the main events, but not on the details or the order. Some, such as Appian, probably moved events to make a better story.
++ I said the sources disagree ;; I mentioned the order or details ;; I gave an example
+? Explain the “odd and unstable balance of power” between Antony and Lepidus.
+= Antony was consul, so he had the official position, but no soldiers. Lepidus had a legion in Rome, but less authority. Each had what the other lacked.
++ I said Antony had the position ;; I said Lepidus had the soldiers
+? What did the conspirators want done to Caesar, and what compromise did Antony propose?
+= They wanted him declared a tyrant, so that his body would go into the Tiber, and his laws and will would be cancelled. Antony proposed that Caesar’s laws should stay in force, but the conspirators would not be punished.
++ I said they wanted him declared a tyrant ;; I said his laws would remain ;; I mentioned the amnesty
+? Why did Antony not want Caesar declared a tyrant?
+= If Caesar was a tyrant, all his acts would be cancelled, and that included Antony’s own post as consul and the soldiers’ land. There could be chaos, and the veterans might turn to violence.
++ I said his acts would be cancelled ;; I mentioned the veterans or disorder ;; I said Antony himself would lose
+? Scullard calls the compromise “illogical”. Why?
+= It said that Caesar’s laws were good and had to be kept, but that the men who killed him should not be punished. If he was a lawful ruler, they were murderers. If he was a tyrant, his laws should not stand.
++ I said his laws were kept ;; I said his killers were pardoned ;; I explained why both can’t make sense
+? How did Caesar’s will and funeral turn the people against the conspirators?
+= The will left money to every citizen, and gardens to the public, so Caesar looked generous. Then Antony showed the crowd the wounds and the bloody tunic, and people became furious with the killers.
++ I mentioned the gifts in the will ;; I mentioned the body or tunic ;; I said the people became angry
+? Why was Antony in a strong position by April 44?
+= He was consul, had Caesar’s money and papers, and had been given Macedonia with six good legions. Lepidus was his ally, and the conspirators were losing support.
++ I gave two things that made him strong ;; I mentioned legions, or his position as consul
+? Why were the grain-buying jobs an insult to Brutus and Cassius?
+= Brutus and Cassius were praetors, who would expect to govern provinces with armies. Buying grain was a minor job, and it was really a way to get them out of Rome.
++ I said they expected something better ;; I said it was a small job or an excuse
+? Scullard says the Liberators had “too little policy”. What should they have done?
+= They should have had a plan for the government: to win over the army and the people, deal with Antony, and take control of the Senate at once. Instead they thought that the Republic would come back by itself.
++ I said they needed a plan ;; I gave something that they should have done ;; I said what they had wrongly assumed
+quiz What disguise did Antony use to escape? | He dressed as a slave | He dressed as a priest ;; He shaved off his hair ;; He wore a woman’s cloak | Plutarch says so. | Chaos
+quiz What was proposed for the conspirators? | An amnesty | A trial ;; Exile ;; A triumph | Their lives would be spared. | The amnesty
+quiz What did Antony hold up at the funeral? | Caesar’s bloody tunic | Caesar’s golden crown ;; Brutus’ dagger ;; A map of Gaul | It drove the crowd wild. | The will and the funeral
+quiz Who was killed by mistake? | A poet called Cinna | A priest called Casca ;; A doctor called Philip ;; A senator called Piso | He had the same name as a praetor. | The will and the funeral
+quiz Which office did the Senate abolish? | Dictator | Consul ;; Tribune ;; Pontifex maximus | It was on Antony’s proposal. | The will and the funeral
+quiz What did Caesar leave to every male citizen in Rome? | 300 sesterces | A farm ;; A year’s grain ;; Free seats at the games | His gardens were given to the public too. | The will and the funeral
+quiz Who controlled seven legions in Spain? | Sextus Pompey | Decimus Brutus ;; Dolabella ;; Cassius | He was Pompey the Great’s son. | Backroom deals
+quiz Which province did Antony swap for Gaul? | Macedonia | Egypt ;; Sicily ;; Africa | He wanted to be closer to Italy. | Backroom deals
+
+=== 2.4
+? Why did Octavius call himself Gaius Julius Caesar and drop “Octavianus”?
+= Caesar’s name brought him the loyalty of the veterans and the people. ‘Octavianus’ would have reminded everyone that he was only adopted, and came from a less famous family.
++ I said Caesar’s name was powerful ;; I said Octavianus showed that he was adopted
+? How did Antony treat the young man (Source 1)? Was this a mistake?
+= Antony looked down on him as a boy, and told him that being Caesar’s heir was too heavy a burden. It was a mistake, because Octavian became a serious rival with the support of Caesar’s soldiers.
++ I said Antony did not take him seriously ;; I said it was a mistake, with a reason
+? According to Source 2, what was Octavian’s first aim?
+= His first aim was to avenge Caesar’s death, by attacking or prosecuting Brutus and Cassius, and to protect Caesar’s laws.
++ I said revenge for Caesar ;; I mentioned Brutus and Cassius, or Caesar’s laws
+? How did Antony obstruct Caesar Octavian?
+= He would not hand over Caesar’s money, had tribunes veto the law about the adoption, and judged court cases against Octavian.
++ I gave one way in which Antony obstructed him ;; I gave a second way
+? Why did paying Caesar’s legacies make Octavian so popular?
+= Every citizen had been promised money. Antony had not paid it, but Octavian found the money himself. This showed that he was generous and a loyal son, and made Antony look mean.
++ I said he paid the people what they were promised ;; I compared him with Antony
+? How did Octavian use the comet?
+= A comet appeared at the games for Caesar, and people said that it was his soul going to heaven. Octavian put a star on Caesar’s statue. If Caesar was a god, then Octavian was the son of a god.
++ I said the comet was seen as Caesar’s soul ;; I mentioned the star on the statue ;; I said it raised Octavian’s own status
+? Syme and Scullard both stress Caesar’s name. Why was it worth so much?
+= Caesar’s soldiers had been devoted to him, and the people loved him for his gifts. Anyone called Caesar could call on that loyalty, so a young man with no office could raise an army.
++ I mentioned the soldiers’ loyalty ;; I mentioned the people ;; I said it gave him power without any office
+quiz How was Octavian related to Caesar? | He was his great-nephew | He was his cousin ;; He was his grandson ;; He was his brother | Caesar adopted him in his will. | The Sudden Son
+quiz How much of Caesar’s estate did he inherit? | Three quarters | A tenth ;; Half ;; All of it | He also had to take Caesar’s name. | The Sudden Son
+quiz What did Antony call the young heir’s inheritance? | A crushing burden | A golden chance ;; A sacred duty ;; A foolish joke | He thought that he was too young. | The Sudden Son
+quiz What appeared in the sky during the games? | A comet | An eclipse ;; An eagle ;; A rainbow | People said that it was Caesar’s soul. | The comet and the Philippics
+quiz What were the _Philippics_? | Cicero’s attacks on Antony | Laws about Caesar’s will ;; Games in Caesar’s honour ;; Poems about Philippi | They call him a gambler and a drunk. | The comet and the Philippics
+quiz What did Scullard call Caesar’s name for Octavian? | A talisman | A prison ;; A joke ;; A debt | It was like a lucky charm. | What do historians think?
+quiz What did Octavian pay for himself in July? | Games for Caesar | A temple to Venus ;; Grain for the army ;; A new fleet | Antony would not allow Caesar’s throne to be shown. | The comet and the Philippics
+
+=== 2.5
+? Plutarch says soldiers “flocked to the highest bidder”. What does this show about the armies?
+= It shows that many soldiers fought for money, not for Rome or a cause. A general had to keep paying more than his rival, or his army might leave him.
++ I said soldiers fought for money ;; I said they were not loyal to the state ;; I said generals had to compete
+? Why did many of Octavian’s soldiers desert him when he moved against Antony?
+= They had been Caesar’s soldiers, as Antony had been Caesar’s friend. They wanted revenge on the conspirators, and not a fight between two Caesarians.
++ I said they did not want to fight Antony ;; I said they wanted revenge for Caesar
+? List three honours the Senate gave Octavian in January 43. Why was this unusual?
+= He was made a senator, given the status of a praetor, and allowed to stand for office ten years early. It was unusual because he was only nineteen and had held no office.
++ I listed three honours, such as becoming a senator ;; I said he was too young
+? What happened at Mutina?
+= Antony was besieging Decimus Brutus in Mutina. The armies of the consuls and Octavian defeated him and he fled, but both consuls, Hirtius and Pansa, were killed.
++ I said Antony was besieging Decimus Brutus ;; I said Antony was defeated ;; I said both consuls died
+? How did the Senate “slight the boy” after Mutina?
+= The Senate gave the triumph and the command to Decimus Brutus, reduced the money promised to the soldiers, and tried to make Octavian disband his army.
++ I gave one way in which the Senate slighted him ;; I gave a second way
+? Why did Octavian’s soldiers swear not to fight Caesar’s old legions?
+= Caesar’s old soldiers did not want to kill each other. It also helped Octavian, because it left the way open for an alliance with Antony and Lepidus, who had those legions.
++ I said they did not want to fight old comrades ;; I said it helped him to make peace with Antony
+? Compare Octavian’s march on Rome in 43 with Caesar’s in 49.
+= Both crossed the Rubicon with an army, and used force against the Senate. Caesar began a civil war, but Octavian met little resistance, because the legions in Rome changed sides, and he was made consul at nineteen.
++ I gave a similarity ;; I gave a difference
+? How did Octavian use his consulship to strengthen his position?
+= He paid his soldiers from public funds, made his adoption legal, paid Caesar’s legacies, and cancelled the amnesty so that he could prosecute the conspirators.
++ I gave two things that he did ;; I said how one of them made him stronger
+quiz Who was besieged in Mutina? | Decimus Brutus | Octavian ;; Cicero ;; Lepidus | He refused to give up Cisalpine Gaul. | Mutina
+quiz What happened to both consuls of 43 BCE? | They died after the fighting | They joined Antony ;; They resigned together ;; They fled to Egypt | People suspected Octavian. | Mutina
+quiz How old was Octavian when he became consul? | Nineteen | Twenty-four ;; Thirty ;; Forty-two | He had marched on Rome. | Caesar Octavian takes power
+quiz Who joined forces with Antony after Mutina? | Lepidus | Cassius ;; Hirtius ;; Cicero | His army went over to Antony. | Mutina
+quiz Why did two of Antony’s legions desert him? | He paid them too little | He made them march at night ;; He insulted Caesar’s name ;; He had lost a battle | Octavian offered much more. | Problems with the milites
+quiz What captured animals gave Octavian good publicity? | Elephants | Lions ;; Horses ;; Camels | They belonged to Antony. | Problems with the milites
+quiz In the story, what did a soldier show the Senate to demand the consulship? | A sword | A will ;; A letter ;; A crown | The story is probably not true, but it fits the situation. | Caesar Octavian takes power
+
+=== 2.6
+? How was the Second Triumvirate different from the First?
+= The First was a private friendship with no legal power. The Second was an official board with consular power for five years, which could make laws, choose officials and kill its enemies.
++ I said the First was informal ;; I said the Second was official or legal ;; I mentioned its powers
+? What does the “exchange” of relatives in Source 1 reveal about the triumvirs?
+= It shows that they were ruthless. Each man gave up his own relatives or friends so that he could kill his enemies, so power and revenge mattered more than family duty.
++ I said they gave up relatives or friends ;; I said it shows that they were ruthless
+? Plutarch says Octavian resisted proscribing Cicero, but Suetonius (Source 2) says he was the most severe. Which do you believe? Why?
+= _If you believe Suetonius:_ Octavian hesitated at first but was then the harshest, and even added his own guardian to the list. Cicero had supported Caesar’s murderers, so he had a reason to want him dead. The story that he resisted may have been spread later to make him look better.
++ I chose a side ;; I used evidence ;; I said why the other version might exist
+? Syme gives two reasons for the proscriptions. What are they?
+= One was to show that they would stick together, because each gave up relatives. The other was to frighten their enemies.
++ I gave solidarity ;; I gave terror
+? Compare these proscriptions with Sulla’s (Booklet 1).
+= Both lists named enemies who could be killed, and whose property was taken. Sulla acted alone after he had won his war. The triumvirs acted together before their war, and needed the money to pay for it.
++ I gave a similarity ;; I gave a difference
+? Appian says Rome had become a military dictatorship. Find two pieces of evidence for this.
+= The triumvirs’ power depended on their legions, and not on votes. They taxed people heavily to pay soldiers, killed opponents without trial, and made the Senate swear to keep Caesar’s laws.
++ I gave two pieces of evidence ;; I linked them to rule by the army
+? Why did the title divi filius matter to Octavian?
+= It means “son of a divinity”. Because Caesar had been declared a god, it gave Octavian a status that no rival could match, and reminded everyone that he was Caesar’s heir.
++ I explained the title ;; I said it raised him above Antony and others
+quiz Who were the three men of the Second Triumvirate? | Antony, Octavian and Lepidus | Caesar, Pompey and Crassus ;; Brutus, Cassius and Cicero ;; Antony, Sextus and Agrippa | Their power was to last for five years. | Bononia and the proscriptions
+quiz Whose hands were displayed on the Rostra? | Cicero’s | Brutus’ ;; Cato’s ;; Lepidus’ | They had written the _Philippics_. | Bononia and the proscriptions
+quiz What reason did the Triumvirs give for the proscriptions? | Caesar’s mercy had led to his death | The gods had demanded a sacrifice ;; Rome had too many senators ;; The people had voted for them | They would deal with their enemies first. | Bononia and the proscriptions
+quiz Which group protested successfully against a tax? | Rich women | Farmers ;; Priests ;; Gladiators | The number taxed was reduced from 1,400 to 400. | From deaths to taxes
+quiz What was Caesar declared to be in 42 BCE? | A god | A tyrant ;; A king ;; An enemy | A temple was to be built to him. | From deaths to taxes
+quiz What does _divi filius_ mean? | Son of a divinity | Lord of the city ;; Father of his country ;; First of the Senate | Octavian added it to his name. | From deaths to taxes
+quiz Who did Octavian have to fight for control of his islands? | Sextus Pompey | Cassius ;; Dolabella ;; Ventidius | It was a poor share of the empire. | Bononia and the proscriptions
+
+=== 2.7
+? What message did Brutus’ coins send?
+= The coins showed a cap of freedom between two daggers. They told people that Brutus had freed the Romans from slavery by killing Caesar. But he put his own head on them, as a king might do.
++ I mentioned the cap or daggers ;; I said it meant freedom from slavery ;; I mentioned his own head
+? Who fought at Philippi, and how big were the armies?
+= Brutus and Cassius fought Antony and Octavian. They were the largest Roman armies that had ever fought each other.
++ I named both sides ;; I said they were the largest Roman armies so far
+? Who really won Philippi? Use evidence from the story.
+= Antony did. He broke through Cassius’ line and won the second battle, while Octavian was ill, lost his camp and hid in a marsh.
++ I said Antony ;; I used evidence about Octavian’s illness or defeat
+? Compare how Antony and Octavian treated Brutus and the captives (Source 2 and the story).
+= Antony covered Brutus’ body with his own expensive cloak. Octavian had Brutus’ head sent to Rome, and insulted his captives, telling one man that the birds would bury him. Antony seems respectful and Octavian cruel.
++ I described Antony’s treatment ;; I described Octavian’s treatment ;; I compared them
+? How does Plutarch make Brutus’ death noble (Source 1)?
+= He is calm and cheerful, clasps his friends’ hands, and is glad that they have been loyal. He is sorry only for his country, not for himself.
++ I said he is calm or cheerful ;; I said he thinks of his friends or country
+? What does Syme mean by “narrow, imperfect and outworn”?
+= Syme means that the Republicans were defending the power of a small upper class, and a system that no longer worked. But he still thinks that they stood for the true spirit of Rome.
++ I said it served only a small class ;; I said the system was out of date ;; I said Syme still respects them
+? Why did the troops respect Antony more than Caesar Octavian after Philippi?
+= Antony had won the battles, while Octavian had been ill. The Republican soldiers also knew that Antony had been willing to compromise with the conspirators, but Octavian wanted revenge.
++ I said Antony had won the battles ;; I gave another reason, such as Octavian’s wish for revenge
+? Was settling the veterans a weak or a clever choice for Octavian? Explain.
+= _Clever:_ people who lost their farms hated him, so it looked like the worse job. But the veterans got their land from him, so he gained their loyalty and stayed close to Rome.
++ I said why it was unpopular ;; I said how it helped him ;; I made a judgement
+? Why did Lepidus lose out after Philippi?
+= The victory was so complete that the other two did not need him. They said that he was plotting with Sextus Pompey, and took his provinces.
++ I said he was no longer needed ;; I mentioned the plot or his provinces
+quiz What was on the back of Brutus’ coins? | A freed slave’s cap and two daggers | An eagle and a laurel wreath ;; A ship and a star ;; Caesar’s head and a crown | They stood for freedom through Caesar’s death. | The Liberators in the East
+quiz Why did Cassius kill himself? | He did not know that Brutus was winning | He had been captured by Antony ;; He had quarrelled with Brutus ;; He was too ill to fight | He used the dagger that had killed Caesar. | Philippi
+quiz Where did Octavian hide during the first battle? | In a marsh | On a ship ;; In a temple ;; In Antony’s tent | He was very ill. | Philippi
+quiz What did Antony place over Brutus’ body? | His own cloak | A Roman flag ;; Caesar’s tunic ;; A pile of stones | It was scarlet and very expensive. | Philippi
+quiz What did Octavian do in Italy after Philippi? | Gave land to veterans | Held games for Brutus ;; Built a new fleet ;; Wrote his memoirs | It meant taking farms from Italians. | After Philippi
+quiz Where did Antony go after Philippi? | The East | Spain ;; Sicily ;; Gaul | He needed to collect money for the soldiers. | After Philippi
+quiz What did Sextus Pompey do to Rome? | Cut off its food | Burned its temples ;; Marched through its gates ;; Freed its prisoners | He controlled Sicily. | After Philippi
+
+=== 2.8
+? Why did Lucius Antonius and Fulvia oppose Octavian?
+= They saw that Octavian was winning the veterans’ loyalty by giving them land, and they wanted Antony to share the credit. They also used the anger of people who had lost their farms.
++ I said Octavian was gaining the veterans’ support ;; I said they were protecting Antony’s interests
+? What does Source 1 suggest about Octavian in 40 BCE? Compare it with Syme’s view.
+= It suggests that he was ruthless: he answered pleas with “You must die”, and is said to have sacrificed 300 prisoners at Caesar’s altar. Syme agrees that he destroyed freedom “in blood and desolation”. But Suetonius says “some write”, so the story may be exaggerated.
++ I used Source 1 ;; I compared it with Syme ;; I commented on how reliable it is
+? Why did Cleopatra stage such a show at Tarsus (Source 2)?
+= She wanted to impress Antony and show him that Egypt was rich, because he needed money for his war. By dressing as Venus, she also made herself seem like a goddess and his equal.
++ I said she wanted to show her wealth ;; I said Antony needed money ;; I mentioned Venus
+? What did each man gain from the Pact of Brundisium?
+= Octavian gained control of the West, and Antony kept the East. Both could recruit soldiers in Italy, and Antony married Octavia to seal the peace.
++ I said what Octavian gained ;; I said what Antony gained
+? Why was Sextus Pompey such a danger to Octavian?
+= Sextus controlled Sicily and the sea, so he could stop grain from reaching Rome and cause famine. He also had a strong fleet, and people still loved the memory of his father.
++ I said he could cut off the grain ;; I mentioned his fleet or his father’s fame
+? How did Agrippa win Naulochus?
+= Agrippa used a new kind of grappling-hook, which could be fired from a distance to catch enemy ships so that they could be boarded. Only seventeen of Sextus’ ships escaped.
++ I mentioned the improved hook ;; I explained how it helped
+? Why did Lepidus’ soldiers go over to Octavian?
+= They were tired of civil war. Appian says that they admired Octavian’s energy, and knew that Lepidus was lazy.
++ I said they did not want another civil war ;; I compared Octavian and Lepidus
+? Why was tribunician sacrosanctity such a useful honour for Octavian?
+= It meant that nobody could harm him. It made him look like the protector of the people, and linked him with Julius Caesar, who had received the same honour.
++ I said it protected him from harm ;; I said it linked him to the people or to Caesar
+quiz Who was Antony’s wife during the war at Perusia? | Fulvia | Octavia ;; Livia ;; Scribonia | She supported his brother Lucius. | Perusia
+quiz How did Octavian defeat Perusia? | By a siege | By a sea battle ;; By bribery ;; By a night attack | He copied Caesar’s tactics at Alesia. | Perusia
+quiz Which goddess did Cleopatra dress as? | Venus | Diana ;; Juno ;; Minerva | People said that Venus had come to meet Bacchus. | Antony’s moves
+quiz Who married Antony to seal the Pact of Brundisium? | Octavia | Julia ;; Cleopatra ;; Livia | She was Octavian’s sister. | Antony’s moves
+quiz Whose son did Sextus Pompey claim to be? | Neptune’s | Jupiter’s ;; Mars’ ;; Apollo’s | Storms had destroyed Octavian’s ships. | “A slight, unmeritable man”
+quiz Who won the battle of Naulochus for Octavian? | Agrippa | Lepidus ;; Plancus ;; Titius | He had improved the grappling-hook. | “A slight, unmeritable man”
+quiz What happened to Lepidus in 36 BCE? | He lost his power | He died in battle ;; He became sole ruler of Africa ;; He joined Cleopatra | His troops went over to Octavian. | “A slight, unmeritable man”
+quiz What did the mutinying soldiers want? | Land and money | A new general ;; Medals and crowns ;; Revenge on Antony | One officer called honours children’s toys. | The mutiny and its rewards
+
+=== 2.9
+? Why did Antony need Cleopatra?
+= Egypt was the only rich country left in the East. Antony needed her money, supplies and ships for his wars against Parthia and later against Octavian.
++ I said she had money or supplies ;; I said he needed them for war
+? How did Octavia’s loyalty damage Antony (Source 1)?
+= She stayed faithful to him even when he insulted her, so everyone in Rome admired her. The better she looked, the worse Antony seemed for treating a good Roman wife badly.
++ I said she stayed loyal ;; I said it made Antony look bad
+? Why did the Donations of Alexandria worry Romans?
+= Antony gave lands that Romans had won to Cleopatra and her children. It looked as if he cared more about Egypt than Rome, and calling Caesarion Caesar’s son was a direct challenge to Octavian.
++ I said Roman lands went to Cleopatra’s family ;; I said he seemed to favour Egypt ;; I mentioned Caesarion
+? Antony’s letter was probably an “open” letter. What was he trying to achieve?
+= He wanted Romans to think that his relationship with Cleopatra was a private matter, nothing new and not important, so that Octavian’s complaints would look silly.
++ I said he wanted to make it seem unimportant ;; I said it was meant for the public
+? Why was reading Antony’s will such a gamble?
+= It was illegal and an offence against the gods to take a will from the Vestal Virgins and read it while the man was alive. If the will had not shocked people, they would have been angry with Octavian instead.
++ I said it was illegal or against religion ;; I said people might have turned against him
+? Why was war declared on Cleopatra and not Antony?
+= People were tired of civil war, and many Romans still liked Antony. If the enemy was a foreign queen, then the war looked just and patriotic, and Antony seemed to be a traitor.
++ I said Romans did not want another civil war ;; I said a foreign enemy looked better ;; I said it made Antony look like a traitor
+? Syme says the official version is “suspect”. Why?
+= Syme says that the official story is too simple, and suits the winner perfectly. It calls the war a defence of freedom against a foreign enemy, but he thinks that Octavian was really the one who attacked.
++ I said it is too simple, or suits Octavian ;; I said Octavian was the aggressor
+? Why did Antony lose Actium? Give two reasons.
+= Agrippa captured the ports that supplied his army, so his men ran out of food. His camp was in an unhealthy place, so many fell ill or deserted.
++ I gave one reason ;; I gave a second reason
+? Why does the story doubt the basket of figs?
+= An asp can be more than eight feet long, so it would be very hard to hide one in a basket of figs.
++ I said how big an asp can be ;; I said it would be hard to hide in a basket
+? Why did Caesarion have to die?
+= He was said to be Julius Caesar’s real son. Octavian’s power depended on being Caesar’s heir, so a real son would always be a threat.
++ I said he was believed to be Caesar’s son ;; I said he was a threat to Octavian
+quiz What did Antony hold in Alexandria that shocked Romans? | A triumph | A meeting of the Senate ;; An election ;; A funeral for Caesar | The Donations followed it. | The Donations of Alexandria
+quiz What title was Cleopatra given? | Queen of Kings | Mother of Rome ;; Daughter of Neptune ;; First Lady | Caesarion was King of Kings. | The Donations of Alexandria
+quiz Who kept Antony’s will? | The Vestal Virgins | The Senate ;; Agrippa ;; Octavia | Octavian seized it from them. | Actium
+quiz On whom did Rome declare war? | Cleopatra | Antony ;; Sextus Pompey ;; Caesarion | It made the war look foreign. | Actium
+quiz Where was the final battle between Antony and Octavian? | Actium | Philippi ;; Mutina ;; Perusia | It was fought in 31 BCE. | Actium
+quiz Who commanded Octavian’s fleet? | Agrippa | Plancus ;; Titius ;; Ahenobarbus | He cut off Antony’s supplies. | Actium
+quiz According to Plutarch, what was one of Antony’s greatest mistakes? | Delaying the war | Marrying Octavia ;; Fighting at sea at night ;; Trusting Agrippa | It gave Octavian time to prepare. | Actium
+quiz Who governed Egypt for Octavian? | An equestrian prefect | A senator chosen by lot ;; Cleopatra’s son ;; A council of priests | He was afraid of giving its wealth to a senator. | Asp and aftermath
+
+=== 2.10
+? Why was Octavian’s position in 30 stronger than Julius Caesar’s in 45?
+= He controlled the wealth of Egypt, so he could pay the soldiers and the people. All his rivals were dead, and after fifteen more years of war everybody wanted peace.
++ I mentioned the wealth of Egypt ;; I said people were tired of war ;; I mentioned that he had no rivals
+? What problem did Octavian face after Actium?
+= He had complete power, but he could not look like a king or a dictator, because that was why Caesar had been killed. He had to keep control and still bring stable government.
++ I said he had supreme power ;; I said he could not look like a king ;; I mentioned Caesar’s fate or the need for stability
+? What does Tacitus mean by “pax et princeps”?
+= It means “peace and a leader”. Rome had peace at last, but the price was that one man was in charge.
++ I said Rome had peace ;; I said the price was rule by one man
+? Why does the story call the speech “political theatre”?
+= Octavian offered to give up all his power, but many senators owed their positions to him, and the protests were partly planned. Everyone played a part, and he ended up with more secure power.
++ I said he pretended to give up his power ;; I said the response was planned ;; I said he kept control
+? Why was the name Augustus better than Romulus (Source 1)?
+= Romulus was a king, so the name would have reminded people of monarchy. Augustus was linked with holy places, so it sounded religious and honourable without suggesting a king.
++ I said Romulus was a king ;; I said Augustus had a sacred meaning
+? Compare Augustus’ own account (Source 4) with Dio’s (Sources 5 and 6). Who do you trust, and why?
+= Augustus says that he gave the Republic back, and had no more power than his colleagues. Dio says that it was really a monarchy, and that he kept the armies so that senators could not fight him. I trust Dio more on this, because Augustus was praising himself, although Dio wrote more than 200 years later.
++ I gave Augustus’ version ;; I gave Dio’s version ;; I said whom I trust, with a reason
+? Why did control of the frontier provinces matter so much?
+= Most of the legions were there. The Senate had the peaceful provinces with few soldiers, so nobody else had an army that could challenge Augustus.
++ I said most of the legions were there ;; I said nobody could challenge him
+? Scullard and Syme disagree about Augustus. Explain each view in your own words.
+= Scullard says that Augustus kept the Republic’s institutions and adapted them, so that there was no sudden break. Syme says that he was a revolutionary leader who won power through civil war.
++ I explained Scullard’s view ;; I explained Syme’s view
+? Explain tribunicia potestas and imperium proconsulare maius in your own words (Source 9).
+= _Tribunicia potestas_ gave him a tribune’s powers for life: he could propose laws, call the Senate and veto officials. _Imperium proconsulare maius_ gave him greater authority than any other governor, so he could command armies in every province.
++ I explained tribunicia potestas ;; I explained imperium proconsulare maius
+? Why this moment, and not another?
+= _If you chose 27 BCE:_ before this, power had been won by war and could still be lost. In 27 the Senate itself accepted one man in control of the armies, so rule by one man became official. _Other good choices_ are 133, 49, 44 or 42 BCE, if you explain why.
++ I explained why my date matters ;; I used evidence ;; I compared it with another date
+quiz What does _Princeps_ mean? | Leading man | King ;; Great general ;; High priest | It gives us the word Principate. | The Republic was over
+quiz What did closing the doors of Janus show? | Rome was at peace | The Senate was dissolved ;; The treasury was full ;; The temple was damaged | It was done in January 29 BCE. | Peace and payment
+quiz What did Octavian offer to give up in January 27 BCE? | All his powers | His name ;; His fortune ;; His house | The senators asked him to stay. | The First Settlement, 28–27 BCE
+quiz Which name did the Senate give him? | Augustus | Romulus ;; Magnus ;; Imperator | It had a sacred meaning. | The First Settlement, 28–27 BCE
+quiz What kind of provinces did Augustus keep? | Those with most of the legions | Those closest to Rome ;; Those with the best farms ;; Those that spoke Greek | The Senate had the peaceful ones. | Partition, a name and a shield
+quiz Which virtues were on the golden shield? | Virtue, clemency, justice and piety | Wealth, beauty, strength and luck ;; Peace, freedom, truth and hope ;; Courage, cunning, speed and power | It was placed in the Senate house. | Partition, a name and a shield
+quiz What did Augustus give up in 23 BCE? | The consulship | The army ;; The name of Caesar ;; The province of Egypt | It let more senators reach the top office. | The Second Settlement, 23 BCE: constitutional crises and refining the system
+quiz Which power let Augustus veto officials in Rome? | A tribune’s power | A censor’s power ;; A priest’s power ;; A praetor’s power | He held it for life. | The Second Settlement, 23 BCE: constitutional crises and refining the system
+quiz According to Dio, what did Augustus really establish? | A monarchy | A democracy ;; A new republic ;; A military alliance | Augustus himself said that he had restored the Republic. | Coins and historians
