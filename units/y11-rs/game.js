@@ -198,7 +198,7 @@
   }
   // No score to show (not signed in, or the server didn't answer): the strip still shows, with the way in.
   function stripNote(t) { const el = stripEl(); if (!el) return;
-    el.innerHTML = `<span class="dg-s" aria-hidden="true">⛓</span><span><b>Dignitas</b> · a game for this unit<br><span style="font-size:14px;opacity:.85">${esc(t)}</span></span><span class="dg-bar" aria-hidden="true"><i style="width:0"></i></span><a href="${root}dignitas/">See the game →</a>`; }
+    el.innerHTML = `<span class="dg-s" aria-hidden="true">⛓</span><span><b>Dignitas</b> · a game for this unit<br><span style="font-size:14px;opacity:.85">${esc(t)}</span></span><span class="dg-bar" aria-hidden="true"><i style="width:0"></i></span><a class="dg-hus none sm" href="${root}dignitas/#dg-marry"><span>💍 No husband yet</span></a><a href="${root}dignitas/">See the game →</a>`; }
   function strip(s) {
     const el = stripEl(); if (!el) return;
     const r = rankAt(s.total), nx = RANKS[RANKS.indexOf(r) + 1];
@@ -207,7 +207,7 @@
     el.innerHTML = `<span class="dg-s" aria-hidden="true">${esc(r.sym)}</span><span>Dignitas <b>${s.total}</b> · you are ${/^[AEIOU]/.test(r.name) ? 'an' : 'a'} <b>${esc(r.name)}</b> (${esc(r.en)})`
       + `<br><span style="font-size:14px;opacity:.85">Food costs ${esc(r.week)}` + (nx ? ` · ${nx.at - s.total} more dignitas to ${esc(nx.name)}` : '') + `</span></span>`
       + `<span class="dg-bar" aria-hidden="true"><i style="width:${pct}%"></i></span>`
-      + (RANKS.indexOf(r) > 0 ? husBtn(picks(), root + 'dignitas/', true) : '')
+      + (RANKS.indexOf(r) > 0 ? husBtn(picks(), root + 'dignitas/', true) : `<a class="dg-hus none sm" href="${root}dignitas/#dg-marry"><span>💍 No husband: a slave cannot marry</span></a>`)
       + `<a href="${root}dignitas/">${open ? 'A marriage prospect is waiting →' : 'My path →'}</a>`;
   }
 
