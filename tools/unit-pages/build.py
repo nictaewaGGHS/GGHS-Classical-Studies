@@ -13,6 +13,7 @@ import hashlib, html, json, random, re, sys, unicodedata
 from pathlib import Path
 
 V = 16  # bump to refresh unit-pages.css / unit-pages.js in browsers
+GV = 1  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
 
 
 def esc(s):
@@ -527,12 +528,16 @@ def tail(unit, depth, page_id, data):
     return (f'<script>window.UP={json.dumps(data, ensure_ascii=False)};'
             f'if(window.parent===window)window.SP_MYWORK=new URL("{up}my-work/#{unit["id"]}",location.href).href;</script>\n'
             f'<script src="{up}stupid-pots/lms.js?v=10" data-prefix="{unit["id"]}-"></script>\n'
-            f'<script src="{up}units/unit-pages.js?v={V}"></script>\n</body></html>\n')
+            f'<script src="{up}units/unit-pages.js?v={V}"></script>\n'
+            + (f'<script src="{up}units/{unit["game"]}/game.js?v={GV}"></script>\n' if unit.get('game') else '')
+            + '</body></html>\n')
 
 
 def build(folder):
     folder = Path(folder)
     unit, sections = parse((folder / 'pages.txt').read_text(encoding='utf-8'))
+    if (folder / 'game.js').exists():  # optional unit game (sample: y11-rs dignitas), loaded on every page of the unit
+        unit['game'] = folder.name
     depth_unit = len(folder.parts)  # units/y11-rr -> 2
     meta = {'unit': unit['id'], 'name': unit['name'], 'year': unit['id'].split('-')[0], 'back': unit['back'],
             'nodes': [{'n': s['n'], 'title': s['title']} for s in sections]}
