@@ -1,0 +1,1979 @@
+# Ideologies: Ancient Greece (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
+# After any change run: python3 tools/unit-pages/build.py units/y13-id-greece
+# Left out while Nic decides: Key questions only, up to ten a page; left out the undecided facts: 3.2 Tellus, 3.5/4.5 founding date of Locri, 4.3 Periander in the First Sacred War, 4.6 Polycrates lured to Sardis, 8.6 Alcibiades' relationship to Pericles
+
+=== 1.1
+? Roughly what dates does our Mycenaean period cover?
+= About 1450 to 1150 BCE.
++ I gave 1450 as the start ;; I gave 1150 as the end
+? Why does having no writing make this period “controversial”?
+= We have to work from things in the ground, like walls, graves and pots. They don’t explain themselves, so people argue about what they mean.
++ I said that we depend on archaeology ;; I said that it can be read in different ways
+? What is the difference between a city and a village?
+= A city has people who don’t grow their own food, such as priests and officials. Everyone in a village farms.
++ I said who lives in a city ;; I said that they don’t produce their own food
+? Why did Evans call it the “Minoan” civilisation?
+= In Greek myth Minos was the legendary king of Crete, so Sir Arthur Evans named the civilisation after him.
++ I named King Minos ;; I said that he was king of Crete
+? Why are the Minoans not counted as Greeks?
+= They were there about 1,000 years before the first Greek speakers, and their script can’t be read as Greek.
++ I said that they came before Greek speakers ;; I mentioned their language or script
+? Fields says there is “no generally agreed answer” about how true the myths are. Why is that a problem for anyone studying Mycenae?
+= The myths are some of our only stories about that world. If nobody knows how true they are, we can’t be sure which parts to use as evidence.
++ I said that the myths are an important source ;; I said that we can’t tell what is true
+? Fields admits his own view (“myself included”). Why is it useful when a historian tells you where they stand?
+= Then we know that it is his opinion and not a proven fact. We can look for the evidence and decide for ourselves.
++ I said that it shows opinion, not fact ;; I said how it helps us judge
+? In one sentence, explain why almost everything about Mycenae is “open to questioning”.
+= There are almost no written records that explain that world, so nearly everything is a guess from objects and later stories.
++ I mentioned the lack of written records ;; I said that we have to guess or interpret
+? Which kind of evidence in the table would you trust most? Explain.
+= _For example:_ the Linear B tablets, because they were written at the time by the palaces. But they are only lists, so they leave a lot out.
++ I chose one kind of evidence ;; I gave a reason ;; I gave a limit
+quiz Which island was home to the Minoans? | Crete | Cyprus ;; Sicily ;; Ithaca | Their great palace was at Knossos. | The first civilisation: Minoan Crete
+quiz Who named the Minoan civilisation? | Sir Arthur Evans | Heinrich Schliemann ;; Michael Ventris ;; N. Fields | He took the name from King Minos. | The first civilisation: Minoan Crete
+quiz Who lives in a city but not in a village? | Priests and officials | Farmers ;; Shepherds ;; Fishermen | They don’t grow their own food. | The first civilisation: Minoan Crete
+quiz Roughly when do the first Greek speakers appear? | 2000–1900 | 2900–2800 ;; 1200–1150 ;; 750–700 | It was about 1,000 years after the Minoans. | The first civilisation: Minoan Crete
+quiz What is a _wanax_? | A Mycenaean king | A clay tablet ;; A hilltop palace ;; A Minoan priest | The word is on the tablets. | Words for the Bronze Age
+quiz What does Fields think about many myths? | They have a core of truth | They are completely true ;; They are all invented ;; They are not worth reading | He says that this is his own feeling. | What do historians think?
+quiz What is a citadel? | A fortified hilltop palace | A royal grave ;; A kind of ship ;; A farming village | Mycenae is an example. | Words for the Bronze Age
+
+=== 1.2
+? Why did the tablets survive at all?
+= They were baked by accident in a fire. Clay normally dissolves, so nobody planned to keep them.
++ I said that a fire baked them ;; I said that it was an accident
+? What is the difference between an alphabet and a syllabary?
+= In an alphabet each sign is one sound. In a syllabary each sign is a whole syllable, so you need many more signs.
++ I explained an alphabet ;; I explained a syllabary
+? Why does it matter so much that the tablets are in Greek?
+= It shows that the Mycenaeans spoke an early form of Greek. So we can connect their world with the later Greeks.
++ I said that they spoke Greek ;; I said that it links them with later Greeks
+? Why would a scholar in the 1850s be laughed at for looking for Troy?
+= Scholars thought that Troy was only a place in a myth, so looking for it seemed as silly as looking for a fairy-tale castle.
++ I said that people thought it was a myth ;; I said why looking seemed silly
+? Thucydides saw ruins that looked “small”. Why does he still trust the poets about the size of Agamemnon’s army?
+= He says that a place can look small now and still have been powerful. The ruins don’t prove that the poets were wrong.
++ I said that small ruins can mislead ;; I said that they don’t prove the poets wrong
+? Pausanias changed his mind about the legends. What did he decide they were?
+= He decided that they were riddles: wise people in the past hid their meaning and did not say it straight out.
++ I said riddles ;; I said that they had a hidden meaning
+? Schliemann used Homer to find real places. Does that prove Homer is reliable? Explain.
+= No. It shows that he got some places right, but not that the people and events were real. Poems passed on by voice change over time.
++ I said that the places were real ;; I said that this doesn’t prove the events
+? Over half the Linear B words we can read are names. What does that tell us about what the tablets were for?
+= They were for keeping track of people who dealt with the palace: who owed what, and who was given what. They were not for telling stories.
++ I said that they kept records ;; I said what kind of things they recorded
+? Fields calls Homer’s warriors “a jumble”. Give one danger of using Homer as evidence for Mycenae, then say whether Homer is closer to myth or to history.
+= You could take a detail from Homer’s own time and think that it was Mycenaean. I think that he is closer to myth, because he mixes real memories into a story.
++ I gave a danger ;; I said myth or history ;; I gave a reason
+quiz Who worked out Linear B? | Michael Ventris | Sir Arthur Evans ;; Heinrich Schliemann ;; Pausanias | He was an architect. | Cracking the code
+quiz What language is Linear B? | An early form of Greek | Egyptian ;; Minoan ;; Hittite | So the Mycenaeans were Greek speakers. | Cracking the code
+quiz What did Schliemann use to find Troy? | Homer | Linear B ;; Pausanias’ map ;; Thucydides | He had no university education. | Finding mythical palaces
+quiz What does Homer say Mycenae was rich in? | Gold | Silver ;; Horses ;; Olive oil | Schliemann found gold there. | Worked example: Homer’s Mycenae
+quiz Which script can’t we read? | Linear A | Linear B ;; Greek ;; Phoenician | It comes from the Minoans. | Mycenaean language
+quiz About how long after Mycenae fell were Homer’s poems written down? | 450 years | 10 years ;; 50 years ;; 1,300 years | They date from about 750–700. | Worked example: Homer’s Mycenae
+quiz What does Fields call Homer’s warriors? | A jumble | A perfect record ;; A joke ;; A family | They mix Mycenaean and later details. | What do historians think?
+
+=== 1.3
+? Why build on a “formidable” hill?
+= It is hard to attack and easy to defend, and you can see an enemy coming.
++ I said that it is hard to attack ;; I said that you can see or defend from it
+? Why was Mycenae set back from the sea, but not too far?
+= Being back from the sea made surprise raids harder. Being fairly close meant that they could still trade.
++ I mentioned raids ;; I mentioned trade
+? Why do historians think these graves were royal?
+= The graves had huge heavy stones, which cost a lot of work, and they were full of gold, jewels and weapons. There are only a few of them, so they were probably for rulers.
++ I mentioned the stones or the work ;; I mentioned the treasure or how few there are
+? Why is “a religious thing” only an assumption?
+= We have no text from the time that explains what the graves meant. We are guessing from the way that they look.
++ I said that nobody wrote down the meaning ;; I said that it is a guess
+? Pausanias says giants built the walls. Why might later Greeks have believed that? (Look at Source B.)
+= The stones are so big that later Greeks could not imagine people moving them, so they said that giants did it.
++ I mentioned the size of the stones ;; I said why giants seemed a good explanation
+? Why would a later king want his walls to wrap around the graves of the “heroic past”?
+= It connects him with great heroes and kings from the past. That makes his own rule look older and more rightful.
++ I said that it links him to heroes ;; I said how it helps his power
+? Fields compares the palace on the hill to the wanax in society. Explain the comparison in your own words.
+= The palace sits above everything around it, and in the same way the _wanax_ stood above everybody in society.
++ I described the palace ;; I linked it to the king’s position
+? Which ideology do the walls and graves tell us most about: political, religious or philosophical? Explain.
+= _For example:_ political, because the walls and the gold show a ruler with great power. The graves suggest religious ideas too, but we have to guess what they were.
++ I chose one ;; I gave evidence ;; I compared it with another
+quiz How far was Mycenae from the sea? | 16 km | 1 km ;; 100 km ;; It was on the coast | It was set back for safety. | Mycenae
+quiz What stands above the main gate? | Lions | Bulls ;; Giants ;; Chariots | It is called the Lion Gate. | Worked example: a visitor to the ruins
+quiz Who were the Cyclopes? | Giants said to have built the walls | Kings buried in the graves ;; Traders from Crete ;; Soldiers of Atreus | Pausanias reports the story. | Worked example: a visitor to the ruins
+quiz What covered the faces of the dead kings? | Gold masks | Bronze helmets ;; Ivory veils ;; Clay tablets | There were jewels and weapons too. | Royal graves and gold
+quiz When did Pausanias visit the ruins? | About 1,300 years after the fall | Just before the fall ;; About 100 years after the fall ;; In the 1950s | He was a Greek travel writer. | Worked example: a visitor to the ruins
+quiz What was Mycenae built for, says Fields? | Command and control | Music and dance ;; Farming ;; Prayer alone | It was a place of power. | What do historians think?
+quiz How much do the gold objects in the shaft graves weigh? | About 18 kg | About 1 kg ;; About 100 kg ;; About 1,000 kg | It shows early wealth and trade. | What do historians think?
+
+=== 1.4
+? Why was perfumed oil so valuable?
+= There was no soap, so people cleaned themselves with olive oil. Perfume made it smell nice, so people all over the Mediterranean wanted it.
++ I said that oil was used for washing ;; I said why the perfume mattered
+? Which part did the Mycenaeans grow, and which part did they import?
+= They grew the olives, and they imported the perfume from northeast Africa.
++ I said that they grew olives ;; I said that the perfume was imported
+? What is surprising about pots from different Mycenaean places?
+= They are very hard to tell apart. There are few local styles.
++ I said that they look alike ;; I said that there are few local differences
+? What might one shared style suggest about how connected the Mycenaean world was?
+= It suggests that people travelled, traded and shared ideas, so the different places were closely connected.
++ I said that the places were connected ;; I gave trade, travel or shared ideas
+? What does the Warrior Vase (A) suggest about how a Mycenaean king kept his power?
+= The soldiers wear matching armour, so perhaps the king paid for it. He may have kept power with an organised army.
++ I described the soldiers ;; I linked them to the king’s power
+? Fields lists five cultures in the graves. What does that tell us about Mycenae’s contacts?
+= Mycenae had contact, straight or through others, with many places, such as Crete, Egypt and the Hittites.
++ I said that it had wide contacts ;; I named a place or a culture
+? Nakassis says the palace did not control all trade. Who else might have been buying and selling?
+= Ordinary farmers, craftsmen and private merchants may have traded too, but the palace didn’t write it down.
++ I named another group ;; I said that the palace didn’t record it
+? Why might a historian care more about pots than gold? Explain.
+= Gold shows only the lives of the rich. Pots were used by everybody and survive everywhere, so they can show trade, dates and daily life.
++ I said what gold shows ;; I said why pots tell us more
+quiz Where are Mycenaean pots found? | All over the Mediterranean | Only at Mycenae ;; Only in Crete ;; Nowhere outside Greece | It shows how far they traded. | Stupid pots & tablets
+quiz What did Greeks use to clean themselves? | Olive oil | Soap ;; Wine ;; Sea salt | They scraped it off with the dirt. | Stupid pots & tablets
+quiz What does the Warrior Vase show? | A line of marching soldiers | A king on his throne ;; A chariot race ;; Women making cloth | They wear matching armour. | Worked example: what does the Warrior Vase show?
+quiz Who found the Warrior Vase? | Schliemann | Ventris ;; Evans ;; Fields | It was at Mycenae. | Worked example: what does the Warrior Vase show?
+quiz What does Nakassis say the tablets recorded? | Only part of the trade | All of the trade ;; Only prayers ;; None of the trade | Much went on outside the palace. | What do historians think?
+quiz Whom did the palace’s economy mostly help? | The ruling elite | The slaves ;; The poorest farmers ;; Foreign kings | That is Nakassis’ view. | What do historians think?
+
+=== 1.5
+? How did a Near Eastern ruler run his country?
+= He ruled from his palace with the help of officials, and he controlled the economy and the land from the centre.
++ I mentioned the palace or officials ;; I said that he controlled the economy or the land
+? Why did Hammurabi say a god appointed him?
+= If the top god chose him, then breaking his laws was an offence against the god. People were more likely to obey.
++ I said that it gave him the god’s authority ;; I said that people would obey
+? Give two kinds of legitimacy a monarch could have.
+= He could say that the gods chose him, or that he came from a royal family. Having lots of soldiers helped too.
++ I gave one kind ;; I gave a second kind
+? Why is Dounias’ list useful to a historian, even if you don’t memorise it?
+= It shows exactly what an ordinary man owed and which goods people produced. It also shows how closely the palace checked on people.
++ I said what it tells us about goods or debts ;; I said what it shows about palace control
+? Fields and Nakassis agree on two things about the wanax. What are they?
+= They agree that he owned a lot of land, and that he was important in religion or stood at the top of society.
++ I mentioned land ;; I gave a second thing
+? Only about 4,100 of 50,000 people appear on the tablets. Who is missing, and why?
+= Most ordinary people and children are missing, because the palace only wrote down those it dealt with. Some tablets are lost too.
++ I said who is missing ;; I said why
+? Nakassis warns that the scribes’ words are not the same as “reality”. Explain what he means, using “priest” or “slave” as your example.
+= The scribes used words that suited the palace. A “slave of the priestess” may have been an important temple official, and not a slave as we think of one.
++ I said that the words are the palace’s own ;; I used an example
+? In two sentences, describe the Mycenaean palace economy.
+= The palace collected goods and gave out materials, such as bronze for weapons. Scribes wrote it all down, so the king could control what was made and owed.
++ I said that the palace collected and gave out goods ;; I said that scribes kept records
+? Was the wanax a copy of a Near Eastern king? Give one similarity and one doubt.
+= Both were single rulers who controlled the economy from a palace. But we have no Mycenaean law code or statement that a god chose the _wanax_, so we can’t be sure.
++ I gave a similarity ;; I gave a doubt
+quiz Which god did Hammurabi say had chosen him? | Marduk | Apollo ;; Zeus ;; Poseidon | He was the top god of Babylon. | Near Eastern society & culture
+quiz How many Cretan sheep are on the tablets? | 25,051 | 251 ;; 2,500 ;; 1,000,000 | The scribes counted everything. | Mycenaean monarchy
+quiz What were Glossy and Blackie? | Two oxen | Two ships ;; Two dogs ;; Two slaves | The palace even wrote down their names. | Mycenaean monarchy
+quiz What was bronze given out to make? | Weapons | Coins ;; Statues of gods ;; Water pipes | It was for arrowheads or swords. | Mycenaean monarchy
+quiz Who was the _lawagetas_? | The leader of the people | The king’s cook ;; A foreign trader ;; A female slave | He came under the _wanax_. | What do historians think?
+quiz About how many people lived in the kingdom of Pylos? | 50,000 | 500 ;; 4,100 ;; A million | Only about 4,100 are on the tablets. | What do historians think?
+quiz What helped to prove that Ventris was right? | Drawings of tripods | A gold mask ;; Homer’s poems ;; A royal grave | They matched the word for tripod. | Worked example: the tripod tablet
+
+=== 1.6
+? List the three theories in this story.
+= People rose up against their rulers, a drought ruined the harvests, or tribes from the north pushed in.
++ I gave the uprising ;; I gave the drought ;; I gave the invasion
+? What is the myth of the Heraclidae, and why is it called the Doric invasion?
+= The sons of Heracles were driven out of the Peloponnese and promised to come back and conquer it. People there later spoke Doric Greek, so it is called the Doric invasion.
++ I told the myth ;; I explained the link with Doric
+? What change in burial customs do historians notice?
+= The Mycenaeans buried their dead, but later Greeks cremated them.
++ I said that the Mycenaeans buried their dead ;; I said that later Greeks cremated them
+? Why is a “wave” more likely than a one-off invasion?
+= The change seems to have been slow. Different tribes put pressure on the area over a century or two, and not all at one moment.
++ I said that it took a long time ;; I said that there were many groups or movements
+? What does a cistern tell us about Mycenaean fears?
+= They expected a long siege. Strong walls are no use if the people inside have no water.
++ I mentioned a siege ;; I said why water was needed
+? Thucydides (A) and the cistern (B) are very different kinds of evidence. What does each tell us about the end of Mycenae?
+= Thucydides gives the story of peoples on the move, but he wrote about 800 years later. The cistern was built at the time, and it shows that people were afraid, but not of whom.
++ I said what Thucydides tells us ;; I said what the cistern tells us ;; I gave a limit
+? Why does Fields think no single theory is enough?
+= The collapse was sudden and happened almost everywhere. One cause, such as drought, can’t explain it all, but several problems together could.
++ I said how big or sudden the collapse was ;; I said that several causes fit better
+? Where do you stand, from “One big cause” to “Many causes together”? Give your reasons.
+= _For example:_ I am near “many causes together”. Drought could make people hungry, and then uprisings and raids would be harder to resist. The myth of the Heraclidae is too late to prove an invasion.
++ I said where I stand ;; I gave a reason ;; I used evidence
+quiz About when did the troubles start around the Mediterranean? | 1200 | 2900 ;; 1450 ;; 750 | Egypt and the Hittites were attacked. | Fall of the Mycenaean world
+quiz What suggests that there was a drought? | Pollen in the earth | A tablet from Pylos ;; A poem by Homer ;; Empty wells | It shows a drier climate. | Fall of the Mycenaean world
+quiz Which palace was not destroyed? | Athens | Pylos ;; Mycenae ;; Knossos | It was one of the few. | Walls, water and running away
+quiz What was the Secret Cistern for? | Storing water | Hiding gold ;; Burying kings ;; Keeping prisoners | It would help in a siege. | What do historians think?
+quiz About when did Mycenae fall? | 1150 | 1450 ;; 1050 ;; 750 | Pylos fell around 1200. | Walls, water and running away
+quiz Where did people flee to? | Across the Aegean and Asia Minor | North to Germany ;; West to Spain ;; South to Egypt | They spread out from the Mycenaean world. | Walls, water and running away
+quiz How long after the events did Thucydides write? | About 800 years | About 20 years ;; About 80 years ;; About 2,000 years | He relied on tradition. | Worked example: Thucydides on the Dorians
+
+=== 1.7
+? Why is this period called “dark”? Give both reasons.
+= There is no writing, so we can’t see it clearly. Life was also hard after the palaces fell.
++ I mentioned the lack of writing ;; I said that times were hard
+? How do pots show the return of localism?
+= Mycenaean pots all looked alike, but now you can easily tell which town a pot came from. Each place was working on its own.
++ I said that pots now differ from town to town ;; I compared them with Mycenaean pots
+? How did Mycenae’s legacy “almost” survive?
+= Stories were passed on by voice, and some reached Homer.
++ I mentioned oral tradition ;; I mentioned Homer or later myths
+? Why are myths “a very problematic source”?
+= They are neither completely invented nor completely true. It is hard to tell which parts are real memories.
++ I said that they mix truth and invention ;; I said that it is hard to separate them
+? The wanax disappears, but the local chief’s title survives as basileus. Why might a local chief survive when a king does not?
+= The king depended on the palace and its scribes, so he went when they went. A local chief lived with his own people and was still useful to them.
++ I said why the king disappeared ;; I said why the local chief survived
+? Fields calls one thing “indisputable”. What is it, and why is he so sure?
+= He says that civic life was broken and progress was set back for centuries. He is sure because writing, trade and big buildings all disappear.
++ I said what is indisputable ;; I gave evidence
+? Which single piece of evidence best shows the Mycenaean political structure? Why?
+= _For example:_ the Linear B tablets, because they name the _wanax_ and other officials, and show how the palace controlled land and goods.
++ I chose one piece of evidence ;; I said what it shows
+? Philosophical ideology: is there any evidence at all, or is this a gap? Explain.
+= It is mostly a gap. The tablets are lists and don’t tell us what people thought. We can only guess from graves, which might show ideas about death.
++ I said that it is mostly a gap ;; I said why the evidence doesn’t help
+? What is the biggest problem with the evidence? Is it a significant limitation?
+= It is very limited: the tablets are only lists, and the stories were written down centuries later. This is a big limit for beliefs, but we can still learn about government.
++ I named a problem ;; I judged how serious it is
+? Which ideology do we know most about for Mycenae: political, religious or philosophical? Why?
+= Political, because the palaces, walls and tablets all show how kings ruled. We have less about religion, and almost nothing about philosophy.
++ I chose one ;; I gave evidence ;; I compared it with the others
+quiz When did writing come back to Greece? | About 750 | About 1100 ;; About 1450 ;; About 400 | It had been lost since about 1100. | Consequences of the fall of Mycenae
+quiz Where did the letters of the new alphabet come from? | Phoenicia | Egypt ;; Crete ;; Italy | It is now Lebanon. | Consequences of the fall of Mycenae
+quiz What was the Dark Age? | About 1100–750 | About 2900–1900 ;; About 1450–1150 ;; About 500–400 | There was no writing. | Consequences of the fall of Mycenae
+quiz What happened to trade after the fall? | It almost disappeared | It grew quickly ;; It moved to Athens ;; It stayed the same | Mycenaean pots are no longer found abroad. | Consequences of the fall of Mycenae
+quiz What did the word _gwasileus_ become? | _Basileus_, king | _Wanax_, lord ;; _Polis_, city ;; _Damos_, people | Local chiefs may have filled the gap. | What do historians think?
+quiz What does localism mean? | Each place goes its own way | Everybody obeys one king ;; People move to the city ;; All pots look the same | The pots show it. | Consequences of the fall of Mycenae
+
+=== 2.1
+? What is the “Homeric question”?
+= It asks which society Homer’s poems really describe, and whether that world was ever real.
++ I said that it is about the society in the poems ;; I asked when or if it was real
+? Which poem tells of the wrath of Achilles, and which of the journey home?
+= The _Iliad_ is about the anger of Achilles, and the _Odyssey_ is about Odysseus’ journey home.
++ I matched the _Iliad_ ;; I matched the _Odyssey_
+? Name one famous part of the Trojan War story that the Iliad leaves out.
+= It leaves out the Trojan horse, and it ends before Troy falls.
++ I named the horse or the fall of Troy ;; I said that the _Iliad_ leaves it out or ends before it
+? Why did Alcibiades punch the teacher? What does this show about Homer?
+= The teacher didn’t own a copy of Homer. It shows that Homer was at the centre of Greek education.
++ I said why he was angry ;; I said what it shows about Homer
+? Why are we “in trouble” if Homer tells us nothing historical?
+= Almost everything that we know about the time before the _polis_ comes from Homer. Without him we would have very little.
++ I said that he is our main source ;; I said what we would lose
+? Make a first guess: which of the three worlds do you think Homer describes? Why?
+= _For example:_ I think the Dark Age, because the poets who passed on the stories lived then. But I expect some older memories too.
++ I chose a world ;; I gave a reason
+? Why might a poem describe more than one world at once?
+= The stories were passed on by voice for hundreds of years. Each singer could keep old details and add things from his own time.
++ I said that the poems were passed on for a long time ;; I said that singers mixed old and new
+quiz About how many lines long is the _Iliad_? | 16,000 | 1,600 ;; 12,000 ;; 60,000 | The _Odyssey_ has about 12,000. | Introduction
+quiz Who punched a teacher? | Alcibiades | Achilles ;; Hipparchus ;; Finley | The teacher had no copy of Homer. | Why should we care?
+quiz What is an _aoidos_? | A singer of epic | A Greek teacher ;; A Trojan soldier ;; A clay tablet | He sang the old stories. | Words for Homer
+quiz What is a hexameter? | A line with six beats | A poem with six parts ;; A song for six voices ;; A six-sided pot | Epic uses it. | Words for Homer
+quiz When is the traditional date of the Trojan War? | About 1250 | About 1000 ;; About 750 ;; About 400 | It is in the Bronze Age. | From Mycenae to Homer
+quiz When does the alphabet reach Greece? | About 800 | About 1200 ;; About 500 ;; About 200 | It was based on the Phoenician script. | From Mycenae to Homer
+quiz For how long was Homer the basis of Greek education? | Over a thousand years | About ten years ;; About a century ;; Only in the 5th century | Children learned him by heart. | Why should we care?
+
+=== 2.2
+? Why is the Venetus A useful, even though it is so late?
+= It is our oldest complete copy of the _Iliad_, and its margins hold notes copied from scholars in Alexandria who worked more than a thousand years earlier.
++ I said that it is the oldest complete copy ;; I mentioned the notes in the margins
+? What are “wild lines”, and where are they found?
+= They are lines in papyrus fragments that are not in our usual text. Some were found in the wrappings of mummified crocodiles in Egypt.
++ I said that our usual text doesn’t have them ;; I said where they are found
+? Why is Callinus the most useful of these clues for dating?
+= He is the earliest writer to name Homer as a poet, in the first half of the 7th century. So Homer must have been known by then.
++ I said that he is very early ;; I said what this proves about Homer
+? Why were the Euboeans so wealthy and well connected?
+= They kept up contact with Cyprus, the Near East and Egypt when other Greeks did not, and they traded and settled overseas.
++ I mentioned contact with the east ;; I mentioned trade or settlement
+? What metre are both inscriptions written in? Why does that matter for Homer?
+= Both are in dactylic hexameter, the metre of Homer. It shows that people were writing epic verse by about 740.
++ I named the metre ;; I said why it matters
+? Powell calls Nestor’s cup a terminus ante quem, a “time before which”. Explain what that means in your own words.
+= It is the latest that something can have been made. If the cup talks about the _Iliad_, then the _Iliad_ must be older than the cup.
++ I explained the idea ;; I used the cup
+? Some think the cup of Nestor was a traditional story told by many poets. How would that weaken Powell’s argument?
+= If many poets told a story about Nestor’s cup, the inscription might not be about Homer’s _Iliad_ at all. Then it can’t prove when Homer’s poem was made.
++ I said that the story might not be Homer’s ;; I said how this weakens the date
+? Schliemann found a cup like Nestor’s in a shaft grave at Mycenae. What might that suggest about some objects in Homer?
+= Some objects in Homer may be real memories from the Bronze Age, passed down for hundreds of years.
++ I said that it could be a Bronze Age memory ;; I said that it was passed down
+? In one sentence, give the most likely century for the writing down of Homer, and your best piece of evidence.
+= Probably the 8th century. The best evidence is Nestor’s cup, which has hexameter lines and seems to know a story in the _Iliad_.
++ I gave the 8th century ;; I gave a piece of evidence
+quiz What are scholia? | Notes by ancient scholars | Fragments of pots ;; Lost poems ;; Lists of ships | They are in the margins of the Venetus A. | The oldest texts
+quiz Where did the Hymn to Apollo say the blind singer lived? | Chios | Ithaca ;; Athens ;; Troy | Later Greeks thought that he was Homer. | Worked example: the blind man of Chios
+quiz Where was the oldest Greek alphabetic writing found? | In Italy | In Athens ;; At Troy ;; In Crete | It was on a clay pot in Latium. | The Euboeans and the alphabet
+quiz What was found at Lefkandi? | A warrior’s cremation burial | A copy of Homer ;; A palace of Minos ;; A gold death mask | He was buried with sacrificed horses. | The Euboeans and the alphabet
+quiz What was the Dipylon jug probably? | A prize for dancing | A gift for a god ;; A child’s toy ;; A king’s cup | The writing mentions the best dancer. | Two famous inscriptions
+quiz What does the writing on Nestor’s cup promise the drinker? | Desire | Long life ;; Wisdom ;; Victory in war | It comes from Aphrodite. | Two famous inscriptions
+quiz In which century does Powell place the first texts of Homer? | The 8th | The 12th ;; The 6th ;; The 3rd | They can’t be older than the alphabet. | What do historians think?
+
+=== 2.3
+? What is an “implied background”?
+= It is the world in which the poet sets his story, even if he doesn’t describe it directly.
++ I said that it is the world of the story ;; I said that it isn’t always explained
+? Name three things Finley says are missing from Homer’s world.
+= There is no writing, there are no iron weapons in the battle scenes, and there are no colonies.
++ I gave one thing ;; I gave a second ;; I gave a third
+? Why do many scholars put Homer in the second half of the 8th century?
+= They think that the alphabet needed time to develop before anybody could write such long poems.
++ I mentioned the alphabet ;; I said that it needed time
+? Why does Powell put him closer to 800?
+= He thinks that the alphabet was invented in order to write down hexameter verse, perhaps even Homer. So Homer would be close to its invention.
++ I said why he thinks it was invented ;; I said what this means for Homer’s date
+? Finley and Morris look at the same poems. Why might they still reach different centuries?
+= The poems mix details from different times. Finley looks at what is missing, and Morris thinks that the society fits the poet’s own day.
++ I said that the poems are mixed ;; I said how the two men look at different things
+? Powell says “most scholars now agree”. Does a majority view make something true? Explain.
+= No. Most scholars may agree because the evidence is good, but they can be wrong. We still have to look at the evidence.
++ I said no ;; I gave a reason
+? Where do you stand, from “Bronze Age (Mycenae)” to “Homer’s own 8th century”? Give your reasons.
+= _For example:_ I am near Homer’s own 8th century. A singer has to make sense to his own audience, but he keeps some Bronze Age objects in the story.
++ I said where I stand ;; I gave a reason ;; I used evidence
+quiz Who wrote _The World of Odysseus_? | Moses Finley | Ian Morris ;; Barry Powell ;; Milman Parry | It came out in 1954. | Our friend Finley
+quiz In which centuries does Finley place Homer’s world? | The 10th and 9th | The 15th and 14th ;; The 8th and 7th ;; The 5th and 4th | That is the Dark Age. | What do historians think?
+quiz In which period does Morris place it? | The poet’s own time | The age of palaces ;; The time of Alexander ;; No real period | He means the 8th century. | What do historians think?
+quiz What is the 8th century now sometimes called? | The Greek Renaissance | The Dark Age ;; The Golden Age ;; The Heroic Age | Powell uses the name. | What do historians think?
+quiz Why did Finley leave the USA? | He was suspected of communism | He could not read Greek ;; He had found Troy ;; He disliked Homer | He moved to Cambridge. | Our friend Finley
+quiz When do most scholars think Homer was written down? | 750–700 | 1250–1200 ;; 1000–950 ;; 550–500 | Powell prefers a date near 800. | When in the 8th century?
+quiz What did Finley compare Homer with? | Heroic poetry from other cultures | Greek law codes ;; Roman history ;; Egyptian maths | It helped him to place Homer’s world in time. | Our friend Finley
+
+=== 2.4
+? What problem did Wolf point out?
+= Homer’s time had little or no writing, so how could anyone have written such long poems? He said that they were passed on by memory and put together from songs.
++ I said that it was an age without writing ;; I said how he thought the poems were made
+? Why were Wolf’s followers called Analysts?
+= They tried to break Homer up into different parts, to find the shorter songs that he was made from.
++ I said that they broke the poems up ;; I said what they were looking for
+? Why is Achilles “swift-footed” even when sitting down?
+= “Swift-footed” fits the rhythm of the line. It tells us about Achilles in general, not about what he is doing.
++ I mentioned rhythm or metre ;; I said that it isn’t about that moment
+? What do the three epithets for Odysseus have in common?
+= They all mean Odysseus and tell us something about his character. But the poet picks the one that fits the line.
++ I said that they describe his character ;; I said that they fit the metre
+? What did Parry and Lord learn from the guslari?
+= Singers who can’t read can sing very long songs. They make the song again each time by using set phrases, so Homer may have worked like this too.
++ I said that they made the song again each time ;; I linked it to Homer
+? If every performance was different, what does that mean for any “true” version of Homer?
+= There is no single true version. Each performance was a new one, and ours is just one that was written down.
++ I said that there was no fixed version ;; I said what ours is
+? Formulas can be passed down for centuries. Why does that make Homer a tricky source for any one period?
+= One line may be from the Bronze Age and the next from Homer’s time. So we can’t use the whole poem as evidence for one period.
++ I said that the lines have different ages ;; I said why this is a problem
+? Explain in two sentences how oral poetry could carry memories from the Bronze Age into Homer’s own day.
+= Singers used set phrases that fitted the rhythm, so old phrases were kept for centuries. Each singer passed them on to the next, together with new details.
++ I mentioned set phrases or rhythm ;; I said that they were passed from singer to singer
+quiz Who said in 1795 that Homer was made from many songs? | F. A. Wolf | Milman Parry ;; Moses Finley ;; Albert Lord | His followers were the Analysts. | Wolf and the Analysts
+quiz What is a formula in oral poetry? | A set phrase that fits the metre | A secret message ;; A sum in maths ;; The name of a god | “Swift-footed Achilles” is one. | Our hero Milman Parry
+quiz Who was Parry’s assistant? | Albert Lord | Barry Powell ;; Irad Malkin ;; Ian Morris | They went to Yugoslavia together. | Our hero Milman Parry
+quiz What was a _guslar_? | A singer who could not read | A Greek teacher ;; A Trojan warrior ;; A maker of pots | He sang long songs about heroes. | Our hero Milman Parry
+quiz Who is “cow-eyed”? | Hera | Helen ;; Achilles ;; Athena | It fits the line. | Our hero Milman Parry
+quiz What did Lord say about exact repetition? | It doesn’t exist | It is easy ;; It needs writing ;; It pleases the gods | There was no fixed text to repeat. | What do historians think?
+
+=== 2.5
+? How were chariots used in Near Eastern and Mycenaean warfare?
+= They were used in large numbers to break up lines of foot soldiers, rather like tanks.
++ I said that they broke up infantry ;; I gave a comparison or a detail
+? How are they used in Homer?
+= They work like taxis. Heroes ride to the front, jump down and fight on foot.
++ I said that heroes ride to the battle ;; I said that they fight on foot
+? What does the difference show, according to Finley?
+= It shows that people remembered that chariots were used in war, but had forgotten how.
++ I said that there was a memory of chariots ;; I said that the use was forgotten
+? Why do the lost towns in the catalogue of ships support Finley?
+= The towns existed in Mycenaean times but had gone by Homer’s day. So the list must keep an older memory.
++ I said that the towns had disappeared ;; I said that this is an old memory
+? Give two ways Homer’s world is different from Mycenae.
+= Homer’s heroes are cremated, but the Mycenaeans buried their kings in shaft graves and tholos tombs. Homer also knows nothing of palace scribes.
++ I gave one difference ;; I gave a second difference
+? Why can’t Homer’s heroes have had both bronze and iron weapons?
+= Iron is better, so everyone who could would use it, and a side with iron would win every time. The two must come from different ages.
++ I said that iron is better ;; I said that they come from different ages
+? Why is a talking horse still useful evidence?
+= It is not history, but it shows what Greeks believed about fate, the gods and the choices of a hero.
++ I said that it isn’t literally true ;; I said what beliefs it shows
+? Which source is the strongest evidence for a Bronze Age memory in Homer? Explain.
+= _For example:_ the list of lost towns, because nobody in Homer’s day could have seen them, so they must come from an older time.
++ I chose a source ;; I gave a reason
+? Which source is the strongest evidence that Homer’s world is later than Mycenae? Explain.
+= _For example:_ the cremation of Eëtion, because the Mycenaeans buried their dead. The singer is describing a later custom.
++ I chose a source ;; I gave a reason
+? Do you agree that Homer’s world is “a jumble of ages”? Use two sources in your answer.
+= _For example:_ yes. The bronze spears and lost towns are Bronze Age, but the cremation and the iron are later.
++ I said yes or no ;; I used one source ;; I used a second source
+quiz What is the catalogue of ships? | A list of ships and towns | A guide to building ships ;; A poem about pirates ;; A tablet from Pylos | It is in _Iliad_ 2. | Lost towns and burnt bodies
+quiz When did iron come into use in Greece? | About 1050–1000 | About 1600 ;; About 1250 ;; About 750 | There was none in Mycenaean Greece. | Bronze or iron?
+quiz Who carries a shield “like a wall”? | Ajax | Hector ;; Achilles ;; Paris | It is like the old tower shields. | Bronze or iron?
+quiz What do Hector’s ankles and neck tell us? | His shield was very big | He was wounded ;; He was very tall ;; He had no armour | It bangs against them. | Bronze or iron?
+quiz What was the horse Xanthus’ news for Achilles? | He was going to die | He would be king ;; Troy had fallen ;; His father was ill | It blames a god and Fate. | Homer is telling a story
+quiz What happened to the dead in Homer? | They were cremated | They were left in the sea ;; They were put in shaft graves ;; They were made into mummies | A mound was heaped over them. | Your turn: bronze, iron and funerals
+quiz What are chariots like in Homer? | Taxis | Tanks ;; Ships ;; Thrones | The heroes get off to fight. | Chariots as taxis
+
+=== 2.6
+? How does the meaning of basileus change from Mycenae to Homer?
+= At Mycenae it probably meant a village chief under the _wanax_. In Homer it is the usual word for a king.
++ I gave the Mycenaean meaning ;; I gave the meaning in Homer
+? Why is Agamemnon called anax?
+= He leads all the other kings in the war against Troy, so for the war he is “lord of men”.
++ I said that he leads the other kings ;; I said that it is for the war
+? Why is Odysseus insulted to be called a merchant?
+= Raiding shows courage and brings honour, so it suits a king. Trading for profit was below him.
++ I said what was thought of trade ;; I compared it with raiding
+? Who decides things in Homer’s assemblies?
+= The nobles do. Ordinary men may sit and listen, but they don’t decide.
++ I said that the nobles decide ;; I said what ordinary men do
+? Why can Achilles stand up to Agamemnon?
+= Achilles is a king too, with his own ships and men. Agamemnon needs him, so he can’t just give orders.
++ I said that they are both kings ;; I said that Achilles can leave or is needed
+? What were Achilles’ two choices?
+= He could stay at home and live a long life, but be forgotten. Or he could go to Troy, die young and be famous for ever.
++ I gave the long life without fame ;; I gave the short life with fame
+? What is kleos?
+= It is fame or glory that lives on because people talk about you.
++ I said fame or glory ;; I said that people speak of it
+? What is the difference between a guilt culture and a shame culture?
+= In a guilt culture we ask whose fault something is. In a shame culture people ask who looks like a loser.
++ I explained a guilt culture ;; I explained a shame culture
+? How does shame explain the quarrel between Agamemnon and Achilles?
+= Each man’s prize showed his honour. Without it Agamemnon looked like a loser, so he took Achilles’ prize, and then Achilles looked like one.
++ I said that prizes showed honour ;; I said how both men lost face
+? What happens to Thersites, and what does the army do?
+= He says that the leaders’ quarrel is costing the soldiers. Odysseus tells him off and hits him with the sceptre, and the army laughs.
++ I said what Thersites says ;; I said what Odysseus does ;; I said that the army laughs
+quiz How many cities did Achilles sack? | Twenty-three | Two ;; Seven ;; A hundred | He did it to take plunder. | Piracy and councils
+quiz Why did Apollo send the plague? | His priest’s daughter had been kept | His temple was burned ;; Achilles insulted him ;; The Greeks lost a battle | Her father was Chryses. | Piracy and councils
+quiz Who gave Achilles his two choices? | His mother, Thetis | Agamemnon ;; Hector ;; His horse | She was a goddess. | Kleos and the heroic code
+quiz What does _aien aristeuein_ mean? | Always to be the best | Never tell a lie ;; Honour your guests ;; Fear the gods | It is the aim of a hero. | A shame culture
+quiz Who used the words guilt culture and shame culture? | E. R. Dodds | M. I. Finley ;; B. B. Powell ;; I. Malkin | Homer’s heroes fear looking like losers. | A shame culture
+quiz What is Odysseus’ bed made from? | An olive tree | A ship’s mast ;; Bronze and gold ;; Stone from Mycenae | It was still rooted in the ground. | Nobles and the rest
+quiz Who were the _demioergoi_? | Workers for the people | Kings of small towns ;; Slaves taken in war ;; Priests of Apollo | They were smiths, seers, healers and bards. | Nobles and the rest
+quiz What does Finley call the people above the line? | _Aristoi_, the best people | _Basileis_, the judges ;; _Aoidoi_, the singers ;; _Doeroi_, the slaves | They held most of the wealth and all the power. | What do historians think?
+
+=== 2.7
+? Why do the Cyclopes leave the island alone?
+= They have no ships and no shipbuilders, so they can’t cross to it.
++ I said that they have no ships ;; I said what this stops them doing
+? List three things that make Goat Island perfect for settlers.
+= It has rich soil, fresh water in the meadows and a safe harbour.
++ I gave one thing ;; I gave a second ;; I gave a third
+? What does Malkin disagree with Finley about?
+= Finley sets the poem in the 10th and 9th centuries. Malkin says that it is the 8th, when Greeks were settling overseas again.
++ I gave Finley’s date ;; I gave Malkin’s date
+? Why are the tripods in the Cave of the Nymphs important?
+= Greeks sailing west left real tripods there in the 9th and 8th centuries, as if they knew the story of Odysseus. So the story mattered to real travellers.
++ I said who left them ;; I linked them to the story of Odysseus
+? Finley says there is no colonisation in Homer. How does Source A challenge him?
+= It describes an empty island as a settler would, with good soil, water and a harbour. So the poet is thinking about settling overseas.
++ I used a detail from the source ;; I said that it sounds like settlement
+? The tripods in the cave are real; Odysseus’ tripods are a story. How strong is the link Malkin makes? Explain.
+= It is quite strong, because the cave is on Ithaca and the tripods are the right age. But we can’t prove why people left them there.
++ I gave a reason why it is strong ;; I gave a weakness
+? Give one example of arete from Achilles and one from Odysseus.
+= Achilles shows _arete_ by being the best fighter. Odysseus shows it by being clever, for example when he tricks his enemies.
++ I gave an example for Achilles ;; I gave an example for Odysseus
+? Why does Odysseus turn down immortality?
+= On Calypso’s island nobody would honour him. At home he is a king, with respect and a place among his people.
++ I said that there is no honour alone ;; I said what he has at home
+? What is hybris, and what follows it?
+= It is arrogance, or acting as if you are more than human. Then comes _ate_, when you stop thinking straight, and then _nemesis_, or punishment.
++ I explained _hybris_ ;; I said what follows it
+? Your judgement: which society do the poems mostly represent? Name one historian who agrees and one who doesn’t.
+= _For example:_ mostly Homer’s own 8th century, as Morris and Malkin say, because of the interest in settling overseas. Finley disagrees and prefers the Dark Age.
++ I chose a society ;; I named someone who agrees ;; I named someone who disagrees
+quiz Where do the Cyclopes live? | In caves | In palaces ;; On ships ;; In walled cities | They don’t have meetings either. | Come to Goat Island
+quiz What was Goat Island full of? | Wild goats | Lions ;; Monsters ;; Greek settlers | You could eat meat every day. | Come to Goat Island
+quiz Who wrote _The Returns of Odysseus_? | Irad Malkin | Moses Finley ;; Barry Powell ;; Robin Osborne | It came out in 1998. | Malkin and the Cave of the Nymphs
+quiz How many bronze tripods were found in the cave? | Twelve | Two ;; Fifty ;; A hundred | Odysseus was given thirteen. | Malkin and the Cave of the Nymphs
+quiz What does _arete_ mean? | Excellence | Fate ;; Revenge ;; A guest-gift | It could be courage or cunning. | Arete and hybris
+quiz Who offered Odysseus immortality? | Calypso | Athena ;; Circe ;; Penelope | He wanted to go home. | Arete and hybris
+quiz What did Aristotle say about a man without a _polis_? | He is a beast or a god | He is a hero ;; He is a slave ;; He is a king | People are meant to live together. | Arete and hybris
+
+=== 3.1
+? Why is “city state” not quite enough to translate polis?
+= A _polis_ was like a small country, with its own laws and army, and its people thought of themselves as belonging to it.
++ I said that it was independent ;; I mentioned laws, army or belonging
+? How does the Auckland & Hamilton comparison help explain how poleis saw each other?
+= They had the same culture but were separate states that fought each other and looked down on each other.
++ I said that they shared a culture ;; I said that they were rivals
+? Why did the Olympics matter for all Hellenes, not just one polis?
+= Greeks from every _polis_ could take part and worship together. So it reminded them that they were all Hellenes.
++ I said that all Greeks could take part ;; I said that it gave them something in common
+? Source A is scratched on a cup found in an Italian colony. What does it tell us about literacy and about Homer?
+= Someone in Italy could write Greek verse and expected others to read the joke. It also suggests that people knew the story of Nestor from Homer.
++ I said that people could read and write ;; I linked it to Homer
+? Source B: what does Thucydides think was missing before the Greeks shared a name?
+= He thinks that they had never done anything together before the Trojan War.
++ I said that they had not acted together ;; I mentioned the Trojan War
+? Dillon & Garland say Greeks saw themselves first as members of their city. How does that fit the Auckland & Hamilton idea?
+= It fits well. You feel that you are from Auckland or Hamilton first, and you only feel that you are one people when there is an outside enemy.
++ I said that it fits ;; I explained city first and Greek second
+? Source C: what does Thucydides use as his “best proof”? Why is that an unusual kind of evidence for a historian?
+= He uses Homer, because Homer never calls all the Greeks “Hellenes”. It is unusual because a poem is not a historical record.
++ I named Homer ;; I said why a poem is unusual evidence
+? Thucydides was writing about 300 years after Homer. Does that weaken his argument about the name ‘Hellenes’? Why or why not?
+= It weakens it a little, because he can’t know what people said then. But he could read Homer’s words himself, and that is what he uses.
++ I gave a reason why it matters ;; I gave a reason why his point still works
+? Name the change you think mattered most. Give one piece of evidence for it.
+= _For example:_ the return of writing, because it made written laws possible. The writing on Nestor’s cup shows that it had spread as far as Italy.
++ I chose a change ;; I gave a piece of evidence
+? Which kind of ideology (political, religious, philosophical) does the Olympic festival show best? Why?
+= Religious, because the games were a festival for Zeus. But they were also political, because every _polis_ wanted its own men to win.
++ I chose one ;; I gave a reason
+quiz What does _oligarchia_ mean? | Rule of the few | Rule of one ;; Power of the people ;; Power of the gods | _Oligoi_ means few. | Greek political ideology 101
+quiz When did the Olympic games begin? | 776 | 1200 ;; 650 ;; 490 | They were for all Hellenes. | Introduction
+quiz What does _demos_ mean? | People | Best ;; Single ;; Law | It gives us “democracy”. | Greek political ideology 101
+quiz Where did Greeks settle in the 750s? | The Bay of Naples | The Black Sea ;; Egypt ;; Spain | Syracuse came soon after. | Introduction
+quiz Whom does Homer never call Hellenes? | The Greeks as a whole | The Trojans ;; The gods ;; The Persians | He says Danaans, Argives and Achaeans. | Primary source: Homer and the name ‘Hellenes’
+quiz Who gained most from growth in the 8th century? | The aristocracy | The slaves ;; The Persians ;; The poor | Buckley says so. | What do historians think?
+quiz Which two modern cities do the notes use as an example of rivals? | Auckland and Hamilton | London and Paris ;; Rome and Naples ;; Sydney and Perth | They look down on each other. | Introduction
+
+=== 3.2
+? What do Alcaeus and Thucydides both say makes a polis?
+= They both say that it is the men, and not the walls or the buildings.
++ I said men or citizens ;; I said not the walls
+? Why would Aristotle think a man without a polis is “above or below” a man?
+= A man learns justice and the law in a _polis_. Without it he is wild like a beast, or he is like a god, who needs nobody.
++ I said that a _polis_ gives law and justice ;; I explained “above” or “below”
+? How could the Phocaeans “save” their polis by leaving it?
+= They believed that the _polis_ was its people. They took their families and the statues of their gods, so the _polis_ went with them.
++ I said that the people are the _polis_ ;; I said what they took with them
+? Why does Aristotle’s test (hearing one speaker) tell us citizens were expected to take part?
+= If all the citizens should be able to hear one speaker, they must be expected to meet, listen and decide things together.
++ I said that citizens meet together ;; I said that they help to decide
+? What is the message of the hawk & the nightingale fable?
+= The strong hawk says that might is right. Hesiod says that this is wrong, and that justice should win.
++ I said that the hawk stands for might ;; I said that Hesiod disagrees
+? According to Hesiod, what happens to a polis that rejects Dike?
+= Zeus punishes it. The whole city may suffer disasters, plague and famine, even because of one bad man.
++ I gave a punishment ;; I said that Zeus sends it or that the whole city suffers
+? In Solon’s poem, why can’t a man hide from bad government in his own house?
+= Bad government harms the whole city, so it reaches everybody. Even a man hiding in his bedroom will suffer from it.
++ I said that it reaches everyone ;; I used a detail from the poem
+? Source D: a kosmos was a chief official. Why might “the city” stop one man holding the job again for ten years?
+= He could become too powerful, like a tyrant. It also lets other men have a turn.
++ I said that he could become too powerful ;; I said that others get a turn
+? Source E: who can a man appeal to? How is that different from Hesiod’s “bribe-devouring kings”?
+= He can appeal to the Council of the people, with fifty men from each tribe. Hesiod had only aristocratic judges who took bribes.
++ I named the Council of the people ;; I compared it with Hesiod’s judges
+? If there was no model polis, how careful must we be using Athens or Hesiod’s Ascra as evidence for all Greeks?
+= We must be very careful. Athens was far bigger than most cities, and Hesiod describes only his own village.
++ I said that we should be careful ;; I gave a reason about Athens or Ascra
+quiz About how many _poleis_ were there in Greece? | 1,000–1,500 | 10–20 ;; 100–200 ;; 10,000 | Athens was the biggest. | How big is a polis?
+quiz Who had cheated Hesiod? | His brother | His father ;; A king ;; A trader | He had bribed the judges. | Hesiod: justice and the basileis
+quiz Who is Dike? | The goddess of justice | Hesiod’s wife ;; A nightingale ;; A Persian queen | Cities that follow her do well. | Hesiod: justice and the basileis
+quiz What does _eunomia_ mean? | Good government | Bad government ;; Rule of one ;; A public funeral | _Dysnomia_ is the opposite. | Tellus, Solon and the good polis
+quiz Whom did Solon call the happiest man? | Tellus of Athens | Croesus of Lydia ;; Himself ;; Hesiod | He died fighting for his city. | Tellus, Solon and the good polis
+quiz How long before a _kosmos_ at Dreros could serve again? | Ten years | One year ;; Fifty years ;; Never | The law is written in stone. | The polis makes its own laws
+quiz What is a better translation of Aristotle’s “political animal”? | Creature of the _polis_ | Beast of the city ;; Friend of the rich ;; Lover of votes | Dillon and Garland say so. | What do historians think?
+
+=== 3.3
+? Why is King Laertes working the soil an interesting clue for Hanson?
+= He was once a king, but he works his own land. Hanson thinks that it shows the change from big noble estates to family farms.
++ I said that a former king works the land ;; I said what change it shows
+? What is a kleros, and who inherits it?
+= It is a plot of land that belongs to one family. It passes from father to son.
++ I said that it is a family’s plot ;; I said that the son inherits it
+? Why would owning your own kleros make a farmer invest in his land?
+= His own family would get the benefit, now and in the future. So it was worth planting olives and improving the soil.
++ I said that his family would benefit ;; I said how he might improve the land
+? What did farmers do when the good land ran out?
+= They moved to poorer land and grew other crops, such as olives and vegetables.
++ I said that they used poorer land ;; I named other crops
+? Why do stupid pots suddenly matter to a farmer selling wine & oil?
+= Wine and oil have to be stored and carried. Pots made it possible to keep them and to sell them.
++ I mentioned storing ;; I mentioned selling or carrying
+? Why did slaves become useful on small farms?
+= With several crops there was work all year round. Farmers also had more money, so they could afford one or two slaves.
++ I mentioned work all year ;; I mentioned more money
+? Source A: why would Hesiod want only one son to inherit? Link your answer to the kleros.
+= With one son, the farm stays whole and the family gets richer. With several sons, it is split into pieces that are too small.
++ I said that one son keeps the farm whole ;; I said what happens with several sons
+? Source C: what did men with “insufficient land” do? What does that suggest about the next step (3.5)?
+= They attacked the islands and took land. It suggests that others would sail away to found new cities.
++ I said that they attacked the islands ;; I linked it to migration
+? Buckley’s graves: give one reason the evidence suggests population growth, and one other way the numbers could be explained.
+= There were six times as many graves, so there were probably more people. But perhaps more people were given proper graves than before.
++ I gave the reason of population ;; I gave another explanation
+? Explain in two or three sentences how owning land could turn a farmer into a citizen.
+= A farmer with his own land didn’t depend on a king. He had something to defend and could pay for armour, so he expected a say in decisions.
++ I said that land made him independent ;; I said that he fought or paid for armour ;; I said that he wanted a say
+quiz What does _oikos_ mean? | Household | Citizen ;; Council ;; Shield | It includes the family’s land. | Farming: the oikos and the kleros
+quiz Who was both a farmer and an ancient historian? | Victor Davis Hanson | M. L. West ;; T. Buckley ;; Aristotle | He thought farms could teach us a lot. | Farming: the oikos and the kleros
+quiz What does _boule he demosia_ mean? | Council of the people | Home away from home ;; Rule of the best ;; Law of the farm | It is from Chios. | When the good land runs out
+quiz About how many slaves did a small farm have? | One or two | None at all ;; Ten to twenty ;; Over a hundred | They worked beside their owners. | When the good land runs out
+quiz What was the most valuable possession, for Buckley? | Land | Gold ;; Ships ;; Slaves | It was the only sure lasting wealth. | What do historians think? #2
+quiz What kind of strife does Hesiod think is good? | Envy that makes you work | War with neighbours ;; Fights in court ;; Quarrels between brothers | You see a rich neighbour and work harder. | Work, land and wealth
+quiz What was most grain used for? | Bread | Oil ;; Wine ;; Animal food | So it was the most important crop. | When the good land runs out
+
+=== 3.4
+? How did a basileus get his power in the dark ages?
+= He got it by being rich, by coming from a noble family, or by being physically strong.
++ I gave one way ;; I gave a second way
+? What is the difference between a boule and an ecclesia?
+= A _boule_ is a council of a few powerful men. An _ecclesia_ is an assembly of citizens.
++ I explained a _boule_ ;; I explained an _ecclesia_
+? Why did buying your own equipment give a farmer “a right to have a voice”?
+= He paid for his own armour and risked his life for the city. So it seemed fair that he should help to decide what the city did.
++ I said that he paid or risked his life ;; I said why this gave him a say
+? Why could a hoplite not fight well on his own?
+= His shield protected the man beside him as well as himself. On his own he had gaps that an enemy could reach.
++ I said how the shields worked together ;; I said why he was in danger alone
+? Why is a phalanx a good picture of the polis itself?
+= Everyone stands together and protects his neighbour, and if one man runs, all are in danger. A _polis_ also depends on every citizen.
++ I described the phalanx ;; I linked it to the _polis_
+? Why did the losers have to ask permission to bury their dead? What belief lies behind it?
+= They believed that if a body wasn’t buried, the dead man’s shade would suffer for ever.
++ I said that the dead must be buried ;; I said what would happen without it
+? How did glory change from Homer’s heroes to Archaic hoplites?
+= Homer’s heroes fought for their own fame. Hoplites fought for their city, and the city honoured them.
++ I described Homer’s heroes ;; I described the hoplites
+? Who was excluded from being a hoplite, and why?
+= The poor, because they had to pay for their own armour and could not afford it.
++ I said the poor ;; I said that armour cost money
+? Explain Aristotle’s link between kind of soldier and kind of government.
+= The people who fight hold the power. Rich men with horses mean aristocracy, hoplites mean a moderate government, and rowers mean democracy.
++ I explained the idea ;; I gave two of the matches
+? Sources E and F: what reason does Aristotle give for hoplites gaining a share in government?
+= The people who fight for the state are the ones who have power in it. When there were more hoplites, more people had a share in government.
++ I said that fighters have power ;; I said that more hoplites meant a wider share
+quiz What is a _hoplon_? | A round shield | A long spear ;; A bronze helmet ;; A line of men | It gave the hoplites their name. | Warfare: the hoplite phalanx
+quiz About how many rows deep was a phalanx? | Eight | Two ;; Twenty ;; Fifty | It was a solid block. | Warfare: the hoplite phalanx
+quiz What did Tyrtaeus want soldiers to do? | Stand firm | Save themselves ;; Fight alone ;; Trust in horses | It is “the common good”. | Worked example: a poet of war
+quiz What did Archilochus do with his shield? | He left it behind | He gave it to a god ;; He sold it ;; He died on it | He said that he would get another. | Two poets on running away
+quiz What did losers have to ask for after a battle? | Permission to bury their dead | New armour ;; Food and water ;; A second battle | Both sides respected this. | Fighting for the polis
+quiz What does van Wees think about the phalanx? | It developed slowly | It appeared in one day ;; Homer invented it ;; It never existed | It took more than a century. | What do historians think?
+quiz For Snodgrass, what did tyrants do? | They created the phalanx | They banned hoplites ;; They feared the shield ;; They used only cavalry | It was not the other way round. | The hoplite debate: three schools
+
+=== 3.5
+? Why does having four children instead of two create land hunger?
+= The land has to be shared. Four children each get half as much as two would, and that may not be enough to live on.
++ I said that the land is shared ;; I said that each share gets smaller
+? Which reason links back to the kleros and the family farm (3.3)? Explain the link.
+= Land hunger. When the family farm was split between sons, some didn’t get enough land to live on, so they looked for new land.
++ I chose a reason ;; I explained how the _kleros_ was split
+? What lesson does Croesus teach anyone consulting Delphi?
+= Ask a question that can be answered clearly. Croesus was told that a great empire would fall, and he didn’t ask which one. It was his own.
++ I gave the lesson ;; I used Croesus’ story
+? Why recruit at a pan-Hellenic festival rather than at home?
+= Greeks came from everywhere, so he could find more people than in one city.
++ I said that people came from many places ;; I said why he needed more people
+? Describe the link between an apoikia and its mother city.
+= The new city was independent and not ruled by its mother city. But they were friends, so they traded and helped each other in war.
++ I said that it was independent ;; I said how they stayed friends
+? Sources A and B: do Cyrene’s settlers sound like volunteers? What does this suggest about the reasons for going?
+= No. They were chosen by lot, and anybody who refused could be put to death. It suggests that life at home was so hard that the city had to send people away.
++ I used evidence that they were forced ;; I said what this suggests
+? Source C: why carry fire from the mother city’s hearth? Which kind of ideology does this show?
+= It joins the new city to the gods and the home of the old one. This is mainly religious, because the fire was sacred.
++ I said that it links the two cities ;; I named a kind of ideology
+? Source A was inscribed about 300 years after the founding. Does that make it less useful? Explain.
+= It is less certain, because the people of Cyrene could have changed it to make their city look chosen by the god. But it may copy a real decree.
++ I said why we should be careful ;; I said why it is still useful
+? Source F: a cup was dedicated to the founder over 200 years after he died. What does that show about how colonies saw their oikistes?
+= They treated him almost like a hero or a god, and they still gave him offerings long after his death.
++ I said that he was honoured like a hero ;; I said that this lasted for a long time
+? Buckley says sending out an aristocratic oikistes removed a possible leader of the discontented. Which kind of ideology is that: political, religious or philosophical?
+= Political, because it is about keeping power. It sends away a man who could lead people against the rulers.
++ I said political ;; I gave a reason
+quiz What does _apoikia_ mean? | A home away from home | A sacred fire ;; A war fleet ;; A farm for slaves | It was a new, independent city. | How to found an apoikia
+quiz What was the _oikistes_? | The founder | The priestess ;; The ship’s captain ;; The youngest son | He was usually a nobleman. | How to found an apoikia
+quiz Which god’s oracle was at Delphi? | Apollo’s | Zeus’ ;; Athena’s ;; Poseidon’s | Founders asked for its approval. | How to found an apoikia
+quiz Who founded Syracuse? | Corinth | Sparta ;; Athens ;; Thera | It became the greatest city in Sicily. | Migration timeline
+quiz Who led the settlers to Cyrene? | Battos | Croesus ;; Archias ;; Phalius | He was their leader and king. | Worked example: the founding of Cyrene
+quiz Which city did the Phocaeans found in about 600? | Massalia | Naxos ;; Byzantium ;; Cyrene | It is now Marseilles in France. | What do historians think?
+quiz What does Buckley think was the chief cause of migration? | Land hunger | War with Persia ;; Bad weather at sea ;; Love of adventure | Trade was important too. | What do historians think?
+quiz Why was the site of Cyrene chosen, for Herodotus? | It had fertile plains | It had a fine harbour ;; It was near Egypt’s gold ;; It had no neighbours | So farming was the main reason. | Cyrene: what happened next
+
+=== 3.6
+? Why does Osborne prefer “migration” to “colonisation”?
+= “Colonisation” is a Roman word and makes us think of an empire. Greek settlements were new, independent cities, so “migration” fits better.
++ I said what is wrong with “colonisation” ;; I said why “migration” is better
+? Why did the Bacchiads choose a yearly prytanis instead of a king?
+= They had seen fathers, sons and uncles fight over the throne. With a yearly _prytanis_ no man had power for long, and the whole family could have a turn.
++ I mentioned the fighting over the throne ;; I said how a yearly office solved it
+? Why might a king fear a nobleman raising men for a colony?
+= A nobleman with a big group of followers could use them to attack the king and take the throne.
++ I said that he would have many followers ;; I said that he could take the throne
+? What changed about the Athenian king before 683?
+= He stopped ruling for life and became an official for one year.
++ I said that he once ruled for life ;; I said that he now served for one year
+? Why did the Archon’s oath protect the rich?
+= He swore that people would still own the same things when he left office. So nobody could take land from the rich and give it to the poor.
++ I said what he swore ;; I said how it protected the rich
+? How do we know the date 683?
+= We have a list of _Archons_ that goes back to 683, one for each year.
++ I mentioned the list ;; I said one for each year
+? Sources C and D disagree about what to call the Bakchiadai. What are the two labels, and which fits the lecture notes better?
+= Herodotus calls them an oligarchy, and Strabo calls them tyrants. Oligarchy fits better, because about 200 men shared the power.
++ I gave both labels ;; I chose one with a reason
+? Source E: archons were chosen “by birth and wealth”. Who was shut out of power in early Athens?
+= The poor, and anyone who was not from a noble family. Women, slaves and foreigners had no part either.
++ I named one group ;; I named a second group
+? Athens kept a “king”. Why might it keep the title but take away the power?
+= People respected the old title, and the gods still needed a king for certain rituals. So the change looked smaller than it was.
++ I mentioned tradition or religion ;; I said how this made the change easier
+? Was this change a step towards democracy, or just aristocrats sharing power? Explain briefly.
+= It was mostly aristocrats sharing power, because only a few families could hold office. But having yearly officials who are replaced was a useful idea for later.
++ I gave a judgement ;; I gave a reason
+quiz What did the Bacchiads end in 747? | The monarchy | The army ;; The Olympic games ;; Slavery | They chose a yearly president. | Corinth: the Bacchiads
+quiz About how many men were in the Bacchiad family? | 200 | 10 ;; 28 ;; 5,000 | They married among themselves. | Corinth: the Bacchiads
+quiz What was the Polemarch? | The war leader | The chief priest ;; The judge of murder ;; The oldest elder | _Polemos_ means war. | Athens: kings become officials
+quiz What did the Athenian “king” still do? | Judge murder trials | Lead the army ;; Collect the taxes ;; Choose the Archon | He had religious duties too. | What was left for the king?
+quiz Which council did _Archons_ join after their year? | The Areopagus | The Bacchiads ;; The Thousand ;; The Ephors | They stayed for life. | Corinth and Athens in the sources
+quiz How were _Archons_ chosen at first? | By birth and wealth | By lot from everyone ;; By the oracle ;; By the army | So few men could be chosen. | Corinth and Athens in the sources
+quiz What made Corinth rich? | Trade by land and sea | Silver mines ;; Horses ;; Persian gifts | It had markets for both kinds of trader. | Corinth: rich and on the move
+
+=== 3.7
+? Context: name two pressures in Greece between 775 and 550 that pushed people to migrate.
+= There was not enough land for a growing population, and there were political quarrels at home.
++ I gave one pressure ;; I gave a second pressure
+? Key aspects: list three things that happened when an apoikia was founded.
+= A founder was chosen, the oracle at Delphi was asked, and settlers were recruited. Sacred fire was carried from the mother city too.
++ I gave one thing ;; I gave a second ;; I gave a third
+? Case study 1, Cyrene: what political and religious ideas does the foundation decree show?
+= Politically, the assembly could order men to go. Religiously, Apollo commanded the new city, so it had the god’s support.
++ I gave a political idea ;; I gave a religious idea
+? Case study 2, the Phocaeans: what idea of the polis does their departure show?
+= That a _polis_ is its people and not its place. They left the buildings but took their families and their gods.
++ I said that the _polis_ is its people ;; I used evidence from their departure
+? One similarity and one difference between the two case studies.
+= In both, a whole community starts again in a new place with its gods. But Thera sent only some of its men, and the Phocaeans all left to escape the Persians.
++ I gave a similarity ;; I gave a difference
+? Nature: in one sentence, what was a polis? Use Alcaeus or Aristotle.
+= It was an independent community of citizens. As Alcaeus says, it is made of men and not of walls.
++ I explained what it was ;; I used Alcaeus or Aristotle
+? Political difference: how did the power of a wanax compare with the power of a Corinthian prytanis?
+= The _wanax_ ruled alone for life over everything. The _prytanis_ held office for a year and shared power with his family.
++ I described the _wanax_ ;; I described the _prytanis_
+? Philosophical difference: how did the idea of glory change from Homer’s heroes to hoplites like Tellus?
+= Homer’s heroes wanted fame for themselves. Hoplites and men like Tellus won honour by fighting and dying for their city.
++ I described Homer’s heroes ;; I described the hoplites or Tellus
+? Why might Thucydides’ early history be “brief and superficial”?
+= He was writing about the Peloponnesian War, so early history was only an introduction.
++ I said what his real subject was ;; I said that early history was only background
+? Buckley thinks the Cyrene decree is authentic “in essence”. What does “in essence” warn us about?
+= The main content may be right, but some details could have been changed in the centuries before it was carved.
++ I said that the main part may be right ;; I said that details may have changed
+quiz What is a _kleros_? | A family’s plot of land | A row of soldiers ;; A new city ;; A yearly president | It passed from father to son. | Retrieve: the whole booklet
+quiz Who ruled a Mycenaean kingdom? | The _wanax_ | The _oikistes_ ;; The Archon ;; The assembly | He ruled from his palace. | Mycenae and the polis side by side
+quiz What did the Bacchiads choose instead of a king? | A yearly president | Two kings ;; A tyrant ;; An elected poet | He was called the _prytanis_. | Retrieve: the whole booklet
+quiz What does Buckley warn about in Herodotus? | A fairy-tale style | Too many dates ;; Love of Persia ;; Poor spelling | It affects his stories of the early tyrants. | What do historians say about our sources?
+quiz What are the poets useful for, says Buckley? | Showing tensions in their cities | Giving exact dates ;; Explaining the law ;; Counting soldiers | They don’t analyse as historians do. | What do historians say about our sources?
+quiz Which source comes from a farmer’s own life? | Hesiod | Tyrtaeus ;; Thucydides ;; Aristotle | He wrote about his quarrel with his brother. | How reliable are the sources?
+quiz When did writing come back to Greece? | About 750 | About 1450 ;; About 1100 ;; About 480 | It ended the Dark Age. | Context, nature and difference
+
+=== 4.1
+? What does the Lydian origin of the word suggest?
+= It suggests that Greeks saw tyranny as something foreign and eastern, linked with rich and powerful rulers.
++ I said that it came from outside Greece ;; I linked it to wealth or power
+? What is the key difference between a king and a tyrant?
+= A king’s power is legitimate, because he usually inherits it. A tyrant seizes it and answers to nobody.
++ I described a king ;; I described a tyrant
+? Why would a tyrant who “rivals the gods” be guilty of hybris?
+= _Hybris_ is acting as if you are more than human. A tyrant who tries to match the gods has forgotten his limits.
++ I explained _hybris_ ;; I linked it to rivalling the gods
+? When did Aristotle think one-man rule was a good idea?
+= When the one man who ruled was the best man. Then everybody would gain from his rule.
++ I said that he must be the best ;; I said why this would be good
+? What does “cyclical” mean here?
+= Governments go round in a circle. Each one gets worse and turns into the next, and in the end it all starts again.
++ I said that it goes round and repeats ;; I said that each kind gets worse
+? Aristotle wrote about 300 years after Archilochus. Why does that matter when we use him on early tyrants?
+= He never saw the early tyrants. He may be using the tyrants of his own time to explain them.
++ I said that he was too late to know them ;; I said how his own time may affect him
+? List the three routes to tyranny Aristotle gives in Source C.
+= A popular leader wins the people’s trust. A king goes beyond the custom. A man in an important office uses it to take power.
++ I gave one route ;; I gave a second route
+? Buckley and Dillon & Garland both stress one thing about how tyrants got power. What is it?
+= They both say that he seized power and overthrew the usual system.
++ I said that power was seized ;; I said that he was outside the usual system
+? If tyranny was “not necessarily seen as a political evil at the time”, why do our sources make it look evil?
+= Most of our sources were rich men or lived later, when tyranny had become a bad word. The people who gained from tyrants left us little.
++ I said who wrote the sources ;; I said how this affects them
+? In one sentence, define a Greek tyrant without using the word “cruel”.
+= A Greek tyrant was a man who took power without a legal right and ruled alone.
++ I said that he took power without the right ;; I said that he ruled alone
+quiz Where did the word “tyrant” probably come from? | Lydia | Sparta ;; Egypt ;; Crete | It is not a Greek word. | Greek tyranny basics
+quiz Who first uses the word tyranny, in a poem? | Archilochus | Homer ;; Aristotle ;; Tyrtaeus | He is writing about Gyges. | Worked example: the first ‘tyranny’
+quiz What was Gyges rich in? | Gold | Horses ;; Ships ;; Olive oil | He was a king of Lydia. | Worked example: the first ‘tyranny’
+quiz What is tyranny the bad form of, for Aristotle? | Kingship | Aristocracy ;; Democracy ;; Oligarchy | He calls it the worst of all. | Your turn: Aristotle ranks the constitutions
+quiz Which bad form does Aristotle think is the least bad? | Democracy | Tyranny ;; Oligarchy ;; Monarchy | He calls it the most moderate. | Your turn: Aristotle ranks the constitutions
+quiz What background did most tyrants have? | Aristocratic | Slave ;; Foreign ;; Peasant | Dillon and Garland tell us this. | What do historians think?
+quiz What is an _aisymnetes_? | An elected tyrant | A war leader ;; A popular poet ;; A legal king | Pittacus was one. | Words for one-man rule
+
+=== 4.2
+? Why is Pheidon hard to study?
+= We have only later authors. Herodotus wrote about 230 years after him, and nobody from his own time describes his rule.
++ I said that the sources are late ;; I gave an example
+? Why is the coinage claim “dubious” but still useful?
+= Coins came later, so he can’t have struck them. But the story shows that people remembered him as very powerful.
++ I said why it is doubtful ;; I said what it still shows
+? How might a hoplite army turn a king into a tyrant?
+= With his own army he didn’t need the nobles’ support. He could do what he liked, and nobody could hold him to account.
++ I said that the army gave him power ;; I said that he no longer needed the nobles
+? Aristotle says Pheidon went from basileus to tyrannos. Using 4.1, explain why that change matters.
+= A king has legal power with limits. A tyrant has no limits and answers to nobody, so he had broken the rules of kingship.
++ I described a king ;; I described a tyrant
+? Why would hoplites back a tyrant?
+= They had wealth and fought for the city, but the old nobles kept them out of power. A tyrant could break the nobles and give them a better chance.
++ I said that they were shut out ;; I said what a tyrant could do for them
+? Why would taking over the Olympic Games be seen as hybris? Link to 4.1.
+= The games were holy and belonged to Zeus. Taking them over by force put his own glory above the god and the rules.
++ I said that the games were religious ;; I said that he acted above his place
+? Source D: why would men who fight “side by side” start to want a say in government?
+= They depend on each other and all risk their lives equally. So it seems unfair if only the nobles decide.
++ I said that they share the danger ;; I said why this makes them want a say
+? Why does the date of the phalanx matter so much for this argument?
+= If the phalanx came after the first tyrants, hoplites can’t have put them in power. If it came before, they could have.
++ I explained the case where it came after ;; I explained the case where it came before
+quiz What was Pheidon before he became a tyrant? | King of Argos | A poet in Paros ;; A Spartan general ;; A priest at Olympia | Aristotle says that he went from king to tyrant. | The rise of Greek tyranny
+quiz Whom did he defeat at Hysiae? | The Spartans | The Corinthians ;; The Athenians ;; The Persians | It shows how strong Argos was. | The rise of Greek tyranny
+quiz What did he take over by force? | The Olympic Games | The temple at Delphi ;; The port of Corinth ;; The Acropolis | Herodotus calls it the most arrogant act. | Worked example: Herodotus on Pheidon
+quiz Which cities never had a tyrant? | Sparta and Thebes | Corinth and Sicyon ;; Athens and Samos ;; Megara and Argos | There were differences between regions. | So, you want to be a tyrant?
+quiz What does Ephorus say Pheidon invented? | Measures and weights | The alphabet ;; The hoplite shield ;; The warship | They were called “Pheidonian”. | Your turn: Pheidon, generals and the phalanx
+quiz What does Snodgrass say about tyrants and the phalanx? | Tyrants created the phalanx | The phalanx created tyrants ;; Neither existed ;; Both came from Persia | He thinks it came too late to help early tyrants. | What do historians think? The military cause
+quiz Who wants to drop the military cause completely? | Morris | Buckley ;; Aristotle ;; Cartledge | He doesn’t believe in a hoplite reform. | What do historians think? The military cause
+
+=== 4.3
+? Why did no Bacchiad marry Labda?
+= She was lame. Bacchiads usually married each other, but none of her relatives would marry her.
++ I said that she was lame ;; I said that Bacchiads usually married relatives
+? In what way was Cypselus both a Bacchiad and not?
+= His mother was a Bacchiad, but his father was not. So he had their blood but could never hold their top office.
++ I said that his mother was a Bacchiad ;; I said that his father was not or that he was shut out
+? What did the oracle predict?
+= It said that Eetion would have a son who would turn Corinth upside down. He and his sons would be happy, but not his sons’ sons.
++ I said that a son would change Corinth ;; I said how long the good luck would last
+? How did Cypselus become popular?
+= He was a successful leader in the army and won victories for Corinth.
++ I mentioned the army ;; I mentioned victories or success
+? Why did he ask for a bodyguard?
+= He said that someone might want to kill him. Then he could use the guards to take power.
++ I gave the reason he gave ;; I said how the guards helped him
+? What is “status dissonance”, and why was it dangerous?
+= It is when your place in society doesn’t match in every way. Cypselus was noble and a hero but was shut out of power, so he had a reason to break the system.
++ I explained the idea ;; I said why it was dangerous
+? What did the cut ears of wheat stand for?
+= They stood for the most important and able men in the city. Thrasybulus meant that Periander should get rid of them.
++ I said that they stood for outstanding men ;; I said what the advice was
+? How did the diolkos make Corinth richer?
+= Ships could be pulled across the land instead of sailing round the Peloponnese. It saved time and danger, and Corinth could charge for it.
++ I explained how it helped ships ;; I said how Corinth gained
+? Sources G and H give opposite pictures of Periander. Describe each in three words.
+= In G he is violent, creepy and cruel. In H he is moderate, fair and careful.
++ I described him in G ;; I described him in H
+? The oracle said “Happy he and his sons, but not his sons’ sons” (4.3 story). Was it right?
+= Yes. Cypselus and Periander both did well, but the next ruler was killed after a short time.
++ I said that it was right ;; I used the third ruler as evidence
+quiz When did Cypselus take power? | 657 | 747 ;; 594 ;; 510 | The Bacchiads had ruled for ninety years. | Cypselus: an outsider inside
+quiz What did Herodotus say Cypselus did to many Corinthians? | Drove them out or killed them | Gave them land ;; Taught them to fight ;; Sent them to Delphi | Nicolaus calls him mild. | Herodotus sums up Cypselus
+quiz Who gave Periander advice in a cornfield? | Thrasybulus of Miletus | Croesus of Lydia ;; Pheidon of Argos ;; The oracle | He cut the tallest ears of wheat. | Periander and the cornfield
+quiz What was the _diolkos_? | A stone track for moving ships | A temple of Hera ;; A tax on trade ;; A water tunnel | It crossed the isthmus. | But that’s not the whole story
+quiz What did Melissa’s ghost complain of? | She was cold | She was hungry ;; She was lonely ;; She had been robbed | Her clothes had not been burnt. | Melissa’s ghost
+quiz What did Periander take from the women of Corinth? | Their clothes | Their jewels ;; Their children ;; Their houses | He burnt them for his wife’s ghost. | The women of Corinth
+quiz What is the chief cause of this tyranny, for Buckley? | Rich traders were shut out of power | The people were starving ;; Sparta attacked ;; The gods were angry | Cypselus used their anger. | What do historians think? The economic cause
+
+=== 4.4
+? What did Orthagoras have in common with Cypselus?
+= Both were first popular as army leaders, and then they used this to take power.
++ I said that both led the army ;; I said that this popularity gave them power
+? Why did an Olympic victory help a tyrant’s family?
+= It made the family famous, and the games were a religious festival. So it looked as if the gods favoured them.
++ I mentioned fame ;; I mentioned religion or the gods
+? Why was “pebble-slinger” an insult?
+= Only poor men who couldn’t pay for armour fought with stones. The oracle was saying that he was not a real king or noble.
++ I said who fought with stones ;; I said what this meant about Cleisthenes
+? Delphi refused Cleisthenes. What does that show about the limits of a tyrant’s power?
+= A tyrant could control people in his city, but he couldn’t order the gods or Delphi. He still needed religious approval.
++ I said what he couldn’t control ;; I said why Delphi mattered
+? What did Cleisthenes test the suitors on?
+= They were tested on athletics, such as running and wrestling, and on music, poetry and manners. He checked that they were rich and noble too.
++ I mentioned athletics ;; I mentioned manners, music or family
+? How did Hippocleides lose his bride?
+= He got drunk and danced on a table, and in the end he stood on his head and waved his legs in the air.
++ I mentioned the dancing ;; I mentioned the headstand or his bad manners
+? What is “ethnic vengeance” in the tribe names?
+= The Dorians had once been on top, so Cleisthenes gave their tribes the names of pigs and donkeys. His own side became “Rulers of the People”.
++ I said what the Dorians were called ;; I said that it was revenge for the past
+? Why would Cleisthenes ban recitals of Homer?
+= Homer praises Argos and the Argives, and Cleisthenes was at war with them.
++ I said that Homer praises Argos ;; I said that he was fighting Argos
+? Why was slaughtering the cattle of the rich a popular move?
+= The poor hated the rich, who used land that others needed. Killing their animals hurt the rich and showed that he was on the people’s side.
++ I mentioned hatred of the rich ;; I said that it showed whose side he was on
+? Source D: Theognis was an aristocrat. What does he fear, and who does he blame?
+= He fears that a tyrant will come. He blames the arrogance of his own class, the leading men of the city.
++ I said that he fears a tyrant ;; I said whom he blames
+quiz Who was the first tyrant of Sicyon? | Orthagoras | Theagenes ;; Megacles ;; Hippocleides | He had been a war leader. | Tyranny at Sicyon
+quiz What did Agariste’s name mean? | Extremely superior | Daughter of the sea ;; Pebble-slinger ;; Bringer of peace | Rich men competed to marry her. | The contest for Agariste
+quiz How long did the suitors’ tests last? | A year | A day ;; A month ;; Ten years | They stayed in Sicyon. | The contest for Agariste
+quiz What was Hippocleides’ answer when he lost? | He didn’t care | He wept ;; He asked for money ;; He started a war | It became a proverb. | The contest for Agariste
+quiz Who married Agariste? | Megacles | Hippocleides ;; Theagenes ;; Myron | He was an Athenian. | The contest for Agariste
+quiz What did Theagenes do to the flocks of the rich? | He slaughtered them | He sold them ;; He gave them to Delphi ;; He guarded them | It won him the support of the people. | Megara in the sources
+quiz What did Theagenes build? | A fountain | A harbour ;; A theatre ;; A long wall | It improved the water supply. | Megara: Theagenes
+
+=== 4.5
+? What did Thucydides link to the rise of tyranny?
+= He linked it to growing wealth. As cities got richer, tyrants took over.
++ I said growing wealth ;; I said that tyrannies followed
+? Why did the followers tie a rope to the temple?
+= While they were tied to the temple, they were still under the goddess’s protection, so nobody was allowed to kill them.
++ I said that it kept them in sanctuary ;; I said that this protected them
+? Why were the Alcmaeonids exiled, even the dead?
+= Their leader Megacles was responsible for killing people who were in a sacred place. It was a crime against the gods, and it cursed the whole family.
++ I said what Megacles did ;; I said that the curse was on the family
+? What two changes made lawgivers possible?
+= Writing came into use, and communities needed a better way to settle disputes.
++ I mentioned writing ;; I mentioned disputes
+? Why did unwritten law suit Hesiod’s “bribe-devouring basileis”?
+= Nobody could check what the law said, so they could decide as they liked and take presents.
++ I said that nobody could check the law ;; I said that they could take bribes
+? Why did written law help non-elite people?
+= A judge could no longer favour his friends so easily, because anyone could point to the words.
++ I said that judges couldn’t favour friends ;; I said that the words were fixed
+? Why the noose?
+= It stopped people from arguing about the meaning of a law just to win. You had to be sure enough to bet your life.
++ I said that it stopped clever arguments ;; I mentioned risking your life
+? Why did walled cities make homicide a problem for the polis?
+= A family’s enemies might live in the next street, so revenge could start fighting inside the city. Citizens had to be on the same side.
++ I said that enemies lived close together ;; I said that fighting would harm the city
+? Why must the polis, not the family, deal with killers?
+= A family wants revenge, and one killing leads to another. The city can judge fairly and end it.
++ I said what is wrong with family revenge ;; I said what the city can do
+? Source H: who chose Pittacus, and why does Alcaeus call him “low-born”?
+= The people of Mytilene chose him. Alcaeus was a nobleman on the other side, so he insults Pittacus by saying that his birth was low.
++ I said who chose him ;; I said why Alcaeus insults him
+quiz What had Cylon won? | A race at the Olympic Games | A war with Megara ;; A poetry prize ;; An election | He had won the double foot-race. | Cylon’s attempt at Athens
+quiz What did Cylon and his friends seize? | The Acropolis | The harbour ;; The law court ;; The mint | They didn’t get the support they hoped for. | Cylon’s attempt at Athens
+quiz Who was the lawgiver at Locri? | Zaleucus | Draco ;; Pittacus ;; Philolaus | He is said to be the first. | Written law and Zaleucus
+quiz Why does Aristotle doubt who taught whom? | The dates don’t fit | The names are wrong ;; They hated each other ;; They spoke different languages | They lived in different centuries. | Reading Aristotle
+quiz What did Demades say Draco used to write his laws? | Blood | Gold ;; Wine ;; Honey | We still say “draconian”. | From private vengeance to public law
+quiz What did Pittacus do about crimes by drunk men? | He doubled the penalty | He forgave them ;; He banned all wine ;; He sent them away | There was a lot of wine on Lesbos. | Pittacus of Mytilene
+quiz Who called Pittacus “Potbelly”? | Alcaeus | Aristotle ;; Solon ;; Herodotus | He was a poet on the other side. | Pittacus in the sources
+quiz Who ends the feud in the story of Orestes? | Athena | Apollo ;; Zeus ;; Agamemnon | He is tried in Athens. | Homicide and the end of the feud
+
+=== 4.6
+? Why was Miletus “the kind of place” for tyrants?
+= It was rich and sent out many settlers, like Corinth. Thucydides says that tyrants appeared where cities were getting wealthier.
++ I said that it was rich ;; I linked it to Corinth or Thucydides
+? How did Thrasybulus fool Alyattes?
+= He put all the grain that was left in the main square, and everybody had a party. Alyattes’ messenger thought that they had plenty of food.
++ I mentioned the pile of grain or the party ;; I said what Alyattes was led to believe
+? What does the Periander tip-off show about tyrants?
+= Tyrants of different cities helped each other. Periander warned Thrasybulus, who had once given him advice.
++ I said that they helped each other ;; I gave the warning as an example
+? Why call Polycrates a pirate?
+= He raided islands and towns with a hundred ships and robbed everybody, even his friends.
++ I mentioned his raids ;; I said that he even robbed friends
+? Which building links him to Theagenes, and which to Periander?
+= The tunnel that brought in water links him to Theagenes’ fountain. The harbour links him to Periander’s _diolkos_.
++ I gave the water supply ;; I gave the harbour
+? How did Polycrates get rid of men he distrusted?
+= He sent them on ships to help Cambyses in Egypt, and told Cambyses to make sure that they never came back.
++ I said that he sent them to Cambyses ;; I said that they were not meant to return
+? What two things were the Spartans proud of?
+= Their short way of speaking, and being the greatest enemies of tyranny.
++ I gave their short speech ;; I gave their hatred of tyrants
+? Why should a mortal fear being too lucky?
+= The gods are jealous of success, and only they can be happy all the time. Somebody who is too lucky will be brought down.
++ I said that the gods are jealous ;; I said what will happen
+? Why did the ring coming back worry Amasis?
+= It showed that he couldn’t escape his luck even when he tried. So Amasis was sure that he would come to a bad end.
++ I said that he couldn’t lose his luck ;; I said what Amasis expected
+? Why did Amasis end the friendship?
+= He didn’t want the pain of seeing a friend destroyed.
++ I said that he expected a disaster ;; I said that he wanted to avoid the pain
+quiz Who was tyrant of Miletus? | Thrasybulus | Polycrates ;; Alyattes ;; Syloson | He gave advice to Periander too. | Thrasybulus of Miletus
+quiz How many archers did Polycrates have? | A thousand | A hundred ;; Three hundred ;; Ten thousand | He also had a hundred ships. | Polycrates comes to power
+quiz Who built the tunnel at Samos? | Eupalinus | Theagenes ;; Oroetes ;; Amasis | He was an engineer. | Pirate and builder
+quiz What does Herodotus call the greatest of all known temples? | The temple at Samos | The temple at Delphi ;; The temple at Miletus ;; The temple at Siphnos | It was the third of three great works. | The three wonders of Samos
+quiz What did the Samians show the Spartans the second time? | An empty bag | A golden ring ;; A broken sword ;; A map of Samos | The Spartans had forgotten their long speech. | Enemies, Spartans and Siphnos
+quiz What did Polycrates throw into the sea? | A ring | A crown ;; A sword ;; A gold cup | Amasis had told him to lose something he valued. | The ring and the cross
+quiz Where was the ring found? | Inside a fish | On the beach ;; In a net ;; In the harbour wall | A fisherman gave the fish to Polycrates. | The ring and the cross
+quiz What does Buckley say Persia did after 546? | It put tyrants in charge of Greek cities | It drove all tyrants out ;; It gave the cities to Sparta ;; It burnt every city | This was how it controlled its Greek subjects. | What do historians think?
+
+=== 4.7
+? Why did tyranny make the polis more urban?
+= Trade and the tyrant’s court were in the centre, so people moved in from the farms. More people needed water, drains and public buildings.
++ I mentioned trade or the court ;; I said that people moved to the city
+? How did the agora change?
+= It used to be a meeting place and a sacred place. It became the centre of business.
++ I said what it was before ;; I said that it became a place for trade
+? Why were monuments “a great form of propaganda”?
+= Everybody could see them, even people who couldn’t read. They made people feel that life was good under the tyrant.
++ I said that everybody could see them ;; I said how they made the tyrant look good
+? Imagine the “normal citizen” in the notes. Give one reason to welcome a tyrant and one to fear him.
+= _For example:_ I would welcome the work, the water and the festivals. I would fear that nobody could stop him if he became cruel.
++ I gave a reason to welcome him ;; I gave a reason to fear him
+? Source A: how does Aristotle explain tyrants’ buildings? How is this different from the lecture notes?
+= He says that buildings kept people poor and busy, so they couldn’t plot. The notes say that they came from wealth and helped the city grow.
++ I gave Aristotle’s reason ;; I said how the notes are different
+? Source B: which earlier story in this booklet fits “cut off any who are outstanding”?
+= Thrasybulus cutting off the tallest ears of wheat. It meant that Periander should get rid of the most able men.
++ I mentioned the wheat or Thrasybulus ;; I said what it meant
+? Source C: does Thucydides’ judgement fit Polycrates (4.6)? Explain.
+= Only partly. He did care about his own power, but he conquered many islands and built three great works, so he did do things worth noting.
++ I said how it fits ;; I said how it doesn’t fit
+? Buckley’s “first generation mild, second generation wicked”: test it on Corinth (4.3). Does it hold?
+= Not according to Herodotus. He says that Cypselus killed and exiled many people, and that Periander was worse. But Nicolaus says that Cypselus was mild.
++ I said if it holds ;; I used Cypselus ;; I used Periander
+? Buckley says no single cause can be proved for every city. Why not?
+= The cities were different, and for some of them we don’t have enough evidence.
++ I said that cities were different ;; I mentioned the evidence
+? Nature: in one sentence, what kind of political ideology was tyranny?
+= Tyranny was rule by one man who had seized power and didn’t answer to anybody.
++ I said that one man ruled ;; I said that he seized power or was not held to account
+quiz What do the notes say tyranny did for the economy? | It made it grow | It destroyed it ;; It made no difference ;; It ended all trade | New groups of people became wealthier. | Features & aftermath of tyranny
+quiz Which arts did tyrants pay for? | Sculpture and painting | Only pottery ;; Only war songs ;; None at all | They were patrons of the arts. | Features & aftermath of tyranny
+quiz What does Aristotle say a tyrant’s building work did to the people? | Kept them poor and busy | Made them all rich ;; Taught them to read ;; Made them love the gods | He uses the pyramids as an example. | Aristotle and Thucydides judge the tyrants
+quiz What did Thucydides say tyrants cared about? | Themselves and their families | The poor ;; Law and justice ;; Winning great wars | They ruled with a view to security. | Aristotle and Thucydides judge the tyrants
+quiz What does Buckley say the first tyrants were usually like? | Mild | Mad ;; Foreign ;; Very old | They needed the people’s goodwill. | What do historians think? The big picture
+quiz What did the age of tyrants bring to an end, for Buckley? | The old aristocratic order | The Persian Empire ;; The hoplite army ;; Trade by sea | He calls it a transitional stage. | What do historians think? The big picture
+quiz What was the age of Kronos? | A mythical golden age | A bad harvest ;; A war with Megara ;; A Spartan festival | People could say this about Peisistratus’ rule. | What do historians think? The big picture
+
+=== 5.1
+? Who were the Partheniae, and where did they go?
+= They were children born while the Spartan men were away at war. The men said that they could not be the fathers, so the young men were sent to found Taras in Italy.
++ I said who they were ;; I said where they went
+? Why could Sparta beat Argos in battle but never conquer it?
+= Sparta usually won, but Argos never gave up. Every twenty or thirty years there was a new generation of men who were ready to fight.
++ I said that Argos kept fighting ;; I mentioned new generations
+? What was the Second Messenian War?
+= It was a great revolt of the Messenian helots against Sparta, with help from Argos.
++ I said that the helots revolted ;; I said who it was against
+? Tyrtaeus compares helots to “asses”. What does this tell us about how Spartans saw them?
+= They saw them as animals to carry loads, and not as people like themselves.
++ I said that they are treated like animals ;; I said what this shows about respect
+? Why is a poem written to inspire soldiers a tricky source? Give one way it is still useful.
+= He wants to make men brave, so he praises Sparta and leaves out its problems. But he lived at the time, so he can tell us about the wars and Spartan values.
++ I gave the problem ;; I gave a way that it is useful
+? Explain how the conquest of Messenia gave Sparta its power, and its biggest problem.
+= Messenia gave Sparta rich land and helots to farm it, so Spartans could spend their time training for war. But the helots outnumbered them and could revolt at any time.
++ I said how it gave Sparta power ;; I said why it was a problem
+quiz Which mountain did the Spartans cross to reach Messenia? | Mt Taygetus | Mt Olympus ;; Mt Ithome ;; Mt Parnassus | They crossed it in about 735. | Early history
+quiz Who were the _perioikoi_? | Free people without the vote | State slaves ;; Full citizens ;; Foreign kings | Their name means “dwellers around”. | Words for Sparta
+quiz Who won the Battle of Hysiae? | Argos | Sparta ;; Messenia ;; Athens | It was in 669. | Early history
+quiz Which city was always Sparta’s enemy and never conquered? | Argos | Taras ;; Tegea ;; Messene | They fought every twenty or thirty years. | Early history
+quiz Which poet urged the Spartans on? | Tyrtaeus | Alcman ;; Homer ;; Solon | He wrote during the second war. | Early history
+quiz How long did the first war last, says Tyrtaeus? | Twenty years | One year ;; Five years ;; Sixty years | The Messenians fled in the last year. | Worked example: the conquest of Messenia
+quiz What were helots? | State-owned serfs | Free traders ;; Hired soldiers ;; Spartan priests | They farmed for the Spartans. | Words for Sparta
+
+=== 5.2
+? What does “autochthonous” mean?
+= It means born from the earth itself, so not coming from anywhere else. Lelex was born like this.
++ I said born from the earth or the land ;; I used Lelex as an example
+? Why do so many people in this myth share names with rivers, mountains and places?
+= The myth ties the people to their land. If the river and the city are their ancestors, the land belongs to them.
++ I said that it links people to the land ;; I said that it shows that the land is theirs
+? Why did Tyndareos need Hercules?
+= A rival called Hippokoon had thrown him off the throne, and his twin sons had been taken by the gods. Nobody else could help him.
++ I mentioned Hippokoon ;; I said that he had no sons to help
+? What promise did Hercules make about the kingship of Sparta?
+= Tyndareos would only look after Sparta until Hercules’ own descendants came to take over.
++ I said that Tyndareos was only looking after it ;; I said that Hercules’ descendants would rule
+? What real event might the Return of the Heracleidae explain?
+= It may explain the movement of Dorian speakers into southern Greece from the north.
++ I mentioned the Dorians ;; I said that they moved south
+? What did the Delphic oracle tell the Heracleidae?
+= They had the right to rule Argos, Sparta and Messenia.
++ I named the places ;; I said that it was their right
+? The Spartan kings claimed to descend from Hercules. How would this myth strengthen their power?
+= Hercules was the greatest hero and a son of Zeus. If the kings came from his family, their right to rule came from the gods.
++ I said why Hercules was important ;; I said how this gave them the right to rule
+? Is a charter myth any use to a historian? Explain.
+= It isn’t a record of what happened. But it shows what the Spartans believed about themselves and how they explained their right to the land.
++ I said that it isn’t literally true ;; I said what it does show
+quiz What is a charter myth? | A story that explains why a city is as it is | A list of laws ;; A song for soldiers ;; A map of the land | It gives a community its past. | Lelex to Lakedaimon
+quiz What is the Eurotas? | The river of Sparta | A mountain ;; A temple ;; A tribe | In the myth he is Lelex’s grandson. | Lelex to Lakedaimon
+quiz After whom did Lakedaimon name his city? | His wife | His mother ;; His son ;; A god | She was called Sparte. | Lelex to Lakedaimon
+quiz Who was Tyndareos’ daughter? | Helen | Sparte ;; Taygete ;; Clytie | She married Menelaus. | Helen, Tyndareos and Hercules
+quiz Which hero put Tyndareos back on the throne? | Hercules | Theseus ;; Achilles ;; Perseus | He drove out Hippokoon. | Helen, Tyndareos and Hercules
+quiz Which dialect did the Spartans speak? | Doric | Attic ;; Ionic ;; Arcadian | The Dorians came from further north. | The Dorians
+quiz Who were the Heracleidae? | Hercules’ descendants | The first men born from the earth ;; Helen’s suitors ;; Slaves from Messenia | They came back to take the land. | Helen, Tyndareos and Hercules
+
+=== 5.3
+? Why is Herodotus talking about Sparta in the middle of the story of Croesus?
+= He is explaining how Sparta became strong, because Croesus was looking for Greek allies and wanted to know about them.
++ I said that it explains Sparta’s strength ;; I linked it to Croesus
+? Why does the author of these notes think Lycurgus is probably fictional?
+= Nobody agrees about when he lived or what he did, and the story sounds like a legend. The army and laws that he is said to have made fit a later time.
++ I said that the sources disagree ;; I gave a second reason, such as the dates
+? Why can’t a 9th-century Lycurgus have created the Spartan army?
+= The Spartan army was a hoplite army, and hoplite fighting mostly began in the 7th century. A man in the 9th century was too early.
++ I mentioned hoplites ;; I said that the dates don’t fit
+? Thucydides counts “more than four hundred years” back from 404. Roughly when does that put Sparta’s good laws?
+= About 804 or a little before, near the end of the 9th century.
++ I added 400 to 404 ;; I gave a date of about 800
+? Why would Spartans in later centuries want every reform to be “Lycurgan”?
+= Lycurgus was honoured like a god. If a change was “his”, it seemed to be a return to the good old way, so people would accept it.
++ I said that people respected Lycurgus ;; I said that it made change easier to accept
+? The Great Rhetra does not mention the ephors, but Herodotus says Lycurgus created them. What might that suggest?
+= The ephors may have been added later. Herodotus was told that Lycurgus made everything, so he gave him the credit for them too.
++ I said that the ephors may be later ;; I said why Herodotus might be wrong
+? Where do you stand, from “Real, and made it all” to “A myth: Sparta grew slowly”? Give your reasons.
+= _For example:_ I am near “Sparta grew slowly”. Plutarch admits that everything about Lycurgus is disputed, and Buckley says that every later change was called “Lycurgan”.
++ I said where I stand ;; I gave evidence ;; I used a source or a historian
+quiz What does _eunomia_ mean? | Good order | A strong army ;; Rule by kings ;; Hatred of strangers | Herodotus calls it “good government”. | Herodotus on Lycurgus
+quiz Where did the Spartans say Lycurgus found his laws? | In Crete | In Egypt ;; In Athens ;; In Troy | Others said that he got them from Delphi. | Worked example: the lawgiver and the oracle
+quiz What did the priestess think Lycurgus might be? | A god | A liar ;; A foreigner ;; A slave | The Spartans built him a temple. | Worked example: the lawgiver and the oracle
+quiz What was the Great Rhetra? | An oracle about government | A battle poem ;; A Spartan ship ;; A royal tomb | It came from Delphi. | Your turn: the Great Rhetra and its problems
+quiz Who has the final say in the Rhetra? | The people | The kings ;; The ephors ;; Lycurgus | They have “the deciding voice”. | Your turn: the Great Rhetra and its problems
+quiz What did the French scholar Ollier call the Spartan myth? | A mirage | A mystery ;; A machine ;; A prison | It was an ideal picture of Sparta. | What do historians think?
+quiz What does Plutarch say about Lycurgus? | Everything about him is disputed | He never existed ;; He was a tyrant ;; He was from Athens | He still wrote his whole life story. | Your turn: the Great Rhetra and its problems
+
+=== 5.4
+? Why is Sparta called a “mixed constitution”?
+= It has parts of all three systems: kings, a council of a few, and an assembly of citizens. Each part could check the others.
++ I named the kings, council and assembly ;; I said that they check each other
+? Give two ways the kings’ power was limited.
+= There were two kings, so each could stop the other. Two ephors also went with a king on campaign to watch him.
++ I gave one way ;; I gave a second way
+? What could the assembly do, and what could it not do?
+= It could vote yes or no by shouting. It could not suggest its own ideas or change what was put to it.
++ I said what it could do ;; I said what it could not do
+? Why are the ephors so powerful?
+= They ran daily business, led the assembly and watched over the kings and the training of the boys.
++ I gave one power ;; I gave a second power
+? Buckley says the Gerousia had “the greatest power”, Aristotle says the ephors had “total control”. Can both be right? Explain.
+= Yes. The Gerousia decided what could be voted on, so it controlled policy. The ephors ran the city from day to day.
++ I explained the Gerousia’s power ;; I explained the ephors’ power
+? Aristotle complains that poor ephors can be bribed. What does that tell us about his own political views?
+= He doesn’t trust poor men with power, because he thinks that they can be bought. He would prefer richer men to rule.
++ I said that he doesn’t trust the poor ;; I said who he would prefer
+? Was Sparta a monarchy, an oligarchy or a democracy? Give your verdict and one reason for and against.
+= _For example:_ mostly an oligarchy, because the Gerousia chose what people voted on. But all citizens voted and the ephors were chosen every year, and that is more democratic.
++ I gave a verdict ;; I gave a reason for it ;; I gave a reason against it
+quiz How many kings did Sparta have? | Two | One ;; Five ;; None | They came from two families. | Four parts of one machine
+quiz How old did members of the Gerousia have to be? | Over sixty | Over eighteen ;; Over thirty ;; Over forty | They were elected for life. | Four parts of one machine
+quiz How many ephors were there? | Five | Two ;; Ten ;; Twenty-eight | They served for a year. | Four parts of one machine
+quiz How did the assembly vote? | By shouting | With pebbles ;; By raising hands ;; By lot | They met in the open air. | Four parts of one machine
+quiz What does Plutarch compare the senate to? | Ballast in a ship | The roof of a house ;; A gadfly ;; A shield | It kept the state steady. | Worked example: the senators as ballast
+quiz What did kings swear every month? | To rule by the laws | To fight the helots ;; To share their land ;; To obey Delphi | The ephors swore to keep them in power. | Four parts of one machine
+quiz What did Aristotle say poor ephors could be? | Bribed | Beaten ;; Ignored ;; Crowned | He didn’t trust them with such power. | Your turn: a philosopher’s criticism
+
+=== 5.5
+? How were helots different from ordinary slaves elsewhere in Greece?
+= They belonged to the state and not to one owner. They stayed on the land and gave part of the crop to a Spartan.
++ I said that the state owned them ;; I said that they worked the land for a Spartan
+? What did the perioikoi do?
+= They made things and traded, and they fought in the army. But they couldn’t vote.
++ I gave one job ;; I gave a second thing about them
+? Give two ways a Spartan could become an Inferior.
+= He could fail to be chosen by a mess after his training. Or he could be too poor to give his share of the food.
++ I gave one way ;; I gave a second way
+? Why would Spartans show drunk helots to their sons?
+= It showed boys that losing control makes you look foolish. It also taught them to look down on helots.
++ I said what it taught about drinking ;; I said what it taught about helots
+? Sources A, B and C all point to one idea. What is it?
+= The Spartans were always afraid of the helots, and used violence to control them.
++ I said that the Spartans were afraid ;; I said that they used violence
+? The engraving (D) was made in the 1800s. Is it evidence for ancient Sparta? Explain.
+= It isn’t evidence for ancient Sparta, because the artist lived more than 2,000 years later. But it shows how people in the 1800s imagined Sparta.
++ I said that it is much too late ;; I said what it can show
+? Explain how the helot system shaped the whole Spartan way of life.
+= Helots grew the food, so Spartans were free to train and fight all their lives. But there were many more helots than Spartans, so Spartans had to stay ready to fight.
++ I said that helots did the work ;; I said that Spartans could train ;; I said that fear kept them ready
+quiz What were full citizens called? | Equals | Inferiors ;; Dwellers around ;; Elders | The Greek word is _homoioi_. | A pyramid of people
+quiz What was a _syssition_? | A group who ate together | A farm for helots ;; A battle line ;; A secret police force | It was a building block of the army. | A pyramid of people
+quiz How many helots disappeared in Thucydides’ story? | Two thousand | Twenty ;; Two hundred ;; Twenty thousand | They had been promised freedom. | Worked example: fear of the helots
+quiz What did young men in the _krypteia_ do? | Killed helots at night | Guarded the kings ;; Taught small boys ;; Carried messages | They hid by day. | Your turn: the helots in other sources
+quiz What did the Spartans give helots to make them look foolish? | Strong wine | Women’s clothes ;; Broken swords ;; Heavy loads | It was a lesson for the young men. | Drunk helots
+quiz To what does Aristotle compare the helots? | An enemy waiting for disaster | A herd of sheep ;; A loyal friend ;; A sleeping lion | They would use any trouble. | Your turn: the helots in other sources
+quiz What two things did Spartan citizens do? | Fight and prepare to fight | Farm and trade ;; Write and teach ;; Sail and fish | Others did the rest of the work. | A pyramid of people
+
+=== 5.6
+? Who decided whether a baby would be raised?
+= The elders of the tribe did, not the father.
++ I said the elders ;; I said not the father
+? Why were boys punished for being caught stealing?
+= Stealing was part of their training. They were punished for being bad at it, because a soldier must be clever and not get caught.
++ I said that stealing was allowed or expected ;; I said that they were punished for getting caught
+? How does the cheese ritual link religion and the army?
+= Boys were beaten at the altar of a goddess while they tried to take cheese. So bearing pain, which a soldier needs, became a way to honour the gods.
++ I described the ritual ;; I linked pain to being a soldier
+? Why did Lycurgus want girls to be strong?
+= Strong mothers would have strong sons who could fight for Sparta.
++ I said strong mothers ;; I said that they would have strong sons
+? How did girls help to train boys?
+= They sang in public about which boys were good and laughed at the bad ones. So the boys tried hard to win their praise.
++ I said what the girls sang ;; I said how it affected the boys
+? Xenophon always compares Sparta with “other states”. Why might an Athenian write this way?
+= He admired Sparta and wanted other Greeks to see how different and better it was. He may also be criticising Athens.
++ I said that he admired Sparta ;; I said what the comparison does
+? Which source tells us most about Spartan values? Explain.
+= _For example:_ the common meals, because they show that Spartans put the group before the family and learned from older men.
++ I chose a source ;; I said which value it shows
+? Diogenes the Cynic said he had seen good men nowhere in Greece, “but good boys at Sparta”. What did he mean? Do you agree?
+= He meant that Spartans were obedient and trained, but had not really grown up and learned to think for themselves. _For example:_ I partly agree, because they were taught to obey and not to ask questions.
++ I explained what he meant ;; I said if I agree, with a reason
+quiz At what age did boys leave home? | Seven | Three ;; Twelve ;; Eighteen | They lived with other boys. | Babies and boys
+quiz What did boys go without, says Xenophon? | Shoes | Food for a week ;; Friends ;; Names | It hardened their feet. | Worked example: an outsider who sent his sons
+quiz What was stolen from Artemis’ altar? | Cheese | Gold ;; Wine ;; A statue | Older boys beat them with sticks. | Babies and boys
+quiz Who made the clothes in Sparta? | Slave women | Spartan wives ;; The boys ;; The kings | Free women had to train and have children. | Your turn: girls and the common meals
+quiz What did Xenophon do with his sons? | He put them in Spartan training | He sent them to Athens ;; He kept them at home ;; He gave them to Persia | So he knew the system well. | Worked example: an outsider who sent his sons
+quiz What does Buckley say about Xenophon’s book? | It is full of uncritical praise | It is a clever joke ;; It is full of hatred ;; It is mostly about Athens | So we must be careful with it. | What do historians think?
+quiz When did girls live away from their families? | They never did | From the age of seven ;; From the age of twelve ;; Only in wartime | They still did athletics like the boys. | Spartan women
+
+=== 5.7
+? What is partible inheritance?
+= When a man dies, his property is shared between his sons.
++ I said that property is shared ;; I said between the sons
+? Why might a poor Spartan not want two sons?
+= Each son would get only half the land. Then neither could pay his share to the mess, and both would become Inferiors.
++ I said that the land would be halved ;; I said that both would become Inferiors
+? What two reasons does Xenophon give for wife-borrowing?
+= An old man with a young wife could let a fitter man give her children. A man who didn’t want a wife could still have sons.
++ I gave the old husband ;; I gave the man without a wife
+? What reason do these notes think is more likely?
+= Men could have just one son to inherit, so the land stayed whole.
++ I said that he could have only one heir ;; I said that the land would not be split
+? How many Spartiates fought at Plataea, and at Leuctra?
+= 5,000 at Plataea, but only 700 at Leuctra.
++ I gave 5,000 ;; I gave 700
+? Why would land in fewer hands mean fewer Spartiates?
+= You had to pay your share of food to be a full citizen. If a few people owned most of the land, more men were too poor to pay.
++ I said that citizens had to pay their share ;; I said that more men became too poor
+? Kingship: describe Spartan kingship in two sentences.
+= There were two kings from two families, who ruled for life. They led the army and were chief priests, but the ephors and each other limited them.
++ I said that there were two ;; I gave their jobs ;; I gave a limit
+? Philosophical ideology: what did Spartans believe a good citizen was?
+= A good citizen was brave, obeyed the laws and put Sparta before himself and his family.
++ I gave one quality ;; I gave a second quality
+? Did Spartan society come from one great reform or slow growth? Use two sources.
+= _For example:_ slow growth. The Rhetra doesn’t mention the ephors, so they probably came later. Herodotus says that Lycurgus did it all, but he is repeating what he was told.
++ I gave a judgement ;; I used one source ;; I used a second source
+? Booklet 6 is Athens. Predict one big difference between Athenian and Spartan ideology.
+= _For example:_ Athens will let more ordinary citizens speak and decide, while Sparta wants obedience and order.
++ I said something about Athens ;; I compared it with Sparta
+quiz Until what age did married men live in barracks? | Thirty | Eighteen ;; Forty ;; Sixty | They lived with their messmates. | Marriage and inheritance
+quiz What does _oliganthropia_ mean? | A shortage of men | Rule by the few ;; Love of war ;; A common meal | It became worse in the 4th century. | Fewer and fewer Spartans
+quiz Where did only 700 full Spartans fight? | Leuctra | Plataea ;; Hysiae ;; Marathon | 400 of them died. | Fewer and fewer Spartans
+quiz When does Hodkinson think Sparta became austere? | Around 550 | Around 870 ;; Around 669 ;; Around 371 | Before that some Spartans enjoyed luxury. | Fewer and fewer Spartans
+quiz How many equal lots of land does Plutarch claim? | 9,000 | 90 ;; 700 ;; 50,000 | Hodkinson doubts this. | Fewer and fewer Spartans
+quiz What did most Athenians do who were too poor to be hoplites? | Rowed in the fleet | Became helots ;; Left the city ;; Paid a fine | They were not Inferiors, as in Sparta. | Marriage and inheritance
+quiz Why is Herodotus an important source for Sparta? | He wrote before most of the propaganda | He was a Spartan king ;; He hated Athens ;; He lived with Lycurgus | Buckley calls him “relatively untainted”. | What do historians think?
+
+=== 6.1
+? Why is Solon easier to study than most early Greeks?
+= Some of his own poems survive, so we can read his own words.
++ I said that he was a poet ;; I said that we have his own words
+? How did Solon become so popular?
+= Athens had been losing a long war with Megara over Salamis. He became general and won the island back.
++ I mentioned Salamis ;; I said that he was a successful general
+? Why was “tyranny still in the air”?
+= Periander was ruling at Corinth, and Cylon had already tried to take Athens.
++ I gave Periander or Corinth ;; I gave Cylon or another example
+? In two sentences, explain why Athens in 600 might have ended up with a tyrant, like Corinth.
+= The poor were deep in debt and wanted a leader who would change everything. Solon was a popular war hero, as Cypselus had been at Corinth.
++ I mentioned debt or anger ;; I said that people wanted a strong leader ;; I linked it to Corinth
+quiz What was the Areopagus? | A council of former _archons_ | A court for slaves ;; A village in Attica ;; A tax on crops | _Archons_ joined it after their year of office. | Words for Archaic Athens
+quiz What did the _hektemoroi_ pay? | A sixth of their crop | Half of their crop ;; A tenth of their gold ;; Two oxen a year | They worked land for the rich. | Words for Archaic Athens
+quiz When was Solon archon? | 594 | 632 ;; 546 ;; 508 | The Athenians chose him in a crisis. | Enter Solon
+quiz What did Solon do as a young man? | He was a trader | He was a farmer ;; He was a priest ;; He was a potter | He built up the family’s money again. | Enter Solon
+quiz Whom did Plutarch think Solon was descended from? | Codrus | Hercules ;; Cylon ;; Cypselus | So he came from the old royal family. | Enter Solon
+quiz What could happen to people who couldn’t pay their debts? | They were sold as slaves | They joined the army ;; They were sent to Delphi ;; They lost the vote for a year | Some had to sell their own children. | Worked example: the crisis
+quiz What is a weakness of Plutarch as a source for Solon? | He wrote 700 years later | He hated Solon ;; He never saw a poem ;; He was from Megara | But he did use Solon’s own poems. | Worked example: the crisis
+
+=== 6.2
+? What did Solon mean by “a lovely place, but there was no way down”?
+= Being a tyrant looks wonderful, but once you have power you can’t give it up safely.
++ I said why it looks good ;; I said that you can’t get out of it
+? What two things does Solon “yoke together” in his poem?
+= Tyranny and violence.
++ I gave tyranny ;; I gave violence
+? In Source B Solon pretends to be someone else. Who, and why would a poet do this?
+= He pretends to be an ordinary man who thinks that Solon was a fool. It shows what people were saying, and makes them look greedy.
++ I said who is speaking ;; I gave a reason for doing it
+? Source B’s speaker would accept being skinned alive for one day as tyrant. What does this show about how people saw tyranny?
+= They saw it as so rich and powerful that they would give anything for it.
++ I said that they thought it was wonderful ;; I mentioned power or wealth
+? Solon is writing about himself. Does that make his poems more useful or less? Explain.
+= _For example:_ More useful, because they are his own words from the time. But he is defending himself, so he may leave things out.
++ I said how they are useful ;; I said why we must be careful
+? Give two reasons Solon might have refused tyranny: one from his poems, and one of your own.
+= In his poems he says that he is prouder of his good name. He may also have been afraid of ending up like Cylon.
++ I gave a reason from the poems ;; I gave a reason of my own
+quiz Which tyrant did Solon’s friends use as a good example? | Pittacus | Cylon ;; Periander ;; Theagenes | They said that a good man could make it lawful. | A lovely place with no way down
+quiz How many terms of office did Solon have? | Two | One ;; Four ;; Ten | He was archon and then a special lawgiver. | A lovely place with no way down
+quiz What does Solon say he is not ashamed of? | Refusing tyranny | Losing a war ;; Being poor ;; Leaving Athens | He thinks that it will bring him glory. | Worked example: Solon in his own words
+quiz To whom did Solon write this poem? | His friend Phocus | His son ;; King Croesus ;; The Megarians | Plutarch quotes it. | Worked example: Solon in his own words
+quiz What picture does the speaker use for Solon’s chance? | A net full of fish | A ship in a storm ;; A field of corn ;; A golden cup | Solon wouldn’t pull it in. | Your turn: what the ordinary man thought
+quiz For how long would the speaker like to be tyrant? | Just one day | Ten years ;; One month ;; For ever | He would accept being skinned afterwards. | Your turn: what the ordinary man thought
+quiz What does Buckley think Solon left unchanged? | The power of the regional nobles | The debts of the poor ;; The laws of Draco ;; The war with Megara | So their rivalry led to tyranny. | What do historians think?
+
+=== 6.3
+? Why were oxen in Homer not “money”?
+= They were only a way to measure value. People didn’t use them to pay for things.
++ I said that they measured value ;; I said that they weren’t used as payment
+? Why is it so hard to date the first coins?
+= You can’t date metal as you can date wood or bone. A coin in the ground only tells you when it was last used.
++ I said that metal can’t be dated ;; I said what the place it was found tells us
+? How could you be in debt without coins?
+= You could owe somebody an ox, or part of your crops.
++ I said that you can owe things ;; I gave an example
+? What did the seisachtheia do?
+= It cancelled debts. It also freed people who had become slaves because of debt.
++ I said that debts were cancelled ;; I mentioned the slaves
+? What does Osborne think the marker stones were?
+= He thinks that they showed which tenants had to pay a sixth of their crops to a landowner.
++ I mentioned tenants or landowners ;; I mentioned the sixth
+? Why are the slaves brought back from abroad a problem for Osborne?
+= If there were no debts, it is hard to explain why these people had been sold.
++ I said that they had been sold ;; I said why his idea doesn’t explain it
+? In Source E, who is angry with Solon, and why?
+= People who hoped to get rich from other men’s land. He didn’t share the land out.
++ I said who was angry ;; I said what they had hoped for
+? Solon refused to give “good and bad men” an equal share of land. What does that tell us about his political ideology?
+= He was not a democrat who wanted everybody to be equal. He thought that the upper class should keep more.
++ I said that he didn’t want equality ;; I said whom he thought should have more
+? Do you agree with Aristotle (debts cancelled) or Osborne (tenants freed)? Use one source.
+= _For example:_ Aristotle, because Solon says himself that he brought back people who had been seized for debt.
++ I chose a side ;; I used a source
+quiz What does _seisachtheia_ mean? | The shaking-off of burdens | The sharing of land ;; The making of coins ;; The rule of the best | Debts were cancelled. | Shaking off the burdens
+quiz Where were coins probably invented? | Lydia | Athens ;; Corinth ;; Egypt | They were made of electrum. | The coin problem
+quiz What was on the early coins of Aegina? | A turtle | An owl ;; A horse ;; A lion | They were made of silver. | The coin problem
+quiz When do the newer books date the first Greek coins? | About 560 | About 750 ;; About 625 ;; About 480 | So Solon can’t have reformed Athens’ coins. | The coin problem
+quiz What did Solon ban? | Loans with your own body as security | All trade with Lydia ;; Marriage between classes ;; Buying land | So no Athenian could become a slave for debt. | Shaking off the burdens
+quiz What had some of the freed slaves forgotten? | Their own language | Their names ;; Their gods ;; Their children | They had been far away for so long. | Shaking off the burdens
+quiz What does Buckley say about Solon’s coinage reform? | We can dismiss it | It was his best idea ;; It ruined Athens ;; It copied Sparta | Coins came to Athens a generation later. | What do historians think?
+
+=== 6.4
+? Which class could be treasurer, and why?
+= The richest class. People thought that a rich man was less likely to steal public money.
++ I said the richest or the five-hundred-measure men ;; I gave the reason
+? What could the thetes do, and not do?
+= They could go to the assembly, vote and sit on juries. They couldn’t hold office.
++ I gave one thing that they could do ;; I said that they couldn’t hold office
+? Why did basing office on wealth, not birth, matter?
+= Rich men who were not noble could now have a share of power. The old families couldn’t keep them out.
++ I said who could now hold office ;; I said how this changed things for the old nobles
+? Name two ways Solon made the law fairer for ordinary citizens.
+= Any citizen could bring a case to court, not only the victim. People could also appeal to a jury court.
++ I gave one way ;; I gave a second way
+? Why might Solon limit funeral displays?
+= Rich families used big funerals to show off and compete with each other.
++ I said that the rich were showing off ;; I mentioned competition
+? What did Damasias do in 582?
+= He was archon, and he refused to leave office after his year.
++ I said that he refused to leave ;; I said what his office was
+? Was Solon a democrat? Give one reason for and one against.
+= _For example:_ For: he let the poorest citizens vote and sit on juries. Against: only men with enough wealth could hold office.
++ I gave a reason for ;; I gave a reason against
+quiz What did Solon’s classes depend on? | Wealth | Birth ;; Age ;; Bravery | Before this, birth had mattered most. | Four property classes
+quiz What did the _zeugitai_ own? | A pair of oxen | A warship ;; A silver mine ;; A stable of horses | They were small farmers. | Four property classes
+quiz What does Theognis complain is mixing the families? | Money | War ;; Law ;; Religion | Nobles married rich people of low birth. | Worked example: a noble’s view
+quiz How many men were in Solon’s new council? | Four hundred | Thirty ;; Fifty ;; Five thousand | It worked beside the old Areopagus. | Councils, courts and other laws
+quiz What was the Heliaia? | A jury court | A temple ;; A festival ;; A farm tax | It heard appeals from the magistrates. | Councils, courts and other laws
+quiz What was the only farm product that could be exported? | Olive oil | Wheat ;; Wine ;; Wool | Plutarch says that this was Solon’s law. | Councils, courts and other laws
+quiz What does Buckley call Solon’s greatest success? | His legal reforms | His coins ;; His poems ;; His wars | Any citizen could now go to court. | What do historians think?
+
+=== 6.5
+? What do you think the Coast, Plain and Hill were?
+= Nobody really knows. The notes guess that the Plain were large landowners, the Coast were fishermen and craftsmen, and the Hill were poorer people.
++ I said something about two of the groups ;; I said that it is a guess
+? How did Peisistratus get his bodyguard?
+= He wounded himself and his mules, drove into the _agora_ and said that he needed protection.
++ I said that he hurt himself ;; I said that he asked for protection
+? What was the trick with Phye?
+= They dressed a tall woman as Athena and said that the goddess was bringing Peisistratus home.
++ I said that she was dressed as Athena ;; I said what people were told
+? Why is Peisistratus called a “law-abiding” tyrant?
+= He kept Solon’s laws and the _archons_, but he gave the jobs to his friends and relations.
++ I said that he kept the laws ;; I said how he still kept control
+? Give two ways Peisistratus helped poor Athenians.
+= He gave land and loans to poor farmers, and his building work gave people jobs.
++ I gave one way ;; I gave a second way
+? Why would a tyrant spend so much on festivals and temples?
+= They made him popular and made Athens look great. They also showed that he honoured the gods.
++ I said that they made him popular ;; I mentioned Athens’ glory or the gods
+? Thucydides and Aristotle both praise the tyranny. Why is that surprising for writers in democratic Athens?
+= Athens was a democracy, and people there were supposed to hate tyrants.
++ I said that Athens was a democracy ;; I said what people there thought of tyrants
+? Which source is most useful for how Peisistratus took power, and which for how he ruled? Explain.
+= Herodotus is best for how he took power, because he tells us about his allies and money. Thucydides is best for how he ruled, because he mentions taxes, laws and buildings.
++ I chose a source for taking power ;; I chose a source for ruling ;; I gave a reason
+? Was Peisistratus a “good tyrant”? Use two sources.
+= _For example:_ Yes, in many ways. Thucydides says that the taxes were low and the laws were kept, and people called it a golden age. But he took power by force and used hired soldiers.
++ I gave a judgement ;; I used one source ;; I used a second source
+quiz Which group supported Peisistratus? | The men of the Hill | The men of the Plain ;; The men of the Coast ;; The Spartans | Some poor city people backed him too. | Coast, Plain and Hill
+quiz Who was Phye? | A tall woman dressed as a goddess | Peisistratus’ daughter ;; A priestess at Delphi ;; Solon’s wife | She came into town in a chariot. | Coast, Plain and Hill
+quiz Why did Megacles stop helping Peisistratus? | His daughter had been treated badly | He wasn’t paid enough ;; An oracle told him to ;; He wanted to be a poet | Peisistratus didn’t want children with her. | Worked example: the end of an alliance
+quiz Which battle brought Peisistratus back for good? | Pallene | Marathon ;; Hysiae ;; Salamis | It was in 546. | A law-abiding tyrant
+quiz What were the famous coins of Athens called? | Owls | Turtles ;; Lions ;; Shields | They began under him or his sons. | A law-abiding tyrant
+quiz Which festival now had recitals of Homer? | The Panathenaic festival | The Olympic Games ;; The Carneia ;; The Isthmian Games | He supported the festival of Dionysus too. | A law-abiding tyrant
+quiz What part of their income did Athenians pay in tax? | A twentieth | A half ;; A sixth ;; A third | Thucydides tells us this. | Your turn: was the tyranny good for Athens?
+
+=== 6.6
+? Why did Hipparchus insult Harmodius’ sister?
+= Harmodius had rejected him, and he wanted revenge.
++ I said that Harmodius rejected him ;; I said that it was revenge
+? Why did the plotters kill Hipparchus and not Hippias?
+= They saw another plotter talking to Hippias and thought that they had been betrayed. They panicked and killed Hipparchus.
++ I said that they thought that they were betrayed ;; I said that they panicked
+? What happened to the tyranny after 514?
+= It didn’t end. Hippias ruled for four more years and became suspicious and harsh.
++ I said that Hippias went on ruling ;; I said how he changed
+? How did the Alcmaeonids win over Delphi?
+= They rebuilt the temple at Delphi, and gave it a front of fine marble.
++ I mentioned the temple ;; I mentioned the marble
+? Why did the Spartans agree to help?
+= Delphi kept telling them to free Athens first, and they were known as enemies of tyranny.
++ I mentioned Delphi ;; I mentioned their hatred of tyranny
+? Why would democratic Athenians prefer tyrant-killers to Spartan soldiers as their heroes?
+= It was better for their pride to say that Athenians had freed Athens. Sparta was later an enemy.
++ I mentioned Athenian pride ;; I said why they didn’t want to thank Sparta
+? Thucydides calls the popular story untested. What does this tell us about how Athenians remembered the past?
+= They repeated stories without checking if they were true. For example, they thought that Hipparchus had been the tyrant.
++ I said that they didn’t check their stories ;; I gave the mistake about Hipparchus
+? Where do you stand, from “Athenian heroes” to “Spartan army”? Give your reasons.
+= _For example:_ I am near “Spartan army”. Hippias ruled for four years after the killing, and he only left when Cleomenes blockaded the Acropolis.
++ I said where I stand ;; I gave evidence ;; I used a source or a historian
+quiz When was Hipparchus killed? | 514 | 546 ;; 527 ;; 490 | It happened at a festival. | A love story, of sorts
+quiz Who was the real tyrant, for Thucydides? | Hippias | Hipparchus ;; Harmodius ;; Thessalus | He was the eldest son. | Worked example: a historian corrects the crowd
+quiz What was Harmodius’ sister not allowed to do? | Carry a basket in the procession | Marry an Athenian ;; Enter the _agora_ ;; Sing at a wedding | It was an insult in public. | A love story, of sorts
+quiz How did later Athenians honour the two killers? | With statues and songs | With a temple at Delphi ;; With a new law ;; With a tax | They thought that these men had freed Athens. | A love story, of sorts
+quiz Which Spartan king blockaded Hippias? | Cleomenes | Leonidas ;; Demaratus ;; Agis | Hippias was on the Acropolis. | Bribes, Delphi and the Spartans
+quiz Why did Hippias finally give in? | His children were captured | He ran out of money ;; He was wounded ;; Delphi ordered him to | Then he fled to Persia. | Bribes, Delphi and the Spartans
+quiz What was the “unpalatable fact” for the Athenians? | Sparta had ended the tyranny | Solon had failed ;; Delphi was wrong ;; Hippias was popular | Buckley says that they wanted to forget it. | What do historians think?
+
+=== 6.7
+? Who were Cleisthenes’ grandfather and father?
+= His grandfather was Cleisthenes, the tyrant of Sicyon. His father was Megacles, an Alcmaeonid.
++ I gave the grandfather ;; I gave the father
+? Why did Cleisthenes turn to the people?
+= He was losing to Isagoras, so he needed more support.
++ I said that he was losing ;; I named Isagoras
+? How many tribes did Athens have before and after?
+= Four before and ten after.
++ I gave four ;; I gave ten
+? How did the trittyes break up the old regional factions?
+= Each new tribe had one part from the city, one from the coast and one from inland. So people from different places had to work together.
++ I said how a tribe was made ;; I said how this ended the old groups
+? Why did Cleomenes call Cleisthenes “accursed”?
+= His family was cursed because Megacles had killed Cylon’s men in 632.
++ I mentioned the killing of Cylon’s men ;; I said that the family was cursed
+? How did ordinary Athenians defeat Cleomenes?
+= The council refused to break up, and the whole city rose. They trapped him on the Acropolis until he agreed to leave.
++ I said that people rose against him ;; I mentioned the Acropolis
+? Context: what problems did Solon and Cleisthenes each face?
+= Solon faced debt and angry poor people. Cleisthenes faced a rival who had more support, and old groups who fought each other.
++ I gave Solon’s problem ;; I gave Cleisthenes’ problem
+? Details: list two reforms of each.
+= Solon cancelled debts and made classes based on wealth. Cleisthenes made ten new tribes and a Council of Five Hundred.
++ I gave two of Solon’s ;; I gave two of Cleisthenes’
+? How and why: give two ways Peisistratus took power and two ways he kept it.
+= He used a bodyguard and later hired soldiers to take power. He kept it by helping poor farmers and giving offices to his family and friends.
++ I gave two ways that he took power ;; I gave two ways that he kept it
+? Compare: how was he like and unlike Cypselus of Corinth (Booklet 4)?
+= Both had been war leaders, had a bodyguard and passed power to a son. But Peisistratus was driven out twice before he won for good.
++ I gave a similarity ;; I gave a difference
+quiz Who was Cleisthenes’ rival? | Isagoras | Hippias ;; Megacles ;; Solon | He was a friend of King Cleomenes. | Cleisthenes takes the people into his party
+quiz How many men were in Cleisthenes’ council? | Five hundred | Thirty ;; Three hundred ;; Four hundred | There were fifty from each tribe. | Cleisthenes takes the people into his party
+quiz What were the new tribes named after? | Heroes | Rivers ;; Gods ;; Tyrants | Nearly all of them were Athenian. | Cleisthenes takes the people into his party
+quiz What was a _deme_? | A village or suburb | A jury court ;; A war leader ;; A coin | It had its own assembly. | Mixing up Attica
+quiz Who else became citizens under Cleisthenes, for Aristotle? | Foreigners and slaves | Women and children ;; Spartans ;; Persian soldiers | Ste. Croix doubts this. | Your turn: new citizens and new courage
+quiz What does Herodotus say equality did for the Athenians? | It made them best in war | It made them rich ;; It made them lazy ;; It made them hated | Under tyrants they were no better than others. | Your turn: new citizens and new courage
+quiz What does Buckley say about Cleisthenes’ motives? | They were mixed | They were only selfish ;; They were completely noble ;; They came from Sparta | He wanted power and also helped the public. | What do historians think?
+
+=== 7.1
+? What two aims does Herodotus give for his work?
+= He wanted great deeds by Greeks and barbarians to be remembered, and he wanted to show why they fought each other.
++ I said that great deeds should be remembered ;; I said that he wanted to explain the war
+? Where does the word “barbarian” come from?
+= It comes from the Greek word _barbaroi_. Greeks thought that foreigners sounded as if they were saying “bar, bar”.
++ I mentioned the sound of foreign speech ;; I said that it meant people who didn’t speak Greek
+? What lesson did the two days teach the Persians?
+= Follow Cyrus and life will be like the feast. Don’t, and it will be hard work every day.
++ I said what following Cyrus would bring ;; I said what would happen if they didn’t
+? What three things did Persian boys learn?
+= To ride a horse, shoot a bow and tell the truth.
++ I gave two of the three ;; I gave all three
+? How did the Persians run such a huge empire so quickly?
+= They kept the system that was already there. The kingdoms they conquered had writing and officials, and the Persians took these over.
++ I said that they took over an existing system ;; I said that these kingdoms could already read and write
+? How did Cyrus beat the Lydian cavalry?
+= He put camels in front of his line, because horses can’t stand the sight or smell of them.
++ I mentioned the camels ;; I said how they affected the horses
+? Why did Cyrus treat the Ionians harshly?
+= He had asked them for support before the war with Croesus, and they had refused.
++ I said that he had asked for their help ;; I said that they didn’t give it
+? What does “you can’t stop pedalling” mean for Persian kings?
+= A king had to keep conquering. If he stopped, he would fall, like somebody who stops pedalling a bicycle.
++ I said that a king had to keep conquering ;; I said what happens if he stops
+? In two sentences, explain why a Greek from Halicarnassus might see the Persians differently from an Athenian.
+= _For example:_ Halicarnassus was under Persian rule, so he had grown up beside Persians and could see their good side. Most Athenians knew them as the enemy who had burnt their city.
++ I said how he knew the Persians ;; I said how Athenians saw them
+quiz Who controlled the Near East until 612? | The Assyrians | The Medes ;; The Persians ;; The Babylonians | Nineveh was destroyed in that year. | The great and marvellous deeds
+quiz Who made the Persians clear thorny land and then gave them a feast? | Cyrus | Darius ;; Croesus ;; Cambyses | He got the Persians to rise up against the Medes. | Cyrus and the billhooks
+quiz What kind of life had the Persians lived before their empire? | They were nomads | They were sailors ;; They were traders ;; They were miners | They kept herds. | Cyrus and the billhooks
+quiz Which city did Cyrus capture in 539? | Babylon | Sardis ;; Nineveh ;; Miletus | He had already beaten Croesus. | Cyrus and the billhooks
+quiz What frightened the Lydian horses? | Camels | Elephants ;; Trumpets ;; Fire | Cyrus put them in front of his line. | Croesus, camels and the Ionians
+quiz Which king conquered Egypt in 525? | Cambyses | Darius ;; Xerxes ;; Cyrus | He was Cyrus’ son. | Croesus, camels and the Ionians
+quiz What does Buckley say about Herodotus’ account? | It is reasonably trustworthy | It is mostly invented ;; It is always correct ;; It copies Thucydides | He says that Herodotus has weaknesses too. | What do historians think?
+
+=== 7.2
+? What three kinds of government were debated?
+= Rule by the people, rule by the few and rule by one man.
++ I gave two of the three ;; I gave all three
+? Why, according to Atossa, should a new king conquer?
+= To keep people’s minds off plotting against him.
++ I mentioned plots against the king ;; I said that a war would keep people busy
+? What did Darius gain from the Scythian campaign?
+= He had to retreat, but he kept a new province in Europe. The Greeks called it Thrace and the Persians called it Skudra.
++ I said that he gained a province ;; I named Thrace or Skudra
+? What did giving earth and water mean to the Persians?
+= It meant that Athens had surrendered and accepted the king as its master.
++ I said that it meant surrender ;; I said who was now the master
+? Why did Athens refuse to take Hippias back?
+= He was their old tyrant, and they were starting a new way of running the city under Cleisthenes’ reforms.
++ I said that he had been a tyrant ;; I mentioned the new reforms
+? Did the Persians care much about Athens at this point? How do you know?
+= No. Darius scarcely knew who the Athenians were.
++ I said no ;; I used what Darius knew as evidence
+? From a Persian point of view, why was Athens a rebel and not an enemy?
+= Its envoys had given earth and water, so Athens belonged to the king. When it refused his orders, it was disobeying its master.
++ I mentioned earth and water ;; I said that Athens then disobeyed
+? Otanes praises “equality”. Why might Athenian readers in 430 enjoy hearing a Persian say this?
+= They were proud of their own democracy, so it would please them to hear even a Persian praise it.
++ I said that Athens was a democracy ;; I said why this would please them
+? Where do you stand, from “Easily avoided” to “Inevitable”? Give your reasons.
+= _For example:_ I am nearer “Inevitable”. Buckley says that the Persians were not going to forget the earth and water, and Athens would never take its tyrant back.
++ I said where I stand ;; I gave a reason ;; I used Buckley or Herodotus
+quiz Who argued for rule by one man? | Darius | Otanes ;; Megabyzus ;; Hippias | He became the king. | Darius in bed and on the march
+quiz Who told Darius to go and conquer somewhere? | His wife Atossa | His son Xerxes ;; The satrap at Sardis ;; The tyrant Hippias | A Greek doctor had talked her into it. | Darius in bed and on the march
+quiz Where did Darius march in 513? | Scythia | Sparta ;; Egypt ;; Lydia | It is in what is now Ukraine. | Darius in bed and on the march
+quiz What does Otanes say is “the loveliest name of all”? | Equality | Freedom ;; Victory ;; Order | He is praising the rule of the people. | Worked example: the Persian constitutional debate
+quiz Why did Athens want Persian help in about 507? | It was afraid of Sparta | It was at war with Ionia ;; It needed grain ;; It wanted to attack Thrace | The danger soon went away. | Earth and water
+quiz Who ordered the Athenians to take Hippias back? | Artaphrenes | Cleomenes ;; Cleisthenes ;; Megabyzus | He was the satrap at Sardis. | Earth and water
+quiz What does Buckley call the Athenians’ hopes of an alliance? | Naive | Clever ;; Wicked ;; Brave | Persia only offered alliances in return for submission. | What do historians think?
+
+=== 7.3
+? Why was Histiaeus stuck in Susa?
+= Darius had invited him to be an adviser, and you couldn’t say no to the king. Really he was a hostage.
++ I said that Darius had asked him to come ;; I said that he couldn’t leave
+? How did he get his message past the guards?
+= He tattooed it on a slave’s shaved head and waited for the hair to grow over it.
++ I mentioned the slave’s head ;; I said that the hair hid it
+? Give two reasons Aristagoras had for revolting.
+= His attack on Naxos failed and he couldn’t pay the costs. He was also afraid of losing his position at Miletus.
++ I gave one reason ;; I gave a second reason
+? Why was isonomia a clever slogan?
+= It means equality under the law. It gave the revolt a fair-sounding political aim, and Ionians had seen Cleisthenes’ changes in Athens.
++ I said what the word means ;; I said why people would like it
+? Why did Cleomenes say no?
+= Aristagoras admitted that Susa was three months’ march from the sea. That was too far.
++ I mentioned the distance ;; I gave the three months
+? What did the Athenians and Ionians destroy at Sardis?
+= They captured most of the city, and the temple of Cybele was burnt down.
++ I mentioned the temple ;; I named Cybele
+? Why was Cyprus so important?
+= It was the key to Egypt, so the Persians needed it. When it was lost, the revolt was weaker.
++ I said that it was the key to Egypt ;; I said why the Persians or the Ionians needed it
+? Why is Mardonius’ support for democracy surprising?
+= Persia was ruled by one man, and it had used tyrants in Ionia. Now it was setting up rule by the people.
++ I said that Persia was ruled by one man ;; I said why democracy was unexpected
+? Herodotus says the twenty ships were “the beginning of troubles”. Write two sentences explaining what he means and whether he is fair to the Athenians.
+= _For example:_ He means that helping Ionia made Persia angry and led to the invasions. It isn’t completely fair, because Persia already saw Athens as disobedient.
++ I explained what he means ;; I said if he is fair, with a reason
+quiz Which city did Histiaeus rule as tyrant? | Miletus | Sardis ;; Naxos ;; Ephesus | It was the richest Greek city on that coast. | A message on a slave’s head
+quiz Who warned Cleomenes about Aristagoras? | His daughter Gorgo | His wife ;; The Delphic oracle ;; An Athenian envoy | She was only young. | Naxos, debts and isonomia
+quiz What did Aristagoras show the king of Sparta? | A map of the world | A Persian sword ;; A letter from Darius ;; A bag of gold | It was made of bronze. | Naxos, debts and isonomia
+quiz How many ships did Eretria send? | Five | Twenty ;; Fifty ;; Two hundred | Athens sent twenty. | Who are the Athenians?
+quiz Where was the Ionian fleet beaten in 494? | Lade | Marathon ;; Mycale ;; Naxos | Miletus fell in the same year. | Who are the Athenians?
+quiz What did Darius ask his servant to say before dinner? | “Remember the Athenians” | “Remember Miletus” ;; “Remember you are mortal” ;; “Remember the temple” | He said it three times. | Your turn: Darius remembers
+quiz Why does Osborne doubt the story of the slave? | The revolt can be explained without it | Slaves were never tattooed ;; Herodotus never mentions it ;; Histiaeus couldn’t write | Aristagoras had enough reasons of his own. | What do historians think?
+
+=== 7.4
+? What were Persian armies good at, and what did they lack?
+= They were good at cavalry and archery. They had no heavy infantry like the Greek hoplites.
++ I gave a strength ;; I said that they lacked heavy infantry
+? Why did the Persians attack Eretria first?
+= It had sent five ships to help attack Sardis, so they wanted revenge.
++ I mentioned the ships ;; I said that it was revenge
+? Why land at Marathon?
+= Hippias was with them, and his father had landed near there before he won power.
++ I mentioned Hippias ;; I mentioned his father Peisistratus
+? Why couldn’t the Spartans come at once?
+= For religious reasons they couldn’t march until the full moon.
++ I said that they were waiting for the full moon ;; I said that it was religious
+? Where does the marathon race really come from?
+= Phidippides ran from Athens to Sparta, about 140 miles. The 42 kilometres is the distance the army marched back to Athens after the battle.
++ I said where Phidippides ran ;; I said who covered the 42 kilometres
+? Why is the Persian death toll suspicious?
+= It is exactly 33⅓ times the number of Athenian dead, so it looks as if it was worked out and not counted.
++ I compared it with the 192 ;; I said why this looks invented
+? Give one theory about the missing cavalry.
+= They may have been loaded onto the ships to sail to Athens. That would mean that they were not there to fight.
++ I gave a theory about the cavalry ;; I said how it explains why they were missing
+? Why does Herodotus protest so much?
+= Many Athenians must have believed that the family was guilty. If nobody had believed it, he wouldn’t need three chapters.
++ I said that people believed it ;; I said what the long defence suggests
+? Marathon did not end the war. Explain in two sentences why Athenians still treated it as their greatest victory.
+= _For example:_ Athens beat the great Persian army with only the Plataeans to help. It also kept the city free from Hippias.
++ I gave one reason ;; I gave a second reason
+quiz Who led the Persian fleet in 490, with Artaphrenes? | Datis | Mardonius ;; Xerxes ;; Histiaeus | They sailed straight across the Aegean. | Hoplites against “all the host of Asia”
+quiz Which god did Phidippides meet? | Pan | Apollo ;; Hermes ;; Zeus | He promised to put fear into the Persians. | Phidippides and the moon
+quiz Which city sent men to help Athens? | Plataea | Sparta ;; Thebes ;; Corinth | The Spartans came too late. | Phidippides and the moon
+quiz How did the generals command? | They took turns, a day each | They all voted each hour ;; The oldest did it all ;; They drew lots before the battle | Half wanted to fight and half didn’t. | The battle
+quiz Where did the Athenians win first? | On the wings | In the centre ;; At the ships ;; On the hill | Then they closed in on the Persian centre. | The battle
+quiz What does Miltiades say will happen if they don’t attack? | Athenians will go over to Persia | The Spartans will take the credit ;; The food will run out ;; The gods will be angry | He says that they will “medize”. | Worked example: Miltiades’ speech
+quiz What was used to make a signal? | A shield | A fire ;; A flag ;; A trumpet | It flashed in the sun. | Back to Athens
+
+=== 7.5
+? Why did Xerxes dig a canal at Athos?
+= Mardonius’ fleet had been wrecked in a storm there in 492. With a canal the ships didn’t have to go round.
++ I mentioned the earlier shipwreck ;; I said how the canal helped
+? Why do historians doubt Herodotus’ numbers?
+= So many people couldn’t have been given enough food and water.
++ I mentioned food or water ;; I said that the army was too big for it
+? Why did Xerxes let the spies go?
+= He wanted them to go home and report how huge his army was.
++ I said that they would report it ;; I said that the army’s size would frighten the Greeks
+? What did Themistocles persuade the Athenians to do with the silver?
+= To build about 200 of the best modern warships, and not share the money out.
++ I said that they built warships ;; I said what else could have happened to the money
+? Why did he talk about Aegina, not Persia?
+= Aegina was a problem that people already knew about. Lots of Athenians thought that the Persians would never come back.
++ I said why Aegina worked ;; I said what people thought about Persia
+? What were the two meanings of “wooden wall”?
+= It could be the ships, or the old wooden fence round the Acropolis.
++ I gave the ships ;; I gave the fence
+? How did Themistocles read “divine Salamis”?
+= It said “divine” and not “wretched”, so it had to be good news for Athens.
++ I compared “divine” with “wretched” ;; I said that he took it as good news
+? Why was calling the alliance “the Greeks” clever?
+= It made it sound as if all Greeks were on their side. It hid the fact that many were neutral or on the Persian side.
++ I said how the name sounded ;; I said what it hid
+? Why did Argos stay out?
+= It was Sparta’s old enemy. The Argives asked for half the command, and Sparta only offered a third.
++ I said that Argos and Sparta were enemies ;; I mentioned the command
+? What does source B tell us about how we should read the rest of Herodotus?
+= We should not think that he believes every story he tells. He writes down what people said, and we have to judge it.
++ I said that he reports what he is told ;; I said that we must judge it ourselves
+quiz What happened to the first bridge? | A storm swept it away | The Greeks burnt it ;; The army broke it ;; It was never finished | Xerxes had the sea whipped. | A canal, a bridge and a million men
+quiz What was the second bridge made of? | Boats tied together | Blocks of stone ;; Whole pine trees ;; Shields and spears | It had a deck of planks. | A canal, a bridge and a million men
+quiz About how many land troops do modern scholars estimate? | 80,000 | 8,000 ;; 600,000 ;; 1,700,000 | It was still a huge army for its time. | What do historians think?
+quiz Where was the new silver found? | Laurium | Aegina ;; Sardis ;; Delphi | The mines were publicly owned. | Themistocles and the silver
+quiz What was the first answer from Delphi? | Flee to the ends of the earth | Trust in the wooden wall ;; Give earth and water ;; Wait for the Spartans | The Athenians asked for a better one. | The wooden wall
+quiz What did Gelon want in return for his army? | Supreme command | A share of the silver ;; The city of Argos ;; Persian gold | He was tyrant of Syracuse. | “The Greeks”
+quiz Which city was on the Persian side? | Thebes | Corinth ;; Plataea ;; Sparta | Not all Greeks joined the alliance. | “The Greeks”
+
+=== 7.6
+? Why did the Spartans like the Isthmus?
+= It is narrow, so a huge army is no advantage, and a wall across it could be built quickly.
++ I said that it is narrow ;; I said why this helped
+? Why did the army and navy need each other?
+= The fleet stopped Xerxes from sailing round the pass. The army stopped him from marching past the fleet.
++ I said what the fleet did ;; I said what the army did
+? Why were there only 300 Spartans?
+= The rest were busy with a religious festival, the Carneia.
++ I mentioned the festival ;; I said that it was religious
+? How did the Phocians fail?
+= They climbed higher to defend themselves and left the path open. The Persians simply walked by.
++ I said that they moved uphill ;; I said that the path was left open
+? What did the uneaten honey-cake mean?
+= The priestess said that the goddess had left the Acropolis, so the Athenians were more willing to go.
++ I said that the goddess had left ;; I said how this affected the Athenians
+? Why is the Troezen Decree hard to trust?
+= It was carved about 200 years after the event, and it doesn’t match Herodotus.
++ I gave the date problem ;; I said that it differs from Herodotus
+? What was the flaw in the Spartan plan?
+= Xerxes could put his army on ships and land behind the wall.
++ I mentioned ships ;; I said that they could get past the wall
+? What did Sicinnus tell the Persians?
+= That the Greeks were terrified and about to run away, so they should attack now.
++ I said that the Greeks were about to flee ;; I said that they should act at once
+? Why did the narrow strait help the Greeks?
+= There was no room for the huge Persian fleet to use its numbers. The Greeks had fewer, heavier ships.
++ I said that the Persians couldn’t use their numbers ;; I said something about the Greek ships
+? Where do you stand, from “The Spartans” to “The Athenians”? Give your reasons.
+= _For example:_ I am nearer “The Athenians”. Herodotus says that they held the balance, and most of the ships at Salamis were theirs. But the Spartans led the fleet and died at Thermopylae.
++ I said where I stand ;; I gave evidence for it ;; I said something for the other side
+quiz Who showed the Persians the track at Thermopylae? | Ephialtes | Demaratus ;; Sicinnus ;; Eurybiades | He was a local man. | Thermopylae
+quiz What does Demaratus say is the Spartans’ master? | Law | Fear ;; Their king ;; The gods | So he says that they will never run away. | Worked example: law is their master
+quiz What was left uneaten on the Acropolis? | A honey-cake | A bowl of milk ;; A goat ;; A loaf of bread | It was put out for the sacred snake. | Athens abandoned
+quiz When was the Troezen Decree carved? | About 300 | About 480 ;; About 430 ;; About 750 | We know from the shapes of the letters. | Athens abandoned
+quiz Who was Sicinnus? | Themistocles’ slave | A Persian spy ;; A Spartan admiral ;; A Delphic priest | He took the secret message by boat. | Salamis
+quiz Where did Themistocles say the Athenians might go? | Italy | Egypt ;; Ionia ;; Thrace | He threatened to found a new city there. | Salamis
+quiz What does Buckley say about the Corinthians at Salamis? | They fought very bravely | They ran away ;; They arrived too late ;; They joined Xerxes | He blames a hostile Athenian story. | What do historians think?
+
+=== 7.7
+? What did Mardonius offer the Athenians?
+= They could have their city and land back and keep their democracy, if they accepted the king as their master.
++ I said what they would get ;; I said what they had to accept
+? How did the Athenians use the offer against Sparta?
+= They hinted that they might have to accept it unless the Spartans came north to fight.
++ I said that they might accept ;; I said what they wanted Sparta to do
+? Why did the boundary-stones get moved?
+= An oracle said that the Greeks would win on Attic soil. They were just over the border, so they moved it.
++ I mentioned the oracle ;; I said that the battlefield had to be in Attica
+? Who killed Mardonius’ army, and who stormed the camp?
+= The Spartans charged and Mardonius was killed. The Athenians led the storming of the camp.
++ I said what the Spartans did ;; I said what the Athenians did
+? Why didn’t the wars end in 479?
+= The Persians still ruled a large part of the Greek east. The Spartan king just went home after Mycale.
++ I said that Persia still ruled some Greeks ;; I gave a second detail, such as the Spartans going home
+? Context: how did the Persian empire come to rule Ionia, and how did Athens become its enemy?
+= Cyrus beat Croesus and took over his Greek cities in about 546. Athens later sent ships to help the Ionian Revolt, and the temple at Sardis was burnt.
++ I mentioned Cyrus and Croesus ;; I mentioned the Ionian Revolt ;; I mentioned Sardis
+? Ideologies: list three ideologies in play (e.g. monarchy, isonomia, freedom) and who held them.
+= Monarchy, for Persian kings such as Darius. _Isonomia_, for Aristagoras and Otanes. Freedom, for Miltiades and the Athenians.
++ I named two ideas with their holders ;; I named a third
+? Foreign policy: explain how one ideology shaped a decision (the Ionian Revolt, Marathon, refusing Mardonius).
+= _For example:_ freedom. Miltiades told Callimachus that he could enslave Athens or make it free, and this helped the Athenians decide to attack at Marathon.
++ I chose an idea ;; I chose a decision ;; I explained the link
+? Context: who was Herodotus, and when and for whom was he writing?
+= He was a Greek from Halicarnassus, born under Persian rule. He wrote in about 430, when Athens was a democracy and ruled an empire.
++ I said where he came from ;; I said when he wrote ;; I said something about his audience
+? Problems: where do the facts not fit his pattern (medizing Greeks, Mardonius’ democracies, Xerxes’ careful planning)?
+= Many Greeks were neutral or fought for Persia. Mardonius gave Ionian cities democracy, and Buckley says that Xerxes planned the invasion carefully.
++ I gave one problem ;; I gave a second problem
+quiz Who carried Mardonius’ offer to Athens? | Alexander of Macedon | Pausanias ;; Hippias ;; Leotychidas | He was king of Macedon. | Mardonius’ offer
+quiz Who commanded the Spartan army in 479? | Pausanias | Leonidas ;; Eurybiades ;; Cleomenes | He was regent for a young king. | Mardonius’ offer
+quiz What did the Athenians say all Greeks shared? | Blood, language and gods | Laws, kings and armies ;; Land, ships and silver ;; One city and one ruler | So they would never side with Xerxes. | Worked example: what makes a Greek
+quiz What did the Persian cavalry block? | The Greeks’ spring | The road to Sparta ;; The harbour ;; The gates of Thebes | The Greeks had to move at night. | Plataea and Mycale
+quiz Where was the last battle, in Ionia? | Mycale | Lade ;; Sardis ;; Miletus | It was said to be on the same day as Plataea. | Plataea and Mycale
+quiz What does Cyrus say soft lands breed? | Soft men | Good soldiers ;; Rich kings ;; Clever farmers | The Persians chose their hard mountains. | Your turn: soft lands, soft men
+quiz Why does Buckley say the Spartans were slow to send their army? | They had to control the helots | They were afraid of the sea ;; They liked Mardonius ;; They had no king | There were many more helots than Spartans. | What do historians think?
+
+=== 8.1
+? How does Herodotus make his ending feel complete?
+= At the end he goes back to Cyrus, so the last page links up with the beginning.
++ I mentioned Cyrus ;; I said that the end links to the start
+? Why was The Capture of Miletus banned?
+= It was about a recent disaster, and it upset the Athenians too much.
++ I said that it upset the Athenians ;; I said that the event was recent
+? Why is it wrong to say the Persian Wars ended in 479?
+= Persia still ruled a large part of the Greek east, and the fighting went on.
++ I said that Persia still ruled some Greeks ;; I said that the fighting went on
+? How did Themistocles fool the Spartans about the walls?
+= He went to Sparta and denied everything, and told them to send men to look. Meanwhile the walls went up.
++ I said that he denied it ;; I said that the walls were built while he talked
+? Why did the allies turn away from Sparta?
+= Pausanias behaved like a grand Persian, so the allies asked Athens to lead.
++ I named Pausanias ;; I said how he behaved
+? Why were the Spartans happy to step back?
+= They were afraid that their officers would be corrupted overseas, and they no longer wanted the burden of the war.
++ I gave one reason ;; I gave a second reason
+? Thucydides calls revenge on Persia the League’s “professed object”. In two sentences, explain what he is hinting and whether you think it is fair in 478.
+= He is hinting that Athens really wanted power for itself. _For example:_ In 478 this isn’t completely fair, because Persia was still a danger and the allies had asked Athens to lead.
++ I said what he is hinting ;; I said if it is fair, with a reason
+quiz Who wrote _The Persians_? | Aeschylus | Phrynichus ;; Herodotus ;; Thucydides | He had fought in the war himself. | An illusion of finality
+quiz What happened to Phrynichus? | He was fined | He was crowned ;; He was sent to Persia ;; He was made general | His play upset the Athenians. | An illusion of finality
+quiz Whose ghost appears in _The Persians_? | Darius’ | Xerxes’ ;; Cyrus’ ;; Leonidas’ | He asks what his son has done. | An illusion of finality
+quiz What did _phoros_ mean? | Tribute paid by the allies | Civil war in a city ;; A Spartan governor ;; An Athenian settlement | The treasury was at Delos. | Words for the Athenian Empire
+quiz Where was the League’s treasury at first? | Delos | Athens ;; Delphi ;; Sestos | The meetings were held in the temple. | Your turn: the League is founded
+quiz What was the first total of the tribute? | 460 talents | 60 talents ;; 200 talents ;; 1,000 talents | Thucydides gives us the figure. | Your turn: the League is founded
+quiz Why does Buckley call Athens “the ideal candidate”? | It had ships and Ionian ties | It had the best hoplites ;; It had never been attacked ;; It had an oracle | It had supported the Ionians too. | What do historians think?
+
+=== 8.2
+? Who were the Hellenotamiai, and why does it matter?
+= They were the Treasurers of the Greeks, and they were always Athenians. So Athens controlled the money.
++ I said that they were treasurers ;; I said that they were Athenians ;; I said why this gave Athens power
+? Why might Naxos have revolted?
+= Some of its politicians were pro-Persian, so it may have been trying to change sides.
++ I mentioned the pro-Persian politicians ;; I said that it may have wanted to change sides
+? What happened at the Eurymedon?
+= Cimon beat the Persians at sea and then on land.
++ I named Cimon or the Athenians ;; I said that they won
+? How did the Persians beat the Athenians in Egypt?
+= They drained the canal where the Athenian ships were, so the ships were stuck on dry land.
++ I mentioned the canal or water ;; I said that the ships were stranded
+? Why was the treasury moved to Athens?
+= After the disaster in Egypt, people were afraid that the Persians would sail into the Aegean again.
++ I mentioned Egypt ;; I said that they were afraid of the Persians
+? Why is 454 a turning point?
+= The treasury moved to Athens, and after that the allies were more like subjects.
++ I mentioned the treasury ;; I said how the allies’ position changed
+? What was a cleruchy for?
+= To give land to Athenians, and to keep an eye on allies who might revolt.
++ I mentioned land for Athenians ;; I said that they watched the allies
+? What do the “Tribute Lists” actually record?
+= The share given to Athena, which was one sixtieth of the tribute.
++ I said that it was Athena’s share ;; I gave one sixtieth
+? Why did allies stop paying after c. 450?
+= The Persians had been beaten, so the job was done and there was no reason to pay.
++ I said that the war was over ;; I said why this made them stop
+? What is the main argument against the Peace of Callias?
+= Thucydides doesn’t mention it. He would surely have written about such an important treaty.
++ I mentioned Thucydides’ silence ;; I said why this matters
+quiz Who won the battle at the Eurymedon? | Cimon | Pericles ;; Themistocles ;; Inaros | He was Miltiades’ son. | Naxos and the Eurymedon
+quiz What strong word does Thucydides use about Naxos? | Enslaved | Rewarded ;; Forgotten ;; Freed | He thinks that the alliance was unjust. | Naxos and the Eurymedon
+quiz Who was Inaros? | An Egyptian rebel | A Persian satrap ;; An Athenian general ;; A tribute collector | He asked Athens for help against Persia. | Disaster in Egypt
+quiz In which year was the treasury moved to Athens? | 454 | 478 ;; 431 ;; 404 | The force in Egypt was lost in the same year. | Disaster in Egypt
+quiz What was special about settlers in a cleruchy? | They stayed Athenian citizens | They paid double tribute ;; They became Spartans ;; They were all sailors | An ordinary colony was independent. | Tribute lists and cleruchies
+quiz Which building was paid for with the surplus? | The Parthenon | The Long Walls of Corinth ;; The temple at Delos ;; The White Castle | It was built between 447 and 432. | The real end of the Persian Wars?
+quiz What do the envoys from Mytilene say they joined to do? | Free Greeks from Persia | Conquer other Greeks ;; Get rich from trade ;; Fight against Sparta | They say that Athens changed the aim. | Worked example: why the allies joined
+
+=== 8.3
+? Why did the Spartans send the Athenian army home?
+= They were afraid that the Athenians might change sides and help the helots.
++ I said that they didn’t trust the Athenians ;; I said what they were afraid of
+? What was Pericles’ aim towards Sparta?
+= He knew that a war would come one day, but he wanted to put it off as long as possible.
++ I said that he expected a war ;; I said that he wanted to delay it
+? How might Athens have kept Persia out of the Samian War?
+= It may have made a deal and given Persia some inland cities in Caria. They disappear from the tribute lists after 440.
++ I mentioned a deal or giving cities back ;; I used the tribute lists
+? Which cities were democracies and which oligarchies?
+= Athens, Corcyra and Epidamnus were democracies. Sparta and Corinth were oligarchies.
++ I gave the democracies ;; I gave the oligarchies
+? Why did Corcyra turn to Athens?
+= It heard that Corinth was building a bigger fleet, and Athens had the biggest navy in Greece.
++ I mentioned Corinth’s fleet ;; I said why Athens could help
+? Why was Potidaea a special case?
+= It was a Corinthian colony, but it was also in the Athenian Empire.
++ I linked it to Corinth ;; I linked it to Athens
+quiz What was Cimon’s punishment after Sparta sent his army home? | He was ostracised | He was fined ;; He was executed ;; He was sold as a slave | Ephialtes then came to the top. | Athens and Sparta fall out
+quiz How long was the peace of 446/5 meant to last? | Thirty years | Five years ;; Ten years ;; Fifty years | Buckley thinks that it had a good chance. | Athens and Sparta fall out
+quiz Which island revolted in 440? | Samos | Melos ;; Naxos ;; Corcyra | Neither Sparta nor Persia came to help. | Athens and Sparta fall out
+quiz Whose colony was Corcyra? | Corinth’s | Athens’ ;; Sparta’s ;; Megara’s | It is now called Corfu. | Epidamnus, Corcyra and Potidaea
+quiz What kind of alliance did Athens make with Corcyra? | A defensive one | A secret one ;; An alliance against Persia ;; A trade agreement | Athens said that it kept to the Peace. | Epidamnus, Corcyra and Potidaea
+quiz What did the Megarian Decree do? | Banned Megara from Athens’ harbours and market | Made Megara pay tribute ;; Pulled down Megara’s walls ;; Gave Megara to Corinth | Sparta wanted it cancelled. | Epidamnus, Corcyra and Potidaea
+quiz What is the real cause of the war, for Thucydides? | Sparta’s fear of Athens’ growing power | The quarrel over Epidamnus ;; Persian gold ;; The Megarian Decree | He says that it was kept out of sight. | Your turn: the truest cause
+
+=== 8.4
+? Why does Thucydides think his war is the greatest?
+= Earlier wars were smaller. In this one, the whole Greek world took one side or the other.
++ I said that the whole Greek world was involved ;; I compared it with earlier wars
+? How did exile help his research?
+= He could see part of the war from the Spartan side too. So he didn’t hear only the Athenian story.
++ I mentioned the Spartan side ;; I said how this made his history better
+? What does “a possession for all time” mean?
+= His book is meant to be useful for ever, because human nature doesn’t change.
++ I said that it should be useful in the future ;; I mentioned human nature
+? Give three things the Corinthians say about the Athenians.
+= They are inventive, quick and daring, and they never rest.
++ I gave one thing ;; I gave a second ;; I gave a third
+? How does Archidamus turn slowness into a virtue?
+= He calls it wise moderation. Spartans have self-control and obey the laws.
++ I said that he calls it wise ;; I mentioned self-control or the laws
+? Name one Spartan who did not fit the “slow” picture.
+= Brasidas, who was quick and daring.
++ I named Brasidas or the men on Sphacteria ;; I said why this doesn’t fit
+? What does the wrestling story show about Athenian politics?
+= Persuasion was what mattered. Pericles could lose and still make people believe that he had won.
++ I mentioned persuasion ;; I used the wrestling story
+? What two things does Pericles call Athens?
+= The school of Greece, and a tyranny.
++ I gave the school of Greece ;; I gave tyranny
+? Which parts of sources B–E are likely Thucydides’ own ideas? And how can Athens be both “the school of Hellas” and a “tyranny”?
+= _For example:_ The neat contrast between the two cities is probably his own idea, because he wrote the speeches himself. Athens was free and creative at home, but it ruled other cities by force.
++ I said which parts may be his own ;; I said how Athens could be a school ;; I said how it could be a tyranny
+quiz When did Thucydides start writing? | When the war broke out | After Athens fell ;; When he was a boy ;; After the Persian Wars | He believed that it would be a great war. | A possession for all time
+quiz How long was Thucydides in exile? | Twenty years | Two years ;; Five years ;; Forty years | It followed a disaster at Amphipolis. | A possession for all time
+quiz What does Thucydides say about the speeches? | He wrote what the occasion demanded | He copied them word for word ;; He left them all out ;; He heard every one himself | He kept to the general sense. | Worked example: Thucydides’ method
+quiz Who compared the Athenians and Spartans at Sparta? | The Corinthians | The Persians ;; The Melians ;; The Megarians | They had come to complain. | Restless Athenians, slow Spartans
+quiz What does Archidamus say Spartans have too little of? | Learning | Money ;; Courage ;; Food | So they don’t despise the laws. | Restless Athenians, slow Spartans
+quiz What does Pericles say gives a man advancement in Athens? | His ability | His family ;; His wealth ;; His age | He says that class doesn’t get in the way. | Your turn: Pericles on Athens
+quiz What does Pericles say about letting the empire go? | It is unsafe | It is wise ;; It is cowardly but cheap ;; It is what the gods want | He says that taking it was perhaps wrong. | Your turn: Pericles on Athens
+
+=== 8.5
+? What was Pericles’ strategy?
+= Stay behind the Long Walls, use the fleet to raid the Peloponnese and wait for Sparta to give up. Don’t try to make the empire bigger during the war.
++ I mentioned the walls ;; I mentioned the fleet ;; I said that he only needed a draw or no new conquests
+? Why did the Athenians turn against him?
+= They were fed up with watching the Spartans destroy their land, and they blamed Pericles for it.
++ I mentioned the damage to their land ;; I said that they blamed Pericles
+? Why do these notes doubt the plague lost the war?
+= The plague began in 430, but Athens went on fighting until 404.
++ I said when the plague began ;; I said how long Athens went on fighting
+? Why was Pylos useful to the Athenians?
+= From a fort there they could raid Messenia, and helots could run away to it.
++ I mentioned raids ;; I mentioned helots
+? What did Cleon promise?
+= To take the island within twenty days.
++ I mentioned taking the island ;; I gave the twenty days
+? Why was the Spartan surrender so shocking?
+= Spartans were expected to fight to the death.
++ I said what people expected of Spartans ;; I said that these men gave up
+? What was Brasidas’ new idea?
+= Sparta had no navy, but it could march north and attack Athens’ allies on the mainland.
++ I said that he marched north ;; I said that he attacked Athens’ allies
+? Why was Thucydides exiled?
+= He was the general who should have defended Amphipolis, and he lost it.
++ I mentioned Amphipolis ;; I said that he failed to save it
+? Why did both sides want peace in 421?
+= Cleon and Brasidas, who most wanted to fight, were both dead. Each side also held something that the other wanted.
++ I mentioned the two deaths ;; I mentioned the prisoners or Amphipolis
+quiz What did Thucydides do when he had the plague? | He recovered | He left Athens ;; He died of it ;; He hid it from the army | So he knew the disease himself. | Pericles’ plan
+quiz What does Thucydides call the government under Pericles? | Rule by the first citizen | Rule by the gods ;; Rule by the poor ;; Rule by the army | It was a democracy only in name, he says. | Worked example: Thucydides on Pericles
+quiz What did people stop fearing during the plague? | The gods and the law | The Spartans and the sea ;; Death and pain ;; Darkness and hunger | They expected to die soon. | Your turn: the plague
+quiz How did helots get food to the men on Sphacteria? | They swam across at night | They dug a tunnel ;; They bribed the guards ;; They threw it from the wall | The Spartans were trapped there. | Pylos and Sphacteria, 425
+quiz How many Spartan Equals were captured? | 120 | 12 ;; 1,700 ;; 6,400 | Their families at once offered peace. | Pylos and Sphacteria, 425
+quiz Who took the city of Amphipolis? | Brasidas | Nicias ;; Demosthenes ;; Archidamus | It was near the gold mines. | Brasidas, Amphipolis and the Peace of Nicias
+quiz What was the Peace of Nicias meant to exchange? | Prisoners for Amphipolis | Ships for silver ;; Pylos for Megara ;; Sicily for Melos | The Spartan commander refused to hand the city over. | Brasidas, Amphipolis and the Peace of Nicias
+
+=== 8.6
+? Give two stories that show what Alcibiades was like.
+= He lay down in front of a wagon and dared the driver to run him over. He also let a quail escape in the Assembly so that everyone looked at him.
++ I gave one story ;; I gave a second story
+? What two policies did Alcibiades push?
+= To keep fighting Sparta, and to make an alliance with Argos.
++ I said that he wanted to fight Sparta ;; I mentioned Argos
+? What did the Melians put their hope in?
+= In the gods and in the Spartans.
++ I mentioned the gods or fortune ;; I mentioned the Spartans
+? What happened to Melos?
+= The men were killed and the women and children were sold as slaves. Athens sent its own settlers.
++ I said what happened to the men ;; I said what happened to the women and children
+? Why did Nicias’ speech backfire?
+= He said how enormous the force would have to be, to put them off. They voted for all of it.
++ I said what he was trying to do ;; I said what the Athenians did
+? What were the herms, and what happened to them?
+= They were pillars of the god Hermes that stood at doorways for luck. Somebody smashed them one night just before the fleet sailed.
++ I said what they were ;; I said that they were smashed
+? What two pieces of advice did Alcibiades give Sparta?
+= Send a Spartan officer to Syracuse, and build a fort in Attica that could be held all year.
++ I gave the officer ;; I gave the fort
+? Why was Decelea so damaging?
+= It was only about fourteen miles from Athens. More than 20,000 slaves ran away to it, and many came from the silver mines.
++ I mentioned the slaves ;; I mentioned the mines or how near it was
+quiz Why did the young Alcibiades refuse to learn the flute? | It spoiled his looks | It was too difficult ;; It hurt his ears ;; It was a Spartan custom | He had to puff out his cheeks. | The attention-junkie
+quiz Who won the battle of Mantinea in 418? | Sparta | Athens ;; Argos ;; Persia | Alcibiades had got Athens into the campaign. | The attention-junkie
+quiz Who had settled Melos? | People from Sparta | People from Athens ;; People from Corinth ;; People from Persia | But it was neutral in the war. | The Melian Dialogue, 416
+quiz What do the Athenians say that the strong do? | What they can | What is fair ;; What the gods want ;; What the law says | They say that the weak suffer. | Worked example: the strong and the weak
+quiz What does Buckley say the Melians were not allowed to talk about? | Their neutrality | Their walls ;; Their ships ;; Their silver | The Athenians had ruled out arguments about justice. | What do historians think?
+quiz Where did Alcibiades go to escape his trial? | Sparta | Argos ;; Melos ;; Corinth | He slipped away on the journey home. | The Sicilian Expedition
+quiz Where were the Athenian prisoners kept at Syracuse? | In stone quarries | In a temple ;; On their own ships ;; In a palace | They were left there to rot. | Alcibiades the Spartan
+
+=== 8.7
+? Why was the Hellespont so important?
+= The grain ships from the Black Sea came through it. If it was closed, Athens would starve.
++ I mentioned the grain ships ;; I said that Athens would starve
+? Why did some Athenians accept oligarchy in 411?
+= Alcibiades said that Persia didn’t like democracies, so an oligarchy could win a Persian alliance.
++ I mentioned Alcibiades or Persia ;; I said that they hoped for an alliance
+? What went wrong at Notium?
+= Alcibiades had left Antiochus in charge and told him not to fight. He sailed past the Spartans shouting insults, and Athens lost.
++ I said that he had orders not to fight ;; I said what he did
+? Why did Lysander and Cyrus matter so much?
+= They became friends at once, so Persian money paid for the Spartan fleet.
++ I mentioned their friendship ;; I mentioned Persian money
+? What advice did the Athenians ignore at Aegospotami?
+= To move to Sestos, where there was a harbour and a market.
++ I said that they should move ;; I named Sestos or gave a reason
+? What did Sparta do to Athens in 404?
+= It pulled down the Long Walls, allowed only twelve ships and set up the Thirty.
++ I gave one thing ;; I gave a second ;; I gave a third
+? Context: how did the Delian League become the Athenian Empire, and how did that lead to war?
+= The allies became subjects when Athens forced back rebels and moved the treasury in 454. Its power grew, and Sparta was afraid of it.
++ I said how the League changed ;; I gave an example ;; I linked it to Sparta’s fear
+? Critically examine: how does Thucydides build “characters” for Athens and Sparta (1.70, 1.84), and where do real people break them?
+= The Corinthians say that Athenians are quick and restless and Spartans are slow. But Brasidas was a daring Spartan and Nicias was a cautious Athenian.
++ I described the two characters ;; I gave a person who doesn’t fit
+? Context: what were the long-term causes and the triggers of the war?
+= The long-term cause was the growth of Athenian power and Sparta’s fear of it. The triggers were Corcyra, Potidaea and the Megarian Decree.
++ I gave the long-term cause ;; I gave one trigger ;; I gave a second trigger
+quiz Who paid for the Spartan fleet? | Persia | Corinth ;; Syracuse ;; Egypt | The first treaty was made in 412. | Persian gold
+quiz Who carried on Thucydides’ history after 411? | Xenophon | Herodotus ;; Plutarch ;; Aristotle | Thucydides’ book stops in that year. | Persian gold
+quiz How many men ruled in the oligarchy of 411? | Four Hundred | Thirty ;; Two hundred ;; Ten | They promised a list of 5,000 voters. | Oligarchy and Alcibiades again
+quiz Who was the Spartan admiral at Aegospotami? | Lysander | Brasidas ;; Gylippus ;; Archidamus | He was good at making friends too. | Lysander, Cyrus and Aegospotami
+quiz What were the Athenians doing when Lysander attacked? | Looking for food | Holding a festival ;; Building a wall ;; Voting on a peace | Their ships were on the beach. | Lysander, Cyrus and Aegospotami
+quiz What did Thebes and Corinth want in 404? | Athens to be destroyed | Athens to join Persia ;; The Long Walls to stay ;; Alcibiades to rule | Sparta refused. | Lysander, Cyrus and Aegospotami
+quiz What was reckless daring called during civil war? | The courage of a loyal ally | A crime against the gods ;; The mark of a slave ;; A sign of good birth | Thucydides says that words changed their meaning. | Worked example: when words change meaning

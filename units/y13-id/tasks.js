@@ -219,6 +219,7 @@ courseUnit('y13-id', {
       ] },
     { id: 'greece', name: 'Ancient Greece', about: 'Trace political, religious and philosophical ideas from Mycenae to the fall of Athens in 404: Homer, the polis, tyrants, Sparta, Athenian democracy, the Persian Wars and the Athenian empire, using the Ancient Greece booklet pages.',
       site: 'units/y13-id-greece/', siteName: 'Ancient Greece booklet pages',
+      practice: true,   // model answers and quizzes: adds this topic to "Quiz and model answers" on the teacher page
       paths: { 'Booklet 1': "Mycenae", 'Booklet 2': "The World of Homer", 'Booklet 3': "The Rise of the Polis", 'Booklet 4': "Tyranny", 'Booklet 5': "Sparta", 'Booklet 6': "Archaic Athens", 'Booklet 7': "Greece and Persia", 'Booklet 8': "The Athenian Empire and the Peloponnesian War" },
       booklet: ["Booklet 1: Mycenae", "Booklet 2: The World of Homer", "Booklet 3: The Rise of the Polis", "Booklet 4: Tyranny", "Booklet 5: Sparta", "Booklet 6: Archaic Athens", "Booklet 7: Greece and Persia", "Booklet 8: The Athenian Empire and the Peloponnesian War"],
       sets: [{ id: 'l1', name: 'Assignment', assess: 'y13-id-greece', mcq: null, sa: [], dnd: null }],
