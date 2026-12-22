@@ -13,6 +13,38 @@
 @booklet Booklet 2 | Caesar’s consulship, Gaul, the Rubicon, civil war and the Ides | 1.6-2.2
 @booklet Booklet 3 | After the Ides: Octavian, Antony, Actium and the settlements | 2.3-2.10
 
+# Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
+# and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;
+# accents and a plural s are allowed for. A $ after a form: only when no other word follows it. Words used in several units are in units/key-words.txt.
+#   @key = the booklet's own meaning     @key-check = the booklet gives none, so Claude wrote it (for Nic to check)
+@key optimates / optimate = the ‘best men’: politicians who drew on support from the traditional aristocrats
+@key populares = populists: politicians who drew on support from the people
+@key mos maiorum = the customs of the ancestors
+@key imperium maius / maius imperium = greater imperium: the authority to issue orders to other governors
+@key-check fasces = the bundles of rods carried by a magistrate’s lictors
+@key-check pomerium = the sacred boundary of the city of Rome
+@key princeps = the first citizen; a single ruler
+@key primus inter pares = first among equals
+@key amicitia = an informal political friendship for mutual support
+@key oppidum = a fortified town
+@key contravallation = a wall built around a town to starve it out
+@key clementia = mercy; mildness and gentleness
+@key auctoritas = spiritual authority; the sense of one’s social standing
+@key spectio = the power to interpret signs from the sky
+@key auspicia impetrativa = signs that were sought before a public assembly
+@key auspicia oblativa = bad omens seen during proceedings
+@key dominatio = the relationship between a master and his slave
+@key-check tribunicia potestas = the power of a tribune
+@key toga picta = the purple toga of triumph
+@key lex agraria = the Land Bill
+@key supplications = prayers; also days of public thanksgiving
+@key-check senatus consultum ultimum = the Senate’s ‘final decree’ in an emergency
+@key Flamen Dialis = the high priest of Jupiter
+@key-check triumvirate = a powerful political alliance of three men
+@key pediment = an architectural feature normally kept for temples
+@key-check dignitas = a man’s reputation and standing
+@key-check triumph$ = a victory procession through Rome for a general
+
 @assessment The Assessment
 p Your three booklets work through the sources, the story and the modern scholars for the death of the Republic, 133–23 BCE. Section 0.1 sets out who wrote our sources and the Roman values you will use to judge the main figures.
 

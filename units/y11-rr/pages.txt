@@ -14,13 +14,12 @@
 @booklet Booklet 2 | Public and Private Religion | 7-8
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
-# and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital.
-# A $ after a form: only when no other word follows it (“the divine”, but not “the divine law”).
+# and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;
+# accents and a plural s are allowed for. A $ after a form: only when no other word follows it. Words used in several units are in units/key-words.txt.
 #   @key = the booklet's own meaning     @key-check = the booklet gives none, so Claude wrote it (for Nic to check)
 @key religion = systems of belief and practice that people consider sacred or spiritual
 @key religio = respect for what is sacred; binding oneself to a spirit or god
 @key religare = to bind, in the sense of an obligation
-@key-check the divine$ = god, the gods or a sacred power that people feel connected to in religious experience
 @key religious experience = the conviction or sensation that we are connected to the divine, for example when praying or meditating
 @key religious beliefs = specific ideas that members of a faith hold to be true, such as creation stories
 @key religious rituals = behaviours or practices required or expected of the members of a group
@@ -119,31 +118,6 @@
 @key bulla = the amulet (charm) a boy wore during his childhood
 @key toga virilis = the plain toga of manhood, put on when a boy came of age
 @key ustrina = a public crematorium
-@key-check social control = the ways a society gets people to follow its rules and expectations
-@key-check inequality = when some groups have more power, wealth or status than others
-@key-check supernatural = beyond the natural world, such as gods and spirits
-@key-check misogynistic = showing dislike of, or prejudice against, women
-@key-check patriarchal = where men hold the power
-@key-check deified = made into a god, or treated as one
-@key-check cult / cults = the worship of a particular god, with its own ceremonies
-@key-check deity / deities = a god or goddess
-@key-check propitious = favourable, kindly
-@key-check vow / vows = a promise to a god, such as giving a sacrifice if a prayer is answered
-@key-check Jupiter = king of the gods, and god of the sky and lightning
-@key-check Juno = queen of the gods, and goddess of marriage and childbirth
-@key-check expiation = making up for a wrong or a mistake
-@key-check magistrate / magistrates = an elected Roman official
-@key-check Senate = the council of leading Romans that advised on and directed the state
-@key-check consul / consuls = one of the two chief magistrates of Rome, elected each year
-@key-check Etruscans = the people who lived north of Rome in early Italy, and who influenced Roman religion
-@key-check soothsayers = people who claim to explain signs and tell the future
-@key-check oracles / Oracle = messages from a god, or the place or person that gives them
-@key-check patricians = members of Rome’s oldest noble families
-@key-check plebeian = belonging to the ordinary citizens of Rome, not the patricians
-@key-check freedman = a former slave who has been set free
-@key-check lictors = attendants who walked in front of a senior magistrate
-@key-check hearth = the fireplace at the centre of the home
-@key-check funeral pyre / pyre = the pile of wood on which a dead body is burned
 
 @assessment Booklet pages 3–4
 p Unit Standard 8993, version 5: Describe a Social Institution (4 credits), NCEA Level 1 / Curriculum Level 6.

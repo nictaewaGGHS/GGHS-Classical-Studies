@@ -11,6 +11,69 @@
 @booklet Stratification | Roman classes, client-patron, slavery and freedpersons | 1.1-4.2
 @booklet Gender | Theories of gender, the Roman familia and marriage | G1.1-G3.4
 
+# Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
+# and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;
+# accents and a plural s are allowed for. A $ after a form: only when no other word follows it. Words used in several units are in units/key-words.txt.
+#   @key = the booklet's own meaning     @key-check = the booklet gives none, so Claude wrote it (for Nic to check)
+@key mos maiorum = the customs or ways of the ancestors
+@key peculium = money belonging to a slave for their own use
+@key paterfamilias = the male head of the familia, who held power over the household
+@key obsequium = the deference (respect) a freed slave owed to their former owner
+@key operae = the days’ labour or services a freed slave owed their former owner each year
+@key patria potestas = the power held by the paterfamilias over his descendants
+@key dominica potestas = the power held by the paterfamilias over his slaves
+@key potestas = the power of the male head of the family over his household
+@key pietas = living one’s whole life according to the will of the gods; dutiful respect owed to gods, country and kin
+@key disciplina = discipline, training and self-control
+@key constantia = the virtue behind our word ‘constancy’: staying steady
+@key gravitas = a dignified self-control
+@key dignitas = the reputation of an individual and their family
+@key virtus = the foremost Roman virtue: manliness, including courage, strength and wisdom
+@key fides = trustworthiness, faithfulness, reliability and credibility
+@key auctoritas = the ability to influence events through reputation
+@key cursus honorum = the ladder of offices a Roman man climbed
+@key latus clavus = the broad purple stripe on a senator’s tunic
+@key cliens = a client: someone who accepted a patron’s protection and favours
+@key patronus = a patron; also the former owner of freedmen and freedwomen
+@key libertus = a freedman or freedwoman
+@key servus = a slave
+@key dominus / domina = master or mistress; the owner
+@key familia = the group of people under the power of the male head, by nature or law
+@key-check domus = the house or household
+@key imagines maiorum = death masks of late ancestors
+@key Lares = household guardians
+@key Dii Parentes = the shades (spirits) of ancestors
+@key aedile = an official in charge of law and order in the city, the markets and the games
+@key praetor = an official who ran the courts and could command a small army
+@key consul = one of the two officials who commanded Rome’s armies and looked after everyone below them
+@key proconsul = a former consul sent to look after one of Rome’s provinces
+@key propraetor = a former praetor sent to look after one of Rome’s provinces
+@key Tribunes of the plebs = ten officials elected by the people, not by the nobles
+@key social stratification / stratification = the way a society categorises people and ranks them in a hierarchy
+@key strata = the layers of a society
+@key social control = the process where certain behaviours are made normal
+@key socialisation = how people are raised into a culture
+@key sanction = a reward or punishment that reinforces expected behaviour
+@key deviance = the breaking of social rules and cultural norms
+@key domination = the control or rule over others
+@key ascribed status = a position in society that you are born with
+@key achieved status = a position in society that you can earn or lose
+@key caste system = a social system based on ascribed statuses, which people have as a result of their birth
+@key social mobility = moving up or down between the layers of society
+@key plebeian / plebs = the normal citizens of Rome
+@key patrician = a member of the highest ranked groups in Rome
+@key equites / equestrian = the class below the senators; you needed land or income worth 400,000 sesterces
+@key freedman / freedmen = a slave who had been freed (manumitted)
+@key freedwoman / freedwomen = a female slave who had been freed (manumitted)
+@key manumission / manumitted = the freeing of a slave
+@key colonus = a tenant farmer
+@key functionalism = the theory that views society as a body, with institutions that keep it stable
+@key symbolic interactionism = the theory that looks at how people interact in everyday life
+@key conflict theory = the theory that sees groups in society competing for resources and power
+@key inequality = the unequal distribution of opportunities, rewards and power
+@key gender = the social and cultural meanings of masculinity and femininity
+@key patriarchy = a society where men keep power and privilege over women
+
 @assessment Your assessment
 p Your Roman Society assessment is a Google Doc that your teacher owns. Open the Assessment tab on your year page to create it, then do all your writing in it.
 p Use these pages and your booklet to collect evidence: the primary sources, the Latin terms and the sociological ideas are what your assessment will draw on.

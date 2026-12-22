@@ -14,6 +14,46 @@
 @button Open the Assessment tab
 @glossary aidos = shame, humility; for Medea, loyalty to her parents ;; amechanos / amechanie = helpless, paralysed by anxiety; helplessness ;; amechanos amplakie = hapless error, unfortunate accident ;; aristos = the best man ;; atasthalia = recklessness ;; ate = blind recklessness, folly ;; auto-engyesis = a bride arranging her own betrothal ;; boutypos = ritual ox-slayer ;; charis = reciprocal loop of divine favour; gift exchange ;; dike = justice ;; do ut des = ‘I give so that you may give’ ;; doloktasia = murder by stealth ;; ekdosis = the handing over of the bride ;; ekklesia = assembly ;; enagismos = chthonic sacrifice to underworld powers ;; engyesis = the formal betrothal contract ;; erreto aidos = ‘hang shame’, let shame perish ;; euchē = prayer and vow ;; genos = family, kin ;; Hellenismos = Greek identity ;; himeros = desire; twin of Eros ;; homonoia = concord, ‘together-mindedness’ ;; hubris / hybris = excessive arrogance, especially towards the gods ;; hyperbasie = lack of respect for the gods, transgression ;; katharmos = purification, cleansing ;; kleos / klea andron = fame on the lips of men / glorious deeds of men ;; klēsis = invocation of a god by name and epithet ;; knisē = the gods' portion: savoury smoke of burnt thighs ;; maschalismos = cutting off a victim's extremities to prevent vengeance ;; menis = divine wrath ;; miasma = spiritual pollution, especially from kin-murder ;; moira = fate ;; neikea = quarrels ;; nemesis = divine vengeance, downfall ;; nephalia = wineless libations ;; nostos = homecoming ;; oikos = household ;; orchamos = leader ;; philotes = friendship, loyalty ;; phátis = oracle, rumour, utterance ;; synthesiai / synthesie = agreements, treaties; a deal ;; themis = the right way, sacred order ;; theodicy of Zeus = the justice of Zeus over mortal affairs ;; theoudes = god-fearing ;; thusia = animal sacrifice to the Olympian gods ;; tima tous theous = honour the gods ;; xenia / xenoi = guest-host friendship / guests and hosts ;; Zeus Xenios · Hicesius · Katharsios · Epopsios = protector of strangers · of suppliants · the purifier · the all-seeing
 
+# Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
+# and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;
+# accents and a plural s are allowed for. A $ after a form: only when no other word follows it. Words used in several units are in units/key-words.txt.
+#   @key = the booklet's own meaning     @key-check = the booklet gives none, so Claude wrote it (for Nic to check)
+@key xenia = the sacred guest-host relationship: a social contract between a guest and a host
+@key xenoi = the guest and the host
+@key kleos = fame
+@key klea andron = the glory of men
+@key thusia = animal sacrifice to the Olympian gods
+@key charis = a cycle of gift giving between people and gods
+@key tima tous theous = honour the gods
+@key amechanos = helpless
+@key amechanos amplakie = a hapless accident
+@key amechanie = helplessness
+@key homonoia = group solidarity, ‘together-mindedness’
+@key synthesiai / synthesie = agreements or deals
+@key atasthalia = recklessness
+@key hyperbasie = lack of respect for the gods
+@key hubris / hybris = excessive arrogance, especially towards the gods
+@key himeros = sexual desire; the twin of Eros
+@key proem = a short abstract at the start of an epic poem
+@key ktisis = a foundation story
+@key aethlos = a contest or labour
+@key theodicy = the justice of the gods, above all of Zeus
+@key Zeus Xenios = Zeus as the protector of strangers
+@key Hicesius = Zeus as the protector of suppliants
+@key Katharsios = Zeus as the purifier
+@key Epopsios = Zeus the all-seeing
+@key orchamos = a leader
+@key phatis = an oracle, rumour or utterance
+@key doloktasias = stealthy murders
+@key noos = mind; here, the holy mind of Zeus
+@key arete = excellence, above all in battle
+@key amoibe = exchange
+@key pietas = duty, including to family
+@key Hamadryad = a forest nymph bonded to a tree
+@key pathos = a literary technique that appeals to the audience’s emotions
+@key amatory = to do with love and desire
+@key gobbets = the short extracts of the text itself
+
 @assessment The exam
 p The Argonautika is assessed in the external exam at the end of the year, so there is no assessment Doc. In the exam you choose ONE question and answer it about the ideas and values in the Argonautika.
 list The four themes: Leadership and/or heroism ;; Social and cultural traditions ;; Religious beliefs ;; Social relationships and/or the role of the individual

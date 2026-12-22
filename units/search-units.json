@@ -1,0 +1,87 @@
+[
+ {
+  "id": "y11-rs",
+  "name": "Roman Society",
+  "year": "Year 11"
+ },
+ {
+  "id": "y11-ss",
+  "name": "Spartan Society",
+  "year": "Year 11"
+ },
+ {
+  "id": "y11-rr",
+  "name": "Roman Religion",
+  "year": "Year 11"
+ },
+ {
+  "id": "y11-cm",
+  "name": "Creation Myths",
+  "year": "Year 11"
+ },
+ {
+  "id": "y11-ar",
+  "name": "Argonautika",
+  "year": "Year 11"
+ },
+ {
+  "id": "y11-gm",
+  "name": "Gender and Myth",
+  "year": "Year 11"
+ },
+ {
+  "id": "y12-gr",
+  "name": "Greek Religion",
+  "year": "Year 12"
+ },
+ {
+  "id": "y12-dv",
+  "name": "Deviance",
+  "year": "Year 12"
+ },
+ {
+  "id": "y12-il",
+  "name": "Iliad vs Troy",
+  "year": "Year 12"
+ },
+ {
+  "id": "y12-dr",
+  "name": "Death of the Roman Republic",
+  "year": "Year 12"
+ },
+ {
+  "id": "y13-me",
+  "name": "Medusa",
+  "year": "Year 13"
+ },
+ {
+  "id": "y13-ot",
+  "name": "Odyssey through Time",
+  "year": "Year 13"
+ },
+ {
+  "id": "y13-id-aristophanes",
+  "name": "Ideologies: Aristophanes",
+  "year": "Year 13"
+ },
+ {
+  "id": "y13-id-greece",
+  "name": "Ideologies: Ancient Greece",
+  "year": "Year 13"
+ },
+ {
+  "id": "y13-id-ovid",
+  "name": "Ideologies: Ovid’s Metamorphoses",
+  "year": "Year 13"
+ },
+ {
+  "id": "y13-id-plato",
+  "name": "Ideologies: Plato",
+  "year": "Year 13"
+ },
+ {
+  "id": "y13-al",
+  "name": "Alexander the Great",
+  "year": "Year 13"
+ }
+]

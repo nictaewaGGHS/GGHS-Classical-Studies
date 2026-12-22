@@ -12,6 +12,46 @@
 @booklet Booklet 1 | Getting started; Zoroastrian demonology; Greek and alien sorcery | 0-12
 @booklet Booklet 2 | Witches, ghosts, necromancy, curses; bringing it together | 13-17
 
+# Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
+# and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;
+# accents and a plural s are allowed for. A $ after a form: only when no other word follows it. Words used in several units are in units/key-words.txt.
+#   @key = the booklet's own meaning     @key-check = the booklet gives none, so Claude wrote it (for Nic to check)
+@key daevas / daeva = supernatural beings; in Zoroastrian belief, the evil immortals
+@key ahuras = Ahura Mazda’s divine representatives on earth
+@key-check Ahura Mazda = the supreme good god of the Zoroastrians
+@key-check Angra Mainyu = the evil spirit who opposes Ahura Mazda
+@key karpans / karpan = an order of priests of the daeva religion
+@key kavis = an aristocratic ruling class, linked with the karpans
+@key-check asha = truth and right order, the opposite of druj
+@key-check druj = the lie; the opposite of asha
+@key getig = material existence
+@key-check menog = the spiritual state, without a body
+@key Frashegird = the healing or renovation of the world
+@key Yazatas = angels
+@key Amesha Spentas = the holy immortals
+@key Avesta = the core of Zoroastrian scripture
+@key-check Yasna = a part of the Avesta
+@key Gathas = the oldest part of the Yasna
+@key Vendidad = “The Law Against the Daevas”, a part of the Avesta
+@key Aeshma = the daeva of wrath
+@key magos / magoi = a mage or magic sorcerer
+@key-check goês = a sorcerer
+@key goeteia = sorcery
+@key agurtes / agurtai = a beggar-priest
+@key mantis = a diviner
+@key katadesmoi = binding-spells, or curse tablets
+@key epagogai = charms
+@key nekudaimones = demons of the dead
+@key aoroi = “those dead before their time”
+@key phthonos = envy
+@key philtron = a love potion
+@key pharmaka = drugs
+@key bilocation = being in two places at once
+@key demonology = the study of demons, or of beliefs about them
+@key social construction of deviance = the way a society marks some people, beings or practices as deviant
+@key-check initiates = people who have been through the ceremony to join a secret cult
+@key-skip legion
+
 @assessment The Assessment
 p Unit Standard 28120: Examine a social process. The social process is the social construction of deviance: the way a society marks some people, beings or practices as deviant.
 p Section 17 brings it together for your assessment.

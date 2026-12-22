@@ -277,39 +277,63 @@
     document.addEventListener('click', e => { if (!tip.contains(e.target)) hide(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
   })();
-  // ---- search box at the top of the course menu: looks through the unit's search.json (made by build.py). Key words and
-  // their meanings come first, then every part of the booklet that has all the words typed. Accents don't matter.
+  // ---- search box at the top of the course menu: looks through every unit's search.json (made by build.py; the units are
+  // listed in units/search-units.json). Key words and their meanings come first, then every part of a booklet that has all the
+  // words typed: this unit, then the rest of the year, then the other years. Accents don't matter.
   if ($('cm-q')) (() => {
-    const box = $('cm-q'), res = $('cm-res'), body = $('cm-body'), base = new URL(UP.page ? '../' : './', location.href).href, FK = 'up_find';
+    const CM = $('cmenu'), inLms = window.parent !== window, box = $('cm-q'), res = $('cm-res'), body = $('cm-body'), root = new URL(UP.page ? '../../' : '../', location.href).href, FK = 'up_find';
     // One letter in, one letter out, so places in the folded text are places in the real text.
-    const fold = s => Array.from(s, c => { const f = c.normalize('NFD')[0].toLowerCase(); return f.length === c.length ? f : c; }).join('').replace(/[‘’]/g, "'").replace(/[“”]/g, '"');
+    const fold = s => s.toLowerCase().replace(/[^\x00-\x7f]/g, c => c === '‘' || c === '’' ? "'" : c === '“' || c === '”' ? '"' : c.normalize('NFD')[0]);
     const words = q => [...new Set(fold(q).match(/[\p{L}\p{N}]+(?:'[\p{L}]+)*/gu) || [])].filter((w, i, a) => w.length > 1 || a.length === 1);
     const rx = ws => new RegExp('(?<![\\p{L}\\p{N}])(?:' + [...ws].sort((a, b) => b.length - a.length).join('|') + ')', 'gu');
     const hits = (f, ws) => [...f.matchAll(rx(ws))];
     const has = (f, ws) => ws.every(w => rx([w]).test(f));
     const marked = (s, ws) => { let o = '', at = 0; hits(fold(s), ws).forEach(m => { o += esc(s.slice(at, m.index)) + '<mark>' + esc(s.slice(m.index, m.index + m[0].length)) + '</mark>'; at = m.index + m[0].length; }); return o + esc(s.slice(at)); };
-    const snip = (p, ws) => { const m = hits(p.f, ws)[0]; if (!m) return esc(p.x.slice(0, 110)) + '…';
+    const snip = (p, ws) => { if (!p.x) return ''; const m = hits(p.f, ws)[0]; if (!m) return esc(p.x.slice(0, 110)) + '…';
       let a = Math.max(0, m.index - 50), b = Math.min(p.x.length, m.index + 90);
       if (a) a = p.x.indexOf(' ', a) + 1; if (b < p.x.length) b = Math.max(p.x.lastIndexOf(' ', b), m.index + m[0].length);
       return (a ? '…' : '') + marked(p.x.slice(a, b), ws) + (b < p.x.length ? '…' : ''); };
-    let data = null, loading = null;
-    const load = () => loading || (loading = fetch(base + 'search.json?v=' + new Date().toISOString().slice(0, 10)).then(r => { if (!r.ok) throw 0; return r.json(); })
-      .then(j => { j.parts.forEach(p => { p.f = fold(p.x); p.ft = fold(p.t + ' ' + p.s); }); data = j; }).catch(() => { loading = null; throw 0; }));
-    async function run() {
+    const day = '?v=' + new Date().toISOString().slice(0, 10), get = u => fetch(root + u + day).then(r => { if (!r.ok) throw 0; return r.json(); });
+    let units = null, loading = null, choices = {}, timer = 0; const all = new Set();
+    // This unit first, then the same year, then the others. Each unit's text is read once, the first time the box is used.
+    const load = () => loading || (loading = get('search-units.json').then(l => {
+      const near = u => u.id === UP.unit ? 0 : u.id.split('-')[0] === UP.year ? 1 : 2;
+      units = l.map((u, i) => ({ ...u, near: near(u), i })).sort((a, b) => a.near - b.near || a.i - b.i);
+      units.forEach(u => get(u.id + '/search.json').then(j => { j.parts.forEach(p => { p.f = fold(p.x); p.ft = fold(p.t + ' ' + p.s); }); u.keys = j.keys; u.parts = j.parts; }).catch(() => { u.failed = true; }).then(later));
+    }).catch(() => { loading = null; units = null; if (box.value.trim()) res.innerHTML = '<p>Couldn’t load the search. Type again to retry.</p>'; }));
+    const later = () => { clearTimeout(timer); timer = setTimeout(run, 120); };
+    // Where a result opens. Inside the year page, a unit of the same year opens in its own tab (data-u and data-k are read by the
+    // course menu's click handler); a unit this student doesn't have as a tab, or another year's, opens as a page of its own.
+    const link = (u, p) => { let at = '';
+      if (u.near && inLms) { const m = /^(y\d+-[a-z]+)-(.+)$/.exec(u.id), id = m ? m[1] : u.id, li = CM.querySelector('.cm-unit[data-u="' + id + '"]');
+        at = u.near === 1 && li && !li.hidden && (m ? choices[id] === m[2] : !li.dataset.pick || choices[li.dataset.pick] === id) ? ` data-u="${esc(id)}" data-k="${esc(m ? id + '/' + m[2] : id)}"` : ' target="_top"'; }
+      return `<a href="${esc(root + u.id + '/' + p.u)}"${at}>`; };
+    function run() {
       const q = box.value.trim(), ws = words(q);
-      if (!ws.length) { body.classList.remove('finding'); res.hidden = true; res.innerHTML = ''; return; }
-      body.classList.add('finding'); res.hidden = false;
-      if (!data) { res.innerHTML = '<p>Searching…</p>'; try { await load(); } catch (e) { res.innerHTML = '<p>Couldn’t load the search. Try again.</p>'; return; } if (box.value.trim() !== q) return; }
-      const keys = data.keys.filter(k => k.w.some(w => has(fold(w), ws))).slice(0, 4);
-      const parts = data.parts.filter(p => has(p.f + ' ' + p.ft, ws)).map((p, i) => ({ p, i, n: hits(p.f, ws).length + (has(fold(p.t), ws) ? 100 : 0) })).sort((a, b) => b.n - a.n || a.i - b.i);
-      res.innerHTML = keys.map(k => `<div class="kr"><b>${marked(k.w[0], ws)}</b>${esc(k.m)}</div>`).join('')
-        + `<p>${parts.length ? 'Found in ' + parts.length + (parts.length === 1 ? ' part' : ' parts') + ' of the booklet' : keys.length ? 'Not in the reading.' : 'Nothing found for “' + esc(q) + '”. Check the spelling, or try one word.'}</p>`
-        + parts.map(({ p }) => `<a href="${esc(base + p.u)}"><small>${esc(p.n)}. ${esc(p.s)}</small><b>${marked(p.t, ws)}</b><span>${snip(p, ws)}</span></a>`).join('');
-      body.scrollTop = 0;
+      if (!ws.length) { body.classList.remove('finding'); res.hidden = true; res.innerHTML = ''; all.clear(); return; }
+      body.classList.add('finding'); res.hidden = false; load();
+      if (!units) { res.innerHTML = '<p>Searching…</p>'; return; }
+      const ready = units.filter(u => u.parts), keys = [], seen = new Set();
+      ready.forEach(u => u.keys.forEach(k => { const f = k.w.map(fold); if (f.some(w => seen.has(w)) || !f.some(w => has(w, ws))) return; f.forEach(w => seen.add(w));
+        keys.push({ k, u, n: f.some(w => w === fold(q)) ? 0 : 1 }); }));
+      keys.sort((a, b) => a.n - b.n);
+      let total = 0;
+      const out = ready.map(u => {
+        const parts = u.parts.filter(p => has(p.f + ' ' + p.ft, ws)).map((p, i) => ({ p, i, n: hits(p.f, ws).length + (has(fold(p.t), ws) ? 100 : 0) })).sort((a, b) => b.n - a.n || a.i - b.i);
+        if (!parts.length) return ''; total += parts.length;
+        const max = all.has(u.id) ? parts.length : u.near ? 3 : 8;
+        return `<h4>${esc(u.name)}<small>${u.near ? esc(u.year) + ' · ' : 'This unit · '}${parts.length} ${parts.length === 1 ? 'part' : 'parts'}</small></h4>`
+          + parts.slice(0, max).map(({ p }) => `${link(u, p)}<small>${esc(p.n)}${/\./.test(p.n) ? '' : '.'} ${esc(p.s)}</small><b>${marked(p.t, ws)}</b><span>${snip(p, ws)}</span></a>`).join('')
+          + (parts.length > max ? `<button type="button" class="cm-more" data-all="${esc(u.id)}">Show all ${parts.length} in ${esc(u.name)}</button>` : ''); }).join('');
+      const wait = units.some(u => !u.parts && !u.failed), lost = units.filter(u => u.failed);
+      res.innerHTML = keys.slice(0, 4).map(({ k, u }) => `<div class="kr"><b>${marked(k.w[0], ws)}</b>${esc(k.m)}${u.near ? `<small>From ${esc(u.name)}</small>` : ''}</div>`).join('')
+        + (wait ? '<p>Searching the other booklets…</p>' : !total ? `<p>${keys.length ? 'Not in the reading.' : 'Nothing found for “' + esc(q) + '”. Check the spelling, or try one word.'}</p>` : '')
+        + (lost.length ? `<p>Couldn’t search: ${esc(lost.map(u => u.name).join(', '))}.</p>` : '') + out;
     }
-    box.addEventListener('focus', () => load().catch(() => {})); box.addEventListener('input', run);
+    const oldMenu = window.UPmenu; window.UPmenu = ch => { choices = ch; if (oldMenu) oldMenu(ch); if (box.value) run(); };
+    box.addEventListener('focus', () => load()); box.addEventListener('input', () => { all.clear(); body.scrollTop = 0; later(); });
     box.addEventListener('keydown', e => { if (e.key === 'Escape' && box.value) { e.stopPropagation(); box.value = ''; run(); }
-      if (e.key === 'Enter') { const a = res.querySelector('a'); if (a) a.click(); } });
+      if (e.key === 'Enter') { run(); const a = res.querySelector('a'); if (a) a.click(); } });
     // Opening a result: keep the search in the box, and light up the words in that part of the page.
     const light = (id, q) => {
       const art = $(id), ws = words(q); if (!art || !ws.length) return;
@@ -319,7 +343,8 @@
       const first = rs.find(r => !r.startContainer.parentNode.closest('h3')) || rs[0];
       if (first) first.startContainer.parentNode.scrollIntoView({ block: 'center' });
     };
-    res.addEventListener('click', e => { const a = e.target.closest('a'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    res.addEventListener('click', e => { const more = e.target.closest('.cm-more'); if (more) { all.add(more.dataset.all); run(); return; }
+      const a = e.target.closest('a'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
       const to = new URL(a.href), id = to.hash.slice(1), here = to.pathname === location.pathname.replace(/index\.html$/, '');
       if (here) { e.preventDefault(); light(id, box.value); }
       else try { sessionStorage.setItem(FK, JSON.stringify([to.pathname, id, box.value])); } catch (x) {} });

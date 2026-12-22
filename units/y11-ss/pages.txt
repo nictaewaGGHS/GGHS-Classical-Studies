@@ -12,6 +12,39 @@
 @booklet Spartiates | The agoge, the dining group, comradeship, bravery and the Spartan image | 2.1-2.7
 @booklet Spartan Women | Upbringing, physicality and Spartan mothers | 3.1-3.4
 
+# Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
+# and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;
+# accents and a plural s are allowed for. A $ after a form: only when no other word follows it. Words used in several units are in units/key-words.txt.
+#   @key = the booklet's own meaning     @key-check = the booklet gives none, so Claude wrote it (for Nic to check)
+@key homoioi = the name for Spartan citizens: ‘equals’, or those who are similar
+@key Spartiates / Spartiate = the full Spartan citizens
+@key perioikoi / perioikos / Perioeci = free people who lived around Sparta and provided services such as skilled crafts
+@key Skiritai = free non-citizens, grouped with the perioikoi
+@key neodamodes = helots promoted to freedom for fighting for Sparta
+@key mothakes = children of helot women, or of Spartiate families unable to pay the dining club
+@key hypomeiones = Spartiates demoted for not being able to pay their dining-hall dues
+@key helot = the people kept in servitude by the Spartans
+@key agoge = the state military education system
+@key syssition = a dining club of men who ate together
+@key eiren / eirenes = a young Spartan man, from the age of 20, who had finished the agoge
+@key krypteia = part of the training of young Spartans, who hid by day and killed helots at night; the ‘Secret Service’
+@key xenelasia = the driving out of foreigners
+@key aidos = a willingness to defer to the moral opinion of others and avoid public misbehaviour
+@key khalepotes = severity
+@key andreion = manly courage
+@key ponos = toil, hard work
+@key strategikon = generalship
+@key klemmata = stealthy actions
+@key heroön = a hero-shrine
+@key doulos = a Greek word for a chattel slave
+@key oiketes = a Greek word for a chattel slave
+@key paidika = the younger partner in a relationship between males
+@key Lakonisers = people who sympathised with Sparta, like Xenophon
+@key bibasis = a kind of Spartan dance: buttock-jumps
+@key chitoniskos = the split mini-chiton worn by the Spartan runner
+@key chiton = a Greek garment, worn under others
+@key Apothetae = a chasm-like place at the foot of Mount Taÿgetus
+
 @assessment Your assessment
 p Your Spartan Society assessment is a Google Doc that your teacher owns. Open the Assessment tab on your year page to create it, then do all your writing in it.
 p Use these pages and your booklet to collect evidence: the primary sources, the Greek terms and the sociological ideas are what your assessment will draw on.

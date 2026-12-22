@@ -12,6 +12,29 @@
 @booklet Booklet | Dangerous Beauty, Monstrous Femininity: Medusa through Time | 1-8
 @button Open the Assessment tab
 
+# Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
+# and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;
+# accents and a plural s are allowed for. A $ after a form: only when no other word follows it. Words used in several units are in units/key-words.txt.
+#   @key = the booklet's own meaning     @key-check = the booklet gives none, so Claude wrote it (for Nic to check)
+@key gorgoneion / gorgoneia = a full-face image of a Gorgon
+@key Gorgon = one of three monstrous sisters, including Medusa
+@key kibisis = a magical sack
+@key theriomorphic = having the form of an animal
+@key apotropaic = warding off evil
+@key apotropaia = talismans that turn away evil
+@key antefix / antefixes = a roof tile guard
+@key acroteria = the plinths on a temple pediment
+@key triclinium = a dining room
+@key domus = a house
+@key kaloskagathos = beautiful and good
+@key kalos = beautiful or handsome
+@key agathos = virtuous or good
+@key Graiai / Graeae = old women from birth, who shared one eye and one tooth
+@key sarcophagi = coffins
+@key rotella = a large, round parade shield
+@key pegai = springs
+@key-check aegis = the divine shield or breastplate that carries the Gorgon’s head
+
 @assessment The Assessment
 p Achievement Standard 91398: Demonstrate understanding of the lasting influences of the classical world on other cultures across time.
 p You show how the ancient Medusa (her myth and her image in Greek and Roman art) has influenced later works: what each later artist took from the classical world (subject matter, face shape, eyes, hair, expression, brutality), what they changed, and why their own culture changed it.

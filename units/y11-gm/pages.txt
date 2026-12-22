@@ -12,6 +12,20 @@
 @booklet Booklet 1: Theory and the Archaic Poets | The social construction of gender; Semonides and Hesiod | 1.1-2.3
 @booklet Booklet 2: Tragedy | Agamemnon, Medea and the Bacchae | 3.1-3.9
 
+# Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
+# and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;
+# accents and a plural s are allowed for. A $ after a form: only when no other word follows it. Words used in several units are in units/key-words.txt.
+#   @key = the booklet's own meaning     @key-check = the booklet gives none, so Claude wrote it (for Nic to check)
+@key maenads / Bacchae / Bacchants = the female worshippers of Dionysus
+@key thyrsus = the wand or staff carried by the followers of Dionysus
+@key socialisation = the process by which people learn their culture and acquire a sense of identity
+@key androcentric = centred on men
+@key hegemonic masculinity = a practice that legitimises men’s dominant position in society
+@key exceptionalism = Schur’s idea of labels that mark a woman as an exception, such as “acting like a man”
+@key gender = the social and cultural meanings of masculinity and femininity
+@key Pandora = the first woman, given to men as a punishment
+@key Prometheus = the Titan who tried to trick Zeus over the first sacrifice
+
 @assessment From your assessment booklet
 p Unit Standard 8989, version 5: Explain a Sociological Theory (4 credits), NCEA Level 1 / Curriculum Level 6.
 p This assessment asks you to explain the social construction of gender in ancient Greek society. You explain the theory, then apply it to the texts we study to show the cultural norms about gender in Greek myth.

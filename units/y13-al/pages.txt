@@ -15,6 +15,25 @@
 @booklet Booklet 3 | Massacres, proskynesis, the pages, India, mutiny, the Mallians, Gedrosia, Susa, Opis, death and last plans | 3.3-4.6
 @button Open the Assessment tab
 
+# Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
+# and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;
+# accents and a plural s are allowed for. A $ after a form: only when no other word follows it. Words used in several units are in units/key-words.txt.
+#   @key = the booklet's own meaning     @key-check = the booklet gives none, so Claude wrote it (for Nic to check)
+@key satrap = a Persian governor of a province
+@key phalanx = a wall of infantry with long Macedonian pikes
+@key sarissa = a pike about 5.5 metres long
+@key proskynesis = a gesture of respect to the Persian king: bowing, kneeling, or blowing a kiss
+@key hegemon = a leader
+@key Epigoni = the “Successors”: 30,000 young men trained in the Macedonian way
+@key Hypaspists = the elite infantry guard
+@key paidion = “my child”
+@key talent = a sum of money worth 6,000 drachmas
+@key drachma = a skilled worker’s daily pay
+@key Hellespont = the narrow strait between Europe and Asia
+@key Hyphasis = the river Beas, where the army refused to go on
+@key Hydaspes = the river Jhelum, where Alexander met Porus
+@key-skip dictator
+
 @assessment The Assessment
 p Alexander the Great is assessed in the external exam at the end of the year (AS 91396: Analyse the impact of a significant historical figure on the classical world), so there is no assessment Doc.
 p Each section asks one big question (shown under its title). Your answers to the Your turn questions, the sources and the modern scholars build the evidence you will use in the exam.

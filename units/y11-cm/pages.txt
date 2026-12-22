@@ -11,6 +11,45 @@
 @booklet Booklet 1: The Greek Tradition | Hesiod: creation, Prometheus and Pandora, cosmic conflict | 1.1-1.12
 @booklet Booklet 2: The Norse Tradition | The Edda: creation, Loki and Baldur, Ragnarok | 2.1-2.13
 
+# Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
+# and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;
+# accents and a plural s are allowed for. A $ after a form: only when no other word follows it. Words used in several units are in units/key-words.txt.
+#   @key = the booklet's own meaning     @key-check = the booklet gives none, so Claude wrote it (for Nic to check)
+@key theogony = the birth of the gods
+@key Aesir / Asas / ases = the Norse gods
+@key Erebos = Darkness
+@key Chasm = the gap from which the first beings came
+@key Khronos / Kronos / Cronos / Cronus = the youngest son of Gaia and Ouranos, and leader of the Titans
+@key Titans / Titan = the gods who fought the Olympians in a ten-year war
+@key-check Olympians = Zeus and the gods who fought the Titans from Mount Olympus
+@key Gaia = the Earth
+@key Aether = Brightness
+@key Hemera = Day
+@key Eros = Love
+@key Prometheus = the Titan who tried to trick Zeus over the first sacrifice, and stole fire for humans
+@key Pandora = the first woman
+@key elpis = the Greek word often translated as hope; it could also mean expectation
+@key peplos = the robe carried in procession to Athena at the Panathenaia
+@key Panathenaia = Athens’ greatest festival, held for Athena
+@key Kronia = the Athenian festival for Kronos
+@key Gigantomachy = the battle of the gods and the giants
+@key genealogy = a line of descent traced continuously from an ancestor
+@key anthropomorphism = giving human characteristics or behaviour to a god
+@key mythographer = someone who makes sense of the meanings behind myths
+@key Ymir / Ymer = the first of the giants, formed from drops of melting ice
+@key Buri = the first of the Aesir tribe of gods
+@key Ginnungagap / Ginungagap = the gap where the fire and the ice met
+@key Midgard = the world of humanity
+@key Asgard = the home of the gods
+@key Bifrost = the rainbow bridge to Asgard
+@key Ragnarok = the downfall and death of the gods and of the cosmos
+@key Jormungand = the mighty serpent who circles the land at the bottom of the ocean
+@key Loki / Loke = the wily, disloyal trickster among the Norse gods
+@key Heimdall = the watchman of the gods, who blows the horn at Ragnarok
+@key Surt = the leader of the fire-giants, with a flaming sword
+@key einherjar = the chosen human warriors whom Odin kept in Valhalla
+@key Vigrid = the battlefield where the gods meet their enemies at Ragnarok
+
 @assessment Booklet pages 3–4
 p Religious Studies 1.2 (AS 91917, 5 credits, internal): how a significant narrative relates to a religious or spiritual tradition.
 list Achievement criteria: Achieved: demonstrate understanding of how a significant narrative relates to a religious or spiritual tradition. ;; Merit: explain how a significant narrative relates to a religious or spiritual tradition. ;; Excellence: examine how a significant narrative relates to a religious or spiritual tradition.

@@ -12,6 +12,67 @@
 @booklet Booklet 1 | Getting started; the sanctuary, cult, worship, gods and heroes, myth in cult | 0-6
 @booklet Booklet 2 | Athena Polias, Demeter Eleusinia, religion in the oikos, bringing the theories together | 7-10
 
+# Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
+# and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;
+# accents and a plural s are allowed for. A $ after a form: only when no other word follows it. Words used in several units are in units/key-words.txt.
+#   @key = the booklet's own meaning     @key-check = the booklet gives none, so Claude wrote it (for Nic to check)
+@key temenos = an area of land set apart for a god or hero
+@key peribolos = the fence around a sanctuary
+@key horoi = boundary stones
+@key hieron = sacred
+@key hiera = sacred things
+@key naos = the temple building
+@key megaron = the central room of the temple, which held the statue
+@key hiereus = a priest
+@key hiereia = a priestess
+@key neokoros = the guardian and cleaner of the temple
+@key perirrhanterion = the water-basin at the gate, used for ritual washing
+@key bomoi = altars
+@key escharai / eschara = low altars, open to the bare earth
+@key bothroi = pits used as altars
+@key choai = liquid offerings poured down to the earth
+@key asylia = the right “not to be stolen”: protection inside a sanctuary
+@key agalma = a beautiful object, given to a god
+@key charis = a favour, which was expected to be repaid
+@key asebeia = disrespect of the gods
+@key anosion = religiously incorrect
+@key sophrosyne = commonsense
+@key ouranic = of the sky
+@key chthonic = of or in the earth
+@key holocaust = a sacrifice where the whole animal was burned on the altar
+@key aition = the cause or reason for something, such as a ritual
+@key Bouphonia = the “murder of the ox”, an unusual Athenian ritual
+@key heroön = a hero’s sanctuary
+@key phratry / phratries = a “brotherhood” of families
+@key Apatouria = the yearly three-day festival of the phratries
+@key ephebeia = one or two years of public service for young men
+@key ephebe / ephebos / ephebic = a young man doing his public service
+@key arrephoroi / arrephoros = the four girls who served Athena for a year and helped weave her peplos
+@key aletrides / aletris = the grinders: daughters of noble families chosen each year
+@key Arkteia = the ritual where girls “played the bear” for Artemis at Brauron
+@key peplos = the body-length garment woven for Athena
+@key loutrophoros = the special vase used to carry the bath water
+@key prothesis = the “display” of the body before a funeral
+@key ekphora = the “carrying out” of the body in a procession to the tomb
+@key pancration = an event of boxing, wrestling and kicking
+@key hierophant = the one who shows the sacred things at the Mysteries
+@key telesterion = the hall where the initiation into the Mysteries took place
+@key epopteia = the final stage of initiation: the “viewing”
+@key phrike = shuddering
+@key verstehen = understanding: putting yourself in the shoes of the person doing an action
+@key functionalism = the theory that asks what religion does for society
+@key symbolic interactionism = the theory that asks what religion means to the people in it
+@key polluted = ritually impure, and so kept out of sanctuaries
+@key Herkeios = Zeus of the Fence, a god of the household
+@key Ktesios = Zeus of the Stores, a god of the household
+@key Agyieus = Apollo of the Street, a god of the household
+@key Polieus = Zeus of the City
+@key Polias = Athena of the City
+@key deme = one of the 139 townships of Athens
+@key oikos = household and family
+@key-check initiates = people who have been through the ceremony to join a secret cult
+@key-skip equestrian
+
 @assessment The Assessment
 p Unit Standard 8990: Examine sociological theories, applied to ancient Greek religion.
 p You explain Greek religion from two points of view: functionalism (what does religion do for society?) and symbolic interactionism (what does religion mean to the people in it?). Section 10 brings the two theories together for your assessment.

@@ -10,7 +10,7 @@ units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y1
 import html, json, random, re, sys, unicodedata
 from pathlib import Path
 
-V = 12  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 13  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -58,11 +58,8 @@ def parse(text):
             unit['cover'] = (f[0], f[1] if len(f) > 1 else ''); continue
         if line.startswith('@glossary '):
             unit.setdefault('glossary', []).extend(split2(line[10:])); continue
-        if line.startswith(('@key ', '@key-check ')):
-            forms, _, meaning = line.partition(' ')[2].partition(' = ')
-            forms = [x.strip() for x in forms.split(' / ')]
-            unit.setdefault('alone', set()).update(x[:-1] for x in forms if x.endswith('$'))
-            unit.setdefault('keys', []).append(([x.rstrip('$') for x in forms], meaning.strip())); continue
+        if line.startswith(('@key ', '@key-check ', '@key-skip ')):
+            unit.setdefault('keylines', []).append(line); continue
         if line.startswith('@button '):
             unit['button'] = line[8:].strip(); continue
         if line.startswith('@intro '):
@@ -119,20 +116,51 @@ def shuffled(xs, seed):
     return idx
 
 
+def fold(s):
+    """Lower case without accents, one letter for one letter, so places in the folded text are places in the real text."""
+    return ''.join(unicodedata.normalize('NFD', c)[0] for c in s).lower()
+
+
+ENGLISH = {'time', 'ate', 'goes', 'bie'}  # Greek words that look like English ones without their accents: timē, atē, goēs, biē
+
+
+def key_words(unit):
+    """The unit's key words: its own @key lines, then its @glossary, then the shared units/key-words.txt. The first meaning given for a word wins.
+    Returns [(forms, meaning, whether Claude wrote it)] and the forms that only count when no other word follows them."""
+    shared = (Path(__file__).resolve().parents[2] / 'units' / 'key-words.txt').read_text(encoding='utf-8').splitlines()
+    lines = unit.get('keylines', []) + ['@gloss ' + g for g in unit.get('glossary', [])] + [x for x in shared if x.startswith('@key')]
+    keys, alone, have = [], set(), set()
+    for line in lines:
+        kw, _, rest = line.partition(' ')
+        forms, _, meaning = rest.partition(' = ')
+        forms = [x.strip() for x in re.split(r' / |, ' if kw == '@gloss' else ' / ', forms)]
+        alone |= {x[:-1] for x in forms if x.endswith('$')}
+        forms = [x.rstrip('$') for x in forms]
+        own = [f for f in forms if fold(f) not in have]
+        if kw != '@key-skip' and len(own) < len(forms) and kw == '@key':
+            raise SystemExit('Key word listed twice: ' + line)
+        have |= {fold(f) for f in forms}
+        if kw != '@key-skip' and own == forms:
+            keys.append((forms, meaning.strip(), kw == '@key-check'))
+    return keys, alone
+
+
 class Keys:
-    """The unit's key words (@key lines). mark() highlights the first mention of each one in a part of the page;
+    """mark() highlights the first mention of each key word in a part of the page;
     the meaning floats up when the reader points at it (unit-pages.js)."""
-    def __init__(self, keys, alone=()):
-        self.keys, self.alone = keys, alone
-        self.find = {}
-        for i, (forms, _) in enumerate(keys):
+    def __init__(self, keys=(), alone=()):
+        self.keys, self.alone = keys, {fold(x) for x in alone}
+        self.find, self.accent = {}, set()
+        for i, (forms, _, _) in enumerate(keys):
             for f in forms:
-                if self.find.setdefault(f, i) != i:
-                    raise SystemExit('Key word listed twice: ' + f)
+                self.find[fold(f)] = (i, f[0].isupper())
+                if fold(f) in ENGLISH and not f.isascii():
+                    self.accent.add(fold(f))
+                    continue
+                if not re.search(r'(s|x|z|ch|sh|y|i|ai|oi)$', fold(f)) and ' = ' not in f:  # an ordinary plural
+                    self.find.setdefault(fold(f) + 's', (i, f[0].isupper()))
         alts = sorted(self.find, key=len, reverse=True)
-        # A form with a capital only matches with the capital; the others also match at the start of a sentence.
-        self.rx = re.compile(r'(?<![\w-])(?:' + '|'.join(
-            re.escape(esc(f)) if f[0].isupper() else f'[{f[0]}{f[0].upper()}]' + re.escape(esc(f[1:])) for f in alts) + r')(?![\w-])') if alts else None
+        self.rx = re.compile(r'(?<![\w-])(?:' + '|'.join(re.escape(f) for f in alts) + r')(?![\w-])') if alts else None
         self.used = set()  # every key word found somewhere in the unit
         self.start()
 
@@ -143,26 +171,31 @@ class Keys:
         if not self.rx:
             return htm
 
-        def one(m):
-            w = html.unescape(m.group(0))
-            i = self.find.get(w)
-            before, after = m.string[:m.start()], m.string[m.end():]
-            if i is None:  # a capital on an ordinary word: only at the start of a sentence (not the "Sacred" of Sacred Way)
-                w = w[0].lower() + w[1:]
-                if before.strip() and not re.search(r'[.!?:“‘]\s*$', before):
-                    return m.group(0)
-                i = self.find[w]
-            if w in self.alone and re.match(r'\s+\w|$', after):
-                return m.group(0)
-            self.used.add(i)
-            if i in self.seen:
-                return m.group(0)
-            self.seen.add(i)
-            return f'<span class="kw" data-w="{esc(self.keys[i][0][0])}" data-m="{esc(self.keys[i][1])}">{m.group(0)}</span>'
-        return ''.join(x if x.startswith('<') else self.rx.sub(one, x) for x in re.split(r'(<[^>]+>)', htm))
+        def text(x):
+            x, out, at = html.unescape(x), [], 0
+            for m in self.rx.finditer(fold(x)):
+                i, proper = self.find[m.group(0)]
+                w, before = x[m.start():m.end()], x[:m.start()]
+                if proper and not w[0].isupper():
+                    continue
+                # A capital on an ordinary word counts only at the start of a sentence (not the "Sacred" of Sacred Way).
+                if not proper and w[0].isupper() and before.strip() and not re.search(r'[.!?:;·“‘"(]\s*$', before):
+                    continue
+                if m.group(0) in self.accent and w.isascii():
+                    continue
+                if m.group(0) in self.alone and re.match(r'\s+\w|$', x[m.end():]):
+                    continue
+                self.used.add(i)
+                if i in self.seen:
+                    continue
+                self.seen.add(i)
+                out.append(esc(x[at:m.start()]) + f'<span class="kw" data-w="{esc(self.keys[i][0][0])}" data-m="{esc(self.keys[i][1])}">{esc(w)}</span>')
+                at = m.end()
+            return ''.join(out) + esc(x[at:])
+        return ''.join(x if x.startswith('<') else text(x) for x in re.split(r'(<[^>]+>)', htm))
 
 
-def search_index(unit, sections):
+def search_index(unit, sections, keys):
     """units/<id>/search.json: what the search box in the course menu looks through (key words, then every part's reading)."""
     parts = []
     for s in sections:
@@ -183,7 +216,7 @@ def search_index(unit, sections):
                     elif w == 'table':
                         text.append(re.sub(r'\s*(;;|\|\||//|·)\s*', ' · ', plain(rest)))
                 parts.append({'u': f'{s["slug"]}/#s{k}', 'n': s['n'], 's': plain(s['title']), 't': plain(it['title']), 'x': unicodedata.normalize('NFC', ' '.join(text))})
-    return {'name': unit['name'], 'keys': [{'w': f, 'm': m} for f, m in unit['keys']], 'parts': parts}
+    return {'name': unit['name'], 'keys': [{'w': f, 'm': m} for f, m, _ in keys], 'parts': parts}
 
 
 def pic(rest, prefix):
@@ -206,7 +239,7 @@ def table(rest):
 class Page:
     def __init__(self, sec, keys=None):
         self.sec, self.qn, self.an, self.maps = sec, 0, 0, 0
-        self.keys = keys or Keys([])
+        self.keys = keys or Keys()
         # Questions asked more than once on this page (e.g. under several artworks). Answers are saved by question text,
         # so each repeat is saved with its subsection title, which also tells the teacher which one it is.
         qs = [plain(r) for part in sec.get('parts', []) for kw, it in part['items']
@@ -397,9 +430,9 @@ def course_menu(unit, sections, here, prefix):
                   + f'><button type="button" class="cm-t" aria-expanded="{str(mine).lower()}" '
                   f'aria-controls="cm-{esc(uid)}"><span class="cm-nm">{esc(name)}</span>{chev}</button>'
                   + box(esc(uid), own if mine else '<p class="cm-wait">Loading…</p>', mine) + '</li>')
-    find = ('<div class="cm-find" role="search"><label for="cm-q">Search ' + esc(unit['name']) + '</label>'
+    find = ('<div class="cm-find" role="search"><label for="cm-q">Search all the booklets</label>'
             '<input type="search" id="cm-q" placeholder="Type a word" autocomplete="off" spellcheck="false">'
-            '<div id="cm-res" role="status" hidden></div></div>') if unit.get('keys') else ''
+            '<div id="cm-res" role="status" hidden></div></div>')
     return (f'<aside class="cmenu" id="cmenu"><button type="button" class="cm-toggle" aria-expanded="true" aria-controls="cm-body">'
             '<span aria-hidden="true">☰</span> <b>Course menu</b></button>'
             f'<nav class="cm-body" id="cm-body" aria-label="Course menu">{find}<p class="cm-year">{esc(unit["year"])}</p><ul>{units}</ul></nav></aside>')
@@ -433,7 +466,7 @@ def build(folder):
     depth_unit = len(folder.parts)  # units/y11-rr -> 2
     meta = {'unit': unit['id'], 'name': unit['name'], 'year': unit['id'].split('-')[0], 'back': unit['back'],
             'nodes': [{'n': s['n'], 'title': s['title']} for s in sections]}
-    keys = Keys(unit.get('keys', []), unit.get('alone', ()))
+    keys = Keys(*key_words(unit))
     # ---- one page per section
     for i, s in enumerate(sections):
         P = Page(s, keys)
@@ -515,10 +548,18 @@ def build(folder):
             + glossary(unit)
             + '</main>' + menu_close + tail(unit, depth, unit['id'], dict(meta, page=None)))
     (folder / 'index.html').write_text(home, encoding='utf-8')
-    if unit.get('keys'):
-        (folder / 'search.json').write_text(json.dumps(search_index(unit, sections), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-        unused = [f[0] for i, (f, _) in enumerate(unit['keys']) if i not in keys.used]
-        print(f'{len(unit["keys"])} key words' + (f'; never in the reading: {", ".join(unused)}' if unused else ''))
+    # ---- search: this unit's index, and the list of every unit that has one (menu order)
+    own = {fold(x) for ln in unit.get('keylines', []) + ['@gloss ' + g for g in unit.get('glossary', [])] for x in re.split(r' / |, ', ln.partition(' ')[2].partition(' = ')[0])}
+    used = [k for i, k in enumerate(keys.keys) if i in keys.used or fold(k[0][0]) in own]
+    (folder / 'search.json').write_text(json.dumps(search_index(unit, sections, used), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    root = Path(__file__).resolve().parents[2] / 'units'
+    order = [m['id'] for y, ms in json.loads((root / 'menus.json').read_text(encoding='utf-8')).items() if y != 'about' for m in ms]
+    heads = [re.search(r'^@unit (.*)$', p.read_text(encoding='utf-8'), re.M)[1].split('|') for p in root.glob('*/pages.txt')]
+    rank = lambda i: next((k for k, o in enumerate(order) if i == o or i.startswith(o + '-')), 99)
+    lst = sorted(({'id': h[0].strip(), 'name': h[1].strip(), 'year': h[2].strip()} for h in heads), key=lambda u: (rank(u['id']), u['id']))
+    (root / 'search-units.json').write_text(json.dumps(lst, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    unread = [k[0][0] for i, k in enumerate(keys.keys) if i not in keys.used and any(fold(k[0][0]) == fold(re.split(r' / | = ', x.partition(' ')[2])[0].rstrip('$')) for x in unit.get('keylines', []))]
+    print(f'{len(used)} key words' + (f'; listed but never in the reading: {", ".join(unread)}' if unread else ''))
     print(f'Built {len(sections)} pages + home in {folder}')
     for s in sections:
         print(' ', s['n'], s['title'])

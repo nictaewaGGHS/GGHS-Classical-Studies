@@ -14,6 +14,34 @@
 @booklet Iliad and Troy | Compare and contrast: Homer’s epic and Petersen’s film | T0.1-TS.1
 @glossary aasamen = being deluded (as Agamemnon admitting his self-delusion when taking Briseis) ;; hēmitheoi = demigods ;; aidōs = shame leading one to treat others with the respect due to their status; fear of the disapproval of one's social group ;; hybris = excess pride or arrogance, showing disrespect for gods and men, usually leading to ruin ;; aisa = doom (as of Achilles, doomed to a short life) ;; hypermoron = beyond one's portion: acting as if to transcend fate ;; akēdēs = uncaring; also not giving due burial ;; klea andrōn = famous deeds of heroes ;; akhos = grief ;; kleos = glory, fame and immortality in the memory of others; kleos aphthiton, undying glory ;; akos = the remedy for a situation ;; litai = prayers, entreaties (Phoinix's allegory, Book 9) ;; anax andrōn = lord of men (said of Agamemnon) ;; mēnis = overpowering vengeful wrath, often more than human ;; apotinō = paying the penalty, or paying compensation, so that one can regain acceptance in one's community ;; mētis = cunning (Odysseus) ;; aretē = excellence, virtue within one's social context; courage and military prowess ;; moira = fate, one's allotted portion; often associated with doom or death in the Iliad ;; aristeia = a hero's finest moment in battle, when he becomes ‘the best’ (aristos) ;; neikos = shame-based public rebuke ;; aristos = the best; a man of excellence ;; nemesis = the indignation of gods or men at a lack of aidōs ;; atasthaliai = recklessness, as in too extreme an obsession with personal glory ;; nostos = homecoming ;; atē = blindness, madness or folly sent by a god ;; oikos = household ;; atimos = without honour; atimazō, to treat someone dishonourably ;; phaidimos = shining (Hector, Achilles) ;; basileus = king ;; philos, philotēs = friendship, family and group ties, implying reciprocity ;; biē = violence; forceful power ;; polis = a social community or city-state ;; charis = gratitude, kindness ;; psychē = soul, life-breath; what makes a person alive ;; dikē = judgment (short-range); justice (long-range) ;; ptoliporthos = sacker of cities (Achilles, Odysseus) ;; dios = brilliant (Odysseus in cleverness, Achilles in battle) ;; sebas = awe; also revulsion, as against mutilating corpses ;; euboulia = excellent counsel (Odysseus, Nestor, Phoinix) ;; sōphrosynē = healthy-mindedness, self-control, moderation ;; eleos = pity ;; telos = fulfilment, completion, end ;; eugenēs = of noble birth ;; timē = honour, value; public acknowledgement of worth through prizes; often competitive ;; geras = gift of honour ;; xenia = guest-friendship and hospitality, protected by Zeus Xenios ;; aoidos = a singer of epic poetry who performed from memory ;; Epic Cycle = lost Greek epics telling the parts of the Trojan War before and after the Iliad, e.g. the Cypria and the Little Iliad ;; hetairos = a companion in arms; Homer’s word for Patroclus ;; palimpsest = a text written over an older one; Latacz’s image for retellings of the Troy story ;; reception = the study of how later cultures use and remake Greece and Rome
 
+# Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
+# and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;
+# accents and a plural s are allowed for. A $ after a form: only when no other word follows it. Words used in several units are in units/key-words.txt.
+#   @key = the booklet's own meaning     @key-check = the booklet gives none, so Claude wrote it (for Nic to check)
+@key arete = excellence within one’s social setting; courage and skill in war
+@key menis = overpowering, vengeful wrath, often more than human
+@key sebas = awe; also revulsion
+@key kleos = glory and fame, living on in the memory of others
+@key kleos aphthiton = undying glory
+@key hybris / hubris = excess pride or arrogance, showing disrespect for gods and people
+@key telos$ = fulfilment, completion, end
+@key themis = what is right
+@key therapon = a trusted squire
+@key wanax = king
+@key agathos = brave, strong and successful: a good man in the heroic world
+@key laos = the fighting people, the army
+@key xenia = guest-friendship and hospitality, protected by Zeus Xenios
+@key epithet = an adjective or phrase that captures a recurring quality of a character
+@key pathos = a technique that appeals to the audience’s emotions
+@key paragon = a model of excellence
+@key locus classicus = a classic case or example
+@key immolation = sacrifice by killing
+@key nugatory = of no value
+@key dactylic hexameter = the metre (rhythm) of epic poetry
+@key philotes = friendship, family and group ties
+@key aristeia = a hero’s finest moment in battle
+@key klea andron = the famous deeds, or “glories”, of men
+
 @assessment The Assessment
 p Your Iliad booklets work through the ideas and values of the Iliad. The supplementary booklet (AS 91204) compares the Iliad with Wolfgang Petersen’s film Troy (2004): what is kept, changed, cut and added, and why.
 p Section TS.1 (Values Map) helps you plan your comparison.
