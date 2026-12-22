@@ -47,7 +47,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2.');
 }
 
 function doPost(e) {
@@ -264,7 +264,7 @@ function doPost(e) {
     }
 
     // Spartan mother game (Year 11 Spartan Society, units/y11-ss/game.js): each student's family and results, one row per student per year.
-    // Students get back only Spartan names and results. Real names and emails go to the teacher only, and only when the teacher page asks.
+    // No name, mother's or son's, is used twice in one year. Students get back only Spartan names and results. Real names and emails go to the teacher only, and only when the teacher page asks.
     if (['sparta', 'spartasave', 'spartareset'].indexOf(q.action) >= 0) {
       const P = sheet_('Sparta', ['Year', 'Email', 'Name', 'Mother', 'Son', 'Results', 'Updated']);
       const now = spartaYear_(), find = v => v.findIndex((x, i) => i && Number(x[0]) === now && String(x[1]).toLowerCase() === u.email);
@@ -273,7 +273,9 @@ function doPost(e) {
         if (SPARTA_NAMES.mothers.indexOf(mother) < 0 || SPARTA_NAMES.sons.indexOf(son) < 0) throw new Error('Pick your names from the lists.');
         const mine = withLock_(() => {
           const v = P.getDataRange().getValues(), i = find(v);
-          if (i < 0 && v.some((x, k) => k && Number(x[0]) === now && x[3] === mother && x[4] === son)) throw new Error('That mother and son are already taken in your class. Please change one of the names.');
+          const used = (c, name) => i < 0 && v.some((x, k) => k && Number(x[0]) === now && x[c] === name);
+          if (used(4, son)) throw new Error('That son’s name is already taken in your class. Please pick another.');
+          if (used(3, mother)) throw new Error('That mother’s name is already taken in your class. Please pick another.');
           // What is saved first is final: a choice can only gain its coin result, and a result never changes.
           const r = i < 0 ? {} : spartaPicks_(v[i][5]);
           for (let n = 1; n <= 14; n++) {
@@ -315,8 +317,8 @@ function doPost(e) {
 
 // The Spartan mother game. The same two lists of names are in units/y11-ss/game.js: change both together.
 const SPARTA_NAMES = {
-  mothers: ['Agesistrata', 'Archidamia', 'Arete', 'Argileonis', 'Chilonis', 'Eupolia', 'Euryleonis', 'Gorgo', 'Gyrtias', 'Hagesichora', 'Kratesikleia', 'Kyniska', 'Lampito', 'Teleutia', 'Timaia', 'Xenopeitheia'],
-  sons: ['Agesilaos', 'Agis', 'Alpheos', 'Archidamos', 'Brasidas', 'Chilon', 'Demaratos', 'Derkylidas', 'Dienekes', 'Eurybiades', 'Gylippos', 'Kleomenes', 'Leonidas', 'Lysandros', 'Maron', 'Pausanias']
+  mothers: ['Agesistrata', 'Agiatis', 'Ainesimbrota', 'Anaxandra', 'Archidamia', 'Areta', 'Argeia', 'Argileonis', 'Astaphis', 'Astymeloisa', 'Chilonis', 'Chryse', 'Damareta', 'Damatria', 'Deinicha', 'Eupolia', 'Eurydame', 'Euryleonis', 'Gorgo', 'Gyrtias', 'Hagesichora', 'Ianthemis', 'Kleaichma', 'Kleesithera', 'Kleora', 'Kratesikleia', 'Kyniska', 'Lampito', 'Lathria', 'Leda', 'Megalostrata', 'Nanno', 'Perkalos', 'Philylla', 'Proauga', 'Teleutia', 'Thylakis', 'Timaia', 'Timycha', 'Xenopeitheia'],
+  sons: ['Agesilaos', 'Agesipolis', 'Agis', 'Akrotatos', 'Alkamenes', 'Alpheos', 'Antalkidas', 'Archidamos', 'Areus', 'Aristodemos', 'Ariston', 'Astyochos', 'Brasidas', 'Chilon', 'Chionis', 'Demaratos', 'Derkylidas', 'Dienekes', 'Dorieus', 'Eudamidas', 'Eurybiades', 'Gylippos', 'Kallikratidas', 'Kleandridas', 'Kleombrotos', 'Kleomenes', 'Leonidas', 'Lichas', 'Lysandros', 'Maron', 'Mindaros', 'Nabis', 'Othryades', 'Pausanias', 'Pedaritos', 'Phoibidas', 'Sthenelaidas', 'Teleklos', 'Theopompos', 'Xanthippos']
 };
 // From December the class page belongs to the next school year.
 function spartaYear_() { const d = new Date(), tz = 'Pacific/Auckland'; return Number(Utilities.formatDate(d, tz, 'yyyy')) + (Number(Utilities.formatDate(d, tz, 'M')) === 12 ? 1 : 0); }

@@ -14,13 +14,15 @@
   const root = (document.currentScript && document.currentScript.src || '').replace(/game\.js.*$/, '');  // .../units/y11-ss/
   const ME_LIVE = !!(document.currentScript && document.currentScript.hasAttribute('data-live'));
   // Names to pick from. The server keeps the same two lists (SPARTA_NAMES in Code.gs): change both together.
-  const MOTHERS = ['Agesistrata', 'Archidamia', 'Arete', 'Argileonis', 'Chilonis', 'Eupolia', 'Euryleonis', 'Gorgo', 'Gyrtias', 'Hagesichora', 'Kratesikleia', 'Kyniska', 'Lampito', 'Teleutia', 'Timaia', 'Xenopeitheia'];
-  const SONS = ['Agesilaos', 'Agis', 'Alpheos', 'Archidamos', 'Brasidas', 'Chilon', 'Demaratos', 'Derkylidas', 'Dienekes', 'Eurybiades', 'Gylippos', 'Kleomenes', 'Leonidas', 'Lysandros', 'Maron', 'Pausanias'];
+  // 40 of each, so a class never shares one in a year. The mothers are all women known from Sparta: from Plutarch, Herodotus, Pausanias,
+  // Athenaios and Iamblichos, the chorus girls in Alkman's poems, and a few from legend (Leda, Argeia, Lathria, Anaxandra).
+  const MOTHERS = ['Agesistrata', 'Agiatis', 'Ainesimbrota', 'Anaxandra', 'Archidamia', 'Areta', 'Argeia', 'Argileonis', 'Astaphis', 'Astymeloisa', 'Chilonis', 'Chryse', 'Damareta', 'Damatria', 'Deinicha', 'Eupolia', 'Eurydame', 'Euryleonis', 'Gorgo', 'Gyrtias', 'Hagesichora', 'Ianthemis', 'Kleaichma', 'Kleesithera', 'Kleora', 'Kratesikleia', 'Kyniska', 'Lampito', 'Lathria', 'Leda', 'Megalostrata', 'Nanno', 'Perkalos', 'Philylla', 'Proauga', 'Teleutia', 'Thylakis', 'Timaia', 'Timycha', 'Xenopeitheia'];
+  const SONS = ['Agesilaos', 'Agesipolis', 'Agis', 'Akrotatos', 'Alkamenes', 'Alpheos', 'Antalkidas', 'Archidamos', 'Areus', 'Aristodemos', 'Ariston', 'Astyochos', 'Brasidas', 'Chilon', 'Chionis', 'Demaratos', 'Derkylidas', 'Dienekes', 'Dorieus', 'Eudamidas', 'Eurybiades', 'Gylippos', 'Kallikratidas', 'Kleandridas', 'Kleombrotos', 'Kleomenes', 'Leonidas', 'Lichas', 'Lysandros', 'Maron', 'Mindaros', 'Nabis', 'Othryades', 'Pausanias', 'Pedaritos', 'Phoibidas', 'Sthenelaidas', 'Teleklos', 'Theopompos', 'Xanthippos'];
 
   // Each stage has two bare choices: a = what a Spartan would do, b = the other. The page never says which is which, and shuffles them.
   // tease: what she is told once she has chosen. g / s: the fates if the coin lands on glory / shame, as [points, what happens, one line
-  // for the class page, the true story behind this fate if it has its own]; one of them is picked at random. Points (Nic, 22 Dec): a's glory is the most, then b's glory, then a's shame is
-  // the least shame and b's shame is the most. {son} is filled in with his name.
+  // for the class page, the true story behind this fate if it has its own]; one of them is picked at random. Points (Nic, 22 Dec): a's glory is 8 to 10
+  // and b's is always 3; a's shame is 4 to 5 and b's is 8 to 10. {son} is filled in with his name.
   const STAGES = [
     { age: 'Birth', pic: 'baby', title: 'Bath time', look: ['2-5', '2.5'],
       ask: 'Your baby has arrived, and the elders are coming to inspect him. How do you wash him?',
@@ -31,8 +33,8 @@
         s: [[5, 'He goes pale, sneezes and has a weak constitution for life. The neighbours bring soup.', 'Sneezed. Has been sneezing ever since.'],
           [4, 'He smells like a party at his own inspection. One of the elders says “hm”. You will hear about that “hm” for years.', 'Smelled like a party at his own inspection.']] },
       b: { t: 'Bathe him in warm water', tease: 'You chose the soft path and bathed your baby like an Athenian. You even checked the temperature.',
-        g: [[5, 'He is enormous anyway. You tell everyone it was wine.', 'Enormous. His mother says it was the wine.'],
-          [6, 'He sleeps through the whole inspection. The elders decide that nothing frightens him.', 'Slept through his own inspection. Fearless.']],
+        g: [[3, 'He is enormous anyway. You tell everyone it was wine.', 'Enormous. His mother says it was the wine.'],
+          [3, 'He sleeps through the whole inspection. The elders decide that nothing frightens him.', 'Slept through his own inspection. Fearless.']],
         s: [[10, 'He likes it. He asks for a towel.', 'Asked for a towel.'],
           [8, 'He comes out clean, warm and smiling. The elders have never seen this before, and they don’t care for it.', 'Smiled at the elders.']] },
       next: 'Next door, Agido says her son Polydoros asked for the wine himself.',
@@ -45,8 +47,8 @@
         s: [[5, 'He is not afraid. He is wide awake. He sings until dawn, and now the whole street knows the words.', 'Sang all night. The street has not forgiven him.'],
           [4, 'He makes friends with it. In the morning you own a goat.', 'Brought a goat to breakfast.']] },
       b: { t: 'Light him a lamp', tease: 'A lamp! Grown Spartans walk home in the pitch black, and your boy has mood lighting.',
-        g: [[5, 'He blows it out himself and says, “No.” It is his first speech.', 'First word: “No.” To a lamp.'],
-          [6, 'He uses it to look for something bigger to fight.', 'Used a lamp to look for a fight.']],
+        g: [[3, 'He blows it out himself and says, “No.” It is his first speech.', 'First word: “No.” To a lamp.'],
+          [3, 'He uses it to look for something bigger to fight.', 'Used a lamp to look for a fight.']],
         s: [[10, 'The whole street can see it. That is the trouble with lamps.', 'Slept with a lamp on. The whole street saw.'],
           [8, 'He names the lamp. He says goodnight to it. He asks if it is cold.', 'Named his lamp.']] },
       next: 'Agido says Polydoros has never seen a lamp and would try to fight it.',
@@ -60,8 +62,8 @@
           [4, 'He comes back to ask which way it is. Then he comes back again.', 'Got lost on the way to the agoge. Twice.'],
           [5, 'He gets all the way there, looks around and asks where the baths are.', 'Asked where the baths were.', 'Boys in the agoge were allowed a bath only a few days a year (Lykourgos 16).']] },
       b: { t: 'Send him with sandals, a cloak and lunch', tease: 'You packed him a bag, like the mother of a poet. There is a little note in with the lunch, isn’t there?',
-        g: [[5, 'He swaps the lot for the best place to sleep. The older boys are impressed. He may be a general.', 'Traded his lunch for power.'],
-          [6, 'He gives it all away before he reaches the corner. You act as if that was the plan.', 'Gave away everything he owned, aged six.']],
+        g: [[3, 'He swaps the lot for the best place to sleep. The older boys are impressed. He may be a general.', 'Traded his lunch for power.'],
+          [3, 'He gives it all away before he reaches the corner. You act as if that was the plan.', 'Gave away everything he owned, aged six.']],
         s: [[10, 'It all comes back that afternoon. Sandals: not allowed. Extra cloak: one a year. Lunch: he is meant to steal it.', 'Arrived at the agoge with a packed lunch.'],
           [8, 'He reads out the little note. To everyone. It says “be good”.', 'Has a note from his mother.']] },
       next: 'Agido did not say goodbye to Polydoros at all. She sent a slave to do the nod.',
@@ -75,9 +77,9 @@
         s: [[5, 'He writes back, “Pardon?” Everyone reads it. You are now the mother of a boy who says “Pardon?”', 'Said “Pardon?” In writing.'],
           [4, 'An older boy asks him what the letter means. He takes too long to answer and gets bitten on the thumb.', 'Bitten on the thumb for a slow answer.']] },
       b: { t: 'Send a blanket', tease: 'A blanket. You wove it yourself and there is a duck on it. In Athens they would say it was lovely.',
-        g: [[5, 'He gives it to the smallest boy and says he was too hot anyway. It is a lie. It is a very good lie.', 'Gave away his blanket. Claimed to be too hot.'],
-          [6, 'He uses it to smuggle out a whole roast pig. You have never been so proud of a duck.', 'Smuggled a pig in a blanket.'],
-          [5, 'He pulls out all the wool, stuffs it in his bed and says it is thistledown. Nobody can prove it isn’t.', 'Says it is thistledown. It is not thistledown.', 'In winter the boys were allowed to add thistledown to their reeds, because it was thought to be warm (Lykourgos 16).']],
+        g: [[3, 'He gives it to the smallest boy and says he was too hot anyway. It is a lie. It is a very good lie.', 'Gave away his blanket. Claimed to be too hot.'],
+          [3, 'He uses it to smuggle out a whole roast pig. You have never been so proud of a duck.', 'Smuggled a pig in a blanket.'],
+          [3, 'He pulls out all the wool, stuffs it in his bed and says it is thistledown. Nobody can prove it isn’t.', 'Says it is thistledown. It is not thistledown.', 'In winter the boys were allowed to add thistledown to their reeds, because it was thought to be warm (Lykourgos 16).']],
         s: [[10, 'He wears it. To training. With the duck facing out.', 'Wore a duck blanket to training.'],
           [8, 'Everyone wants to know who taught a Spartan woman to weave. You say it was a gift. From Athens. That is worse.', 'Owns a blanket. His mother made it.']] },
       next: 'Polydoros sent Agido a letter too. It was blank. She has it on the wall.',
@@ -91,8 +93,8 @@
         s: [[5, 'He tells your other neighbour about it. Now you all have to start again.', 'Punished by the entire street.'],
           [4, 'You forget what it was for. So does he. You both stand there.', 'Told off for something. Nobody remembers what.']] },
       b: { t: 'Go and complain to the neighbour', tease: 'You marched down the road to complain. “My son would never,” you said. In Athens they have a whole law court for people like you.',
-        g: [[5, 'You complain in four words. The neighbour says it is the best telling-off he has ever had, and asks for lessons.', 'His mother told off a grown man in four words.'],
-          [6, 'He gets there first, says sorry, and leaves with the man’s lunch.', 'Apologised. Left with the man’s lunch.']],
+        g: [[3, 'You complain in four words. The neighbour says it is the best telling-off he has ever had, and asks for lessons.', 'His mother told off a grown man in four words.'],
+          [3, 'He gets there first, says sorry, and leaves with the man’s lunch.', 'Apologised. Left with the man’s lunch.']],
         s: [[10, 'The neighbour looks at {son}. {son} looks at the ground. The ground looks embarrassed.', 'His mother went round to complain.'],
           [8, 'The neighbour punishes him again, for having a mother who complains.', 'Punished for having a mother who complains.'],
           [9, 'You tell the neighbour that your son always walks quietly with his eyes on the ground. {son} waves from the neighbour’s roof.', 'His mother said he was quiet. He was on the roof.', 'Older boys had to walk in silence, hands under their cloaks, eyes on the ground. Xenophon says you would sooner get a word out of a statue (Constitution of the Spartans 3).']] },
@@ -107,9 +109,9 @@
         s: [[5, 'He promises to do better. The next day he is caught again. It is the same cheese.', 'Caught twice with the same cheese.'],
           [4, 'He says sorry to the cheese.', 'Apologised to a cheese.']] },
       b: { t: 'Tell him off for stealing', tease: 'Stealing is wrong, you said. Out loud. In Sparta. That was his homework.',
-        g: [[5, '“Stealing what?” says {son}, with his mouth full. The farmer can’t prove a thing and goes home impressed.', 'Denied everything with his mouth full.'],
-          [6, 'He gives the cheese back. An hour later the farmer finds it is a painted rock.', 'Swapped a cheese for a painted rock.'],
-          [5, 'It turns out he borrowed the farmer’s own horse to carry the cheese. That part is allowed. The farmer has to say thank you for bringing it back.', 'Borrowed the farmer’s horse to steal the farmer’s cheese.', 'Spartans could borrow each other’s horses and dogs without asking, as long as they brought them back (Customs of the Spartans 23).']],
+        g: [[3, '“Stealing what?” says {son}, with his mouth full. The farmer can’t prove a thing and goes home impressed.', 'Denied everything with his mouth full.'],
+          [3, 'He gives the cheese back. An hour later the farmer finds it is a painted rock.', 'Swapped a cheese for a painted rock.'],
+          [3, 'It turns out he borrowed the farmer’s own horse to carry the cheese. That part is allowed. The farmer has to say thank you for bringing it back.', 'Borrowed the farmer’s horse to steal the farmer’s cheese.', 'Spartans could borrow each other’s horses and dogs without asking, as long as they brought them back (Customs of the Spartans 23).']],
         s: [[10, 'He says sorry, pays for the cheese and offers to wash the plate. A flute player stops playing.', 'Paid for a cheese.'],
           [8, 'The farmer pats you on the arm and says, “It must be hard for you.”', 'A farmer felt sorry for his mother.']] },
       next: 'Agido has not seen a cheese since Polydoros turned seven. She is so proud.',
@@ -122,8 +124,8 @@
         s: [[5, 'He says nothing. The fox says plenty.', 'Given away by his own fox.'],
           [4, 'He stands up to give his seat to an old man, as he should. The fox gets there first.', 'His fox took an old man’s seat.']] },
       b: { t: 'Tell him to let it go', tease: 'You cracked. It has been four seconds. An Athenian mother would have lasted three.',
-        g: [[5, '“Let what go?” he says, without blinking. You almost believe him. So does the fox.', 'Said “What fox?” while holding a fox.'],
-          [6, 'He lets it go next door. It is Agido’s problem now.', 'Released a fox into the neighbours.']],
+        g: [[3, '“Let what go?” he says, without blinking. You almost believe him. So does the fox.', 'Said “What fox?” while holding a fox.'],
+          [3, 'He lets it go next door. It is Agido’s problem now.', 'Released a fox into the neighbours.']],
         s: [[10, 'He lets it go. Indoors. During dinner. With guests.', 'Released a fox at a dinner party.'],
           [8, 'He cries when it leaves. The fox looks back. They wave.', 'Waved goodbye to a fox.']] },
       next: 'Agido says Polydoros has had a fox for years, and nobody likes to ask.',
@@ -137,8 +139,8 @@
         s: [[5, 'You get to nine hundred and land on a priest.', 'His mother landed on a priest.'],
           [4, 'You kick so high that you knock yourself over. The counter says it still counts. It counts as one.', 'His mother knocked herself out with her own foot.']] },
       b: { t: 'Stay in and spin wool', tease: 'You stayed in with some wool, like a nice Athenian lady. It is a lovely day out there. Everyone can hear you spinning.',
-        g: [[5, 'Everyone thinks it is a joke, and the driest one they have ever heard. You are now the funniest woman in Sparta.', 'Son of the funniest woman in Sparta.'],
-          [6, 'You come out with a very strong rope. The women win the tug of war with it.', 'His mother made the winning rope.']],
+        g: [[3, 'Everyone thinks it is a joke, and the driest one they have ever heard. You are now the funniest woman in Sparta.', 'Son of the funniest woman in Sparta.'],
+          [3, 'You come out with a very strong rope. The women win the tug of war with it.', 'His mother made the winning rope.']],
         s: [[10, '{son} tells his friends that you are ill. Then he tells them you are away. Then he tells them he has no mother.', 'Says he has no mother. She was in, with wool.'],
           [8, 'You make him a hat. He has to wear it.', 'Owns a hat. It has a bobble.'],
           [9, 'You come out at the end, smelling of perfume. The whole festival stops. “What a waste of good olive oil,” says Agido.', 'His mother wore perfume to the wrestling.', 'Lykourgos banned perfume because it ruined perfectly good olive oil (Sayings of Spartans: Lykourgos).']] },
@@ -155,9 +157,9 @@
           [4, 'He says, “Soup nice.” They let him in, but they do the voice for years.', 'Said “Soup nice.” They still do the voice.'],
           [5, 'He gets in, and comes straight home to tell you everything they said. The one rule is that you never tell anyone what they said.', 'Repeated everything he heard at dinner.', 'The oldest man pointed at the door and told everyone, “Through that door no word goes out” (Lykourgos 12).']] },
       b: { t: 'Tell him to tell his best story', tease: 'His best story is the one about the goat. It has eleven parts. Spartans think a sentence is a long story.',
-        g: [[5, 'He forgets the middle and the end. “Goat,” he says, and sits down. They love it.', 'Told a one-word story. They loved it.'],
-          [6, 'At part two an old man falls asleep. The others have been trying to make him do that for years. He’s in.', 'His story put an old man to sleep. Voted in.'],
-          [6, 'He acts it out. None of them has ever seen a play. They think a real goat has got in.', 'Acted a goat so well that they looked for the goat.', 'Spartans did not go to plays, funny or sad, in case they heard somebody argue with the laws (Customs of the Spartans 33).']],
+        g: [[3, 'He forgets the middle and the end. “Goat,” he says, and sits down. They love it.', 'Told a one-word story. They loved it.'],
+          [3, 'At part two an old man falls asleep. The others have been trying to make him do that for years. He’s in.', 'His story put an old man to sleep. Voted in.'],
+          [3, 'He acts it out. None of them has ever seen a play. They think a real goat has got in.', 'Acted a goat so well that they looked for the goat.', 'Spartans did not go to plays, funny or sad, in case they heard somebody argue with the laws (Customs of the Spartans 33).']],
         s: [[10, 'They vote by dropping bread in a bowl, and squashed bread means no. The bread is as flat as a plate. He has been “caddished”.', 'Caddished. It was the goat story.'],
           [8, 'He does all the voices. He does the goat’s voice. A less fussy club takes him.', 'Did the goat’s voice at dinner.'],
           [10, '“We have forgotten the first half,” says an old man, “so we didn’t understand the second half.”', 'His story was so long that they forgot the start.', 'That is what the Spartans told some visitors from Samos who made a very long speech (Sayings of Spartans: Unknown 1).'],
@@ -177,8 +179,8 @@
           [4, 'He creeps out at night to visit her and climbs in the wrong window. It is Agido’s.', 'Climbed in the wrong window.'],
           [4, 'She takes a year to think about it. He has to march round the market in winter with the other bachelors, singing about how it is all his own fault. She brings friends to watch.', 'Sang about being single. In winter. In public.', 'Unmarried men were made to do this. The song said that they deserved it (Lykourgos 15).']] },
       b: { t: 'The girl who weaves', tease: 'The weaver. She sits indoors and makes cushions. In Athens there would be a queue for her.',
-        g: [[5, 'It turns out she weaves with one hand and trains racehorses with the other. She also owns two valleys.', 'Married into two valleys and a racing team.'],
-          [6, 'It was a disguise. She out-wrestles the wrestler at the wedding.', 'His wife was a wrestler in disguise.']],
+        g: [[3, 'It turns out she weaves with one hand and trains racehorses with the other. She also owns two valleys.', 'Married into two valleys and a racing team.'],
+          [3, 'It was a disguise. She out-wrestles the wrestler at the wedding.', 'His wife was a wrestler in disguise.']],
         s: [[10, 'She makes him a matching set of cushions for the army. He takes them.', 'Took cushions to the army.'],
           [8, 'She is lovely. She would like to move to Athens, and she says so every day.', 'His wife would like to move to Athens.']] },
       next: 'Polydoros’ wife once wrestled a bull. Agido says the bull started it.',
@@ -191,8 +193,8 @@
         s: [[5, 'His captain tries to swat it. In front of everybody. Twice.', 'His captain swatted his shield.'],
           [4, 'He paints it so well that a frog follows him to war.', 'Followed to war by a frog.']] },
       b: { t: 'A huge lion', tease: 'A huge lion, with teeth, and possibly flames. An Athenian would love it. You can see it from Athens.',
-        g: [[5, 'The lion comes out cross-eyed. The enemy have never been so frightened of anything.', 'Has a cross-eyed lion on his shield. It works.'],
-          [6, 'A real lion sees it and backs away.', 'His shield frightened a lion.']],
+        g: [[3, 'The lion comes out cross-eyed. The enemy have never been so frightened of anything.', 'Has a cross-eyed lion on his shield. It works.'],
+          [3, 'A real lion sees it and backs away.', 'His shield frightened a lion.']],
         s: [[10, 'It looks like a sheep. The enemy say “baa” for the whole battle.', 'Has a lion on his shield. It looks like a sheep.'],
           [8, 'He will not let anyone hit it, because it took him ages.', 'Won’t let anyone hit his shield.']] },
       next: 'Agido says Polydoros’ shield is blank. The enemy have to imagine it.',
@@ -206,8 +208,8 @@
         s: [[5, 'He takes so long over it that he misses the battle.', 'Missed a battle. Was doing his hair.'],
           [4, 'It gets caught in his helmet. He fights the whole battle sideways.', 'Fought a battle sideways. Hair in helmet.']] },
       b: { t: 'Cut it short', tease: 'Snip. Very neat and very sensible. He looks like somebody who sells olives.',
-        g: [[5, 'The enemy don’t notice him until he is standing behind them. The generals call it cunning.', 'Sneaked up on an army by looking ordinary.'],
-          [6, 'He tells everyone the enemy pulled the rest out. All of it. At once.', 'Says the enemy pulled his hair out.']],
+        g: [[3, 'The enemy don’t notice him until he is standing behind them. The generals call it cunning.', 'Sneaked up on an army by looking ordinary.'],
+          [3, 'He tells everyone the enemy pulled the rest out. All of it. At once.', 'Says the enemy pulled his hair out.']],
         s: [[10, 'He is mistaken for a farmer and given a goat to hold.', 'Went to war. Was given a goat to hold.'],
           [8, 'You left one side longer. You say it is the fashion. It is not.', 'Has a fashionable haircut. It is not the fashion.']] },
       next: 'Agido says Polydoros’ hair has its own shield.',
@@ -221,8 +223,8 @@
         s: [[5, '“Upon what?” he says. You explain. He asks if you could draw it.', 'Had to have the shield thing explained.'],
           [4, 'He nods, turns to go and drops the shield on his foot.', 'Dropped his shield on his foot.']] },
       b: { t: '“Come home safe.”', tease: '“Come home safe,” you said, like the mother of a man who paints vases. Somewhere, a gravestone sighed.',
-        g: [[5, 'He thinks you are joking and laughs all the way to the front. The army has never been so cheerful.', 'Marched to war laughing. Nobody knows why.'],
-          [6, 'He is so insulted that he fights like ten men.', 'Fought like ten men. Was cross with his mother.']],
+        g: [[3, 'He thinks you are joking and laughs all the way to the front. The army has never been so cheerful.', 'Marched to war laughing. Nobody knows why.'],
+          [3, 'He is so insulted that he fights like ten men.', 'Fought like ten men. Was cross with his mother.']],
         s: [[10, 'He sends you a message. It is read out to the whole army. It says, “Got here safe, Mum.”', 'Sent a message: “Got here safe, Mum.”'],
           [8, '“I’ll try,” he says, and gives you a hug. In the street. In daylight.', 'Hugged his mother in daylight.']] },
       next: 'Agido handed Polydoros his shield without a word. He said, “Too chatty, Mother.”',
@@ -235,8 +237,8 @@
         s: [[5, '“Yes,” he says. “Good,” you say, and shut the door on his foot.', 'His mother shut the door on a messenger.'],
           [4, '“Which battle?” says the runner. He is selling fish.', 'His mother interviewed a fish seller.']] },
       b: { t: '“Is my boy all right?”', tease: 'You asked about your boy. Your own boy! Agido has fainted, but only so that people would see her do it.',
-        g: [[5, '“The one right out in front of everybody?” says the runner. You say you were only being polite.', 'Last seen right out in front of everybody.'],
-          [6, '“All right?” says the runner. “He told the enemy to keep their voices down.”', 'Told the enemy to keep their voices down.']],
+        g: [[3, '“The one right out in front of everybody?” says the runner. You say you were only being polite.', 'Last seen right out in front of everybody.'],
+          [3, '“All right?” says the runner. “He told the enemy to keep their voices down.”', 'Told the enemy to keep their voices down.']],
         s: [[10, 'The whole street hears you. Then you ask if he is eating.', 'His mother asked if he was eating.'],
           [8, '“Who?” says the runner.', 'The army had not noticed him.']] },
       next: 'And Polydoros? Agido says she has not asked. She has told everyone so, twice.',
@@ -317,6 +319,7 @@
 .sg-coin.up .in{animation:sgup 1.9s cubic-bezier(.3,.1,.4,1) forwards}.sg-coin.down .in{animation:sgdown 1.9s cubic-bezier(.3,.1,.4,1) forwards}.sg-coin[disabled]{cursor:default}
 @keyframes sgup{0%{transform:translateY(0) rotateX(0)}45%{transform:translateY(-120px) rotateX(1080deg)}100%{transform:translateY(0) rotateX(2160deg)}}
 @keyframes sgdown{0%{transform:translateY(0) rotateX(0)}45%{transform:translateY(-120px) rotateX(1080deg)}100%{transform:translateY(0) rotateX(2340deg)}}
+.sg-next{display:block;width:100%;margin-top:16px;padding:16px 20px;font-size:21px}.sg-wait{margin-top:16px;padding:14px 18px;border:2px solid #cf7a3c;border-radius:12px;background:#fff}.sg-wait h3{margin:0 0 6px}#sg-stage h2:focus,.sg-end h2:focus{outline:0}
 .sg-flipcard{text-align:center;overflow:hidden}.sg-land{font:700 22px Arial,sans-serif;min-height:32px;margin:0}
 .sg-res{border-radius:14px;padding:16px 20px;border:3px solid;background:#fff}.sg-res.gl{border-color:#cf9a3c;background:#fff8e6}.sg-res.dn{border-color:#b5432f;background:#fdeeea}.sg-res .tag{font-weight:700;font-size:16px}.sg-res.gl .tag{color:#7a5200}.sg-res.dn .tag{color:#8f2a18}
 .sg-res p{margin:6px 0 0}.sg-res .say{font:400 21px/1.45 Georgia,serif}
@@ -393,10 +396,11 @@
   // What the server sends back may be older than a choice made in the meantime: never drop a newer one.
   const newer = (a, b) => { const o = Object.assign({}, b); Object.keys(a || {}).forEach(k => { if (!o[k] || (o[k].length === 1 && a[k][0] === o[k])) o[k] = a[k]; }); return o; };
   // Get this student's family from the server. What the server has always wins, so a result can't be rolled again on another computer.
+  let taken = [];   // names already used this year: not offered again
   async function sync() {
     real = read();
     try {
-      const j = await SP.call('sparta'); serverHas = true; if (j.teacher) isTeacher = SP.user.email;
+      const j = await SP.call('sparta'); serverHas = true; taken = (j.sons || []).flatMap(x => [x.mother, x.son]); if (j.teacher) isTeacher = SP.user.email;
       if (j.mine) { take(j.mine); if (JSON.stringify(real.picks) !== JSON.stringify(j.mine.picks || {})) await push(); }
       else if (real && real.synced) { real = null; keep(null); }   // the teacher has started this student again
       else if (real) await push();
@@ -411,7 +415,7 @@
     try { const j = await SP.call('spartasave', { mother: real.mother, son: real.son, picks: real.picks }); serverHas = true; take(j.mine); saveNote = ''; }
     catch (e) {
       if (oldServer(e)) { serverHas = false; return; }
-      if (/already taken/.test(e.message)) { real = null; keep(null); saveNote = e.message; }
+      if (/already taken/.test(e.message)) { taken.push(/son’s/.test(e.message) ? real.son : real.mother); real = null; keep(null); saveNote = e.message; }
       else saveNote = 'Saved on this computer. It will go on the class page next time you open the game.';
     }
   }
@@ -448,7 +452,7 @@
     return `<div class="sg-res ${c} flip" id="sg-res" tabindex="-1"><span class="tag">${(c === 'gl' ? KLEOS : ATIMIA) + ' +'}${o[0]}</span><p class="sg-msg">You chose: ${esc(S[v[0]].t)}</p><p class="say">${fill(o[1])}</p></div>${o[3] ? `<div class="sg-why"><b>This one is true:</b> ${fill(o[3])}</div>` : ''}${nosy(S.next)}${whyBox(S, S.look)}`;
   }
   function namesForm() {
-    const opts = L => '<option value="">Choose a name</option>' + L.map(n => `<option>${n}</option>`).join('');
+    const opts = L => '<option value="">Choose a name</option>' + L.filter(n => trial || taken.indexOf(n) < 0).map(n => `<option>${n}</option>`).join('');
     return `<section class="sg-card"><div class="sg-now"><span class="pic">${pic('baby', 120)}</span><div><h2>It’s a boy</h2><p style="margin:0">You are a Spartan mother with one son and very high standards. Pick your names. The class sees only these, never your real name.</p></div></div>
       ${saveNote ? `<p role="alert"><b>${esc(saveNote)}</b></p>` : ''}<div class="sg-names"><label>Your name<select id="sg-m">${opts(MOTHERS)}</select></label><label>Your son’s name<select id="sg-s">${opts(SONS)}</select></label></div>
       <button type="button" class="btn go" id="sg-start">Begin</button> <span class="sg-msg" id="sg-st" role="status"></span></section>`;
@@ -469,7 +473,7 @@
     if (showAll && trial && teacher()) { box.innerHTML = allFates(); $('sg-hide').addEventListener('click', () => { showAll = false; game(); window.scrollTo(0, 0); }); return; }
     const on = window.SP && SP.user, me = cur(), pages = trial ? 99 : sent;
     let h = '';
-    if (trial) h += `<section class="sg-card sg-try"><div class="sg-row"><b>Try it</b><span class="sg-msg" style="flex:1;min-width:220px">Only you, the teacher, get this. Every choice is open and nothing is saved.</span>${me.son && Object.keys(me.picks).length ? '<button type="button" class="btn ghost" id="sg-undo">Undo last choice</button>' : ''}<button type="button" class="btn alt" id="sg-all">See every fate</button><button type="button" class="btn ghost" id="sg-again">Start again</button>${on ? '<button type="button" class="btn ghost" id="sg-real">Back to my real son</button>' : ''}</div></section>`;
+    if (trial) h += `<section class="sg-card sg-try"><div class="sg-row"><b>Try it</b><span class="sg-msg" style="flex:1;min-width:220px">Only you, the teacher, get this. Every choice is open and nothing is saved.</span>${me.son && Object.keys(me.picks).length ? '<button type="button" class="btn ghost" id="sg-undo">Undo last choice</button>' : ''}<button type="button" class="btn alt" id="sg-all">See every fate</button><button type="button" class="btn ghost" id="sg-again">Start again</button>${on && real ? '<button type="button" class="btn ghost" id="sg-real">Back to my real son</button>' : ''}</div></section>`;
     if (!trial && !on) h += '<section class="sg-card"><p style="margin:0"><b>Sign in</b> with your school Google account (top right) to raise your own son.</p></section>';
     else if (!trial && portalErr) h += `<section class="sg-card"><p style="margin:0">Couldn’t load your pages just now: ${esc(portalErr)}</p></section>`;
     else if (!me || !me.son) h += !trial && !sent ? '<section class="sg-card"><h2>Not born yet</h2><p style="margin:0">Send your first page of Spartan Society answers and your son will arrive.</p></section>' : namesForm();
@@ -477,24 +481,32 @@
       // While the coin is in the air its result is saved but not counted on the page yet.
       const shown = Object.assign({}, me.picks); if (flipping) shown[flipping] = shown[flipping][0];
       const v = tally(shown), i = v.n, S = STAGES[i], chosen = S && shown['s' + (i + 1)];
-      h += `<section class="sg-card"><div class="sg-now"><span class="pic">${pic(picOf(v), 130)}</span><div><h2>${esc(me.son)}, son of ${esc(me.mother)}</h2>${bigBar('gl', KLEOS, v.g, GL)}${bigBar('dn', ATIMIA, v.s, SL)}</div></div>${saveNote ? `<p class="sg-msg" role="status">${esc(saveNote)}</p>` : ''}</section>`;
-      if (fresh) { const f = +fresh.slice(1) - 1; h += `<section class="sg-card"><p class="eyebrow">${esc(STAGES[f].age)}</p><h2>${esc(STAGES[f].title)}</h2>${result(f, me.picks[fresh])}</section>`; }
-      if (v.end) { const E = ENDS[v.end];
+      const now = `<section class="sg-card"><div class="sg-now"><span class="pic">${pic(picOf(v), 130)}</span><div><h2>${esc(me.son)}, son of ${esc(me.mother)}</h2>${bigBar('gl', KLEOS, v.g, GL)}${bigBar('dn', ATIMIA, v.s, SL)}</div></div>${saveNote ? `<p class="sg-msg" role="status">${esc(saveNote)}</p>` : ''}</section>`;
+      // One thing at a time, always at the top: the fate with a button to go on, the ending, the coin, the wait for the next page, or the choice.
+      const next = 'choice ' + (i + 1) + ' of ' + STAGES.length, open = pages > i;
+      const wait = `<p style="margin:0">Each page of booklet answers you send opens one choice. You have sent <b>${pages}</b> and used <b>${i}</b>. Send <b>one more page</b> to open ${next}.</p><p style="margin:14px 0 0"><a class="btn" href="${root}">Go to the booklet pages →</a></p>`;
+      if (fresh) { const f = +fresh.slice(1) - 1;
+        h += `<section class="sg-card"><p class="eyebrow">${esc(STAGES[f].age)}</p><h2>${esc(STAGES[f].title)}</h2>${result(f, me.picks[fresh])}
+          ${v.end || open ? `<button type="button" class="btn sg-next" id="sg-next">${v.end ? 'See how it ended →' : `Next: ${next} →`}</button>` : `<div class="sg-wait"><h3>What next?</h3>${wait}</div>`}</section>`; }
+      else if (v.end) { const E = ENDS[v.end];
         h += `<section class="sg-card sg-end"><p class="eyebrow">How it ended</p><h2 style="font-size:36px">${esc(E.name)}</h2><span class="pic">${pic(E.pic, 170)}</span><p style="font:400 21px/1.5 Georgia,serif;text-align:left">${fill(E.text)}</p>
           <p><b>${[E.g ? KLEOS + ' +' + E.g : '', E.s ? ATIMIA + ' +' + E.s : ''].filter(Boolean).join(' · ')}</b></p>${nosy(E.next)}${whyBox(E)}</section>`; }
       else if (chosen) h += `<section class="sg-card sg-flipcard" id="sg-flip"><p class="eyebrow">${esc(S.age)} · ${esc(S.title)}</p><p class="sg-msg" style="margin:0">You chose: <b>${esc(S[chosen[0]].t)}</b></p><p class="sg-tease">${fill(S[chosen[0]].tease)}</p>
           <button type="button" class="sg-coin" id="sg-coin" aria-label="Flip the coin of fate"><span class="in">${COIN}</span></button><p class="sg-land" id="sg-land" role="status">Flip the coin of fate</p>
           <p class="sg-msg" style="margin:6px 0 0">Real Spartan money was iron, and so heavy that you needed oxen to move it. This is the travel size.</p></section>`;
-      else if (pages <= i) h += `<section class="sg-card"><p class="eyebrow">Next: ${esc(S.age)}</p><h2>${esc(me.son)} is still growing</h2><p style="margin:0">Send <b>one more page</b> of answers from the booklet pages and your next choice will open. You have sent ${pages} of ${STAGES.length}.</p></section>`;
+      else if (!open) h += `<section class="sg-card"><p class="eyebrow">Next: ${esc(S.age)} · ${next}</p><h2>${esc(me.son)} is still growing</h2>${wait}</section>`;
       else { const ks = order[i] || (order[i] = Math.random() < 0.5 ? ['a', 'b'] : ['b', 'a']);
-        h += `<section class="sg-card" id="sg-stage"><p class="eyebrow">${esc(S.age)} · choice ${i + 1} of ${STAGES.length}</p><h2>${esc(S.title)}</h2><p class="sg-ask">${fill(S.ask)}</p><div class="sg-two">${ks.map(k => `<button type="button" data-k="${k}">${esc(S[k].t)}</button>`).join('')}</div>
+        h += `<section class="sg-card" id="sg-stage"><p class="eyebrow">${esc(S.age)} · ${next}</p><h2>${esc(S.title)}</h2><p class="sg-ask">${fill(S.ask)}</p><div class="sg-two">${ks.map(k => `<button type="button" data-k="${k}">${esc(S[k].t)}</button>`).join('')}</div>
           ${trial ? '' : '<p class="sg-msg" style="margin:14px 0 0">Once you choose, it is final.</p>'}</section>`; }
+      h += now;
       if (v.n) h += `<section class="sg-card"><h2>His life so far</h2><ul class="sg-life">${STAGES.slice(0, v.n).map((x, n) => { const p = me.picks['s' + (n + 1)], c = p[1] === '1', o = fateOf(n, p); return `<li><b>${esc(x.age)}</b><span>${esc(x[p[0]].t)}. ${fill(o[1])}</span><b class="${c ? 'gl' : 'dn'}">${c ? KLEOS : ATIMIA} +${o[0]}</b></li>`; }).join('')}</ul></section>`;
     }
     h += `<p class="sg-row"><a class="btn alt" href="${root}sparta/">See the class page: Sparta ${season()}</a>${trial || !teacher() ? '' : '<button type="button" class="btn ghost" id="sg-try">Try it without saving</button>'}</p>`;
     h += '<p class="sg-msg">These stories come from Plutarch, who wrote about 500 years after Sparta’s great days and loved a good story. Agido, Polydoros, the goat and most of the fates are made up.</p>';
-    box.innerHTML = h; wire(box);
+    box.innerHTML = h; drawn = performance.now(); wire(box);
   }
+  let drawn = 0;   // a double click must not also press whatever has just been drawn under the mouse
+  const tooSoon = () => performance.now() - drawn < 350;
   function wire(box) {
     const on = (id, f) => { const b = $(id); if (b) b.addEventListener('click', f); };
     const blank = () => ({ mother: 'Gorgo', son: 'Demaratos', picks: {} });
@@ -502,7 +514,9 @@
     on('sg-all', () => { showAll = true; game(); window.scrollTo(0, 0); });
     on('sg-try', startTry); on('sg-again', () => { trial = { picks: {} }; flipping = fresh = ''; game(); });
     on('sg-real', () => { trial = null; flipping = fresh = ''; game(); });
-    on('sg-undo', () => { const n = Object.keys(trial.picks).length; delete order[n - 1]; delete trial.picks['s' + n]; flipping = fresh = ''; game(); });
+    on('sg-next', () => { if (tooSoon()) return; fresh = ''; game(); const c = $('sg-stage') || box.querySelector('.sg-end'), h2 = c && c.querySelector('h2');
+      if (c) c.scrollIntoView({ block: 'start' }); if (h2) { h2.tabIndex = -1; h2.focus({ preventScroll: true }); } });
+    on('sg-undo', () => { if (flipping) return; const n = Object.keys(trial.picks).length; delete order[n - 1]; delete trial.picks['s' + n]; flipping = fresh = ''; game(); });
     on('sg-start', async () => {
       const m = $('sg-m').value, s = $('sg-s').value; if (!m || !s) { $('sg-st').textContent = 'Pick both names first.'; return; }
       if (trial) { trial = { mother: m, son: s, picks: {} }; game(); return; }
@@ -511,12 +525,12 @@
     });
     const lost = () => { if (!real && !trial) { flipping = fresh = ''; game(); } };   // the server said these names were taken
     box.querySelectorAll('button[data-k]').forEach(b => b.addEventListener('click', () => {
-      const me = cur(), id = 's' + (tally(me.picks).n + 1); if (me.picks[id]) return;
+      const me = cur(), id = 's' + (tally(me.picks).n + 1); if (tooSoon() || me.picks[id]) return;
       me.picks[id] = b.dataset.k; fresh = ''; if (!trial) { keep(real); push().then(lost); }
       game(); const c = $('sg-coin'); if (c) { $('sg-flip').scrollIntoView({ block: 'center' }); c.focus({ preventScroll: true }); }
     }));
     on('sg-coin', () => {
-      const me = cur(), id = 's' + (tally(me.picks).n + 1), c = $('sg-coin'); if (flipping || !/^[ab]$/.test(me.picks[id] || '')) return;
+      const me = cur(), id = 's' + (tally(me.picks).n + 1), c = $('sg-coin'); if (tooSoon() || flipping || !/^[ab]$/.test(me.picks[id] || '')) return;
       // Fate is decided and saved before the coin spins, so leaving the page can't give a second go.
       const up = Math.random() < 0.5, side = STAGES[+id.slice(1) - 1][me.picks[id]][up ? 'g' : 's'];
       me.picks[id] += (up ? '1' : '0') + Math.floor(Math.random() * side.length); flipping = id; const mine = me;
@@ -536,7 +550,7 @@
     let x = 7; const rnd = () => (x = (x * 16807) % 2147483647) / 2147483647, out = [];
     for (let i = 0; i < 14; i++) { const picks = {}, n = i < 9 ? 14 : 3 + Math.floor(rnd() * 9), skill = rnd();
       for (let k = 1; k <= n; k++) { const c = rnd() < skill ? 'a' : 'b'; picks['s' + k] = c + (rnd() < 0.5 ? '1' : '0') + (rnd() < 0.5 ? '1' : '0'); }
-      out.push({ mother: MOTHERS[(i * 5) % 16], son: SONS[(i * 7 + 3) % 16], picks }); }
+      out.push({ mother: MOTHERS[(i * 3) % MOTHERS.length], son: SONS[(i * 7 + 3) % SONS.length], picks }); }
     return out;
   }
   function wallPage() {
@@ -585,8 +599,8 @@
   const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   let run = 0, loaded = false;
-  // A teacher with no son of their own goes straight into Try it.
-  const offerTry = () => { if (!teacher() || trial || flipping) return; if (!real) trial = { mother: 'Gorgo', son: 'Demaratos', picks: {} }; game(); };
+  // A teacher always starts in Try it, with every choice open.
+  const offerTry = () => { if (!teacher() || trial || flipping) return; trial = { mother: 'Gorgo', son: 'Demaratos', picks: {} }; game(); };
   async function start(again) {
     if (isWall) return loadWall();
     const who = (window.SP && SP.user && SP.user.email) || '';
