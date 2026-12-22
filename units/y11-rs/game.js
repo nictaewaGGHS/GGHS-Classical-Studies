@@ -112,6 +112,8 @@
       + '<path d="M45 42q3-2 6 0M57 42q3-2 6 0M54 44v9l-3 2M49 60q5 3 10 0" fill="none" stroke="' + ln + '" stroke-width="1.5"/>'
       + face + hair + '</svg>';
   }
+  // A locked husband: a plain silhouette (his name, words and dignitas are not on the page at all until the set opens).
+  const mystery = () => '<svg viewBox="0 0 108 120" width="120" height="133" aria-hidden="true"><rect x="30" y="104" width="48" height="12" rx="2" fill="#cbbfae"/><rect x="40" y="96" width="28" height="9" fill="#cbbfae"/><path d="M14 98c4-16 18-24 40-24s36 8 40 24z" fill="#cbbfae"/><rect x="46" y="60" width="16" height="18" fill="#cbbfae"/><ellipse cx="54" cy="44" rx="21" ry="25" fill="#cbbfae"/><text x="54" y="54" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#f3ecdc">?</text></svg>';
   // Her current husband: the latest of her own marriages (sets m1 to m5; m6 is her daughter's). "Stay with your husband" keeps the one before.
   function husband(pk) {
     let h = null;
@@ -163,7 +165,7 @@
 .dg-lad li>div{flex:1;min-width:0}.dg-lad li b{font:400 21px Georgia,serif}.dg-lad li .at{margin-left:auto;font-size:14px;color:#5a4636;white-space:nowrap}.dg-lad li p{margin:2px 0 0;font-size:15px;color:#3a2e26}
 .dg-lad li:not(.done) p{color:#8a7a6a}
 .dg-tbl{width:100%;border-collapse:collapse;font-size:16px}.dg-tbl td{padding:6px 4px;border-bottom:1px solid #e3d6c2}.dg-tbl td:last-child{text-align:right;font-weight:700}
-.dg-m{border:2px solid #e3d6c2;border-radius:12px;padding:12px 14px;margin:12px 0;background:#fff}.dg-m.locked{background:#f6f1e8}.dg-m.locked .dg-opts{opacity:.45}.dg-m .lk{font:700 13px Arial,sans-serif;background:#140e0b;color:#f3ecdc;border-radius:999px;padding:3px 10px;margin-left:8px;vertical-align:middle}.dg-m .lkw{color:#3a2e26}.dg-m .lkw a{color:#8a4a1c;font-weight:700}
+.dg-m{border:2px solid #e3d6c2;border-radius:12px;padding:12px 14px;margin:12px 0;background:#fff}.dg-m.locked{background:#f6f1e8}.dg-hid{display:flex;flex-direction:column;align-items:center;gap:7px;padding:10px 12px 14px;border-radius:12px;border:2px dashed #b9a88f;background:#efe6d6;user-select:none}.dg-hid i{display:block;height:11px;width:90%;border-radius:6px;background:#d6cab8}.dg-m .lk{font:700 13px Arial,sans-serif;background:#140e0b;color:#f3ecdc;border-radius:999px;padding:3px 10px;margin-left:8px;vertical-align:middle}.dg-m .lkw{color:#3a2e26}.dg-m .lkw a{color:#8a4a1c;font-weight:700}
 .dg-m .chosen.just{box-shadow:0 0 0 4px #cf7a3c}.dg-m .wed{display:block;color:#e08a4c;font-weight:700;margin-bottom:4px}.dg-m .undo{margin-top:8px;background:#f3ecdc;color:#140e0b;border:0;border-radius:999px;padding:5px 12px;font:700 14px Arial,sans-serif;cursor:pointer;width:auto;display:inline-block}
 .dg-m h3{margin:0 0 4px;font:400 21px Georgia,serif}.dg-m .why{font-size:15px;color:#5a4636;margin:0 0 8px}
 .dg-opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
@@ -221,7 +223,8 @@
             + (ok ? `<p class="why">${esc(m.why)}</p>` : `<p class="why lkw">These husbands open when you reach <b>${esc(need.name)}</b> (${need.at} dignitas). Want a look now? Use <a href="#dg-try">Try it</a>.</p>`)
             + (got ? `<div class="chosen${justPicked === m.id ? ' just' : ''}"><span class="bz">${bust(got.bust)}</span><span>${justPicked === m.id ? `<span class="wed">💍 Married! +${got.bonus} dignitas${preview != null ? ' (pretend)' : ''}</span>` : ''}<b>${esc(got.name)}</b> · ${esc(got.label)} (+${got.bonus})<small>${esc(got.note)}</small>`
               + (preview != null ? `<button type="button" class="undo" data-undo="${m.id}">Undo (Try it only)</button>` : '') + `</span></div>`
-              : `<div class="dg-opts">` + m.opts.map(o => `<button type="button" data-m="${m.id}" data-o="${o.id}"${ok ? '' : ' disabled title="Locked: opens at ' + esc(need.name) + '"'}><span class="bz">${bust(o.bust)}</span><b>${esc(o.name)}</b><span>${esc(o.label)}</span><em class="b${o.bonus === hi ? 'hi' : o.bonus === lo ? 'lo' : 'mid'}">+${o.bonus} dignitas${o.bonus === hi ? ' · most status' : o.bonus === lo ? ' · least status' : ''}</em></button>`).join('') + `</div>`)
+              : !ok ? `<div class="dg-opts" aria-label="${m.opts.length} husbands, hidden until this opens">` + m.opts.map(() => `<div class="dg-hid" aria-hidden="true"><span class="bz">${mystery()}</span><i style="width:55%"></i><i></i><i style="width:80%"></i><i style="width:40%"></i></div>`).join('') + `</div>`
+              : `<div class="dg-opts">` + m.opts.map(o => `<button type="button" data-m="${m.id}" data-o="${o.id}"><span class="bz">${bust(o.bust)}</span><b>${esc(o.name)}</b><span>${esc(o.label)}</span><em class="b${o.bonus === hi ? 'hi' : o.bonus === lo ? 'lo' : 'mid'}">+${o.bonus} dignitas${o.bonus === hi ? ' · most status' : o.bonus === lo ? ' · least status' : ''}</em></button>`).join('') + `</div>`)
             + `</div>`;
         }).join('')
       + `</section>`
