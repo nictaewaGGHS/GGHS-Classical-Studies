@@ -186,3 +186,28 @@ img.zoomable:hover,img.zoomable:focus{outline:3px solid var(--clay);outline-offs
 .cm-body{border-top:2px solid var(--ink);border-radius:0 14px 14px 14px;box-shadow:0 8px 24px rgba(20,14,11,.35);max-width:420px}
 }
 @media(prefers-reduced-motion:reduce){.cm-box,.cm-ch{transition:none}}
+
+/* key words (@key lines in pages.txt): a light highlight, with the meaning floating up when you point at the word */
+.kw{background:linear-gradient(transparent 62%,rgba(207,122,60,.34) 62%);border-bottom:2px dotted #a8501c;cursor:help}
+.kw:hover,.kw.on{background:#f6d9bf}
+.src .kw{background:none;border-bottom-color:var(--clay)}
+.src .kw:hover,.src .kw.on{background:#5a3418}
+.kwtip{position:absolute;z-index:50;width:max-content;max-width:min(360px,calc(100vw - 24px));background:var(--ink);color:var(--cream);border:2px solid var(--clay);border-radius:12px;padding:10px 14px;font:17px/1.45 Arial,sans-serif;box-shadow:0 8px 24px rgba(20,14,11,.4)}
+.kwtip[hidden]{display:none}
+.kwtip b{display:block;font:20px/1.2 Georgia,serif;color:#f0a068;margin-bottom:3px}
+/* search box at the top of the course menu */
+.cm-find{position:sticky;top:-11px;z-index:2;background:var(--panel);margin:-10px -8px 4px;padding:13px 18px 10px;border-bottom:1px solid var(--line)}
+.cm-find label{display:block;font-size:14px;font-weight:700;color:#8a3d18;margin-bottom:6px}
+.cm-find input{width:100%;min-height:44px;font:17px Arial,sans-serif;padding:8px 12px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink)}
+.cm-find input:focus{outline:3px solid var(--clay);outline-offset:1px}
+.cm-body.finding>:not(.cm-find){display:none}
+#cm-res p{margin:10px 0 4px;color:var(--mute)}
+#cm-res .kr{margin:8px 0;padding:8px 12px;border-left:5px solid var(--clay);background:var(--tint);border-radius:0 8px 8px 0}
+#cm-res .kr b{display:block;font:19px/1.2 Georgia,serif}
+.cmenu nav #cm-res a{border:1px solid var(--line);background:#fff;margin:8px 0}
+.cmenu nav #cm-res a:hover{border-color:var(--clay);background:var(--tint)}
+#cm-res a b,#cm-res a small{display:block}
+#cm-res a small{font-size:14px;color:var(--mute);margin-bottom:2px}
+#cm-res a span{font-size:15px}
+#cm-res mark{background:#f3c49c;color:inherit;border-radius:3px}
+::highlight(found){background:#f3a866;color:#140e0b}

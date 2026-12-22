@@ -7,10 +7,10 @@ Writes <unit>/index.html (the unit home: every section as a node) and <unit>/<n>
 section). The look and the behaviour (answer boxes, activities, sending answers, the class tracker) live in
 units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y11-rr/pages.txt for the format.
 """
-import html, json, random, re, sys
+import html, json, random, re, sys, unicodedata
 from pathlib import Path
 
-V = 11  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 12  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -58,6 +58,11 @@ def parse(text):
             unit['cover'] = (f[0], f[1] if len(f) > 1 else ''); continue
         if line.startswith('@glossary '):
             unit.setdefault('glossary', []).extend(split2(line[10:])); continue
+        if line.startswith(('@key ', '@key-check ')):
+            forms, _, meaning = line.partition(' ')[2].partition(' = ')
+            forms = [x.strip() for x in forms.split(' / ')]
+            unit.setdefault('alone', set()).update(x[:-1] for x in forms if x.endswith('$'))
+            unit.setdefault('keys', []).append(([x.rstrip('$') for x in forms], meaning.strip())); continue
         if line.startswith('@button '):
             unit['button'] = line[8:].strip(); continue
         if line.startswith('@intro '):
@@ -114,6 +119,73 @@ def shuffled(xs, seed):
     return idx
 
 
+class Keys:
+    """The unit's key words (@key lines). mark() highlights the first mention of each one in a part of the page;
+    the meaning floats up when the reader points at it (unit-pages.js)."""
+    def __init__(self, keys, alone=()):
+        self.keys, self.alone = keys, alone
+        self.find = {}
+        for i, (forms, _) in enumerate(keys):
+            for f in forms:
+                if self.find.setdefault(f, i) != i:
+                    raise SystemExit('Key word listed twice: ' + f)
+        alts = sorted(self.find, key=len, reverse=True)
+        # A form with a capital only matches with the capital; the others also match at the start of a sentence.
+        self.rx = re.compile(r'(?<![\w-])(?:' + '|'.join(
+            re.escape(esc(f)) if f[0].isupper() else f'[{f[0]}{f[0].upper()}]' + re.escape(esc(f[1:])) for f in alts) + r')(?![\w-])') if alts else None
+        self.used = set()  # every key word found somewhere in the unit
+        self.start()
+
+    def start(self):
+        self.seen = set()
+
+    def mark(self, htm):
+        if not self.rx:
+            return htm
+
+        def one(m):
+            w = html.unescape(m.group(0))
+            i = self.find.get(w)
+            before, after = m.string[:m.start()], m.string[m.end():]
+            if i is None:  # a capital on an ordinary word: only at the start of a sentence (not the "Sacred" of Sacred Way)
+                w = w[0].lower() + w[1:]
+                if before.strip() and not re.search(r'[.!?:“‘]\s*$', before):
+                    return m.group(0)
+                i = self.find[w]
+            if w in self.alone and re.match(r'\s+\w|$', after):
+                return m.group(0)
+            self.used.add(i)
+            if i in self.seen:
+                return m.group(0)
+            self.seen.add(i)
+            return f'<span class="kw" data-w="{esc(self.keys[i][0][0])}" data-m="{esc(self.keys[i][1])}">{m.group(0)}</span>'
+        return ''.join(x if x.startswith('<') else self.rx.sub(one, x) for x in re.split(r'(<[^>]+>)', htm))
+
+
+def search_index(unit, sections):
+    """units/<id>/search.json: what the search box in the course menu looks through (key words, then every part's reading)."""
+    parts = []
+    for s in sections:
+        k = 0
+        for part in s['parts']:
+            for kw, it in part['items']:
+                if kw != 'sub':
+                    continue
+                k += 1
+                text = []
+                for w, rest in it['items']:
+                    if w == 'p':
+                        text.append(plain(rest))
+                    elif w == '>':
+                        text.append(' · '.join(x.strip() for x in plain(rest).replace(' // ', ' ').split('|', 2)))
+                    elif w == 'img' and '|' in rest:
+                        text.append(plain(rest.split('|', 1)[1].strip()))
+                    elif w == 'table':
+                        text.append(re.sub(r'\s*(;;|\|\||//|·)\s*', ' · ', plain(rest)))
+                parts.append({'u': f'{s["slug"]}/#s{k}', 'n': s['n'], 's': plain(s['title']), 't': plain(it['title']), 'x': unicodedata.normalize('NFC', ' '.join(text))})
+    return {'name': unit['name'], 'keys': [{'w': f, 'm': m} for f, m in unit['keys']], 'parts': parts}
+
+
 def pic(rest, prefix):
     """img <file in the unit's img/ folder> | caption  ->  the booklet's picture, where it sits in the booklet."""
     f = [x.strip() for x in rest.split('|', 1)]
@@ -132,8 +204,9 @@ def table(rest):
 
 
 class Page:
-    def __init__(self, sec):
+    def __init__(self, sec, keys=None):
         self.sec, self.qn, self.an, self.maps = sec, 0, 0, 0
+        self.keys = keys or Keys([])
         # Questions asked more than once on this page (e.g. under several artworks). Answers are saved by question text,
         # so each repeat is saved with its subsection title, which also tells the teacher which one it is.
         qs = [plain(r) for part in sec.get('parts', []) for kw, it in part['items']
@@ -204,16 +277,17 @@ class Page:
 
     def sub(self, s, sid):
         self.where = plain(s['title'])
+        self.keys.start()
         out = [f'<article class="sec" id="{sid}"><div class="sh"><h3>{inline(s["title"])}</h3>'
                + (f'<span class="bp">Booklet p. {esc(s["pages"])}</span>' if s['pages'] else '') + '</div>']
         for kw, rest in s['items']:
             if kw == 'p':
-                out.append(f'<p>{inline(rest)}</p>')
+                out.append(f'<p>{self.keys.mark(inline(rest))}</p>')
             elif kw == 'q':
                 out.append(self.q(rest))
             elif kw == '>':
                 t, c, body = [x.strip() for x in rest.split('|', 2)]
-                out.append(f'<figure class="src"><figcaption><b>{inline(t)}</b><span>{inline(c)}</span></figcaption><blockquote>{'<br>'.join(inline(x) for x in body.split(' // '))}</blockquote></figure>')  # ' // ' = new line (poetry)
+                out.append(f'<figure class="src"><figcaption><b>{inline(t)}</b><span>{inline(c)}</span></figcaption><blockquote>{'<br>'.join(self.keys.mark(inline(x)) for x in body.split(' // '))}</blockquote></figure>')  # ' // ' = new line (poetry)
             elif kw in ('sort', 'order', 'match'):
                 out.append(self.act(kw, rest))
             elif kw == 'map':
@@ -323,9 +397,12 @@ def course_menu(unit, sections, here, prefix):
                   + f'><button type="button" class="cm-t" aria-expanded="{str(mine).lower()}" '
                   f'aria-controls="cm-{esc(uid)}"><span class="cm-nm">{esc(name)}</span>{chev}</button>'
                   + box(esc(uid), own if mine else '<p class="cm-wait">Loading…</p>', mine) + '</li>')
+    find = ('<div class="cm-find" role="search"><label for="cm-q">Search ' + esc(unit['name']) + '</label>'
+            '<input type="search" id="cm-q" placeholder="Type a word" autocomplete="off" spellcheck="false">'
+            '<div id="cm-res" role="status" hidden></div></div>') if unit.get('keys') else ''
     return (f'<aside class="cmenu" id="cmenu"><button type="button" class="cm-toggle" aria-expanded="true" aria-controls="cm-body">'
             '<span aria-hidden="true">☰</span> <b>Course menu</b></button>'
-            f'<nav class="cm-body" id="cm-body" aria-label="Course menu"><p class="cm-year">{esc(unit["year"])}</p><ul>{units}</ul></nav></aside>')
+            f'<nav class="cm-body" id="cm-body" aria-label="Course menu">{find}<p class="cm-year">{esc(unit["year"])}</p><ul>{units}</ul></nav></aside>')
 
 
 def head(title, depth, unit, extra=''):
@@ -356,9 +433,10 @@ def build(folder):
     depth_unit = len(folder.parts)  # units/y11-rr -> 2
     meta = {'unit': unit['id'], 'name': unit['name'], 'year': unit['id'].split('-')[0], 'back': unit['back'],
             'nodes': [{'n': s['n'], 'title': s['title']} for s in sections]}
+    keys = Keys(unit.get('keys', []), unit.get('alone', ()))
     # ---- one page per section
     for i, s in enumerate(sections):
-        P = Page(s)
+        P = Page(s, keys)
         depth = depth_unit + 1
         body = []
         subs, k = [], 0
@@ -437,6 +515,10 @@ def build(folder):
             + glossary(unit)
             + '</main>' + menu_close + tail(unit, depth, unit['id'], dict(meta, page=None)))
     (folder / 'index.html').write_text(home, encoding='utf-8')
+    if unit.get('keys'):
+        (folder / 'search.json').write_text(json.dumps(search_index(unit, sections), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        unused = [f[0] for i, (f, _) in enumerate(unit['keys']) if i not in keys.used]
+        print(f'{len(unit["keys"])} key words' + (f'; never in the reading: {", ".join(unused)}' if unused else ''))
     print(f'Built {len(sections)} pages + home in {folder}')
     for s in sections:
         print(' ', s['n'], s['title'])

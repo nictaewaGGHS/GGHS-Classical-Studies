@@ -244,8 +244,8 @@
     window.addEventListener('resize', () => { if (narrow() !== wasNarrow) { wasNarrow = narrow(); show(!wasNarrow && !off); } });
     show(!wasNarrow && !off);
     // Open with this unit's name at the top, or this section when it is too far down to see both.
-    const mine = CM.querySelector('.cm-unit.mine'), here = CM.querySelector('.cm-sec.here'), y = e => e.getBoundingClientRect().top;
-    if (mine) body.scrollTop = here && y(here) - y(mine) > body.clientHeight / 2 ? y(here) - y(body) - 70 : y(mine) - y(body);
+    const mine = CM.querySelector('.cm-unit.mine'), here = CM.querySelector('.cm-sec.here'), y = e => e.getBoundingClientRect().top, fh = (CM.querySelector('.cm-find') || {}).offsetHeight || 0;
+    if (mine) body.scrollTop = here && y(here) - y(mine) > body.clientHeight / 2 ? y(here) - y(body) - (fh || 70) : y(mine) - y(body) - fh;
     // Pictures push the page down as they load, and inside the year page the frame only gets its full height after loading,
     // so go to the chosen part again once everything is in.
     const to = location.hash && document.getElementById(location.hash.slice(1));
@@ -253,6 +253,79 @@
       if (inLms) history.replaceState(null, '', location.pathname + location.search);
       if (!inLms || /\/units\//.test(document.referrer)) window.addEventListener('load', () => setTimeout(() => to.scrollIntoView({ block: 'start' }), inLms ? 450 : 50));
     }
+  })();
+  // ---- key words (@key lines in pages.txt): point at a highlighted word and its meaning floats above it (below when there
+  // is no room above). A click does the same; Esc or pointing away closes it.
+  if (document.querySelector('.kw')) (() => {
+    const tip = document.createElement('div'); tip.className = 'kwtip'; tip.id = 'kwtip'; tip.setAttribute('role', 'tooltip'); tip.hidden = true;
+    document.body.appendChild(tip);
+    let on = null, timer = 0;
+    const hide = () => { clearTimeout(timer); if (on) { on.classList.remove('on'); on.removeAttribute('aria-describedby'); } on = null; tip.hidden = true; };
+    const later = () => { clearTimeout(timer); timer = setTimeout(hide, 180); };
+    // The top edge of what the reader can see: under this page's own sticky bar, or the top of the year page's window.
+    const seenTop = () => { let t = 0; try { if (window.frameElement && !window.parent.document.fullscreenElement) t = Math.max(0, -window.frameElement.getBoundingClientRect().top); } catch (e) {}
+      const bar = document.querySelector('.nodes'), b = bar && bar.getBoundingClientRect(); return b && b.top <= t + 1 && b.bottom > t ? b.bottom : t; };
+    const show = k => {
+      clearTimeout(timer); if (on === k) return; hide(); on = k; k.classList.add('on'); k.setAttribute('aria-describedby', 'kwtip');
+      tip.innerHTML = '<b>' + esc(k.dataset.w) + '</b>' + esc(k.dataset.m); tip.style.left = tip.style.top = '0'; tip.hidden = false;
+      const r = k.getClientRects()[0], w = tip.offsetWidth, h = tip.offsetHeight, W = document.documentElement.clientWidth;
+      tip.style.left = Math.max(12, Math.min(W - w - 12, r.left + r.width / 2 - w / 2)) + window.scrollX + 'px';
+      tip.style.top = (r.top - h - 8 < seenTop() ? k.getBoundingClientRect().bottom + 8 : r.top - h - 8) + window.scrollY + 'px';
+    };
+    document.querySelectorAll('.kw').forEach(k => { k.addEventListener('mouseenter', () => show(k)); k.addEventListener('mouseleave', later); k.addEventListener('click', e => { e.stopPropagation(); show(k); }); });
+    tip.addEventListener('mouseenter', () => clearTimeout(timer)); tip.addEventListener('mouseleave', later);
+    document.addEventListener('click', e => { if (!tip.contains(e.target)) hide(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
+  })();
+  // ---- search box at the top of the course menu: looks through the unit's search.json (made by build.py). Key words and
+  // their meanings come first, then every part of the booklet that has all the words typed. Accents don't matter.
+  if ($('cm-q')) (() => {
+    const box = $('cm-q'), res = $('cm-res'), body = $('cm-body'), base = new URL(UP.page ? '../' : './', location.href).href, FK = 'up_find';
+    // One letter in, one letter out, so places in the folded text are places in the real text.
+    const fold = s => Array.from(s, c => { const f = c.normalize('NFD')[0].toLowerCase(); return f.length === c.length ? f : c; }).join('').replace(/[‘’]/g, "'").replace(/[“”]/g, '"');
+    const words = q => [...new Set(fold(q).match(/[\p{L}\p{N}]+(?:'[\p{L}]+)*/gu) || [])].filter((w, i, a) => w.length > 1 || a.length === 1);
+    const rx = ws => new RegExp('(?<![\\p{L}\\p{N}])(?:' + [...ws].sort((a, b) => b.length - a.length).join('|') + ')', 'gu');
+    const hits = (f, ws) => [...f.matchAll(rx(ws))];
+    const has = (f, ws) => ws.every(w => rx([w]).test(f));
+    const marked = (s, ws) => { let o = '', at = 0; hits(fold(s), ws).forEach(m => { o += esc(s.slice(at, m.index)) + '<mark>' + esc(s.slice(m.index, m.index + m[0].length)) + '</mark>'; at = m.index + m[0].length; }); return o + esc(s.slice(at)); };
+    const snip = (p, ws) => { const m = hits(p.f, ws)[0]; if (!m) return esc(p.x.slice(0, 110)) + '…';
+      let a = Math.max(0, m.index - 50), b = Math.min(p.x.length, m.index + 90);
+      if (a) a = p.x.indexOf(' ', a) + 1; if (b < p.x.length) b = Math.max(p.x.lastIndexOf(' ', b), m.index + m[0].length);
+      return (a ? '…' : '') + marked(p.x.slice(a, b), ws) + (b < p.x.length ? '…' : ''); };
+    let data = null, loading = null;
+    const load = () => loading || (loading = fetch(base + 'search.json?v=' + new Date().toISOString().slice(0, 10)).then(r => { if (!r.ok) throw 0; return r.json(); })
+      .then(j => { j.parts.forEach(p => { p.f = fold(p.x); p.ft = fold(p.t + ' ' + p.s); }); data = j; }).catch(() => { loading = null; throw 0; }));
+    async function run() {
+      const q = box.value.trim(), ws = words(q);
+      if (!ws.length) { body.classList.remove('finding'); res.hidden = true; res.innerHTML = ''; return; }
+      body.classList.add('finding'); res.hidden = false;
+      if (!data) { res.innerHTML = '<p>Searching…</p>'; try { await load(); } catch (e) { res.innerHTML = '<p>Couldn’t load the search. Try again.</p>'; return; } if (box.value.trim() !== q) return; }
+      const keys = data.keys.filter(k => k.w.some(w => has(fold(w), ws))).slice(0, 4);
+      const parts = data.parts.filter(p => has(p.f + ' ' + p.ft, ws)).map((p, i) => ({ p, i, n: hits(p.f, ws).length + (has(fold(p.t), ws) ? 100 : 0) })).sort((a, b) => b.n - a.n || a.i - b.i);
+      res.innerHTML = keys.map(k => `<div class="kr"><b>${marked(k.w[0], ws)}</b>${esc(k.m)}</div>`).join('')
+        + `<p>${parts.length ? 'Found in ' + parts.length + (parts.length === 1 ? ' part' : ' parts') + ' of the booklet' : keys.length ? 'Not in the reading.' : 'Nothing found for “' + esc(q) + '”. Check the spelling, or try one word.'}</p>`
+        + parts.map(({ p }) => `<a href="${esc(base + p.u)}"><small>${esc(p.n)}. ${esc(p.s)}</small><b>${marked(p.t, ws)}</b><span>${snip(p, ws)}</span></a>`).join('');
+      body.scrollTop = 0;
+    }
+    box.addEventListener('focus', () => load().catch(() => {})); box.addEventListener('input', run);
+    box.addEventListener('keydown', e => { if (e.key === 'Escape' && box.value) { e.stopPropagation(); box.value = ''; run(); }
+      if (e.key === 'Enter') { const a = res.querySelector('a'); if (a) a.click(); } });
+    // Opening a result: keep the search in the box, and light up the words in that part of the page.
+    const light = (id, q) => {
+      const art = $(id), ws = words(q); if (!art || !ws.length) return;
+      const rs = [], tw = document.createTreeWalker(art, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentNode.closest('p,blockquote,figcaption,h3,td,th') && !n.parentNode.closest('.act,.qa,.tmap') ? 1 : 2 });
+      while (tw.nextNode()) { const n = tw.currentNode; hits(fold(n.data), ws).forEach(m => { const r = document.createRange(); r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length); rs.push(r); }); }
+      if (window.Highlight && window.CSS && CSS.highlights) CSS.highlights.set('found', new Highlight(...rs));
+      const first = rs.find(r => !r.startContainer.parentNode.closest('h3')) || rs[0];
+      if (first) first.startContainer.parentNode.scrollIntoView({ block: 'center' });
+    };
+    res.addEventListener('click', e => { const a = e.target.closest('a'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      const to = new URL(a.href), id = to.hash.slice(1), here = to.pathname === location.pathname.replace(/index\.html$/, '');
+      if (here) { e.preventDefault(); light(id, box.value); }
+      else try { sessionStorage.setItem(FK, JSON.stringify([to.pathname, id, box.value])); } catch (x) {} });
+    let was = null; try { was = JSON.parse(sessionStorage.getItem(FK)); sessionStorage.removeItem(FK); } catch (e) {}
+    if (was && was[0] === location.pathname.replace(/index\.html$/, '')) { box.value = was[2]; run();
+      const go = () => setTimeout(() => light(was[1], was[2]), 550); if (document.readyState === 'complete') go(); else window.addEventListener('load', go); }
   })();
   // ---- click any picture or thinking map to zoom. Opens over the whole screen, also when the page sits inside
   // the year page's frame (the overlay is drawn in the top window when it is the same site).
