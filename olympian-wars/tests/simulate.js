@@ -1,13 +1,15 @@
 /* Thousands of automatic games: checks the rules never break and shows how balanced the gods are.
-   node olympian-wars/tests/simulate.js [games per table size] [once] [gods=2]   (once = Hades only once a game, gods = how many each) */
+   node olympian-wars/tests/simulate.js [games per table size] [gods=2]   (gods = how many each) */
 const OW = require('../rules.js'), AI = require('../players.js');
 const N = +process.argv[2] || 3000, pc = x => (100 * x).toFixed(1) + '%';
-const RULE = { hadesOnce: process.argv.includes('once'), hand: +(process.argv.find(x => /^gods=/.test(x)) || 'gods=3').slice(5) };
+const RULE = { hand: +(process.argv.find(x => /^gods=/.test(x)) || 'gods=3').slice(5) };
 let bad = 0, endless = 0; const must = (c, m) => { if (!c) { bad++; if (bad < 10) console.log('BROKEN', m); } };
 let seed = 7; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
 function whole(g) {   // the cards must always add up
   const all = g.s.deck.concat(...g.s.players.map(p => p.hand.concat(p.down))).sort().join();
-  must(all === g.s.gods.flatMap(x => Array(g.s.copies).fill(x)).sort().join(), 'cards'); must(g.s.players.every(p => p.obols >= 0 && p.hand.length + p.down.length === (g.s.opt.hand || 3)), 'counts');
+  const n = {}; all.split(',').forEach(x => { n[x] = (n[x] || 0) + 1; }); const c = g.s.copies, inn = OW.IDS.filter(x => x !== 'hades' && g.s.gods.includes(x));
+  must(inn.every(x => n[x] === c) && Object.keys(n).every(x => x === 'hades' || inn.includes(x)), 'cards'); must((n.hades || 0) <= c && g.s.deck.length >= 2, 'Hades cards, or the deck ran low');
+  const live = g.s.deck.concat(...g.s.players.map(p => p.hand)).filter(x => x === 'hades').length; must(live <= g.s.hades && (g.s.hades > 0) === g.s.gods.includes('hades'), 'Hades count'); must(g.s.players.every(p => p.obols >= 0 && p.hand.length + p.down.length === (g.s.opt.hand || 3)), 'counts');
 }
 function game(names, opt = {}) {
   let g = OW.create(names, Math.floor(rnd() * 4e9), opt.rule || RULE); const deal = g.s.players.map(p => p.hand.slice()), ev = []; let steps = 0, windows = 0, ph = '';
@@ -19,15 +21,26 @@ function game(names, opt = {}) {
     const v = g.view(p); must(!v.players.some(x => x.hand), 'leak');
     const no = opt.rule && opt.rule.out || []; must(!JSON.stringify([v.can, v.hand]).match(new RegExp('"(' + (no.join('|') || 'none') + ')"')), 'a god left out is offered');
     const m = opt.auto && rnd() < opt.auto ? g.auto(p) : AI.decide(v, names[p], rnd);
-    must(g.act(p, m), 'illegal ' + JSON.stringify(m) + ' in ' + g.s.phase); if (opt.check) { whole(g); if (rnd() < .05) g = OW.load(g.save()); }
-    ev.push(...g.take());
+    must(g.act(p, m), 'illegal ' + JSON.stringify(m) + ' in ' + g.s.phase); ev.push(...g.take()); if (opt.check) { whole(g); if (rnd() < .05) g = OW.load(g.save()); }
   }
   return { g, deal, ev, windows };
 }
 for (let i = 0; i < 1500; i++) game(['Odysseus', 'Cassandra', 'Ajax', 'Achilles', 'Penelope', 'Plain'].slice(0, 3 + i % 4), { check: 1, auto: i % 2 ? .2 : 0 });
 for (let i = 0; i < 1500; i++) {   // any 0 to 6 gods left out, any table size, 2 to 4 gods each
   const out = OW.IDS.slice().sort(() => rnd() - .5).slice(0, i % 11 % 7), n = 3 + i % 4, r = game(['Odysseus', 'Cassandra', 'Ajax', 'Achilles', 'Penelope', 'Plain'].slice(0, n), { check: 1, auto: i % 3 ? 0 : .2, rule: { out, hand: 2 + i % 7 % 3 } });
-  if (r) must(r.g.s.gods.length === 13 - out.length && !r.ev.some(e => out.includes(e.god)), 'left-out god turned up');
+  if (r) must(r.g.s.gods.length + (r.g.s.hades || out.includes('hades') ? 0 : 1) === 13 - out.length && r.ev.filter(e => e.e === 'risen').length === (out.includes('hades') ? 0 : r.g.s.copies - r.g.s.hades) && !r.ev.some(e => out.includes(e.god)), 'left-out god turned up');
+}
+{   // Hades: each card works once. A true claim, a bluff with a Hades in the deck and a bluff with one only in a hand must look the same to the table
+  const run = (mine, theirs) => {
+    const g = OW.create(['A', 'B', 'C'], 5), s = g.s, pool = s.gods.flatMap(x => Array(s.copies).fill(x)), get = x => pool.splice(pool.indexOf(x), 1)[0];
+    [mine, theirs, ['ares', 'dionysus', 'hermes']].forEach((h, i) => { s.players[i].hand = h.map(get); }); s.players[0].down = [get('hera')]; s.deck = pool; s.open = null; g.take();
+    const say = []; const claim = p => { s.phase = 'turn'; s.wait = [p]; s.turn = p; s.act = null; must(g.act(p, { play: 'hades' }), 'Hades refused'); s.wait.slice().forEach(q => g.act(q, { a: 'pass' })); say.push(...g.take()); };
+    claim(0); return { g, s, claim, say, pub: () => JSON.stringify(say.filter(e => e.to === undefined)) + s.deck.length };
+  };
+  const real = run(['hades', 'zeus'], ['demeter', 'athena', 'apollo']), deck = run(['zeus', 'poseidon'], ['demeter', 'athena', 'apollo']), held = run(['zeus', 'poseidon'], ['hades', 'hades', 'apollo']);
+  must(real.pub() === deck.pub() && deck.pub() === held.pub(), 'the table can tell a Hades bluff from the truth'); must([real, deck, held].every(r => r.s.hades === 1 && r.s.players[0].hand.length === 3 && !r.s.players[0].down.length), 'Hades cards after one use');
+  must(real.say.some(e => e.e === 'hadesLeft' && e.to === 0 && e.mine) && !deck.say.some(e => e.e === 'hadesLeft') && held.say.some(e => e.e === 'hadesLeft' && e.to === 1 && !e.mine), 'who is told');
+  held.s.players[2].down = ['demeter']; held.s.deck.splice(held.s.deck.indexOf('demeter'), 1); held.claim(2); must(held.s.hades === 0 && !held.s.gods.includes('hades') && !JSON.stringify([held.s.deck, held.s.players.map(p => p.hand)]).includes('hades') && held.g.view(held.s.turn).can.play.hades === undefined, 'Hades gone after two');
 }
 for (const hand of [2, 3, 4]) for (const call of ['block', 'attack']) {   // the two ways to lose two gods to one Zeus: a block that is a lie, or wrongly calling the attack
   const g = OW.create(['A', 'B', 'C'], 5, { hand }), s = g.s, pool = s.gods.flatMap(x => Array(s.copies).fill(x)), get = x => pool.splice(pool.indexOf(x), 1)[0];

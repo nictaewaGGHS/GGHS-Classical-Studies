@@ -14,7 +14,7 @@
     zeus: { n: 1, name: 'Zeus', title: 'God of thunder', power: 'Thunder strike', cost: 3, text: 'Pay 3 obols and assassinate a god.', aim: 1, kill: 1 },
     hera: { n: 2, name: 'Hera', title: 'Goddess of marriage', power: 'Wedding gift', text: 'Three random players each pay you 1 obol.', coins: 1 },
     poseidon: { n: 3, name: 'Poseidon', title: 'God of the sea', power: 'Tidal wave', text: 'One player must return all their obols.', aim: 1, coins: 1 },
-    hades: { n: 4, name: 'Hades', title: 'God of the underworld', power: 'Katabasis', text: 'Resurrect one of your fallen gods. Shuffle it into the deck and draw a new god.' },
+    hades: { n: 4, name: 'Hades', title: 'God of the underworld', power: 'Katabasis', text: 'Swap a fallen god for a new one from the deck. This Hades then leaves the game.' },
     apollo: { n: 5, name: 'Apollo', title: 'God of prophecy', power: 'Consult the oracle', text: 'Look at the top two cards of the deck. You may swap one.' },
     athena: { n: 6, name: 'Athena', title: 'Goddess of wisdom', power: 'Strategic planning', text: 'Block only: send Zeus or Ares on to a random other player.', guard: 1 },
     hermes: { n: 7, name: 'Hermes', title: 'Messenger god', power: 'Divine courier', text: 'Name a player to miss their next turn.', aim: 1 },
@@ -35,17 +35,28 @@
   // Which gods can answer this one: the same god, plus the two defenders.
   const blockers = god => [god].concat(GODS[god].kill ? ['athena'] : [], GODS[god].coins ? ['hephaestus'] : []);
 
-  // Two of each god, or more when gods are left out and there would not be enough to deal and still leave a deck.
-  const copies = (gods, players, hand) => Math.max(2, Math.ceil((players * (hand || HAND) + 2) / gods));
+  // Two of each god, or more when there would not be enough to deal and still leave a deck after every Hades has gone.
+  const copies = (gods, players, hand) => Math.max(2, Math.ceil((players * (hand || HAND) + 2) / (gods - 1)));
 
   function make(s) {
     if (!s.gods) { s.gods = IDS.filter(g => g !== 'artemis'); s.copies = 2; }   // a game saved before Artemis was added
+    if (s.hades === undefined) s.hades = s.gods.includes('hades') ? s.copies : 0;   // how many more times Hades can be used, by anyone
     const guards = god => blockers(god).filter(g => s.gods.includes(g));
     let out = [];
     const P = s.players;
     const rnd = () => { let t = s.seed = (s.seed + 0x6D2B79F5) | 0; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
     const int = n => Math.floor(rnd() * n), pick = a => a[int(a.length)];
     const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = int(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    const draw = () => s.deck.shift() || pick(s.gods);   // the deck should never run out, but a game must not stop if it does
+    /* Each Hades card works once and then leaves the game. After a true claim it is the player's own card. After a bluff that
+       nobody called, one leaves the deck, or else somebody's hand. Only the player whose card changes is told, and the deck
+       ends up the same size either way, so the table can't tell a true claim from a bluff. */
+    const live = () => s.deck.includes('hades') || P.some(x => x.hand.includes('hades'));
+    function hadesLeaves(by, swaps) {
+      const i = s.deck.indexOf('hades'), who = P[by].hand.includes('hades') ? by : i >= 0 ? -1 : P.findIndex(x => x.hand.includes('hades'));
+      if (who < 0) { if (i >= 0) s.deck.splice(i, 1); return; }
+      const h = P[who].hand; const got = draw(); h[h.indexOf('hades')] = got; P[who].shown = P[who].shown.filter(g => g !== 'hades'); swaps.push({ to: who, got, mine: who === by });
+    }
     // every event carries the table as everyone could see it at that moment, so the screen can show things in order
     const table = () => P.map(x => ({ name: x.name, cards: x.hand.length, down: x.down.slice(), obols: x.obols, skip: !!x.skip, out: !!x.out, shown: x.shown.slice(), claims: x.claims.slice(), caught: x.caught || 0, proved: x.proved || 0, place: x.place }));
     const say = (e, d) => out.push(Object.assign({ e, table: table() }, d));
@@ -68,7 +79,6 @@
       if (c.guard) return 'Only for blocking';
       if ((c.cost || 0) > me.obols) return `Costs ${c.cost} obols`;
       if (id === 'hades' && !me.down.length) return 'None of your gods have fallen';
-      if (id === 'hades' && s.opt.hadesOnce && me.risen) return 'Only once a game';
       if (['hera', 'poseidon', 'artemis', 'aphrodite'].includes(id) && !others(p).some(i => P[i].obols)) return 'Nobody has any obols';
       return '';
     }
@@ -159,8 +169,10 @@
         if (a.god === 'demeter') { P[a.by].obols += 3; say('gain', { p: a.by, n: 3 }); }
         if (a.god === 'hades') {
           const me = P[a.by], back = me.down.pop(); if (!back) return;
-          s.deck.push(back); shuffle(s.deck); const got = s.deck.shift(); me.hand.push(got); me.claims = []; me.risen = true;
-          say('risen', { p: a.by, god: back }); say('drew', { p: a.by, god: got, to: a.by });
+          s.deck.push(back); shuffle(s.deck); s.hades--; const swaps = []; hadesLeaves(a.by, swaps);
+          if (!s.hades) { for (let n = 9; n && live(); n--) hadesLeaves(a.by, swaps); s.gods = s.gods.filter(g => g !== 'hades'); P.forEach(x => { x.claims = x.claims.filter(g => g !== 'hades'); }); }
+          const got = draw(); me.hand.push(got); me.claims = [];
+          say('risen', { p: a.by, god: back, left: s.hades }); swaps.forEach(x => say('hadesLeft', x)); say('drew', { p: a.by, god: got, to: a.by });
         }
         if (a.god === 'apollo') { say('looks', { p: a.by }); wait('apollo', [a.by]); }
       }
@@ -310,7 +322,7 @@
 
     function view(p) {
       const a = s.act, o = s.open, mine = s.wait.includes(p), v = {
-        me: p, phase: s.phase, wait: s.wait.slice(), turn: s.turn, count: s.count, deck: s.deck.length, gods: s.gods.slice(), copies: s.copies, winner: s.winner, forced: mine && s.phase === 'turn' ? s.forced : null,
+        me: p, phase: s.phase, wait: s.wait.slice(), turn: s.turn, count: s.count, deck: s.deck.length, gods: s.gods.slice(), copies: s.copies, hades: s.hades, winner: s.winner, forced: mine && s.phase === 'turn' ? s.forced : null,
         hand: p >= 0 ? P[p].hand.slice() : [],
         players: table(), lies: s.phase === 'over' ? P.map(x => x.lies || 0) : null,
         act: a && { by: a.by, god: a.god, targets: a.targets.slice(), dice: a.dice, common: !!a.common, proven: !!a.proven, answers: JSON.parse(JSON.stringify(a.answers || {})), block: a.block && { p: a.block.p, god: a.block.god, last: !!a.block.last }, redirect: a.redirect && Object.assign({}, a.redirect) },
@@ -330,7 +342,7 @@
     return { s, act, auto, view, waiting: () => s.wait.slice(), take: () => { const o = out; out = []; return o; }, save: () => JSON.stringify(s) };
   }
 
-  // opt.hadesOnce: each player may resurrect only once a game (off = Nic's rules). opt.obols: how many to start with. opt.hand: gods each, 2 to 4 (3 if not given)
+  // opt.obols: how many to start with. opt.hand: gods each, 2 to 4 (3 if not given)
   // opt.out: gods left out of this game, such as ['athena']
   const create = (names, seed, opt) => { let gods = IDS.filter(g => !((opt || {}).out || []).includes(g)); if (gods.length < LEAST) gods = IDS.slice(); return make({ gods, copies: copies(gods.length, names.length, (opt || {}).hand), opt: opt || {}, seed: seed === undefined ? (Math.random() * 4294967296) | 0 : seed | 0, count: 0, todo: [], wait: [], players: names.map(name => ({ name, hand: [], down: [], obols: opt && opt.obols >= 0 ? opt.obols : START, shown: [], claims: [] })) }); };
   root.OW = { GODS, COMMON, IDS, LEAST, card, blockers, copies, create, load: json => make(JSON.parse(json)) };

@@ -9,8 +9,7 @@
     { id: 'pause', name: 'Seconds between moves', normal: 2, min: 1, max: 8, note: 'How long each result stays up so everyone can read it.' },
     { id: 'players', name: 'Players at a table', normal: 4, min: 3, max: 6, next: 1, note: 'From 3 to 6. More players means a longer game.' },
     { id: 'hand', name: 'Gods each player starts with', normal: 3, min: 2, max: 4, next: 1, note: 'It can be 2, 3 or 4. With 4 players, 2 gods is about 8 turns, 3 is about 25 and 4 is nearly 60.' },
-    { id: 'obols', name: 'Obols to start with', normal: 4, min: 1, max: 10, next: 1, note: 'Zeus costs 3 and Divine Wrath costs 5.' },
-    { id: 'hadesOnce', name: 'Hades only once a game', kind: 'tick', normal: false, next: 1, note: 'Each player can bring back one god, not more.' }
+    { id: 'obols', name: 'Obols to start with', normal: 4, min: 1, max: 10, next: 1, note: 'Zeus costs 3 and Divine Wrath costs 5.' }
   ];
   // Which gods stop this one, for the line at the bottom of its card.
   const stops = g => { const c = OW.GODS[g]; if (g === 'hephaestus') return 'Only a shield'; return c.aim || c.kill || c.coins || g === 'athena' ? 'Blocked by ' + OW.blockers(g).map(x => OW.GODS[x].name).join(' or ') : 'Can’t be blocked'; };
