@@ -15,8 +15,9 @@
   // ---- where the class is up to (node path on every page, cards on the unit home)
   fetch(SERVER + '?track=1').then(r => r.json()).then(j => {
     const t = j && j.track && j.track[UP.year]; if (!t || t.unit !== UP.unit) return;
-    const s = Number(t.step) || 0, nodes = document.querySelectorAll('.node[data-i], .ncard[data-i]');
-    nodes.forEach(n => { const i = +n.dataset.i; n.classList.add(i < s ? 'done' : i === s ? 'now' : 'next'); if (i === s) n.title = 'Your class is here'; });
+    const s = Number(t.step) || 0, nodes = document.querySelectorAll('.node[data-i], .ncard[data-i], .cm-sec[data-i]');
+    nodes.forEach(n => { const i = +n.dataset.i; n.classList.add(i < s ? 'done' : i === s ? 'now' : 'next'); if (i === s) n.title = 'Your class is here';
+      const em = i === s && n.querySelector('.cm-nm em'); if (em) em.textContent = 'Your class is here'; });
     const hl = $('hereline'); if (hl) hl.textContent = s >= UP.nodes.length ? 'Your class has finished this unit.' : 'Your class is up to: ' + UP.nodes[s].n + '. ' + UP.nodes[s].title;
   }).catch(() => {});
 
@@ -32,6 +33,8 @@
         li.querySelector('.ck').textContent = l ? '✓' : '✗'; li.querySelector('.ck').setAttribute('aria-label', l ? 'Sent' : 'Not sent');
         li.querySelector('.cks').textContent = !l ? 'Not sent yet' : 'Sent ' + when(l.time) + (fb ? ' · feedback: ' + (fb.mark || 'comment') : '');
       });
+      document.querySelectorAll('.cm-sec[data-p]').forEach(li => { const on = subs.some(x => String(x.page) === li.dataset.p), c = li.querySelector('.cm-n');
+        li.classList.toggle('sent', on); if (on) c.title = 'Answers sent'; else c.removeAttribute('title'); });
       $('ckmsg').textContent = n + ' of ' + box.querySelectorAll('li[data-p]').length + ' sections sent.';
     } catch (e) { $('ckmsg').textContent = 'Couldn’t load your checklist: ' + e.message; }
   }
@@ -157,6 +160,82 @@
   }));
   // Keep the class tracker node for this page in view on narrow screens.
   const on = document.querySelector('.node.on'); if (on && on.scrollIntoView) { const nin = on.parentNode; nin.scrollLeft = on.offsetLeft - nin.clientWidth / 2 + on.clientWidth / 2; }
+  // ---- course menu at the side (units with an @menu line in pages.txt): click a unit to open its sections, click a section to open its parts
+  const CM = $('cmenu');
+  if (CM) (() => {
+    const body = $('cm-body'), tog = CM.querySelector('.cm-toggle'), row = CM.parentNode, inLms = window.parent !== window;
+    const root = new URL(UP.page ? '../../../' : '../../', location.href).href, OFF = 'up_menu_off';
+    const narrow = () => window.innerWidth < 900;
+    let off = false; try { off = localStorage.getItem(OFF) === '1'; } catch (e) {}
+    const show = open => { row.classList.toggle('menu-off', !open); tog.setAttribute('aria-expanded', open); place(); };
+    tog.addEventListener('click', () => { const open = row.classList.contains('menu-off'); show(open);
+      if (!narrow()) { off = !open; try { localStorage.setItem(OFF, off ? '1' : '0'); } catch (e) {} } });
+    CM.addEventListener('keydown', e => { if (e.key === 'Escape' && narrow()) { show(false); tog.focus(); } });
+    CM.addEventListener('click', e => {
+      const t = e.target.closest('.cm-t');
+      if (t) { const box = $(t.getAttribute('aria-controls')), open = !box.classList.contains('open');
+        box.classList.toggle('open', open); t.setAttribute('aria-expanded', open);
+        const li = t.parentNode; if (open && li.dataset.u && li.dataset.u !== UP.unit) fill(li.dataset.u, box);
+        return; }
+      const a = e.target.closest('a'); if (!a) return;
+      if (narrow()) show(false);
+      // Another unit's page, from inside the year page: open that unit's tab at that page.
+      if (a.dataset.u && inLms && !e.ctrlKey && !e.metaKey && !e.shiftKey) try {
+        const T = window.parent; if (!T.COURSES) return;
+        e.preventDefault(); e.stopPropagation(); localStorage.setItem('emb:' + a.dataset.u, a.href); T.location.hash = a.dataset.u; T.scrollTo(0, 0);
+      } catch (x) { location.href = a.href; }
+    });
+    // Another unit's sections come from its own task list, read the first time it is opened.
+    const got = {};
+    window.courseUnit = (id, f) => { got[id] = f; };
+    function fill(id, box) {
+      if (got[id]) return;
+      const inn = box.firstElementChild, sc = document.createElement('script');
+      const fail = () => { sc.remove(); inn.innerHTML = '<p class="cm-wait">Couldn’t load this unit. Close it and try again.</p>'; };
+      sc.src = root + 'units/' + id + '/tasks.js'; sc.onerror = fail;
+      sc.onload = () => { const f = got[id]; if (!f || !f.pages) { fail(); return; }
+        inn.innerHTML = '<div class="cm-parts">' + f.pages.map(p => `<a data-u="${esc(id)}" href="${esc(root + f.site + p.url)}">${esc(p.name)}</a>`).join('') + '</div>'; };
+      document.head.appendChild(sc);
+    }
+    // Keep the menu on screen while the page scrolls. On its own the page uses position: sticky. Inside the year page the
+    // frame is as tall as its page and the year page does the scrolling, so the menu is moved to match.
+    const full = () => { try { return !!window.parent.document.fullscreenElement; } catch (e) { return false; } };
+    const parts = [...document.querySelectorAll('article.sec[id], .send[id]')];
+    function place() {
+      let top = 0, vh = window.innerHeight; const own = !inLms || full();
+      if (!own) try { const r = window.frameElement.getBoundingClientRect(); top = Math.max(0, -r.top); vh = Math.min(window.parent.innerHeight, r.bottom) - Math.max(0, r.top); } catch (e) {}
+      const rr = row.getBoundingClientRect();
+      // Standalone: the header above takes room until it has scrolled away.
+      const seen = own ? Math.max(0, rr.top) : Math.max(0, rr.top - top);
+      const gap = narrow() ? 8 : 16;
+      body.style.maxHeight = Math.max(180, vh - seen - tog.offsetHeight - gap * 2 - 8) + 'px';
+      const y = own ? 0 : Math.max(0, Math.min(top - rr.top, rr.height - CM.offsetHeight));
+      CM.style.transform = y ? 'translateY(' + y + 'px)' : '';
+      // Mark the part being read.
+      let cur = ''; parts.forEach(p => { if (p.getBoundingClientRect().top - (own ? 0 : top) < 160) cur = p.id; });
+      CM.querySelectorAll('.cm-sec.here a').forEach(a => a.classList.toggle('on', (a.dataset.s || '') === cur));
+    }
+    let tick = 0; const later = () => { if (!tick) tick = requestAnimationFrame(() => { tick = 0; place(); }); };
+    window.addEventListener('scroll', later, { passive: true }); window.addEventListener('resize', later);
+    if (inLms) try { const T = window.parent, w = () => later();
+      T.addEventListener('scroll', w, { passive: true }); T.addEventListener('resize', w);
+      window.addEventListener('pagehide', () => { T.removeEventListener('scroll', w); T.removeEventListener('resize', w); });
+    } catch (e) {}
+    if (window.ResizeObserver) new ResizeObserver(later).observe(row);
+    let wasNarrow = narrow();
+    window.addEventListener('resize', () => { if (narrow() !== wasNarrow) { wasNarrow = narrow(); show(!wasNarrow && !off); } });
+    show(!wasNarrow && !off);
+    // Open with this unit's name at the top, or this section when it is too far down to see both.
+    const mine = CM.querySelector('.cm-unit.mine'), here = CM.querySelector('.cm-sec.here'), y = e => e.getBoundingClientRect().top;
+    if (mine) body.scrollTop = here && y(here) - y(mine) > body.clientHeight / 2 ? y(here) - y(body) - 70 : y(mine) - y(body);
+    // Pictures push the page down as they load, and inside the year page the frame only gets its full height after loading,
+    // so go to the chosen part again once everything is in.
+    const to = location.hash && document.getElementById(location.hash.slice(1));
+    if (to) {
+      if (inLms) history.replaceState(null, '', location.pathname + location.search);
+      if (!inLms || /\/units\//.test(document.referrer)) window.addEventListener('load', () => setTimeout(() => to.scrollIntoView({ block: 'start' }), inLms ? 450 : 50));
+    }
+  })();
   // ---- click any picture or thinking map to zoom. Opens over the whole screen, also when the page sits inside
   // the year page's frame (the overlay is drawn in the top window when it is the same site).
   const zoomImgs = document.querySelectorAll('main img, .pic img, .tmap img, .hero img, article img');

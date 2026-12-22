@@ -10,7 +10,7 @@ units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y1
 import html, json, random, re, sys
 from pathlib import Path
 
-V = 9  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 10  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -60,6 +60,8 @@ def parse(text):
             unit.setdefault('glossary', []).extend(split2(line[10:])); continue
         if line.startswith('@button '):
             unit['button'] = line[8:].strip(); continue
+        if line.startswith('@menu '):  # click-to-open course menu at the side: every unit of the year, in teaching order
+            unit['menu'] = [tuple(x.strip() for x in m.split(' = ', 1)) for m in split2(line[6:])]; continue
         if line.startswith('@intro '):
             unit['intro'] = line[7:].strip(); continue
         if line.startswith('@booklet '):
@@ -273,6 +275,48 @@ def checklist(unit, sections, here, prefix):
                 f'<a href="{prefix}{s["slug"]}/">{num(s["n"])} {inline(s["title"])}</a><span class="cks">Not sent yet</span></li>' for s in sections) + '</ol></section>')
 
 
+def course_menu(unit, sections, here, prefix):
+    """@menu: the click-to-open course menu. This unit opens into its sections, and a section into its parts.
+    The year's other units are filled in from their own tasks.js when they are clicked (unit-pages.js)."""
+    if not unit.get('menu'):
+        return ''
+    chev = '<span class="cm-ch" aria-hidden="true"></span>'
+
+    def box(key, inner, is_open):
+        return f'<div class="cm-box{" open" if is_open else ""}" id="cm-{key}"><div class="cm-in">{inner}</div></div>'
+
+    def section(i, s):
+        on, url, k = s['n'] == here, f'{prefix}{s["slug"]}/', 0
+        links = [f'<a href="{url}">Start of section</a>']
+        for part in s['parts']:
+            subs = [it for kw, it in part['items'] if kw == 'sub']
+            if part['title'] and subs:
+                links.append(f'<span class="cm-lab">{inline(part["title"])}</span>')
+            for it in subs:
+                k += 1  # same numbering as the s1, s2... ids on the page
+                links.append(f'<a href="{url}#s{k}" data-s="s{k}">{inline(it["title"])}</a>')
+        links.append(f'<a href="{url}#send" data-s="send">Send my answers</a>')
+        return (f'<li class="cm-sec{" here" if on else ""}" data-i="{i}" data-p="{esc(unit["id"])}-{esc(s["slug"])}">'
+                f'<button type="button" class="cm-t" aria-expanded="{str(on).lower()}" aria-controls="cm-{s["slug"]}">'
+                f'<span class="cm-n">{esc(s["n"])}</span><span class="cm-nm">{inline(s["title"])}<em></em></span>{chev}</button>'
+                + box(s['slug'], f'<div class="cm-parts">{"".join(links)}</div>', on) + '</li>')
+
+    ns = [s['n'] for s in sections]
+    own = f'<a class="cm-home{"" if here else " on"}" href="{prefix or "./"}">Unit home</a>'
+    for b in unit['booklets']:
+        own += (f'<span class="cm-lab">{esc(b["name"])}: {esc(b["about"])}</span><ul>' + ''.join(
+            section(i, s) for i, s in enumerate(sections) if ns.index(b['from']) <= i <= ns.index(b['to'])) + '</ul>')
+    units = ''
+    for uid, name in unit['menu']:
+        mine = uid == unit['id']
+        units += (f'<li class="cm-unit{" mine" if mine else ""}" data-u="{esc(uid)}"><button type="button" class="cm-t" aria-expanded="{str(mine).lower()}" '
+                  f'aria-controls="cm-{esc(uid)}"><span class="cm-nm">{esc(name)}</span>{chev}</button>'
+                  + box(esc(uid), own if mine else '<p class="cm-wait">Loading…</p>', mine) + '</li>')
+    return (f'<aside class="cmenu" id="cmenu"><button type="button" class="cm-toggle" aria-expanded="true" aria-controls="cm-body">'
+            '<span aria-hidden="true">☰</span> <b>Course menu</b></button>'
+            f'<nav class="cm-body" id="cm-body" aria-label="Course menu"><p class="cm-year">{esc(unit["year"])}</p><ul>{units}</ul></nav></aside>')
+
+
 def head(title, depth, unit, extra=''):
     up = '../' * depth
     return (f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><script src="{up}gate.js?v=1"></script>'
@@ -330,9 +374,11 @@ def build(folder):
         nxt = sections[i + 1] if i + 1 < len(sections) else None
         pid = f'{unit["id"]}-{s["slug"]}'
         bk = s['booklet']
+        cm = course_menu(unit, sections, s['n'], '../')
+        menu_open, menu_close = ('<div class="withmenu">' + cm, '</div>') if cm else ('', '')
         page = (head(f'{s["n"]} {plain(s["title"])} · {unit["name"]}', depth, unit)
                 + f'<body class="up" data-n="{esc(s["n"])}">' + top(unit, depth, '../') + node_bar(unit, sections, s['n']) + '</header>'
-                + '<main class="wrap">'
+                + menu_open + '<main class="wrap">'
                 + f'<section class="hero"><p class="eyebrow">{esc(bk)} · Section {esc(s["n"])} · booklet pages {esc(s["pages"])}</p>'
                 + f'<h1>{num(s["n"])} {inline(s["title"])}</h1><p class="lead">{inline(s["tag"])}</p>'
                 + '<div class="how"><b>How this page works</b> Read each part and answer the short questions as you go (your answers save on this device). '
@@ -346,7 +392,7 @@ def build(folder):
                 + checklist(unit, sections, s['n'], '../')
                 + '<nav class="pn">' + (f'<a href="../{prev["slug"]}/">← {num(prev["n"])} {inline(prev["title"])}</a>' if prev else f'<a href="../">← {esc(unit["name"])} home</a>')
                 + (f'<a href="../{nxt["slug"]}/">{num(nxt["n"])} {inline(nxt["title"])} →</a>' if nxt else f'<a href="../">{esc(unit["name"])} home →</a>') + '</nav>'
-                + '</main>' + tail(unit, depth, pid, dict(meta, page=pid, n=s['n'], title=f'{num(s["n"])} {plain(s["title"])}')))
+                + '</main>' + menu_close + tail(unit, depth, pid, dict(meta, page=pid, n=s['n'], title=f'{num(s["n"])} {plain(s["title"])}')))
         out = folder / s['slug'] / 'index.html'
         out.parent.mkdir(exist_ok=True)
         out.write_text(page, encoding='utf-8')
@@ -366,8 +412,10 @@ def build(folder):
         elif kw == 'list':
             name, _, items = rest.partition(':')
             ass.append(f'<p><b>{inline(name)}</b></p><ul>{"".join(f"<li>{inline(x)}</li>" for x in split2(items))}</ul>')
+    cm = course_menu(unit, sections, None, '')
+    menu_open, menu_close = ('<div class="withmenu">' + cm, '</div>') if cm else ('', '')
     home = (head(f'{unit["name"]} · GGHS Classics', depth, unit)
-            + '<body class="up home">' + top(unit, depth, './') + '</header><main class="wrap">'
+            + '<body class="up home">' + top(unit, depth, './') + '</header>' + menu_open + '<main class="wrap">'
             + f'<section class="hero"><p class="eyebrow">{esc(unit["year"])} · {esc(unit["standard"])}</p><h1>{esc(unit["name"])}</h1>'
             + f'<p class="lead">{inline(unit.get("intro", ""))}</p><p class="here-line" id="hereline"></p>'
             + (pic(' | '.join(unit['cover']), '') if unit.get('cover') else '') + '</section>'
@@ -376,7 +424,7 @@ def build(folder):
             + f'<section class="focus" id="assessment"><p class="ak">{esc(unit.get("assess_label", "Your assessment"))}</p><h3>The Assessment</h3>{"".join(ass)}'
             + f'<p><a class="btn alt out" href="{"../" * depth}{esc(unit["back"])}" target="_top">{esc(unit.get("button", "Open the Assessment tab for your Doc"))}</a></p></section>'
             + glossary(unit)
-            + '</main>' + tail(unit, depth, unit['id'], dict(meta, page=None)))
+            + '</main>' + menu_close + tail(unit, depth, unit['id'], dict(meta, page=None)))
     (folder / 'index.html').write_text(home, encoding='utf-8')
     print(f'Built {len(sections)} pages + home in {folder}')
     for s in sections:
