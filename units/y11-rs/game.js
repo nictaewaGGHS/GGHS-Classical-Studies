@@ -63,7 +63,7 @@
     { id: 'm4', at: 'patricius', title: 'Into the old families',
       why: 'Marriage was arranged for influence and connection, and a patrician husband brings an ancient name (G3.2).',
       opts: [
-        { id: 'oldfat', bust: 'manoldfat', name: 'Appius', label: 'An old, fat patrician whose family tree goes back to Aeneas, and he will tell you every branch', bonus: 15, note: 'Husbands could be “considerably older” for political reasons (G3.4). He snores like a war elephant and has eaten all the dormice.' },
+        { id: 'oldfat', bust: 'manoldfat', name: 'Appius', label: 'An old, fat patrician whose family tree goes back to Aeneas, and he will tell you every branch', bonus: 9, note: 'Husbands could be “considerably older” for political reasons (G3.4). He snores like a war elephant and has eaten all the dormice.' },
         { id: 'widower', bust: 'manold', name: 'Servius', label: 'A patrician widower with six children who all need new sandals', bonus: 6, note: 'Sons to carry on the family were the point of marriage (G3.2). Good news: he already has plenty.' },
         { id: 'flamen', bust: 'manpriest', name: 'Quintus', label: 'The priest of Jupiter, who may not ride a horse or touch raw meat', bonus: 3, note: 'True rules for the flamen Dialis (Aulus Gellius 10.15), and he cannot divorce. You are doing all the cooking, forever.' }
       ] },
@@ -72,14 +72,14 @@
       opts: [
         { id: 'stay', bust: 'man', name: 'Your husband', label: 'Stay with your husband and win a name for fides', bonus: 3, note: 'Pliny praised a wife who was a model of pietas and loved her husband (Letters 4.19). Your rivals call you boring. He calls you sensible.' },
         { id: 'twice', bust: 'manold', name: 'Gnaeus', label: 'A former consul three times your age, who has been married four times', bonus: 6, note: 'Political marriages could be short. His last four wives send you a sympathy card.' },
-        { id: 'nephew', bust: 'manwreath', name: 'Drusus', label: 'The emperor’s spoilt nephew, who throws grapes at the slaves. The emperor has not asked you; he has told you', bonus: 15, note: 'Augustus made Tiberius divorce the wife he loved to marry Julia, so say yes. Huge dignitas. Every dinner ends in a tantrum.' }
+        { id: 'nephew', bust: 'manwreath', name: 'Drusus', label: 'The emperor’s spoilt nephew, who throws grapes at the slaves. The emperor has not asked you; he has told you', bonus: 9, note: 'Augustus made Tiberius divorce the wife he loved to marry Julia, so say yes. Huge dignitas. Every dinner ends in a tantrum.' }
       ] },
     { id: 'm6', at: 'consul', title: 'Your daughter’s turn',
       why: 'Now you choose a husband for your daughter. Catullus says a bride’s mother owns a third of the choice (G3.2), and Pliny helped his friends pick sons-in-law (G3.4).',
       opts: [
         { id: 'scholar', bust: 'mancurly', name: 'Fuscus', label: 'A young patrician who is “scholarly, well read and eloquent”', bonus: 3, note: 'Pliny’s words about Fuscus Salinator (Letters 6.26). He will bore your dinner guests, but beautifully.' },
         { id: 'general', bust: 'manbeard', name: 'Marcus', label: 'A general with a triumph, three scars and no small talk', bonus: 6, note: 'Military glory brings auctoritas (2.2). He salutes your daughter at breakfast.' },
-        { id: 'oldsen', bust: 'manoldfat', name: 'Gaius', label: 'A very old, very rich, very grumpy senator, for the inheritance', bonus: 15, note: 'The booklet says husbands could be “considerably older” (G3.4). Your daughter is not amused, and neither are his nephews.' }
+        { id: 'oldsen', bust: 'manoldfat', name: 'Gaius', label: 'A very old, very rich, very grumpy senator, for the inheritance', bonus: 9, note: 'The booklet says husbands could be “considerably older” (G3.4). Your daughter is not amused, and neither are his nephews.' }
       ] }
   ];
   // Drawn marble portrait busts (original drawings, not photos of real people). Hairstyles follow Roman fashions.
@@ -204,11 +204,12 @@
       + (ri === 0 ? `<div class="dg-m"><h3>No prospects</h3><p class="why" style="margin:0">A slave cannot marry under Roman law: the best you can hope for is contubernium, an unofficial union that your master can break up by selling one of you (3.1–3.3). Earn your freedom first.</p></div>` : '')
       + MARRY.map(m => {
           const need = RANKS.find(x => x.id === m.at), ok = RANKS.indexOf(need) <= ri, got = m.opts.find(o => o.id === pk[m.id]);
+          const hi = Math.max(...m.opts.map(o => o.bonus)), lo = Math.min(...m.opts.map(o => o.bonus));  // labels are relative to the set
           return `<div class="dg-m${ok ? '' : ' locked'}" id="dg-${m.id}"><h3>${esc(m.title)}${ok ? '' : ' <span class="lk">🔒 Locked</span>'}</h3>`
             + (ok ? `<p class="why">${esc(m.why)}</p>` : `<p class="why lkw">These husbands open when you reach <b>${esc(need.name)}</b> (${need.at} dignitas). Want a look now? Use <a href="#dg-try">Try it</a>.</p>`)
             + (got ? `<div class="chosen${justPicked === m.id ? ' just' : ''}"><span class="bz">${bust(got.bust)}</span><span>${justPicked === m.id ? `<span class="wed">💍 Married! +${got.bonus} dignitas${preview != null ? ' (pretend)' : ''}</span>` : ''}<b>${esc(got.name)}</b> · ${esc(got.label)} (+${got.bonus})<small>${esc(got.note)}</small>`
               + (preview != null ? `<button type="button" class="undo" data-undo="${m.id}">Undo (Try it only)</button>` : '') + `</span></div>`
-              : `<div class="dg-opts">` + m.opts.map(o => `<button type="button" data-m="${m.id}" data-o="${o.id}"${ok ? '' : ' disabled title="Locked: opens at ' + esc(need.name) + '"'}><span class="bz">${bust(o.bust)}</span><b>${esc(o.name)}</b><span>${esc(o.label)}</span><em class="b${o.bonus >= 8 ? 'hi' : o.bonus >= 3 ? 'mid' : 'lo'}">+${o.bonus} dignitas${o.bonus >= 8 ? ' · most status' : o.bonus <= 1 ? ' · least status' : ''}</em></button>`).join('') + `</div>`)
+              : `<div class="dg-opts">` + m.opts.map(o => `<button type="button" data-m="${m.id}" data-o="${o.id}"${ok ? '' : ' disabled title="Locked: opens at ' + esc(need.name) + '"'}><span class="bz">${bust(o.bust)}</span><b>${esc(o.name)}</b><span>${esc(o.label)}</span><em class="b${o.bonus === hi ? 'hi' : o.bonus === lo ? 'lo' : 'mid'}">+${o.bonus} dignitas${o.bonus === hi ? ' · most status' : o.bonus === lo ? ' · least status' : ''}</em></button>`).join('') + `</div>`)
             + `</div>`;
         }).join('')
       + `</section>`
