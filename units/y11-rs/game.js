@@ -90,7 +90,7 @@
 
   // ---- look
   const css = `
-.dg-strip{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:#140e0b;color:#f3ecdc;border-radius:14px;padding:12px 18px;margin:14px 0;font:16px/1.4 Arial,sans-serif}
+.dg-strip{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:#140e0b;color:#f3ecdc;border-radius:14px;padding:10px 16px;margin:14px 0 6px;border:2px solid #cf7a3c;font:16px/1.4 Arial,sans-serif}
 .dg-strip .dg-s{width:46px;height:46px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font:400 22px Georgia,serif;background:radial-gradient(circle at 35% 30%,#f2c48f,#cf7a3c 65%);color:#140e0b;border:2px solid #f3ecdc}
 .dg-strip b{font:400 21px Georgia,serif;color:#e08a4c}.dg-strip .dg-bar{flex:1;min-width:140px;height:10px;background:#3a2e26;border-radius:99px;overflow:hidden}.dg-strip .dg-bar i{display:block;height:100%;background:#cf7a3c}
 .dg-strip a{color:#140e0b;background:#cf7a3c;border-radius:999px;padding:6px 14px;font-weight:700;text-decoration:none;white-space:nowrap}
@@ -119,8 +119,9 @@
 
   // ---- the strip on every Roman Society page (under the page title)
   function stripEl() {
+    // At the very top of the page (above the title), so it is on screen without scrolling.
     const hero = document.querySelector('main section.hero'); if (!hero) return null;
-    let el = $('dg-strip'); if (!el) { el = document.createElement('div'); el.id = 'dg-strip'; el.className = 'dg-strip'; hero.insertAdjacentElement('afterend', el); }
+    let el = $('dg-strip'); if (!el) { el = document.createElement('div'); el.id = 'dg-strip'; el.className = 'dg-strip'; hero.insertAdjacentElement('beforebegin', el); }
     return el;
   }
   // No score to show (not signed in, or the server didn't answer): the strip still shows, with the way in.
