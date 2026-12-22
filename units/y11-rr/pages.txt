@@ -5,13 +5,11 @@
 # Line types:  ==  part heading (a lesson inside a section)   ## subsection | booklet page
 #   p  reading      q  question (answer box, sent to the teacher with the page)      >  source | citation | text
 #   sort / order / match  practice activities (not sent)     recall  q = a ;; q = a     sum  summary questions (sent)
-#   @menu  unit id = name ;; ...  the click-to-open course menu at the side (leave the line out for no menu).
 #   focus  the booklet's Assessment focus box.  _word_ = italics.
 
 @unit y11-rr | Roman Religion | Year 11 | US 8993 Describe a Social Institution | y11/#t2/y11-rr/assessment
 @cover temple-cover.jpg | A Roman temple, from the cover of your booklet
 @intro Religion in ancient Rome, from beliefs and gods to prayer, sacrifice, divination, and public and private religion. These pages follow your two booklets section by section, with the same numbers. Read each part, answer the short questions as you go, then send your answers to your teacher at the bottom of the page. The extended writing for your assessment stays in your Google Doc.
-@menu y11-rs = Roman Society ;; y11-ss = Spartan Society ;; y11-rr = Roman Religion ;; y11-cm = Creation Myth ;; y11-ar = Argonautika ;; y11-gm = Gender and Myth
 @booklet Booklet 1 | Religion and Beliefs; Religious Practice | 1-6
 @booklet Booklet 2 | Public and Private Religion | 7-8
 

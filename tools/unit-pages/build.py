@@ -10,7 +10,7 @@ units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y1
 import html, json, random, re, sys
 from pathlib import Path
 
-V = 10  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 11  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -60,8 +60,6 @@ def parse(text):
             unit.setdefault('glossary', []).extend(split2(line[10:])); continue
         if line.startswith('@button '):
             unit['button'] = line[8:].strip(); continue
-        if line.startswith('@menu '):  # click-to-open course menu at the side: every unit of the year, in teaching order
-            unit['menu'] = [tuple(x.strip() for x in m.split(' = ', 1)) for m in split2(line[6:])]; continue
         if line.startswith('@intro '):
             unit['intro'] = line[7:].strip(); continue
         if line.startswith('@booklet '):
@@ -276,9 +274,11 @@ def checklist(unit, sections, here, prefix):
 
 
 def course_menu(unit, sections, here, prefix):
-    """@menu: the click-to-open course menu. This unit opens into its sections, and a section into its parts.
+    """The click-to-open course menu (units/menus.json). This unit opens into its sections, and a section into its parts;
+    a long unit has a level for each booklet as well. A topic (y13-id-ovid) sits inside its unit (y13-id).
     The year's other units are filled in from their own tasks.js when they are clicked (unit-pages.js)."""
-    if not unit.get('menu'):
+    menu = json.loads((Path(__file__).resolve().parents[2] / 'units' / 'menus.json').read_text(encoding='utf-8')).get(unit['id'].split('-')[0])
+    if not menu:
         return ''
     chev = '<span class="cm-ch" aria-hidden="true"></span>'
 
@@ -302,14 +302,25 @@ def course_menu(unit, sections, here, prefix):
                 + box(s['slug'], f'<div class="cm-parts">{"".join(links)}</div>', on) + '</li>')
 
     ns = [s['n'] for s in sections]
-    own = f'<a class="cm-home{"" if here else " on"}" href="{prefix or "./"}">Unit home</a>'
-    for b in unit['booklets']:
-        own += (f'<span class="cm-lab">{esc(b["name"])}: {esc(b["about"])}</span><ul>' + ''.join(
-            section(i, s) for i, s in enumerate(sections) if ns.index(b['from']) <= i <= ns.index(b['to'])) + '</ul>')
+    topic = not any(m['id'] == unit['id'] for m in menu)
+    own = (f'<span class="cm-lab">{esc(unit["name"].split(": ", 1)[-1])}</span>' if topic else '')
+    own += f'<a class="cm-home{"" if here else " on"}" href="{prefix or "./"}">{"Topic" if topic else "Unit"} home</a>'
+    long = len(sections) > 10 and len(unit['booklets']) > 1
+    for k, b in enumerate(unit['booklets']):
+        lo, hi = ns.index(b['from']), ns.index(b['to'])
+        rows = '<ul>' + ''.join(section(i, s) for i, s in enumerate(sections) if lo <= i <= hi) + '</ul>'
+        if long:
+            on = here is not None and lo <= ns.index(here) <= hi
+            own += (f'<div class="cm-bk"><button type="button" class="cm-t" aria-expanded="{str(on).lower()}" aria-controls="cm-bk{k}">'
+                    f'<span class="cm-nm"><b>{esc(b["name"])}</b><small>{esc(b["about"])}</small></span>{chev}</button>' + box(f'bk{k}', rows, on) + '</div>')
+        else:
+            own += f'<span class="cm-lab">{esc(b["name"])}: {esc(b["about"])}</span>' + rows
     units = ''
-    for uid, name in unit['menu']:
-        mine = uid == unit['id']
-        units += (f'<li class="cm-unit{" mine" if mine else ""}" data-u="{esc(uid)}"><button type="button" class="cm-t" aria-expanded="{str(mine).lower()}" '
+    for m in menu:
+        uid, name = m['id'], m['name']
+        mine = uid == unit['id'] or unit['id'].startswith(uid + '-')
+        units += (f'<li class="cm-unit{" mine" if mine else ""}" data-u="{esc(uid)}"' + (f' data-pick="{esc(m["pick"])}"' if m.get('pick') else '')
+                  + f'><button type="button" class="cm-t" aria-expanded="{str(mine).lower()}" '
                   f'aria-controls="cm-{esc(uid)}"><span class="cm-nm">{esc(name)}</span>{chev}</button>'
                   + box(esc(uid), own if mine else '<p class="cm-wait">Loading…</p>', mine) + '</li>')
     return (f'<aside class="cmenu" id="cmenu"><button type="button" class="cm-toggle" aria-expanded="true" aria-controls="cm-body">'

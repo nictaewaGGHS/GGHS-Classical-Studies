@@ -26,6 +26,7 @@
     const box = $('checklist'); if (!box || !window.SP || !SP.user) return;
     try {
       const j = await SP.call('portal'), subs = (j.subs || []).filter(x => x.task === 'Page answers');
+      if (window.UPmenu) window.UPmenu(j.choices || {});
       let n = 0;
       box.querySelectorAll('li[data-p]').forEach(li => {
         const it = subs.filter(x => String(x.page) === li.dataset.p), l = it[it.length - 1], fb = it.filter(x => x.mark || x.comment).pop();
@@ -160,7 +161,7 @@
   }));
   // Keep the class tracker node for this page in view on narrow screens.
   const on = document.querySelector('.node.on'); if (on && on.scrollIntoView) { const nin = on.parentNode; nin.scrollLeft = on.offsetLeft - nin.clientWidth / 2 + on.clientWidth / 2; }
-  // ---- course menu at the side (units with an @menu line in pages.txt): click a unit to open its sections, click a section to open its parts
+  // ---- course menu at the side (units/menus.json): click a unit to open its sections, click a section to open its parts
   const CM = $('cmenu');
   if (CM) (() => {
     const body = $('cm-body'), tog = CM.querySelector('.cm-toggle'), row = CM.parentNode, inLms = window.parent !== window;
@@ -175,28 +176,45 @@
       const t = e.target.closest('.cm-t');
       if (t) { const box = $(t.getAttribute('aria-controls')), open = !box.classList.contains('open');
         box.classList.toggle('open', open); t.setAttribute('aria-expanded', open);
-        const li = t.parentNode; if (open && li.dataset.u && li.dataset.u !== UP.unit) fill(li.dataset.u, box);
+        const li = t.parentNode; if (open && li.dataset.u && !li.classList.contains('mine')) fill(li.dataset.u, box);
         return; }
       const a = e.target.closest('a'); if (!a) return;
       if (narrow()) show(false);
       // Another unit's page, from inside the year page: open that unit's tab at that page.
       if (a.dataset.u && inLms && !e.ctrlKey && !e.metaKey && !e.shiftKey) try {
         const T = window.parent; if (!T.COURSES) return;
-        e.preventDefault(); e.stopPropagation(); localStorage.setItem('emb:' + a.dataset.u, a.href); T.location.hash = a.dataset.u; T.scrollTo(0, 0);
+        const u = (T.COURSES[UP.year].units || []).find(x => x.id === a.dataset.u);
+        e.preventDefault(); e.stopPropagation(); localStorage.setItem('emb:' + (a.dataset.k || a.dataset.u), a.href);
+        T.location.hash = 't' + ((u && u.terms) || [1])[0] + '/' + a.dataset.u + '/coursework'; T.scrollTo(0, 0);
       } catch (x) { location.href = a.href; }
     });
-    // Another unit's sections come from its own task list, read the first time it is opened.
-    const got = {};
+    // Another unit's sections come from its own task list, read the first time it is opened. A unit with topics (Ideologies)
+    // shows the student's own topic, or every topic when they haven't chosen one.
+    const got = {}; let choices = {};
     window.courseUnit = (id, f) => { got[id] = f; };
+    const links = (id, o, key) => { let path = '';
+      return o.pages.map(p => { const lab = p.path && p.path !== path ? `<span class="cm-lab">${esc(p.path)}${(o.paths || {})[p.path] ? ': ' + esc(o.paths[p.path]) : ''}</span>` : ''; path = p.path;
+        return lab + `<a data-u="${esc(id)}" data-k="${esc(key)}" href="${esc(root + o.site + p.url)}">${esc(p.name)}</a>`; }).join(''); };
+    function draw(id, inn) {
+      const f = got[id], my = f.options && f.options.find(o => o.id === choices[id]);
+      inn.innerHTML = '<div class="cm-parts">' + (my ? `<span class="cm-lab">My topic: ${esc(my.name)}</span>` + links(id, my, id + '/' + my.id)
+        : f.options ? `<a href="${esc(root + UP.year + '/#hub')}" target="_top"><b>Choose my topic</b></a><span class="cm-lab">Look at a topic</span>` + f.options.map(o => `<a href="${esc(root + o.site)}" target="_top">${esc(o.name)}</a>`).join('')
+        : links(id, f, id)) + '</div>';
+    }
     function fill(id, box) {
-      if (got[id]) return;
-      const inn = box.firstElementChild, sc = document.createElement('script');
+      const inn = box.firstElementChild;
+      if (got[id]) { draw(id, inn); return; }
+      const sc = document.createElement('script');
       const fail = () => { sc.remove(); inn.innerHTML = '<p class="cm-wait">Couldn’t load this unit. Close it and try again.</p>'; };
-      sc.src = root + 'units/' + id + '/tasks.js'; sc.onerror = fail;
-      sc.onload = () => { const f = got[id]; if (!f || !f.pages) { fail(); return; }
-        inn.innerHTML = '<div class="cm-parts">' + f.pages.map(p => `<a data-u="${esc(id)}" href="${esc(root + f.site + p.url)}">${esc(p.name)}</a>`).join('') + '</div>'; };
+      sc.src = root + 'units/' + id + '/tasks.js?v=' + new Date().toISOString().slice(0, 10); sc.onerror = fail;
+      sc.onload = () => { const f = got[id]; if (f && (f.pages || f.options)) draw(id, inn); else fail(); };
       document.head.appendChild(sc);
     }
+    // The student's unit choices arrive with the checklist: hide the units they didn't pick (never the one that is open).
+    window.UPmenu = ch => { choices = ch;
+      CM.querySelectorAll('.cm-unit[data-pick]').forEach(li => { const c = ch[li.dataset.pick]; li.hidden = !!c && c !== li.dataset.u && !li.classList.contains('mine'); });
+      CM.querySelectorAll('.cm-unit:not(.mine)').forEach(li => { if (got[li.dataset.u]) draw(li.dataset.u, li.querySelector('.cm-in')); });
+    };
     // Keep the menu on screen while the page scrolls. On its own the page uses position: sticky. Inside the year page the
     // frame is as tall as its page and the year page does the scrolling, so the menu is moved to match.
     const full = () => { try { return !!window.parent.document.fullscreenElement; } catch (e) { return false; } };

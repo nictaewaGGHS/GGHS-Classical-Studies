@@ -141,7 +141,7 @@ img.zoomable:hover,img.zoomable:focus{outline:3px solid var(--clay);outline-offs
 .btab{overflow-x:auto;margin:14px 0}.btab table{border-collapse:collapse;width:100%;font-size:.95em;background:#fff}
 .btab th,.btab td{border:1px solid #e3d6bd;padding:8px 10px;text-align:left;vertical-align:top}.btab th{background:#f3ecdc}
 
-/* course menu at the side (@menu in pages.txt): units open into sections, sections into parts */
+/* course menu at the side (units/menus.json): units open into sections, sections into parts */
 .withmenu{display:grid;grid-template-columns:330px minmax(0,1fr);align-items:start;max-width:1400px;margin:0 auto}
 .withmenu.menu-off{grid-template-columns:76px minmax(0,1fr)}
 .cmenu{position:sticky;top:0;z-index:20;padding:16px 0 16px 16px;font-size:16px;line-height:1.3}
@@ -159,9 +159,13 @@ img.zoomable:hover,img.zoomable:focus{outline:3px solid var(--clay);outline-offs
 .cm-unit.mine>.cm-t{font-weight:700}
 .cm-unit+.cm-unit{border-top:1px solid var(--line)}
 .cm-nm{flex:1}.cm-nm em{display:block;font-style:normal;font-size:14px;font-weight:700;color:#8a3d18}.cm-nm em:empty{display:none}
+/* a long unit: one more level, its booklets */
+.cm-bk{margin:4px 6px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.cm-nm small{display:block;font-size:14px;color:var(--mute)}
+.cm-bk>.cm-box.open{padding-bottom:6px}
 .cm-ch{flex:0 0 9px;width:9px;height:9px;border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(-45deg);transition:transform .2s;margin-right:5px}
 .cm-t[aria-expanded=true] .cm-ch{transform:rotate(45deg)}
-.cm-n{flex:0 0 30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;background:#fff;border:2px solid #7a6a5a}
+.cm-n{flex:0 0 auto;min-width:30px;height:30px;padding:0 5px;border-radius:15px;display:grid;place-items:center;font-weight:700;font-size:15px;background:#fff;border:2px solid #7a6a5a}
 .cm-sec.now .cm-n{background:var(--clay);border-color:var(--clay)}
 .cm-sec.sent .cm-n{background:var(--ok);border-color:var(--ok);color:#fff}
 .cm-sec.here>.cm-t{background:var(--ink);color:var(--cream)}

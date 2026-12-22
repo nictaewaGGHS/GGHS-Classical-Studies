@@ -1,0 +1,15 @@
+{
+  "about": "The side menu on every booklet page: each year's units in teaching order. pick = a course choice group in courses.js (a student who has picked only sees their pick). After a change, rebuild that year's units: for u in units/y11-*/; do python3 tools/unit-pages/build.py $u; done",
+  "y11": [
+    { "id": "y11-rs", "name": "Roman Society" }, { "id": "y11-ss", "name": "Spartan Society" }, { "id": "y11-rr", "name": "Roman Religion" },
+    { "id": "y11-cm", "name": "Creation Myth" }, { "id": "y11-ar", "name": "Argonautika" }, { "id": "y11-gm", "name": "Gender and Myth" }
+  ],
+  "y12": [
+    { "id": "y12-gr", "name": "Greek Religion" }, { "id": "y12-dv", "name": "Deviance" }, { "id": "y12-il", "name": "Iliad vs Troy" },
+    { "id": "y12-dr", "name": "Death of the Roman Republic" }
+  ],
+  "y13": [
+    { "id": "y13-me", "name": "Medusa", "pick": "y13-t1" }, { "id": "y13-ot", "name": "Odyssey through Time", "pick": "y13-t1" },
+    { "id": "y13-id", "name": "Ideologies" }, { "id": "y13-al", "name": "Alexander the Great" }
+  ]
+}
