@@ -1,0 +1,409 @@
+# Greek Religion (Year 12): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
+# After any change run: python3 tools/unit-pages/build.py units/y12-gr
+# Left out while Nic decides: Works and Days quotation, Metageitnion, drachma values, direction of the Dionysus and Brauron sanctuaries, Thucydides reference, Iambe, Ploutos, date of the Thesmophoria, loutrophoros (Year 12 facts to check). Only the key questions have model answers, up to ten a page
+
+=== 0
+? What is a sociological theory, and what is functionalism's 'organic analogy'?
+= A sociological theory is a set of ideas that tries to explain how societies are organised and how people behave in them. The organic analogy compares society to a body: religion, family and law are like organs, and each does a job that keeps the whole alive.
++ I explained what a sociological theory does ;; I compared society to a body ;; I said each part has a job that keeps society going
+? What did Durkheim argue people are really doing when they worship together?
+= Durkheim argued that when people worship together they are really celebrating and strengthening their own community. The gods are the focus, but the effect is to bind the group.
++ I said they are celebrating their own community ;; I said worship strengthens the group
+? What does symbolic interactionism focus on, and where do meanings come from?
+= It focuses on individuals and small groups, and on what things mean to them. Meanings are not fixed: people learn and share them through interaction with others.
++ I said it looks at individuals or small groups ;; I said it is about meaning ;; I said meanings come from interaction
+? What is verstehen, and how does it help us explain an action?
+= Verstehen is Weber’s idea of empathetic understanding: seeing an action from the point of view of the person doing it. It helps us explain why someone acted, not only what the action did.
++ I explained it as understanding from the doer’s point of view ;; I linked it to Weber ;; I said it explains why a person acts
+quiz Which theory asks what religion does for society? | Functionalism | Verstehen ;; Interactionism ;; Liminality | It looks at the job each part of society does. | Functionalism: what does religion do for society?
+quiz What is the ‘collective conscience’? | A society’s shared beliefs and values | A person’s private sense of guilt ;; The feelings of a crowd at a festival ;; A law that is written down | It is Durkheim’s term for the rules everyone agrees on without being told. | Functionalism: what does religion do for society?
+quiz A festival has an unintended effect that nobody mentions. What kind of function is this? | Latent | Manifest ;; Sacred ;; Profane | Manifest functions are the intended, obvious ones (Merton). | Functionalism: what does religion do for society?
+quiz What is a rite of passage? | A ritual that changes a person’s social role | A journey to a distant sanctuary ;; A prayer said every morning ;; A gift that repays a god | It says “you are now someone new”. | Functionalism: what does religion do for society?
+quiz What does Turner mean by ‘liminality’? | The in-between stage of a ritual | The feast at the end of a festival ;; The border of a sanctuary ;; The highest rank of priest | Normal rules are often reversed in this stage. | Symbolic interactionism: what does religion mean to the people in it?
+quiz What does Turner mean by ‘communitas’? | A sense of equality in a shared ritual | The council that runs a festival ;; The laws of a city-state ;; A family’s household cult | It is felt by people who share a liminal stage. | Symbolic interactionism: what does religion mean to the people in it?
+quiz Which level does symbolic interactionism work at? | Micro | Macro ;; Global ;; Divine | It starts with individuals and small groups. | The two theories side by side
+quiz What is a limitation of functionalism? | It assumes that everyone benefits | It only studies single people ;; It ignores the whole society ;; It needs people’s diaries | It can ignore individual experience. | The two theories side by side
+
+=== 1
+? Why was religion so important to both the oikos and civic life?
+= In the oikos, religion was part of everyday family life, through small rituals such as libations. In civic life, large public sacrifices brought the city together. In both, ritual was the main way for mortals to communicate with the gods.
++ I mentioned small household rituals ;; I mentioned large public sacrifices ;; I said ritual was how people communicated with the gods
+? How does the myth of Hades and Persephone show anthropomorphism?
+= Hades is overcome by passion and seizes Persephone, and Demeter is in despair at losing her daughter. Desire and grief are human emotions, so the myth gives gods human feelings and behaviour.
++ I named an emotion of Hades ;; I named Demeter’s grief ;; I said these are human qualities given to gods
+? What does Hesiod say offerings to the gods will bring a person?
+= Hesiod says that offerings make the gods look kindly on you, so that you will prosper: you will buy other men’s land, and not lose your own.
++ I said the gods will be gracious ;; I said it brings prosperity, such as gaining land
+? Explain in your own words how a votive offering worked.
+= A person made a vow to a god, asking for help with something such as health or success. If the god helped, the person gave the promised gift. It worked like a contract, following _do ut des_.
++ I said a person made a vow or contract ;; I said the gift was given in return for help ;; I linked it to do ut des
+? Explain the roles and functions of gods and how this connects with their epithets.
+= Gods had different jobs, and an epithet shows which one is meant. For example, Zeus Horkios is the god of oaths, and Zeus Agoraios watches over the marketplace. So one god could have many roles in different parts of life.
++ I said an epithet shows a role or quality ;; I gave an example ;; I matched the epithet to its job
+? Collective conscience. Do ut des was a rule every Greek knew without being told. How does a shared rule like this hold a society together?
+= Everyone followed the same rule of giving to the gods and expecting something back. Because it was shared, people knew how others would behave, and it gave them common values. Durkheim would say that this collective conscience holds a society together.
++ I said the rule was shared by all Greeks ;; I said shared values unite people ;; I used the term collective conscience
+? Organic analogy. Zeus had an epithet for the marketplace (Agoraios), oaths (Horkios), the phratry (Phratrios) and the household (Herkeios). What does this tell you about how religion connected to every “organ” of Greek society?
+= It shows that religion reached into trade, law, the tribes and the home. Like blood running through every organ in a body, it linked the parts of society, so that each part was watched over by the same god.
++ I named at least two parts of society with their epithets ;; I used the comparison with a body ;; I said religion connected the parts
+? Meaning. A votive offering was a personal vow between one mortal and one god. What might it have meant to the person who made it?
+= It might have been very personal: a sign of hope, fear or gratitude. For example, a person who had recovered from an illness might see the gift as proof that the god had listened to them.
++ I described a feeling, such as hope or gratitude ;; I gave an example of a worshipper ;; I looked at it from that person’s point of view
+? Symbol. An epithet changed what a god stood for in a particular place. How does the same name (Zeus) carry different meanings for different people?
+= A name means what people in that place use it for. To a trader, Zeus Agoraios is the protector of fair dealing in the market. To a family, Zeus Herkeios is the guardian of their home. The name is the same, but the meaning comes from their lives.
++ I gave two different epithets ;; I said who each one mattered to ;; I explained that the meaning depends on the people
+? What is polytheism? Name three Olympians and their domains.
+= Polytheism is the belief in, or worship of, more than one god. Three Olympians are Zeus, god of the sky and justice, Poseidon, god of the sea, and Athena, protector of Athens.
++ I explained polytheism ;; I named three Olympians ;; I gave a domain for each
+quiz What does ‘polytheistic’ mean? | Worshipping many gods | Worshipping one god ;; Worshipping no gods ;; Worshipping dead kings | The Greeks had 12–13 Olympians, among many others. | Introduction to Greek religion
+quiz Why was Hades not counted as an Olympian? | He lived in the underworld | He was born a mortal ;; He had no temple at all ;; He refused to be worshipped | The Olympians lived on Mount Olympus. | Introduction to Greek religion
+quiz A god feels jealous and hungry. What is this an example of? | Anthropomorphism | Polytheism ;; Reciprocity ;; Pollution | Gods were given human characteristics and emotions. | Anthropomorphism
+quiz What does _do ut des_ mean? | I give so that you might give | I pray so that you might hear ;; I obey so that I might live ;; I see so that I might know | The relationship with the gods was reciprocal. | Reciprocal relationship
+quiz What was a votive offering part of? | A vow between a mortal and a god | A trial held in the city’s court ;; A tax paid to the council ;; A contest at a festival | It worked like a contract. | Reciprocal relationship
+quiz What is an epithet? | A word that shows a god’s quality or role | A poem sung at a sacrifice ;; A small statue left in a temple ;; A story about a god’s birth | Zeus Horkios, for example, is the god of oaths. | Reciprocal relationship
+quiz Which epithet of Zeus belongs to the marketplace? | Agoraios | Horkios ;; Herkeios ;; Phratrios | The agora was the marketplace. | Reciprocal relationship
+
+=== 2
+? Why was Sunium a fitting location for a sanctuary of Poseidon?
+= Sunium is on a cliff above the sea, on a major trade route where Athenian warships regularly passed. Poseidon is the god of the sea, so he could be honoured where sailors saw his sanctuary. It was also the first point from which hostile ships could be seen.
++ I said it overlooks the sea ;; I mentioned trade ships or warships ;; I linked this to Poseidon’s role
+? Why was the altar the one essential part of a cult? How did chthonic offerings work?
+= Offerings were a fundamental form of worship, and the altar was where they were given, so there could be no cult without one. For chthonic gods, liquids such as milk and honey were poured into pits or low altars, and were thought to seep down to the god in the earth.
++ I said the altar receives the offerings ;; I said liquids were poured into pits or low altars ;; I said they seeped down into the earth
+? Why were ouranic altars outdoors and facing east?
+= They were outdoors so that the gods in the sky could see the offerings, and so that the smoke could rise to them. They faced east so that the priest looked towards the rising sun as he made the offering.
++ I said the gods were in the sky ;; I said the smoke could reach them ;; I mentioned the rising sun in the east
+? What is a temenos, and how was it marked off?
+= A temenos was an area of land cut off from its surroundings and set apart for a god. It was marked off with boundary stones (_horoi_) or a fence (_peribolos_).
++ I said it was land set apart for a god ;; I named boundary stones or a fence
+? What was the purpose of the temenos fence, and what was asylum?
+= The fence marked out the sacred area, and was not really there to defend it: the god did that. Asylum meant that a person who took refuge in the sanctuary was under the god’s protection, and could not be dragged out by force.
++ I said the fence marked the sacred area ;; I said the god protected it ;; I explained asylum
+? Who could enter the temenos, and what made someone 'polluted'?
+= Men, women and children could enter, as long as they were not polluted. People were polluted by sex, by contact with a birth or a corpse, or by killing someone. They had to be purified by washing, time or rituals before they went in.
++ I said most people could enter ;; I gave two causes of pollution ;; I said how it was removed
+? Sacred and profane. Durkheim said the sacred is “set apart” from everyday life. Temenos comes from temnein, “to cut off.” How does the temenos turn Durkheim’s idea into a real place?
+= The temenos is literally “cut off” from the land around it by stones or a fence. Everything inside belongs to the god and has its own rules, and everything outside is ordinary. So Durkheim’s line between sacred and profane can be seen on the ground.
++ I said it is cut off from ordinary land ;; I compared inside (sacred) with outside (profane) ;; I linked it to Durkheim
+? Boundary maintenance. The polluted (after childbirth, a funeral or a killing) were kept out until purified. How do these rules show everyone where the edges of the community are?
+= The rules show who can take part and who, for a time, can’t. Keeping people out until they have been purified reminds everyone what the community expects, and welcoming them back shows that they belong again. This strengthens the line between insiders and outsiders.
++ I said the rules decide who is in or out ;; I said purification lets people back in ;; I used the term boundary maintenance
+? Latent function. Asylum meant a person could not be dragged out of a sanctuary. What job might this have done for society beyond honouring the god?
+= Asylum gave people in danger, such as slaves with cruel masters, a safe place. It gave tempers time to cool, so that disputes could be settled without violence. This helped to keep society stable, although its stated purpose was to respect the god.
++ I said it protected people in danger ;; I said it reduced violence or gave time ;; I explained that this was not its stated purpose
+? Definition of the situation. The fence was too low to protect anything: “the deity, not the fence, will protect it.” How does the shared belief that a place is sacred change how people act in it?
+= People believed that everything inside belonged to the god, so they acted as if it did: they washed, behaved with respect, and did not steal, even though the fence was low and the gate unlocked. Their shared definition of the place controlled what they did.
++ I said people believed the place was sacred ;; I gave an example of how they behaved ;; I said the belief, not the fence, had the power
+quiz Where was the sanctuary of Poseidon in this section? | Sunium | Eleusis ;; Brauron ;; Delphi | It stands above a major sea route. | Location
+quiz What was the one essential part of a cult? | The altar | The temple ;; The statue ;; The treasury | Giving offerings was fundamental to Greek worship. | Location
+quiz Which gods received liquids poured into the earth? | Chthonic gods | Ouranic gods ;; All of the Olympians ;; Foreign gods only | Chthonic gods lived in or beneath the earth. | Location
+quiz Why were altars for sky gods kept outdoors? | So that the smoke could rise to them | So that more people could be seated ;; So that animals could graze nearby ;; So that rain could clean them | An altar inside a temple was a rarity. | Location
+quiz What was a perirrhanterion? | A water-basin at the gate | A robe worn by priests ;; A pit for old offerings ;; A fence of mud brick | Worshippers sprinkled themselves before they went in. | The temenos
+quiz What does _asylia_ mean? | The right not to be stolen | The duty to give an offering ;; The rules for a sacrifice ;; The power of a priest | People and property in a sanctuary were protected. | The temenos
+quiz How long was a person kept out after entering the home of a new mother? | Three days | One hour ;; One month ;; A whole year | They were seen as polluted. | The temenos
+quiz Which idea do purity rules illustrate best? | Boundary maintenance | Verstehen ;; Organic analogy ;; Communitas | They mark who may take part, and when. | Theory lens: Functionalism
+
+=== 3
+? How was a priest or priestess chosen for a cult?
+= For a god there was a priest, and for a goddess a priestess. The person usually came from the family that had founded the cult, often an aristocratic one. The family chose them, and they served for life or until they passed the role on.
++ I said a priest for a god and a priestess for a goddess ;; I said they came from the founding family ;; I said they served for life or until they gave it up
+? How was a Greek priest different from a rabbi or pastor?
+= A Greek priest looked after the god, not the worshippers. He served only one cult, for a few days a year, had another job, and lived at home with no special rules about his dress or behaviour.
++ I said he tended the god, not the people ;; I said it was part-time or for one cult only ;; I gave another difference
+? How did an animal sacrifice turn a festival day into a social occasion?
+= After the prayer and sacrifice, the animal was butchered, cooked and shared in an afternoon feast. A solemn ritual became a day of pleasure with family, friends and neighbours.
++ I said the meat was cooked and shared ;; I said family and neighbours feasted together
+? What is the difference between a votive offering and a thank-offering?
+= A votive offering is given because of a vow: the person promises something if the god helps. A thank-offering is given out of gratitude, without a vow beforehand.
++ I said a votive offering follows a vow ;; I said a thank-offering is simply to say thank you
+? Why did dedications 'demonstrate the power of the deity' to visitors?
+= Every gift stood for a person who believed that the god had answered their prayer. Seeing dozens of them was like seeing proof that Poseidon really helped people.
++ I said each gift came from someone who felt helped ;; I said many gifts were like proof of the god’s power
+? Explain the placement of the statue.
+= The statue stood inside the temple, which faced east towards the altar. When the doors were opened on the festival morning, the rising sun lit up the statue, and Poseidon seemed to look out at the worship at his altar.
++ I said it stood inside the temple ;; I said it faced the altar in the east ;; I mentioned the sunrise or his gaze
+? Social roles. The priest came from the founding aristocratic family and earned “a certain respect in the community.” How does the priesthood show religion supporting the social order?
+= The priesthood belonged to an aristocratic family and brought respect. This made it look natural, and approved by the god, that such families had a leading place, so religion supported the existing social order.
++ I said the role stayed in an aristocratic family ;; I said it brought respect ;; I said this supported the social order
+? Ritual and cohesion. The sacred day was “routine religious maintenance” that ended in a feast for “family, friends, neighbours.” How does repeating the same ritual every year strengthen the group?
+= Repeating the same prayer, sacrifice and feast each year brings the same people together and reminds them of what they share. It renews their bonds, which Durkheim calls social cohesion.
++ I said it brings the same people together ;; I said it renews shared bonds ;; I used the term social cohesion
+? Manifest and latent functions. The manifest function of a dedication was to thank the god. The text says they also “demonstrate to all visitors the power of the deity.” What latent function does this serve? What did the statue of Poseidon Soter after Salamis do for Athens as a city?
+= The latent function was to encourage belief: other people’s gifts persuaded visitors to trust the god. The statue thanked Poseidon, but it also celebrated Athens’ victory and naval power, and made citizens proud of their city.
++ I said the gifts encouraged others to believe ;; I said the statue showed off Athens’ power or victory ;; I said these purposes were hidden, or latent
+? Verstehen. Apollodorus made a vow before a dangerous voyage; Diocles gave thanks after a whole career. Put yourself in each man’s shoes. What did the dedication mean to him?
+= For Apollodorus, the vow was about fear and hope before a dangerous voyage, and his gift meant that he had come home safely. For Diocles, it was a way to look back on a whole life at sea with gratitude. The two gifts look alike, but their meanings are different.
++ I described what Apollodorus felt ;; I described what Diocles felt ;; I looked at it from their point of view
+quiz What was a priest’s main responsibility? | The hiera | The army ;; The poor ;; The law courts | These were the offerings, sacrifices, sanctuary and property. | Introduction
+quiz What did a priest often receive as income? | Part of the sacrificed animals | A yearly wage from the city ;; Rent from the god’s land ;; Coins from every visitor | He often got the skins, or a portion of the food. | Introduction
+quiz How often did a deity have a special day? | Once a year | Every day ;; Once a week ;; Every ten years | It was like routine religious maintenance. | Sacred days
+quiz What is an _agalma_? | A beautiful object given to a god | A prayer said at sunrise ;; A priest’s reserved seat ;; An animal for sacrifice | It could be a statuette or a painted plaque. | Dedications
+quiz What was done with broken dedications? | They were buried in the sanctuary | They were sold in the market ;; They were melted down for coins ;; They were returned to the family | They still belonged to the god. | Dedications
+quiz What was a treasury building for? | Protecting valuable dedications | Paying the priests’ wages ;; Holding trials for thieves ;; Feeding the festival crowd | It had to be inside the temenos. | Dedications
+quiz What does _Soter_ mean? | Saviour | Horse-rider ;; Earth-shaker ;; Father | Poseidon Soter was honoured after the victory at Salamis. | Statue and temple
+quiz What was the first focal point of the sanctuary? | The altar | The statue ;; The gate ;; The treasury | The altar almost always came before the temple. | Statue and temple
+
+=== 4
+? What did Greek gods want from worshippers: love, or honour and respect?
+= They wanted honour (_timē_) and respect, not love. People worshipped a god because of his or her power and the good things the god provided.
++ I said honour and respect, not love ;; I said it was because of the gods’ power or gifts
+? Name the key values associated with worship.
+= _Eusebeia_ is proper respect for the gods, and _hosiotes_ is acting correctly, in line with religious law and tradition. Worship also involved _timē_ (honour) and _sophrosyne_ (common sense).
++ I explained eusebeia ;; I explained hosiotes ;; I named another value, such as timē or sophrosyne
+? Why is it wrong to think Greek sacrifice was just killing an animal?
+= Killing was only one step. The animal was cleansed, decorated, led to the altar, stunned, killed and butchered. The most important moment was burning its portions on the altar, because the smoke was what reached and pleased the gods.
++ I said killing was only one step ;; I named other steps ;; I said burning the portions was the high point
+? Why was sacrifice communal, and what is charis?
+= Sacrifice took place in front of a family, village or state, and everyone shared the feast afterwards. _Charis_ is a favour that is expected to be repaid, and this exchange of favours was at the heart of the relationship with the gods.
++ I said the whole community was present or shared the meat ;; I explained charis as a favour to be repaid
+? What are Theophrastus' three purposes for sacrifice?
+= The three purposes are to give honour, to show gratitude, and to ask for good things that you need.
++ I gave honour ;; I gave gratitude ;; I gave need
+? Describe how the bulls are sacrificed and what is burned for Poseidon.
+= The bulls were stunned with a blow to the head, their throats were cut, and the blood was caught in bowls. They were butchered, and the thigh bones wrapped in fat were burned on the altar so that the smoke rose to Poseidon.
++ I described the stunning and the cutting of the throat ;; I mentioned the blood caught in bowls ;; I said thigh bones and fat were burned
+? Social cohesion. Virtually all sacrifices ended in a feast that “all members of that community would share.” How does eating together after a sacrifice bind a community?
+= Everyone who took part ate meat from the same animals, at the same time and place. Sharing food in this way showed that they belonged together and were equal members of the group, so it built social cohesion.
++ I said everyone shared the same meat ;; I said it showed that they belonged ;; I used the term social cohesion
+? Social roles. In the Posidea procession the priest, the neokoros, state officials, military leaders and then the people each had their place. What does the order of the procession show about the structure of Athenian society?
+= The priest led the way, then came officials and military leaders, and the people walked at the back. The order displayed who had authority in Athens, but everyone was included, so it showed both rank and unity.
++ I described the order of the procession ;; I said it showed rank or authority ;; I said everyone still had a place
+? Verstehen. Theophrastus gives three purposes for sacrifice: honour, gratitude or need. Two Athenians at the same altar might mean very different things. Choose two people at the Posidea and explain what the sacrifice might have meant to each.
+= A general might see the sacrifice as gratitude for victory at Salamis, and as honour owed to Poseidon. A sailor’s wife might see it as a plea to bring her husband home safely. They share one ritual, but each gives it a personal meaning.
++ I chose two people ;; I gave a different meaning for each ;; I linked them to honour, gratitude or need
+? Definition of the situation. Andocides believed a winter storm at sea was the gods judging him. How did his interpretation of the event shape what it meant to him?
+= Andocides thought that the gods could have killed him in the storm if they had been angry with him. Because he survived, he defined the event as proof of their favour, not as luck. His interpretation gave it its meaning.
++ I said he saw the storm as the gods’ chance to punish him ;; I said surviving meant he had their favour ;; I said his interpretation gave the event its meaning
+quiz What does _timē_ mean? | Honour | Fear ;; Love ;; Fate | It is what the gods wanted from people. | Worship
+quiz What is _asebeia_? | Disrespect of the gods | A gift of thanks ;; Correct ritual ;; A public feast | Not sacrificing at all was an example. | Worship
+quiz Someone sacrifices at the wrong time or place. What is this called? | _Anosion_ | _Eusebeia_ ;; _Charis_ ;; _Sophrosyne_ | It means religiously incorrect. | Worship
+quiz What is a holocaust in Greek sacrifice? | The burning of the whole animal | The washing of the altar ;; The procession to the sanctuary ;; The sharing of the cooked meat | Usually only portions of the animal were burned. | Gifts and sacrifice
+quiz What does _charis_ involve? | An exchange of favours | A fast before a festival ;; A fight between two gods ;; A list of forbidden acts | A favour was expected to be repaid. | Gifts and sacrifice
+quiz Who ate the vital organs at the Posidea? | The officials | The whole crowd ;; The chorus ;; The slaves | They were roasted on spits over the altar fire. | Conclusion: the Posidea
+quiz What was the contest at the Posidea? | A regatta | A chariot race ;; A boxing match ;; A play | It suited a festival for the god of the sea. | Conclusion: the Posidea
+quiz How did the Posidea end? | With a communal feast | With a silent prayer ;; With a trial ;; With a sea battle | Everyone ate the meat of the sacrificed bulls. | Conclusion: the Posidea
+
+=== 5
+? Explain the difference between a god and a hero.
+= A god was born immortal and stays immortal. A hero was a child of the gods who lived a human life, did extraordinary things, died, and was then honoured at a tomb.
++ I said gods are immortal from birth ;; I said heroes lived and died as humans ;; I said heroes were worshipped at a tomb
+? Discuss the importance of having the name, epithet, and place.
+= The name says which god it is, the epithet says which role is meant, and the place says which cult. Each combination had its own altar, priest, myths and rituals, so praying to the wrong one would not help: Poseidon Hippios was no use to someone drowning at sea.
++ I explained what the name, epithet and place each tell us ;; I said each cult had its own priest or rituals ;; I gave an example
+? What is the difference between the gods of literature and the gods of cult?
+= The gods of literature are characters in stories, with personalities and vices, and they were shaped by poets such as Homer and Hesiod. The gods of cult are the ones people really worshipped at a local altar, with an epithet, a function and rituals.
++ I described the gods of literature ;; I described the gods of cult ;; I named Homer or Hesiod
+? How did offerings to chthonic gods differ from those to ouranic gods?
+= Offerings to chthonic gods were poured down into pits or low altars, usually at night, and the animals were black and burned whole. Offerings to ouranic gods went up in smoke in daylight, the animals were white, and there was often a feast.
++ I compared the direction, down or up ;; I compared night and day, or black and white animals ;; I said there was no feast in chthonic sacrifice
+? What was a heroön, and what offerings did heroes receive?
+= A _heroön_ was a hero’s sanctuary, built around a tomb. Heroes received animal sacrifices, and offerings of milk, honey, wine and blood that were poured down towards the tomb.
++ I said it was a sanctuary at a hero’s tomb ;; I named at least two offerings ;; I said they were directed downwards
+? Explain hero cults and their differences from ouranic/chthonic cults.
+= Heroes were worshipped at one place, their tomb, and could help with things such as health or battle. They were like chthonic gods because offerings went downwards, and because they could do harm if they were neglected. Unlike the gods, they had once lived as humans.
++ I said the cult was tied to a tomb ;; I said what heroes could do for people ;; I gave a similarity to or difference from the gods
+? Name the three household gods and what each protected.
+= Zeus Herkeios protected the fence, or boundary, of the house. Zeus Ktesios protected its stores. Apollo Agyieus protected the street side, by the door.
++ I matched Zeus Herkeios to the fence ;; I matched Zeus Ktesios to the stores ;; I matched Apollo Agyieus to the street
+? Social cohesion. Erchia made 59 sacrifices a year, to gods of the household, the deme and the city. How does worship at every level, over and over, keep a society together?
+= A person worshipped at home, then with their deme, then with the whole city. The rituals were repeated all year round, so people were always being reminded that they belonged to each group. These layers of belonging created social cohesion.
++ I named the household, deme and city ;; I said the rituals were repeated through the year ;; I said they reminded people that they belonged
+? Myth as a charter. Cimon brought Theseus’ bones home and Athens built the Theseion; the 192 dead of Marathon received hero cult for centuries. How did hero cult give Athenians a shared identity and shared heroes?
+= Theseus was seen as the founder of Athens, and the dead of Marathon had saved it. Honouring them every year told Athenians who they were and what to admire. A shared past gave them a shared identity.
++ I used Theseus or Marathon ;; I said hero cult taught shared values or history ;; I linked it to a shared identity
+? Meaning is local. Poseidon Hippios, Poseidon Soter and Poseidon Asphaleios were “different aspects of the same god,” with different priests, myths and rituals. How does the same god carry different meanings for different communities?
+= People in each place knew Poseidon through their own myths, priests and rituals. To a horseman in Athens he meant one thing, to a sailor at Sunium another, and to the people of Delos he meant safety from earthquakes. The meaning came from the community’s own life.
++ I gave at least two epithets ;; I said what each meant to its community ;; I said meanings come from people’s own lives
+quiz What did Draco require Athenians to do? | Worship gods and heroes | Give up hero cult ;; Move their tombs outside the walls ;; Pay for the city’s temples | He treated gods and heroes as two categories. | Gods and heroes
+quiz What does Poseidon _Hippios_ look after? | Horses | Ships ;; Harbours ;; Earthquakes | The word _hippoi_ means horses. | Name, epithet and place
+quiz Who does Herodotus say gave the gods their epithets and appearances? | Homer and Hesiod | Draco and Solon ;; Cimon and Theseus ;; Plato and Socrates | He says that they shaped the Greeks’ picture of the gods. | Gods in myth?
+quiz What does ‘chthonic’ mean? | Of the earth | Of the sky ;; Of the sea ;; Of the city | _Chthon_ is the Greek word for earth. | Ouranic and chthonic gods
+quiz Why could Hermes be both ouranic and chthonic? | He had roles in both worlds | He had two different fathers ;; He was half mortal ;; He changed his name each year | He guided the dead, and was also patron of the gymnasia. | Ouranic and chthonic gods
+quiz Who brought the bones of Theseus back to Athens? | Cimon | Pericles ;; Solon ;; Draco | The Athenians then set up the Theseion. | Heroes and heroines
+quiz What was unusual about where heroes could act? | They were tied to one place | They could only act at sea ;; They could only act at night ;; They could go anywhere at once | Gods were not limited in this way. | Heroes and heroines
+quiz Roughly how many gods were there in the Greek world? | Several thousand | Twelve or thirteen ;; About fifty ;; Exactly one hundred and sixty | Each had an altar, a sanctuary and a yearly day. | A polytheistic world
+
+=== 6
+? What did myths mean to the Greeks, and what is a cult myth?
+= To the Greeks, myths were the history of their nation, culture and family, and were as true as recent wars. A cult myth explains the origin of a sacred place or cult.
++ I said myths were seen as true history ;; I said a cult myth explains the origin of a cult or sacred place
+? How did Athena win Athens from Poseidon?
+= They raced to Athens in chariots, and Athena got there first. She planted an olive tree as evidence, and King Cecrops judged that she had won. Poseidon struck the rock with his trident and made a salt sea, but he was too late.
++ I mentioned the race ;; I mentioned the olive tree ;; I said Cecrops judged that Athena had won
+? What is the significance of autochthony to Athens?
+= Autochthony means being born from the earth itself. Athenians believed that they had always lived on their own land, which made them proud. Because they all came from one earth-born parent they saw themselves as equal, which fitted democracy. It also tied them to Athena, who raised Erechtheus.
++ I explained autochthony ;; I linked it to equality or democracy ;; I linked it to pride, or to Athena
+? Why did the Athenians honour Icarius and Erigone with a 'swinging' festival?
+= Shepherds killed Icarius because they thought that his wine was poison. His daughter Erigone cursed the Athenians and hanged herself, and then Athenian girls began to do the same. An oracle told them to honour the family every year and to hold a swinging festival to appease her.
++ I said why Icarius was killed ;; I described what happened to Erigone and the girls ;; I said the oracle told them to appease her
+? Why did Athenian girls have to 'play the bear' for Artemis?
+= Some brothers killed a bear that belonged to Artemis, and she sent a famine. Apollo’s oracle said that every Athenian girl must play the bear for Artemis before marriage, in order to appease her.
++ I said a sacred bear was killed ;; I said Artemis was angry or sent a famine ;; I said it was to appease her before marriage
+? What is the significance of the first killing of an ox?
+= It explains the Bouphonia. Killing the first ox was treated as a crime, so the ritual acts out the murder, a flight, a trial and the punishment of the knife. It suggests that Greeks felt uneasy about killing an animal that worked beside them.
++ I named the Bouphonia ;; I described the trial or the guilty knife ;; I said it shows unease about the killing
+? How does the Prometheus myth explain why the gods get the worst portions?
+= Prometheus divided an ox unfairly. He hid the good meat in the stomach, and hid the bones under shining fat, and offered Zeus the choice. Zeus took the fat and bones, so people have burned these for the gods ever since.
++ I described the trick with the two portions ;; I said Zeus got the bones and fat ;; I said this explains real sacrifice
+? Myth as a charter for society. The autochthony myth told Athenians they were all “born from the earth itself” and so equal, which “inclined them to democracy.” How does a shared origin story create social cohesion and support a political system?
+= If everyone comes from the same earth, then everyone belongs together and nobody is an outsider by birth. This creates cohesion. It also makes democracy look natural, because equal origins suggest equal rights, so the myth acts as a charter for the political system.
++ I said a shared origin unites people ;; I linked equal birth to democracy ;; I used the idea of a charter, or social cohesion
+? Rite of passage. No Athenian girl could live with a man until she had “played the bear.” What new social role did the Arkteia prepare girls for?
+= It prepared them to become wives and mothers. The ritual marked the end of childhood, and put girls under the protection of Artemis, who would matter in childbirth. It is a rite of passage.
++ I said it prepared girls for marriage or motherhood ;; I said it marked the end of childhood ;; I used the term rite of passage
+? Definition of the situation. In the Bouphonia trial the guilt passed from the girls, to the sharpeners, to the butcher, and finally to the knife. How did the participants define what had happened, and why did that matter to them?
+= They defined the killing of the ox as a murder, so someone had to be guilty. By passing the blame along to a knife, they could remove the guilt without punishing a person. This mattered because it let them kill and eat the ox, but still feel that justice had been done.
++ I said they defined it as murder ;; I said the blame ended with the knife ;; I explained why this mattered to them
+quiz What did Athena plant in Athens? | An olive tree | A grape vine ;; A field of wheat ;; A laurel | It was the evidence of her victory. | Athena, Poseidon, and Athens
+quiz Who was Erechtheus’ foster mother? | Athena | Artemis ;; Demeter ;; Hera | He was born from the soil of Athens. | Erechtheus, Athena, and Athenian autochthony
+quiz What did Dionysus teach Icarius? | How to make wine | How to tame a bear ;; How to plough a field ;; How to build ships | He was sharing a gift with his host. | Dionysus, Icarius, and Erigone
+quiz What does ‘eponymous’ mean? | Giving a name to something | Born from the earth ;; Living forever ;; Killed by mistake | Icarius gave his name to the deme Icarion. | Dionysus, Icarius, and Erigone
+quiz What does an etiological myth explain? | The cause of something | The end of the world ;; The meaning of dreams ;; The future of a city | _Aition_ is Greek for cause or reason. | Artemis Brauronia and the bears
+quiz What colour dress did girls wear for the Arkteia? | Saffron | White ;; Purple ;; Black | They wore it to “play the bear”. | Artemis Brauronia and the bears
+quiz What was found guilty in the Bouphonia trial? | The knife | The ox ;; The butcher ;; The water-girls | It was thrown into the sea. | Zeus Polieus, the Bouphonia, and the ox
+quiz What did the ox do at Zeus’ altar? | Ate the cake | Knocked it over ;; Lay down to sleep ;; Killed a priest | Thaulon killed it in anger. | Zeus Polieus, the Bouphonia, and the ox
+quiz What did Prometheus wrap in shining fat? | White bones | The best meat ;; Burning coals ;; Barley cakes | Zeus was given this portion. | Zeus, Prometheus, and the gods’ portion
+
+=== 7
+? Who served Athena Polias, and what did the young girls do?
+= A priestess from the family of the Eteobutadae served her, and made the prayers and offerings. Each year four girls aged 7–10 helped to weave and embroider Athena’s peplos, which was presented to her at the Panathenaea.
++ I mentioned the priestess or her family ;; I said four young girls served her ;; I said they wove the peplos
+? Who ran the Panathenaea, and what events happened during the week?
+= A board of ten ran it. There was a torch race with choruses of young men and women on the 27th, and the sacrifices and the giving of the peplos on the 28th, Athena’s birthday. There were also athletic, equestrian and musical contests.
++ I said a board of ten ;; I mentioned the peplos and the sacrifices ;; I mentioned contests or the torch race
+? Describe the procession on Hekatombaion 28.
+= At dawn everyone gathered at the main gate, and walked about a kilometre through the Agora and up the Acropolis to the Great Altar. A hundred girls carried baskets, and slaves and foreigners took part as well as citizens.
++ I described the route to the Acropolis ;; I mentioned the basket-carriers ;; I said slaves and foreigners were included
+? What do these inscriptions show about why people dedicated statues to Athena?
+= They show that people gave statues to keep a promise, to thank Athena, and to ask for more help. One asks her to be kind to his children, and another hopes to be able to dedicate again. It was an ongoing exchange.
++ I mentioned vows or thanks ;; I mentioned asking for future help ;; I used a detail from an inscription
+? What prizes were given at the Greater Panathenaea, and why were they valued?
+= Winners were given money, or large decorated vases filled with oil from Athena’s sacred olive trees. The vases were highly prized because of their link to the goddess, and were often buried with their owners.
++ I mentioned the vases of olive oil ;; I linked the oil to Athena’s sacred trees ;; I said they were buried with their owners
+? Social cohesion. Slaves were freed at dawn, and “everyone including slaves and foreigners” joined the procession with offerings. How does including every group in one procession strengthen the city?
+= It gathered every group in one place, doing one thing, for one goddess. Even people without political rights had a part. This gave them a sense of belonging, and showed Athens as one community.
++ I said every group took part, even slaves and foreigners ;; I said it gave a sense of belonging ;; I linked it to unity or cohesion
+? Durkheim’s key idea. Durkheim said that when people worship, they are really worshipping their own society. The festival is Athena’s birthday, but she is Athena Polias, “Of the City.” Use the Panathenaea to explain what Durkheim meant.
+= Athena Polias is Athena “Of the City”, so she stands for Athens itself. When the people celebrated her birthday with a procession, a new robe and sacrifices, they were also celebrating their own city, its power and its people. This is what Durkheim meant by a society worshipping itself.
++ I said Athena Polias stands for the city ;; I used a detail of the festival ;; I said they were really celebrating Athens
+? Manifest and latent functions. The manifest function was to honour Athena. Using the 300 animals and the 1,400 amphoras of sacred olive oil, identify two latent functions.
+= One latent function was sharing out food: meat from hundreds of animals fed people who rarely ate it. Another was showing Athens’ wealth and power, because the valuable amphoras of oil went home with winners as advertisements for the city.
++ I gave a latent function of the animals, such as feeding people ;; I gave a latent function of the oil, such as prestige ;; I explained that neither was the stated purpose
+? Symbol. The peplos, woven by young girls and presented to the goddess, stood for something beyond a piece of cloth. What might it have meant to the girls who made it, and to the people who watched it carried?
+= To the girls it might have meant pride and closeness to the goddess, since their own hands had made her robe. To those who watched, it might have stood for the city’s care for Athena, and the promise that she would go on protecting them.
++ I gave a meaning for the girls ;; I gave a meaning for the watchers ;; I treated the peplos as a symbol
+? Limitation. Solon worries that citizens “putting their trust in money” corrupt the city. Not everyone shared the same meanings. How does this challenge the functionalist view that everyone shares the same values?
+= Solon says that some citizens cared more about money than about the city or the gods. If values were not shared by everyone, then religion did not produce perfect agreement. Functionalism can miss conflict and selfishness in a society.
++ I said some citizens put money first ;; I said values were not shared by everyone ;; I said this is a weakness in functionalism
+quiz What was the peplos? | A robe for Athena | A type of vase ;; A basket for offerings ;; A hymn for a chorus | Young girls helped to weave it. | Athena Polias priestesses
+quiz Whose birthday did the Panathenaea celebrate? | Athena’s | Zeus’ ;; Erechtheus’ ;; Poseidon’s | It fell on Hekatombaion 28. | The Panathenaea
+quiz What happened to slaves at dawn on the 28th? | They were freed | They were sold ;; They were locked in ;; They were sent home | They could join in the procession. | The Panathenaea
+quiz How many girls carried baskets? | One hundred | Four ;; Ten ;; Three hundred | They were a key part of the procession. | The Panathenaea
+quiz How often was the Greater Panathenaea held? | Every four years | Every year ;; Every two years ;; Every ten years | It had a large number of contests. | The Greater Panathenaea
+quiz What did rhapsodes do at the festival? | Recite Homer | Race chariots ;; Weave cloth ;; Kill the cattle | They performed episodes from the _Iliad_ and _Odyssey_. | The Greater Panathenaea
+quiz What was in the prize amphoras? | Olive oil | Wine ;; Silver coins ;; Honey | It came from trees sacred to Athena. | The Greater Panathenaea
+quiz What would a functionalist call the emotion shared by the crowd? | Collective effervescence | Definition of the situation ;; Boundary maintenance ;; Verstehen | It is Durkheim’s term for the buzz of a shared ritual. | Theory lens: Functionalism
+
+=== 8
+? Why did Demeter come to Eleusis, and what did she ask the Eleusinians to build?
+= Demeter came to Eleusis while she was wandering in grief for Persephone, whom Hades had taken. After Metaneira stopped her from making the baby Demophon immortal, she told the Eleusinians to build her a temple and altar, and to perform rites to appease her.
++ I said she was grieving for Persephone ;; I mentioned Demophon and Metaneira ;; I said she asked for a temple, altar or rites
+? How did Demeter force Zeus to return Persephone, and what happened to the crops?
+= She made the crops fail all over the world, so people would have starved, and the gods would have lost their offerings. Zeus gave in and ordered Hades to send Persephone back. When she returned, Demeter made the crops grow again.
++ I said she made the crops fail ;; I said the gods would lose their gifts ;; I said the crops grew when Persephone came back
+? What does the worship of Demeter relate to?
+= It relates to the fertility of crops, and to the welfare of the dead in the afterlife.
++ I said crops or fertility ;; I said the afterlife
+? What motivated initiates?
+= Initiates hoped for good harvests, and for a better life after death. Isocrates says that they had “sweeter hopes” about the end of life, and Sophocles says that only those who had seen the rites would live happily in Hades.
++ I mentioned hopes for the afterlife ;; I mentioned crops or prosperity ;; I used Isocrates or Sophocles
+? What was the punishment for revealing the Mysteries? List the four main stages.
+= The punishment was death. The stages were bathing piglets in the sea, sacrificing them in Athens, walking in procession to Eleusis, and taking part in the public and secret rituals there.
++ I said the punishment was death ;; I listed the piglets and the sacrifice ;; I listed the procession and the rituals at Eleusis
+? What does 'betwixt and between' mean, and what reversals happened on the journey?
+= It is the in-between stage of a ritual, when people have left their normal life but have not yet reached their new status. On the journey, normal behaviour was turned upside down: the young mocked the old, and wealthy women insulted each other.
++ I explained the in-between stage ;; I gave an example of a reversal ;; I linked it to Turner, or liminality
+? Summarise the myêsis.
+= On the first night the initiates sat in the dark in the telestêrion. The story of Persephone’s kidnapping was acted out, and they went outside with torches to look for her. A gong called her up, and everyone rejoiced when she was found.
++ I mentioned the telestêrion or the darkness ;; I said they searched for Persephone with torches ;; I said it ended with joy when she was found
+? Collective effervescence. Perhaps 30,000 people walked barefoot on the Sacred Road chanting “Iacche, Iacche” by torchlight. How would Durkheim explain the effect of this shared emotion on the crowd?
+= Durkheim would say that so many people chanting and walking together by torchlight created collective effervescence, a powerful shared emotion. People felt part of something greater than themselves, which bound them more closely to the group.
++ I used the term collective effervescence ;; I used a detail, such as the chanting or torches ;; I said it bound people together
+? Boundary maintenance. Murderers and non-Greek speakers were banned, and revealing the secrets was punished by death. How do these rules mark who belongs?
+= Banning murderers and people who did not speak Greek drew a line around the community: only people who were pure and could understand the rites belonged. Sharing a secret that was punished by death made initiates into a special group.
++ I said who was banned ;; I said this shows who belongs ;; I said the secret bound the initiates together
+? Verstehen. Plutarch describes “shuddering, shivering, sweating and amazement,” then joy; Isocrates says initiates had “sweeter hopes.” Put yourself in an initiate’s place. What did the experience mean to them?
+= An initiate might have felt real terror in the dark, and then relief and joy when the light and the sacred objects were revealed. Afterwards they would fear death less, because they believed that they had been promised a better fate.
++ I described the fear ;; I described the joy or relief ;; I said what it changed for them, such as hope about death
+quiz Who carried off Persephone? | Hades | Zeus ;; Dionysus ;; Hermes | He took her to be queen of the underworld. | The story #2
+quiz What did Persephone eat in the underworld? | A pomegranate seed | A fig ;; A barley cake ;; An ear of wheat | This is why she must spend part of each year there. | The story #2
+quiz What was the kykeon that Demeter drank? | Barley, water and pennyroyal | Wine, honey and milk ;; Olive oil and seeds ;; Blood and wine | She was fasting, and had refused wine. | The story #2
+quiz Who could not be initiated? | Murderers | Women ;; Farmers ;; Old people | People who did not speak Greek were also banned. | Demeter’s spheres
+quiz What did initiates wear on their heads? | Myrtle wreaths | Olive crowns ;; Red ribbons ;; Purple veils | They were barefoot as they walked the Sacred Road. | Demeter’s spheres
+quiz What was the hierophant’s job? | To show the sacred things | To guard the city gates ;; To collect the grain tax ;; To train the young men | The role was inherited in one family. | Demeter’s spheres
+quiz Where did the initiation take place? | The telestêrion | The Parthenon ;; The Agora ;; The Theseion | It held about 3,000 people. | The myêsis
+quiz What was shown at the high point of the second night? | An ear of wheat | A golden crown ;; A bear’s skin ;; A sacred spear | It fitted Athens’ claim to have invented agriculture. | The epopteia
+quiz What did people do with the clothes they were initiated in? | Used them as blankets for their children | Burned them on Demeter’s altar ;; Threw them into the sea ;; Sold them at the fair | The clothes were thought to be lucky. | The aftermath
+quiz Everyone walks barefoot, wearing the same wreath. Which of Turner’s ideas is this? | Communitas | Verstehen ;; Latent function ;; Epopteia | People feel equal for a time. | Theory lens: Symbolic interactionism
+
+=== 9
+? Why was the hearth important, and what happened there?
+= The hearth was sacred to Hestia, who stood for the people inside the household. New members (children, brides and slaves) were formally accepted there, usually with a shower of dried fruit and nuts, by the father in front of the family.
++ I named Hestia ;; I said new members were accepted there ;; I described the ceremony
+? Explain the role of the father in household religion.
+= The father was the priest of the household. He made daily offerings to Zeus Ktesios, Zeus Herkeios and Apollo Agyieus, led the hearth ceremonies, kept up the family cults, and looked after the ancestors’ tombs.
++ I said he acted as priest ;; I mentioned the daily offerings ;; I mentioned the tombs or the hearth
+? Describe the three days of the Thesmophoria.
+= On the first day the women went up in procession and set up camp. On the second they fasted. On the third they celebrated the Kalligeneia, or Beautiful Birth.
++ I described the procession or camp ;; I said they fasted ;; I named the Kalligeneia or the celebration
+? What were women's roles in the stages of a Greek funeral?
+= Women washed, dressed and adorned the body, sang laments during the prothesis, and followed behind the men in the ekphora. The burial or cremation itself was men’s work, but women prepared for it, and probably prepared the dinner afterwards.
++ I said women prepared the body ;; I said they sang laments ;; I said they followed in the procession, or that men did the burial
+? Explain the role of women, particularly the mother, in religion.
+= A mother looked after the birth, health and death of her family. She made dedications to goddesses such as Artemis, attended deme sacrifices, celebrated the Thesmophoria with other married women, and prepared the dead for burial. Religion let her have a role outside the home.
++ I mentioned birth or children’s health ;; I mentioned the Thesmophoria or sacrifices ;; I mentioned funerals ;; I said religion took her outside the home
+? Explain the primary involvement of daughters in religion.
+= Daughters had only a small part in family cult, because they would soon marry and leave. Some had important roles in state cult: they wove the peplos as arrephoroi, ground meal as aletrides, played the bear at Brauron, and carried baskets in the Panathenaea.
++ I said they had little role at home, and why ;; I named at least two state roles ;; I said what girls did in them
+? Explain the primary involvement of sons in religion.
+= A son was presented to his father’s phratry as a baby, and again at about sixteen, when he offered his hair. At eighteen he was enrolled as a citizen, then served as an ephebe, swore an oath and took part in festivals. Each stage moved him towards full citizenship.
++ I mentioned the phratry or Apatouria ;; I mentioned the hair offering ;; I mentioned the ephebeia or oath ;; I linked the stages to citizenship
+? Explain the primary involvement of slaves in religion.
+= Slaves were accepted at the hearth, helped at sacrifices and could enter state sanctuaries to pray. But they could not sacrifice, were banned from some festivals, and had no cults of their own. They could seek asylum at an altar or sanctuary if they were treated cruelly.
++ I said what slaves could do ;; I said what they could not do ;; I mentioned asylum
+? A limitation. Against Neaera 86 says the law “creates for women fear.” Slaves could not sacrifice and had no cults of their own. Functionalism assumes religion benefits everyone. Who benefits most from these rules, and what does that tell you about the theory?
+= Free men benefited most. The rules frightened women into staying at home, and kept slaves out of most rituals, so religion protected men’s authority. This shows a weakness in functionalism: what keeps society stable is not always good for everyone in it.
++ I said men or masters benefited most ;; I used the law about women, or the limits on slaves ;; I said this challenges functionalism
+? Symbols of change. Timareta dedicated “her drums, her lovely ball… and her dolls.” A boy offered his hair at the Apatouria. What did each object stand for to the young person giving it?
+= The toys stood for Timareta’s childhood, which she was giving up to become a wife. The boy’s hair stood for his move from childhood to adolescence. In each case, giving something away made the change feel real.
++ I explained the toys ;; I explained the hair ;; I said both mark the end of childhood
+quiz What represented Zeus Ktesios in the storeroom? | A two-handled jar | A small pillar ;; A bronze statue ;; A pile of coins | It held seeds, water and olive oil. | The father
+quiz What did “Where is your Zeus Herkeios?” mean? | Where is your home? | Who is your father? ;; When is your festival? ;; What is your deme? | He was closely identified with the house. | The father
+quiz Who was welcomed at the hearth? | Children, brides and slaves | Priests, poets and kings ;; Travellers and traders ;; Only first-born sons | They were being accepted into the household. | The father
+quiz Who could celebrate the Thesmophoria? | Married women | Young boys ;; Priests of Zeus ;; Whole families | It was held for Demeter Thesmophoros. | Thesmophoria and festivals
+quiz What was the prothesis? | The display of the body | The burial at the tomb ;; The dinner afterwards ;; The month of mourning | It took place in the courtyard of the house. | Thesmophoria and festivals
+quiz What did the arrephoroi help to make? | Athena’s peplos | Cakes for the altar ;; Golden baskets ;; Bronze weapons | They also carried secret objects at night. | The daughter
+quiz What was a phratry? | A brotherhood of families | A school for priests ;; A festival for women ;; A vase for bath water | It decided whether a boy was legitimate. | Sons
+quiz What did boys offer at about sixteen? | Their hair | Their toys ;; Their first wages ;; Their weapons | It marked the move out of childhood. | Sons
+quiz What was unusual about the Cronia? | Masters and slaves dined together | Slaves were bought and sold ;; Only women could attend ;; Everyone fasted | Turner would call this a liminal reversal. | Slaves
+quiz Why is it hard to know what religion meant to slaves? | They left no evidence of their own | They did not believe in the gods ;; They were never seen at sacrifices ;; They wrote only in secret codes | Our sources mostly come from other people. | Theory lens: Symbolic interactionism
+
+=== 10
+? Explain your aspect from a functionalist perspective.
+= _If you chose the Panathenaea:_ a functionalist would say that the festival held Athens together. Citizens, women, foreigners and slaves joined one procession for Athena Polias, the goddess “Of the City”, so by honouring her they were celebrating Athens (Durkheim). The shared meat and contests created cohesion, and a latent function was to show off the city’s power.
++ I used at least two functionalist concepts ;; I backed them up with evidence from my aspect ;; I explained what it did for society as a whole
+? Explain your aspect from a symbolic interactionist perspective.
+= _If you chose the Panathenaea:_ a symbolic interactionist would ask what it meant to the people there. To the girls who wove it, the peplos could mean pride and closeness to Athena. Telesinus’ dedication asks to be able to “dedicate another”, so for him it was a personal relationship. The same festival had different meanings for different people.
++ I used at least two symbolic interactionist concepts ;; I backed them up with evidence from my aspect ;; I looked at it from a worshipper’s point of view
+? Which explanation do you find more convincing, and why?
+= There is no single right answer. For example, I find functionalism more convincing for the Panathenaea, because we have good evidence of a huge public event that included everyone, and much less evidence of what individuals felt.
++ I made a clear choice ;; I gave a reason ;; I used evidence, or the lack of it
+? What does each theory reveal that the other misses?
+= Functionalism reveals how a ritual holds a whole society together, but it can miss conflict, and people who gained little, such as slaves. Symbolic interactionism reveals personal meanings, but it can miss the big picture, and it struggles where ordinary people have left no words.
++ I said what functionalism reveals and misses ;; I said what symbolic interactionism reveals and misses ;; I gave an example
+quiz “Sacrifice fed the community and kept it united.” Which theory is this? | Functionalism | Symbolic interactionism ;; Verstehen ;; Both equally | It explains what the ritual does for society. | Kernel sentences
+quiz “To her, the dolls meant saying goodbye to childhood.” Which theory is this? | Symbolic interactionism | Functionalism ;; Organic analogy ;; Neither of them | It looks at the meaning of an object to one person. | Kernel sentences
+quiz Why are individual meanings hard to recover? | Our sources are mostly by elite men | Greek writing cannot be translated ;; Ordinary people had no religion ;; All of the temples were destroyed | We rarely have ordinary people’s own words. | Kernel sentences
+quiz What do both theories have in common? | They use ritual as evidence | They start with the individual ;; They ignore society ;; They were invented by Durkheim | Both take religion seriously as part of society. | Double spray · Compare
+quiz What did almost every sacrifice end in? | A shared feast | A court case ;; A torch race ;; A day of silence | Greek religion was communal. | Kernel sentences

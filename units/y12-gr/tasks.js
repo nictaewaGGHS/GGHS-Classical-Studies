@@ -10,6 +10,7 @@ courseUnit('y12-gr', {
   booklet: ["0 Getting started", "1 Introduction to Greek religion", "2 The Greek sanctuary", "3 Establishing a cult", "4 Worship in sanctuary and cult", "5 Greek gods and heroes", "6 The role of myth in cult", "7 Athena Polias and the Panathenaea", "8 Demeter Eleusinia and the Mysteries", "9 Religion and the oikos", "10 Bringing the theories together"],
   // The booklets as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y12-gr/', siteName: "Greek Religion: booklet pages",
+  practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
   pages: [
     { id: 'y12-gr-0', url: '0/', name: "0 Getting started" },
     { id: 'y12-gr-1', url: '1/', name: "1 Introduction to Greek religion" },
