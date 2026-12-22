@@ -3,7 +3,7 @@
    plebeian, equestrian and patrician, then up the cursus honorum. Each rank shows a weekly food bill in sesterces and its
    meals, and joke marriage prospects turn up as they rise.
    Everything is worked out on the page from the student's own work (one SP.portal() call, the same one the checklist uses):
-     each booklet page sent 10 · each page your teacher has marked 10 · each page with its self-check ticks saved 5
+     each booklet page sent 10 · each page with its self-check ticks saved 5 (never the teacher's marking: Nic, 22 Dec)
      assessment Doc opened 20 · assessment Doc handed in 100 · plus a small bonus for each marriage choice.
    No server change: marriage choices are saved on this device only (localStorage, per signed-in student).
    Loaded on every Roman Society page by tools/unit-pages/build.py (because this file exists), and by dignitas/index.html. */
@@ -18,23 +18,23 @@
   const RANKS = [
     { id: 'servus', name: 'Servus', en: 'slave', at: 0, sym: '⛓', about: 'You belong to a master and have no rights of your own. Save your peculium (your own money) and serve well: freedom may be the reward (3.1–3.3).',
       week: 'about 3 HS', food: 'Rations from your master: about 4 modii of wheat a month, windfall olives, fish-sauce dregs and sour wine (Cato, On Agriculture 56–58).' },
-    { id: 'libertus', name: 'Libertus', en: 'freedperson', at: 50, sym: '✦', about: 'Manumitted! You can vote, but you cannot stand for office or join the equestrian or senatorial orders. Your old master is now your patron: you owe him obsequium and operae (4.1).',
+    { id: 'libertus', name: 'Libertus', en: 'freedperson', at: 45, sym: '✦', about: 'Manumitted! You can vote, but you cannot stand for office or join the equestrian or senatorial orders. Your old master is now your patron: you owe him obsequium and operae (4.1).',
       week: 'about 8 HS', food: 'Now you buy your own food: a loaf from the bakery (about 2 asses), lentils, and wine from the bar, where “for one as you can drink wine” (Pompeii).' },
-    { id: 'plebeius', name: 'Plebeius', en: 'free-born citizen', at: 100, sym: 'P', about: 'The stain of slavery lasted only one generation. Your family’s next generation is born free: citizens who owe the patron nothing and can run for office (4.1).',
+    { id: 'plebeius', name: 'Plebeius', en: 'free-born citizen', at: 90, sym: 'P', about: 'The stain of slavery lasted only one generation. Your family’s next generation is born free: citizens who owe the patron nothing and can run for office (4.1).',
       week: 'about 10 HS', food: 'Free grain from the state grain dole for citizens, puls (wheat porridge), cabbage and onions. Pork sausage if it is a festival.' },
-    { id: 'eques', name: 'Eques', en: 'equestrian', at: 160, sym: '♘', about: 'Your family has land or income worth 400,000 sesterces. You wear the narrow purple stripe and can grow rich in business (2.3).',
+    { id: 'eques', name: 'Eques', en: 'equestrian', at: 135, sym: '♘', about: 'Your family has land or income worth 400,000 sesterces. You wear the narrow purple stripe and can grow rich in business (2.3).',
       week: 'about 100 HS', food: 'Fresh fish, roast meat, figs and honey, and Falernian wine: at the Pompeii bar “for four asses you can drink Falernian”.' },
-    { id: 'patricius', name: 'Patricius', en: 'patrician', at: 230, sym: '❦', about: 'Patricians were born, not made. But emperors such as Augustus and Claudius could raise a family to patrician rank, so the emperor has done you a favour (2.1).',
+    { id: 'patricius', name: 'Patricius', en: 'patrician', at: 180, sym: '❦', about: 'Patricians were born, not made. But emperors such as Augustus and Claudius could raise a family to patrician rank, so the emperor has done you a favour (2.1).',
       week: 'about 300 HS', food: 'Dinner parties on couches: eggs to start, honeyed dormice, sow’s udder, and apples to finish (“from the egg to the apples”).' },
-    { id: 'quaestor', name: 'Quaestor', en: 'first office', at: 300, sym: 'Q', about: 'First step on the cursus honorum: one of 20 quaestors who look after Rome’s money, with automatic entry to the Senate (2.2).',
+    { id: 'quaestor', name: 'Quaestor', en: 'first office', at: 225, sym: 'Q', about: 'First step on the cursus honorum: one of 20 quaestors who look after Rome’s money, with automatic entry to the Senate (2.2).',
       week: 'about 500 HS', food: 'Feeding voters as well as yourself: every client at your morning salutatio hopes for a dinner invitation (2.4).' },
-    { id: 'aedile', name: 'Aedile', en: 'second office', at: 370, sym: 'A', about: 'One of 4 aediles: law and order in the city, the markets and the games. Good games win votes (2.2).',
+    { id: 'aedile', name: 'Aedile', en: 'second office', at: 270, sym: 'A', about: 'One of 4 aediles: law and order in the city, the markets and the games. Good games win votes (2.2).',
       week: 'about 1,000 HS', food: 'Public feasts for the games you put on. You also check the market sellers are not cheating, so the bakers give you their best loaves.' },
-    { id: 'praetor', name: 'Praetor', en: 'third office', at: 440, sym: '⚖', about: 'One of 8 praetors: you run the courts and can command a small army (2.2).',
+    { id: 'praetor', name: 'Praetor', en: 'third office', at: 315, sym: '⚖', about: 'One of 8 praetors: you run the courts and can command a small army (2.2).',
       week: 'about 2,000 HS', food: 'Oysters from the Lucrine lake, peacock, and wine older than your slaves.' },
-    { id: 'consul', name: 'Consul', en: 'highest office', at: 520, sym: 'C', about: 'One of the 2 consuls of the year: you command Rome’s armies. A novus homo who gets here is rare indeed (2.2).',
+    { id: 'consul', name: 'Consul', en: 'highest office', at: 350, sym: 'C', about: 'One of the 2 consuls of the year: you command Rome’s armies. A novus homo who gets here is rare indeed (2.2).',
       week: 'about 5,000 HS', food: 'The emperor Vitellius’ favourite dish: pike livers, pheasant and peacock brains, flamingo tongues and lamprey milt (Suetonius, Vitellius 13).' },
-    { id: 'proconsul', name: 'Proconsul', en: 'governor', at: 600, sym: '♛', about: 'Sent out to govern a province, sometimes with a large army. The top of the ladder, and your family’s dignitas is secure (2.2).',
+    { id: 'proconsul', name: 'Proconsul', en: 'governor', at: 450, sym: '♛', about: 'Sent out to govern a province, sometimes with a large army. The top of the ladder, and your family’s dignitas is secure (2.2).',
       week: 'whatever you like', food: 'One dinner like Lucullus’ in his Apollo room cost 50,000 drachmas, about 200,000 HS, or about 1,300 years of your old slave rations (Plutarch, Lucullus 41).' }
   ];
   // Marriage prospects: a joke detail. Each opens at a rank. The bonus is small on purpose, so the work still does the climbing.
@@ -79,7 +79,6 @@
     const ps = Object.values(pages), doc = (j.docs || {})[AID] || {};
     const parts = [
       { what: 'Booklet pages sent', n: ps.length, each: 10 },
-      { what: 'Pages marked by your teacher', n: ps.filter(p => p.marked).length, each: 10 },
       { what: 'Self-checks ticked', n: ps.filter(p => p.self).length, each: 5 },
       { what: 'Assessment Doc opened', n: doc.id ? 1 : 0, each: 20 },
       { what: 'Assessment Doc handed in', n: doc.submitted ? 1 : 0, each: 100 }
@@ -166,7 +165,7 @@
       + `<tr><td><b>Total</b></td><td>${s.total}</td></tr></table>`
       + `<div class="dg-note">Only you and your teacher can see this. There is no leaderboard, and you never lose dignitas. Only men could hold office in Rome: in this game you climb as a Roman family would, generation by generation. Food prices are a rough guide. Sample: your marriage choices are saved on this device only.</div></section>`;
     box.insertAdjacentHTML('beforeend', `<section class="dg-card" id="dg-try"><h2>Try it</h2><p class="dg-msg">Drag to see each rank and try the marriage prospects. This is pretend: it doesn’t change your real dignitas.</p>`
-      + `<input type="range" id="dg-range" min="0" max="660" step="10" value="${preview != null ? preview : real}" style="width:100%" aria-label="Pretend dignitas">`
+      + `<input type="range" id="dg-range" min="0" max="500" step="10" value="${preview != null ? preview : real}" style="width:100%" aria-label="Pretend dignitas">`
       + `<div class="row" style="margin-top:8px"><span id="dg-rv" class="dg-msg">${preview != null ? 'Pretend dignitas: ' + preview : 'Showing your real dignitas'}</span>`
       + (preview != null ? ` <button type="button" class="btn ghost" id="dg-real" style="padding:6px 14px;font-size:15px">Back to my real dignitas</button>` : '') + `</div></section>`);
     const rg = $('dg-range');
