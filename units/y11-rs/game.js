@@ -126,8 +126,11 @@
   const rankAt = d => RANKS.reduce((r, x) => d >= x.at ? x : r, RANKS[0]);
   let preview = null;  // "Try it" slider on the dignitas page: a pretend total, so anyone (the teacher too) can see every rank
   const KEY = () => 'dg_' + UNIT + '_' + (preview != null ? 'try' : ((window.SP && SP.who && SP.who()) || 'guest'));
-  const picks = () => { try { return JSON.parse(localStorage.getItem(KEY()) || '{}') || {}; } catch (e) { return {}; } };
-  const savePicks = p => { try { localStorage.setItem(KEY(), JSON.stringify(p)); } catch (e) {} };
+  // Try it choices are kept in memory only, so every visit (and "Back to my real dignitas") starts with a fresh deal.
+  let tryPicks = {};
+  try { localStorage.removeItem('dg_' + UNIT + '_try'); } catch (e) {}  // old saved Try it choices (before 22 Dec 20:35)
+  const picks = () => { if (preview != null) return Object.assign({}, tryPicks); try { return JSON.parse(localStorage.getItem(KEY()) || '{}') || {}; } catch (e) { return {}; } };
+  const savePicks = p => { if (preview != null) { tryPicks = Object.assign({}, p); return; } try { localStorage.setItem(KEY(), JSON.stringify(p)); } catch (e) {} };
 
   // ---- dignitas from the student's work in this unit
   function score(j) {
@@ -263,8 +266,8 @@
       + (preview != null ? ` <button type="button" class="btn ghost" id="dg-real" style="padding:6px 14px;font-size:15px">Back to my real dignitas</button>` : '') + `</div></section>`);
     const rg = $('dg-range');
     rg.addEventListener('input', () => { $('dg-rv').textContent = 'Pretend dignitas: ' + rg.value; });
-    rg.addEventListener('change', () => { if (preview == null) { try { localStorage.removeItem('dg_' + UNIT + '_try'); } catch (e) {} } preview = +rg.value; run(true); });
-    const back = $('dg-real'); if (back) back.addEventListener('click', () => { preview = null; run(true); });
+    rg.addEventListener('change', () => { if (preview == null) { tryPicks = {}; for (const k in decks) delete decks[k]; } preview = +rg.value; run(true); });
+    const back = $('dg-real'); if (back) back.addEventListener('click', () => { preview = null; tryPicks = {}; for (const k in decks) delete decks[k]; run(true); });
     // Face-down cards: the page only knows the card's place (data-c); which husband is behind it lives in deck() in this script.
     box.querySelectorAll('button[data-c]').forEach(b => b.addEventListener('click', () => {
       const id = b.dataset.m, p = picks(); if (p[id]) return;
