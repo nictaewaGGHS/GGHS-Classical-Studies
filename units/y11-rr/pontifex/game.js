@@ -151,7 +151,7 @@
         ['“…please be kind to me, my house and my family…”', 'You ask for what you want. He is almost smiling.'],
         ['“…and be increased by this offering.”', '']
       ],
-      wrong: k => [[], ['turnips'], ['raven'], ['soranus'], ['everyone'], ['free']][k], third: 'bolt' },
+      wrong: k => [[], ['turnips'], ['raven'], ['soranus'], ['everyone'], ['free']][k], third: 'bolt', help: ['4', 'section 4, Prayer'] },
     { id: 'sacrifice', kind: 'order', name: 'Perfect Sacrifice', boss: 'Senator Porkius', says: 'I promised Mars a bull, and I promised my guests beef. Do hurry up.', art: 'bull',
       look: ['The bull gives you a look.', 'The bull is glaring at you. One more mistake and he charges.'],
       how: 'Click the steps in the right order. Upset the bull three times and he charges.', win: 'done',
@@ -167,7 +167,7 @@
       // what can go wrong when step number k is clicked too early (now = the step it should have been)
       wrong: (k, now) => [[], ['dog'], ['mouse'], ['hat'], ['thursday', 'slip'], ['agone'], ['caligula']][k]
         .concat(k > 1 && now === 1 ? ['wash'] : [], k > 2 && now === 2 ? ['flute'] : []),
-      third: 'gore' },
+      third: 'gore', help: ['5', 'section 5, Part 2: the sacrifice process'] },
     { id: 'chickens', kind: 'stopgo', name: 'Sacred Chickens', boss: 'General Ego', says: 'I want a battle before lunch. Get those chickens to say yes.',
       how: 'Crumbs are a good sign. Feed the chickens until the sign is good enough, but don’t overdo it.', win: 'won',
       go: 'Throw in some cake', stop: 'Stop and tell the general to attack', none: 'Tell the general they haven’t eaten',
@@ -236,8 +236,7 @@
   .px-how{font-weight:700}.px-quip{background:#f8efe0;border-left:5px solid #cf7a3c;padding:8px 12px;border-radius:6px}
   .px-btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
   .px-btns button{font:700 17px/1.3 Arial,sans-serif;text-align:left;padding:12px 14px;min-height:52px;border-radius:12px;border:2px solid #140e0b;background:#fff;color:#140e0b;cursor:pointer}
-  .px-btns button:hover{background:#f3ecdc;border-color:#cf7a3c}.px-btns button.big{background:#cf7a3c;text-align:center;font-size:19px}.px-btns button.big:hover{background:#e08a4c}
-  .px-btns button.hint{border-color:#cf7a3c;box-shadow:0 0 0 3px rgba(207,122,60,.4)}
+  .px-moved .px-btns button:hover{background:#f3ecdc;border-color:#cf7a3c}.px-btns button.big{background:#cf7a3c;text-align:center;font-size:19px}.px-moved .px-btns button.big:hover{background:#e08a4c}
   .px-go{display:inline-block;font:700 20px Arial,sans-serif;background:#cf7a3c;color:#140e0b;border:0;border-radius:999px;padding:13px 30px;cursor:pointer;margin-top:4px}.px-go:hover{background:#e08a4c}.px-go.alt{background:#fff;border:2px solid #140e0b;font-size:17px;padding:12px 22px}.px-go.alt:hover{background:#f3ecdc}
   .px-wrap button:focus-visible{outline:3px solid #140e0b;outline-offset:2px}
   .px-done{margin:0 0 12px;padding-left:26px;font-size:16px;color:#5a4636}
@@ -305,11 +304,11 @@
   const KINDS = {
     order: {
       start: () => ({ at: 0, slips: 0, mix: shuffle(J().steps.map((_, i) => i)) }),
-      draw: j => { const st = S.st, hint = S.dead.length > 1;   // after two deaths the flute player helps
+      draw: j => { const st = S.st;
         return { art: ART[j.art](Math.min(2, st.slips)),
           body: (st.at ? `<ol class="px-done">${j.steps.slice(0, st.at).map(s => `<li>${esc(s[0])}</li>`).join('')}</ol>` : '')
-            + `<div class="px-btns">${st.mix.filter(i => i >= st.at).map(i => `<button data-a="${i}"${hint && i === st.at ? ' class="hint"' : ''}>${hint && i === st.at ? '🎵 ' : ''}${esc(j.steps[i][0])}</button>`).join('')}</div>`
-            + (hint ? '<p class="px-sub">🎵 The flute player has seen enough funerals. He is nodding at the right one.</p>' : '') }; },
+            + `<div class="px-btns">${st.mix.filter(i => i >= st.at).map(i => `<button data-a="${i}">${esc(j.steps[i][0])}</button>`).join('')}</div>`
+            + (S.dead.length > 1 ? `<p class="px-sub">The flute player has seen enough funerals. He whispers that it is all in <a href="../${j.help[0]}/" target="_blank">${esc(j.help[1])}</a>.</p>` : '') }; },
       click: (j, a) => { const st = S.st, k = +a;
         if (k === st.at) { st.at++; note = j.steps[k][1]; return st.at === j.steps.length ? j.win : null; }
         st.slips++; return st.slips >= 3 ? j.third : newest(j.wrong(k, st.at)); }
@@ -380,9 +379,15 @@
       const j = J(), d = KINDS[j.kind].draw(j);
       h = bar() + `<section class="px-card"><div class="px-top"><div><h2 tabindex="-1">${esc(j.name)}</h2><p class="px-quip" aria-live="polite">${note ? say(note) : `<b>${say(j.boss)}:</b> “${esc(j.says)}”`}</p><p class="px-how">${esc(j.how)}</p></div>${d.art}</div>${d.body}</section>`;
     }
+    el.classList.remove('px-moved');
     el.innerHTML = h + (S.intro && !(saved.found || []).length ? '' : tomb());
     if (focus) { const t = el.querySelector('h2'); t.focus({ preventScroll: true }); if (el.getBoundingClientRect().top < 0) el.scrollIntoView(); }
   }
+
+  // Before a click no answer may look different from the others (Nic). A new question often appears under a still mouse, so
+  // the hover colour only comes on once the mouse has really moved.
+  let mx = null, my = null;
+  document.addEventListener('mousemove', e => { if (mx !== null && (e.clientX !== mx || e.clientY !== my)) $('px-game').classList.add('px-moved'); mx = e.clientX; my = e.clientY; });
 
   $('px-game').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
