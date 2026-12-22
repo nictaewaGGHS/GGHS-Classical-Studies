@@ -1,7 +1,7 @@
 # Medusa (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y13-me
-# Left out while Nic decides: 1.1 Pontos and the harpies, 6.3 Phoenicia, 7.7 the wedding present, 4.3 the missing grave stele picture (Year 13 facts to check)
+# Left out while Nic decides: 1.1 Pontos and the harpies, 6.3 Phoenicia, 7.7 the wedding present, 4.3 the missing grave stele picture (Year 13 facts to check). Every other short question has a model answer
 
 === 1
 ? What is a monster?
@@ -16,6 +16,9 @@
 ? What are examples of idealised traits relating to beauty?
 = Some examples are pale skin, reddish-blonde hair, long hair, eyebrows that meet, big eyes and a curvy body. Many of these were signs of wealth: pale skin showed that a woman stayed inside, and a fuller body showed that she had plenty to eat.
 + I gave at least three traits ;; I explained why one of them was admired
+?+ Are you beautiful in ancient Greece checklist?
+= _For example:_ I would tick reddish-blonde hair but not pale skin, a belly or a monobrow. So I would be only partly beautiful to the Greeks.
++ I used the features on the checklist ;; I came to a conclusion
 ? What connections to beauty are there?
 = There is little beauty in Apollodorus’ version, but Medusa was loved by Poseidon, had golden wings, and was the mother of the winged horse Pegasus. Perseus is also led into danger by a king’s desire for Danaë.
 + I linked Medusa with Poseidon ;; I gave another link, such as golden wings or Pegasus
@@ -98,6 +101,9 @@ quiz Why did artists make Medusa’s eyes so big? | Her glance turned people to 
 ? What happened in the depiction of Medusa in the Classical Art period?
 = Medusa slowly changed from a frightening monster to a beautiful woman. Furtwängler described three stages: Archaic, middle and beautiful.
 + I said she became more beautiful or human ;; I mentioned the stages
+?+ What characteristics of Medusa are evident?
+= She is only a head, held up by Athena, and her face is reflected in the shield. She looks more human, with an ordinary face and messy hair, and not like a frightening monster.
++ I described where or how we see her ;; I described her face or hair
 ? List five distinctive features of the Archaic Medusa
 = Five features are bulging eyes, a wide grin, tusks or fangs, a tongue that sticks out, and a beard. Others are snakes for hair, and a face that looks straight at you.
 + I listed at least three features ;; I listed five
@@ -110,6 +116,9 @@ quiz Why did artists make Medusa’s eyes so big? | Her glance turned people to 
 ? What two events caused Medusa misery before she was killed?
 = Poseidon attacked her in Athena’s temple, and Athena punished her by turning her hair into snakes.
 + I gave Poseidon’s attack ;; I gave Athena’s punishment
+?+ What two reasons caused Medusa to suffer?
+= Poseidon raped her in the temple of Athena. Then Athena punished her for it by turning her hair into snakes.
++ I mentioned Poseidon ;; I mentioned Athena’s punishment
 ? What are the four literary sources for Medusa?
 = Four are Homer, Hesiod, Apollodorus and Ovid. Pindar is another.
 + I named at least three ;; I named four
@@ -119,12 +128,18 @@ quiz Why did artists make Medusa’s eyes so big? | Her glance turned people to 
 ? What happens in the depiction of Medusa in the transitional phase?
 = She is halfway between a monster and a woman. Her body is attractive and human, but her face still has a wide mouth, tusks, and a broad nose.
 + I said her body is human ;; I said her face is still monstrous
+?+ What characteristics of Medusa are evident? #3
+= She has a round face that looks straight at us, a wide mouth, tusks and wings. But she also has a human body, neat buns of hair and a short dress, and she is asleep.
++ I gave a feature that is like a monster ;; I gave a feature that is like a human
 ? What do you notice about Medusa's body? #2
 = She looks like an ordinary woman, asleep and peaceful, and her body is not monstrous at all. Perseus grabs her hair, so she looks like a victim and he looks less heroic.
 + I said she looks human or peaceful ;; I said how this changes our view of Perseus
 ? How does this Medusa compare to the Archaic Medusa?
 = The Archaic Medusa has tusks, a beard and a terrifying stare. This one has a beautiful woman’s face with ordinary curls and no wings, and we feel pity for her and not fear.
 + I described the Archaic Medusa ;; I described this one ;; I mentioned pity instead of fear
+?+ What features are evident?
+= She has no wings and is half naked. She has dark curls and a pretty face, and she looks like a young woman in pain who is begging for her life.
++ I described her body or hair ;; I described how she looks or feels
 quiz How many stages of Medusa did Furtwängler describe? | Three | Two ;; Five ;; Seven | They were Archaic, middle and beautiful. | 4.1 Classical Art
 quiz Why were Gorgons carved on graves? | To protect the grave | To name the dead person ;; To show how they had died ;; To please Poseidon | The image was meant to turn away evil. | 4.3 Medusa and Death
 quiz What is odd about Perseus on the Cyprus sarcophagus? | He has a dog with him | He has wings on his arms ;; He is asleep ;; He is an old man | He is shown as a hunter. | 4.3 Medusa and Death
@@ -139,9 +154,18 @@ quiz Which scene became more popular after the 4th century BCE? | The rescue of 
 ? What changes?
 = The faces change from grotesque and ugly, to more beautiful, to beautiful with snakes for hair. The snakes and the teeth keep some of the monster.
 + I said they become more beautiful ;; I said the snakes or teeth keep her monstrous
+?+ What is the difference in the depiction on the shields?
+= The Archaic shield shows a big, ugly face with wide eyes, teeth and a tongue sticking out. The Hellenistic shield shows a calm human face with curly hair.
++ I described the first shield ;; I described the second shield
+?+ What is the difference in the depiction on the greaves?
+= On the older greaves she has a wide grin with teeth, a flat nose and staring eyes. On the later ones she has a serious, human face with a straight nose and wavy hair.
++ I described the first pair ;; I described the second pair
 ? What conclusions can we make about Medusa from Archaic to Classical?
 = She changed from a hideous mask to a more human, beautiful face. She was still used for protection, so people still believed in her power even when she was no longer ugly.
 + I said she became more human or beautiful ;; I said she kept her protective power
+?+ Describe the Terracotta relief appearance?
+= She has a beautiful, calm, round face with thick wavy hair all around it. Something like small wings or a knot sits on top of her head.
++ I described her face ;; I described her hair
 ? Describe the Medusa Rondanini appearance?
 = She has a cold, beautiful face with small wings on top of her head and two snakes knotted under her chin. Her mouth is partly open and shows her upper teeth, which makes her beauty unsettling.
 + I mentioned the wings or snakes ;; I mentioned the open mouth or teeth ;; I said she is both beautiful and unsettling
@@ -193,9 +217,15 @@ quiz How was the sleeping Medusa often shown on gems? | In profile | From behind
 ? What elements have been influenced by the Classical World? (You might consider: subject matter, Medusa's Face shape, Medusa's eyes, Medusa's Hair, Medusa's expression, the snakes, brutality, shield purpose.)
 = It is painted on a round shield, like the ancient shields with Gorgons that frightened the enemy. It also has the snakes, the wide eyes, the open mouth and the face to the front. The realistic blood and shock are Caravaggio’s own.
 + I mentioned the shield and its purpose ;; I gave an ancient feature of the face ;; I said what is new
+?+ What elements have been influenced by the Classical World? (You might consider: subject matter, Medusa's Face shape, Medusa's eyes, Medusa's Hair, Medusa's expression, the snakes.)
+= The subject is a Greek myth, and she has only a head, like an ancient _gorgoneion_. Snakes grow in her hair and are knotted under her chin, and her mouth is open.
++ I mentioned the myth or the head ;; I mentioned the snakes ;; I mentioned her expression
 ? What elements have been influenced by the Classical World? (You might consider: subject matter, Medusa's Face shape, Medusa's eyes, Medusa's Hair, Medusa's expression, the snakes, item type and purpose.)
 = Like an ancient gorgoneion, this Medusa faces the front with an open, screaming mouth, and she is worn on the chest, as Athena wore her. She was meant to protect the wearer and frighten his enemies.
 + I described the frontal face or scream ;; I linked it to Athena or to protection
+?+ What elements have been influenced by the Classical World?
+= Athena (Minerva) stands with a helmet and spear, like a Greek statue. Medusa’s head is on her shield, just as the goddess wore it in myth to frighten enemies.
++ I mentioned Athena ;; I mentioned Medusa’s head on the shield
 ? What elements have been influenced by the Classical World? (You might consider: subject matter, Medusa's Face shape, Medusa's eyes, Medusa's Hair, Medusa's expression, the snakes, item type and purpose.) #2
 = The calm, beautiful face with wavy hair and snakes is like the Hellenistic and Roman Medusa, and Romans also put her on gems. But now she is worn as fashionable jewellery, and not to keep evil away.
 + I linked the face to earlier art ;; I mentioned Roman gems ;; I said how the purpose changed
@@ -225,6 +255,9 @@ quiz What were most cameos used for in the 18th and 19th centuries? | Personal j
 ? What elements have been influenced by the Classical World? (You might consider: subject matter, Medusa's Face shape, Medusa's eyes, Medusa's Hair, Medusa's Mouth, Medusa's expression, the snakes, item type and purpose, stance/pose.) #3
 = The logo is like the Hellenistic and Roman Medusa: a beautiful face that looks straight at you. Versace liked the myth because nobody could look away from her. He uses her to sell beauty and attraction, not to keep evil away.
 + I linked the face to Hellenistic or Roman art ;; I mentioned that people can’t look away ;; I said how the purpose changed
+?+ What elements have been influenced by the Classical World?
+= The spaghetti is her snake hair, around a face with an open mouth. The round plate is like an ancient shield or cup with a _gorgoneion_ on it.
++ I mentioned the hair ;; I mentioned the face or the round shape
 quiz What does Garbati’s Medusa hold? | Perseus’ head | A mirror ;; A golden apple ;; Athena’s shield | It turns Cellini’s statue around. | 8.1 Garbati
 quiz Which movement used Garbati’s statue as a symbol? | #MeToo | The Renaissance ;; The Olympics ;; Pop art | It started to gain traction in 2018. | 8.1 Garbati
 quiz How did Garbati describe Medusa’s expression? | Resolute | Joyful ;; Sleepy ;; Ashamed | She was protecting herself. | 8.1 Garbati

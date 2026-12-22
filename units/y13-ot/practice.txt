@@ -1,7 +1,7 @@
 # Odyssey through Time (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y13-ot
-# Left out while Nic decides: 0.1 the first assembly in 9 years, 0.2 the treasure from Mycenae, 3.4 the Symplegades, glossary arete; 4.2i Q3 and 4.3i Q4 (they need the pages of The Infinite Horizon issue 6). Only the key questions have model answers, up to ten a page
+# Left out while Nic decides: 0.1 the first assembly in 9 years, 0.2 the treasure from Mycenae, 3.4 the Symplegades, glossary arete; 4.2i Q3 and 4.3i Q4 (they need the pages of The Infinite Horizon issue 6). Every other short question has a model answer
 
 === 0.1
 quiz How long did it take Odysseus to get home after the war? | 10 years | 2 years ;; 5 years ;; 30 years | He had already fought at Troy for 10 years. | Overview
@@ -357,6 +357,9 @@ quiz Where does Nolan use the veteran’s story? | In his island and homecoming 
 ? Why is Polyphemus called ‘a figure of violence and unreason’? What does the episode reveal about Odysseus?
 = Polyphemus eats his guests, laughs at the gods and lives without laws, so he is the opposite of civilised people. The episode shows Odysseus’ cleverness, in the plan to blind him, but also his faults: curiosity, greed for gifts, and pride when he shouts his name.
 + I explained why he is violent or lawless ;; I showed Odysseus’ cleverness ;; I showed one of his faults
+?+ What does Odysseus say about himself and about Ithaca? Why does he name himself now?
+= He is known for his clever tricks and lies, and his fame reaches heaven. Ithaca is rugged, but no place is sweeter to him. He names himself now because he has been treated as a guest, and he is about to tell his own story.
++ I said what he says about himself ;; I said what he says about Ithaca ;; I gave a reason for the timing
 ? What mistake do Odysseus' men make among the Cicones?
 = Odysseus tells them to leave at once, but they stay on the beach drinking and eating. This gives the Cicones time to bring help, and six men from each ship are killed.
 + I said they refused to leave ;; I said they were eating and drinking ;; I said what it cost
@@ -384,6 +387,9 @@ quiz Where does Nolan use the veteran’s story? | In his island and homecoming 
 ? What does Polyphemus ask of Poseidon? How does the curse shape the rest of the poem?
 = He asks that Odysseus should never get home, or else get home late, in another’s ship, without his men, and find trouble in his house. All of this comes true, so the curse is a plan for the rest of the poem.
 + I gave what he asks for ;; I said that it comes true ;; I gave an example from later in the poem
+?+ How does the boast lead directly to the curse?
+= He gives his real name, his father’s name and his home. Now Polyphemus knows exactly whom to name when he asks Poseidon to punish him.
++ I said that he gives his name ;; I said that the curse needs a name
 quiz How many ships did Odysseus have when he left Troy? | Twelve | Three ;; Seven ;; Fifty | In the end he loses them all. | Commentary
 quiz What does the name “Outis” mean? | Nobody | Stranger ;; Sailor ;; Friend | The trick saves his life. | Commentary
 quiz How do the Greeks escape from the cave? | Under the sheep | Through a tunnel ;; In wine jars ;; On the giant’s back | The blind Cyclops does not notice. | Commentary
@@ -635,6 +641,9 @@ quiz Which god had visited Evander’s house? | Hercules | Mars ;; Apollo ;; Nep
 ? How does Odysseus answer Eurymachus? What does his challenge to a reaping contest reveal?
 = He says that he could beat Eurymachus at reaping, ploughing or fighting. It shows that he is proud of hard work, while the suitors are lazy and only seem strong because they mix with worse men. It is also a hint of who he really is.
 + I gave the kinds of contest ;; I said it shows up the suitors’ laziness ;; I said it hints at his identity
+?+ How do Odysseus and Penelope's conversations work like a ‘coded plan’?
+= If Penelope knows who the beggar is, she can’t say so, because the suitors might find out. When she tells him about the contest with the bow, she is giving him a way to get a weapon.
++ I said that they can’t speak openly ;; I used the contest with the bow
 ? How does Eurycleia recognise Odysseus, and how does he keep her silent?
 = She feels an old scar on his leg while she is washing him. He tells her to be silent, and threatens to kill her with the other slaves if she tells anyone.
 + I mentioned the scar ;; I said he threatens her or orders silence
