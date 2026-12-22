@@ -436,7 +436,7 @@ function classes_(S) {
 }
 // Olympian Wars card pictures: one row for each god, on a hidden tab. A cell holds 50,000 characters at most, so a picture is cut into pieces;
 // each piece starts with x so the Sheet never reads it as a formula. The list of gods is in olympian-wars/rules.js: change both together.
-const CARD_GODS = ['zeus', 'hera', 'poseidon', 'hades', 'apollo', 'athena', 'hermes', 'dionysus', 'ares', 'demeter', 'hephaestus', 'artemis', 'aphrodite'];
+const CARD_GODS = ['zeus', 'hera', 'poseidon', 'hades', 'apollo', 'athena', 'hermes', 'dionysus', 'ares', 'demeter', 'hephaestus', 'artemis', 'aphrodite', 'hekate', 'pandora'];
 const CARD_PIECE = 45000, CARD_PIECES = 4;
 function cardSheet_() {
   const sh = sheet_('Card pictures', ['God', 'Version', 'Art by', 'Picture', 'Picture 2', 'Picture 3', 'Picture 4']);

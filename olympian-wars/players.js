@@ -12,7 +12,7 @@
     Penelope: { lie: .8, call: .7, sharp: 1.1, war: .7, about: 'Patient. Saves up and waits.' },
     Plain: { lie: 1, call: .6, sharp: 1, war: 1, about: '' }
   };
-  const KEEP = { zeus: 9, demeter: 8, athena: 6.5, ares: 6.5, hades: 6, aphrodite: 6, hera: 5.5, hephaestus: 4.5, poseidon: 4, artemis: 4, apollo: 3, dionysus: 3, hermes: 3 };
+  const KEEP = { zeus: 9, demeter: 8, athena: 6.5, ares: 6.5, hades: 6, aphrodite: 6, hera: 5.5, hephaestus: 4.5, poseidon: 4, artemis: 4, apollo: 3, dionysus: 3, hermes: 3, hekate: 5, pandora: 3 };
   const TEMPT = { zeus: 2, demeter: 1.3, hera: 1, aphrodite: 1, hades: 2, ares: 1.3, athena: 1.4, hephaestus: 1.2 };   // gods people like to lie about
 
   const choose = (n, k) => { let r = 1; for (let i = 0; i < k; i++) r *= (n - i) / (i + 1); return r; };
@@ -23,9 +23,9 @@
     if (them.shown.includes(god)) return 0;
     let seen = v.hand.filter(g => g === god).length, known = v.hand.length;
     v.players.forEach((x, i) => { seen += x.down.filter(g => g === god).length; known += x.down.filter(g => v.gods.includes(g)).length; if (i !== v.me && i !== q) { seen += x.shown.filter(g => g === god).length; known += x.shown.length; } });
-    const left = (god === 'hades' ? v.hades : v.copies) - seen; if (left <= 0) return 1;
+    const left = (god in v.left ? v.left[god] : v.copies) - seen; if (left <= 0) return 1;
     const h = them.cards - them.shown.length; if (h <= 0) return 1;
-    const pool = v.gods.length * v.copies - (v.gods.includes('hades') ? v.copies - v.hades : 0) - known - them.shown.length;
+    const pool = v.gods.length * v.copies - OW.ONCE.reduce((n, g) => n + (v.gods.includes(g) ? v.copies - v.left[g] : 0), 0) - known - them.shown.length;
     const has = 1 - choose(pool - left, h) / choose(pool, h);
     let b = (v.phase === 'blockCall' ? .2 : .12) * (TEMPT[god] || 1) * (1 + .35 * w.sharp * Math.min(3, them.caught)) / (1 + .7 * w.sharp * Math.min(4, them.proved));   // liars get a name for it, and so do honest players
     const extra = new Set(them.claims.concat(god)).size - them.cards;   // claimed more different gods than they have cards
@@ -47,7 +47,7 @@
     const late = Math.min(3, Math.max(0, v.count / v.players.length - 12) / 8);   // a game that drags on makes everyone bolder
     const holds = g => v.hand.includes(g);
     // the chance of being called out on a lie about this god, as far as this player can tell
-    const danger = g => { const out = v.players.reduce((n, x, i) => n + x.down.filter(y => y === g).length + (i !== v.me ? x.shown.filter(y => y === g).length : 0), 0); if (out >= (g === 'hades' ? v.hades : v.copies)) return 1; const many = Math.max(0, new Set(me.claims.concat(g)).size - me.cards); return Math.min(.95, .12 + .16 * out + .12 * many + .05 * me.caught); };
+    const danger = g => { const out = v.players.reduce((n, x, i) => n + x.down.filter(y => y === g).length + (i !== v.me ? x.shown.filter(y => y === g).length : 0), 0); if (out >= (g in v.left ? v.left[g] : v.copies)) return 1; const many = Math.max(0, new Set(me.claims.concat(g)).size - me.cards); return Math.min(.95, .12 + .16 * out + .12 * many + .05 * me.caught); };
 
     if (v.phase === 'open') {
       const ok = v.gods.filter(g => g !== v.open.used), mine = v.hand.filter(g => ok.includes(g)).sort((a, b) => GODS[a].n - GODS[b].n);
@@ -71,6 +71,8 @@
           case 'ares': return 7 * w.war;
           case 'wrath': return 9.5 * w.war;
           case 'hades': return 10;
+          case 'hekate': return foes.length === 1 ? (v.players[foes[0]].cards === 1 ? 40 : me.cards > v.players[foes[0]].cards ? 4 : 1) : 6 + (me.cards >= 3 ? 1 : -1.5) + foes.filter(i => v.players[i].cards === 1).length;
+          case 'pandora': return Math.max(0, 3 + 1.5 * (5.4 - v.hand.reduce((n, g) => n + KEEP[g], 0) / v.hand.length)) - 3 * late;
           case 'demeter': return me.obols > 8 ? 2 : 6;
           case 'hera': return 1.8 * Math.min(3, foes.filter(i => v.players[i].obols).length);
           case 'aphrodite': return 2.4 * Math.min(2, rich);
@@ -106,7 +108,7 @@
       best = best || 'sacrifice';
       const t = c.play[best].targets, m = { play: best };
       if (t.length) m.target = victim(v, t, rnd, ['poseidon', 'artemis', 'aphrodite'].includes(best) ? x => x.obols : x => strength(x));
-      if (best === 'offering') { m.give = 0; v.hand.forEach((g, i) => { if (KEEP[g] < KEEP[v.hand[m.give]]) m.give = i; }); }
+      if (best === 'offering' || best === 'hekate') { m.give = 0; v.hand.forEach((g, i) => { if (KEEP[g] < KEEP[v.hand[m.give]]) m.give = i; }); }
       return m;
     }
 

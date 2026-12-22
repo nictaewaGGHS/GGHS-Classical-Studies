@@ -6,10 +6,10 @@ const RULE = { hand: +(process.argv.find(x => /^gods=/.test(x)) || 'gods=3').sli
 let bad = 0, endless = 0; const must = (c, m) => { if (!c) { bad++; if (bad < 10) console.log('BROKEN', m); } };
 let seed = 7; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
 function whole(g) {   // the cards must always add up
-  const all = g.s.deck.concat(...g.s.players.map(p => p.hand.concat(p.down))).sort().join();
-  const n = {}; all.split(',').forEach(x => { n[x] = (n[x] || 0) + 1; }); const c = g.s.copies, inn = OW.IDS.filter(x => x !== 'hades' && g.s.gods.includes(x));
-  must(inn.every(x => n[x] === c) && Object.keys(n).every(x => x === 'hades' || inn.includes(x)), 'cards'); must((n.hades || 0) <= c && g.s.deck.length >= 2, 'Hades cards, or the deck ran low');
-  const live = g.s.deck.concat(...g.s.players.map(p => p.hand)).filter(x => x === 'hades').length; must(live <= g.s.hades && (g.s.hades > 0) === g.s.gods.includes('hades'), 'Hades count'); must(g.s.players.every(p => p.obols >= 0 && p.hand.length + p.down.length === (g.s.opt.hand || 3)), 'counts');
+  const all = g.s.deck.concat(...g.s.players.map(p => p.hand.concat(p.down)), g.s.gone || []).sort().join();
+  const n = {}; all.split(',').forEach(x => { n[x] = (n[x] || 0) + 1; }); const c = g.s.copies, inn = OW.IDS.filter(x => !OW.ONCE.includes(x) && g.s.gods.includes(x));
+  must(inn.every(x => n[x] === c) && Object.keys(n).every(x => OW.ONCE.includes(x) || inn.includes(x)), 'cards'); must(g.s.deck.length >= 2, 'the deck ran low');
+  OW.ONCE.forEach(o => { const live = g.s.deck.concat(...g.s.players.map(p => p.hand)).filter(x => x === o).length; must((n[o] || 0) <= c && live <= g.s.left[o] && (g.s.left[o] > 0) === g.s.gods.includes(o), o + ' count'); }); must(g.s.players.every(p => p.obols >= 0 && p.hand.length + p.down.length + (p.given || 0) === (g.s.opt.hand || 3)), 'counts');
 }
 function game(names, opt = {}) {
   let g = OW.create(names, Math.floor(rnd() * 4e9), opt.rule || RULE); const deal = g.s.players.map(p => p.hand.slice()), ev = []; let steps = 0, windows = 0, ph = '';
@@ -28,7 +28,7 @@ function game(names, opt = {}) {
 for (let i = 0; i < 1500; i++) game(['Odysseus', 'Cassandra', 'Ajax', 'Achilles', 'Penelope', 'Plain'].slice(0, 3 + i % 4), { check: 1, auto: i % 2 ? .2 : 0 });
 for (let i = 0; i < 1500; i++) {   // any 0 to 6 gods left out, any table size, 2 to 4 gods each
   const out = OW.IDS.slice().sort(() => rnd() - .5).slice(0, i % 11 % 7), n = 3 + i % 4, r = game(['Odysseus', 'Cassandra', 'Ajax', 'Achilles', 'Penelope', 'Plain'].slice(0, n), { check: 1, auto: i % 3 ? 0 : .2, rule: { out, hand: 2 + i % 7 % 3 } });
-  if (r) must(r.g.s.gods.length + (r.g.s.hades || out.includes('hades') ? 0 : 1) === 13 - out.length && r.ev.filter(e => e.e === 'risen').length === (out.includes('hades') ? 0 : r.g.s.copies - r.g.s.hades) && !r.ev.some(e => out.includes(e.god)), 'left-out god turned up');
+  if (r) must(r.g.s.gods.length + OW.ONCE.filter(o => !r.g.s.left[o] && !out.includes(o)).length === OW.IDS.length - out.length && [['hades', 'risen'], ['pandora', 'box']].every(([o, ev]) => r.ev.filter(e => e.e === ev).length === (out.includes(o) ? 0 : r.g.s.copies - r.g.s.left[o])) && !r.ev.some(e => out.includes(e.god)), 'left-out god turned up');
 }
 {   // Hades: each card works once. A true claim, a bluff with a Hades in the deck and a bluff with one only in a hand must look the same to the table
   const run = (mine, theirs) => {
@@ -38,9 +38,22 @@ for (let i = 0; i < 1500; i++) {   // any 0 to 6 gods left out, any table size, 
     claim(0); return { g, s, claim, say, pub: () => JSON.stringify(say.filter(e => e.to === undefined)) + s.deck.length };
   };
   const real = run(['hades', 'zeus'], ['demeter', 'athena', 'apollo']), deck = run(['zeus', 'poseidon'], ['demeter', 'athena', 'apollo']), held = run(['zeus', 'poseidon'], ['hades', 'hades', 'apollo']);
-  must(real.pub() === deck.pub() && deck.pub() === held.pub(), 'the table can tell a Hades bluff from the truth'); must([real, deck, held].every(r => r.s.hades === 1 && r.s.players[0].hand.length === 3 && !r.s.players[0].down.length), 'Hades cards after one use');
+  must(real.pub() === deck.pub() && deck.pub() === held.pub(), 'the table can tell a Hades bluff from the truth'); must([real, deck, held].every(r => r.s.left.hades === 1 && r.s.players[0].hand.length === 3 && !r.s.players[0].down.length), 'Hades cards after one use');
   must([real, deck, held].every(r => r.s.players[0].obols === 2), 'Hades costs 2'); must(real.say.some(e => e.e === 'hadesLeft' && e.to === 0 && e.mine) && !deck.say.some(e => e.e === 'hadesLeft') && held.say.some(e => e.e === 'hadesLeft' && e.to === 1 && !e.mine), 'who is told');
-  held.s.players[2].down = ['demeter']; held.s.deck.splice(held.s.deck.indexOf('demeter'), 1); held.claim(2); must(held.s.hades === 0 && !held.s.gods.includes('hades') && !JSON.stringify([held.s.deck, held.s.players.map(p => p.hand)]).includes('hades') && held.g.view(held.s.turn).can.play.hades === undefined, 'Hades gone after two');
+  held.s.players[2].down = ['demeter']; held.s.deck.splice(held.s.deck.indexOf('demeter'), 1); held.claim(2); must(held.s.left.hades === 0 && !held.s.gods.includes('hades') && !JSON.stringify([held.s.deck, held.s.players.map(p => p.hand)]).includes('hades') && held.g.view(held.s.turn).can.play.hades === undefined, 'Hades gone after two');
+}
+{   // Hekate and Pandora: a bluff that nobody calls must look the same as the truth, and the box keeps everyone's number of gods
+  const play = (hand, m, call) => {
+    const g = OW.create(['A', 'B', 'C', 'D'], 9), s = g.s, pool = s.gods.flatMap(x => Array(s.copies).fill(x)), get = x => pool.splice(pool.indexOf(x), 1)[0];
+    [hand, ['zeus', 'hera', 'apollo'], ['ares', 'dionysus', 'hermes'], ['demeter', 'apollo']].forEach((h, i) => { s.players[i].hand = h.map(get); }); s.players[3].down = [get('hera')]; s.players[0].shown = [hand[0]];
+    s.deck = pool; s.open = null; s.phase = 'turn'; s.wait = [0]; s.turn = 0; s.seed = 5; g.take(); const ok = g.act(0, m); if (!ok) return { ok, g, s };
+    if (call) g.act(1, { a: 'call' }); else [1, 2, 3].forEach(p => g.act(p, { a: 'pass' })); const ev = g.take();
+    return { ok, g, s, ev, pub: JSON.stringify(ev.filter(e => e.to === undefined)) };
+  };
+  const real = play(['zeus', 'hekate', 'athena'], { play: 'hekate' }), lie = play(['zeus', 'poseidon', 'athena'], { play: 'hekate', give: 1 });
+  must(real.pub === lie.pub && !/poseidon/.test(lie.pub), 'a Hekate bluff shows'); must(real.s.gone.join() === 'hekate' && lie.s.gone.join() === 'poseidon', 'the god given up'); must([real, lie].every(r => r.s.players[0].hand.length === 2 && r.s.players[0].obols === 4 && r.ev.filter(e => e.e === 'lost').length === 2 && !r.ev.some(e => e.e === 'lost' && e.p === 0)), 'two others lose a god');
+  must(!play(['zeus'], { play: 'hekate', give: 0 }).ok && !play(['zeus', 'hera'], { play: 'hekate' }).ok, 'Hekate refused'); const c = play(['zeus', 'poseidon', 'athena'], { play: 'hekate', give: 1 }, 1); must(!c.s.gone && c.s.wait.join() === '0' && c.s.players[0].obols === 4, 'a caught Hekate'); must(!JSON.stringify(lie.g.view(1)).includes('give'), 'the view hides the choice');
+  const box = play(['zeus', 'pandora', 'athena'], { play: 'pandora' }); must(box.s.players.map(p => p.hand.length).join() === '3,3,3,2' && box.s.players.every(p => !p.shown.length && !p.claims.length) && box.ev.some(e => e.e === 'box') && box.s.left.pandora === 1, 'the box'); const lieBox = play(['zeus', 'poseidon', 'athena'], { play: 'pandora' }), tidy = r => r.pub.replace(/"god":"\w+"/g, ''); must(tidy(box) === tidy(lieBox) && box.s.deck.length === lieBox.s.deck.length && lieBox.s.left.pandora === 1, 'a Pandora bluff shows'); whole(lieBox.g); whole(real.g); whole(lie.g); whole(box.g);
 }
 for (const n of [1, 2]) {   // Athena costs 2 obols when she works, so she can't be used with fewer
   const g = OW.create(['A', 'B', 'C'], 5), s = g.s; s.open = null; s.phase = 'turn'; s.wait = [1]; s.turn = 1; g.act(1, { play: 'zeus', target: 0 }); s.players[0].obols = n; g.act(2, { a: 'pass' });

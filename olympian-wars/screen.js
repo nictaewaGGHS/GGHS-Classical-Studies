@@ -1,7 +1,7 @@
 /* Olympian Wars: the screen for one person against computer players. All rules are in rules.js. */
 (() => {
   const { GODS, COMMON, IDS } = OW, AI = OWPlayers, $ = id => document.getElementById(id), ME = 0, SAVE = 'olympian_wars_game';
-  const SHORT = { zeus: 'Kill a god', hera: '1 obol from 3 random players', poseidon: 'A player loses all their obols', hades: 'Revive a god', apollo: 'See 2 cards, may swap 1', hermes: 'A player misses a turn', dionysus: 'Swap a random card, take 1 obol', ares: 'Dice pick who dies', demeter: 'Take 3 obols', artemis: 'Destroy 3 of a player’s obols', aphrodite: 'Take 2 obols from a player', athena: 'Block Zeus or Ares', hephaestus: 'Block losing obols', sacrifice: 'Collect 1 obol', offering: 'Swap a god with the deck', wrath: 'Kill a god, no block' };
+  const SHORT = { zeus: 'Kill a god', hera: '1 obol from 3 random players', poseidon: 'A player loses all their obols', hades: 'Revive a god', apollo: 'See 2 cards, may swap 1', hermes: 'A player misses a turn', dionysus: 'Swap a random card, take 1 obol', ares: 'Dice pick who dies', demeter: 'Take 3 obols', artemis: 'Destroy 3 of a player’s obols', aphrodite: 'Take 2 obols from a player', hekate: '2 random players lose a god', pandora: 'All hands are shuffled', athena: 'Block Zeus or Ares', hephaestus: 'Block losing obols', sacrifice: 'Collect 1 obol', offering: 'Swap a god with the deck', wrath: 'Kill a god, no block' };
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   let g, names, table, hand, bubbles = {}, queue = [], timers = {}, win = '', beat = null, clock = null, run = 0, watching = false, busy = false, drawn = false;
   const set = () => OWSettings.read(), speed = () => window.OW_TEST_SPEED || set().pause / 2, obols = n => n + (n === 1 ? ' obol' : ' obols');
@@ -56,8 +56,11 @@
       case 'swapped': log(`${Nm(e.by)} and ${nm(e.p)} swap a random god`, 't'); return e.by === ME || e.p === ME ? null : [`${Nm(e.by)} and ${nm(e.p)} swap a random god`, 1.5];
       case 'swapGot': return e.to === ME ? [`You gave away ${god(e.gave)} and got ${god(e.got)}`, 2.6, card(e.got)] : null;
       case 'hadesLeft': return e.to === ME ? [e.mine ? `Your Hades has done his work. You drew ${god(e.got)} in his place` : `Your Hades has left the game. You drew ${god(e.got)} in his place`, 2.8, card(e.got)] : null;
+      case 'bargain': log(`<b>${Nm(e.p)}</b> ${e.p ? 'gives' : 'give'} up a god, face down. Hekate strikes ${list(e.who.map(nm))}`); return [`Hekate strikes ${list(e.who.map(nm))}!`, 2.8, `<p style="font-size:20px">${does(e.p, 'give', 'gives')} up a god, face down. ${e.who.length > 1 ? 'They each lose' : does(e.who[0], 'lose', 'loses')} a random god.</p>`];
+      case 'gaveUp': return e.to === ME ? [`You gave up ${c.name}`, 1.8, '<p>Nobody else can see which god it was.</p>'] : null;
+      case 'box': log(`<b>Pandora’s Box!</b> Everyone’s gods are shuffled and dealt again. Pandora: ${e.left ? e.left + ' left' : 'gone for good'}`); return ['Pandora’s Box is open!', 4.2, `<p style="font-size:20px">Everyone’s gods went into the box and were dealt out again. ${e.left ? `Pandora: ${e.left} left.` : 'Pandora is gone for good.'}${table[ME].out ? '' : ' <b>These are yours now:</b>'}</p><div class="two">${g.view(ME).hand.map(h => card(h)).join('')}</div>`];
       case 'drew': return e.to === ME ? [`You drew ${c.name}`, 2.2, card(e.god)] : null;
-      case 'risen': log(`${does(e.p, 'bring', 'brings')} back a god. Hades: ${e.left ? e.left + ' left' : 'gone for good'}`); return [`${does(e.p, 'bring', 'brings')} back a fallen god`, 1.7, `<p>${c.name} is shuffled into the deck, and ${nm(e.p)} ${e.p ? 'draws' : 'draw'} a new card.</p><p>${e.left ? `That Hades leaves the game. <b>Hades: ${e.left} left.</b>` : '<b>Hades returns to the Underworld for good.</b>'}</p>`];
+      case 'risen': log(`${does(e.p, 'bring', 'brings')} back a god. Hades: ${e.left ? e.left + ' left' : 'gone for good'}`); return [`${does(e.p, 'bring', 'brings')} back a fallen god`, 1.7, `<p>${c.name} ${e.away ? 'has left the game' : 'is shuffled into the deck'}, and ${nm(e.p)} ${e.p ? 'draws' : 'draw'} a new card.</p><p>${e.left ? `That Hades leaves the game. <b>Hades: ${e.left} left.</b>` : '<b>Hades returns to the Underworld for good.</b>'}</p>`];
       case 'looks': return e.p === ME ? null : [`${names[e.p]} looks at the top two cards`, 1.2];
       case 'looked': return e.p === ME ? null : [`${names[e.p]} may have swapped one`, 1.1];
       case 'redirect': log(`Athena sends ${c.name} on to <b>${nm(e.to)}</b>`); return [`Athena sends ${c.name} on to ${nm(e.to)}!`, 2];
@@ -74,7 +77,7 @@
     while (queue.length) {
       const e = queue.shift(); if (e.to !== undefined && e.to !== ME) continue;
       const t = tell(e); table = e.table;
-      if (['swapGot', 'hadesLeft', 'drew'].includes(e.e) || (e.e === 'lost' && e.p === ME)) hand = g.view(ME).hand;
+      if (['swapGot', 'hadesLeft', 'drew', 'gaveUp', 'box'].includes(e.e) || (['lost', 'bargain'].includes(e.e) && e.p === ME)) hand = g.view(ME).hand;
       drawTable(e.e === 'lost' || e.e === 'out' ? [e.p] : []);
       if (!t) continue;
       Object.values(timers).forEach(clearTimeout); timers = {}; stopClock();   // nobody answers the next question until it is on the screen
@@ -134,7 +137,7 @@
     if (v.phase === 'openCall') return [v.open.lead.length > 1 ? `${list(v.open.lead.map(Nm))} all claim ${god(v.open.claims[v.open.lead[0]])}`.replace(' all', v.open.lead.length > 2 ? ' all' : ' both') : `${does(v.open.lead[0], 'claim', 'claims')} ${god(v.open.claims[v.open.lead[0]])}, the lowest number`, v.open.claims[v.open.lead[0]], 'If it stands, they lead.'];
     if (v.phase === 'blockCall') return [`${does(a.block.p, 'block', 'blocks')} with ${god(a.block.god)}`, a.block.god, `${Nm(a.by)} called on ${god(a.god)}. ${a.block.god === 'athena' && !a.block.last ? 'If the block stands, it goes on to a random other player.' : 'If the block stands, it stops there.'}`];
     if (v.phase === 'redirect') return [`Athena sends ${god(a.god)} on to ${nm(a.redirect.to)}`, a.god, 'Only another Athena can stop it now.'];
-    return [`${does(a.by, 'call', 'calls')} on ${god(a.god)}`, a.god, (a.dice ? `<span class="die">${a.dice}</span>The dice lands on <b>${nm(t[0])}</b>.` : t.length ? `Against <b>${list(t.map(nm))}</b>.` : '') + (a.proven ? ' The claim was true, so it can only be blocked now.' : '') + (a.god === 'hades' ? `Hades: ${v.hades} left.` : '')];
+    return [`${does(a.by, 'call', 'calls')} on ${god(a.god)}`, a.god, (a.dice ? `<span class="die">${a.dice}</span>The dice lands on <b>${nm(t[0])}</b>.` : t.length ? `Against <b>${list(t.map(nm))}</b>.` : '') + (a.proven ? ' The claim was true, so it can only be blocked now.' : '') + (a.god in v.left ? `${god(a.god)}: ${v.left[a.god]} left.` : '')];
   };
   function idle(v) {
     if (['respond', 'openCall', 'blockCall', 'redirect'].includes(v.phase)) { const h = headline(v); return stage(`<div class="two">${card(h[1])}<div><h2>${h[0]}</h2><p>${h[2]}</p><p class="note">Waiting for ${list(v.wait.map(nm))}…</p>${skipBtn(v)}</div></div>`); }
@@ -145,7 +148,7 @@
   function controls(v) {
     const c = v.can, st = $('stage'), on = (sel, fn) => st.querySelectorAll(sel).forEach(b => b.addEventListener('click', () => fn(b.dataset.v)));
     const redraw = h => { const b = st.querySelector('.bar'); stage(h); if (b) st.append(b); drawn = true; };
-    const tile = (id, no, tag, cls) => `<button class="tile ${cls}" data-v="${id}" ${no ? 'disabled' : ''} title="${esc(OW.card(id).text)}"><img src="${OWArt.src(id)}" data-art="${id}" alt=""><div><b>${GODS[id] ? GODS[id].n + '. ' : ''}${god(id)}</b><br><span>${OW.card(id).cost && !/^Needs/.test(no) ? '<b style="color:var(--gold);font-size:13.5px">' + obols(OW.card(id).cost) + ':</b> ' : ''}${SHORT[id]}${id === 'hades' ? ` (${g.s.hades} left)` : ''}</span></div><em>${no || tag}</em></button>`;
+    const tile = (id, no, tag, cls) => `<button class="tile ${cls}" data-v="${id}" ${no ? 'disabled' : ''} title="${esc(OW.card(id).text)}"><img src="${OWArt.src(id)}" data-art="${id}" alt=""><div><b>${GODS[id] ? GODS[id].n + '. ' : ''}${god(id)}</b><br><span>${OW.card(id).cost && !/^Needs/.test(no) ? '<b style="color:var(--gold);font-size:13.5px">' + obols(OW.card(id).cost) + ':</b> ' : ''}${SHORT[id]}${id in g.s.left ? ` (${g.s.left[id]} left)` : ''}</span></div><em>${no || tag}</em></button>`;
     if (v.phase === 'open') {
       redraw(`<h2>${v.open.round === 2 ? 'You tied. Claim a second god' : 'Claim a god'}</h2><p style="margin:0">The lowest number leads and uses that power first. It can be true or a bluff.</p><div class="tiles g12">${v.gods.map(id => tile(id, v.open.used === id ? 'You just claimed this' : '', v.hand.includes(id) ? 'You have this' : 'Bluff', v.hand.includes(id) ? 'have' : '')).join('')}</div>`);
       return on('.tile', id => move(ME, { claim: id }));
@@ -160,6 +163,7 @@
       const chosen = id => {
         const t = c.play[id].targets;
         if (id === 'offering') { redraw(`<h2>Which god will you swap?</h2><div class="two">${v.hand.map((h, i) => card(h, 'button', `data-v="${i}"`)).join('')}</div><div class="btns"><button class="b alt" data-back>Back</button></div>`); on('button.card', i => move(ME, { play: id, give: +i })); }
+        else if (id === 'hekate' && !v.hand.includes(id)) { redraw(`<h2>Your bluff: which god would you give up?</h2><p>If nobody calls it, this god leaves the game, face down, so nobody knows it wasn’t Hekate.</p><div class="two">${v.hand.map((h, i) => card(h, 'button', `data-v="${i}"`)).join('')}</div><div class="btns"><button class="b alt" data-back>Back</button></div>`); on('button.card', i => move(ME, { play: id, give: +i })); }
         else if (t.length) { redraw(`<div class="two">${card(id)}<div><h2>${god(id)} against who?</h2><div class="btns">${t.map(i => `<button class="b" data-v="${i}">${esc(names[i])}<small>${v.players[i].cards} ${v.players[i].cards === 1 ? 'god' : 'gods'}, ${obols(v.players[i].obols)}</small></button>`).join('')}</div><div class="btns"><button class="b alt" data-back>Back</button></div></div></div>`); on('.b[data-v]', i => move(ME, { play: id, target: +i })); }
         else return move(ME, { play: id });
         on('[data-back]', menu);
@@ -227,7 +231,7 @@
     if (saved) $('carry').addEventListener('click', () => { try { names = saved.names; g = OW.load(saved.s); dealt = table3(); begin(); ask(); } catch (e) { localStorage.removeItem(SAVE); setup(); } });
   }
   // The gods in the game on the table, or in the next one if no game is open.
-  const num = n => ['', '', 'two', 'three', 'four', 'five'][n] || n;
+  const num = n => ['', '', 'two', 'three', 'four', 'five', 'six'][n] || n;
   const on = () => g && !$('game').hidden, inPlay = () => { const o = set(), now = on(), gods = now ? g.s.gods : IDS.filter(x => !o.out.includes(x)); return { gods, out: IDS.filter(x => !gods.includes(x)), copies: now ? g.s.copies : OW.copies(gods.length, o.players, o.hand) }; };
   const show = h => { $('dlg-in').innerHTML = h; $('dlg').showModal(); $('dlg').scrollTop = 0; };
   $('dlg-x').addEventListener('click', () => $('dlg').close());
@@ -244,7 +248,9 @@
     <li><b>Face-off.</b> If the claim was a lie, the liar loses a god and nothing else happens. If it was true, the person who called it loses a god and the power still works.</li>
     <li><b>A bluffed block that gets caught</b> costs you a god, and then the power hits you as well. Against Zeus or Ares that is two gods. Wrongly calling the bluff when they attack you costs two as well.</li>
     <li><b>Athena</b> costs 2 obols each time. She sends the attack to a random other player, even the attacker. Only another Athena can stop it then.</li>
-    <li><b>Hades</b> costs 2 obols, and each Hades card works once. Then that card leaves the game for good and its player draws a new one. A bluff that nobody calls uses one up too. When they are all gone, nobody can call on Hades.</li>
+    <li><b>Hades</b> costs 2 obols, and each Hades card works once. Then that card leaves the game for good and its player draws a new one. A bluff that nobody calls uses one up too. When they are all gone, nobody can call on him.</li>
+    <li><b>Hekate</b> is free, but you give her up, face down, and two random players each lose a random god. If you were bluffing and nobody calls it, you give up another god instead, and nobody knows. You can’t use her with your last god.</li>
+    <li><b>Pandora</b> puts everyone’s gods into the box and deals them out again. You all keep the same number of gods. Like Hades, each Pandora card works once and then leaves the game.</li>
     <li><b>Divine Wrath</b> costs 5 obols and nothing can stop it.</li>
     <li><b>Counting helps.</b> There are only ${num(inPlay().copies)} of each god, and fallen gods stay face up.</li>
     <li><b>Out of time?</b> You collect 1 obol on your turn, or accept when you are answering.</li></ul>`));
