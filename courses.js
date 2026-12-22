@@ -65,6 +65,12 @@
     y11: {
       id: 'y11', year: 'Year 11', title: 'Year 11 Classical Studies', folder: 'y11',
       overview: 'Placeholder overview. This year we look at how people lived in Rome and Sparta, what the Romans believed, and the great myths of the Greeks.',
+      // Games Overview on the Course overview tab: one button per game. A game with no url shows as "Coming soon".
+      // To switch a game on, give it url: (from the site root) and delete soon.
+      games: [
+        { name: 'Dignitas', unit: 'Roman Society', about: 'Climb from slave to proconsul and pick your husbands from face-down cards.', url: 'units/y11-rs/dignitas/' },
+        { name: 'Spartan mother', unit: 'Spartan Society', about: 'Raise a Spartan son, flip the coin of fate, and win glory or shame.', soon: true }
+      ],
       units: [
         // Roman Society is a folder unit (booklet pages + assessment Doc): see units/y11-rs/.
         unit('y11-rs', 'Roman Society', 'Social Life', { terms: [1], folder: 'units/y11-rs/', v: 2 }),

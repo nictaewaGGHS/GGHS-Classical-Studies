@@ -75,13 +75,23 @@
   }
 
   const unitInfo = u => (u.exam ? 'Exam' : unitAssess(u).length > 1 ? unitAssess(u).length + ' portfolio submissions' : 'Internal assessment') + ' · ' + u.booklet.length + ' booklet sections';
+  // Games Overview: only for a year whose course lists games (courses.js games: [...]).
+  function games() {
+    if (!(C.games || []).length) return '';
+    return `<style>.ulist a.game{display:block;font:700 18px Arial,sans-serif;padding:14px 16px;border-radius:12px;border:2px solid #cf7a3c;background:#fff;color:#140e0b;text-decoration:none}.ulist a.game:hover{background:#f3ecdc}.ulist .game span,.ulist .game em{display:block;font-weight:400;font-size:15px;color:#5a4636;font-style:normal}.ulist .game em{color:#8a4a1c;font-weight:700}.ulist div.game{font:700 18px Arial,sans-serif;padding:14px 16px;border-radius:12px;border:2px dashed #d9c9b0;background:#faf6ee;color:#5a4636}</style>
+      <section class="card"><h2>Games Overview</h2>
+        <div class="ulist">${C.games.map(g => g.url && !g.soon
+          ? `<a class="game" href="${window.SITE_ROOT + g.url}">🎲 ${esc(g.name)}<em>${esc(g.unit)}</em><span>${esc(g.about)}</span></a>`
+          : `<div class="game">🎲 ${esc(g.name)}<em>${esc(g.unit)} · Coming soon</em><span>${esc(g.about)}</span></div>`).join('')}</div>
+      </section>`;
+  }
   function overview() {
     return `<section class="card"><h2>${esc(C.title)} <span class="ph">Placeholder text</span></h2>
         <p>${esc(C.overview)}</p>
         <div class="path">${vis().map(u => { const st = unitDone(u) ? 'done' : state(u); return `<button class="nd ${st}" data-go="${u.id}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : esc(termLabel(u))}</small><b>${esc(u.name)}</b></button>`; }).join('')}</div>
         ${hereLine()}
       </section>
-      <section class="card"><h2>Units</h2>
+      ${games()}<section class="card"><h2>Units</h2>
         <div class="ulist">${TERMS.map(t => openPick(t).map(p => `<button data-go="hub" class="pickme">${esc(p.name)}: choose yours<span>${esc(p.about || '')}</span></button>`).join('') + tUnits(t).filter(u => (u.terms || [])[0] === t).map(u => `<button data-go="${u.id}">${esc(u.name)}<span>${esc(termLabel(u))} · ${unitInfo(u)}</span></button>`).join('')).join('')}</div>
       </section>
       <section class="card"><h2>Your work and feedback</h2>
