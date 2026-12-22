@@ -154,7 +154,8 @@
 .dg-lad li>div{flex:1;min-width:0}.dg-lad li b{font:400 21px Georgia,serif}.dg-lad li .at{margin-left:auto;font-size:14px;color:#5a4636;white-space:nowrap}.dg-lad li p{margin:2px 0 0;font-size:15px;color:#3a2e26}
 .dg-lad li:not(.done) p{color:#8a7a6a}
 .dg-tbl{width:100%;border-collapse:collapse;font-size:16px}.dg-tbl td{padding:6px 4px;border-bottom:1px solid #e3d6c2}.dg-tbl td:last-child{text-align:right;font-weight:700}
-.dg-m{border:2px solid #e3d6c2;border-radius:12px;padding:12px 14px;margin:12px 0;background:#fff}.dg-m.locked{opacity:.6}
+.dg-m{border:2px solid #e3d6c2;border-radius:12px;padding:12px 14px;margin:12px 0;background:#fff}.dg-m.locked{background:#f6f1e8}.dg-m.locked .dg-opts{opacity:.45}.dg-m .lk{font:700 13px Arial,sans-serif;background:#140e0b;color:#f3ecdc;border-radius:999px;padding:3px 10px;margin-left:8px;vertical-align:middle}.dg-m .lkw{color:#3a2e26}.dg-m .lkw a{color:#8a4a1c;font-weight:700}
+.dg-m .chosen.just{box-shadow:0 0 0 4px #cf7a3c}.dg-m .wed{display:block;color:#e08a4c;font-weight:700;margin-bottom:4px}.dg-m .undo{margin-top:8px;background:#f3ecdc;color:#140e0b;border:0;border-radius:999px;padding:5px 12px;font:700 14px Arial,sans-serif;cursor:pointer;width:auto;display:inline-block}
 .dg-m h3{margin:0 0 4px;font:400 21px Georgia,serif}.dg-m .why{font-size:15px;color:#5a4636;margin:0 0 8px}
 .dg-opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
 .dg-m button{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:10px 12px;border-radius:12px;border:2px solid #140e0b;background:#fffaf2;font:15px/1.35 Arial,sans-serif;cursor:pointer;color:#140e0b}
@@ -189,7 +190,7 @@
 
   // ---- the full page (dignitas/index.html)
   const foodBox = r => `<div class="dg-food"><b>🍞 What you eat this week</b> <span class="dg-msg">(food costs ${esc(r.week)})</span><ul>${r.foods.map(f => `<li>${esc(f)}</li>`).join('')}</ul>${r.src ? `<small>From ${esc(r.src)}.</small>` : ''}</div>`;
-  let real = 0;
+  let real = 0, justPicked = null;
   function full(s) {
     const box = $('dg-full'); if (!box) return;
     const r = rankAt(s.total), ri = RANKS.indexOf(r), nx = RANKS[ri + 1], pk = picks();
@@ -203,9 +204,11 @@
       + (ri === 0 ? `<div class="dg-m"><h3>No prospects</h3><p class="why" style="margin:0">A slave cannot marry under Roman law: the best you can hope for is contubernium, an unofficial union that your master can break up by selling one of you (3.1–3.3). Earn your freedom first.</p></div>` : '')
       + MARRY.map(m => {
           const need = RANKS.find(x => x.id === m.at), ok = RANKS.indexOf(need) <= ri, got = m.opts.find(o => o.id === pk[m.id]);
-          return `<div class="dg-m${ok ? '' : ' locked'}"><h3>${esc(m.title)}</h3><p class="why">${ok ? esc(m.why) : 'Opens when you reach ' + esc(need.name) + ' (' + need.at + ' dignitas).'}</p>`
-            + (got ? `<div class="chosen"><span class="bz">${bust(got.bust)}</span><span><b>${esc(got.name)}</b> · ${esc(got.label)} (+${got.bonus})<small>${esc(got.note)}</small></span></div>`
-              : `<div class="dg-opts">` + m.opts.map(o => `<button type="button" data-m="${m.id}" data-o="${o.id}"${ok ? '' : ' disabled'}><span class="bz">${bust(o.bust)}</span><b>${esc(o.name)}</b><span>${esc(o.label)}</span><em class="b${o.bonus >= 8 ? 'hi' : o.bonus >= 3 ? 'mid' : 'lo'}">+${o.bonus} dignitas${o.bonus >= 8 ? ' · most status' : o.bonus <= 1 ? ' · least status' : ''}</em></button>`).join('') + `</div>`)
+          return `<div class="dg-m${ok ? '' : ' locked'}" id="dg-${m.id}"><h3>${esc(m.title)}${ok ? '' : ' <span class="lk">🔒 Locked</span>'}</h3>`
+            + (ok ? `<p class="why">${esc(m.why)}</p>` : `<p class="why lkw">These husbands open when you reach <b>${esc(need.name)}</b> (${need.at} dignitas). Want a look now? Use <a href="#dg-try">Try it</a>.</p>`)
+            + (got ? `<div class="chosen${justPicked === m.id ? ' just' : ''}"><span class="bz">${bust(got.bust)}</span><span>${justPicked === m.id ? `<span class="wed">💍 Married! +${got.bonus} dignitas${preview != null ? ' (pretend)' : ''}</span>` : ''}<b>${esc(got.name)}</b> · ${esc(got.label)} (+${got.bonus})<small>${esc(got.note)}</small>`
+              + (preview != null ? `<button type="button" class="undo" data-undo="${m.id}">Undo (Try it only)</button>` : '') + `</span></div>`
+              : `<div class="dg-opts">` + m.opts.map(o => `<button type="button" data-m="${m.id}" data-o="${o.id}"${ok ? '' : ' disabled title="Locked: opens at ' + esc(need.name) + '"'}><span class="bz">${bust(o.bust)}</span><b>${esc(o.name)}</b><span>${esc(o.label)}</span><em class="b${o.bonus >= 8 ? 'hi' : o.bonus >= 3 ? 'mid' : 'lo'}">+${o.bonus} dignitas${o.bonus >= 8 ? ' · most status' : o.bonus <= 1 ? ' · least status' : ''}</em></button>`).join('') + `</div>`)
             + `</div>`;
         }).join('')
       + `</section>`
@@ -216,7 +219,7 @@
       + s.parts.map(p => `<tr><td>${esc(p.what)}${p.each && p.n > 1 ? ` <span class="dg-msg">(${p.n} × ${p.each})</span>` : ''}</td><td>${p.n * p.each}</td></tr>`).join('')
       + `<tr><td><b>Total</b></td><td>${s.total}</td></tr></table>`
       + `<div class="dg-note">Only you and your teacher can see this. There is no leaderboard, and you never lose dignitas. Roman women could not hold these offices: this game bends history so that you can climb the whole ladder. Food prices are a rough guide. Sample: your marriage choices are saved on this device only.</div></section>`;
-    box.insertAdjacentHTML('beforeend', `<section class="dg-card" id="dg-try"><h2>Try it</h2><p class="dg-msg">Drag to see each rank and try the marriage prospects. This is pretend: it doesn’t change your real dignitas.</p>`
+    box.firstElementChild.insertAdjacentHTML('afterend', `<section class="dg-card" id="dg-try"><h2>Try it</h2><p class="dg-msg">Drag to pretend you have more dignitas, then try the marriage prospects below. This is pretend: it doesn’t change your real dignitas or your real marriage choices.</p>`
       + `<input type="range" id="dg-range" min="0" max="500" step="10" value="${preview != null ? preview : real}" style="width:100%" aria-label="Pretend dignitas">`
       + `<div class="row" style="margin-top:8px"><span id="dg-rv" class="dg-msg">${preview != null ? 'Pretend dignitas: ' + preview : 'Showing your real dignitas'}</span>`
       + (preview != null ? ` <button type="button" class="btn ghost" id="dg-real" style="padding:6px 14px;font-size:15px">Back to my real dignitas</button>` : '') + `</div></section>`);
@@ -225,8 +228,12 @@
     rg.addEventListener('change', () => { if (preview == null) { try { localStorage.removeItem('dg_' + UNIT + '_try'); } catch (e) {} } preview = +rg.value; run(true); });
     const back = $('dg-real'); if (back) back.addEventListener('click', () => { preview = null; run(true); });
     box.querySelectorAll('button[data-m]').forEach(b => b.addEventListener('click', () => {
-      const p = picks(); if (p[b.dataset.m]) return; p[b.dataset.m] = b.dataset.o; savePicks(p); run(true);
+      const p = picks(); if (p[b.dataset.m]) return; p[b.dataset.m] = b.dataset.o; savePicks(p); justPicked = b.dataset.m; run(true);
     }));
+    box.querySelectorAll('button[data-undo]').forEach(b => b.addEventListener('click', () => {
+      const p = picks(); delete p[b.dataset.undo]; savePicks(p); justPicked = null; run(true);
+    }));
+    if (justPicked) { const el = $('dg-' + justPicked); if (el) el.scrollIntoView({ block: 'center' }); justPicked = null; }
   }
 
   let last = null, autoTry = false;

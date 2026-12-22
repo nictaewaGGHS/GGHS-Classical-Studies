@@ -13,7 +13,7 @@ import hashlib, html, json, random, re, sys, unicodedata
 from pathlib import Path
 
 V = 16  # bump to refresh unit-pages.css / unit-pages.js in browsers
-GV = 7  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
+GV = 8  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
 
 
 def esc(s):
