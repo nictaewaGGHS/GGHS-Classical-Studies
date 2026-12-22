@@ -1,0 +1,412 @@
+// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page. ../Code.gs also has the class lists and gradebook, which
+// are waiting for Nic. When ../Code.gs is deployed, delete this copy.
+// Stupid Pots: answers server (Google Apps Script; writes to the "Stupid Pots answers" Sheet)
+// Deploy > New deployment > Web app > Execute as: Me > Who has access: Anyone
+// Only signed-in @gghs.school.nz Google accounts are accepted: every request carries a Google sign-in token that is checked here.
+
+const CLIENT_ID = '769994313570-m1hrs55qfpdh6ukbcm2v7kf3absuae1j.apps.googleusercontent.com';
+const DOMAIN = 'gghs.school.nz';
+const TEACHERS = ['nic.taewa@gghs.school.nz'];
+const SHEET_ID = '1X0dhPh3MNI4Z8yZOIB1F7gCkzYl_sld3D5T7FH3eumk';  // the "Stupid Pots answers" Sheet
+
+// Assessments that live as teacher-owned Google Docs (one copy per student).
+const ASSESS = {
+  // Year 11 (Argonautika is the exam unit, so it has no Doc)
+  'y11-rs': { course: 'Year 11', unit: 'Roman Society', title: 'Roman Society internal assessment', due: '' },
+  'y11-ss': { course: 'Year 11', unit: 'Spartan Society', title: 'Spartan Society internal assessment', due: '' },
+  // Roman Religion is split into two portfolio Docs (test of unit sets). part goes in the Doc's file name.
+  'y11-rr': { course: 'Year 11', unit: 'Roman Religion', part: 'Portfolio 1', title: 'Roman Religion portfolio 1: Beliefs and sacrifice', due: '' },
+  'y11-rr2': { course: 'Year 11', unit: 'Roman Religion', part: 'Portfolio 2', title: 'Roman Religion portfolio 2: Divination, public and private', due: '' },
+  'y11-cm': { course: 'Year 11', unit: 'Creation Myth', title: 'Creation Myth internal assessment', due: '' },
+  'y11-gm': { course: 'Year 11', unit: 'Gender and Myth', title: 'Gender and Myth internal assessment', due: '' },
+  // Year 12
+  'y12-gr': { course: 'Year 12', unit: 'Greek Religion', title: 'Greek Religion internal assessment', due: '' },
+  'y12-dv': { course: 'Year 12', unit: 'Deviance', title: 'Deviance internal assessment', due: '' },
+  'y12-il': { course: 'Year 12', unit: 'Iliad vs Troy', title: 'Iliad vs Troy internal assessment', due: '' },
+  'y12-dr': { course: 'Year 12', unit: 'Death of the Roman Republic', title: 'Death of the Roman Republic internal assessment', due: '' },
+  // Year 13
+  'y13-me': { course: 'Year 13', unit: 'Medusa', title: 'Medusa internal assessment', due: '' },
+  'y13-ot': { course: 'Year 13', unit: 'Odyssey through Time', title: 'Odyssey through Time internal assessment', due: '' },
+  'y13-id': { course: 'Year 13', unit: 'Ideologies', title: 'Ideologies internal assessment', due: '' },
+  // Ideologies topic options (test): one Doc per topic.
+  'y13-id-pots': { course: 'Year 13', unit: 'Ideologies', part: 'Greek vase painting', title: 'Ideologies: Greek vase painting', due: '' },
+  'y13-id-pompeii': { course: 'Year 13', unit: 'Ideologies', part: 'Pompeii', title: 'Ideologies: Pompeii', due: '' },
+  'y13-id-ovid': { course: 'Year 13', unit: 'Ideologies', part: 'Ovid’s Metamorphoses', title: 'Ideologies: Ovid’s Metamorphoses', due: '' },
+  'y13-id-aristophanes': { course: 'Year 13', unit: 'Ideologies', part: 'Aristophanes', title: 'Ideologies: Aristophanes', due: '' },
+  'y13-id-plato': { course: 'Year 13', unit: 'Ideologies', part: 'Plato', title: 'Ideologies: Plato', due: '' },
+  'y13-id-greece': { course: 'Year 13', unit: 'Ideologies', part: 'Ancient Greece', title: 'Ideologies: Ancient Greece', due: '' },
+  'y13-al': { course: 'Year 13', unit: 'Alexander the Great', title: 'Alexander the Great internal assessment', due: '' }
+};
+const YEARS = ['y11', 'y12', 'y13'];
+// Units where each student chooses a topic (option ids must match the unit's options in its tasks.js).
+// Course selector (Year 13 pilot): pick groups work the same way, with unit ids as the options.
+// Students can change a choice until the teacher closes it (a row with Email '*' and Topic 'closed').
+const OPTIONS = { 'y13-id': ['pots', 'pompeii', 'ovid', 'aristophanes', 'plato', 'greece'], 'y13-t1': ['y13-me', 'y13-ot'] };
+const ROOT_FOLDER = 'GGHS Classics';
+
+function doGet(e) {
+  // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
+  if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page.');
+}
+
+function doPost(e) {
+  try {
+    const q = JSON.parse(e.postData.contents);
+    const u = verify_(q.token);
+    const teacher = TEACHERS.indexOf(u.email) >= 0;
+    const S = sheet_('Students', ['Email', 'Name', 'Class', 'First seen', 'Last seen', 'Visits']);
+    const W = sheet_('Submissions', ['Time', 'Email', 'Name', 'Page', 'Page title', 'Task', 'Answer', 'Mark', 'Comment', 'Marked']);
+
+    if (q.action === 'hello') {
+      withLock_(() => {
+        const v = S.getDataRange().getValues();
+        for (let i = 1; i < v.length; i++) {
+          if (String(v[i][0]).toLowerCase() === u.email) {
+            S.getRange(i + 1, 5, 1, 2).setValues([[new Date(), (Number(v[i][5]) || 0) + 1]]);
+            return;
+          }
+        }
+        S.appendRow([u.email, safe_(u.name), '', new Date(), new Date(), 1]);
+      });
+      return out_({ ok: true, name: u.name, email: u.email, teacher: teacher });
+    }
+
+    if (q.action === 'submit') {
+      const text = String(q.text || '').trim().slice(0, 20000);
+      if (!text) throw new Error('Nothing to submit.');
+      withLock_(() => { W.getRange('D:D').setNumberFormat('@'); W.appendRow([new Date(), u.email, safe_(u.name), String(q.page), safe_(q.title), safe_(q.task || 'Thick description'), safe_(text), '', '', '']); });
+      return out_({ ok: true });
+    }
+
+    if (q.action === 'mine') {
+      const v = W.getDataRange().getValues(), r = [];
+      for (let i = 1; i < v.length; i++) {
+        if (String(v[i][1]).toLowerCase() === u.email && pg_(v[i][3]) === String(q.page)) {
+          r.push({ time: v[i][0], task: v[i][5], answer: v[i][6], mark: v[i][7], comment: v[i][8] });
+        }
+      }
+      return out_({ ok: true, items: r });
+    }
+
+    if (q.action === 'myall') {
+      const v = W.getDataRange().getValues(), r = [];
+      for (let i = 1; i < v.length; i++) {
+        if (String(v[i][1]).toLowerCase() === u.email) {
+          r.push({ time: v[i][0], page: pg_(v[i][3]), title: v[i][4], task: v[i][5], answer: v[i][6], mark: v[i][7], comment: v[i][8], marked: v[i][9], self: v[i][10] || '' });
+        }
+      }
+      return out_({ ok: true, items: r });
+    }
+
+    // Self-check: the student ticks what their answer did against the checklist. Saved on their latest submission for that task (column K).
+    if (q.action === 'selfcheck') {
+      const txt = safe_(String(q.self || '').slice(0, 2000));
+      const row = withLock_(() => {
+        const v = W.getDataRange().getValues();
+        for (let i = v.length - 1; i >= 1; i--) {
+          if (String(v[i][1]).toLowerCase() === u.email && pg_(v[i][3]) === String(q.page) && String(v[i][5]) === String(q.task)) {
+            if (W.getLastColumn() < 11 || !W.getRange(1, 11).getValue()) W.getRange(1, 11).setValue('Self-check');
+            W.getRange(i + 1, 11).setValue(txt); return i + 1;
+          }
+        }
+        return 0;
+      });
+      if (!row) throw new Error('Submit your answer first.');
+      return out_({ ok: true });
+    }
+
+    if (q.action === 'list') {
+      if (!teacher) throw new Error('Teachers only.');
+      const v = W.getDataRange().getValues(), r = [];
+      for (let i = 1; i < v.length; i++) {
+        r.push({ row: i + 1, time: v[i][0], email: v[i][1], name: v[i][2], page: pg_(v[i][3]), title: v[i][4], task: v[i][5], answer: v[i][6], mark: v[i][7], comment: v[i][8], marked: v[i][9], self: v[i][10] || '' });
+      }
+      const s = S.getDataRange().getValues().slice(1).map(x => ({ email: x[0], name: x[1], cls: x[2], first: x[3], last: x[4], visits: x[5] }));
+      return out_({ ok: true, items: r, students: s });
+    }
+
+    if (q.action === 'mark') {
+      if (!teacher) throw new Error('Teachers only.');
+      const row = Number(q.row);
+      if (!(row > 1 && row <= W.getLastRow())) throw new Error('Unknown answer.');
+      withLock_(() => W.getRange(row, 8, 1, 3).setValues([[safe_(q.mark || ''), safe_(q.comment || ''), new Date()]]));
+      return out_({ ok: true });
+    }
+
+    if (q.action === 'mcq') {
+      const R = sheet_('Retrieval', ['Time', 'Email', 'Name', 'Page', 'Set', 'Score', 'Total', 'Answers']);
+      withLock_(() => R.appendRow([new Date(), u.email, safe_(u.name), String(q.page), safe_(q.set || ''), Number(q.score) || 0, Number(q.total) || 0, safe_(JSON.stringify(q.answers || []))]));
+      return out_({ ok: true });
+    }
+
+    if (q.action === 'portal') {
+      const D = docsSheet_(), R = sheet_('Retrieval', ['Time', 'Email', 'Name', 'Page', 'Set', 'Score', 'Total', 'Answers']);
+      const subs = W.getDataRange().getValues().slice(1).filter(x => String(x[1]).toLowerCase() === u.email)
+        .map(x => ({ time: x[0], page: pg_(x[3]), title: x[4], task: x[5], answer: x[6], mark: x[7], comment: x[8], marked: x[9], self: x[10] || '' }));
+      const mcq = R.getDataRange().getValues().slice(1).filter(x => String(x[1]).toLowerCase() === u.email)
+        .map(x => ({ time: x[0], page: String(x[3]), set: x[4], score: x[5], total: x[6] }));
+      const docs = {};
+      D.getDataRange().getValues().slice(1).forEach(x => { if (String(x[0]).toLowerCase() === u.email) docs[x[2]] = docRow_(x); });
+      return out_({ ok: true, subs, mcq, docs, assess: ASSESS, choices: myChoices_(u.email), closed: closed_() });
+    }
+
+    // Choices (topics and unit picks): students can choose and change until the teacher closes that choice.
+    if (q.action === 'choose') {
+      const unit = String(q.unit), opt = String(q.option);
+      if (!OPTIONS[unit] || OPTIONS[unit].indexOf(opt) < 0) throw new Error('Unknown choice.');
+      withLock_(() => {
+        if (closed_().indexOf(unit) >= 0) throw new Error('Your teacher has closed this choice. Ask them if you need to change it.');
+        const C = choicesSheet_(), v = C.getDataRange().getValues();
+        for (let i = v.length - 1; i >= 1; i--) if (String(v[i][0]).toLowerCase() === u.email && String(v[i][2]) === unit) C.deleteRow(i + 1);
+        C.appendRow([u.email, safe_(u.name), unit, opt, new Date(), 'student']);
+      });
+      return out_({ ok: true, choices: myChoices_(u.email), closed: closed_() });
+    }
+
+    if (q.action === 'setchoice') {
+      if (!teacher) throw new Error('Teachers only.');
+      const email = String(q.email || '').toLowerCase(), unit = String(q.unit), opt = String(q.option || '');
+      if (!OPTIONS[unit] || (opt && (email === '*' ? opt !== 'closed' : OPTIONS[unit].indexOf(opt) < 0))) throw new Error('Unknown choice.');
+      withLock_(() => {
+        const C = choicesSheet_(), v = C.getDataRange().getValues();
+        for (let i = v.length - 1; i >= 1; i--) if (String(v[i][0]).toLowerCase() === email && String(v[i][2]) === unit) C.deleteRow(i + 1);
+        if (opt) C.appendRow([email, safe_(q.name || ''), unit, opt, new Date(), 'teacher']);
+      });
+      return out_({ ok: true, choices: allChoices_(), closed: closed_() });
+    }
+
+    if (q.action === 'opendoc') {
+      const a = ASSESS[q.aid];
+      if (!a) throw new Error('Unknown assessment.');
+      const url = withLock_(() => {
+        const D = docsSheet_(), v = D.getDataRange().getValues();
+        for (let i = 1; i < v.length; i++) if (String(v[i][0]).toLowerCase() === u.email && v[i][2] === q.aid) return 'https://docs.google.com/document/d/' + v[i][3] + '/edit';
+        const tpl = DriveApp.getFileById(template_(q.aid));
+        const f = tpl.makeCopy(a.course + ' ' + a.unit + (a.part ? ' ' + a.part : '') + ' · ' + u.name, folder_([a.course, a.unit]));
+        f.addEditor(u.email);
+        D.appendRow([u.email, safe_(u.name), q.aid, f.getId(), new Date(), '', '', '', '']);
+        return 'https://docs.google.com/document/d/' + f.getId() + '/edit';
+      });
+      return out_({ ok: true, url });
+    }
+
+    if (q.action === 'submitdoc') {
+      withLock_(() => {
+        const D = docsSheet_(), v = D.getDataRange().getValues();
+        for (let i = 1; i < v.length; i++) if (String(v[i][0]).toLowerCase() === u.email && v[i][2] === q.aid) {
+          const f = DriveApp.getFileById(v[i][3]);
+          try { f.removeEditor(u.email); } catch (e) {}
+          f.addCommenter(u.email);
+          D.getRange(i + 1, 6).setValue(new Date());
+          return;
+        }
+        throw new Error('Create your Doc first.');
+      });
+      return out_({ ok: true });
+    }
+
+    if (q.action === 'course') {
+      if (!teacher) throw new Error('Teachers only.');
+      const pages = q.pages || [];
+      const subs = [];
+      W.getDataRange().getValues().forEach((x, i) => { if (i && pages.indexOf(pg_(x[3])) >= 0) subs.push({ row: i + 1, time: x[0], email: x[1], name: x[2], page: pg_(x[3]), title: x[4], task: x[5], answer: x[6], mark: x[7], comment: x[8], marked: x[9], self: x[10] || '' }); });
+      const R = sheet_('Retrieval', ['Time', 'Email', 'Name', 'Page', 'Set', 'Score', 'Total', 'Answers']);
+      const mcq = R.getDataRange().getValues().slice(1).filter(x => pages.indexOf(String(x[3])) >= 0).map(x => ({ time: x[0], email: x[1], name: x[2], page: String(x[3]), set: x[4], score: x[5], total: x[6] }));
+      const D = docsSheet_(), docs = [];
+      D.getDataRange().getValues().forEach((x, i) => {
+        if (!i || pages.indexOf(x[2]) < 0) return;
+        const r = docRow_(x); r.row = i + 1; r.email = x[0]; r.name = x[1];
+        try { const f = DriveApp.getFileById(x[3]); r.edited = f.getLastUpdated(); r.words = (DocumentApp.openById(x[3]).getBody().getText().match(/\S+/g) || []).length; } catch (e) {}
+        docs.push(r);
+      });
+      const students = S.getDataRange().getValues().slice(1).map(x => ({ email: x[0], name: x[1], cls: x[2] }));
+      return out_({ ok: true, subs, mcq, docs, students, assess: ASSESS, choices: allChoices_(), closed: closed_() });
+    }
+
+    if (q.action === 'unlock' || q.action === 'markdoc') {
+      if (!teacher) throw new Error('Teachers only.');
+      const D = docsSheet_(), row = Number(q.row);
+      if (!(row > 1 && row <= D.getLastRow())) throw new Error('Unknown Doc.');
+      withLock_(() => {
+        const x = D.getRange(row, 1, 1, 9).getValues()[0];
+        if (q.action === 'unlock') {
+          const f = DriveApp.getFileById(x[3]);
+          try { f.removeCommenter(x[0]); } catch (e) {}
+          f.addEditor(x[0]);
+          D.getRange(row, 6).setValue('');
+        } else {
+          D.getRange(row, 7, 1, 3).setValues([[safe_(q.mark || ''), safe_(q.comment || ''), new Date()]]);
+        }
+      });
+      return out_({ ok: true });
+    }
+
+    // Booklet tracker: where each class is up to (one class per year). Everyone signed in can read it; only teachers set it.
+    if (q.action === 'track') {
+      return out_({ ok: true, track: track_() });
+    }
+
+    if (q.action === 'settrack') {
+      if (!teacher) throw new Error('Teachers only.');
+      // year is 'y13' for the class, or 'y13/pots' for one topic of an options unit.
+      const y = String(q.year), base = y.split('/')[0], opt = y.split('/')[1];
+      if (YEARS.indexOf(base) < 0) throw new Error('Unknown year.');
+      const unit = String(q.unit || ''), step = Math.max(0, Math.floor(Number(q.step) || 0));
+      if (unit.indexOf(base + '-') !== 0) throw new Error('That unit is not in this year.');
+      if (opt && (!OPTIONS[unit] || OPTIONS[unit].indexOf(opt) < 0)) throw new Error('Unknown topic.');
+      withLock_(() => {
+        const T = trackSheet_(), v = T.getDataRange().getValues();
+        for (let i = 1; i < v.length; i++) if (String(v[i][0]) === y) { T.getRange(i + 1, 2, 1, 3).setValues([[unit, step, new Date()]]); return; }
+        T.appendRow([y, unit, step, new Date()]);
+      });
+      return out_({ ok: true, track: track_() });
+    }
+
+    // Spartan mother game (Year 11 Spartan Society, units/y11-ss/game.js): each student's family and results, one row per student per year.
+    // Students get back only Spartan names and results. Real names and emails go to the teacher only, and only when the teacher page asks.
+    if (['sparta', 'spartasave', 'spartareset'].indexOf(q.action) >= 0) {
+      const P = sheet_('Sparta', ['Year', 'Email', 'Name', 'Mother', 'Son', 'Results', 'Updated']);
+      const now = spartaYear_(), find = v => v.findIndex((x, i) => i && Number(x[0]) === now && String(x[1]).toLowerCase() === u.email);
+      if (q.action === 'spartasave') {
+        const mother = String(q.mother), son = String(q.son), sent = q.picks || {};
+        if (SPARTA_NAMES.mothers.indexOf(mother) < 0 || SPARTA_NAMES.sons.indexOf(son) < 0) throw new Error('Pick your names from the lists.');
+        const mine = withLock_(() => {
+          const v = P.getDataRange().getValues(), i = find(v);
+          if (i < 0 && v.some((x, k) => k && Number(x[0]) === now && x[3] === mother && x[4] === son)) throw new Error('That mother and son are already taken in your class. Please change one of the names.');
+          // What is saved first is final: a choice can only gain its coin result, and a result never changes.
+          const r = i < 0 ? {} : spartaPicks_(v[i][5]);
+          for (let n = 1; n <= 14; n++) {
+            const k = 's' + n, a = r[k], b = String(sent[k] || '');
+            if (/^[ab]([01]\d)?$/.test(b) && (!a || (a.length === 1 && b[0] === a))) r[k] = b;
+          }
+          if (i < 0) P.appendRow([now, u.email, safe_(u.name), mother, son, JSON.stringify(r), new Date()]);
+          else P.getRange(i + 1, 6, 1, 2).setValues([[JSON.stringify(r), new Date()]]);
+          return { mother: i < 0 ? mother : v[i][3], son: i < 0 ? son : v[i][4], picks: r };
+        });
+        return out_({ ok: true, mine: mine });
+      }
+      if (q.action === 'spartareset') {   // lets one student start again
+        if (!teacher) throw new Error('Teachers only.');
+        withLock_(() => {
+          const v = P.getDataRange().getValues();
+          for (let i = v.length - 1; i >= 1; i--) if (Number(v[i][0]) === now && String(v[i][1]).toLowerCase() === String(q.email || '').toLowerCase()) P.deleteRow(i + 1);
+        });
+      }
+      const v = P.getDataRange().getValues(), i = find(v), year = Number(q.year) || now;
+      const years = v.slice(1).map(x => Number(x[0])).concat(now).filter((y, k, a) => y && a.indexOf(y) === k).sort((a, b) => b - a);
+      return out_({
+        ok: true, teacher: teacher, year: year, years: years,
+        mine: i < 0 ? null : { mother: v[i][3], son: v[i][4], picks: spartaPicks_(v[i][5]) },
+        sons: v.slice(1).filter(x => Number(x[0]) === year).map(x => {
+          const r = { mother: x[3], son: x[4], picks: spartaPicks_(x[5]) };
+          if (String(x[1]).toLowerCase() === u.email) r.me = true;
+          if (teacher && q.names) { r.email = x[1]; r.name = x[2]; r.updated = x[6]; }
+          return r;
+        })
+      });
+    }
+
+    throw new Error('Unknown action.');
+  } catch (err) {
+    return out_({ ok: false, error: String(err && err.message || err) });
+  }
+}
+
+// The Spartan mother game. The same two lists of names are in units/y11-ss/game.js: change both together.
+const SPARTA_NAMES = {
+  mothers: ['Agesistrata', 'Archidamia', 'Arete', 'Argileonis', 'Chilonis', 'Eupolia', 'Euryleonis', 'Gorgo', 'Gyrtias', 'Hagesichora', 'Kratesikleia', 'Kyniska', 'Lampito', 'Teleutia', 'Timaia', 'Xenopeitheia'],
+  sons: ['Agesilaos', 'Agis', 'Alpheos', 'Archidamos', 'Brasidas', 'Chilon', 'Demaratos', 'Derkylidas', 'Dienekes', 'Eurybiades', 'Gylippos', 'Kleomenes', 'Leonidas', 'Lysandros', 'Maron', 'Pausanias']
+};
+// From December the class page belongs to the next school year.
+function spartaYear_() { const d = new Date(), tz = 'Pacific/Auckland'; return Number(Utilities.formatDate(d, tz, 'yyyy')) + (Number(Utilities.formatDate(d, tz, 'M')) === 12 ? 1 : 0); }
+function spartaPicks_(s) { try { return JSON.parse(s) || {}; } catch (e) { return {}; } }
+
+function trackSheet_() { return sheet_('Tracker', ['Year', 'Unit', 'Step', 'Updated']); }
+function track_() { const r = {}; trackSheet_().getDataRange().getValues().slice(1).forEach(x => { r[String(x[0])] = { unit: String(x[1]), step: Number(x[2]) || 0, updated: x[3] }; }); return r; }
+function choicesSheet_() { return sheet_('Choices', ['Email', 'Name', 'Unit', 'Topic', 'Updated', 'Set by']); }
+function allChoices_() { return choicesSheet_().getDataRange().getValues().slice(1).map(x => ({ email: String(x[0]).toLowerCase(), name: x[1], unit: String(x[2]), option: String(x[3]), updated: x[4], by: x[5] })); }
+function closed_() { return allChoices_().filter(c => c.email === '*' && c.option === 'closed').map(c => c.unit); }
+function myChoices_(email) { const r = {}; allChoices_().forEach(c => { if (c.email === email) r[c.unit] = c.option; }); return r; }
+function docsSheet_() { return sheet_('Docs', ['Email', 'Name', 'Assessment', 'Doc ID', 'Created', 'Submitted', 'Mark', 'Comment', 'Marked']); }
+function docRow_(x) { return { aid: x[2], url: 'https://docs.google.com/document/d/' + x[3] + '/edit', id: x[3], created: x[4], submitted: x[5], mark: x[6], comment: x[7], marked: x[8] }; }
+
+function folder_(names) {
+  let f;
+  const top = DriveApp.getFoldersByName(ROOT_FOLDER);
+  f = top.hasNext() ? top.next() : DriveApp.createFolder(ROOT_FOLDER);
+  names.forEach(n => { const it = f.getFoldersByName(n); f = it.hasNext() ? it.next() : f.createFolder(n); });
+  return f;
+}
+
+// Makes a placeholder template the first time an assessment is used. Replace its contents with the real task any time.
+function template_(aid) {
+  const P = PropertiesService.getScriptProperties();
+  let id = P.getProperty('tpl_' + aid);
+  if (id) { try { DriveApp.getFileById(id); return id; } catch (e) {} }
+  const a = ASSESS[aid];
+  const d = DocumentApp.create(a.course + ' ' + a.unit + (a.part ? ' ' + a.part : '') + ' · TEMPLATE');
+  const b = d.getBody();
+  b.appendParagraph(a.title).setHeading(DocumentApp.ParagraphHeading.TITLE);
+  b.appendParagraph('Name: ');
+  b.appendParagraph('Task').setHeading(DocumentApp.ParagraphHeading.HEADING1);
+  b.appendParagraph('[Placeholder: the assessment task goes here.]');
+  b.appendParagraph('Your answer').setHeading(DocumentApp.ParagraphHeading.HEADING1);
+  b.appendParagraph('');
+  d.saveAndClose();
+  DriveApp.getFileById(d.getId()).moveTo(folder_(['Templates']));
+  P.setProperty('tpl_' + aid, d.getId());
+  return d.getId();
+}
+
+// Run once from the editor to approve the Drive and Docs permissions.
+function setup() { folder_(['Templates']); Object.keys(ASSESS).forEach(template_); trackSheet_(); choicesSheet_(); }
+
+function verify_(tok) {
+  if (!tok) throw new Error('Please sign in.');
+  const cache = CacheService.getScriptCache();
+  const key = 't' + Utilities.base64EncodeWebSafe(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, tok)).slice(0, 40);
+  let j = cache.get(key);
+  if (!j) {
+    const r = UrlFetchApp.fetch('https://oauth2.googleapis.com/tokeninfo?id_token=' + encodeURIComponent(tok), { muteHttpExceptions: true });
+    if (r.getResponseCode() !== 200) throw new Error('Your sign-in has expired. Please sign in again.');
+    j = r.getContentText();
+    cache.put(key, j, 600);
+  }
+  const u = JSON.parse(j);
+  if (u.aud !== CLIENT_ID || u.hd !== DOMAIN || String(u.email_verified) !== 'true' || Number(u.exp) * 1000 < Date.now()) {
+    throw new Error('Please sign in with your GGHS school account.');
+  }
+  return { email: String(u.email).toLowerCase(), name: u.name || u.email };
+}
+
+// Page names like 4-2 may have been turned into dates by the Sheet: turn them back.
+function pg_(v) {
+  if (Object.prototype.toString.call(v) === '[object Date]') {
+    return Utilities.formatDate(v, SpreadsheetApp.openById(SHEET_ID).getSpreadsheetTimeZone(), 'd-M');
+  }
+  return String(v);
+}
+
+function sheet_(name, headers) {
+  const ss = SpreadsheetApp.openById(SHEET_ID);
+  let sh = ss.getSheetByName(name);
+  if (!sh) { sh = ss.insertSheet(name); sh.appendRow(headers); sh.setFrozenRows(1); }
+  return sh;
+}
+
+// Stop typed text being read as a spreadsheet formula.
+function safe_(s) {
+  s = String(s);
+  return /^[=+\-@]/.test(s) ? "'" + s : s;
+}
+
+function withLock_(fn) {
+  const l = LockService.getScriptLock();
+  l.waitLock(15000);
+  try { return fn(); } finally { l.releaseLock(); }
+}
+
+function out_(o) {
+  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
+}

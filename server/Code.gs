@@ -45,7 +45,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 12: class lists and gradebook.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 12: class lists, gradebook and Sparta page.');
 }
 
 function doPost(e) {
@@ -315,6 +315,50 @@ function doPost(e) {
       return out_({ ok: true, track: track_() });
     }
 
+    // Spartan mother game (Year 11 Spartan Society, units/y11-ss/game.js): each student's family and results, one row per student per year.
+    // Students get back only Spartan names and results. Real names and emails go to the teacher only, and only when the teacher page asks.
+    if (['sparta', 'spartasave', 'spartareset'].indexOf(q.action) >= 0) {
+      const P = sheet_('Sparta', ['Year', 'Email', 'Name', 'Mother', 'Son', 'Results', 'Updated']);
+      const now = spartaYear_(), find = v => v.findIndex((x, i) => i && Number(x[0]) === now && String(x[1]).toLowerCase() === u.email);
+      if (q.action === 'spartasave') {
+        const mother = String(q.mother), son = String(q.son), sent = q.picks || {};
+        if (SPARTA_NAMES.mothers.indexOf(mother) < 0 || SPARTA_NAMES.sons.indexOf(son) < 0) throw new Error('Pick your names from the lists.');
+        const mine = withLock_(() => {
+          const v = P.getDataRange().getValues(), i = find(v);
+          if (i < 0 && v.some((x, k) => k && Number(x[0]) === now && x[3] === mother && x[4] === son)) throw new Error('That mother and son are already taken in your class. Please change one of the names.');
+          // What is saved first is final: a choice can only gain its coin result, and a result never changes.
+          const r = i < 0 ? {} : spartaPicks_(v[i][5]);
+          for (let n = 1; n <= 14; n++) {
+            const k = 's' + n, a = r[k], b = String(sent[k] || '');
+            if (/^[ab]([01]\d)?$/.test(b) && (!a || (a.length === 1 && b[0] === a))) r[k] = b;
+          }
+          if (i < 0) P.appendRow([now, u.email, safe_(u.name), mother, son, JSON.stringify(r), new Date()]);
+          else P.getRange(i + 1, 6, 1, 2).setValues([[JSON.stringify(r), new Date()]]);
+          return { mother: i < 0 ? mother : v[i][3], son: i < 0 ? son : v[i][4], picks: r };
+        });
+        return out_({ ok: true, mine: mine });
+      }
+      if (q.action === 'spartareset') {   // lets one student start again
+        if (!teacher) throw new Error('Teachers only.');
+        withLock_(() => {
+          const v = P.getDataRange().getValues();
+          for (let i = v.length - 1; i >= 1; i--) if (Number(v[i][0]) === now && String(v[i][1]).toLowerCase() === String(q.email || '').toLowerCase()) P.deleteRow(i + 1);
+        });
+      }
+      const v = P.getDataRange().getValues(), i = find(v), year = Number(q.year) || now;
+      const years = v.slice(1).map(x => Number(x[0])).concat(now).filter((y, k, a) => y && a.indexOf(y) === k).sort((a, b) => b - a);
+      return out_({
+        ok: true, teacher: teacher, year: year, years: years,
+        mine: i < 0 ? null : { mother: v[i][3], son: v[i][4], picks: spartaPicks_(v[i][5]) },
+        sons: v.slice(1).filter(x => Number(x[0]) === year).map(x => {
+          const r = { mother: x[3], son: x[4], picks: spartaPicks_(x[5]) };
+          if (String(x[1]).toLowerCase() === u.email) r.me = true;
+          if (teacher && q.names) { r.email = x[1]; r.name = x[2]; r.updated = x[6]; }
+          return r;
+        })
+      });
+    }
+
     throw new Error('Unknown action.');
   } catch (err) {
     return out_({ ok: false, error: String(err && err.message || err) });
@@ -335,6 +379,15 @@ function classes_(S) {
   const seen = S.getDataRange().getValues().slice(1).map(x => ({ email: String(x[0]).toLowerCase(), name: x[1], last: x[4] })).filter(x => x.email && TEACHERS.indexOf(x.email) < 0);
   return { ok: true, list: classList_(), seen: seen, only: listOnly_() };
 }
+// The Spartan mother game. The same two lists of names are in units/y11-ss/game.js: change both together.
+const SPARTA_NAMES = {
+  mothers: ['Agesistrata', 'Archidamia', 'Arete', 'Argileonis', 'Chilonis', 'Eupolia', 'Euryleonis', 'Gorgo', 'Gyrtias', 'Hagesichora', 'Kratesikleia', 'Kyniska', 'Lampito', 'Teleutia', 'Timaia', 'Xenopeitheia'],
+  sons: ['Agesilaos', 'Agis', 'Alpheos', 'Archidamos', 'Brasidas', 'Chilon', 'Demaratos', 'Derkylidas', 'Dienekes', 'Eurybiades', 'Gylippos', 'Kleomenes', 'Leonidas', 'Lysandros', 'Maron', 'Pausanias']
+};
+// From December the class page belongs to the next school year.
+function spartaYear_() { const d = new Date(), tz = 'Pacific/Auckland'; return Number(Utilities.formatDate(d, tz, 'yyyy')) + (Number(Utilities.formatDate(d, tz, 'M')) === 12 ? 1 : 0); }
+function spartaPicks_(s) { try { return JSON.parse(s) || {}; } catch (e) { return {}; } }
+
 function trackSheet_() { return sheet_('Tracker', ['Year', 'Unit', 'Step', 'Updated']); }
 function track_() { const r = {}; trackSheet_().getDataRange().getValues().slice(1).forEach(x => { r[String(x[0])] = { unit: String(x[1]), step: Number(x[2]) || 0, updated: x[3] }; }); return r; }
 function choicesSheet_() { return sheet_('Choices', ['Email', 'Name', 'Unit', 'Topic', 'Updated', 'Set by']); }

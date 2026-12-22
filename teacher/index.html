@@ -36,14 +36,15 @@ main{max-width:1200px}
 <main>
 <div class="tabs" id="years"></div>
 <div class="tabs sm" id="tabs"></div>
-<div class="tabs sm views" id="views" hidden><button data-v="grid">Progress grid</button><button data-v="work">Work</button><button data-v="assess">Assessment</button><button data-v="models" hidden>Quiz and model answers</button></div>
+<div class="tabs sm views" id="views" hidden><button data-v="grid">Progress grid</button><button data-v="work">Work</button><button data-v="assess">Assessment</button><button data-v="models" hidden>Quiz and model answers</button><button data-v="sparta" hidden>Sparta game</button></div>
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=43"></script>
+<script src="../courses.js?v=44"></script>
 <script src="resources.js?v=3"></script>
 <script src="classes.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=10"></script>
+<script src="../units/y11-ss/game.js?v=16"></script>
 <script>
 (() => {
   const ALL = window.COURSES, $ = id => document.getElementById(id), out = $('out');
@@ -153,12 +154,25 @@ main{max-width:1200px}
       out.querySelectorAll('.tpc').forEach(b => b.onclick = () => { topic = b.dataset.o; modelsView(unit); });
     } catch (e) { if (here()) out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
   }
+  // The Spartan mother game (units/y11-ss/game.js): who is behind each Spartan family. Students never see these names.
+  async function spartaView(reset) {
+    out.innerHTML = '<p class="empty">Loading…</p>';
+    const here = () => tab === 'y11-ss' && view === 'sparta' && !allRes;
+    try {
+      const j = await SP.call(reset ? 'spartareset' : 'sparta', { names: true, email: reset || '' });
+      if (!here()) return;
+      const rows = j.sons.map(x => Object.assign({ t: SPARTA.tally(x.picks) }, x)).sort((a, b) => String(a.name).localeCompare(b.name));
+      out.innerHTML = `<section class="card"><h2>Sparta ${j.year}: who is who</h2><p>Only you can see this. The class page shows the Spartan names and nothing else. <a href="../units/y11-ss/sparta/" target="_blank">Open the class page</a> · <a href="../units/y11-ss/mother/" target="_blank">Open the game</a></p>
+        ${rows.length ? `<div style="overflow-x:auto"><table><tr><th>Student</th><th>Spartan family</th><th>Choices made</th><th>${window.SPARTA.KLEOS}</th><th>${window.SPARTA.ATIMIA}</th><th>Ending</th><th></th></tr>${rows.map(x => `<tr><td>${esc(x.name)}<br><span class="sm">${esc(x.email)}</span></td><td>${esc(x.son)}, son of ${esc(x.mother)}</td><td class="c">${x.t.n} / ${SPARTA.STAGES.length}</td><td><b>${x.t.g}</b><br><span class="sm">${esc(x.t.gl)}</span></td><td><b>${x.t.s}</b><br><span class="sm">${esc(x.t.sl)}</span></td><td>${x.t.end ? esc(SPARTA.ENDS[x.t.end].name) : '–'}</td><td><button class="btn ghost s" data-again="${esc(x.email)}">Start again</button></td></tr>`).join('')}</table></div><p class="msg">“Start again” clears that student’s family and results, so they can pick new names. It can’t be undone.</p>` : '<p class="empty">Nobody has started yet.</p>'}</section>`;
+      out.querySelectorAll('[data-again]').forEach(b => b.onclick = () => { if (b.dataset.sure) return spartaView(b.dataset.again); b.dataset.sure = 1; b.textContent = 'Click again to clear'; b.className = 'btn bad s'; });
+    } catch (e) { if (here()) out.innerHTML = '<p class="empty">' + (/Unknown action/.test(e.message) ? 'The server needs its update before this can show.' : esc(e.message)) + '</p>'; }
+  }
   function draw() {
     $('years').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', allRes ? b.dataset.y === 'all' : b.dataset.y === C.id));
     $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; allBooklets(); return; }
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === tab));
     $('views').hidden = tab === 'tracker' || tab === 'choices' || mine();
-    if (['grid', 'work', 'assess', 'sa', 'minis', 'mcq', 'models'].indexOf(view) < 0) view = 'grid';
+    if (['grid', 'work', 'assess', 'sa', 'minis', 'mcq', 'models', 'sparta'].indexOf(view) < 0) view = 'grid';
     $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === view));
     if (mine()) return classTools.show();
     if (!D) { if (SP.user) out.innerHTML = '<p class="empty">Loading…</p>'; return; }
@@ -166,6 +180,8 @@ main{max-width:1200px}
     if (tab === 'choices') return choicesView();
     const u = C.units.find(x => x.id === tab), ss = unitSetsAll(u), aids = unitAssess(u), sas = unitSa(u), multi = ss.length > 1;
     $('views').querySelector('[data-v=models]').hidden = !hasModels(u);
+    $('views').querySelector('[data-v=sparta]').hidden = u.id !== 'y11-ss';
+    if (view === 'sparta') { if (u.id === 'y11-ss') return spartaView(); view = 'grid'; $('views').querySelector('[data-v=grid]').setAttribute('aria-selected', true); }
     if (view === 'models') { if (hasModels(u)) return modelsView(u); view = 'grid'; $('views').querySelector('[data-v=grid]').setAttribute('aria-selected', true); }
     const subs = D.subs.filter(x => x.page === u.id), all = D.mcq.filter(x => x.page === u.id), docs = D.docs.filter(x => aids.indexOf(x.aid) >= 0);
     const setName = aid => { const x = ss.find(y => y.assess === aid); return multi && x ? x.name : 'Assessment Doc'; };
