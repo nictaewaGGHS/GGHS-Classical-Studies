@@ -24,6 +24,7 @@ const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c) bad++; };
       if (r.over) { done = true; break; }
       if (r.wide) over.wide = r.h2; if (w > 1000 && r.below) over.below = r.h2; if (w > 1000 && h >= 650 && r.hand) over.hand = r.h2; if (r.clip) over.clip = r.h2;
       const k = r.phase + (/against who|Which god will you swap|Swap it/.test(r.h2) ? '2' : '');
+      if (r.h2 === 'Your turn' && !(await p.evaluate(() => { const c = [...document.querySelectorAll('.com .tile')]; return !document.querySelector('.com') || (c.length === 3 && c.every(x => { const b = x.getBoundingClientRect(); return innerWidth < 1000 || (b.top > 0 && b.bottom <= innerHeight); })); }))) over.common = 1;
       if (r.n && !seen[k]) { seen[k] = 1; if (shots) await p.screenshot({ path: `${OUT}/ow-${label}-${k}.png` }); }
       if (r.n) await p.evaluate(() => { const b = [...document.querySelectorAll('#stage button:not(:disabled)')].filter(x => !x.matches('[data-back]')); if (b.length) b[Math.floor(Math.random() * b.length)].click(); });
       await p.waitForTimeout(15);

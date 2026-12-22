@@ -1,7 +1,7 @@
 /* Olympian Wars: the screen for one person against computer players. All rules are in rules.js. */
 (() => {
   const { GODS, COMMON, IDS } = OW, AI = OWPlayers, $ = id => document.getElementById(id), ME = 0, SAVE = 'olympian_wars_game';
-  const SHORT = { zeus: 'Kill a god', hera: '1 obol from 3 random players', poseidon: 'A player loses all their obols', hades: 'Bring back a fallen god', apollo: 'See 2 cards, may swap 1', hermes: 'A player misses a turn', dionysus: 'Swap a random card, take 1 obol', ares: 'Dice picks who loses a god', demeter: 'Take 3 obols', aphrodite: 'Take 2 obols from a player', athena: 'Block Zeus or Ares', hephaestus: 'Block losing obols', sacrifice: 'Collect 1 obol', offering: 'Swap a god with the deck', wrath: 'Destroy a god, no blocking' };
+  const SHORT = { zeus: 'Kill a god', hera: '1 obol from 3 random players', poseidon: 'A player loses all their obols', hades: 'Bring back a fallen god', apollo: 'See 2 cards, may swap 1', hermes: 'A player misses a turn', dionysus: 'Swap a random card, take 1 obol', ares: 'Dice picks who loses a god', demeter: 'Take 3 obols', aphrodite: 'Take 2 obols from a player', athena: 'Block Zeus or Ares', hephaestus: 'Block losing obols', sacrifice: 'Collect 1 obol', offering: 'Swap a god with the deck', wrath: 'Kill a god, no block' };
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   let g, names, table, hand, bubbles = {}, queue = [], timers = {}, win = '', beat = null, clock = null, run = 0, watching = false, busy = false, drawn = false;
   const speed = () => +$('speed').value, obols = n => n + (n === 1 ? ' obol' : ' obols');
@@ -144,15 +144,16 @@
   function controls(v) {
     const c = v.can, st = $('stage'), on = (sel, fn) => st.querySelectorAll(sel).forEach(b => b.addEventListener('click', () => fn(b.dataset.v)));
     const redraw = h => { const b = st.querySelector('.bar'); stage(h); if (b) st.append(b); drawn = true; };
-    const tile = (id, no, tag, cls) => `<button class="tile ${cls}" data-v="${id}" ${no ? 'disabled' : ''} title="${esc(OW.card(id).text)}"><img src="img/${id}.webp" alt=""><div><b>${GODS[id] ? GODS[id].n + '. ' : ''}${god(id)}</b><br><span>${OW.card(id).cost ? '<b style="color:var(--gold);font-size:13.5px">' + obols(OW.card(id).cost) + ':</b> ' : ''}${SHORT[id]}</span></div><em>${no || tag}</em></button>`;
+    const tile = (id, no, tag, cls) => `<button class="tile ${cls}" data-v="${id}" ${no ? 'disabled' : ''} title="${esc(OW.card(id).text)}"><img src="img/${id}.webp" alt=""><div><b>${GODS[id] ? GODS[id].n + '. ' : ''}${god(id)}</b><br><span>${OW.card(id).cost && !/^Needs/.test(no) ? '<b style="color:var(--gold);font-size:13.5px">' + obols(OW.card(id).cost) + ':</b> ' : ''}${SHORT[id]}</span></div><em>${no || tag}</em></button>`;
     if (v.phase === 'open') {
       redraw(`<h2>${v.open.round === 2 ? 'You tied. Claim a second god' : 'Claim a god'}</h2><p style="margin:0">The lowest number leads and uses that power first. It can be true or a bluff.</p><div class="tiles g12">${IDS.map(id => tile(id, v.open.used === id ? 'You just claimed this' : '', v.hand.includes(id) ? 'You have this' : 'Bluff', v.hand.includes(id) ? 'have' : '')).join('')}</div>`);
       return on('.tile', id => move(ME, { claim: id }));
     }
     if (v.phase === 'turn') {
-      const ids = IDS.filter(id => !GODS[id].guard).sort((a, b) => v.hand.includes(b) - v.hand.includes(a) || GODS[a].n - GODS[b].n).concat(Object.keys(COMMON));
+      const ids = IDS.filter(id => !GODS[id].guard).sort((a, b) => v.hand.includes(b) - v.hand.includes(a) || GODS[a].n - GODS[b].n);
+      const why = id => c.play[id].no.replace('Your first turn must use the god you claimed', 'Not on your opening turn').replace(/^Costs/, 'Needs');
       const menu = () => {
-        redraw(`<h2>Your turn</h2><p style="margin:0">${v.forced ? `You claimed ${god(v.forced)} to lead, so you start with that power.` : 'Call on a god, truly or as a bluff, or use a common card. Athena and Hephaestus are only for blocking.'}</p><div class="tiles">${ids.map(id => tile(id, c.play[id].no.replace('Your first turn must use the god you claimed', 'Not this turn'), COMMON[id] ? 'Common card' : v.hand.includes(id) ? 'You have this' : 'Bluff', COMMON[id] ? 'common' : v.hand.includes(id) ? 'have' : '')).join('')}</div>`);
+        redraw(`<h2>Your turn</h2><p style="margin:0">${v.forced ? `You claimed ${god(v.forced)} to lead, so you start with that power.` : 'Call on a god, truly or as a bluff, or use a common card. Athena and Hephaestus are only for blocking.'}</p><div class="turn2"><section><h3>Call on a god</h3><div class="tiles">${ids.map(id => tile(id, why(id), v.hand.includes(id) ? 'You have this' : 'Bluff', v.hand.includes(id) ? 'have' : '')).join('')}</div></section><section class="com"><h3>Common cards</h3><p class="note">Always yours, no bluffing</p>${Object.keys(COMMON).map(id => tile(id, why(id), '', 'common')).join('')}</section></div>`);
         on('.tile', chosen);
       };
       const chosen = id => {
@@ -237,6 +238,7 @@
     <li><b>Divine Wrath</b> costs 5 obols and nothing can stop it.</li>
     <li><b>Counting helps.</b> There are only two of each god, and fallen gods stay face up.</li>
     <li><b>Out of time?</b> You collect 1 obol on your turn, or accept when you are answering.</li></ul>`));
+  IDS.concat(Object.keys(COMMON), 'back').forEach(id => { new Image().src = `img/${id}.webp`; });   // so no card ever appears without its picture
   setup();
   window.OWScreen = { get game() { return g; } };   // for the tests
 })();
