@@ -1,0 +1,559 @@
+# Deviance (Year 12): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
+# After any change run: python3 tools/unit-pages/build.py units/y12-dv
+# Left out while Nic decides: 3 warm milk quotation and the name of phase 3, 4 date of the oldest manuscript, 9 Tzenetch and Ragha, 10 Fargards 8 and 16 (sensitive), 13 and 14 some strong or sexual sources, 15 the missing meanings of the ingredients, 16 date of the first curse tablets (Year 12 facts to check). Only the key questions have model answers, up to ten a page
+
+=== 0
+? What is deviance, and why do sociologists say it is socially constructed?
+= Deviance is behaviour that breaks a group’s norms and draws a negative reaction, or sanction. It is socially constructed because nothing is deviant in itself: what counts depends on the time, the place and who does it.
++ I said it breaks a group’s norms ;; I said it draws a negative reaction ;; I said it changes with time, place or person
+? According to Becker, what three questions does labelling theory ask?
+= Labelling theory asks who made the rule, who applied the label and to whom, and what happened to the person once they were labelled.
++ I said who made the rule ;; I said who applied the label, and to whom ;; I said what happened afterwards
+? What is boundary maintenance, and what did Mary Douglas mean by 'matter out of place'?
+= Boundary maintenance is the idea that a community needs deviants to show where the edges of acceptable behaviour are. ‘Matter out of place’ is Douglas’s definition of dirt: things that cross a boundary are seen as polluting and dangerous.
++ I explained that deviants show where the edges are ;; I said matter out of place crosses a boundary ;; I said it is seen as polluting or dangerous
+quiz What is a sanction? | A negative reaction to deviance | An unwritten rule ;; A sacred place ;; A person with power | Breaking a norm draws a sanction. | Theory toolkit
+quiz Who does Becker say create and enforce rules? | Moral entrepreneurs | Folk devils ;; Outsiders ;; Innovators | They have power, status or a public voice. | Labelling and power
+quiz What is a master status? | A label that hides everything else about a person | A title given to the head of a family ;; A rank that is earned by hard work ;; A rule that applies to everyone | The label is all that people see. | Labelling and power
+quiz Which term means a mark that spoils a person’s identity? | Stigma | Strain ;; Sanction ;; Norm | The idea is Goffman’s. | Labelling and power
+quiz What is a folk devil? | A figure who carries a society’s fears | A priest who drives out demons ;; A rule that nobody follows ;; A ghost from an old story | Cohen says they are presented as wholly bad. | Boundaries, pollution and folk devils
+quiz What does Merton say some people do when they cannot reach their goals by approved means? | Innovate | Give up all goals ;; Become moral entrepreneurs ;; Ask for a sanction | They use other methods to reach the same goals. | Boundaries, pollution and folk devils
+quiz Which idea is about things being ‘out of place’? | Pollution and danger | Primary deviance ;; Strain ;; Labelling | Douglas wrote about this in _Purity and Danger_. | Boundaries, pollution and folk devils
+
+=== 1
+? Why does Boyce say Zoroastrianism is so influential? Name two of its key ideas.
+= Boyce says that it is the oldest revealed credal religion, and that it has probably influenced mankind more than any other single faith. Two key ideas are individual judgement, and Heaven and Hell, which became pillars for Judaism, Christianity and Islam.
++ I said it is the oldest religion of its kind ;; I named two ideas, such as judgement or Heaven and Hell ;; I said it influenced later religions
+? What are the origins of Zoroastrian demonology?
+= Each spirit chose to be good or evil. Ahura Mazda created the world, and Angra Mainyu attacked it because it was good. The daevas were the spirits who chose wrongly, and they lured men through greed and bloodshed.
++ I said each spirit made a choice ;; I mentioned Angra Mainyu’s attack ;; I said the daevas chose evil
+? Moral entrepreneurs. Zoroaster says the daevas “were wicked by nature and by choice and were false gods who lured men through greed and bloodshed.” Who had the power to make this label, and why does it matter that it came from a prophet?
+= Zoroaster, as a prophet, had the power to make the label. People believed that he spoke for Ahura Mazda, so his words were accepted as truth and not just as one man’s opinion. That made the label very hard to challenge.
++ I named Zoroaster ;; I said a prophet speaks with a god’s authority ;; I said this made the label powerful or hard to challenge
+? Boundary maintenance. Each spirit “made a deliberate choice to be good or evil”, and “this is the same choice man must make himself.” How does a story about a cosmic choice draw a line between insiders and outsiders?
+= It gives people two sides and no middle ground: those who choose good belong, and those who choose evil are outside. Because every person has to make the same choice, the story teaches them what they must do to be insiders.
++ I said there are two clear sides ;; I said people must make the same choice ;; I said it shows who belongs
+? Socially constructed. The daevas were “false gods”: gods that other people had worshipped. What does it tell you about deviance that the same beings could be gods to one group and demons to another?
+= It shows that deviance is not something in the beings themselves. They were gods to the people who worshipped them, and became demons when Zoroaster’s followers labelled them. What changed was who was judging.
++ I said deviance is not in the beings themselves ;; I compared the two groups’ views ;; I said it depends on who applies the label
+quiz What is demonology? | The study of demons | The worship of demons ;; The fear of ghosts ;; The history of Iran | It includes the study of beliefs about demons. | Introduction
+quiz Who created the world in Zoroastrian belief? | Ahura Mazda | Angra Mainyu ;; Indra ;; Zoroaster | Angra Mainyu attacked it because it was good. | Origin of Zoroastrian Demons
+quiz What are Yazatas? | Angels | Evil priests ;; Sacred texts ;; False gods | They are on the good side of the battle. | Origin of Zoroastrian Demons
+quiz Who led the daevas? | Indra | Ahura Mazda ;; Mary Boyce ;; Zoroaster | The daevas were known as evil immortals. | Origin of Zoroastrian Demons
+quiz According to the Yasna, why did the daevas choose wrongly? | The Deceiver came upon them | Ahura Mazda ordered them to ;; Men had refused to worship them ;; They were afraid of the angels | They chose “the worst purpose”. | Origin of Zoroastrian Demons
+quiz What does calling the daevas ‘false gods’ suggest? | Some people had worshipped them | They had never been believed in ;; They were made of stone ;; They were loyal to Ahura Mazda | One group’s gods became another group’s demons. | Theory lens: Deviance theory
+
+=== 2
+? What has happened to the Zoroastrian faith, and what does 'Avesta' mean?
+= It once had millions of followers, but today there are only perhaps 100,000–200,000, in small scattered groups. ‘Avesta’ means “authoritative utterance”.
++ I said the number of followers has fallen greatly ;; I said they are scattered ;; I said it means “authoritative utterance”
+? Why is the Avesta compared to the Bible?
+= Both are sacred texts made up of many books inside one larger book.
++ I said both are sacred texts ;; I said both are made of many books
+? What is the Yasna, and which part of it will we focus on?
+= The Yasna is the first book of the Avesta, with 72 sections. We focus on the Gathas, which are thought to have been composed by Zarathustra himself, and are the oldest and most sacred part.
++ I said it is the first book, or has 72 sections ;; I named the Gathas ;; I said why the Gathas matter
+? Describe the Avesta.
+= The Avesta is the sacred text of Zoroastrianism, made up of many books. The Yasna contains the Gathas, the Visperad is an extra collection connected to the Yasna, and the Vendidad contains the laws against the demons.
++ I said it is the Zoroastrian sacred text ;; I described the Yasna or Gathas ;; I described the Vendidad or Visperad
+? Who writes the rules? Boyce translates Avesta as “authoritative utterance”. How does a sacred text become the rulebook that defines who is deviant?
+= An “authoritative utterance” is not open to argument, because it is believed to come from god. Whatever it condemns becomes deviant for every believer, so the text works as a rulebook that tells them who is good and who is evil.
++ I said the text has unquestioned authority ;; I said what it condemns becomes deviant ;; I said believers use it as a guide
+? Moral entrepreneurs. The Gathas are “thought to have been composed by Zarathustra himself” and are “the oldest and most sacred part of the whole Avesta.” Why would this part carry the most power to label?
+= People believed that the Gathas were the prophet’s own words, and they were the oldest part of the text. A label from the founder of the religion carries more weight than one from an ordinary person.
++ I said they were thought to be Zarathustra’s own words ;; I said they were the oldest or most sacred part ;; I said this gives the label more power
+? Laws against deviance. The Vendidad “roughly translates to the Laws Against the Demons.” What does it show that a society wrote a whole book of laws against its deviants?
+= It shows that the threat was taken very seriously. The society put its rules in writing, so everyone knew where the boundary was and how to defend it.
++ I said it shows how seriously they took the threat ;; I said the laws made the boundary clear
+quiz What does ‘Avesta’ mean? | Authoritative utterance | Law against the demons ;; Book of the dead ;; Song of the cow | This is Boyce’s translation. | Mary Boyce & the Avesta
+quiz What is the oldest and most sacred part of the Avesta? | The Gathas | The Vendidad ;; The Visperad ;; The younger Yasna | They are thought to be by Zarathustra himself. | The Avesta Structure
+quiz How many sections are in the Yasna? | 72 | 7 ;; 22 ;; 42 | Each section is called a Ha-it. | The Avesta Structure
+quiz What interrupts the Gathas? | The Yasna Haptanghaiti | The Vendidad ;; The Visperad ;; The Zoroastrian Creed | It is found in chapters 35–42. | The Avesta Structure
+quiz What does ‘Vendidad’ roughly mean? | Laws Against the Demons | Hymns to the Angels ;; Words of the Prophet ;; Story of Creation | It is one of the other books in the Avesta. | The Avesta Structure
+quiz What is the Visperad? | An extra collection connected to the Yasna | A list of the names of the daevas ;; A biography of Zarathustra ;; A set of laws about farming | It is like an annotated companion. | The Avesta Structure
+
+=== 3
+? What happened when Angra Mainyu attacked the creation?
+= He broke through the stone sky, turned the water to salt, withered the plants and made deserts, and put out the sacred fires with smoke. He brought decay and death into the good creation.
++ I gave two kinds of damage he did ;; I said he brought decay or death
+? How must people defend themselves against the daevas during the Mixing?
+= People are attacked with physical, moral and spiritual evil. To survive, they must venerate Ahura Mazda and the six Amesha Spentas, and bring them into their hearts.
++ I said people face physical, moral or spiritual evil ;; I said they must venerate Ahura Mazda ;; I mentioned the Amesha Spentas
+? What happens to the soul after death, and how is it judged?
+= The soul meets a tribunal led by Mithra, and its thoughts are weighed on the scales of justice. If the good side is heavier, it crosses the bridge to paradise. If not, the bridge shrinks to a blade edge and a hag drags the soul down to hell. Those in the middle go to a grey place with no joy or sorrow.
++ I mentioned the tribunal and scales ;; I said what happens to good souls ;; I said what happens to bad souls
+? Pollution and danger. Angra Mainyu turned the water to salt, withered plants and “put out sacred fires by sullying them with smoke.” How does Douglas’s idea of pollution help explain how evil is described?
+= For Douglas, pollution happens when things that should be kept apart are mixed. Angra Mainyu spoils pure things: salt gets into fresh water, and smoke into sacred fire. So evil is described as dirt that has crossed into a clean and ordered world.
++ I explained Douglas’s idea of pollution ;; I gave an example, such as salt in water or smoke in fire ;; I said evil is shown as something out of place
+? Folk devils. Angra Mainyu “blighted all creation by bringing decay and death.” How is he presented as wholly bad, with no good qualities at all?
+= Everything he does destroys: he attacks a world only because it is good, and he brings desert, decay and death. No reason or good quality is ever given. Like Cohen’s folk devils, he carries everything that people fear.
++ I gave an example of the harm he does ;; I said no good quality is given ;; I linked it to folk devils or people’s fears
+? Boundary maintenance. At death the scales weigh the soul, and the bridge either holds or shrinks “to the size of a blade edge.” How does the judgement teach people where the line between good and evil lies?
+= The scales and the bridge turn good and evil into something that people can picture. Knowing that every thought will be weighed teaches them to stay on the right side of the line during their lives.
++ I used the scales or the bridge ;; I said it shows the difference between good and evil clearly ;; I said it affects how people behave
+quiz What does the _getig_ state mean? | Material existence | Life after death ;; A state of pure evil ;; Sleep without dreams | Beings were first created in a spiritual state. | Phase 1: Creation
+quiz What did Angra Mainyu do to the water? | Turned it to salt | Turned it to blood ;; Dried it up ;; Set it on fire | He then attacked the earth. | Phase 1: Creation
+quiz Who are the six holy immortals to be venerated? | The Amesha Spentas | The Karpans ;; The daevas ;; The Druj | They help people to survive the attack of evil. | Phase 2: Mixing
+quiz What is weighed on the scales of justice? | The soul’s thoughts | The soul’s wealth ;; The soul’s body ;; The soul’s offerings | The heavier side decides where the soul goes. | Phase 3: Death
+quiz What happens to the bridge for a wicked soul? | It shrinks to a blade edge | It bursts into flames ;; It turns to salt ;; It becomes a serpent | A hag then drags the soul to hell. | Phase 3: Death
+quiz What must everyone pass through at the last judgement? | A river of molten metal | A field of ice ;; A gate of thorns ;; A cloud of black smoke | The metal in the mountains melts. | Phase 3: Death
+quiz What finally happens to Angra Mainyu? | He is slain | He is forgiven ;; He rules in hell for ever ;; He becomes an angel | The river flows down into hell and destroys him. | Phase 3: Death
+
+=== 4
+? What is the Avesta written in, and why has so much of it been lost?
+= It is written in Avestan, an ancient Iranian language. The originals were destroyed many times in a series of catastrophes, so much of the text has been lost.
++ I named Avestan ;; I said the originals were destroyed many times
+? Who were the ahuras and the daevas, and what were the daevas' worshippers like?
+= The ahuras were Ahura Mazda’s divine representatives, and the daevas were their opponents. People who worshipped the daevas were said to be violent, and to bring suffering and oppression to everyone.
++ I described the ahuras ;; I described the daevas ;; I said how their worshippers were described
+? Describe the daevas.
+= The daevas are supernatural beings who fell under the power of Angra Mainyu. They come from Evil Thought, are too deluded to tell good from evil, and choose violence. They lead mortals into the worst acts.
++ I said they are under Angra Mainyu’s power ;; I said they cannot tell good from evil ;; I mentioned violence, or leading mortals astray
+? Labelling. Yasna 32.3–4 says “ye Daevas are all spawned from Evil Thought as is the grandee who worships you.” How does this one line label both the daevas and the people who worship them?
+= It says that the daevas come from Evil Thought, and then adds “as is the grandee who worships you”. The worshipper is given the same origin as the demon, so to worship a daeva is to be labelled as evil too.
++ I said the daevas are labelled as coming from Evil Thought ;; I said the worshipper is given the same label ;; I quoted from the source
+? Master status. Once the daevas are “spawned from Evil Thought”, can anything else about them be seen?
+= No. If they come from Evil Thought, then everything about them is evil from the start. The label hides anything else, such as the fact that some people honoured them as gods, and this is what a master status does.
++ I said nothing else can be seen ;; I gave something that the label hides ;; I explained master status
+? Group stigma. “Those who worshipped the daevas brought suffering and oppression to all.” How does the label pass from the gods to a whole group of worshippers?
+= The worshippers are described in the same way as their gods, as violent and destructive. A person did not have to do anything wrong: belonging to that religion was enough. Goffman calls this group, or tribal, stigma.
++ I said the worshippers share the daevas’ label ;; I said belonging to the group was enough ;; I explained group stigma
+quiz What language is the Avesta written in? | Avestan | Greek ;; Latin ;; Hebrew | It is an ancient Iranian language. | The Avesta
+quiz Who were the ahuras? | Ahura Mazda’s representatives | Angra Mainyu’s soldiers ;; Kings who burned the Avesta ;; Priests of the daevas | The daevas opposed them. | Ahuras and daevas
+quiz What could the daevas not do? | Tell good from evil | Speak to mortals ;; Leave the underworld ;; Take part in violence | They had fallen under Angra Mainyu’s power. | Ahuras and daevas
+quiz In Yasna 32, where do the daevas come from? | Evil Thought | The mountains ;; A river of fire ;; The first cow | The person who worships them does too. | Ahuras and daevas
+quiz In Yasna 30, what comes over the daevas as they choose? | Delusion | Pity ;; Sleep ;; Courage | They then choose the worst thought. | Ahuras and daevas
+quiz Which concept fits a label placed on a whole religion? | Group stigma | Strain ;; Primary deviance ;; Boundary crossing | Goffman also calls it tribal stigma. | Theory lens: Deviance theory
+
+=== 5
+? What does 'The Cow's Lament' tell us about the daevas?
+= The daevas are supernatural beings, separate from mortals. They tempt and mislead humans, and bring evil upon them, and they are influenced by Angra Mainyu.
++ I said they are supernatural beings ;; I said they tempt or mislead humans ;; I mentioned Angra Mainyu’s influence
+? How do the daevas lure mortals away from good living?
+= They use evil thought and evil speech. These draw mortals away from good living and lead them into evil deeds.
++ I mentioned evil thought or speech ;; I said it leads people away from good living
+? Why are the daevas and their priests condemned in Zarathustra's hymn?
+= The daevas are condemned because they dominated Iran cruelly and blasphemously. Their priests, the Karpans, are condemned for violence against cattle and for leading people into false worship.
++ I said the daevas’ rule was cruel or blasphemous ;; I named the Karpans ;; I mentioned violence against cattle
+? How do the Gathas present the daevas as evil?
+= The Gathas show the daevas as tempters who are under Angra Mainyu’s influence. They lure mortals away from good living, their priests harm cattle, and their worship leads to violence and cruelty.
++ I said they tempt or mislead people ;; I mentioned the Karpans or cattle ;; I said their worship leads to violence
+? Moral entrepreneurs. In Yasna 44.20 Zarathustra puts his accusation to Ahura Mazda as a question. How does speaking to god give the label more authority?
+= By asking Ahura Mazda directly, Zarathustra shows that he is close to god. Listeners hear the accusation as something that god would agree with, not just as his own opinion. This gives the label divine authority.
++ I said it shows he is close to god ;; I said god seems to support the accusation ;; I said this makes the label stronger
+? Folk devils. Yasna 32.5 says the daevas “lure the mortal from good living and security from death.” How are the daevas shown as a threat to ordinary people’s lives?
+= They are shown as a danger to every person, because they take away two things that everyone wants: a good life and safety from death. They also use lies, so anyone could be caught without knowing it.
++ I said they threaten everyone ;; I used the quotation ;; I said they work by luring or lying
+? What a society values. The first evidence of the daevas is “The Cow’s Lament”, and the Karpan “subjects the cow to violence.” Why might harm to the cow be treated as so deviant in this society?
+= People probably depended on cattle for their living, so harm to a cow threatened the whole community. The cow also stands for the innocent who suffer under violent people. What a society treats as deviant shows what it values most.
++ I said why cattle mattered to people ;; I said the cow stands for innocent victims ;; I said deviance shows what a society values
+quiz Whose point of view is ‘The Cow’s Lament’ told from? | A cow’s | A priest’s ;; A daeva’s ;; A king’s | She suffers under evil and violent forces. | Daevas in the Gathas 1
+quiz What are the daevas shown to be in this text? | Tempters of humans | Protectors of cattle ;; Judges of the dead ;; Creators of the earth | They entice mortals into evil. | Daevas in the Gathas 1
+quiz Who were the Karpans? | Priests of the daevas | Holy immortals ;; Warriors of Ahura Mazda ;; Followers of Zarathustra | They were blamed for violence against cattle. | Daevas in the Gathas 2
+quiz In Yasna 32.12, what does the Karpan choose instead of right? | Gluttony | Silence ;; Mercy ;; Exile | He also promotes “the dominion of those who promote wrong”. | Daevas in the Gathas 2
+quiz Who does Zarathustra question in the hymn? | Ahura Mazda | Angra Mainyu ;; The Karpan ;; The cow | He asks if the daevas’ dominion has been good. | Daevas in the Gathas 2
+quiz What does the hymn say should happen to the daevas’ teachings? | They should be left in the past | They should be written down ;; They should be mixed with others ;; They should be taught to priests | They need to be vanquished. | Daevas in the Gathas 2
+
+=== 6
+? Who were the karpans and the kavis, and why were they seen as evil?
+= The karpans were priests of the daeva religion, and the kavis were an aristocratic ruling class. They were seen as evil because the priests led people into daeva-worship, and influenced the powerful kavis to do great harm.
++ I described the karpans ;; I described the kavis ;; I said how they caused evil
+? How did the Zoroastrian Creed work against the daevas?
+= It was read aloud in a ceremony that was meant to stop the daevas from spreading. It began “I curse the daevas”, so those who said it rejected the daevas in public.
++ I said it was read aloud ;; I said it was to stop the daevas from spreading ;; I mentioned cursing or rejecting them
+? How are the karpans and kavis linked to the daevas and to evil?
+= The karpans served the daevas as priests, and the kavis helped them with their power. The Yasna says that they yoke mortals to bad deeds, and that their own souls will torment them, so they are seen as evil like the daevas.
++ I said how the karpans were linked to the daevas ;; I said how the kavis were linked ;; I used a detail from the Yasna
+? Group stigma. The karpans (priests) and the kavis (rulers) were labelled along with the daevas. How does the label spread from beings to a whole class of people?
+= First the daevas were labelled as evil. Then the label passed to anyone connected with them: the priests who served them, and the rulers who supported those priests. So whole classes of people were stigmatised by association.
++ I said the label started with the daevas ;; I said it passed to priests and rulers ;; I used group stigma or association
+? Boundary maintenance. The creed opens “I curse the daevas” and was “read aloud as part of a ceremony to prevent the spread of the daevas.” What does saying this together do for the community?
+= Saying the same words together reminds everyone of what they share, and of what they are against. It strengthens the group and marks clearly who is outside it, which is boundary maintenance.
++ I said it unites the group ;; I said it shows who is outside ;; I used the term boundary maintenance
+? Identity. Yasna 12.1: “I profess myself a Mazda-worshipper and a Zoroastrian, opposing the daevas.” How does rejecting a deviant group help people define who they are?
+= The creed says what a person is (“a Mazda-worshipper”) and what they are not (“opposing the daevas”) in the same sentence. Being against a common enemy makes it clearer who “we” are.
++ I said the creed states who they are and who they oppose ;; I said having an enemy makes identity clearer ;; I used the quotation
+quiz What kind of group were the kavis? | An aristocratic ruling class | An order of priests ;; A band of demons ;; A family of farmers | The karpans influenced them. | Daevas in the Gathas 3
+quiz What will torment the kavis and karpans? | Their own souls | The cow ;; Ahura Mazda’s fire ;; Wild beasts | This is in Yasna 46.11. | Daevas in the Gathas 3
+quiz What does the Zoroastrian Creed open with? | “I curse the daevas” | “I fear the daevas” ;; “I honour the daevas” ;; “I pity the daevas” | It was read aloud in a ceremony. | Daevas in the Later Yasna 1
+quiz What does Yasna 12 call the daevas? | Wicked and lawless | Wise and patient ;; Lost and lonely ;; Brave and strong | It also calls them “the foulest of beings”. | Daevas in the Later Yasna 1
+quiz What does ‘dualistic’ describe here? | Two opposing sides, good and evil | Two languages in one text ;; Two prophets who disagree ;; Two copies of a creed | The later Yasna keeps this strong opposition. | Daevas in the Later Yasna 1
+quiz What does cursing the daevas together do for the community? | Marks out who belongs | Brings the daevas closer ;; Makes the karpans stronger ;; Ends the need for priests | This is boundary maintenance. | Theory lens: Deviance theory
+
+=== 7
+? Describe the daevas Azi Dahaka and Aeshma.
+= Azi Dahaka is a serpent or dragon with three heads, who destroys settlements. Aeshma’s name means wrath, and he carries a bloody spear.
++ I described Azi Dahaka’s form ;; I said he destroys settlements ;; I described Aeshma’s meaning or his spear
+? How is Azi Dahaka described, and who made him?
+= He is “three-jawed and triple headed, six-eyed”, very strong, and a lie-demon. Angra Mainyu made him, for the murder of settlements.
++ I gave two details of his description ;; I named Angra Mainyu
+? Who is Sraosha, and who is his chief foe?
+= Sraosha is a Yazata whose name means Obedience. He fights the daevas all day and all night, and his chief foe is Aeshma, or Wrath.
++ I said he is a Yazata, or means Obedience ;; I said he fights the daevas ;; I named Aeshma
+? How do the later Yasna texts show the daevas as monsters to be defeated?
+= The daevas now have names and terrifying bodies. Azi Dahaka has three heads and swallows men and horses, and Aeshma carries a bloody spear. Heroes and the warrior Sraosha smite them with weapons, such as his battle-axe.
++ I described at least one named monster ;; I said they are fought and smitten ;; I mentioned Sraosha or his axe
+? Folk devils. Azi Dahaka is “three-jawed and triple headed, six-eyed”, “swallowing men and swallowing horses.” How does monstrous description turn a daeva into a folk devil?
+= His body has nothing human that we could feel sorry for, and he eats people and horses, which are precious to the community. He becomes a picture of everything that people fear, so it seems right to destroy him.
++ I used a detail of his monstrous body ;; I said he carries people’s fears ;; I said this makes it seem right to destroy him
+? Deviance amplification. The daevas start as “an evil homogenous group” and become named monsters like Azi Dahaka and Aeshma “of the bloody spear.” Why might the stories make the threat more specific and frightening over time?
+= A named monster with a clear shape is more frightening, and easier to remember, than a vague group. As the stories were repeated, details may have been added that made the danger seem greater, and made the community feel a greater need for protection.
++ I said named monsters are more frightening or memorable ;; I said stories can grow as they are retold ;; I said it makes people want protection
+? Social control. Sraosha, the warrior who smites the daevas, is called Obedience. What does it suggest that the defender against deviance is named Obedience?
+= It suggests that the best protection against evil is to obey the rules of the religion. People who obey are on the winning side, and disobedience looks like helping the demons. So the story encourages people to control themselves.
++ I said obedience is shown as the defence against evil ;; I said it encourages people to follow the rules ;; I linked it to social control
+quiz What does _azi_ mean? | Serpent or dragon | Bloody spear ;; Holy fire ;; Sacred cow | Dahaka is described as one. | Daevas in the Yasna 2
+quiz How many heads does Azi Dahaka have? | Three | One ;; Six ;; Nine | He has six eyes. | Daevas in the Yasna 2
+quiz What does the name Aeshma mean? | Wrath | Obedience ;; Greed ;; Darkness | He carries a bloody spear. | Daevas in the Yasna 2
+quiz What does the name Sraosha mean? | Obedience | Wrath ;; Wisdom ;; Victory | He is a warrior against evil. | Daevas in the Later Yasna 3
+quiz What weapon does Sraosha use? | A battle-axe | A golden bow ;; A net ;; A burning torch | It “flies as of itself”. | Daevas in the Later Yasna 3
+quiz How had the picture of the daevas changed in these texts? | They became named monsters | They became helpful spirits ;; They were forgotten ;; They became human kings | In the Gathas they are one evil group. | Theory lens: Deviance theory
+
+=== 8
+? What does 'Vendidad' mean, and what do the daevas represent in it?
+= It roughly means “The Law Against the Daevas”. In it the daevas represent corruption and disorder, in everything from the weather to the body.
++ I gave the meaning ;; I said they represent corruption or disorder
+? What does the Vendidad contain, and how might a human become a daeva?
+= It contains many things, including history, contract law, purity rules and even how to look after beavers. A human might become a daeva through sexual immorality, or by worshipping the daevas.
++ I gave examples of its contents ;; I gave a way that a human could become a daeva
+? How does growing barley affect the daevas?
+= Each stage of the barley’s growth weakens them: they start up, faint, groan and finally fly away. Having plenty of corn is like a red-hot iron in their throats.
++ I said growing barley hurts or drives them away ;; I used a detail from the source
+? Describe the purpose of the Vendidad.
+= Its purpose is to teach people how to fight the daevas in daily life, through laws, rituals, purity rules and good farming. It also explains where evil comes from, and how a person can become a daeva.
++ I said it teaches people how to fight the daevas ;; I mentioned laws, purity or rituals ;; I gave another purpose or example
+? Rules create deviance. The Vendidad is “The Law Against the Daevas.” Becker says groups create deviance by making rules. What kinds of rules does this law make?
+= It makes rules about purity, ritual, the dead, sexual behaviour and whom to worship. Once these rules exist, anyone who breaks them can be labelled as deviant, or even as a daeva. So the law helps to create the deviance that it condemns.
++ I gave examples of the rules ;; I said breaking them brings the label ;; I linked it to Becker
+? Order and disorder. The daevas “represent disorder”, and “ordered agriculture like growing barley can ward these chaotic beings off.” How does everyday farming become part of the fight against deviance?
+= A field of barley is ordered, useful and full of life, which is the opposite of chaos and decay. So a farmer who grows food is also driving the daevas away, and hard work becomes a religious duty.
++ I said farming stands for order ;; I said it drives the daevas away ;; I said this makes everyday work part of religion
+? Pollution. The daevas embody corruption “from the weather to natural body functions.” How does this link to Douglas’s idea that danger lies where boundaries are crossed?
+= Bodily functions carry things from inside the body to the outside, across its boundary. Douglas says that things which cross boundaries are seen as polluting, so it makes sense that daevas were imagined there.
++ I said something crosses the body’s boundary ;; I explained Douglas’s idea ;; I linked it to the daevas
+quiz What is the Vendidad mostly about? | Ritual and purity | Kings and battles ;; Love and marriage ;; Stars and planets | It shows how humans can combat the daevas. | The Vendidad
+quiz What do the daevas stand for in the Vendidad? | Disorder | Obedience ;; Healing ;; Wealth | They are embodiments of corruption. | The Vendidad
+quiz What happens to the daevas when the ear of barley comes? | They fly away | They grow stronger ;; They fall asleep ;; They eat the crop | Farming drives chaos away. | The Vendidad
+quiz What are the sections of the Vendidad called? | Fargards | Gathas ;; Yashts ;; Karpans | We have 22 of them. | The Vendidad
+quiz Which act could turn a human into a daeva? | Worshipping the daevas | Growing barley ;; Looking after beavers ;; Praying at night | Sexual immorality was another. | The Vendidad
+quiz Which demon is fought in Fargard 19? | Buiti | Aeshma ;; Azi Dahaka ;; Indra | The other Fargards here are mostly about purity. | The Vendidad
+
+=== 9
+? What is counter-creation? Give two examples from Fargard 1.
+= Counter-creation is when Angra Mainyu makes something evil to spoil each good land that Ahura Mazda creates. For example, he made winter and a serpent in the river for Airyana Vaeja, and the locust for the plain of the Sughdhas.
++ I explained counter-creation ;; I gave two examples
+? How does Angra Mainyu's counter-creation show the theme of evil in the Vendidad?
+= For every good land, Angra Mainyu creates something harmful, such as winter, locusts, plunder or witchcraft. This shows that evil is an attack on something good, and that it can appear in nature, in people’s behaviour and in their beliefs.
++ I said each good land is spoiled by something evil ;; I gave examples ;; I said evil appears in both nature and people
+? What a society fears. The counter-creations include “Plunder and Sin”, “the sin of unbelief”, “the sin of Pride” and “evil work of witchcraft.” What do these choices show about what this society feared?
+= They feared violence and theft, people who doubted the religion, people who thought too highly of themselves, and secret powers. These were all things that could break up a community held together by shared belief.
++ I explained at least two of the fears ;; I said they threatened the community ;; I linked them to shared belief or order
+? Pollution and danger. Fargard 3 names the places where the earth feels sorest grief: where corpses lie buried and where the Dakhmas stand. Why are places of the dead seen as the worst?
+= A corpse was a source of pollution, and the earth was a pure creation of Ahura Mazda. Putting the dead in or on the earth mixed purity with decay. In Douglas’s terms, the corpse is matter out of place.
++ I said corpses pollute ;; I said the earth is pure or good ;; I used Douglas’s idea
+? Linking the units. Haetumant’s counter-creation is “evil work of witchcraft.” Keep this in mind for Part B: how did the Greeks link magic to Persia?
+= The Greeks thought of the Persians as the source of magic, and linked it to Zoroaster’s followers. This is ironic, because the Zoroastrian text itself lists witchcraft as an evil.
++ I said the Greeks saw the Persians as the source of magic ;; I said the Zoroastrians themselves condemned witchcraft
+quiz Who counter-creates in Fargard 1? | Angra Mainyu | Ahura Mazda ;; Zarathustra ;; Sraosha | He is “all death”. | Introduction
+quiz What was the counter-creation for the land of the Sughdhas? | The locust | The serpent ;; Ants ;; Tears | It “brings death unto cattle and plants”. | Introduction
+quiz What did Angra Mainyu create for Airyana Vaeja, with the serpent? | Winter | Fire ;; Pride ;; Witchcraft | It is called the worst of all plagues. | Introduction
+quiz What was the sin of Urva? | Pride | Unbelief ;; Plunder ;; Wailing | Each land had its own counter-creation. | Lands & Countercreation
+quiz Which land’s counter-creation was witchcraft? | Haetumant | Bakhdhi ;; Nisaya ;; Haroyu | It is called an “evil work”. | Lands & Countercreation
+quiz What is a Dakhma? | A structure for exposing the dead | A burrow of evil animals ;; A temple for the sacred fire ;; A field of barley | The earth grieves where they stand. | Lands & Countercreation
+quiz Where does the earth feel its sorest grief? | At the gate of hell | At a wedding feast ;; In a field of corn ;; Beside a sacred fire | Fiends rush out there, at the neck of Arezura. | Lands & Countercreation
+
+=== 10
+? Who must a healer first practise on, and what does this show about attitudes to daeva-worshippers?
+= He must first practise on worshippers of the daevas, and only treat Mazda-worshippers once he has succeeded. It shows that daeva-worshippers’ lives were thought to be worth less.
++ I said daeva-worshippers ;; I said it shows their lives were valued less
+? How can hair and nail clippings produce daevas, and how should they be disposed of?
+= If hair or nails are dropped in a hole or crack, daevas are produced in the earth. They must be taken ten paces from the faithful, twenty from the fire and thirty from the water, buried in a hole, and special words must be said.
++ I said dropping them carelessly produces daevas ;; I mentioned the distances ;; I mentioned the hole or the words
+? What words drive away Angra Mainyu and the daevas?
+= A person says that they drive away Angra Mainyu, uncleanness and the daevas from the house, borough, town and land, and from the body of the person defiled by the dead. These are called “the words that smite down all daevas”.
++ I said the words drive away Angra Mainyu ;; I named a place, or the body
+? How do the Vendidad's purity laws show the theme of evil?
+= The laws show evil as a kind of pollution that can get in anywhere, through death, the body or careless habits. People must always be on guard, and use rituals and words to drive it out.
++ I said evil is shown as pollution ;; I gave an example of a purity law ;; I said rituals or words drive it away
+? Matter out of place. Fargard 17 says hair combings and nail parings dropped in a crack produce daevas, and must be taken “ten paces from the faithful, twenty paces from the fire.” How does Douglas’s “matter out of place” explain this?
+= Hair and nails are harmless on the body, but once they are cut off they are neither part of the person nor separate from them. They are out of place, so they become dangerous, and must be kept away from pure things such as people, fire and water.
++ I said they have left the body where they belong ;; I explained matter out of place ;; I said they are kept away from pure things
+? The labelled are expendable. Fargard 7 says a healer should first prove his skill “on worshippers of the Daevas.” What does this show about how the labelled were valued?
+= It shows that they were treated as expendable. If a patient died, only the healer’s record mattered, not the person’s life. The label had taken away their value as human beings.
++ I said their lives were treated as less important ;; I used the detail about the healer ;; I linked it to the label or stigma
+? Ritual and control. Fargard 10 gives “most victorious, most healing words” to drive out the daevas, and in Fargard 19 Zarathustra’s chant makes the Druj flee. How does ritual keep the boundary?
+= Rituals give people something that they can do to push evil back across the line. Zarathustra’s chant makes the Druj flee, so believers learn that the right words protect them. Repeating the ritual keeps the boundary between pure and impure clear.
++ I said ritual drives evil out ;; I used Zarathustra’s chant or the healing words ;; I said it keeps pure and impure apart
+quiz Who must a healer practise on first? | Worshippers of the daevas | Members of his own family ;; Animals from the herd ;; Priests of Mazda | If they die, he is judged unfit. | Introduction
+quiz What might a dropped nail paring produce? | Daevas | Locusts ;; Barley ;; Ghosts | It had to be buried with special words. | Introduction
+quiz How far must hair be taken from the water? | Thirty paces | Three paces ;; Ten paces ;; One hundred paces | It was ten from the faithful and twenty from the fire. | Introduction
+quiz What does Nasu mean? | Unclean | Holy ;; Obedient ;; Victorious | The words drive the Nasu away. | Introduction
+quiz Who does Angra Mainyu send to kill Zarathustra? | The demon Buiti | The Karpans ;; The serpent Dahaka ;; Indra | Buiti is “deceiving, unseen death”. | Introduction
+quiz How does Zarathustra defeat the demon? | By chanting | By fire ;; With a battle-axe ;; By running away | He chants the Ahuna-Vairya. | Introduction
+quiz Which theorist best explains the purity laws? | Mary Douglas | Robert Merton ;; Stanley Cohen ;; Edwin Lemert | She wrote that dirt is “matter out of place”. | Theory lens: Deviance theory
+
+=== 11
+? What is Occultism?
+= Occultism means knowledge of the hidden. It is linked with the paranormal, and was seen as outside normal religion: as fantasy, silly superstition, or something wicked and dangerous.
++ I said knowledge of the hidden ;; I said it was outside normal religion ;; I said how people viewed it
+? What is the difference between magic and religion?
+= In religion, a person asks a god for help, often for the good of the community. In magic, a person tries to control things themselves, often in secret, for selfish ends or for a fee. The two can still be hard to tell apart.
++ I said religion asks the gods ;; I said magic tries to control things ;; I mentioned secrecy, selfishness or a fee
+? Where does the word 'magic' come from, and how did sceptical writers view magicians?
+= It comes from _magikos_, the art of the _magos_, who was often linked with followers of Zoroaster. Sceptical writers saw magicians as charlatans and frauds.
++ I named _magikos_ or _magos_ ;; I said they were seen as frauds or charlatans
+? What do we learn about Pythagoras’ occult practices from Document #1?
+= He was said to have gone down into an underground chamber while his mother wrote down events for him. He came up thin and wasted, claimed to have come from Hades, and people believed that he was divine. Hermippus explains it as a trick.
++ I mentioned the underground chamber ;; I said he claimed to come from Hades ;; I said people believed him, or that Hermippus saw a trick
+? What is bilocation, and why did it matter for a Greek sorcerer?
+= Bilocation is being in two places at once. It mattered because it was a key skill for an accomplished sorcerer: Pythagoras was said to have appeared in two cities on the same day and at the same hour.
++ I said being in two places at once ;; I said it was a key skill ;; I gave the example of Pythagoras
+? What is a sorcerer and what problems are there with our sources?
+= A sorcerer is a male magic professional, linked with controlling souls, purifications, incantations and binding spells. Most of our sources are written by outsiders who were hostile to them, so they may be unfair.
++ I said a male professional in magic ;; I said what sorcerers did ;; I said the sources are external and hostile
+? List three key points about how Greek writers portrayed sorcerers, with one piece of evidence for each.
+= Writers show sorcerers as greedy, because Plato says that they go to the doors of the rich and work for a fee. They show them as dangerous, because they would harm “a just man or an unjust man alike”. They show them as irreligious, because Heraclitus threatens mages and night-wanderers with fire after death.
++ I gave three points ;; I gave evidence from Plato ;; I gave evidence from Heraclitus or another source
+? Socially constructed. Magic “was frowned upon by many” and “lies outside of normal religious ideologies.” The content says it can be hard to tell magic and religion apart. If the acts are similar, what decides which label is used?
+= The label depends on who does the act, why, and who is judging. A priest who sacrifices for the city is religious, but a beggar-priest who does so for a private fee is a sorcerer. So magic is a label more than a different kind of act.
++ I said it depends on who is judging or acting ;; I compared two similar acts ;; I said the label is socially constructed
+? Moral entrepreneurs. Plato says beggar-priests will harm an enemy “for a small fee.” How does a powerful writer turn sorcerers into frauds?
+= Plato was a respected writer, so people took his view seriously. By pointing out that they took money and would harm anyone, he made all sorcerers look like greedy cheats. He was acting as a moral entrepreneur.
++ I said Plato had status or a public voice ;; I used the small fee, or harming enemies ;; I used the term moral entrepreneur
+? Whose voice survives? Most allusions to sorcerers are “external” and hostile. What problem does this cause for our evidence?
+= We almost never hear from sorcerers themselves. Their enemies chose what to write down, so we don’t know what sorcerers believed or why people trusted them. We should treat the evidence as one side of the story.
++ I said the sorcerers’ own voices are missing ;; I said hostile writers may be unfair ;; I said what this means for how we use the evidence
+quiz What does ‘occult’ literally refer to? | Something hidden | Something foreign ;; Something holy ;; Something ancient | The word comes from Latin. | Historical Context of Early Greek Sorcery
+quiz What do sceptical writers call magicians? | Charlatans | Heroes ;; Philosophers ;; Kings | They saw them as frauds. | Historical Context of Early Greek Sorcery
+quiz What was unusual about Pythagoras’ thigh? | It was golden | It was wounded ;; It was wooden ;; It was tattooed | Aristotle says it was revealed at the theatre. | Commentary
+quiz How did Pythagoras kill a deadly snake? | He bit it | He sang to it ;; He burned it ;; He drowned it | This was one of his supposed feats. | Commentary
+quiz Why was Abaris called “air-traveler”? | He rode on an arrow | He grew wings ;; He rode on a cloud ;; He sailed very fast | Hyperborean Apollo had given it to him. | Commentary #2
+quiz What does _goês_ mean? | Sorcerer | Priestess ;; Ghost ;; Judge | It is one of several terms for a male magic professional. | Sorcerers
+quiz Who do Plato’s beggar-priests visit? | The rich | The dead ;; The sick ;; The gods | They offer cures, and harm to enemies, for a small fee. | Sorcerers
+quiz What does Heraclitus prophesy for mages after death? | Fire | Honour ;; Forgetfulness ;; Rest | The tone of the source is hostile. | Commentary #4
+quiz What does ‘external’ mean when we describe a source? | Written by an outsider | Written in another language ;; Written on stone ;; Written long ago | Most sources about sorcerers are external and hostile. | Sorcerers
+
+=== 12
+? What does it mean that the Greeks 'invented the barbarian'?
+= They took qualities that they thought were bad or strange in free Greeks, and projected them onto foreign peoples. This made foreigners seem to be the opposite of Greeks.
++ I said they projected bad or strange qualities onto foreigners ;; I said it made foreigners seem different from Greeks
+? How does Herodotus portray the Persian mages?
+= Herodotus shows the mages as powerful: they poured libations to dead heroes, sacrificed white horses, buried local children alive, and tried to calm a storm. He also doubts them, because he adds that the storm may have stopped by itself.
++ I said what the mages did ;; I said they control the dead or the elements ;; I mentioned his doubt about the storm
+? How would you characterise Pliny’s view of magic?
+= Pliny is hostile. He calls magic “the most fraudulent of crafts” and a “hideous craft” that infected the world, and he blames Persia for inventing it. He praises the Romans for ending human sacrifice.
++ I said he is hostile ;; I used a quotation or detail ;; I said he blames Persia, or praises Rome
+? What is the nature of the beliefs in the tale of the Chaldaean Babylonian?
+= People believed that incantations and objects from the dead had power. The Babylonian cured Midas with a spell and a chip from a virgin’s tombstone, and called out all the snakes and burned them with his breath.
++ I mentioned the incantation ;; I mentioned the tombstone or its ghost ;; I mentioned the snakes
+? What is the nature of the beliefs from the tale of the Syrian from Palestine?
+= People believed that illness could be caused by a demon or ghost inside the body. The Syrian asked the demon where it had come from, told it to leave, and then threatened it until it came out, black and smoky.
++ I said a demon was blamed for illness ;; I described the steps, such as questions and threats ;; I described the demon leaving
+? What did the sorcerer's apprentice do, and what went wrong?
+= He overheard Pancrates’ three-syllable spell and used it to make a pestle carry water. He did not know how to stop it, so it flooded the house, and when he chopped it in half he had two water-carriers instead of one.
++ I said he used a spell that he had overheard ;; I said he could not stop it ;; I mentioned the flood or the two pestles
+? Group stigma. The Greeks “tended to identify the Persians as the fount of alien magic.” How does linking magic to foreigners stigmatise a whole people?
+= It turns magic from something that a person does into something that a whole nation is. Any Persian could then be thought suspicious or dangerous, whatever they had done. This is Goffman’s group stigma.
++ I said the label covers a whole people ;; I said individuals are judged for belonging to it ;; I used the term group stigma
+? Moral entrepreneurs. Pliny writes that magic “was first invented over there in Persia by Zoroaster.” Why would a Roman writer want magic to come from somewhere else?
+= If magic came from Persia, then it was not Roman, and Romans could see themselves as pure and civilised. It protected their own identity by putting something shameful outside their boundary.
++ I said it kept magic outside Roman identity ;; I said it made Romans look better ;; I linked it to a boundary
+? Linking the units. Zoroaster’s own religion cursed the daevas and their sorcerers, yet Greeks and Romans made him the inventor of magic. What does this show about who gets to apply a label?
+= In his own religion Zoroaster cursed demons and sorcerers, but Greek and Roman writers called him the inventor of magic. It shows that a label comes from those who are writing, not from the truth, and that anyone can be made deviant by another group.
++ I said Zoroaster himself condemned demons or sorcery ;; I said Greeks and Romans gave him the opposite label ;; I said labels depend on who has the voice
+? Admired and feared. Pancrates could make a pestle walk and fetch water. How can a sorcerer be admired and feared at the same time?
+= People admired Pancrates for his wisdom and holiness, and for power that made life easier. But the same power could get out of control, or be used by the wrong person, so it was also frightening.
++ I gave a reason to admire him ;; I gave a reason to fear his power ;; I used a detail from the story
+quiz Which people did the Greeks see as the main source of magic? | The Persians | The Romans ;; The Spartans ;; The Etruscans | Their view of other eastern peoples came second to this. | Historical Context: Views of Persian Mages
+quiz What did the mages do for the dead heroes at Troy? | Poured libations | Built tombs ;; Sang the _Iliad_ ;; Held games | Terror then fell on the army at night. | Historical Context: Views of Persian Mages
+quiz Who does Pliny say invented magic? | Zoroaster | Homer ;; Circe ;; Xerxes | He says that it was invented in Persia. | Commentary
+quiz What did Lucian’s Babylonian do to the snakes? | Burned them with his breath | Turned them to stone ;; Fed them with milk ;; Sent them out to sea | He first called them with an incantation. | Commentary
+quiz What does the Syrian from Palestine do? | Drives out demons | Raises the dead ;; Makes love potions ;; Predicts earthquakes | He does it for a large fee. | Commentary #2
+quiz What did the demon look like as it left? | Black and smoky | White and shining ;; Like a small snake ;; Like an old woman | Ghosts were often imagined in this way. | Commentary #3
+quiz Where was Pancrates said to have trained? | In underground crypts | On a mountain top ;; At the court of Xerxes ;; In a Greek temple | He was there for twenty-three years. | Context: The Egyptians
+quiz What did the apprentice enchant to carry water? | A pestle | A chair ;; A statue ;; A donkey | He did not know how to stop it. | Context: The Egyptians
+quiz What does “invent the barbarian” mean? | Project bad qualities onto foreigners | Train foreigners as soldiers ;; Copy foreign inventions ;; Write in a foreign language | It helped the Greeks to define themselves. | Historical Context: Views of Persian Mages
+
+=== 13
+? Who were the two great witch figures of Greek myth, and where do they appear?
+= They were Medea and Circe. Circe appears in Homer’s _Odyssey_, and Medea in the _Argonautica_ of Apollonius of Rhodes.
++ I named Medea and Circe ;; I linked Circe to the _Odyssey_ ;; I linked Medea to the _Argonautica_
+? What was the basis of Medea’s power?
+= The goddess Hecate taught her to use drugs that grow on land and in water. With these she could put out fire, stop rivers, and bind the stars and the moon.
++ I said Hecate taught her ;; I mentioned drugs, or _pharmaka_ ;; I gave an example of what they could do
+? What forms of witchcraft did Medea use to defeat the dragon?
+= She called on Sleep and on Hecate, sang spells, and sprinkled drugs on the dragon’s eyes with a fresh sprig of juniper. The smell of the drug sent it to sleep.
++ I said she called on Sleep or Hecate ;; I mentioned songs or spells ;; I mentioned the drugs or juniper
+? What forms of witchcraft did Medea use to defeat Talos?
+= She called on the Deaths, the dogs of Hades, three times with songs and three times with prayers. Then she used her hating eyes and sent phantoms to bewitch Talos, so that he scratched his ankle and his ichor flowed out.
++ I said she called on the Deaths ;; I mentioned her eyes or the phantoms ;; I said how Talos fell
+? What types of magic and rituals does Circe use and how are they combatted?
+= Circe uses drugs mixed into food and wine, and her wand, to make men forget their homes and turn into pigs. Their minds stay human. The passage here does not show how her magic is beaten.
++ I mentioned drugs in the food ;; I mentioned the wand ;; I said the men became pigs but kept their minds
+? What is the nature and purpose of the magic Deianeira uses?
+= Nessus tricked her into making a love potion from his blood and semen and olive oil. She smeared it on Heracles’ tunic so that he would not desire other women, but it was poison and it destroyed him.
++ I said she thought it was a love potion ;; I said she wanted to keep Heracles ;; I said it killed him, or that Nessus had tricked her
+? What is the nature and purpose of Simaetha's erotic magic?
+= Simaetha wants to bring back Delphis, who has not visited her for eleven days. She burns barley and bay leaves, melts a wax doll and whirls a bull-roarer, and calls on Hecate and the Moon, so that he will burn with love for her.
++ I said she wants Delphis back ;; I described two of her actions ;; I said she calls on Hecate or the Moon
+? How would you characterise Erictho's witchcraft?
+= Erictho’s witchcraft is horrifying. She tears pieces from corpses with her own hands and teeth, steals from wolves, and kills when she needs fresh blood. She breaks the strongest rules about the dead and about human life.
++ I said it is horrifying or extreme ;; I gave an example with corpses ;; I said she breaks society’s strongest rules
+? Gender and stigma. Female sorcerers, or “witches,” are “far more prominent than their male” counterparts. Why might writers attach the label of witch to women in particular?
+= The writers were men in a society where women were expected to be controlled by fathers and husbands. A woman with secret knowledge and power seemed out of place, so calling her a witch explained and condemned her power.
++ I said the writers were men ;; I said powerful women broke expectations ;; I said the label condemns that power
+? Strain and innovation. Simaetha uses erotic magic to win back Delphis, and Deianeira a love potion to keep Heracles. What goals were these women pursuing, and why by magic?
+= Both wanted love and a secure place with a man, which their society approved of. But women had few accepted ways to make a man stay. Merton would say that they accepted the goal but used a different route, which was magic.
++ I said the goal was love or keeping a man ;; I said women had few approved means ;; I linked it to Merton’s innovation
+quiz Who taught Medea to use drugs? | Hecate | Circe ;; Athena ;; Persephone | She was called the greatest user of _pharmaka_. | Female Sorcerers
+quiz In Medea’s instructions, what must Jason not do as he leaves the pit? | Turn back | Speak to Hecate ;; Carry a torch ;; Walk quickly | Even footsteps and barking dogs must not make him do so. | Female Sorcerers
+quiz How did Talos die? | Ichor flowed from his ankle | He drowned in the harbour ;; He drank a potion ;; He was struck by lightning | He was made of bronze. | Female Sorcerers
+quiz What did Medea do for Aeson? | Made him young again | Turned him into a wolf ;; Gave him a golden crown ;; Made him invisible | Ovid tells this story. | Female Sorcerers
+quiz What did Circe’s victims keep? | Their human minds | Their human voices ;; Their weapons ;; Their human faces | They had the heads, voices and bodies of pigs. | Female Sorcerers
+quiz What did Deianeira think Nessus had given her? | A love potion | A cure for poison ;; A magic sword ;; A sleeping drug | It destroyed Heracles. | Female Sorcerers
+quiz What does Simaetha melt to make Delphis love her? | A wax doll | A gold ring ;; A bronze mirror ;; An iron nail | She wants him to be “melted by love”. | Female Sorcerers
+quiz What did Canidia want from the boy’s body? | Ingredients for a love potion | Blood to feed a ghost ;; News of the future ;; Revenge on his father | She wanted to win back Varus. | Commentary
+quiz Which witch did Lucan write about? | Erictho | Medea ;; Circe ;; Simaetha | She is linked with Thessaly. | Commentary
+
+=== 14
+? What is meant by the 'restless' dead?
+= The restless dead are ghosts who cannot settle in the underworld because something was wrong with their deaths. They stay near the living, and could be used in magic.
++ I said they cannot find rest ;; I said something was wrong with their death ;; I said they stay near the living
+? What are the main causes of classical ghosts?
+= People became ghosts if they died before their time (_aôroi_), by violence (_bi(ai)othanatoi_), before marriage (_agamoi_), or without proper burial (_ataphoi_).
++ I named dying too young ;; I named dying by violence ;; I named dying unmarried or unburied
+? Describe the restless dead.
+= They are stuck between the living and the dead. In Virgil, the unburied wander on the bank of the Styx for a hundred years, because Charon will not take them across until their bones are at rest.
++ I said they are stuck between two worlds ;; I mentioned Charon or the river ;; I said the unburied wait for a hundred years
+? Describe the ritual of purifying an attacking ghost.
+= The person welcomes the ghost and gives it water, bread, wine and salt, then sacrifices a piglet to Zeus. Later they sacrifice a full-grown victim, mark off the area with salt, and let the blood flow into the earth.
++ I mentioned the meal of bread, wine or salt ;; I mentioned the piglet ;; I mentioned another step, such as the blood or the salt
+? List the steps in a typical exorcism.
+= The demon is ordered to leave but refuses. It is ordered again with threats, often in the name of someone powerful such as Solomon. It is made to give its name, and then gives a sign that it has gone, such as knocking something over.
++ I said it is ordered out, then threatened ;; I said it must give its name ;; I said it gives a sign as it leaves
+? How does Eleazar’s exorcism fit the pattern in the context on exorcism?
+= Eleazar commands the demon in the name of Solomon, uses incantations, and makes it tip over a cup or footbath of water to prove that it has gone. These match the powerful name and the physical sign in the pattern.
++ I mentioned Solomon’s name ;; I mentioned the cup or footbath ;; I linked these to the usual pattern
+? How did Jesus deal with the possessed man of Gerasa?
+= Jesus ordered the unclean spirit to leave and asked its name, and it answered “Legion, because we are many”. He let the spirits go into a herd of pigs, which rushed into the lake and drowned.
++ I said he ordered it out ;; I mentioned the name Legion ;; I mentioned the pigs
+? Danger at the margins. The aôroi, biaiothanatoi, agamoi and ataphoi all died before their time, by violence, unmarried or unburied. How does Douglas explain why these ghosts were feared?
+= They did not fit where they should. They were dead, but they had not finished their lives or been properly sent away. Douglas says that things which don’t fit a category are seen as polluting and dangerous, so these ghosts were feared.
++ I said these ghosts did not fit a clear category ;; I explained Douglas’s idea ;; I used one of the four types
+? Social control. The Selinus law sets out how to purify yourself of an attacking ghost. Why would a community write rules for dealing with ghosts?
+= A ghost could frighten a whole community, so it needed an agreed way to deal with the danger. Rules made people less afraid, told them exactly what to do, and brought the polluted person back into the group.
++ I said ghosts were a danger to the community ;; I said rules gave people control or calm ;; I said the person became pure again
+? Naming the deviant. In exorcism the demon “is made to confess its name and identity” and this is “more than half the battle.” How does naming give power over the deviant?
+= Something without a name can’t be controlled. Once the demon gives its name, it can be spoken to and commanded, so it loses its power. In the same way, labelling a deviant gives power to the person who names them.
++ I said a name lets the exorcist command it ;; I said it loses its power ;; I linked it to labelling
+quiz Who were the _aôroi_? | Those who died too young | Those who died in battle ;; Those who had no grave ;; Those who never married | The word means “those dead before their time”. | Historical Context: Ghostly Grievances
+quiz Who were the _ataphoi_? | The unburied | The executed ;; The unmarried ;; The elderly | They could not rest without funeral rites. | Historical Context: Ghostly Grievances
+quiz How long do Virgil’s unburied dead wait? | A hundred years | Three days ;; Ten years ;; For ever | It stands for a full human life. | Commentary
+quiz What did the miller’s wife pay the old woman for? | A ghost to attack her husband | A cure for his illness ;; News about her son ;; A charm against envy | He was later found dead in a locked room. | Commentary
+quiz What animal is sacrificed to Zeus in the Selinus law? | A piglet | A black sheep ;; A white horse ;; A goat | Piglets were often used to remove pollution. | Commentary #3
+quiz In an exorcism, what is ‘more than half the battle’? | Making the demon give its name | Lighting a fire at night ;; Paying a large fee ;; Finding the demon’s grave | Confirming the demon’s presence takes away its power. | Context: Exorcism
+quiz What did the demons of Gerasa enter? | A herd of pigs | A flock of sheep ;; A tree ;; A stone tomb | About two thousand animals drowned. | Commentary #5
+quiz What did Eleazar put to the victim’s nose? | A ring | A bay leaf ;; A torch ;; A coin | It had one of Solomon’s roots under its seal. | Context: Exorcism
+quiz Who drove the werewolf of Temesa into the sea? | Euthymus | Odysseus ;; Eleazar ;; Pausanias | It was the demon of a sailor who had been stoned to death. | Werewolves
+
+=== 15
+? List four main features of ghost-evocation.
+= The rites took place at night, around a pit and a fire. Libations of honey-milk, wine and water were poured. Black sheep were sacrificed and burned whole, and their blood ran into the pit for the ghosts to drink.
++ I mentioned night ;; I mentioned the pit or fire ;; I mentioned the libations ;; I mentioned the black sheep or blood
+? Describe the key features of this necromantic ritual.
+= Odysseus dug a pit with his sword, and poured honey-milk, wine and water, and sprinkled barley. He prayed to the dead, killed sheep over the pit so that the blood flowed in, and kept the ghosts back with his sword.
++ I mentioned the pit ;; I mentioned the libations or barley ;; I mentioned the sheep’s blood ;; I mentioned the sword
+? What happened? What was the ritual about?
+= Periander sent messengers to ask the ghost of his wife Melissa where a deposit was. She refused, because she was cold: the clothes buried with her had not been burned. So he stripped the women of Corinth and burned their clothes for her.
++ I said what Periander wanted to know ;; I said why Melissa refused ;; I said he burned the women’s clothes
+? What features do the three accounts of reanimation share?
+= They are linked with Egypt and Thessaly, the corpse is stood upright, herbs are used, the ghost is angry, and it is threatened with a second spell.
++ I mentioned the corpse standing upright ;; I named at least two other features
+? How does Erictho choose and prepare her corpse?
+= She searches the battlefield among unburied soldiers and tests their lungs, because she needs one that can still speak. She chooses one with its throat cut, and drags it by a hook to her mountain cave.
++ I said she searches the unburied soldiers ;; I said she tests the lungs so that it can speak ;; I said she drags it to her cave
+? What similarities are there with Erictho's ritual?
+= Both choose a dead body and force it to stand up and speak. Both use blood and incantations, and use stronger force when the dead man does not co-operate at first.
++ I said both raise a corpse upright ;; I mentioned blood or incantations ;; I said both have to use more force
+? How do these 'banal' interpretations explain exotic magical ingredients?
+= They suggest that the strange ingredients were code names for ordinary things. So “tears of baboon”, for example, would not really mean a baboon’s tears.
++ I said the names were a kind of code ;; I said the real ingredient was something ordinary
+? Relativity. Odysseus digs a pit, pours libations and sacrifices black sheep, much like offerings to chthonic gods and heroes. Yet necromancy was feared. How does who performs a ritual, and why, change whether it is religion or magic?
+= The actions look the same: a pit, libations and black animals. Odysseus is a hero who respects the dead and has been told what to do by a goddess, so his ritual is more acceptable. When a witch does it in secret, for her own ends, it becomes necromancy.
++ I said the actions are similar ;; I compared Odysseus with someone like Erictho ;; I said the label depends on who does it, and why
+? Placing the deviant elsewhere. Reanimation stories have “associations with Egypt and Thessaly.” Why place the most horrifying magic in other lands?
+= It keeps the horror at a distance. If the worst magic happens in Egypt or Thessaly, then the readers’ own society seems normal and safe. It also makes those places look strange and dangerous.
++ I said it keeps the danger far from home ;; I said it makes the writers’ own society look normal ;; I said it gives those places a bad name
+? Gender and stigma. Erictho and the old woman of Bessa both raise the dead. How does the label of necromancer attach to particular kinds of people?
+= Both are women, both live on the edges of society, and both come from places that Greeks and Romans thought strange. The label sticks to people who are already outsiders because of their gender, age or homeland.
++ I said both are women ;; I mentioned age or foreign places ;; I said the label sticks to outsiders
+quiz When did ghost-evocation take place? | At night | At dawn ;; At noon ;; At harvest time | In Homer, night becomes a place. | Context: Evocation
+quiz Why were ghosts given blood to drink? | To help them speak with the living | To make them fall asleep ;; To send them back to Hades ;; To turn them into heroes | It gave them back a body for a short time. | Context: Evocation
+quiz What are ghosts afraid of? | Bronze and iron | Honey and milk ;; Barley and wine ;; Water and salt | This is why Odysseus holds a sword. | Context: Evocation
+quiz Whose ghost did Odysseus want to consult? | Tiresias | Melissa ;; Heracles ;; Hector | Circe sent him to do this. | Context: Evocation
+quiz Why was Melissa’s ghost cold? | Her clothes had not been burned | She had no grave ;; She had died in winter ;; She had drowned in a river | The clothes were buried with her, but were no use to her. | Context: Evocation
+quiz Why must a corpse be stood upright? | To show its return to life | To let the blood run out ;; To frighten away wolves ;; To hide it from the gods | It comes before the corpse can speak. | Reanimation
+quiz Who does Erictho raise a corpse for? | Sextus Pompey | Periander ;; Odysseus ;; Lucan | He wants a prophecy. | Reanimation
+quiz Whose body does the old woman of Bessa raise? | Her son’s | Her husband’s ;; A soldier’s ;; A priest’s | At first he only nods. | Reanimation
+quiz Which two places are linked with reanimation? | Egypt and Thessaly | Athens and Sparta ;; Rome and Carthage ;; Persia and Crete | The worst magic was placed somewhere else. | Reanimation
+
+=== 16
+? Describe the key features of curse tablets.
+= Curse tablets were often made of lead, then rolled or folded and nailed. They asked ghosts or underworld gods to bind or restrain someone. They were put in graves, wells or springs, and often used twisted or jumbled writing.
++ I described how they were made ;; I said they aimed to bind the victim ;; I said where they were put, or who carried them out
+? Describe the intent of the curses in documents #1 and #2.
+= The first binds in return anyone who has put a curse on the writer, so it is a defence. The second asks powers to bring Cardelus to a “bed of punishment” and kill him within five days.
++ I said the first is a counter-curse ;; I said the second is meant to harm or kill Cardelus
+? Why might someone curse rival shopkeepers, and which god is called on?
+= They may have wanted to do better than the other shops, or they may have been a customer who felt cheated. The tablet calls on Hermes the Restrainer.
++ I gave a reason, such as competition or being cheated ;; I named Hermes
+? What is the evil eye and what power does it draw on or use?
+= The evil eye is a harmful look from a person full of envy. Envy fills the body with evil, which passes out through the eyes and harms the person looked at, especially children. Amulets were worn as protection.
++ I said it is a harmful look ;; I said it is powered by envy ;; I mentioned children or amulets
+? What is erotic magic?
+= Erotic magic was used to control love and desire. A spell sent a magical messenger to the beloved, who could not sleep until she (or he) came to the lover’s door. There were two kinds of curse: attraction and separation.
++ I said it was used to control love or desire ;; I described how it was meant to work ;; I named attraction or separation
+? Discuss the nature of separation curses.
+= Separation curses try to keep a person away from other lovers. The Aristocydes tablet binds him and “the women who show off to him”, so that he will never be with anyone else, and it was probably made by his partner.
++ I said they keep someone away from other lovers ;; I used Aristocydes as an example
+? Strain and innovation. Curses were “often made between rivals in a competitive context”: in the law courts, trade, love and the circus. How might Merton explain why people turned to curses?
+= Everyone wanted to win a trial, a race, a customer or a lover, which are normal goals. But only some could succeed by approved means. Merton would say that people who felt blocked innovated, by using secret curses to reach the same goal.
++ I named an approved goal, such as winning ;; I said some people were blocked ;; I linked it to Merton’s innovation
+? Hidden deviance. Tablets were folded, nailed and deposited in graves. Goffman would call this discreditable rather than discredited. Why keep a curse hidden?
+= If people knew about the curse, its maker would be disgraced, or might even be cursed in return. Hidden deviance is discreditable, because it would ruin a person’s name only if it was found out. Hiding it in a grave also put it closer to the powers of the underworld.
++ I said its maker could be disgraced or attacked ;; I explained discreditable ;; I gave another reason for hiding it
+? Gender. The Aristocydes tablet “seems to be written from a woman’s point of view.” What does erotic magic suggest about the power women had, and did not have, in this society?
+= Women could not easily stop a man from leaving or having other partners, so they did not have much open power. Magic gave them a secret way to act. It shows both their lack of power and their wish to take some control.
++ I said women lacked open power over men ;; I said magic gave them a secret way to act ;; I used the Aristocydes tablet
+? Moral entrepreneurs. Saint Hilarion exorcises a demon “sent into a virgin by curse.” How does the holy man enforce the boundary between proper religion and magic?
+= Hilarion uses the power of his religion to remove what a magician has done. When the holy man defeats the demon, proper religion looks good and strong, and magic looks evil and weak. So he shows people which side of the boundary to be on.
++ I said he defeats the magic by proper religion ;; I said it makes magic look evil or weaker ;; I linked it to a boundary or moral entrepreneur
+quiz What metal were curse tablets often made of? | Lead | Gold ;; Silver ;; Iron | They were then rolled or folded, and nailed. | Context: Curses
+quiz What did a binding curse aim to do? | Restrain the victim | Heal the victim ;; Protect the victim ;; Make the victim rich | It was often called _katadesmos_ in Greek. | Context: Curses
+quiz Why were curse tablets put in graves? | Ghosts were to carry them out | Relatives were to read them ;; They were gifts for the dead ;; The law required it | Underworld powers could also enact them. | Context: Curses
+quiz Who were the targets of the tablets from the Via Appia? | Circus charioteers | Shopkeepers ;; Senators ;; Doctors | Support for the teams was passionate. | Commentary #2
+quiz What does the first Attic tablet do? | Curses anyone who cursed the writer | Asks for victory in a race ;; Calls back a lost lover ;; Thanks a god for justice | It was a magical “arms race”. | Commentary
+quiz Which god is called ‘the Restrainer’? | Hermes | Zeus ;; Apollo ;; Poseidon | He escorted souls to the underworld. | Commentary #3
+quiz Which emotion powers the evil eye? | Envy | Fear ;; Grief ;; Joy | The Greek word is _phthonos_. | Commentary #4
+quiz What did amulets do against the evil eye? | Drew the gaze away | Blinded the attacker ;; Returned the curse ;; Hid the wearer | They looked bizarre, so the eye rested on them instead. | Commentary #4
+quiz What are the two groups of erotic curse tablet? | Separation and attraction | Public and private ;; Legal and athletic ;; Good and evil | One keeps rivals away, and one draws a lover in. | Context: Erotic Magic
+
+=== 17
+? For each case, who applied the label, and why?
+= _If you chose the daevas and the witches:_ Zoroaster labelled the daevas, because he wanted people to worship Ahura Mazda alone. Male Greek and Roman writers labelled witches, because women with secret power seemed dangerous. In both cases the label came from people with authority.
++ I named who applied the label in each case ;; I gave a reason for each ;; I linked them to power or moral entrepreneurs
+? What did the label do to individuals in each case?
+= _If you chose the daevas and the sorcerers:_ people who worshipped the daevas were seen as violent and evil, and a healer could practise on them because their lives were worth less. Sorcerers were called frauds, whatever they really did. The label became a master status.
++ I gave an effect on individuals in the first case ;; I gave an effect in the second case ;; I used a term such as stigma or master status
+? What did it do to society in each case?
+= _If you chose the daevas and the Persian mages:_ saying “I curse the daevas” together united the Zoroastrians and showed who belonged. Blaming magic on Persia let the Greeks see themselves as normal and civilised. Each label made the group’s boundary clearer.
++ I gave an effect on society in the first case ;; I gave an effect in the second case ;; I used boundary maintenance
+? What do the two cases have in common, and what does that tell you about the social construction of deviance?
+= In both cases, powerful people applied the label, it spread to whole groups, and it showed insiders where the boundary was. We hear mostly from the labellers. This tells us that deviance is not in the act or the person, but is made by the people who judge them.
++ I gave something that both cases share ;; I supported it with evidence ;; I said deviance is created by those who judge
+quiz “The daevas were gods to some and demons to others.” What does this show? | Deviance depends on who is judging | The daevas changed their behaviour ;; Every religion is the same ;; Gods are always feared | This is why it is called socially constructed. | Kernel sentences · Chunk
+quiz What did Greek and Roman writers label magic as? | Foreign, female and fraudulent | Holy, ancient and wise ;; Useful, cheap and common ;; Royal, secret and brave | The label pushed it outside the boundary. | Kernel sentences · Chunk
+quiz Why should we be careful with our sources? | They come from the labellers | They are all modern fakes ;; They were written by sorcerers ;; They only describe laws | The voices of the labelled rarely survive. | Kernel sentences · Chunk
+quiz What does labelling deviants show a society? | Where its boundaries are | How old its laws are ;; Which gods are real ;; Who its enemies’ kings are | This is boundary maintenance. | Kernel sentences · Chunk
+quiz Which group shared the daevas’ label in Iran? | Karpans and kavis | Yazatas and ahuras ;; Mages and scribes ;; Witches and ghosts | They were priests and rulers. | Matrix · Compare

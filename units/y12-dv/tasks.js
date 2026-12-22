@@ -10,6 +10,7 @@ courseUnit('y12-dv', {
   booklet: ["0 Getting started", "1 Demonology 101", "2 The Avesta", "3 Key phases in the Avesta", "4 The daevas", "5 Daevas in the Gathas", "6 Supporters and opponents", "7 Smiting the daevas", "8 The Vendidad", "9 Creation and counter-creation", "10 Purity laws", "11 Early Greek sorcery", "12 Alien sorcery", "13 Classical witches", "14 Ghosts", "15 Necromancy", "16 Curses and erotic magic", "17 Bringing it together"],
   // The booklets as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y12-dv/', siteName: "Deviance: booklet pages",
+  practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
   pages: [
     { id: 'y12-dv-0', url: '0/', name: "0 Getting started" },
     { id: 'y12-dv-1', url: '1/', name: "1 Demonology 101" },
