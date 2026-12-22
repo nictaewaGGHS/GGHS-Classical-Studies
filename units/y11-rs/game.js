@@ -13,28 +13,28 @@
   const root = (document.currentScript && document.currentScript.src || '').replace(/game\.js.*$/, '');  // .../units/y11-rs/
 
   // week: a rough weekly food bill in sesterces (HS). foods: what you would get. Prices are a rough guide from Pompeii around AD 79
-  // (1 sesterce = 4 asses; wheat about 3 HS a modius) and from Cato, Plutarch and Suetonius (src).
+  // (1 sesterce = 4 asses; wheat about 3 sesterces a modius) and from Cato, Plutarch and Suetonius (src).
   const RANKS = [
     { id: 'servus', name: 'Serva', en: 'slave', at: 0, sym: '⛓', about: 'You belong to a master and have no rights of your own. Save your peculium (your own money) and serve well: freedom may be the reward (3.1–3.3).',
-      week: 'about 3 HS a week', foods: ['Wheat ration (about 4 modii a month)', 'Puls (wheat porridge)', 'Windfall olives', 'Fish-pickle dregs', 'Salt', 'Sour wine (lora)'], src: 'Cato, On Agriculture 56–58' },
+      week: 'about 3 sesterces a week', foods: ['Wheat ration (about 4 modii a month)', 'Puls (wheat porridge)', 'Windfall olives', 'Fish-pickle dregs', 'Salt', 'Sour wine (lora)'], src: 'Cato, On Agriculture 56–58' },
     { id: 'libertus', name: 'Liberta', en: 'freedwoman', at: 45, sym: '✦', about: 'Manumitted! Freedpersons could not stand for office or join the equestrian or senatorial orders, and your old master is now your patron: you owe him obsequium and operae (4.1).',
-      week: 'about 8 HS a week', foods: ['Bakery loaf (2 asses)', 'Lentils', 'Chickpeas', 'Onions', 'Cheap wine from the bar (1 as a cup)'], src: 'Pompeii bar notice' },
+      week: 'about 8 sesterces a week', foods: ['Bakery loaf (2 asses)', 'Lentils', 'Chickpeas', 'Onions', 'Cheap wine from the bar (1 as a cup)'], src: 'Pompeii bar notice' },
     { id: 'plebeius', name: 'Plebeia', en: 'free-born citizen', at: 90, sym: 'P', about: 'The stain of slavery lasted only one generation. Your family’s next generation is born free: citizens who owe the patron nothing and can run for office (4.1).',
-      week: 'about 10 HS a week', foods: ['Free grain from the state dole (it goes to the men of the family)', 'Puls (wheat porridge)', 'Cabbage', 'Garlic and onions', 'Cheese', 'Pork sausage (festivals only)'] },
+      week: 'about 10 sesterces a week', foods: ['Free grain from the state dole (it goes to the men of the family)', 'Puls (wheat porridge)', 'Cabbage', 'Garlic and onions', 'Cheese', 'Pork sausage (festivals only)'] },
     { id: 'eques', name: 'Eques', en: 'equestrian', at: 135, sym: '♘', about: 'Your family has land or income worth 400,000 sesterces. You wear the narrow purple stripe and can grow rich in business (2.3).',
-      week: 'about 100 HS a week', foods: ['Fresh fish', 'Roast pork', 'White bread', 'Figs and honey', 'Garum (fish sauce)', 'Falernian wine (4 asses a cup)'], src: 'Pompeii bar notice' },
+      week: 'about 100 sesterces a week', foods: ['Fresh fish', 'Roast pork', 'White bread', 'Figs and honey', 'Garum (fish sauce)', 'Falernian wine (4 asses a cup)'], src: 'Pompeii bar notice' },
     { id: 'patricius', name: 'Patricia', en: 'patrician', at: 180, sym: '❦', about: 'Patricians were born, not made. But emperors such as Augustus and Claudius could raise a family to patrician rank, so the emperor has done you a favour (2.1).',
-      week: 'about 300 HS a week', foods: ['Eggs to start', 'Honeyed dormice', 'Sow’s udder', 'Roast hare', 'Stuffed dates', 'Apples to finish'], src: '“From the egg to the apples” (Horace)' },
+      week: 'about 300 sesterces a week', foods: ['Eggs to start', 'Honeyed dormice', 'Sow’s udder', 'Roast hare', 'Stuffed dates', 'Apples to finish'], src: '“From the egg to the apples” (Horace)' },
     { id: 'quaestor', name: 'Quaestor', en: 'first office', at: 225, sym: 'Q', about: 'First step on the cursus honorum: one of 20 quaestors who look after Rome’s money, with automatic entry to the Senate (2.2).',
-      week: 'about 500 HS a week', foods: ['Roast boar', 'Stuffed thrushes', 'Sea bream', 'Honey cakes', 'Plenty extra for your clients (2.4)'] },
+      week: 'about 500 sesterces a week', foods: ['Roast boar', 'Stuffed thrushes', 'Sea bream', 'Honey cakes', 'Plenty extra for your clients (2.4)'] },
     { id: 'aedile', name: 'Aedile', en: 'second office', at: 270, sym: 'A', about: 'One of 4 aediles: law and order in the city, the markets and the games. Good games win votes (2.2).',
-      week: 'about 1,000 HS a week', foods: ['A public feast for your games', 'Roast ox for the crowd', 'Free wine for voters', 'The bakers’ best loaves (you inspect their scales)'] },
+      week: 'about 1,000 sesterces a week', foods: ['A public feast for your games', 'Roast ox for the crowd', 'Free wine for voters', 'The bakers’ best loaves (you inspect their scales)'] },
     { id: 'praetor', name: 'Praetor', en: 'third office', at: 315, sym: '⚖', about: 'One of 8 praetors: you run the courts and can command a small army (2.2).',
-      week: 'about 2,000 HS a week', foods: ['Oysters from the Lucrine lake', 'Sea urchins', 'Roast peacock', 'Snow-chilled wine', 'Falernian older than your slaves'] },
+      week: 'about 2,000 sesterces a week', foods: ['Oysters from the Lucrine lake', 'Sea urchins', 'Roast peacock', 'Snow-chilled wine', 'Falernian older than your slaves'] },
     { id: 'consul', name: 'Consul', en: 'highest office', at: 350, sym: 'C', about: 'One of the 2 consuls of the year: you command Rome’s armies. A novus homo who gets here is rare indeed (2.2).',
-      week: 'about 5,000 HS a week', foods: ['Pike livers', 'Pheasant brains', 'Peacock brains', 'Flamingo tongues', 'Lamprey milt'], src: 'the emperor Vitellius’ favourite dish (Suetonius, Vitellius 13)' },
+      week: 'about 5,000 sesterces a week', foods: ['Pike livers', 'Pheasant brains', 'Peacock brains', 'Flamingo tongues', 'Lamprey milt'], src: 'the emperor Vitellius’ favourite dish (Suetonius, Vitellius 13)' },
     { id: 'proconsul', name: 'Proconsul', en: 'governor', at: 450, sym: '♛', about: 'Sent out to govern a province, sometimes with a large army. The top of the ladder, and your family’s dignitas is secure (2.2).',
-      week: 'about 200,000 HS a dinner', foods: ['Whatever you like', 'Fish from your own fish ponds', 'Exotic birds', 'A dinner in your “Apollo room”'], src: 'Lucullus’ Apollo-room dinner cost 50,000 drachmas, about 200,000 HS (Plutarch, Lucullus 41)' }
+      week: 'about 200,000 sesterces a dinner', foods: ['Whatever you like', 'Fish from your own fish ponds', 'Exotic birds', 'A dinner in your “Apollo room”'], src: 'Lucullus’ Apollo-room dinner cost 50,000 drachmas, about 200,000 sesterces (Plutarch, Lucullus 41)' }
   ];
   // Marriage prospects: a joke detail (the players are girls, so every prospect is a man). Each set opens at a rank.
   // The bonus is small on purpose, so the work still does the climbing. bust: which drawn bust to show (bust() below).
@@ -56,7 +56,7 @@
     { id: 'm3', at: 'eques', title: 'Money is calling',
       why: 'The dowry stays “in the husband’s possession”, and it is in the interest of the state that dowries are safe (Digest 23.3.1–2).',
       opts: [
-        { id: 'tax', bust: 'manfat', name: 'Publicius', label: 'A tax-collector worth one million sesterces, who counts your dowry every night', bonus: 8, note: 'He is rich enough for the Senate (800,000 HS) with change to spare. Conversation: none. He chews with his mouth open and charges you tax on dessert.' },
+        { id: 'tax', bust: 'manfat', name: 'Publicius', label: 'A tax-collector worth one million sesterces, who counts your dowry every night', bonus: 8, note: 'He is rich enough for the Senate (800,000 sesterces) with change to spare. Conversation: none. He chews with his mouth open and charges you tax on dessert.' },
         { id: 'poet', bust: 'mancurly', name: 'Lucius', label: 'A young poet who writes love poems about you. Badly', bonus: 1, note: 'He rhymes your name with “Vesuvius”. His father is impressed by your family’s 400,000 sesterces.' },
         { id: 'sailor', bust: 'manbeard', name: 'Navius', label: 'A wine merchant who is away at sea eleven months a year', bonus: 3, note: 'Honestly, perfect. As matrona you run the household while he is away (G3.3), and the wine is free.' }
       ] },
@@ -205,7 +205,7 @@
     const pct = nx ? Math.round(100 * (s.total - r.at) / (nx.at - r.at)) : 100;
     const open = MARRY.filter(m => RANKS.findIndex(x => x.id === m.at) <= RANKS.indexOf(r) && !picks()[m.id]).length;
     el.innerHTML = `<span class="dg-s" aria-hidden="true">${esc(r.sym)}</span><span>Dignitas <b>${s.total}</b> · you are ${/^[AEIOU]/.test(r.name) ? 'an' : 'a'} <b>${esc(r.name)}</b> (${esc(r.en)})`
-      + `<br><span style="font-size:14px;opacity:.85">Food: ${esc(r.week)}` + (nx ? ` · ${nx.at - s.total} more dignitas to ${esc(nx.name)}` : '') + `</span></span>`
+      + `<br><span style="font-size:14px;opacity:.85">Food costs ${esc(r.week)}` + (nx ? ` · ${nx.at - s.total} more dignitas to ${esc(nx.name)}` : '') + `</span></span>`
       + `<span class="dg-bar" aria-hidden="true"><i style="width:${pct}%"></i></span>`
       + (RANKS.indexOf(r) > 0 ? husBtn(picks(), root + 'dignitas/', true) : '')
       + `<a href="${root}dignitas/">${open ? 'A marriage prospect is waiting →' : 'My path →'}</a>`;
