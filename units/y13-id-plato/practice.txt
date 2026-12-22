@@ -1,36 +1,84 @@
 # Ideologies: Plato (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y13-id-plato
-# Left out while Nic decides: Key questions only, up to ten a page. No Year 13 facts to check for this topic
+# Left out: 1.4 the Duke of Zhou (the booklet does not tell the story; it is in Holbo pp. 105–108). Every other short question has a model answer. No Year 13 facts to check for this topic
 
 === 0.1
 ? Why does Holbo compare a dialogue to a problem set with no answer key?
 = A dialogue gives us questions to work on, like a problem set. But nobody reaches a final answer, and Plato never steps in to tell us who was right.
 + I said that it gives us questions to work on ;; I said that no final answer is given
+?+ Why is it strange that Plato never appears in his own dialogues?
+= He is the author, but he never says what he thinks himself. We have to guess whether any speaker speaks for him.
++ I said that he never gives his own view ;; I said why this is a problem for us
+?+ Holbo says Western philosophy is “footnotes to Plato”. What would that mean?
+= That later thinkers only add to what Plato started, because he asked the big questions first. But if he never speaks for himself, we can’t be sure what we are adding to.
++ I explained “footnotes” ;; I mentioned the problem that Plato never speaks
+?+ If a dialogue never reaches an answer, what might it be trying to teach the reader instead?
+= To think for yourself. You learn how to ask questions and to see that you don’t know as much as you thought.
++ I mentioned thinking for yourself ;; I mentioned asking questions or seeing what you don’t know
+?+ List two differences between Socrates and Plato.
+= Socrates never wrote anything, but Plato wrote a very fat book of works. Socrates had no school, but Plato founded the Academy.
++ I mentioned writing ;; I mentioned the school
 ? Why can the dialogues not be word-for-word records?
 = Nobody followed Socrates around with a notebook. _Republic_ is set when Plato was a small child, so he can’t have been taking notes.
 + I said that nobody wrote it down ;; I used Plato’s age as evidence
+?+ Why was Socrates executed, according to the notes?
+= For stopping people in the street and asking awkward questions until they saw that they didn’t know what they thought they knew.
++ I mentioned the questions ;; I said what the questions did to people
+?+ Why would a man who only asked questions be put on trial for his life?
+= His questions made important people look foolish in public. They could also make young people doubt their leaders and their gods.
++ I gave one reason ;; I gave a second reason
+?+ If Plato could not have been there, what is he doing when he writes Republic?
+= He is writing fiction: a drama in which he uses Socrates as a character to explore ideas.
++ I mentioned fiction or drama ;; I said that Socrates is a character
+?+ What does the Russian doll model assume?
+= That the real Socrates is inside. Plato made up the small details, but the big ideas are honestly Socrates’.
++ I said that the real Socrates is there ;; I separated details from big ideas
 ? Give two reasons Plato might hide behind a Socrates mask.
 = Socrates had just been executed for saying awkward things, so the mask let Plato deny that they were his own ideas. It also borrowed the authority of a famous teacher.
 + I gave the reason of safety ;; I gave a second reason, such as authority or tribute
 ? Why does it matter that the other Socratic writers are lost?
 = We are hearing one voice from a crowded room. Other followers may have shown a different Socrates, so we can’t check Plato’s portrait against theirs.
 + I said that we have only part of the evidence ;; I said that we can’t compare the portraits
+?+ Sources A and C: what kind of person is Plato’s Socrates? Which source would Xenophon’s sensible Socrates be less likely to say?
+= He is serious, and he is proud that he knows that he doesn’t know. Source C is less likely from Xenophon’s Socrates, who gives sensible advice, so he does claim to know things.
++ I described Plato’s Socrates ;; I chose a source ;; I gave a reason
 ? How is Xenophon’s Socrates different from Plato’s?
 = Xenophon’s Socrates is practical and gives sensible advice. Plato’s Socrates is ironic and slippery, and he leaves you with a headache.
 + I described Xenophon’s Socrates ;; I described Plato’s Socrates
+?+ Why does Holbo say our position as readers is “far from ideal”?
+= Nearly all the other books about Socrates are lost, so we have to trust Plato, and he writes fiction.
++ I mentioned the lost books ;; I said that we depend on Plato
 ? What is Plato really doing when he re-fights old arguments?
 = He uses the arguments of the last generation to fight the battles of his own time. Thrasymachus was already dead when Plato began to write.
 + I said that he is fighting his own battles ;; I said that the speakers belong to the past
+?+ Holbo says our best may not be very good. Why should that make us cautious, not give up?
+= We can still learn a lot from what we have. We just have to say “probably” and be ready to change our minds.
++ I said that we can still learn something ;; I said how to be careful
+?+ Name one modern example of someone being remembered through other people’s stories. How reliable are those stories?
+= _For example:_ Princess Diana, who is remembered through films and other people’s interviews. They are partly reliable, but each person tells the story for their own reasons.
++ I named someone ;; I said how reliable the stories are
 ? Why might the early dialogues be closest to the real Socrates?
 = Plato had known Socrates recently and had not yet found his own voice. Later he used his teacher more and more to say new things.
 + I said that Plato had not yet found his own voice ;; I said that this changed later
 ? What is the trap in “double-counting” an interpretation?
 = If you read a dialogue as early and then use your reading to prove that it is early, you go round in circles. You have only proved what you assumed at the start.
 + I said that it goes round in circles ;; I explained that you assume what you want to prove
+?+ What is the ‘standard view’, and which scholar is it linked to?
+= It says that Plato’s early dialogues show the real Socrates, the middle ones show Plato’s own ideas, and the late ones leave Socrates behind. It is linked to Gregory Vlastos.
++ I explained the early, middle and late order ;; I named Vlastos
 ? Why might Cooper doubt it? Use the “double-counting” trap in your answer.
 = He may think that the evidence for the order is weak. Scholars can decide that a dialogue is early, read it that way, and then count that reading as proof.
 + I said that the evidence may be weak ;; I used the double-counting trap
+?+ Give one piece of evidence that we are hearing the real Socrates.
+= _For example:_ Both Plato and Xenophon knew him, and both show a man who asked questions and was put on trial.
++ I gave a piece of evidence ;; I said why it points to Socrates
+?+ Give one piece of evidence that we are hearing Plato.
+= _For example:_ Republic is set when Plato was a small child, so he can’t have written down what Socrates really said.
++ I gave a piece of evidence ;; I said why it points to Plato
+?+ Your judgement in one sentence. Which dialogue would you trust most for the real Socrates?
+= _For example:_ I think that we hear both, and I trust Apology most, because it is about a real trial that many people saw.
++ I gave a view ;; I named a dialogue ;; I gave a reason
 quiz Did Socrates write any books? | No, he only talked | Yes, but they are all lost ;; Yes, he wrote _Republic_ ;; Yes, one speech | He never wrote a single word. | The talker and the writer
 quiz In what year was Socrates executed? | 399 | 347 ;; 429 ;; 1578 | Athens put him on trial and found him guilty. | The talker and the writer
 quiz What does Plato never do in his dialogues? | Tell us what he thinks | Mention Socrates ;; Ask a question ;; Describe a place | He never walks on stage. | So what is a dialogue?
@@ -41,33 +89,135 @@ quiz In which late dialogue is Socrates missing? | _Laws_ | _Meno_ ;; _Euthyphro
 quiz What does Holbo warn about a story that hangs together? | Coherence is not truth | It must be late ;; It was written by a pupil ;; It is always true | A neat story can still be wrong. | What do historians think?
 
 === 0.2
+?+ What is the Russian doll view?
+= That if you crack Plato open, the real Socrates is inside: the big ideas are really his.
++ I mentioned the real Socrates inside ;; I said whose ideas they are
+?+ What is the mask view?
+= That Plato speaks through a Socrates mask, so the ideas may really be Plato’s.
++ I mentioned the mask ;; I said whose ideas they may be
+?+ Who wrote the other surviving Socratic dialogues?
+= Xenophon.
++ I named Xenophon ;; I remembered that his Socrates is practical and down to earth
+?+ Is Euthyphro early, middle or late?
+= Early.
++ I said early ;; I remembered what this means on the standard view: closest to the real Socrates
+?+ What does apologia mean?
+= A defence, the kind you give in court. It doesn’t mean saying sorry.
++ I said defence ;; I said what it doesn’t mean
+?+ Write the two versions of the charge in your own words.
+= In Apology: he studies the sky and what is under the earth, makes the weaker argument win and teaches others to do it. In Euthyphro: he corrupts the young and invents new gods.
++ I gave the version in Apology ;; I gave the version in Euthyphro
+?+ What did Socrates’ daimonion do?
+= It was a small voice inside him, a divine sign. It only ever told him not to do something.
++ I said what it was ;; I said that it only said no
+?+ What kind of questions did Socrates ask?
+= Questions about ethics: how should I live, and do you really know what you think you know?
++ I mentioned ethics or how to live ;; I gave an example
+?+ Holbo p. 7: why is Socrates’ method called “negative”?
+= He asked questions but gave no answers. He showed what was wrong with people’s ideas, but didn’t give them new ones.
++ I said that he didn’t answer ;; I said what he showed people
+?+ Why did people confuse Socrates with the sophists?
+= Both talked about how to argue and had young men around them. To most people he looked like one more sophist, only scruffier and cheaper.
++ I said what a sophist was ;; I said why Socrates looked like one
 ? How does The Clouds make Socrates look dangerous?
 = It shows him teaching the “wrong” argument, so that a son can cheat his father’s creditors and even beat his parents. He looks like a danger to families and the law.
 + I gave a detail from the play ;; I said why it looked dangerous
 ? Why might a comedy matter at a real trial?
 = Jurors had seen it when they were younger, and it shaped what they thought of him. Socrates says that years of gossip and one comedian were his real accusers.
 + I said that it shaped people’s opinions ;; I used what Socrates said about his accusers
+?+ Holbo pp. 8–9: what does the basket in The Clouds suggest about Socrates?
+= That his head is in the clouds. He thinks about strange things and not about real life.
++ I mentioned “head in the clouds” ;; I said what people would think of him
+?+ Why did Socrates think the oracle had to be a riddle?
+= He knew that he wasn’t wise, but a god can’t lie. So the answer had to mean something else.
++ I said that he knew he wasn’t wise ;; I said that the god can’t lie
+?+ What did he find out about the poets?
+= They wrote beautiful things but couldn’t explain them. They worked by inspiration, not wisdom.
++ I said that they couldn’t explain their poems ;; I mentioned inspiration
 ? What was the craftsmen’s mistake?
 = They were experts in one thing, so they thought that they were experts in everything, including the big questions.
 + I said that they knew their own trade ;; I said that they thought they knew the rest too
+?+ Why did the investigation make him hated?
+= He showed important people that they weren’t as wise as they thought, and he told them so. Each one became an enemy.
++ I said what he showed them ;; I said how they felt
+?+ Holbo pp. 10–12: which group came closest to real wisdom, and why did they still fail?
+= The craftsmen, because they really did know their trade. They failed because they thought that this made them experts in everything else.
++ I named the craftsmen ;; I said what they knew ;; I said why they failed
+?+ Who were the Thirty Tyrants?
+= A gang of rich Athenians whom Sparta put in charge after Athens lost the war in 404. One was Critias, Plato’s uncle.
++ I said that they ruled Athens ;; I mentioned Sparta or 404
+?+ Why couldn’t Socrates be charged with helping them?
+= There was an amnesty: nobody could be prosecuted for what had happened under the Thirty.
++ I mentioned the amnesty ;; I said what it meant
 ? Why might the religious charge hide a political one?
 = An amnesty meant that nobody could be charged for what happened under the Thirty. So his enemies may have used “corrupting the youth” and “new gods” to punish him for his politics.
 + I mentioned the amnesty ;; I said that the religious charge could stand in for politics
 ? What is ironic about the oracle story?
 = The god’s great message is that Socrates has no special message. He is the wisest only because he knows that he isn’t wise.
 + I said what the oracle’s message was ;; I explained the twist
+?+ Why should we be careful about being “won over” by the comedy?
+= A good joke can make us like Socrates and stop us asking if he is right.
++ I said that it can charm us ;; I said what we might forget to ask
+?+ Holbo p. 10: is the political explanation for the trial convincing? Give one reason for and one against.
+= For: he had been rude about democracy, and some of his young friends had gone bad. Against: the charge itself was about religion, and we have no proof of a hidden reason.
++ I gave a reason for ;; I gave a reason against
+?+ Holbo p. 12: is the blank-leaflet message wise or just clever? Explain.
+= _For example:_ Wise, because knowing that you don’t know is where learning starts. But it is also clever, because it lets him attack others without giving an answer himself.
++ I gave a view ;; I gave a reason
 ? Describe the elenchus in four steps.
 = First ask a question, and then get an answer. Then ask more questions, until the person has said things that can’t all be true together.
 + I said that it starts with a question and answer ;; I said that more questions follow ;; I said that it ends in a contradiction
+?+ Why can’t Euthyphro hold all three beliefs?
+= If Zeus loves something and Kronos hates it, it would be holy and unholy at once. But he also believes that nothing can be both.
++ I mentioned gods who disagree ;; I said what contradiction follows
 ? Why isn’t finding a contradiction enough to make you wise?
 = It shows that something is wrong, but not which belief is wrong. You could drop a true belief and keep a false one.
 + I said that it shows something is wrong ;; I said that it doesn’t show which belief to drop
+?+ Holbo p. 13: why must a Socratic teacher know more than the students?
+= The teacher has to know which answers are better, so that they can take the half that is right and build on it.
++ I mentioned better and worse answers ;; I said what the teacher does with them
+?+ Explain the gadfly image in your own words.
+= Athens is a big, lazy horse that is half asleep. Socrates is the fly that keeps stinging it to wake it up.
++ I explained the horse ;; I explained the fly
 ? What is Holbo’s dilemma about the gadfly?
 = If he doesn’t know the answers, his stinging could be making people worse. If he does know, why doesn’t he just tell them?
 + I gave the problem if he doesn’t know ;; I gave the problem if he does know
+?+ Source E: list the three things the gadfly does to Athens.
+= It arouses, persuades and reproaches. In other words it wakes people up, tries to change their minds and tells them off.
++ I named two ;; I named the third
+?+ Which historian makes Socrates sound most like a teacher, and which most like a trickster?
+= Teacher: Holbo’s first card, where Socrates looks for definitions because virtue is knowledge already in us. Trickster: Holbo’s last card, where the method can make you look smart when you know nothing.
++ I chose a teacher card, with a reason ;; I chose a trickster card, with a reason
+?+ How could the Socratic method be used to “take advantage” of people?
+= You ask for a simple yes or no when there isn’t one, and then trip the person up. You look clever, even if you know nothing.
++ I said how the trick works ;; I said what you gain
+?+ Why did rich young Athenians follow Socrates?
+= To learn his tricks. Whoever talked best in the assembly and the courts got money and power.
++ I mentioned learning his method ;; I mentioned money or power
+?+ What is the trap on both sides for Socrates?
+= If he has no wisdom, he only does random damage. If he has wisdom, he is hiding what he knows.
++ I gave the first side ;; I gave the second side
+?+ Why does Holbo doubt the burnt tragedies story?
+= It sounds “too true to be true”. It fits Plato’s doubts about art so well that somebody may have made it up.
++ I said that it fits too well ;; I said why it fits Plato
+?+ Give the two ways of reading Plato as a puppeteer.
+= He pulls Socrates’ strings to show that he was on the right track. Or he shows why Socrates failed to persuade anyone and was killed for it.
++ I gave the first way ;; I gave the second way
+?+ Holbo p. 16: is the Socratic method mainly a path to wisdom or a weapon? Give one reason.
+= _For example:_ A path to wisdom, because you can’t learn until you see that you are wrong. But it can be used as a weapon by people who only want to win.
++ I gave a view ;; I gave a reason
 ? Holbo pp. 17–18: if Plato distrusted drama, why write dramas?
 = A drama lets readers watch people being shown that they are wrong, and work it out for themselves. Plato may also want to show how Socrates failed to persuade Athens.
 + I gave a reason for using drama ;; I linked it to Socrates or the reader
+?+ Give the strongest reason the jury had to convict Socrates.
+= _For example:_ He made young men doubt the city’s gods and leaders, just after Athens had nearly lost its democracy.
++ I gave a reason ;; I can explain why it mattered to a jury
+?+ Give the strongest reason they were wrong.
+= _For example:_ He only asked questions. If the city can’t answer them, that isn’t his crime.
++ I gave a reason ;; I can explain it
+?+ Your judgement in one sentence.
+= _For example:_ I think that he helped Athens, because people who never question themselves make bad choices.
++ I gave a view ;; I gave a reason
 quiz What does _apologia_ mean? | A defence in court | Saying sorry ;; A funeral speech ;; A prayer | Socrates is not saying sorry. | Sorry not sorry
 quiz What was the only thing the _daimonion_ ever said? | No | Yes ;; Speak ;; Run | It never told him what to do. | Sorry not sorry
 quiz Where is Socrates seen in _The Clouds_? | In a basket above the stage | In a cave with a fire ;; In a boat on a river ;; In prison | His head is in the clouds. | Head in the clouds
@@ -78,12 +228,30 @@ quiz What does _elenchus_ mean? | Refutation | Wisdom ;; Holiness ;; Laughter | 
 quiz What did the gadfly do to the horse? | It stung it awake | It led it to water ;; It drove it out of the city ;; It cured its illness | The horse stands for Athens. | The gadfly
 
 === 0.3
+?+ What does elenchus mean?
+= Refutation. You question someone until the things that they have said can’t all be true.
++ I said refutation ;; I said how it works
+?+ What did the oracle say about Socrates?
+= That nobody was wiser than Socrates.
++ I gave the answer ;; I remembered what he decided that it meant: he knew that he didn’t know
+?+ Who were the sophists?
+= “Wise guys” who charged rich families a lot of money to teach their sons how to win arguments.
++ I mentioned the money ;; I said what they taught
+?+ What is the gadfly image?
+= Socrates is a fly that keeps stinging Athens, a big, lazy horse, to wake it up.
++ I mentioned the fly ;; I mentioned the horse or Athens
+?+ What are the two meanings of “argument”?
+= A proof, with reasons that lead to a conclusion. Or a fight, where people shout and try to win.
++ I gave the proof ;; I gave the fight
 ? Why is Socrates bringing “a geometry proof to a fight”?
 = The people he argues with think that they are in a fight, and they want to win. Socrates thinks that he is working out a proof, and he wants what is true.
 + I said what the others think it is ;; I said what Socrates thinks it is
 ? What did the root of “argue” originally mean?
 = It came from a root that means to shine or make clear, the same root as silver.
 + I said to shine or to make clear ;; I said that silver has the same root
+?+ Give your own example of a contradiction.
+= _For example:_ “I locked the door and I didn’t lock the door.” Both can’t be true at once.
++ I gave an example ;; I said why both can’t be true
 ? Why can a person survive being refuted when an argument can’t?
 = An argument with a contradiction is finished. But people are full of contradictions already, and they simply go on living, as Euthyphro does.
 + I said that people are full of contradictions ;; I said that the person is still there afterwards
@@ -93,12 +261,21 @@ quiz What did the gadfly do to the horse? | It stung it awake | It led it to wat
 ? Sources A and B: one is a poet, one a philosopher. Which treats contradiction as a law, and which as a feeling?
 = Aristotle treats it as a law: the same thing can’t be both true and not true in the same respect. Whitman treats it as a feeling, because he is happy to be many things at once.
 + I said that Aristotle treats it as a law ;; I said that Whitman treats it as a feeling
+?+ Source A: is Whitman praising contradiction or excusing it? What would Aristotle (Source B) say?
+= Mostly excusing it: he is large and has room for different feelings. Aristotle would say that he can’t be both in the same way at the same time, so he must mean different parts of himself.
++ I gave a view of Whitman ;; I said what Aristotle would say
 ? Holbo p. 51: why do people who lose to Socrates still not accept his conclusion?
 = They feel that they were trapped by a master of the game, not shown the truth. They lost the moves, but they still believe what they believed before.
 + I said that they feel trapped or tricked ;; I said that they haven’t really changed their minds
 ? What does the kung fu comparison explain about Socrates’ fans?
 = Rich young men saw him beat famous people with one small move. They wanted to learn the trick so that they could win too, not to become like him.
 + I said that they saw him beat famous men ;; I said that they wanted the trick
+?+ Why does Holbo feel bad calling Socrates a troll?
+= He admires Socrates, and a troll is someone who annoys people on purpose. But Socrates did annoy people, so the word partly fits.
++ I said why it sounds rude ;; I said why it partly fits
+?+ Is there a difference between a troll and a critical thinker? Explain.
+= _For example:_ Yes. A troll only wants people to be angry, and a critical thinker wants to find the truth. But from inside the conversation they can look the same.
++ I gave a view ;; I gave a reason
 ? Give one way an argument CAN lead to truth, and one way it CAN’T.
 = It can lead to truth by showing that some of our beliefs can’t all be right. It can’t tell us which one to throw out, and people may only be trying to win.
 + I gave a way that it can ;; I gave a way that it can’t
@@ -112,36 +289,114 @@ quiz What did Wittgenstein think of the dialogues? | They were a waste of time |
 quiz What does Holbo say about most real arguments? | They mix fighting and reasons | They are all proofs ;; They are all lies ;; They never use reasons | People usually fight by giving reasons. | What do historians and philosophers think?
 
 === 0.4
+?+ What is a contradiction?
+= When you say a thing and its opposite at the same time: P and not-P.
++ I explained it ;; I gave P and not-P or an example
+?+ Why is consistency not truth?
+= A set of beliefs can fit together perfectly and still all be wrong.
++ I said that beliefs can fit together ;; I said that they can still be false
+?+ What is an AJ?
+= An argument as justification: reasons that lead to a conclusion, to find out what is true.
++ I said “justification” or proof ;; I compared it with an argument as a fight
+?+ Who called the dialogues a waste of time?
+= Wittgenstein.
++ I named Wittgenstein ;; I remembered why: the arguments prove nothing and make nothing clear
+?+ Why didn’t Plato go into politics?
+= Socrates had taught him not to give up his ideals, and real politics never matched them.
++ I mentioned Socrates or his ideals ;; I said that politics didn’t match them
+?+ What happened in Sicily?
+= He advised the son of the king of Syracuse and hoped to be the wise man behind the throne. It went badly, with dangerous power struggles, so he went home.
++ I said what he tried ;; I said how it ended
+?+ Why does the gap between setting and writing matter?
+= Plato wrote years later, so he knew how things ended: Athens lost the war and Socrates was executed. It isn’t a record made at the time.
++ I mentioned the years between ;; I said what Plato already knew
 ? How old was Plato when Socrates died? How might that event have shaped his view of democracy?
 = He was about thirty. Seeing a democratic court kill his teacher probably made him distrust rule by the crowd, who judged without knowledge.
 + I gave his age ;; I linked the trial to his view of democracy
 ? Retell the Cave in four steps.
 = Prisoners are chained and watch shadows on a wall. One is freed and turned round. He is dragged up into the light and learns to see real things and the sun. He goes back down, and the others laugh at him and would kill him.
 + I described the shadows ;; I described the way up to the sun ;; I described the return
+?+ Why is it a “broken” film projector?
+= The fire is so far behind the prisoners that it would make only a blurry light show, not clear pictures.
++ I mentioned the fire ;; I mentioned the blurry picture
 ? Which part of the Cave reminds us of Socrates?
 = The part where the prisoners would kill the man who tries to free them. Athens executed Socrates for trying to wake people up.
 + I named the return to the cave ;; I linked it to Socrates’ death
+?+ Chained
+= Only shadows on the wall. They think that the shadows are real, because they have never seen anything else.
++ I mentioned shadows ;; I said what they believe
+?+ Turned around
+= The fire and the objects that make the shadows. The light hurts, and they feel confused.
++ I mentioned the fire or the objects ;; I mentioned a feeling
+?+ Dragged up
+= Bright light. It hurts, and they are angry and don’t want to go.
++ I mentioned the light ;; I mentioned pain or anger
+?+ Sees real things
+= Real things in the daylight, slowly, as their eyes get used to it. They begin to understand that the shadows were only copies.
++ I mentioned real things ;; I said what they understand
+?+ Sees the sun
+= The sun itself, which lights everything. Now they understand what is really true.
++ I mentioned the sun ;; I said what they understand
+?+ Goes back down
+= Almost nothing, because their eyes aren’t used to the dark. The others laugh, and would kill them if they tried to free anyone.
++ I mentioned the dark ;; I mentioned how the others react
 ? Who are the prisoners and who are the carriers, read politically?
 = The prisoners are the people, probably the democratic people of Athens. The carriers are the politicians and orators, who choose which images the people see.
 + I said who the prisoners are ;; I said who the carriers are
+?+ Give a modern example of “shadows on the wall”.
+= _For example:_ Social media. We see short, chosen pictures of people’s lives and think that they are the whole truth.
++ I gave an example ;; I said why it’s like the shadows
 ? What is Holbo’s warning about thinking you are out of the cave?
 = Everyone thinks that other people are in the cave and that they are out of it. So feeling sure that you are free is not proof that you are.
 + I said that everyone thinks this about others ;; I said that feeling free is not proof
 ? What is the difference between a type and a token?
 = A type is the kind of thing, and a token is one example of it. Three cows are three tokens of one type, “cow”.
 + I explained a type ;; I explained a token ;; I gave an example
+?+ Why does Plato say we have never seen a real circle?
+= Any circle that we draw is a little bit wrong. The perfect circle can only be understood with the mind.
++ I said that drawings aren’t perfect ;; I mentioned the mind
+?+ Why does the geometry example work better than the cows?
+= We already know that a drawn circle only stands for the real one. It is harder to believe that a real cow is only a copy.
++ I said why geometry is easy to accept ;; I compared it with cows
+?+ What does Plato say knowledge and belief are each “of”?
+= Knowledge is of what is. Belief is of what is and is not.
++ I gave knowledge ;; I gave belief
 ? What is Holbo’s $20 objection?
 = I believe that there is $20 in my wallet, and you know it. We are both thinking about the same $20, so belief and knowledge don’t seem to be about different things.
 + I explained the example ;; I said what is wrong with Plato’s idea
+?+ Why might the number 3 count as real even though you can’t see it?
+= You could burn every maths book and 3 would still be there. The mark on the page isn’t the number.
++ I gave a reason ;; I gave an example such as the books
+?+ What did Heraclitus and Parmenides each believe?
+= Heraclitus: everything changes, so you never step into the same river twice. Parmenides: reality is one and never changes.
++ I gave Heraclitus ;; I gave Parmenides
 ? How does Plato combine them?
 = He says that Heraclitus is right about the world that we see, which always changes. Parmenides is right about reality, the world of the Forms, which never changes.
 + I placed Heraclitus in the world we see ;; I placed Parmenides in the world of the Forms
+?+ What is Holbo’s main doubt about the Forms?
+= Why should a real cow be less real than the idea of a cow? Cows come from cows, not from an idea.
++ I mentioned the real cow ;; I said what Holbo doubts
 ? Source C: why would Heraclitus’ river worry someone who wants certain knowledge?
 = If everything is always changing, then what you know now may not be true a moment later. There would be nothing fixed to be certain about.
 + I said that everything keeps changing ;; I said that nothing stays fixed to be known
 ? Source B: Protagoras says man is the measure. Would Plato agree? Use the Cave.
 = No. The prisoners would say that the shadows are real, because that is how things seem to them. Plato thinks that they are wrong, so man can’t be the measure.
 + I said that Plato would disagree ;; I used the prisoners as evidence
+?+ Source D: what is Xenophanes’ point about the gods? Is it about religion or about knowledge?
+= People imagine gods that look like themselves. It’s really about knowledge: we make our picture of the world from what we are.
++ I said that people make gods like themselves ;; I linked it with knowledge
+?+ Sources E and F: according to Aristotle, what did Plato take from Heraclitus, and what from Socrates?
+= From Heraclitus: the things that we see always change, so we can’t have knowledge of them. From Socrates: look for definitions that are true everywhere.
++ I gave Heraclitus ;; I gave Socrates
+?+ Plato’s answer in one sentence.
+= Knowledge is of what really is and never changes, the Forms. Belief is only about the changing world that we see.
++ I explained knowledge ;; I explained belief
+?+ Holbo’s objection in one sentence.
+= If you know that I have $20 and I only believe it, we are still thinking about the same $20.
++ I gave the $20 example ;; I said that it’s the same thing
+?+ Your judgement in one sentence.
+= _For example:_ I think that knowing is believing something true and being able to say why.
++ I gave a view ;; I gave a difference
 quiz Where did Plato try real politics? | In Sicily | In Sparta ;; In Persia ;; In Egypt | It went badly. | Plato: born to rule, ended up a teacher
 quiz What did Plato found in about 385? | The Academy | The Thinkery ;; The Lyceum ;; The Assembly | It was in an olive grove. | Plato: born to rule, ended up a teacher
 quiz What do the prisoners see on the wall? | Shadows | Mirrors ;; The sun ;; Writing | They think that these are real. | Plato invents the cinema (a broken one)
@@ -153,18 +408,42 @@ quiz Who said that man is the measure of all things? | Protagoras | Plato ;; Par
 quiz What did Xenophanes say oxen would draw? | Gods like oxen | Gods like men ;; The sun ;; A cave | We picture the gods as like ourselves. | Primary sources: before Plato
 
 === 0.5
+?+ What is a Form?
+= A perfect, unchanging pattern that you understand with the mind. Things in our world are only copies of it.
++ I said that it’s perfect or unchanging ;; I mentioned copies
+?+ Type or token: the letter e?
+= It depends. The letter e as a kind is the type, and each e on the page is a token.
++ I explained the type ;; I explained the token
+?+ What did Heraclitus say about rivers?
+= You never step into the same river twice, because everything flows and changes.
++ I gave the river saying ;; I explained it
+?+ Knowledge is of what …?
+= What is.
++ I said “what is” ;; I remembered what belief is of: what is and is not
 ? Why does looking up “holiness” seem like a crazy answer?
 = The person has a real and urgent problem and wants to know what to do. A definition doesn’t seem to help someone whose father may be a murderer.
 + I said that the problem is real and urgent ;; I said that a definition doesn’t seem to help
+?+ Name two situations where definitions really do matter.
+= _For example:_ In a law court, to decide if a killing is murder. In science, where words need exact meanings.
++ I gave one situation ;; I gave a second
 ? What does Socrates want, if not dictionary definitions?
 = He wants to know what things really are, such as what makes holy things holy, not just how a word is used.
 + I said that he wants to know what things really are ;; I compared this with the use of words
+?+ What were the Silenus statues like?
+= Ugly figures of a satyr that opened up and had small gods inside.
++ I described the outside ;; I described the inside
 ? Why does Alcibiades run away from Socrates?
 = Socrates is the only man who makes him feel ashamed of how he lives. He blocks his ears, like a sailor passing the Sirens.
 + I said that Socrates makes him feel ashamed ;; I used the image of the Sirens
+?+ Why might Plato make his dialogues frustrating on purpose?
+= So that readers have to work it out for themselves. The “aha” moment is worth more if nobody gives you the answer.
++ I mentioned thinking for yourself ;; I mentioned the moment of understanding
 ? Source A: why is a statue that opens up a good image for a Socratic argument?
 = Socratic arguments look crude and silly on the outside, all pack-asses and shoemakers. If you open them up, there is something precious inside.
 + I described the outside ;; I described the inside
+?+ Why is Carnegie the “opposite” of Plato?
+= Plato thinks that arguments lead to the truth. Carnegie says never to argue, because even if you win, you lose a friend.
++ I gave Plato’s view ;; I gave Carnegie’s view
 ? What is self-contradictory about Carnegie’s advice?
 = He tells us never to argue, but he gives reasons to make us believe it. So he is making an argument against arguments.
 + I said that he tells us not to argue ;; I said that he is arguing himself
@@ -174,15 +453,36 @@ quiz What did Xenophanes say oxen would draw? | Gods like oxen | Gods like men ;
 ? How does Carnegie turn Plato’s belief/knowledge split upside down?
 = Plato thinks that knowing what is true matters most. Carnegie says that what people believe matters most, because how things seem to them decides what they do.
 + I gave Plato’s view ;; I gave Carnegie’s view
+?+ What does the admiral example show about practical vs theoretical thinking?
+= He was right to be practical: he can’t raise a sunk ship, so he works on the next problem. But decisions about life and death still need real reasons.
++ I explained the practical side ;; I said why reasons still matter
 ? Explain the “Cow College” joke.
 = Everyone imagines Plato’s Academy to be like their own schools. Even oxen would think it was a college for cows. We see the past in our own image.
 + I explained the joke ;; I said that we see the past like ourselves
+?+ Source B: how is Xenophanes’ point like Carnegie’s idea that what matters is how things seem?
+= Both say that people see things from their own side. The Ethiopians and Thracians make gods like themselves, and Carnegie says that what matters is what people think.
++ I explained Xenophanes ;; I linked it with Carnegie
+?+ Why does Socrates argue with non-philosophers? Use Holbo p. 52.
+= Everyone thinks that they know about life, so philosophy can’t be only for experts. It has to test its ideas on ordinary confident people.
++ I said that everyone thinks they know ;; I said why philosophy must talk to them
 ? What does “writing out all the heresies in advance” mean?
 = Plato puts the best arguments against his own side into his books. So later critics often find that their objections are already there.
 + I said that he includes views against his own ;; I said what this means for later critics
 ? Source C: how does Socrates turn his accusers’ skill at persuasion against them?
 = He says that they spoke so well that he almost forgot who he was, but that hardly a word was true. So their skill becomes a reason not to trust them.
 + I said that he praises their skill ;; I said that he then says it wasn’t true
+?+ Holbo p. 81: why might readers prefer Plato’s questions to his answers?
+= A question keeps you thinking, but an answer can feel finished or be wrong. The early dialogues let readers join in.
++ I gave a reason ;; I can explain it
+?+ Give Carnegie’s best reason for “no”.
+= You hurt the other person’s pride. Even if you win, they still think the same as before.
++ I mentioned pride ;; I said that they don’t change their mind
+?+ Give Socrates’ best reason for “yes”.
+= A good argument shows what is true, and then nobody loses. Without it we go on believing things that are wrong.
++ I mentioned truth ;; I said why it’s worth it
+?+ You are about to read Euthyphro. Which method will you watch for, and why?
+= _For example:_ Elenchus, because Euthyphro is so sure of himself that I expect Socrates to catch him in a contradiction.
++ I named a method ;; I gave a reason
 quiz In which dialogue does Alcibiades give a drunken speech? | _Symposium_ | _Apology_ ;; _Meno_ ;; _Laws_ | It is about a drinking party. | Ugly on the outside: Silenus
 quiz What is inside the Silenus statues? | Images of gods | Gold coins ;; Pipes and flutes ;; Nothing at all | They are ugly outside. | Primary source: the Silenus
 quiz Who wrote _How to Win Friends and Influence People_? | Dale Carnegie | John Holbo ;; A. N. Whitehead ;; E. M. Forster | He is almost the opposite of Plato. | Dale Carnegie: never argue
@@ -193,18 +493,51 @@ quiz What did Whitehead call Western philosophy? | Footnotes to Plato | A bar fi
 quiz What do many readers prefer, for Holbo? | Plato’s questions to his answers | Plato’s poems to his letters ;; Plato’s maths to his myths ;; Plato’s laws to his plays | That is why they like the early dialogues. | What do philosophers think?
 
 === 1.1
+?+ What is elenchus?
+= Refutation: asking questions until someone’s beliefs contradict each other.
++ I said refutation ;; I said how it works
+?+ Why is consistency not truth?
+= Beliefs can fit together well and still all be false.
++ I said that they can fit together ;; I said that they can be false
+?+ What is a Form?
+= A perfect, unchanging pattern. The things that we see are copies of it.
++ I said that it’s perfect ;; I mentioned copies
+?+ Argument as fight or as …?
+= Argument as justification: a proof with reasons.
++ I said justification or proof ;; I said how it’s different from a fight
+?+ What kinds of problems do people send to Agony Aunts?
+= Problems with people: a mum, boyfriend or workmate has done something wrong and they don’t know whose side to take.
++ I mentioned relationships ;; I gave an example
+?+ Why don’t ants need Agony Aunts?
+= Ants never get confused about how to treat each other. Humans do, all the time.
++ I said that ants don’t get confused ;; I compared them with humans
+?+ Where do you think an Agony Aunt’s answers come from?
+= _For example:_ From common sense, their own experience and what most people around them think is right.
++ I gave one place ;; I gave a second
+?+ Why are Socrates and Euthyphro both at the archon’s office?
+= Both have a religious case. Socrates is charged with impiety, and Euthyphro is prosecuting his own father for murder.
++ I gave Socrates’ reason ;; I gave Euthyphro’s reason
 ? What happened on the farm on Naxos?
 = A drunken hired man killed a slave. Euthyphro’s father tied him up and threw him in a ditch while he sent to Athens for advice, and the man died of cold and hunger.
 + I said that the hired man killed a slave ;; I said what the father did ;; I said how the man died
 ? What do Euthyphro’s family say?
 = They say that the father is innocent, and that a son has no business prosecuting his father anyway.
 + I said that they think he is innocent ;; I said that a son shouldn’t prosecute his father
+?+ What does Euthyphro’s name mean?
+= “Straight-thinker”, or right-minded.
++ I gave the meaning ;; I can link it with how he behaves
 ? What did Confucius think of the son who reported his father?
 = He was not impressed. He said that in his part of the country fathers and sons cover for each other, and that this is what being upright means.
 + I said that he disagreed ;; I said that fathers and sons should cover for each other
 ? What are the three problems with the 10-metre rule?
 = It is incomplete, because people move. It is inconsistent, because two people who disagree could both be within 10 metres. And it is mad, because the right thing is to take the right side.
 + I gave one problem ;; I gave a second problem ;; I gave a third problem
+?+ Source B: who is “straight” according to the Duke, and who according to Confucius?
+= For the Duke, the son who tells the truth about his father. For Confucius, the father and son who hide each other’s wrongs.
++ I gave the Duke’s answer ;; I gave Confucius’ answer
+?+ Which village would you rather live in? Why?
+= _For example:_ The Duke’s, because everyone gets the same justice. But I would miss being able to trust my own family.
++ I chose one ;; I gave a reason
 ? Explain the circle picture in one sentence.
 = You owe the most to the people closest to you, so family comes first.
 + I said that you owe most to those closest to you ;; I gave family as the example
@@ -217,12 +550,18 @@ quiz What do many readers prefer, for Holbo? | Plato’s questions to his answer
 ? Holbo calls egoism “tribalism for a tribe of one”. What does he mean?
 = An egoist puts himself first in the same way that a tribe puts its own people first. His circle has only one person in it.
 + I said that a tribe puts its own people first ;; I said that the egoist’s circle has only himself in it
+?+ Would Sartre’s son and Forster agree with Euthyphro or with his family? Explain one.
+= Forster would side with the family, because he would choose his friend before his country. Sartre’s son is torn, so he can’t fully agree with either.
++ I chose one ;; I explained why
 ? Holbo p. 88: why might a dictionary seem like the wrong tool for Euthyphro’s problem?
 = His problem is what to do about his father, and a definition of a word doesn’t tell you that. If your car won’t start, you need a mechanic, not a dictionary.
 + I said that he needs to know what to do ;; I used the car or a similar example
 ? Give the best reason for Euthyphro to prosecute.
 = A man died because of what his father did, and a killer should not escape just because he is your father. He also thinks that the pollution is the same, related or not.
 + I gave the reason of fairness ;; I linked it to pollution or to the death
+?+ Give the best reason for him not to.
+= _For example:_ A son owes his father loyalty, and the father didn’t mean to kill the man. Nobody is sure that it was murder.
++ I gave a reason ;; I can explain it
 quiz Where did the death happen? | On Naxos | On Crete ;; In Sparta ;; At the Piraeus | It was on the family farm. | Two court cases on the steps
 quiz Why is Socrates at the archon’s office? | He is charged with impiety | He is visiting a friend ;; He is a juror ;; He is suing Meno | He was executed soon after. | Two court cases on the steps
 quiz What does Euthyphro’s name mean? | Straight-thinker | War-lord ;; Loud-mouth ;; Truth-hater | _Euthu_ means straight. | Straight-thinker
@@ -233,15 +572,39 @@ quiz What is an Agony Aunt? | Someone who gives advice in a paper | A judge in A
 quiz What did Sartre’s young man have to choose between? | The Resistance and his mother | Money and honour ;; Two brothers ;; Prison and exile | Which circle has his loyalty? | What do philosophers think?
 
 === 1.2
+?+ What does Euthyphro’s name mean?
+= “Straight-thinker”.
++ I gave the meaning ;; I can explain why it fits him
+?+ What happened on Naxos?
+= A hired man killed a slave. Euthyphro’s father tied him up and left him in a ditch, and he died of cold and hunger.
++ I mentioned the hired man and the slave ;; I mentioned the ditch
+?+ What is the circle view?
+= That you should side with the people closest to you first: family, then friends, then strangers.
++ I mentioned family or closeness ;; I compared it with the straight view
+?+ What did Confucius say?
+= That in his country fathers hide what sons do wrong, and sons do the same for fathers.
++ I mentioned hiding ;; I said that it works both ways
 ? What is Euthyphro’s first answer?
 = He says that holiness is what he is doing now: prosecuting anyone who does wrong, even his own father.
 + I said that it is prosecuting wrongdoers ;; I said that it includes his father
 ? What is ironic about Socrates asking to be Euthyphro’s pupil?
 = Socrates doesn’t really think that Euthyphro is wise. He pretends to want lessons so that he can show that Euthyphro doesn’t know.
 + I said that Socrates doesn’t mean it ;; I said what he is really doing
+?+ Why is it odd to compare your father to Kronos?
+= Kronos swallowed his children. Euthyphro’s father only left a killer in a ditch, so it’s a very harsh comparison.
++ I said what Kronos did ;; I said why it isn’t the same
+?+ What was the peplos?
+= A robe carried in a procession up to Athena’s temple at the Panathenaic festival. It showed the war of the gods and giants.
++ I said that it was a robe for Athena ;; I mentioned the festival or the picture
+?+ Retell one joke from Holbo’s version of the gigantomachy.
+= _For example:_ Athena beat a giant by throwing Sicily on him, so she probably had the advantage of surprise.
++ I retold a joke ;; I gave a detail
 ? Why don’t the myths help Euthyphro decide what to do?
 = The stories show gods fighting, but they don’t say how to judge a hard case. They are exciting pictures, not reasons.
 + I said that they only show fighting or spectacle ;; I said that they don’t help with a hard case
+?+ Robert Graves called the gigantomachy more like “popular fiction than myth” (Holbo p. 92). Is that a problem for Euthyphro?
+= Yes. He uses these stories as proof of how to behave. If they are only exciting fiction, they can’t show him what is right.
++ I gave a view ;; I said how he uses the stories
 ? Why are myths good at simple lessons but bad at hard cases?
 = A myth can show clearly that murder is bad and is punished. But it can’t tell you if leaving a man in a ditch while you wait for advice is murder.
 + I said what simple lesson a myth can teach ;; I gave a hard case that it can’t solve
@@ -251,18 +614,54 @@ quiz What did Sartre’s young man have to choose between? | The Resistance and 
 ? When do examples work, and when don’t they?
 = They work when people agree, as with chairs. They don’t work when people keep fighting about which things count, as with what is holy.
 + I said when they work ;; I said when they don’t
+?+ Source B: what does Socrates want to be able to do with the “standard”?
+= To measure any action by it, his own or anyone else’s, and say whether it is holy or not.
++ I mentioned measuring actions ;; I said that it works for everyone
+?+ What would the Hosionotron do?
+= Sort everything in the universe into two piles: holy and not holy.
++ I mentioned sorting ;; I named the two piles
+?+ Why does Euthyphro think he is a working Euthyphrobot?
+= He says that he is an expert on holiness and can always tell what is holy. If he weren’t sure, he wouldn’t prosecute his own father.
++ I said that he is sure of himself ;; I used the case against his father
+?+ How are YOU a sorting machine?
+= _For example:_ I decide every day what is fair or unfair, such as when somebody pushes in front in a queue.
++ I gave an example ;; I said what I sort things into
+?+ Input
+= Anything at all: a person, an action, an idea, a day of the week.
++ I gave one example ;; I gave a second
+?+ Test
+= Does it have property Y, which every holy thing has? _For example:_ is it loved by the gods?
++ I mentioned property Y ;; I suggested what Y could be
+?+ Output
+= A light: HOLY or UNHOLY.
++ I gave both answers ;; I said how the test decides
+?+ Put “prosecuting your father” into the Hosionotron. What test would it need?
+= _For example:_ “Is it just?” or “Do all the gods love it?” Different tests could give different answers.
++ I suggested a test ;; I said what problem it could have
 ? How is ELIZA like Socrates? How is it different?
 = ELIZA turns every question back on you and never gives an answer of its own, like Socrates. But it doesn’t understand you or look for contradictions, and Socrates does.
 + I gave a way that they are alike ;; I gave a difference
 ? Why does definition 1 fail?
 = The gods disagree. If Zeus loves something and Kronos hates it, the same act is holy and unholy at once.
 + I said that the gods disagree ;; I said that this makes a contradiction
+?+ How does definition 2 try to fix it?
+= It says what _all_ the gods love, so the gods can’t disagree about it.
++ I mentioned “all the gods” ;; I said which problem this fixes
 ? Why doesn’t definition 2 settle Euthyphro’s case?
 = All the gods may agree that murder is bad. But the question is whether his father is a murderer, and the gods might not agree about that.
 + I said what the gods agree on ;; I said that the real question is about his father
 ? Sources C and D: what one word changes between the definitions, and why?
 = “All” is added. It is meant to remove the problem of gods who disagree with each other.
 + I named the word “all” ;; I said what problem it is meant to fix
+?+ Give one thing examples can do and one thing they can’t.
+= They can show you what someone means by a word. They can’t tell you what all the examples share, or decide a new case.
++ I gave what they can do ;; I gave what they can’t do
+?+ Which of Euthyphro’s answers came closest? Why?
+= _For example:_ What all the gods love, because it is a rule for every case and doesn’t contradict itself. But it still doesn’t say why.
++ I chose an answer ;; I gave a reason
+?+ Your judgement in one sentence.
+= _For example:_ Examples are a good start, but we need to know what they have in common.
++ I gave a view ;; I gave a reason
 quiz What did Zeus do to his father, Kronos? | He tied him up | He healed him ;; He made him king ;; He gave him a robe | Euthyphro uses it as an example to follow. | Do as Zeus did
 quiz What was the _peplos_? | A robe for Athena | A ship for Poseidon ;; A crown for Zeus ;; A torch race | It was carried up to the Acropolis. | The robe and the giants
 quiz What was shown on the robe? | Gods fighting giants | Athena’s birth ;; The Trojan War ;; The trial of Orestes | It is called the gigantomachy. | The robe and the giants
@@ -273,9 +672,27 @@ quiz What is definition 1 of holiness? | What the gods love | What all people lo
 quiz What did “piety” once mean? | Duty to gods and family | Skill in speaking ;; Fear of the dead ;; Love of money | Filial piety is respect for parents. | Do as Zeus did
 
 === 1.3
+?+ What was on the peplos?
+= The gigantomachy: the war of the gods and the giants.
++ I named the war ;; I remembered a detail
+?+ What is a Hosionotron?
+= Holbo’s imaginary machine that sorts everything into holy and unholy.
++ I said that it sorts things ;; I named the two piles
+?+ Definition 1?
+= Holy is what the gods love, and unholy is what they hate.
++ I gave holy ;; I gave unholy
+?+ Why did definition 1 fail?
+= The gods disagree, so the same thing would be holy and unholy at once.
++ I said that the gods disagree ;; I gave the contradiction
 ? State Socrates’ question in your own words.
 = Do the gods love holy things because those things are already holy? Or are they holy only because the gods love them?
 + I gave the first half ;; I gave the second half
+?+ Why is it called “Euthyphro’s” dilemma?
+= He wants to show that he is right by doing what Zeus would do. So he has to say why Zeus is right.
++ I mentioned copying Zeus ;; I said what question this brings up
+?+ What is a horn of a dilemma?
+= One of the two choices in a dilemma. Like a bull’s horns, each one hurts you.
++ I said that it’s one of two choices ;; I said that both are bad
 ? What does “WWZD” mean, and why is it a problem for Euthyphro?
 = It means “What Would Zeus Do?” If Zeus only follows what is already right, Euthyphro should find out what is right himself. If Zeus decides what is right, there may be no reason behind it.
 + I explained WWZD ;; I explained why it doesn’t solve his problem
@@ -285,24 +702,54 @@ quiz What did “piety” once mean? | Duty to gods and family | Skill in speaki
 ? Why does horn 1 make Euthyphro unnecessary?
 = If goodness doesn’t depend on the gods, anyone can work it out by thinking. We don’t need a religious expert to tell us.
 + I said that goodness is separate from the gods ;; I said that we can work it out ourselves
+?+ What are the begging priests selling?
+= Forgiveness for crimes, or curses on your enemies, for a good price.
++ I mentioned forgiveness ;; I mentioned curses
 ? What is divine command theory?
 = It is the idea that something is right only because God, or the gods, command it.
 + I said that it is about right and wrong ;; I said that it is right because God commands it
+?+ Explain the “have it in right” joke.
+= People choose things because they like them. For the gods in horn 2, liking a thing makes it right, as if “right” were only a colour that you pick.
++ I said how gods and people differ ;; I said what this does to “right”
 ? Why would horn 2 make ethics arbitrary?
 = If the gods simply choose, then murder could become right if Zeus changed his mind one morning. There would be no reason for right and wrong.
 + I said that the gods could choose anything ;; I said that there would be no reason behind it
+?+ Holbo p. 98: could Zeus make murder right? What would follow if he could?
+= If he only sees what is right, he can’t change it. If he makes it right, he could, and then murder could be good tomorrow.
++ I explained one side ;; I explained the other side ;; I said what would follow
 ? Source B: does Zeus’ scale decide who deserves to die, or only who dies? Why does that matter?
 = It only shows who dies, not who deserves to. This matters because power over fate is not the same as being right.
 + I said that it only shows who dies ;; I said why this matters
+?+ Source C: which horn of the dilemma do the begging priests seem to believe in?
+= Horn 2. They think that wrong becomes all right if the gods can be made happy with sacrifices or charms.
++ I chose horn 2 ;; I gave a reason
+?+ Holbo p. 100: how is the Panathenaic festival like the begging priests?
+= Both try to please the gods with a gift. The festival gives Athena a robe, and the priests sell sacrifices.
++ I mentioned the festival ;; I mentioned the priests ;; I said what is the same
 ? What is the relationship between holiness and justice that Socrates suggests?
 = Holiness is a part of justice. Whatever is holy is just, but not everything that is just is holy.
 + I said that holiness is part of justice ;; I said that some justice is not about holiness
+?+ Give your own example of a justice question religion doesn’t answer.
+= _For example:_ Should everyone pay the same tax? Religion doesn’t tell us.
++ I gave a question ;; I said that religion doesn’t answer it
+?+ Explain the joke about the ghost of the dead man.
+= Euthyphro rushes to help Zeus, but he forgets the dead man, who is the one who was really hurt.
++ I mentioned Zeus ;; I mentioned the dead man
+?+ Source D: if holiness is only part of justice, should Euthyphro’s case be about holiness at all?
+= _For example:_ Perhaps not. It’s about how a man was treated, so it belongs to the part of justice that is about people.
++ I gave a view ;; I used the two parts of justice
 ? Holbo p. 97: why might one God avoid the problem of the gods disagreeing?
 = One God can’t disagree with himself, so the same act would never be loved and hated at once. But the dilemma would still be there.
 + I said that one God can’t disagree with himself ;; I linked it to the first definition
 ? Give the strongest argument for horn 1.
 = We can give reasons why murder is wrong, such as the harm it does, and these make sense even if we never mention the gods.
 + I said that reasons can be given ;; I said that they don’t need the gods
+?+ Give the strongest argument for horn 2.
+= _For example:_ It’s simple. If the gods made everything, they can also make the rules, and nobody can argue.
++ I gave an argument ;; I can explain it
+?+ Your judgement in one sentence.
+= _For example:_ I think that the gods love it because it is good. Otherwise anything at all could be called good.
++ I chose a side ;; I gave a reason
 quiz What is a dilemma? | A choice where both sides cause trouble | A question with no words ;; A proof in geometry ;; A story about bulls | It has two horns. | Chicken or egg?
 quiz What comes first in horn 1? | Goodness | The gods’ love ;; The law ;; The sacrifice | The gods just recognise it. | Horn 1: the gods love it because it is good
 quiz What comes first in horn 2? | The gods’ love | Goodness ;; Reason ;; The family | What God says, goes. | Horn 2: it is good because the gods love it
@@ -313,6 +760,18 @@ quiz Why was a murder case before the _archon basileus_? | Athens saw murder as 
 quiz What does Holbo say about the man in the ditch? | We should just care for him | Zeus should be asked first ;; He deserved to die ;; He is not important | We don’t care about murder only because Zeus does. | What do philosophers think?
 
 === 1.4
+?+ State the dilemma.
+= Do the gods love the holy because it is holy, or is it holy because they love it?
++ I gave the first side ;; I gave the second side
+?+ What is divine command theory?
+= What the gods command is right, just because they command it.
++ I explained it ;; I linked it with horn 2
+?+ Calculus answer key: which horn?
+= Horn 1. The answers are right on their own, and Zeus only knows them.
++ I said horn 1 ;; I gave a reason
+?+ Holiness is part of …?
+= Justice.
++ I said justice ;; I remembered which part: the part about the gods
 ? What is miasma?
 = It is religious pollution that comes mostly from blood. The Greeks thought that it was contagious and could hurt people who had done nothing.
 + I said that it is pollution ;; I said that it could spread to others
@@ -322,27 +781,72 @@ quiz What does Holbo say about the man in the ditch? | We should just care for h
 ? Give one guilty-but-not-polluted case and one polluted-but-not-guilty case.
 = A man who breaks a contract is guilty but not polluted. A new mother is polluted but not guilty.
 + I gave a guilty person who isn’t polluted ;; I gave a polluted person who isn’t guilty
+?+ Why did the Greeks hold murder trials in the open air?
+= Pollution spreads like an illness. Under one roof with the killer, everyone could catch it.
++ I said that miasma spreads ;; I mentioned being under one roof
+?+ What is Euthyphro’s third definition?
+= Holiness is care of the gods.
++ I gave the definition ;; I said how he explains it: prayer and sacrifice
 ? Why does Socrates call it a kind of trade?
 = We give sacrifices and the gods give us good things in return. That sounds like buying and selling.
 + I said what people give ;; I said what they get back
 ? Explain the onion heads story.
 = Jupiter asked for “heads”, and he meant human sacrifice. Numa gave him onion heads instead, so he kept to the words of the deal but not to its meaning. It shows people looking for loopholes.
 + I told the story ;; I said what it shows about trading with the gods
+?+ Source A: why would Euthyphro be uncomfortable calling holiness “business”?
+= It makes religion sound like shopping. The gods don’t need anything from us, so it isn’t a fair trade, and it makes them look greedy.
++ I gave a reason ;; I can explain it
+?+ What is a mantis in Greek?
+= A seer or soothsayer, someone who reads signs from the gods.
++ I said seer or soothsayer ;; I said what he does
 ? What shift did Waley see around 400 BCE?
 = Religion moved from reading signs and trading with the gods towards caring for people. If you look after people, the gods are nearly looked after too.
 + I described the older religion ;; I described the new idea
 ? What does Cloud Cuckooland show about the “trade” view of religion?
 = If the gods live on the smoke of sacrifices, humans or birds can cut them off and make them beg. So it is absurd to say that holiness is only trade.
 + I said that the gods could be cut off ;; I said why this makes the trade view look silly
+?+ Humans give
+= Prayers and sacrifices, such as the smoke that the gods live on in The Birds.
++ I mentioned prayers or sacrifices ;; I gave an example
+?+ Gods give
+= Good things and safety, such as no more lightning in the story of Numa.
++ I mentioned what the gods give ;; I gave an example
+?+ What goes wrong
+= People look for loopholes, like Numa’s onion heads, or cut the gods off, like the birds. Then it’s about winning, not about being good.
++ I gave an example ;; I said why it’s a problem
+?+ Why is a trade embargo on piety absurd?
+= If holiness were only trade, somebody could block it, as the birds block the smoke. But you can’t stop someone from being good by closing a road.
++ I used The Birds ;; I said why it’s silly
 ? What does “location, location, location” mean for Greek religion?
 = You didn’t need a holy book or a creed, but you did need an altar in a sacred place. Gods belonged to particular places, such as Athena’s different shrines.
 + I said that a sacred place mattered most ;; I gave an example or said what wasn’t needed
 ? Why does Euthyphro’s project come out arbitrary?
 = He takes a religion that is tied to places and families and tries to make it a rule for everyone. It ends up like the man who sides with anyone within 10 metres.
 + I said that his religion was local ;; I said that he tries to make it a rule for everyone
+?+ Apply the dilemma to a law or tradition you know.
+= _For example:_ Is it right to drive on the left because the law says so, or did we make the law because it’s right? Here the law makes it right, because either side would work.
++ I named a law or tradition ;; I asked both questions ;; I gave an answer
+?+ Is it right because it’s traditional, or traditional because it’s right? Use one example.
+= _For example:_ Taking your shoes off at the door. It’s traditional because it shows respect, so the reason comes first.
++ I gave a view ;; I gave an example
+?+ Which scholar card best explains why Euthyphro fails? Why?
+= _For example:_ Holbo p. 108: he can’t explain himself. Even if he is right, he doesn’t know why, and he hides this with stories.
++ I chose a card ;; I gave a reason
+?+ Holbo p. 108: is Euthyphro brave, foolish or showing off? Give one piece of evidence.
+= _For example:_ Showing off. He says that he understands holiness better than everyone else, but he can’t define it.
++ I chose one ;; I gave evidence
+?+ Waley says care of people comes before care of the gods. Would Euthyphro agree?
+= No. He keeps talking about the gods and pollution, not about the man who died in the ditch.
++ I gave a view ;; I gave evidence
+?+ Give one piece of evidence that Greek religion worked like a trade.
+= _For example:_ King Numa’s deal with Jupiter: no more lightning in exchange for “heads”.
++ I gave evidence ;; I said how it’s like a trade
 ? Give one piece of evidence that it was more than a trade.
 = _For example:_ Waley says that thinking was moving towards the care of people. Religion was also about purity and belonging to a place and a city, which you can’t buy.
 + I gave a piece of evidence ;; I said why it is more than trade
+?+ Your judgement in one sentence.
+= _For example:_ Partly. Sacrifice worked like a trade, but people also cared about purity and respect.
++ I gave a view ;; I gave a reason
 quiz What is the common thread in pollution? | Blood | Money ;; Lies ;; Water | New mothers and soldiers could be polluted too. | Guilt is catching? Like the flu?
 quiz What did Antiphon say men with unclean hands had done? | Sunk ships | Burned temples ;; Stolen sheep ;; Lost battles | Everybody on board died with them. | Guilt is catching? Like the flu?
 quiz What does definition 3 say holiness is? | Care of the gods | Fear of the gods ;; Love of truth ;; Skill in war | Socrates asks what kind of care it is. | Definition 3: care of the gods
@@ -353,6 +857,18 @@ quiz What were the three most important values, in Holbo’s joke? | Location, l
 quiz How does tradition feel from the inside? | Reasonable | Frightening ;; New ;; Unfair | From the outside it may look like a circle. | What do historians and philosophers think?
 
 === 1.5
+?+ What is miasma?
+= Pollution from spilled blood that spreads from one person to another.
++ I mentioned pollution or blood ;; I said that it spreads
+?+ What is a mantis?
+= A seer who reads signs from the gods, like Euthyphro.
++ I said seer ;; I named Euthyphro
+?+ Definition 3?
+= Holiness is care of the gods.
++ I gave the definition ;; I remembered how it ended: as a trade
+?+ What is Cloud Cuckooland?
+= The city in the sky in Aristophanes’ _The Birds_. It blocks the smoke of sacrifices.
++ I mentioned the city in the sky ;; I mentioned the smoke or The Birds
 ? How is Orestes’ situation like Euthyphro’s?
 = Both have to act against a parent who has killed someone. Orestes is told to treat his mother just as someone who has done wrong, and Euthyphro treats his father in the same way.
 + I said that both act against a parent ;; I said that both are asked to ignore the family tie
@@ -362,24 +878,57 @@ quiz How does tradition feel from the inside? | Reasonable | Frightening ;; New 
 ? Why can’t Zeus judge the case fairly?
 = He punished his own father, so he has too much at stake in a case about a child who acts against a parent.
 + I said what Zeus did to his father ;; I said that he can’t be neutral
+?+ Why won’t Athena decide the case alone?
+= She says that she has heard only half of the argument. The case matters to the whole city, so citizens should help to decide it.
++ I mentioned hearing both sides ;; I mentioned the citizens or jury
 ? What deal does Athena make with the Furies?
 = If they stop threatening the land, they will be honoured in Athens. They will protect marriages and children, and serve public justice instead of revenge.
 + I said what the Furies get ;; I said what they do in return
+?+ What is Holbo’s “punchline” about euthuphrones?
+= The new protectors of Athens are called euthuphrones, “straight-thinkers”. That is Euthyphro’s own name.
++ I gave the meaning ;; I linked it with Euthyphro
 ? Why is it important that Athena gives the decision to human jurors?
 = It means that people settle murder by listening and voting, and not by the gods or by family revenge. The decision belongs to the city.
 + I said that citizens decide ;; I said that it replaces revenge or the gods
+?+ How does the ending of the Oresteia “square the circle”?
+= The Furies stand for the circle of family revenge. At the end they serve public justice, which is the same for everyone, so circle and straight line are joined.
++ I explained the circle ;; I explained the straight line ;; I said how they join
 ? Give two reasons Euthyphro’s case would be hard to bring.
 = The death was on Naxos, which Athens no longer controlled, and it was years ago. The victim was not a citizen, so the main murder court wouldn’t hear it.
 + I gave one reason ;; I gave a second reason
 ? How does the trolley problem connect to “killing with one’s own hand”?
 = People feel that pushing a man is worse than flipping a switch, even if the result is the same. The father didn’t kill with his own hands, so was he guilty?
 + I explained the switch and the push ;; I linked it to the father
+?+ Why would the oaths rain miasma on the family whatever happened?
+= Both sides swear and call down doom on their family if they lie. Here both sides are the same family, so one of the oaths will hurt them.
++ I said what the oaths were ;; I said that both sides are one family
 ? What does Socrates mean by comparing the arguments to Daedalus’ statues?
 = Daedalus’ statues were so lifelike that they walked away. Euthyphro’s definitions won’t stay put either: each one moves as soon as they look at it closely.
 + I said what the statues did ;; I linked it to Euthyphro’s definitions
+?+ What kinds of sense experience wake up the mind, according to Republic?
+= Ones that contradict themselves: the same finger looks big next to one finger and small next to another.
++ I mentioned contradictions ;; I gave the finger or another example
 ? How does Holbo connect Euthyphro to the Cave?
 = Euthyphro sees holiness and justice as one thing, so his ideas seem to move, like shadows on the wall. If he turned round, he could begin to see them clearly, but he rushes off.
 + I linked him to a prisoner ;; I said that he doesn’t turn round
+?+ Source A: whose fault does Euthyphro think it is that the arguments move?
+= Socrates’. He says that the arguments would have stayed still if it had been up to him.
++ I named Socrates ;; I gave Euthyphro’s reason
+?+ Holbo p. 122: why would even a philosopher struggle in the Athenian courts?
+= The system mixes reason with old religious ideas, such as oaths, pollution and even trials for stones.
++ I mentioned the mix ;; I gave an example
+?+ Holbo p. 127: what is the “emergency exit behind you”?
+= The answer may be behind you, so you have to turn around, like the prisoner in the Cave. Plato doesn’t tell you this.
++ I mentioned turning around ;; I linked it with the Cave or with Plato’s way of writing
+?+ Which scholar card best answers “can a city solve what the gods cannot”?
+= _For example:_ Holbo p. 116. In the _Oresteia_ the city’s court turns family revenge into fair justice, which the gods alone couldn’t do.
++ I chose a card ;; I gave a reason
+?+ How did Athens (in the Oresteia) solve the circle-versus-straight problem?
+= With a jury of citizens in place of family revenge. The Furies got a place of honour, so the old side wasn’t thrown away.
++ I mentioned the jury ;; I mentioned the Furies’ new place
+?+ Why couldn’t Euthyphro solve it with definitions?
+= His definitions kept going back to what the gods love. He also mixed up holiness and justice, so his ideas kept moving.
++ I gave a reason ;; I can explain it
 ? Plato never says whether Euthyphro was right. Why not?
 = Plato wants us to work it out ourselves. If he gave the answer, we would have an opinion but not know the reasons for it.
 + I said that we must think for ourselves ;; I explained why an answer wouldn’t be enough
@@ -393,12 +942,39 @@ quiz What wakes up the mind, in _Republic_? | Senses that contradict each other 
 quiz How does Euthyphro end the talk? | He says that he is in a hurry | He admits that he was wrong ;; He hits Socrates ;; He drops the case | “Another time, Socrates.” | Primary sources: statues that walk
 
 === 2.1
+?+ What is Euthyphro’s Dilemma?
+= Is a thing holy because the gods love it, or do they love it because it is holy?
++ I gave one side ;; I gave the other side
+?+ What is miasma?
+= Pollution from spilled blood that can spread.
++ I mentioned pollution ;; I said that it spreads
+?+ Circle or straight: Euthyphro?
+= He thinks that he is straight, because he would prosecute even his father. But his rules come from local religion, so from outside he looks like a circle.
++ I said why he seems straight ;; I said why he may be a circle
+?+ How does Euthyphro leave?
+= He says that he is in a hurry and must go. The question is never answered.
++ I said that he rushes off ;; I said that there is no answer
+?+ Why does Holbo say Meno gives readers the most trouble?
+= It has a strange shape: virtue, then a geometry lesson, then virtue again, with hardly any signposts.
++ I mentioned the three parts ;; I mentioned the missing signposts
+?+ What three ways of getting virtue does Meno list?
+= By teaching, by practice or by nature.
++ I named two ;; I named the third
 ? Why is “success” a better translation than “virtue” for Meno?
 = _Aretē_ means excellence, and Meno wants to be highly effective and get ahead. “Virtue” makes us think only of being morally good.
 + I explained _aretē_ ;; I said what Meno wants
 ? Why does Socrates drag Meno round the whole bookshop?
 = If you want to be good at everything, you may need to know about everything. So he takes Meno through maths, religion, myth and philosophy too.
 + I said that success may need many kinds of knowledge ;; I named some of the subjects
+?+ Name a modern book, app or influencer that promises success. What does it promise?
+= _For example:_ A fitness influencer. They promise a perfect body and a happy life if you buy their plan.
++ I named one ;; I said what it promises
+?+ Can you learn success from a book? Give one reason for and one against.
+= For: a book can give you good habits from people who have done well. Against: reading isn’t doing, and what worked for one person may not work for you.
++ I gave a reason for ;; I gave a reason against
+?+ What did the sophists sell?
+= The skills to get ahead, above all how to speak and win arguments, for a fee.
++ I mentioned getting ahead or speaking ;; I mentioned the money
 ? What does Holbo mean by “not a brain of gold but a tongue of silver”?
 = Gorgias was not wise, but he could talk beautifully and answer any question. His skill was in speech, not in knowledge.
 + I said that he spoke well ;; I said that he wasn’t really wise
@@ -408,6 +984,12 @@ quiz How does Euthyphro end the talk? | He says that he is in a hurry | He admit
 ? Why might a sophist’s students care more about winning than being right?
 = People paid them for the skills to get ahead in the courts and the Assembly. There it was the winner who gained power, not the person who was right.
 + I said that they paid to get ahead ;; I said that winning brought the rewards
+?+ What did the real Meno become?
+= A general of Greek mercenaries who fought for the Persian prince Cyrus. He was tortured to death.
++ I said that he was a general ;; I said how he ended
+?+ What did Xenophon think of him?
+= He hated him. He said that Meno wanted money, power and honour and would do anything to get them.
++ I said that he didn’t like him ;; I gave a reason
 ? Why does knowing Meno’s fate change how we read the dialogue?
 = We know that he became a greedy general and came to a bad end. So when he asks how to get virtue, we wonder if he only wanted power.
 + I said what happened to him ;; I said how it changes what we think of his question
@@ -417,12 +999,27 @@ quiz How does Euthyphro end the talk? | He says that he is in a hurry | He admit
 ? Source C: why does Socrates say he must know what virtue IS before he knows what it is LIKE?
 = If you don’t know what a thing is, you can’t say what qualities it has. So he can’t say if virtue can be taught until he knows what it is.
 + I said that you must know the thing first ;; I linked it to teaching virtue
+?+ Holbo p. 202: why does Holbo call Meno’s fate a “black swan”?
+= A black swan is a big event that nobody expects but that looks obvious afterwards. Nobody could know how Meno would end, but now it seems to fit him.
++ I explained “black swan” ;; I linked it with Meno
 ? What is Haidt’s criticism of Plato, in your own words?
 = Haidt says that Plato gets human beings wrong. Plato thinks that reason should rule us, but people care more about how they look to others than about what is true.
 + I said that Haidt thinks Plato gets people wrong ;; I mentioned appearance or reputation
 ? How does Holbo defend Plato against Haidt?
 = Plato knew people like that very well. He wrote a whole dialogue about Meno and Anytus, who care about looking good and not about being good.
 + I said that Plato did understand such people ;; I used Meno or Anytus as evidence
+?+ What would Gorgias say? Give one reason.
+= Yes. He sold lessons for money, so he would say that success is a skill that you can pay to learn.
++ I gave his answer ;; I gave a reason
+?+ What would Socrates say? Give one reason.
+= No, or not yet. He would say that we can’t buy virtue or teach it when we don’t even know what it is.
++ I gave his answer ;; I gave a reason
+?+ Your judgement in one sentence.
+= _For example:_ You can buy advice, but you have to become a good person by yourself.
++ I gave a view ;; I gave a reason
+?+ Meno asked how virtue is acquired. What do you predict Socrates will ask first?
+= _For example:_ “What is virtue?”, because he asked Euthyphro the same kind of question about holiness.
++ I made a prediction ;; I gave a reason
 quiz What does Meno ask at the start? | Can virtue be taught? | What is holiness? ;; Who should rule? ;; Is the soul immortal? | He gives no warm-up. | Seven habits of highly effective Athenians
 quiz What does _aretē_ mean? | Excellence | Knowledge ;; Friendship ;; Justice | It is often translated as virtue. | Seven habits of highly effective Athenians
 quiz Who was Meno’s teacher? | Gorgias | Prodicus ;; Protagoras ;; Xenophon | He was the most famous sophist. | A tongue of silver
@@ -433,6 +1030,18 @@ quiz What does Haidt say people care about most? | Appearance and reputation | T
 quiz What does Holbo say _Meno_ is about? | Knowledge, especially half-knowledge | Geometry ;; Slavery ;; The Persian war | It is not mainly about virtue. | What do philosophers think?
 
 === 2.2
+?+ What does aretē mean?
+= Excellence, or success: being highly effective.
++ I gave a meaning ;; I said why “virtue” isn’t a perfect translation
+?+ Who taught Meno?
+= Gorgias, the famous sophist.
++ I named Gorgias ;; I remembered that he answered any question at all
+?+ What is an effluence?
+= Something that flows off an object into your eye, so that you see its colour.
++ I mentioned something that flows ;; I remembered why Meno loves the word
+?+ What became of Meno?
+= He became a general of Greek mercenaries and was tortured to death by the Persian king.
++ I said that he was a general ;; I said how he ended
 ? What do Meno and Anytus have in common?
 = They both think that they know it all, and they both think that nobody really knows anything about virtue.
 + I said that they think they know it all ;; I said that they think nobody really knows
@@ -442,12 +1051,27 @@ quiz What does Holbo say _Meno_ is about? | Knowledge, especially half-knowledge
 ? Why is admitting you could learn a threat to status?
 = If you can learn, then you must have been wrong or not known. Their status depends on looking effortlessly superior.
 + I said that learning means admitting you were wrong ;; I linked it to looking superior
+?+ Why can’t leaders “march into battle looking confused”?
+= Their status depends on looking sure of themselves. If a leader looks lost, his men won’t follow him.
++ I mentioned looking sure ;; I said what their followers would do
+?+ According to Carnegie, how do most people get their beliefs?
+= From suggestion, not from proof. Someone puts an idea in their head and they accept it.
++ I mentioned suggestion ;; I compared it with proof or reasoning
 ? What is the difference between being important and feeling important?
 = Being important is a fact about you. Feeling important is only how you see yourself, and anyone can sell you that.
 + I explained being important ;; I explained feeling important
 ? Explain the fishing advice. Would Socrates use it?
 = You use the bait that the fish likes, not what you like. So to persuade people, give them what they want. Socrates wouldn’t, because he wants people to find the truth and not just to be pleased.
 + I explained the advice ;; I said why Socrates wouldn’t use it
+?+ Carnegie says it is easy to believe and hard to doubt. Do you agree? Why?
+= _For example:_ Yes. It’s easy to believe a video that everyone shares, but it takes time to check if it’s true.
++ I gave a view ;; I gave an example
+?+ Why did Plato’s lecture on ‘The Good’ flop, according to the story?
+= The audience found the maths boring. He didn’t give them what they wanted, which was to feel important.
++ I mentioned the maths ;; I said what they wanted to hear
+?+ What two assumptions do Meno and Carnegie make?
+= Everyone already knows enough to live a good life. And no one really knows anything, because it’s all just belief.
++ I gave the first ;; I gave the second
 ? What is the difference between a knowledge gap and a belief gap?
 = A knowledge gap is when you don’t know something. A belief gap is when you have no opinion about it. People often don’t know, but they nearly always have an opinion.
 + I explained a knowledge gap ;; I explained a belief gap
@@ -457,12 +1081,42 @@ quiz What does Holbo say _Meno_ is about? | Knowledge, especially half-knowledge
 ? Why is guarding good boys “more carefully than gold” a silly idea?
 = It assumes that we could spot good boys just by looking. If we can’t, we don’t really know what virtue looks like.
 + I said that we can’t spot virtue on sight ;; I said what this shows about our knowledge
+?+ What is wrong with “all the children are above average”?
+= Not everyone can be above average. If all are, then the average goes up. Anytus’ claim about Athenian gentlemen is the same kind of mistake.
++ I said why it’s impossible ;; I linked it with Anytus
 ? What does Holbo mean by “half-knowing”?
 = We have some idea of what virtue is, and some of our beliefs are right, but others could be better. We are in the middle, not at zero.
 + I said that some beliefs are right ;; I said that some could be improved
+?+ When are definitions useful, and when are they a trick?
+= They are useful when the argument depends on what the thing is. They are a trick when you ask for every word only to win.
++ I said when they’re useful ;; I said when they’re a trick
+?+ Why does geometry seem a strange model for ethics?
+= Geometry has clear starting points that everyone accepts, and exact proofs. People don’t agree on where to start with right and wrong.
++ I described geometry ;; I said how ethics is different
 ? Source A: Anytus later helped prosecute Socrates. How does this line read differently knowing that?
 = It sounds like friendly advice, but it becomes a threat. Plato’s readers knew that Anytus would help to get Socrates killed.
 + I said that it becomes a threat ;; I said what Anytus did later
+?+ Why does Meno demand that Socrates define every word?
+= It’s a debating trick to win points. It takes the pressure off him, because he can’t define virtue himself.
++ I called it a trick ;; I said how it helps him
+?+ Which scholar card best describes Anytus? Explain.
+= _For example:_ Holbo p. 169: people never have a belief gap. Anytus is sure that sophists are bad, but he has never met one.
++ I chose a card ;; I used evidence about Anytus
+?+ Give one example of a belief gap from today.
+= A true belief gap is hard to find, because nearly everyone has an opinion. _For example:_ somebody who says “I haven’t read enough about that, so I have no view”.
++ I explained the idea ;; I gave an example
+?+ Give one reason from Holbo.
+= If you admit that you could learn, you admit that you could be wrong, and you might lose status.
++ I mentioned being wrong ;; I mentioned status
+?+ Give one example from everyday life.
+= _For example:_ A friend keeps arguing about directions even after we have driven past the same shop twice.
++ I gave an example ;; I said why the person wouldn’t admit it
+?+ Your judgement in one sentence.
+= _For example:_ It’s hard because we care more about looking clever than about being right.
++ I gave a view ;; I gave a reason
+?+ Holbo p. 170: what modest view does Holbo think even Meno could accept?
+= That we sort of know what virtue is, and some of our beliefs could be better.
++ I mentioned half-knowing ;; I said that our beliefs could improve
 quiz What do Meno and Anytus’ two views make together? | A double shield | A perfect proof ;; A sharp sword ;; A broken mirror | It blocks the idea that we could learn better. | Two shields
 quiz Where do most beliefs come from, says Carnegie? | Suggestion | Proof ;; Dreams ;; Maths | It is easy to believe and hard to doubt. | Fishing for people
 quiz What does Carnegie say people want above all? | A feeling of importance | A quiet life ;; A good education ;; A long holiday | He says a feeling, not being important. | Fishing for people
@@ -473,6 +1127,18 @@ quiz What is the trouble with defining every word? | You need more words to defi
 quiz What does Anytus tell Socrates to be? | Careful | Brave ;; Quiet for a year ;; Richer | He later helped to prosecute him. | Primary source: Anytus’ warning
 
 === 2.3
+?+ What is the double shield?
+= I know it all, and nobody really knows anything. Together they protect you from the idea that you could be wrong.
++ I gave both halves ;; I said what they protect you from
+?+ Carnegie’s fishing advice?
+= Use the worm that the fish wants, not the food that you like. So give people what they want.
++ I mentioned the fish and the worm ;; I said what it means for people
+?+ Knowledge gap or belief gap?
+= A knowledge gap means that you don’t know. A belief gap would mean that you have no opinion, and people never have that.
++ I explained the knowledge gap ;; I explained the belief gap
+?+ What did Anytus admit?
+= That he had never met a single sophist.
++ I gave his answer ;; I said why it’s a problem: he was sure that they were bad
 ? What is Meno’s first answer?
 = He says that there is a different virtue for each kind of person: a man runs the city, a woman runs the house, and a child, an old man and a slave each have their own.
 + I said that each kind of person has a different virtue ;; I gave an example
@@ -482,6 +1148,12 @@ quiz What does Anytus tell Socrates to be? | Careful | Brave ;; Quiet for a year
 ? What is the “Socratic fallacy”?
 = It is the mistake of thinking that you can’t know a thing unless you can define it. A child knows its mother without a definition.
 + I explained the mistake ;; I gave an example
+?+ How did you learn what a dog is: by definition or by examples?
+= _For example:_ By examples. People pointed at dogs and said the word, long before I could read a dictionary.
++ I chose one ;; I gave a reason
+?+ Give a word you can use but can’t define.
+= _For example:_ “Cool”. I know when something is cool, but I can’t say what all cool things share.
++ I gave a word ;; I said why it’s hard to define
 ? Why can’t one bee show you what all bees are like?
 = Any bee that you hold up is a queen, a worker or a drone, so it shows only one kind. What a bee is depends on how the whole hive works.
 + I said that there are different kinds ;; I said that it depends on the whole hive
@@ -491,18 +1163,54 @@ quiz What does Anytus tell Socrates to be? | Careful | Brave ;; Quiet for a year
 ? What is the difference between “how should the hive work?” and “how can I be queen?”
 = The first question asks what is good for everyone. The second only asks how I can get to the top.
 + I explained the first question ;; I explained the second question
+?+ Why does Meno forget about women, children and slaves?
+= When he pictures virtue, he sees powerful men like himself.
++ I said whom he pictures ;; I linked it with Meno himself
+?+ What does the elephant story suggest about how to study virtue?
+= Keep looking at real examples, share what you find and build up a picture. Don’t only argue about the word.
++ I mentioned looking at real things ;; I mentioned sharing
+?+ What did Seligman and Peterson find?
+= No single virtue was on every list, but six families were on nearly all: wisdom, courage, humanity, justice, temperance and transcendence.
++ I mentioned the six families ;; I named two of them
 ? Why does the “virtuous Nazi” suggest justice is special?
 = A Nazi could be clever, brave, loyal and self-controlled, but these make him worse, not better. The other virtues only count as good when they are joined to justice.
 + I said that he could have the other virtues ;; I said that justice makes them count
+?+ What does the blind men story suggest Socrates is doing wrong?
+= He argues about the meaning of the word and doesn’t go out to study real good people.
++ I said what he does ;; I said what he should do
 ? Why is “wanting good things” useless as a definition?
 = Everybody wants what they think is good, even people who do bad things. So it doesn’t tell us who has virtue.
 + I said that it is true of everyone ;; I said that it doesn’t pick out virtue
+?+ How does the lollies example seem to refute Socrates?
+= I know that the lollies are bad for me, and I still want them. So it seems that people do want bad things.
++ I explained the example ;; I said how it goes against Socrates
 ? Explain the rider and the elephant.
 = The rider is your conscious mind, and the elephant is the rest of it. You can’t argue with the elephant. It goes towards what it thinks is good, so the rider has to train it and steer.
 + I said what the rider is ;; I said what the elephant is ;; I said how they work together
+?+ Give your own example of wanting something bad while thinking it is good.
+= _For example:_ I stay up late on my phone because it feels like a good rest, but I’m tired the next day.
++ I gave an example ;; I said why it seemed good
+?+ What does the gunman’s note show?
+= Even a violent man thinks that he is kind. People who do bad things usually think that they are the good ones.
++ I said how he saw himself ;; I said what it shows about people
+?+ Who is the rider and who is the elephant when you hit snooze?
+= The rider is the part of me that knows I should get up. The elephant wants to stay in bed, and it usually wins.
++ I explained the rider ;; I explained the elephant
+?+ Wittgenstein or Socrates: who would agree you can know a bee without defining it?
+= Wittgenstein. He says that we can recognise members of a family without one feature that they all share.
++ I named Wittgenstein ;; I gave the reason
 ? Why does Holbo say virtue is an “ought” question?
 = Data can tell us how people behave and what they admire. It can’t tell us how we ought to live, and that is what we want to know about virtue.
 + I said what data can show ;; I said that virtue is about how we should live
+?+ Give one reason examples might be enough.
+= Children learn most words from examples, and they use them well.
++ I gave a reason ;; I can explain it
+?+ Give one reason we need a definition.
+= Without one we can’t decide hard cases, or see that Meno’s “power to rule” leaves out most people.
++ I gave a reason ;; I gave an example
+?+ Your judgement in one sentence.
+= _For example:_ We can start with examples, but we need to look for what they share, or anyone can call himself good.
++ I gave a view ;; I gave a reason
 quiz What does Socrates call Meno’s list of virtues? | A swarm | A hive of thieves ;; A flock ;; A forest | He asked for one and got many. | A swarm of virtues
 quiz What is a family resemblance? | Likeness with no single shared feature | A picture of your parents ;; A law about children ;; An exact copy | It is Wittgenstein’s idea. | A swarm of virtues
 quiz Whose lives fill the success shelf in bookshops? | Leaders like Steve Jobs | Followers ;; Farmers ;; Philosophers | Holbo compares them to queen bees. | Queens, drones and Steve Jobs
@@ -513,21 +1221,42 @@ quiz What is Meno’s third answer? | Wanting good things and getting them | Kno
 quiz What did Klein say about defining a bee? | You need a much bigger frame | It is easy ;; Only a queen can be defined ;; It takes one example | Perhaps the whole universe has to fit. | What do philosophers and psychologists think?
 
 === 2.4
+?+ Why the swarm of bees?
+= Socrates asked for one virtue and Meno gave him many kinds. A list of bees doesn’t tell you what a bee is.
++ I said what Meno did ;; I explained the bees
+?+ What is a family resemblance?
+= Things share some features, like a nose here and eyes there, but no one feature is in all of them.
++ I explained it ;; I named Wittgenstein or gave an example
+?+ Who are Seligman and Peterson?
+= Psychologists who started positive psychology and collected lists of virtues from many places.
++ I said who they were ;; I said what they collected
+?+ Rider and …?
+= Elephant.
++ I said elephant ;; I explained it: the elephant is the part of the mind that feels and wants
 ? Why does Meno compare Socrates to a stingray?
 = Talking to Socrates has numbed him, like the fish that numbs anyone who touches it. He used to give speeches about virtue, and now he can’t say what it is.
 + I said that the fish numbs people ;; I said that Meno can no longer answer
 ? State Meno’s Paradox in your own words.
 = If you already know something, you don’t need to search for it. If you don’t know it, you can’t search, because you won’t know what to look for. So searching seems impossible.
 + I gave the first half ;; I gave the second half
+?+ What is the “half-knowing” answer, and what is the problem with it?
+= You know a little already, so you can search and recognise the answer. But how can you half know a thing? It sounds like being half pregnant.
++ I explained half-knowing ;; I explained the problem
 ? Socrates says he numbs himself too. Why does that matter?
 = It shows that he isn’t tricking Meno. He is just as stuck, so they can search for the answer together.
 + I said that he is stuck too ;; I said that it isn’t a trick or that they can search together
 ? What is the theory of recollection?
 = The soul is immortal and has already seen everything. So what we call learning is really remembering what the soul knows.
 + I said that the soul has lived before ;; I said that learning is remembering
+?+ Where does Socrates say he heard it?
+= From priests and priestesses, and from the poet Pindar.
++ I named the priests and priestesses ;; I named Pindar
 ? Why might Socrates tell Meno a myth instead of giving an argument?
 = An argument would not have moved Meno, but people love to be let in on a mystery. It wakes him up and makes him want to go on searching.
 + I said that Meno would like it ;; I said that it keeps him searching
+?+ Source C: if all learning is recollection, what is a teacher for?
+= To help you remember by asking good questions, not to put new facts into your head.
++ I mentioned questions ;; I mentioned remembering
 ? Source D: what does Socrates say he WILL fight for?
 = He says that we will be better, braver and less helpless if we believe that we should search for what we don’t know.
 + I said that we should search for what we don’t know ;; I said that it makes us better or braver
@@ -540,9 +1269,45 @@ quiz What did Klein say about defining a bee? | You need a much bigger frame | I
 ? What is the right answer, and why is it surprising?
 = It is the diagonal of the first square. It is surprising because its length is √8, a number that you can’t write as a fraction.
 + I said the diagonal ;; I said why it is surprising
+?+ Confident and wrong
+= He is sure that a side of 4 feet is right. Meno was just as sure when he gave his first answers about virtue.
++ I said how the boy feels ;; I linked it with Meno
+?+ Stuck (stingray!)
+= He is numb and knows that he doesn’t know. Meno feels the same when he calls Socrates a stingray, but he complains, and the boy keeps going.
++ I said how the boy feels ;; I linked it with Meno
+?+ Discovers
+= He sees that the square on the diagonal has an area of 8. Meno could also learn something if he kept searching.
++ I said what the boy finds ;; I linked it with Meno
+?+ What is the minor flaw in the experiment?
+= It isn’t well controlled. Socrates says that he isn’t teaching, but he gives hints in his questions.
++ I said that it isn’t controlled ;; I mentioned the hints
 ? What is the fatal flaw?
 = Socrates says that what is true of geometry is true of every subject. But you can’t work out by thinking what will happen tomorrow.
 + I said that he applies it to every subject ;; I gave something that you can’t recollect
+?+ Explain the drunk under the streetlight.
+= He looks for his keys where the light is, not where he lost them. Plato looks at maths because it gives clear answers, not because virtue is like maths.
++ I explained the drunk ;; I linked it with Plato and maths
+?+ Is Socrates teaching the boy or not? Give one piece of evidence.
+= _For example:_ Partly. He asks “Doesn’t a line from corner to corner cut each of these squares in two?”, and that nearly gives the answer.
++ I gave a view ;; I gave evidence
+?+ What does the coin machine image mean?
+= If you put in one coin and ten come out, there were coins inside already. A few hints gave a lot of maths, so something was already in the boy.
++ I explained the machine ;; I linked it with the boy
+?+ Explain the emotional dog and its rational tail in one sentence.
+= We feel first, and then our reasons follow behind, the way a tail follows a dog.
++ I said that feeling comes first ;; I said what reason does
+?+ Source E: would Hobbes’ story support Plato or Haidt? Why?
+= Plato. Hobbes felt that it was impossible, but the proof changed his mind, so reason won over feeling.
++ I chose one ;; I gave a reason
+?+ Taleb says “we seem naturally inclined to Platonify”. What does he mean?
+= That we like to see perfect shapes and neat rules, even when real life is messy.
++ I mentioned neat shapes or rules ;; I said that the real world isn’t like that
+?+ Give the best evidence for recollection from the geometry lesson.
+= The boy had never studied geometry, but he found the answer with only a few questions.
++ I said that he had never learned it ;; I said how he got there
+?+ Your judgement in one sentence.
+= _For example:_ Not really. We don’t remember facts from another life, but we can work out some things with only our own reason.
++ I gave a view ;; I gave a reason
 quiz What does Meno say would happen to Socrates in another city? | He would be arrested as a wizard | He would be made king ;; He would become rich ;; He would be ignored | It is a hint of what is coming. | Numb and dumb
 quiz From whom has Socrates heard about the soul? | Priests and priestesses | Sophists ;; Slaves ;; Generals | The poet Pindar said it too. | Priests, priestesses and Persephone
 quiz What does Socrates say all learning is? | Recollection | Imitation ;; Practice ;; Luck | The soul has seen it all before. | Primary sources: recollection
@@ -553,6 +1318,18 @@ quiz Why does the drunk look under the streetlight? | The light is better there 
 quiz What comes first, in Haidt’s picture of the dog? | Feeling | Reasoning ;; Counting ;; Remembering | Reason is only the tail. | What do philosophers and psychologists think?
 
 === 2.5
+?+ What is Meno’s Paradox?
+= You can’t search for what you know, because you have it already. You can’t search for what you don’t know, because you won’t recognise it.
++ I gave the first half ;; I gave the second half
+?+ What is recollection?
+= That learning is remembering what the soul already knows from earlier lives.
++ I mentioned remembering ;; I mentioned the soul
+?+ Area of the boy’s new square?
+= 8 square feet. It is built on the diagonal of the first square.
++ I gave 8 ;; I mentioned the diagonal
+?+ What is the fatal flaw?
+= Socrates says that what is true of geometry is true of everything. But you can’t “remember” what will happen tomorrow.
++ I said what he claims ;; I said why it’s wrong
 ? Why is mindfulness the only thing that is always good?
 = Courage, wealth or a quick mind can all be used badly. Mindfulness means being guided the right way by reason, so it can’t be used badly.
 + I said that other qualities can be used badly ;; I said why mindfulness can’t
@@ -571,18 +1348,60 @@ quiz What comes first, in Haidt’s picture of the dog? | Feeling | Reasoning ;;
 ? What does the coin-flipping example show?
 = If enough people flip coins, some will keep winning by chance and think that they have a skill. A lucky guess can look like knowledge, but it won’t last.
 + I explained the example ;; I said that luck can look like knowledge
+?+ Why are true beliefs as good as knowledge for getting to Larissa?
+= Both take you to the right place. For one journey it makes no difference why you turned left.
++ I said that both get you there ;; I gave a reason
+?+ Where did we meet Daedalus’ statues before? What did they mean then?
+= In _Euthyphro_. There Euthyphro’s arguments kept moving and wouldn’t stay still.
++ I named Euthyphro ;; I said what they meant there
 ? Why is “Leadership for Dummies” both anti-Platonic and Socratic?
 = It sounds as if you can be a leader without being wise, which Plato would hate. But admitting that you are a dummy is knowing that you don’t know, which is what Socrates did.
 + I said why Plato would hate it ;; I said why it is like Socrates
+?+ What is a black swan?
+= A big event that nobody expects, but that looks obvious afterwards.
++ I said that it’s unexpected ;; I said how it looks afterwards
+?+ Compare how Meno, Taleb and Plato respond to an unpredictable world.
+= Meno: enjoy today, because nobody knows better. Taleb: be careful and spread your risks. Plato: look for the deeper reasons, so that you don’t need luck.
++ I gave two of them ;; I gave the third
+?+ Was Meno a good general or a lucky one? What would Socrates say?
+= _For example:_ Lucky, for a time. Socrates would say that he never knew why he succeeded, so it couldn’t last.
++ I gave a view ;; I said what Socrates would say
+?+ Why would “Obedience for Dummies” never sell?
+= Everyone wants to feel like a leader. Nobody wants to be told that they are a follower, although most of us are.
++ I mentioned wanting to lead ;; I mentioned status or feeling important
 ? Why does the slave boy matter to Holbo?
 = The boy has a mind as good as anyone’s, but he is owned, and nobody in the dialogue thinks that this is wrong. It shows that people can be blind to a terrible wrong.
 + I said that he is clever but owned ;; I said that nobody notices the problem
+?+ How might we be wrong in the way the Greeks were wrong?
+= _For example:_ We may think that the way we treat animals or make cheap clothes is normal, and people later may be shocked.
++ I gave an example ;; I said why we don’t see it now
 ? What is the difference between “how can I get ahead?” and “what is a good society?”
 = The first question is only about my own success. The second is about everyone, and Meno never asks it.
 + I explained the first question ;; I explained the second question
+?+ Is Plato making a point by putting a slave boy in the dialogue? Give one reason for and against.
+= For: the boy learns as well as anyone, so readers may ask why he is a slave. Against: nobody in the dialogue says that slavery is a problem.
++ I gave a reason for ;; I gave a reason against
+?+ Why does Holbo doubt we are just “smarter” than the Greeks?
+= Their minds were as good as ours, and “slavery is wrong” isn’t as hard as higher maths. So we could be blind to something too.
++ I said that they weren’t stupid ;; I said what it means for us
+?+ Holbo p. 205: what does “the perfect the enemy of the good” mean here?
+= Plato wants perfect knowledge. If we accept nothing less, we may throw away true beliefs that are good enough to live by.
++ I explained the phrase ;; I linked it with Plato
+?+ Give a modern example of a personal trouble that is really a public issue.
+= _For example:_ Not being able to afford a house. It feels like your own failure, but prices are too high for a whole generation.
++ I gave an example ;; I said why it’s a public issue
+?+ When is a true belief just as good as knowledge?
+= When you only need the right result once, such as finding the road to Larissa.
++ I said when ;; I gave an example
 ? Why is knowledge still worth more?
 = You can guess right, but you can’t keep guessing right. Knowledge lasts, because you can explain the reason, so you won’t be talked out of it.
 + I said that true belief doesn’t last ;; I said that knowledge has a reason behind it
+?+ So: can virtue be taught? Your answer in one sentence.
+= _For example:_ Partly: a teacher can help you to think, but you have to want to be good.
++ I gave a view ;; I gave a reason
+?+ What question would you ask Meno if you met him?
+= _For example:_ “If you could be good but never famous, would you still want it?”
++ I wrote a question ;; I can say why I chose it
 quiz How does Holbo translate _phronēsis_? | Mindfulness | Success ;; Memory ;; Good luck | It means wise, steady attention. | Why can’t good fathers teach their sons?
 quiz Whose sons does Socrates talk about? | Themistocles’ and Pericles’ | Gorgias’ and Meno’s ;; Plato’s and Socrates’ ;; Zeus’ and Apollo’s | The sons turned out ordinary. | Why can’t good fathers teach their sons?
 quiz What did Socrates imagine two people finding? | The road to Larissa | A lost statue ;; The way out of the Cave ;; A hidden spring | One of them only guesses. | The road to Larissa
@@ -593,9 +1412,24 @@ quiz How do great men get virtue, at the end of the dialogue? | As a gift from t
 quiz What did C. Wright Mills say many personal troubles are? | Public issues | Bad luck ;; Our own fault ;; Punishments | You can’t solve them alone. | What do philosophers think?
 
 === 3.1
+?+ What is Meno’s Paradox?
+= How can you search for something if you don’t know what it is? And if you know it, why search?
++ I gave one half ;; I gave the other half
+?+ What is recollection?
+= Learning is remembering what the soul already knows.
++ I mentioned remembering ;; I mentioned the soul
+?+ True belief vs knowledge?
+= A true belief is right, but you can’t say why and it may run away. Knowledge is tied down by the reason.
++ I explained true belief ;; I explained knowledge
+?+ What is a black swan?
+= A big event that nobody expected and that looks obvious afterwards.
++ I said that it’s unexpected ;; I said how it looks afterwards
 ? What does politeia mean, and why is “Republic” misleading?
 = It means something like the constitution, or political matters. “Republic” makes us think of elected leaders and checks and balances, and Plato wanted neither.
 + I explained _politeia_ ;; I said why our word is misleading
+?+ Why would Plato not want elected representatives?
+= He thought that people who really know should rule. Voters choose whoever they like, not the wisest person.
++ I said who he thought should rule ;; I said what is wrong with voting for him
 ? What is Mill’s “king of the vultures” problem?
 = People need a strong ruler to protect them from smaller enemies. But he may attack them himself, like a king of the vultures who eats the flock.
 + I said that people need a protector ;; I said that the protector is dangerous too
@@ -605,24 +1439,63 @@ quiz What did C. Wright Mills say many personal troubles are? | Public issues | 
 ? Why doesn’t Plato trust checks and balances?
 = He saw a democratic jury put Socrates to death. He thinks that a healthy city comes from knowing what is right, not from enemies who balance each other.
 + I mentioned the trial of Socrates ;; I said that he wants knowledge to rule
+?+ Give a modern example of “boxing gloves” in politics.
+= _For example:_ Leaders who argue in Parliament under the Speaker’s rules and accept the result of an election.
++ I gave an example ;; I said how it keeps the fight safe
+?+ Why did the trial of Socrates make Plato distrust democracy?
+= A jury of 500 ordinary citizens voted to kill the man whom he thought was the best. So the majority could be terribly wrong.
++ I mentioned the jury ;; I said what it showed Plato
+?+ Why is “going down” to the Piraeus a big deal?
+= It’s about a 9 km walk to the port, a place full of democrats and foreigners. It also makes us think of the Cave, where the philosopher goes down into the dark.
++ I gave a reason ;; I gave a second reason
 ? Why might Athens have welcomed Bendis?
 = Athens wanted timber from Thrace for its ships. The port was also full of foreigners, and a festival for their goddess would please them.
 + I mentioned timber or ships ;; I mentioned the foreigners in the port
 ? What hypocrisy does Holbo point out?
 = Athens held a big party for a new foreign goddess, and then executed Socrates for bringing in new gods.
 + I mentioned the new goddess ;; I mentioned the charge against Socrates
+?+ Source A: what two reasons does Socrates give for going down to the port?
+= To pray to the goddess, and to see how they would hold the new festival.
++ I gave the prayers ;; I gave the festival
+?+ Is Socrates being forced to stay, or is it a joke? Explain.
+= _For example:_ It’s a joke between friends, who promise him a torch race and a party. But it also hints that people may later use real force on him.
++ I gave a view ;; I gave a reason
 ? What will happen to Cephalus, Polemarchus and Lysias?
 = Cephalus will die and the family will lose its money. Polemarchus will be executed under the Thirty. Lysias will escape into exile.
 + I said what happens to Cephalus ;; I said what happens to Polemarchus ;; I said what happens to Lysias
+?+ What does Holbo mean by “killing time before a time of killing”?
+= They talk about justice to pass the evening. But soon war and the Thirty Tyrants will kill some of the people in the room.
++ I explained the first half ;; I explained the second half
 ? How does “going down” link to the Cave?
 = The philosopher goes down into the dark, where people don’t want to hear him and may hurt him. The prisoner who returns to the Cave has the same danger.
 + I said that both go down into the dark ;; I mentioned the danger from the people there
+?+ How many years passed between the setting of Republic and its writing?
+= About 50 years, half a century.
++ I said about 50 years ;; I remembered what happened between: Athens lost the war
 ? Why might Plato set a dialogue about justice just before disaster?
 = His readers knew what would happen to these people. It makes the question urgent, because we see what a city without justice did to them.
 + I said that readers knew what was coming ;; I said how it makes the question matter more
+?+ Why might Plato leave himself out of the dialogue?
+= He was a small child then. It also lets him stay behind the scenes and keep his own opinion hidden.
++ I gave a reason ;; I gave a second reason
+?+ Who are the three heads of Holbo’s Cerberus?
+= Cephalus, Polemarchus and Thrasymachus.
++ I named two ;; I named the third
 ? Match each speaker to a part of the soul.
 = Cephalus is the head, Polemarchus is the heart, which loves honour, and Thrasymachus is the greedy belly.
 + I matched Cephalus ;; I matched Polemarchus ;; I matched Thrasymachus
+?+ Mill or Plato: who is right about how to deal with powerful rulers? Why?
+= _For example:_ Mill, because even wise rulers can become vultures, so we need laws that stop them.
++ I chose one ;; I gave a reason
+?+ How might the three heads of Cerberus foreshadow the rest of Republic?
+= They stand for head, heart and belly. Later _Republic_ divides the soul into the same three parts.
++ I named the three parts ;; I linked them with the soul later
+?+ Give one reason the time (just before disaster) matters.
+= Readers know that war, tyranny and executions are coming, so the talk about justice feels sad and urgent.
++ I said what is coming ;; I said how it changes the talk
+?+ Give one reason the place (the port) matters.
+= The port was full of foreigners, traders and democrats, so many ideas about justice met there.
++ I described the port ;; I said why it matters
 quiz What was the Piraeus? | The port of Athens | A temple of Athena ;; A law court ;; A river in Thrace | It was about 9 km from the city. | Yesterday I went down to the Piraeus
 quiz Who was Bendis? | A goddess from Thrace | Cephalus’ wife ;; A priestess at Delphi ;; A Spartan queen | Athens had just welcomed her. | Yesterday I went down to the Piraeus
 quiz Who are Glaucon and Adeimantus? | Plato’s older brothers | Cephalus’ sons ;; Sophists from Sicily ;; Two of the Thirty | Plato himself is absent. | Night is falling
@@ -633,12 +1506,33 @@ quiz Who wrote about the king of the vultures? | J. S. Mill | Cicero ;; Holbo ;;
 quiz Who should rule, for Plato? | Philosophers | The richest men ;; Elected leaders ;; Generals | He wanted rule by knowledge. | The wrong title
 
 === 3.2
+?+ What does politeia mean?
+= The constitution, citizenship or political matters.
++ I gave a meaning ;; I said why “Republic” isn’t a good title
+?+ Who is Bendis?
+= A goddess from Thrace whom Athens had just welcomed officially.
++ I said that she was a goddess ;; I mentioned Thrace
+?+ What happens to Polemarchus?
+= He is executed on trumped-up charges under the Thirty Tyrants.
++ I said that he is executed ;; I mentioned the Thirty Tyrants
+?+ Three heads of Cerberus?
+= Cephalus, Polemarchus and Thrasymachus.
++ I named two ;; I named the third
+?+ What did Sophocles say about growing old?
+= He was glad to be free from love and desire, like a slave who has escaped from a mad and cruel master.
++ I said that he was glad ;; I gave the picture of the master
 ? Why does Holbo think this line points to a divided soul?
 = If your desires are a master and you are the slave, then there is a better you and a worse you. That is the divided soul that Plato builds later.
 + I said that there are two parts of a person ;; I linked it to the divided soul
 ? What does Cephalus say money is good for?
 = It helps him not to cheat anyone, even by accident. He won’t die owing sacrifices to the gods or money to men.
 + I said that it stops him cheating ;; I said that he can pay what he owes
+?+ Source A: who is the “mad and furious master”?
+= Desire, above all sexual desire.
++ I named desire ;; I said why it’s like a master: it makes you do things
+?+ Why might money make it easier to be good?
+= _For example:_ If you have enough, you don’t need to cheat or steal, and you can pay what you owe.
++ I gave a reason ;; I gave an example
 ? What frightens Cephalus in old age?
 = He is afraid of punishment in Hades. He used to laugh at the stories, but now they torment him.
 + I said punishment in Hades ;; I said that he used to laugh at the stories
@@ -648,6 +1542,9 @@ quiz Who should rule, for Plato? | Philosophers | The richest men ;; Elected lea
 ? Explain the madman example in your own words.
 = A sane friend lends you his weapons, and then comes back mad and asks for them. You owe them to him, but it would be wrong to give them back.
 + I described the friend ;; I said that it would be wrong to give them back
+?+ Source B: would you give the weapons back? Why?
+= _For example:_ No. He could hurt himself or someone else. I would keep them until he was well again.
++ I gave a view ;; I gave a reason
 ? Why can’t “paying back what you owe” be the whole of justice?
 = Sometimes paying back does harm, as with the madman’s weapons. A definition has to be right in every case.
 + I gave a case where it does harm ;; I said that a definition must always work
@@ -657,12 +1554,45 @@ quiz Who should rule, for Plato? | Philosophers | The richest men ;; Elected lea
 ? How might Cephalus’ view slide into Thrasymachus’?
 = First justice is paying back money. Then it becomes payback, helping friends and hurting enemies. Then the strong use payback to get what they want, and call it just.
 + I started with paying debts ;; I mentioned payback ;; I ended with the strong
+?+ What did Solon do about debt?
+= He cancelled the debts and freed the farmers who had become slaves, but let the rich keep their wealth.
++ I mentioned cancelling debts ;; I mentioned freeing people or the rich
+?+ Give a modern example where “they borrowed the money” is used to justify harm.
+= _For example:_ A poor country has to cut its hospitals to pay back a loan that its old rulers took.
++ I gave an example ;; I said who is hurt
+?+ Was Solon a Cephalus or a Socrates? Explain.
+= _For example:_ More a Socrates, because he saw that paying every debt isn’t always just. But he also protected the rich, as Cephalus would like.
++ I gave a view ;; I gave a reason
 ? Why do Annas and Pappas think so little of Cephalus?
 = He follows the rules of his society comfortably but can’t explain them. Annas says that if he is shaken, he will have nothing left to believe in.
 + I said that he can’t explain his rules ;; I used Annas or Pappas
+?+ How is Alfred Nobel like Cephalus?
+= Both were rich foreigners who made weapons, cared a lot about paying debts and had dark thoughts about death.
++ I gave one thing ;; I gave a second thing
 ? Why might Cephalus keep his real thoughts to himself?
 = He was a metic, a foreigner who couldn’t vote. It could be dangerous for him to say what he thought about Athens.
 + I said that he was a foreigner ;; I said why speaking out could be risky
+?+ Is someone who follows the rules without thinking a good person? Why?
+= _For example:_ Partly. They do no harm when the rules are good, but if the rules are bad they won’t notice.
++ I gave a view ;; I gave a reason
+?+ Why did Nobel leave his money to prizes?
+= A newspaper printed his obituary by mistake and called him a “merchant of death”. He wanted to be remembered for something better.
++ I mentioned the newspaper ;; I said how he wanted to be remembered
+?+ Do you side with Annas and Pappas, or with Holbo, about Cephalus? Why?
+= _For example:_ Holbo, because a foreigner who couldn’t vote had good reason to hide his opinions. We can’t know that he had none.
++ I chose a side ;; I gave a reason
+?+ How could Graeber’s idea apply to Cephalus’ definition?
+= If justice is only paying debts, then a cruel lender looks just and the person who can’t pay looks bad.
++ I explained Graeber’s idea ;; I linked it with paying what you owe
+?+ Which scholar would Cephalus most like to read? Why?
+= _For example:_ Holbo, because he takes Cephalus seriously and doesn’t think that he is stupid.
++ I chose one ;; I gave a reason
+?+ Give one case where paying what you owe is unjust.
+= Giving weapons back to a friend who has gone mad.
++ I gave a case ;; I said why it’s unjust
+?+ Your judgement in one sentence.
+= _For example:_ Paying what you owe is usually right, but justice also asks what will happen to people.
++ I gave a view ;; I gave a reason
 quiz Which poet does Cephalus quote on old age? | Sophocles | Homer ;; Simonides ;; Hesiod | He was glad to be free of desire. | Escaped from a mad master
 quiz What did Cephalus make? | Shields | Swords ;; Ships ;; Robes | He ran a workshop in the Piraeus. | Bad dreams and shields
 quiz Where did Cephalus come from? | Syracuse | Sparta ;; Thrace ;; Corinth | Pericles had invited him. | Bad dreams and shields
@@ -673,18 +1603,45 @@ quiz What did Pappas call Cephalus? | A bourgeois philistine | A hidden genius ;
 quiz Why does Cephalus leave the talk? | To see to the sacrifices | To go to war ;; Because he is angry ;; To collect a debt | His son takes over the argument. | Empty shell, or hidden depths?
 
 === 3.3
+?+ What did Sophocles escape from?
+= Desire, his “mad and cruel master”.
++ I named desire ;; I remembered the picture of the slave and the master
+?+ What did Cephalus make?
+= Shields.
++ I said shields ;; I remembered why this matters: they stop harm
+?+ The madman example?
+= A friend lends you weapons, goes mad and wants them back. Giving them back would be wrong, so justice isn’t just paying what you owe.
++ I told the example ;; I said what it proves
+?+ Graeber’s garden party?
+= A lawyer said that countries must pay because they borrowed the money. Graeber saw that this was really about morality, not money.
++ I said what the lawyer said ;; I said what Graeber saw
 ? What is Polemarchus’ definition of justice?
 = Justice is helping your friends and harming your enemies.
 + I said helping friends ;; I said harming enemies
+?+ What is the talion?
+= Giving back the same as you got: an eye for an eye, a favour for a favour.
++ I explained it ;; I gave an example
 ? What is the point of Churchill’s zoo fable?
 = Everyone says that their own weapons are only for defence, and everyone else’s are dangerous. Talking about it makes them see each other as enemies.
 + I said that each animal defends its own weapons ;; I said that they end up as enemies
+?+ Give a modern example of “payback” in sport, school or politics.
+= _For example:_ A player fouls someone hard because that person fouled them earlier.
++ I gave an example ;; I said what is being paid back
+?+ Which animal in Churchill’s zoo is most like Polemarchus? Why?
+= _For example:_ The rhino. It says that its horns are only for defence, just as Polemarchus thinks that his fighting is for his friends.
++ I chose an animal ;; I gave a reason
 ? Why does Polemarchus’ definition make justice useless in peacetime?
 = If justice is helping friends and harming enemies, it is most useful in a fight. When there is no fight, there seems to be nothing for it to do.
 + I said that it is useful in war ;; I said that there is nothing for it to do in peace
+?+ Why does nobody in the Justice League have “justice powers”?
+= All their powers are for fighting. Justice isn’t a way to fight: you need it to decide who is right.
++ I said what their powers are for ;; I said how justice is different
 ? Why do we often get friends and enemies wrong?
 = We usually think that people are good because they are on our side, not because we have checked. So a friend may be bad and an enemy may be good.
 + I said that we judge by our own side ;; I said that we can be mistaken
+?+ How might a “justice sense” superpower work? Why is it hard to imagine?
+= _For example:_ It would tell you who is right in any quarrel. It’s hard to imagine because people don’t agree about what is just.
++ I said how it might work ;; I said why it’s hard to imagine
 ? Explain the horse and musician argument in your own words.
 = If you harm a horse, it becomes a worse horse, and if you harm a person, he becomes less just. A musician can’t use music to make people unmusical. So a just man can’t use justice to make people unjust.
 + I explained the horse ;; I explained the musician ;; I said what it means for justice
@@ -694,15 +1651,45 @@ quiz Why does Cephalus leave the talk? | To see to the sacrifices | To go to war
 ? Why was Archilochus’ poem dangerous in Sparta?
 = In a shield wall everyone is safe only if nobody runs. A poem that laughs about throwing away your shield could teach soldiers to think of themselves first.
 + I said that a shield wall needs everyone ;; I said what the poem might teach
+?+ Source B: is Socrates’ argument convincing? Give one reason.
+= _For example:_ Partly. Harming someone often makes them worse, but a fair punishment might teach them something.
++ I gave a view ;; I gave a reason
+?+ Is it ever right to harm an enemy? Give an example.
+= _For example:_ Yes, to stop someone who is attacking you or others. But not only to get revenge.
++ I gave a view ;; I gave an example
+?+ Why are bad people said to need a doctor, not a soldier?
+= A doctor makes people better, but a soldier only harms them. If someone is unjust, we should want them to become just.
++ I explained the doctor ;; I explained the soldier
 ? What is ethnocentrism?
 = It is seeing your own group as the centre of everything and judging all other groups by it.
 + I said that your own group is the centre ;; I said that others are judged by it
 ? Explain Reagan’s alien invasion idea.
 = If aliens attacked, all humans would be on the same side and forget their differences. It shows that people unite when they have an enemy.
 + I explained the idea ;; I said that a shared enemy unites people
+?+ Why does Holbo say the road leads to Thrasymachus?
+= If there are only friends and enemies and no fair judge, then nothing is left but strength. That is what Thrasymachus believes.
++ I mentioned friends and enemies ;; I linked it with strength
+?+ Source C: give a modern example of ethnocentrism.
+= _For example:_ Thinking that food from other countries is “weird” because it isn’t like ours.
++ I gave an example ;; I said how one group is made the centre
+?+ Does having enemies make a group more united? Give an example.
+= _For example:_ Yes. School houses that argue all year work together when they play against another school.
++ I gave a view ;; I gave an example
+?+ Would Sumner say Polemarchus can change? Why?
+= _For example:_ Not easily. For Sumner, loyalty inside the group and hatred outside it grow together, so he would have to change both.
++ I gave a view ;; I used Sumner’s idea
 ? How is Schmitt’s view different from Solon’s shield?
 = Solon stood between rich and poor as a fair judge and protected both. Schmitt says that there is no neutral judge, only friends and enemies.
 + I described Solon ;; I described Schmitt
+?+ Is Aristotle’s “political animal” more hopeful than Sumner’s view? Why?
+= Yes. Aristotle thinks that we are made to live together as citizens. For Sumner, our peace depends on having someone to hate.
++ I gave a view ;; I compared the two
+?+ Give the strongest reason for Polemarchus.
+= _For example:_ Loyalty matters. If nobody helped their friends or fought their enemies, a city couldn’t protect itself.
++ I gave a reason ;; I can explain it
+?+ Your judgement in one sentence.
+= _For example:_ Helping friends can be good, but harming people only makes the world less just.
++ I gave a view ;; I gave a reason
 quiz Which poet does Polemarchus quote? | Simonides | Sophocles ;; Tyrtaeus ;; Archilochus | Justice is giving each what is owed. | From shield to sword
 quiz What does _lex talionis_ mean in practice? | An eye for an eye | The strong rule ;; Never do harm ;; Pay your taxes | It is payback. | From shield to sword
 quiz What does the name Polemarchus mean? | War-lord | Peace-maker ;; Shield-maker ;; Straight-thinker | He thinks in terms of fighting. | Harming makes worse
@@ -713,9 +1700,30 @@ quiz Who coined the word ethnocentrism? | W. G. Sumner | Aristotle ;; Carl Schmi
 quiz What did Aristotle call man? | A political animal | A wild beast ;; A tribal hunter ;; A thinking machine | We are made to live as citizens. | Us and Them
 
 === 3.4
+?+ Polemarchus’ definition?
+= Helping your friends and harming your enemies.
++ I mentioned friends ;; I mentioned enemies
+?+ What is the talion?
+= Payback: an eye for an eye.
++ I said payback ;; I gave an example
+?+ Why never harm anyone?
+= Harming people makes them less just, and a just person can’t make others unjust.
++ I said what harm does ;; I linked it with being just
+?+ What is ethnocentrism?
+= Seeing your own group as the centre of everything and judging all others by it.
++ I mentioned your own group ;; I mentioned judging others
+?+ How does Thrasymachus enter the discussion?
+= He can’t hold back any longer and throws himself at them like a wild beast. He tells Socrates to stop his nonsense.
++ I mentioned the wild beast ;; I mentioned his anger
+?+ Why does he want to be paid?
+= He is a sophist, so he sells his wisdom. It also fits his idea that everyone looks after himself.
++ I said that he is a sophist ;; I linked it with his ideas
 ? Explain “go big or go home” in Thrasymachus’ terms.
 = Small crooks get caught and punished. But a tyrant who steals a whole city is called happy and blessed. So if you are unjust, do it completely.
 + I said what happens to small crooks ;; I said what happens to a tyrant
+?+ Sources A and B: how does the way Thrasymachus enters fit what he says?
+= He comes in like a beast that wants to eat them, and he says that justice is whatever helps the stronger. He acts out his own idea.
++ I used Source A ;; I used Source B ;; I linked them
 ? Why does every government call its own laws “just”?
 = Governments make laws that help themselves. If they call the laws “just”, people will think that it is right to obey.
 + I said that laws help the rulers ;; I said why they call them just
@@ -728,12 +1736,24 @@ quiz What did Aristotle call man? | A political animal | A wild beast ;; A triba
 ? Source C: who gains and who loses from justice, according to Thrasymachus?
 = The ruler, who is stronger, gains from it. The person who obeys loses.
 + I said that the ruler gains ;; I said that the person who obeys loses
+?+ How would a shepherd reply to Socrates’ craft analogy?
+= A shepherd does look after his sheep, but only so that he can sell or eat them. So caring for someone doesn’t prove that you do it for them.
++ I said why he looks after them ;; I said what it proves
 ? Summarise each of the four theories in a few words.
 = Conventionalism says that justice is what each city says it is. Naturalism says that the strong eat the weak. Egoism says to follow your own interest. Realism says that a perfect ruler always seeks power.
 + I explained conventionalism and naturalism ;; I explained egoism ;; I explained realism
+?+ In the nature documentary, what is justice for?
+= It’s a trick that the weak use so that the strong won’t eat them, like a harmless insect that looks poisonous.
++ I said that it’s a trick ;; I gave the insect or the weak
 ? What is the slide Holbo spots in Morgenthau?
 = He starts by saying how states do behave. Then he says that this is how they ought to behave, and that is a different claim.
 + I said how states do behave ;; I said that he moves to how they ought to behave
+?+ Which of the four theories do you find most convincing? Why?
+= _For example:_ Conventionalism, because laws really are different from place to place. But that doesn’t prove that they only help the strong.
++ I chose one ;; I gave a reason
+?+ What is wrong with justice being just a “trick”?
+= _For example:_ A trick only works if most people really believe in justice. So it doesn’t explain why they do.
++ I gave a problem ;; I can explain it
 ? What does the gang of thieves argument show?
 = Even thieves have to be fair to each other, or their plan fails. So injustice depends on some justice, and it can’t explain everything.
 + I said that thieves need some fairness ;; I said what this shows about injustice
@@ -743,6 +1763,30 @@ quiz What did Aristotle call man? | A political animal | A wild beast ;; A triba
 ? Why is Thrasymachus’ blush significant?
 = Blushing shows shame. He says that he doesn’t care about justice, but it seems that he does care about being shown to be wrong.
 + I said that it shows shame ;; I said how it doesn’t fit what he claims
+?+ Source D: what does the gang of thieves need, even to do wrong?
+= They need to be just to each other. If they hurt one another, they can’t do anything together.
++ I mentioned justice among themselves ;; I said what happens without it
+?+ Source E: why might Thrasymachus blush?
+= _For example:_ He has lost the argument in front of everyone, and he said that only winning matters. Or it was only the summer heat.
++ I gave a reason ;; I linked it with his ideas or gave a second reason
+?+ Which card best explains why Thrasymachus loses? Why?
+= _For example:_ Holbo p. 311. He shows how to use justice to get ahead, but not what justice is or why people have it.
++ I chose a card ;; I gave a reason
+?+ Is Thrasymachus a realist, or does he have an ideal too? Use the “perfect ruler”.
+= He has an ideal too. His ruler never makes mistakes, and no real ruler is like that.
++ I gave a view ;; I used the perfect ruler
+?+ Why does Holbo call Thrasymachus a “greedy bully” rather than a rebel?
+= A rebel fights for something better. Thrasymachus only wants more for himself, so for him it’s “pushing and shoving all the way down”.
++ I said what a rebel would want ;; I said what Thrasymachus wants
+?+ Does the Deioces story help Socrates or Thrasymachus more? Why?
+= _For example:_ Socrates. People wanted Deioces because fair judging is really worth something. But he only did it to get power, so Thrasymachus gets a point too.
++ I gave a view ;; I gave a reason ;; I gave the other side
+?+ Give Thrasymachus’ best piece of evidence.
+= Every government makes laws that help itself and then calls them just: democracies make democratic laws, tyrants make tyrannical ones.
++ I mentioned the laws ;; I gave an example
+?+ Your judgement in one sentence.
+= _For example:_ Power often decides the law, but we can still say that a law is unjust, so justice must be something more.
++ I gave a view ;; I gave a reason
 quiz What is justice, for Thrasymachus? | The advantage of the stronger | Paying your debts ;; Helping your friends ;; Harmony in the soul | He says so at 338c. | Primary sources: the beast and the claim
 quiz To what is Thrasymachus compared when he enters? | A wild beast | A sly fox ;; A gadfly ;; A stingray | He seems ready to tear them to pieces. | Like a wild beast
 quiz What does he want before he shares his wisdom? | Money | Wine ;; A promise ;; A vote | He is a sophist. | Like a wild beast
@@ -753,9 +1797,24 @@ quiz What does Thrasymachus do at 350d? | He blushes | He leaves ;; He laughs ;;
 quiz What does Holbo call Thrasymachus? | A greedy bully | A romantic rebel ;; A wise judge ;; A true friend | It is pushing and shoving all the way down. | What do philosophers think?
 
 === 3.5
+?+ Justice is the advantage of …?
+= The stronger.
++ I said the stronger ;; I remembered who said it: Thrasymachus
+?+ What is the shepherd point?
+= Shepherds fatten sheep for their own profit. Rulers look after people for the same reason.
++ I explained the shepherd ;; I linked it with rulers
+?+ Name two of the four theories.
+= Conventionalism, naturalism, egoism and realism: any two of these.
++ I named two ;; I can explain one of them
+?+ What did Thrasymachus do at 350d?
+= He blushed.
++ I said that he blushed ;; I remembered what he did afterwards: he sulked and said yes to everything
 ? Why does Socrates compare himself to a glutton?
 = A glutton grabs each new dish before he has finished the last. Socrates jumped to new questions about justice before he had found out what it is.
 + I explained the glutton ;; I said that he jumped to new questions
+?+ What does Socrates say he knows at the end of Book 1?
+= That he knows nothing at all. He doesn’t know what justice is, so he can’t say if it is a virtue or makes people happy.
++ I said “nothing at all” ;; I gave the reason
 ? What do Euthyphro, Meno and Republic 1 have in common?
 = Each one asks what something is: holiness, virtue or justice. Each one ends without an answer, but we know more about what we don’t know.
 + I said that each asks “what is X?” ;; I said that each ends without an answer
@@ -768,21 +1827,78 @@ quiz What does Holbo call Thrasymachus? | A greedy bully | A romantic rebel ;; A
 ? How can justice make people stronger?
 = People who are fair to each other can work together. One man can’t beat a lion, but many men together can.
 + I said that justice helps people work together ;; I used the lion or a similar example
+?+ Is justice really a deal made by the weak? Give one reason for and against.
+= For: weak people do need laws to protect them from the strong. Against: strong people also choose justice, because everyone can do more together.
++ I gave a reason for ;; I gave a reason against
+?+ Explain the lion example in your own words.
+= One man can’t beat a lion, but many can if they trust each other. So justice between people makes them strong.
++ I explained the lion ;; I linked it with justice
 ? Retell the Ring of Gyges in four steps.
 = A shepherd finds a gold ring in a hole made by an earthquake. He learns that it makes him invisible. He seduces the queen and kills the king. He makes himself tyrant.
 + I said how he found the ring ;; I said what it does ;; I said what he did with it
+?+ What would “visibility rings” do?
+= Everyone could see what you do and you couldn’t take the ring off. Crime would disappear and people would be very friendly.
++ I said how they work ;; I said what would happen
 ? Describe Glaucon’s two statues. Which would most people choose?
 = One is an unjust man whom everyone praises as just, and he is rich. The other is a just man who is falsely accused and tortured. Most people would probably choose the first, and _Republic_ has to show that they are wrong.
 + I described the unjust man ;; I described the just man ;; I said which one people would choose
+?+ Earthquake
+= The ground opens and the shepherd finds a dead giant with a gold ring. It suggests that a chance to do wrong can come to anyone.
++ I said what happens ;; I said what it suggests
+?+ The ring
+= He turns it and becomes invisible. It suggests that we behave because others can see us.
++ I said what happens ;; I said what it suggests
+?+ Tyrant
+= He seduces the queen, kills the king and takes power. It suggests that people do wrong when they can’t be caught.
++ I said what happens ;; I said what it suggests
+?+ What would you do with the Ring of Gyges? Be honest!
+= _For example:_ I would probably listen to what people say about me, and I would feel bad about it afterwards.
++ I gave an honest answer ;; I thought about whether it’s just
+?+ Would visibility rings make people just, or just careful?
+= _For example:_ Only careful. They would behave because people were watching, not because they wanted to be good.
++ I gave a view ;; I gave a reason
+?+ What are the three parts of the soul?
+= Reason (head), spirit (heart) and appetite (belly).
++ I named two ;; I named the third
 ? Describe the man, the lion and the many-headed beast.
 = They are three creatures in one human skin. The man is reason, the lion is spirit, and the many-headed beast is appetite, which grows a new head when you cut one off.
 + I explained the man ;; I explained the lion ;; I explained the beast
+?+ How does the “justify” button help explain the Greek idea of justice?
+= It makes both edges of the text even. The Greeks saw justice in the same way: everything evenly in its right place.
++ I explained the button ;; I linked it with order or balance
 ? Source C: who is the hawk most like in Book 1? Why?
 = Thrasymachus, because the hawk says that the stronger can do as it likes and the weak must put up with it.
 + I said Thrasymachus ;; I gave a reason from the source
+?+ Why is a person not like a page of type?
+= _For example:_ People have feelings and make choices. You can’t make them neat without hurting them.
++ I gave a reason ;; I can explain it
+?+ Which of Holbo’s three doubts about Plato’s answer is strongest? Why?
+= _For example:_ That order can still be unjust. A cruel city can be very well organised.
++ I chose a doubt ;; I gave a reason
+?+ Is the tyrant happy? Use Holbo p. 276.
+= Holbo thinks that he usually isn’t. Tyrants are often lonely, afraid, frustrated and angry.
++ I gave a view ;; I used Holbo’s words
+?+ How does Mills’ idea connect the soul and the city?
+= Private troubles often come from problems in society. So a healthy soul needs a healthy city, and the other way round.
++ I explained Mills’ idea ;; I linked soul and city
 ? What will Socrates have to prove to answer Glaucon?
 = He must show that being just is better for you, even if nobody sees it and you gain nothing. He has to show that the just man is happier than the unjust man.
 + I said that justice must be good in itself ;; I said that the just man must be happier
+?+ Do you think he can do it? Why or why not?
+= _For example:_ Perhaps not for everyone. He may show that tyrants are unhappy, but it’s harder to show that a good man who is tortured is happy.
++ I gave a view ;; I gave a reason
+?+ Give Glaucon’s best reason why most people would use the ring.
+= Most people are just only because they are afraid of being caught. With the ring there is nothing to fear.
++ I mentioned fear of being caught ;; I said what the ring changes
+?+ Give Socrates’ best reason why the just person is happier.
+= The just person’s soul is in harmony. The unjust person is ruled by his own beasts and is never at peace.
++ I mentioned harmony ;; I mentioned the beasts or the tyrant
+?+ Your judgement in one sentence.
+= _For example:_ I would like to say yes, because I have to live with myself, even if nobody else sees.
++ I gave a view ;; I gave a reason
+?+ What has studying Plato taught you about how we know things?
+= _For example:_ That being sure isn’t the same as knowing. You have to be able to say why.
++ I gave an idea ;; I linked it with Plato
 quiz What does Socrates say he knows at the end of Book 1? | Nothing at all | Everything about justice ;; Who will rule Athens ;; How to be happy | He never found out what justice is. | Primary source: the ending
 quiz What does the ring do? | It makes you invisible | It makes you wise ;; It makes you strong ;; It shows the future | You have to turn it. | The invisible shepherd
 quiz In which land does the shepherd live? | Lydia | Sparta ;; Thrace ;; Sicily | He finds the ring after an earthquake. | The invisible shepherd
