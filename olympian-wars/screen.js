@@ -1,0 +1,245 @@
+/* Olympian Wars: the screen for one person against computer players. All rules are in rules.js. */
+(() => {
+  const { GODS, COMMON, IDS } = OW, AI = OWPlayers, $ = id => document.getElementById(id), ME = 0, SAVE = 'olympian_wars_game';
+  const SHORT = { zeus: 'Kill a god', hera: '1 obol from 3 random players', poseidon: 'A player loses all their obols', hades: 'Bring back a fallen god', apollo: 'See 2 cards, may swap 1', hermes: 'A player misses a turn', dionysus: 'Swap a random card, take 1 obol', ares: 'Dice picks who loses a god', demeter: 'Take 3 obols', aphrodite: 'Take 2 obols from a player', athena: 'Block Zeus or Ares', hephaestus: 'Block losing obols', sacrifice: 'Collect 1 obol', offering: 'Swap a god with the deck', wrath: 'Destroy a god, no blocking' };
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  let g, names, table, hand, bubbles = {}, queue = [], timers = {}, win = '', beat = null, clock = null, run = 0, watching = false, busy = false;
+  const speed = () => +$('speed').value, obols = n => n + (n === 1 ? ' obol' : ' obols');
+  const nm = i => i === ME ? 'you' : names[i], Nm = i => i === ME ? 'You' : names[i], does = (i, a, b) => Nm(i) + ' ' + (i === ME ? a : b);
+  const list = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
+  const god = id => OW.card(id).name;
+
+  const temple = '<svg viewBox="0 0 34 30" fill="none" stroke="#35e0d2" stroke-width="2" aria-hidden="true"><path d="M3 11 17 3l14 8zM5 26h24M3 29h28M8 13v11M14 13v11M20 13v11M26 13v11"/></svg>';
+  function card(id, tag, attr) {
+    const c = OW.card(id), t = tag || 'div';
+    return `<${t} class="card" ${attr || ''}>${temple}<div class="txt"><h3 class="${c.name.length > 9 ? 'lo' : ''}"><span class="${c.name.length > 8 ? 'l' : ''}">${c.n ? c.n + '. ' : ''}${c.name}</span></h3><div class="ti">${c.title || 'Common card'}</div>${c.power ? `<div class="pw">${c.power}</div>` : ''}<div class="tx">${c.text}</div></div><img class="art" src="img/${id}.webp" alt=""></${t}>`;
+  }
+
+  /* ---------- the table ---------- */
+  function drawTable(hot) {
+    const v = g.view(ME), turn = v.phase === 'open' || v.phase === 'openCall' ? -1 : v.turn; hot = hot || [];
+    $('foes').innerHTML = table.map((p, i) => i === ME ? '' : `<div class="foe ${i === turn && !p.out ? 'turn' : ''} ${hot.includes(i) ? 'hit' : ''} ${p.out ? 'out' : ''}" title="${esc(AI.WHO[names[i]].about)}"><h3><span>${esc(names[i])}</span><span class="ob"><i></i>${p.obols}</span></h3>
+      <div class="minis">${'<div class="mini"></div>'.repeat(p.cards)}${p.down.map(d => `<div class="mini down"><img src="img/${d}.webp" alt=""><span class="${god(d).length > 8 ? 'lg' : ''}">${god(d)}</span></div>`).join('')}</div>
+      <div class="note">${p.out ? 'Out of the game' : bubbles[i] ? `<span class="say ${/bluff/i.test(bubbles[i]) ? 'red' : ''}">${bubbles[i]}</span>` : [p.skip ? 'Misses next turn' : '', p.shown.length ? 'Has shown <b>' + list(p.shown.map(god)) + '</b>' : ''].filter(Boolean).join('. ')}</div></div>`).join('');
+    const me = table[ME];
+    $('mine').className = (turn === ME && !me.out ? 'turn ' : '') + (hot.includes(ME) ? 'hit' : '');
+    $('mine').innerHTML = `<div class="me"><h3>You</h3><span class="ob"><i></i>${obols(me.obols)}</span><div class="note">${me.out ? 'Out of the game' : me.skip ? 'You miss your next turn' : bubbles[ME] ? `<span class="say">${bubbles[ME]}</span>` : me.shown.length ? 'Everyone has seen your ' + list(me.shown.map(god)) : 'Only you can see these'}</div></div>` + hand.map(h => card(h)).join('') + me.down.map(d => `<div class="fallen">${card(d)}</div>`).join('');
+  }
+  function stage(h) { $('stage').innerHTML = h; }
+  function log(t, cls) { const li = document.createElement('li'); li.innerHTML = t; if (cls) li.className = cls; $('log').prepend(li); }
+
+  /* ---------- what just happened: each event is [headline, seconds to show it, extra html] ---------- */
+  const against = t => t.length ? ' against ' + list(t.map(nm)) : '';
+  function tell(e) {
+    const c = e.god && OW.card(e.god);
+    switch (e.e) {
+      case 'claims': bubbles = {}; Object.keys(e.claims).forEach(i => { bubbles[i] = 'Claims ' + god(e.claims[i]); }); log('Opening claims: ' + Object.keys(e.claims).map(i => Nm(+i) + ' ' + god(e.claims[i])).join(', '), 't'); return ['The claims are in', 1.8, '<p>The lowest number leads, if nobody calls the bluff.</p>'];
+      case 'tie': log(`${list(e.who.map(Nm))} tie, so they claim a second god`, 't'); return [`${list(e.who.map(Nm))} tie`, 1.8, '<p>They must each claim a second god.</p>'];
+      case 'tieBroken': return [`Another tie. Fate picks ${nm(e.p)}`, 1.8];
+      case 'openAgain': return ['Every claim was a lie. Claim again!', 1.8];
+      case 'starts': bubbles = {}; log(does(e.p, 'lead', 'leads') + ' with ' + c.name); return [does(e.p, 'lead', 'leads') + ' with ' + c.name, 1.6];
+      case 'turn': bubbles = {}; return null;
+      case 'missed': log(does(e.p, 'miss', 'misses') + ' a turn', 't'); return [does(e.p, 'miss', 'misses') + ' a turn', 1.3, '<p>Hermes got in the way.</p>'];
+      case 'calls': bubbles = {}; bubbles[e.p] = 'Calls ' + c.name; log(`<b>${Nm(e.p)}</b> ${e.p ? 'calls' : 'call'} on <b>${c.name}</b>${against(e.targets)}`); return null;
+      case 'common': bubbles = {}; log(`<b>${Nm(e.p)}</b> ${e.p ? 'uses' : 'use'} ${god(e.id)}${e.target !== undefined ? ' against ' + nm(e.target) : ''}`); return [`${does(e.p, 'use', 'uses')} ${god(e.id)}`, e.p ? 1.7 : 1.1, `<div class="two">${card(e.id)}${e.target !== undefined ? `<div><p style="font-size:20px">Against ${nm(e.target)}. It can’t be blocked.</p></div>` : ''}</div>`];
+      case 'passes': bubbles[e.p] = 'Accepts'; return null;
+      case 'willBlock': bubbles[e.p] = 'Blocks with ' + c.name; return null;
+      case 'blocks': bubbles = {}; bubbles[e.p] = 'Claims ' + c.name; log(does(e.p, 'block', 'blocks') + ' with <b>' + c.name + '</b>'); return null;
+      case 'faceoff': bubbles = {}; bubbles[e.by] = 'Bluff!'; log(`${does(e.by, 'call', 'calls')} ${e.p === ME ? 'your' : names[e.p] + '’s'} bluff on ${c.name}: ${e.has ? 'it was <b>true</b>' : 'it was a <b>lie</b>'}`);
+        return [`${Nm(e.by)}: “Bluff!”`, 3.6, `<p style="font-size:20px">${e.p === ME ? 'Do you' : 'Does ' + names[e.p]} really have ${c.name}?</p><div class="flip"><div class="in"><div class="card back"></div><div class="f">${e.has ? card(e.god) : '<div class="card nope">A lie!</div>'}</div></div></div><p id="res" style="visibility:hidden"><b>${e.has ? `It was true. ${does(e.by, 'lose', 'loses')} a god.` : `No ${c.name}. ${does(e.p, 'lose', 'loses')} a god.`}</b></p>`];
+      case 'fails': log(c.name + ' does nothing', 't'); return null;
+      case 'pays': log(does(e.p, 'pay', 'pays') + ' ' + obols(e.n), 't'); return null;
+      case 'gain': return [`${does(e.p, 'take', 'takes')} ${obols(e.n)}`, 1.2];
+      case 'paid': log(`${does(e.p, 'lose', 'loses')} ${obols(e.n)} to ${nm(e.by)}`, 't'); return [`${does(e.p, 'pay', 'pays')} ${nm(e.by)} ${obols(e.n)}`, 1.2];
+      case 'washed': log(does(e.p, 'lose', 'loses') + ' ' + obols(e.n), 't'); return [`The tide takes ${obols(e.n)} from ${nm(e.p)}`, 1.6];
+      case 'skip': return [`${does(e.p, 'will miss your', 'will miss their')} next turn`, 1.4];
+      case 'swapped': log(`${Nm(e.by)} and ${nm(e.p)} swap a random god`, 't'); return e.by === ME || e.p === ME ? null : [`${Nm(e.by)} and ${nm(e.p)} swap a random god`, 1.5];
+      case 'swapGot': return e.to === ME ? [`You gave away ${god(e.gave)} and got ${god(e.got)}`, 2.6, card(e.got)] : null;
+      case 'drew': return e.to === ME ? [`You drew ${c.name}`, 2.2, card(e.god)] : null;
+      case 'risen': log(`${does(e.p, 'bring', 'brings')} back a god`); return [`${does(e.p, 'bring', 'brings')} back a fallen god`, 1.7, `<p>${c.name} is shuffled into the deck, and ${nm(e.p)} ${e.p ? 'draws' : 'draw'} a new card.</p>`];
+      case 'looks': return e.p === ME ? null : [`${names[e.p]} looks at the top two cards`, 1.2];
+      case 'looked': return e.p === ME ? null : [`${names[e.p]} may have swapped one`, 1.1];
+      case 'redirect': log(`Athena sends ${c.name} on to <b>${nm(e.to)}</b>`); return [`Athena sends ${c.name} on to ${nm(e.to)}!`, 2];
+      case 'blocked': log(c.name + ' blocks it', 't'); return [`${c.name} blocks it`, 1.3];
+      case 'lost': log(`<b>${Nm(e.p)}</b> ${e.p ? 'loses' : 'lose'} <b>${c.name}</b>`); return [`${does(e.p, 'lose', 'loses')} ${c.name}`, 1.9, `<div class="fallen" style="filter:grayscale(1) brightness(.7)">${card(e.god)}</div>`];
+      case 'out': log(`<b>${does(e.p, 'are', 'is')} out</b>`); return [`${does(e.p, 'are', 'is')} out of the game`, 1.8];
+    }
+    return null;
+  }
+
+  function pump() {
+    clearTimeout(beat); busy = true;
+    const id = run;
+    while (queue.length) {
+      const e = queue.shift(); if (e.to !== undefined && e.to !== ME) continue;
+      const t = tell(e); table = e.table;
+      if (['swapGot', 'drew'].includes(e.e) || (e.e === 'lost' && e.p === ME)) hand = g.view(ME).hand;
+      drawTable(e.e === 'lost' || e.e === 'out' ? [e.p] : []);
+      if (!t) continue;
+      Object.values(timers).forEach(clearTimeout); timers = {}; stopClock();   // nobody answers the next question until it is on the screen
+      stage(`<h2>${t[0]}</h2>${t[2] || ''}`);
+      if (e.e === 'faceoff') setTimeout(() => { const f = document.querySelector('.flip'); if (f && id === run) { f.classList.add('on'); $('res').style.visibility = ''; } }, 1100 * speed());
+      beat = setTimeout(pump, t[1] * 1000 * speed() * (watching ? .6 : 1)); return;
+    }
+    busy = false; ask();
+  }
+
+  /* ---------- asking ---------- */
+  function move(p, m) {
+    if (!g.act(p, m)) return false;
+    if (p === ME) { stopClock(); }
+    queue.push(...g.take());
+    if (!busy || p === ME) pump();
+    return true;
+  }
+  function stopClock() { clearInterval(clock); clock = null; }
+  function clearAll() { Object.values(timers).forEach(clearTimeout); timers = {}; stopClock(); clearTimeout(beat); }
+
+  function ask() {
+    const v = g.view(ME); table = v.players; hand = v.hand;
+    try { v.phase === 'over' ? localStorage.removeItem(SAVE) : localStorage.setItem(SAVE, JSON.stringify({ names, s: g.save() })); } catch (e) { /* private window */ }
+    if (v.phase === 'over') return finish(v);
+    const a = v.act, key = [v.count, v.phase, a && a.proven, a && a.block && a.block.p + (a.block.last ? 'x' : ''), v.open && v.open.round + '-' + v.open.lead + Object.keys(v.open.claims), v.phase === 'lose' ? v.wait[0] + '-' + table[v.wait[0]].down.length : ''].join('|');
+    const fresh = key !== win; win = key;
+    if (fresh) { clearAll(); }
+    drawTable(a && ['respond', 'blockCall', 'redirect'].includes(v.phase) ? (a.redirect ? [a.redirect.to] : a.block ? [] : a.targets) : []);
+    const mine = v.wait.includes(ME); watching = v.players[ME].out;
+    v.wait.filter(p => p !== ME).forEach(p => {
+      const answering = ['respond', 'blockCall', 'openCall', 'redirect'].includes(v.phase);
+      if (timers[p] && !(answering && !mine)) return;
+      clearTimeout(timers[p]);
+      const base = answering ? (mine ? 1600 + Math.random() * 4200 : 350 + Math.random() * 500) : v.phase === 'open' ? 500 + Math.random() * 900 : 900 + Math.random() * 900;
+      timers[p] = setTimeout(() => { delete timers[p]; if (g.waiting().includes(p)) move(p, AI.decide(g.view(p), names[p])); }, base * speed() * (watching ? .5 : 1));
+    });
+    if (mine) { if (fresh || !clock) { controls(v); startClock(v); } } else idle(v);
+  }
+
+  function startClock(v) {
+    stopClock();
+    const k = +$('timer').value; if (!k) return;
+    let left = (v.phase === 'turn' || v.phase === 'open' ? 30 : v.phase === 'lose' || v.phase === 'apollo' ? 20 : 10) * k; const all = left;
+    $('stage').insertAdjacentHTML('beforeend', '<div class="bar"><i></i></div>');
+    clock = setInterval(() => {
+      if ($('dlg').open || document.hidden) return;   // paused while reading the rules
+      left -= .1; let b = document.querySelector('.bar');
+      if (!b) { $('stage').insertAdjacentHTML('beforeend', '<div class="bar"><i></i></div>'); b = document.querySelector('.bar'); }
+      b.firstChild.style.width = 100 * left / all + '%'; b.classList.toggle('low', left < 4);
+      if (left <= 0) { log('You ran out of time', 't'); move(ME, g.auto(ME)); }
+    }, 100);
+  }
+
+  const headline = v => {   // what everyone is being asked about
+    const a = v.act, t = a && a.targets;
+    if (v.phase === 'openCall') return [v.open.lead.length > 1 ? `${list(v.open.lead.map(Nm))} all claim ${god(v.open.claims[v.open.lead[0]])}`.replace(' all', v.open.lead.length > 2 ? ' all' : ' both') : `${does(v.open.lead[0], 'claim', 'claims')} ${god(v.open.claims[v.open.lead[0]])}, the lowest number`, v.open.claims[v.open.lead[0]], 'If it stands, they lead.'];
+    if (v.phase === 'blockCall') return [`${does(a.block.p, 'block', 'blocks')} with ${god(a.block.god)}`, a.block.god, `${Nm(a.by)} called on ${god(a.god)}. ${a.block.god === 'athena' && !a.block.last ? 'If the block stands, it goes on to a random other player.' : 'If the block stands, it stops there.'}`];
+    if (v.phase === 'redirect') return [`Athena sends ${god(a.god)} on to ${nm(a.redirect.to)}`, a.god, 'Only the other Athena can stop it now.'];
+    return [`${does(a.by, 'call', 'calls')} on ${god(a.god)}`, a.god, (a.dice ? `<span class="die">${a.dice}</span>The dice lands on <b>${nm(t[0])}</b>.` : t.length ? `Against <b>${list(t.map(nm))}</b>.` : '') + (a.proven ? ' The claim was true, so it can only be blocked now.' : '')];
+  };
+  function idle(v) {
+    if (['respond', 'openCall', 'blockCall', 'redirect'].includes(v.phase)) { const h = headline(v); return stage(`<div class="two">${card(h[1])}<div><h2>${h[0]}</h2><p>${h[2]}</p><p class="note">Waiting for ${list(v.wait.map(nm))}…</p>${skipBtn(v)}</div></div>`); }
+    const w = v.wait[0]; stage(`<h2>${v.phase === 'lose' ? names[w] + ' must give up a god' : v.phase === 'open' ? 'Waiting for the other claims…' : names[w] + (v.phase === 'apollo' ? ' is looking at the deck…' : '’s turn')}</h2><p class="note">Thinking…</p>${skipBtn(v)}`);
+  }
+  const skipBtn = v => v.players[ME].out ? '<div class="btns"><button class="b alt" data-skip>Skip to the end</button></div>' : '';
+
+  function controls(v) {
+    const c = v.can, st = $('stage'), on = (sel, fn) => st.querySelectorAll(sel).forEach(b => b.addEventListener('click', () => fn(b.dataset.v)));
+    const redraw = h => { const b = st.querySelector('.bar'); stage(h); if (b) st.append(b); };
+    const tile = (id, no, tag, cls) => `<button class="tile ${cls}" data-v="${id}" ${no ? 'disabled' : ''} title="${esc(OW.card(id).text)}"><img src="img/${id}.webp" alt=""><div><b>${GODS[id] ? GODS[id].n + '. ' : ''}${god(id)}</b><br><span>${OW.card(id).cost ? '<b style="color:var(--gold);font-size:13.5px">' + obols(OW.card(id).cost) + ':</b> ' : ''}${SHORT[id]}</span></div><em>${no || tag}</em></button>`;
+    if (v.phase === 'open') {
+      redraw(`<h2>${v.open.round === 2 ? 'You tied. Claim a second god' : 'Claim a god'}</h2><p style="margin:0">The lowest number leads and uses that power first. It can be true or a bluff.</p><div class="tiles g12">${IDS.map(id => tile(id, v.open.used === id ? 'You just claimed this' : '', v.hand.includes(id) ? 'You have this' : 'Bluff', v.hand.includes(id) ? 'have' : '')).join('')}</div>`);
+      return on('.tile', id => move(ME, { claim: id }));
+    }
+    if (v.phase === 'turn') {
+      const ids = IDS.filter(id => !GODS[id].guard).sort((a, b) => v.hand.includes(b) - v.hand.includes(a) || GODS[a].n - GODS[b].n).concat(Object.keys(COMMON));
+      const menu = () => {
+        redraw(`<h2>Your turn</h2><p style="margin:0">${v.forced ? `You claimed ${god(v.forced)} to lead, so you start with that power.` : 'Call on a god, truly or as a bluff, or use a common card.'}</p><div class="tiles">${ids.map(id => tile(id, c.play[id].no.replace('Your first turn must use the god you claimed', 'Not this turn'), COMMON[id] ? 'Common card' : v.hand.includes(id) ? 'You have this' : 'Bluff', COMMON[id] ? 'common' : v.hand.includes(id) ? 'have' : '')).join('')}</div>`);
+        on('.tile', chosen);
+      };
+      const chosen = id => {
+        const t = c.play[id].targets;
+        if (id === 'offering') { redraw(`<h2>Which god will you swap?</h2><div class="two">${v.hand.map((h, i) => card(h, 'button', `data-v="${i}"`)).join('')}</div><div class="btns"><button class="b alt" data-back>Back</button></div>`); on('button.card', i => move(ME, { play: id, give: +i })); }
+        else if (t.length) { redraw(`<div class="two">${card(id)}<div><h2>${god(id)} against who?</h2><div class="btns">${t.map(i => `<button class="b" data-v="${i}">${esc(names[i])}<small>${v.players[i].cards} ${v.players[i].cards === 1 ? 'god' : 'gods'}, ${obols(v.players[i].obols)}</small></button>`).join('')}</div><div class="btns"><button class="b alt" data-back>Back</button></div></div></div>`); on('.b[data-v]', i => move(ME, { play: id, target: +i })); }
+        else return move(ME, { play: id });
+        on('[data-back]', menu);
+      };
+      return menu();
+    }
+    if (v.phase === 'lose') {
+      const L = v.losing, why = { killed: `${Nm(L.by)} assassinated one of your gods.`, wrath: `${Nm(L.by)} called down Divine Wrath.`, wrong: 'The claim was true, so your call was wrong.', caught: 'Your bluff was caught.' }[L.why];
+      redraw(`<h2>Which god will you give up?</h2><p>${L.why === 'killed' && L.by === ME ? 'Your own attack came back to you.' : why}</p><div class="two">${v.hand.map((h, i) => card(h, 'button', `data-v="${i}"`)).join('')}</div>`);
+      return on('button.card', i => move(ME, { lose: +i }));
+    }
+    if (v.phase === 'apollo') {
+      const first = () => {
+        redraw(`<h2>The top two cards of the deck</h2><p>Choose one to take, or keep the gods you have.</p><div class="two">${c.top.map((h, i) => card(h, 'button', `data-v="${i}"`)).join('')}<button class="b alt" data-keep>Keep my gods</button></div>`);
+        on('[data-keep]', () => move(ME, { take: -1 }));
+        on('button.card', t => { redraw(`<h2>Swap it for which of yours?</h2><div class="two">${v.hand.map((h, i) => card(h, 'button', `data-v="${i}"`)).join('')}</div><div class="btns"><button class="b alt" data-back>Back</button></div>`); on('button.card', i => move(ME, { take: +t, give: +i })); on('[data-back]', first); });
+      };
+      return first();
+    }
+    const h = headline(v), hitsMe = (c.block || []).length;
+    const menu = () => {
+      redraw(`<div class="two">${card(h[1])}<div><h2>${h[0]}</h2><p style="font-size:19px">${h[2]}</p><div class="btns"><button class="b alt" data-pass>Accept</button>${hitsMe ? '<button class="b" data-block>Block</button>' : ''}${(c.call || []).map(q => `<button class="b red" data-call data-v="${q}">Bluff!${c.call.length > 1 ? `<small>${esc(names[q])} is lying</small>` : ''}</button>`).join('')}</div></div></div>`);
+      on('[data-pass]', () => move(ME, { a: 'pass' })); on('[data-call]', q => move(ME, { a: 'call', on: +q }));
+      on('[data-block]', () => {
+        redraw(`<div class="two">${card(h[1])}<div><h2>Block with which god?</h2><div class="btns">${c.block.map(b => `<button class="b" data-v="${b}">${god(b)}<small>${v.hand.includes(b) ? 'You have this' : 'Bluff'}</small></button>`).join('')}</div><div class="btns"><button class="b alt" data-back>Back</button></div></div></div>`);
+        on('.b[data-v]', b => move(ME, { a: 'block', god: b })); on('[data-back]', menu);
+      });
+    };
+    menu();
+  }
+
+  function finish(v) {
+    clearAll(); bubbles = {}; drawTable();
+    const order = v.players.map((p, i) => i).sort((a, b) => v.players[a].place - v.players[b].place);
+    log(`<b>${does(v.winner, 'win', 'wins')}!</b>`);
+    stage(`<h2>${v.winner === ME ? 'You win. Olympus is yours!' : names[v.winner] + ' wins'}</h2><p>Now it can be told:</p><ol class="rank">${order.map((i, k) => `<li><b>${k + 1}. ${Nm(i)}</b> told ${v.lies[i]} ${v.lies[i] === 1 ? 'lie' : 'lies'} and ${i === ME ? 'were' : 'was'} ${v.players[i].caught ? 'caught ' + (v.players[i].caught === 1 ? 'once' : v.players[i].caught + ' times') : 'never caught'}</li>`).join('')}</ol><div class="btns"><button class="b" data-again>Play again</button><button class="b alt" data-table>Change the table</button></div>`);
+  }
+  $('stage').addEventListener('click', e => {
+    if (e.target.closest('[data-again]')) start(names.length, g.s.opt);
+    if (e.target.closest('[data-table]')) setup();
+    if (e.target.closest('[data-skip]')) {
+      clearAll(); queue = []; let n = 0;
+      while (g.s.phase !== 'over' && n++ < 20000) { const p = g.waiting()[0]; if (!g.act(p, AI.decide(g.view(p), names[p]))) g.act(p, g.auto(p)); }
+      g.take().forEach(x => { if (x.to === undefined && ['lost', 'out'].includes(x.e)) tell(x); });
+      ask();
+    }
+  });
+
+  /* ---------- starting ---------- */
+  function begin() { clearAll(); run++; queue = []; bubbles = {}; win = ''; busy = false; watching = false; const v = g.view(ME); table = v.players; hand = v.hand; $('log').innerHTML = ''; $('setup').hidden = true; $('game').hidden = false; }
+  function start(n, opt) {
+    names = ['You'].concat(AI.names.slice().sort(() => Math.random() - .5).slice(0, n - 1));
+    g = OW.create(names, undefined, opt); g.take(); begin(); ask();
+  }
+  function setup() {
+    clearAll(); run++; $('game').hidden = true; $('setup').hidden = false;
+    let n = 4, saved = null; try { saved = JSON.parse(localStorage.getItem(SAVE)); } catch (e) { /* nothing saved */ }
+    $('setup').innerHTML = `<h2>Bluff, block and outlast the gods</h2><p>You each hold three secret gods. Claim any god’s power, whether you have them or not. Lose all three and you are out. The last player with a god wins.</p>
+      <h3>How many at the table?</h3><div class="pick" id="n">${[3, 4, 5, 6].map(k => `<button data-n="${k}" aria-pressed="${k === n}">${k} players</button>`).join('')}</div>
+      <h3>Who you might meet</h3><ul>${AI.names.map(x => `<li><b>${x}.</b> ${AI.WHO[x].about}</li>`).join('')}</ul>
+      <p><label><input type="checkbox" id="once"> Try a rule: Hades works only once a game for each player</label></p>
+      <div class="row"><button class="b" id="go">Deal the cards</button>${saved ? '<button class="b alt" id="carry">Carry on with your last game</button>' : ''}</div>`;
+    $('n').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; n = +b.dataset.n; $('n').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); });
+    $('go').addEventListener('click', () => start(n, { hadesOnce: $('once').checked }));
+    if (saved) $('carry').addEventListener('click', () => { try { names = saved.names; g = OW.load(saved.s); begin(); ask(); } catch (e) { localStorage.removeItem(SAVE); setup(); } });
+  }
+  const show = h => { $('dlg-in').innerHTML = h; $('dlg').showModal(); $('dlg').scrollTop = 0; };
+  $('dlg-x').addEventListener('click', () => $('dlg').close());
+  $('b-new').addEventListener('click', setup);
+  $('timer').addEventListener('change', () => { if (g && !$('game').hidden && clock !== null || (g && g.waiting().includes(ME) && !busy)) { document.querySelector('.bar') && document.querySelector('.bar').remove(); startClock(g.view(ME)); } });
+  $('b-gods').addEventListener('click', () => show(`<h2>The gods</h2><p>There are two of each god in the deck. Everyone can always use the three common cards.</p><div class="cards">${IDS.concat(Object.keys(COMMON)).map(id => card(id)).join('')}</div>`));
+  $('b-rules').addEventListener('click', () => show(`<h2>How to play</h2><ul>
+    <li><b>Start.</b> Everyone gets three secret gods and 4 obols. You all claim a god, true or not, and the lowest number leads with that power.</li>
+    <li><b>Your turn.</b> Call on any god, truly or as a bluff, or use a common card.</li>
+    <li><b>Everyone else.</b> Accept it, or shout “Bluff!” The first to shout counts. If it is aimed at you, you can also block.</li>
+    <li><b>Blocking.</b> A god is blocked by the same god. Athena also blocks Zeus and Ares, and Hephaestus blocks anything that loses you obols. You can bluff a block, and anyone can call that bluff.</li>
+    <li><b>Face-off.</b> If the claim was a lie, the liar loses a god and nothing else happens. If it was true, the person who called it loses a god and the power still works.</li>
+    <li><b>A bluffed block that gets caught</b> costs you a god, and then the power hits you as well.</li>
+    <li><b>Athena</b> sends the attack to a random other player, even the attacker. Only the other Athena can stop it then.</li>
+    <li><b>Divine Wrath</b> costs 5 obols and nothing can stop it.</li>
+    <li><b>Counting helps.</b> There are only two of each god, and fallen gods stay face up.</li>
+    <li><b>Out of time?</b> You collect 1 obol on your turn, or accept when you are answering.</li></ul>`));
+  setup();
+  window.OWScreen = { get game() { return g; } };   // for the tests
+})();

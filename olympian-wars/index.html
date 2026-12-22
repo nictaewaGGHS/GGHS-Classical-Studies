@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=2"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Olympian Wars</title>
+<link rel="stylesheet" href="style.css?v=1">
+</head><body>
+<header><h1>Olympian Wars</h1><nav>
+<button id="b-rules">How to play</button><button id="b-gods">The gods</button>
+<label>Speed <select id="speed"><option value="1.6">Slow</option><option value="1" selected>Normal</option><option value=".5">Fast</option></select></label>
+<label>Timer <select id="timer"><option value="1" selected>30s turn, 10s answer</option><option value="2">60s turn, 20s answer</option><option value="0">Off</option></select></label>
+<button id="b-new">New game</button></nav></header>
+<main id="setup"></main>
+<main id="game" hidden>
+ <section id="foes" aria-label="The other players"></section>
+ <section id="stage" aria-live="polite"></section>
+ <section id="mine" aria-label="Your gods"></section>
+ <aside><h2>What happened</h2><ol id="log"></ol></aside>
+</main>
+<dialog id="dlg"><div id="dlg-in"></div><button class="b" id="dlg-x">Close</button></dialog>
+<script src="rules.js?v=1"></script><script src="players.js?v=1"></script><script src="screen.js?v=1"></script>
+</body></html>
