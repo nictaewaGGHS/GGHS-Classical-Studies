@@ -324,8 +324,8 @@
     return { s, act, auto, view, waiting: () => s.wait.slice(), take: () => { const o = out; out = []; return o; }, save: () => JSON.stringify(s) };
   }
 
-  // opt.hadesOnce: each player may resurrect only once a game (off = Nic's rules)
-  const create = (names, seed, opt) => make({ opt: opt || {}, seed: seed === undefined ? (Math.random() * 4294967296) | 0 : seed | 0, count: 0, todo: [], wait: [], players: names.map(name => ({ name, hand: [], down: [], obols: START, shown: [], claims: [] })) });
+  // opt.hadesOnce: each player may resurrect only once a game (off = Nic's rules). opt.obols: how many to start with
+  const create = (names, seed, opt) => make({ opt: opt || {}, seed: seed === undefined ? (Math.random() * 4294967296) | 0 : seed | 0, count: 0, todo: [], wait: [], players: names.map(name => ({ name, hand: [], down: [], obols: opt && opt.obols >= 0 ? opt.obols : START, shown: [], claims: [] })) });
   root.OW = { GODS, COMMON, IDS, card, blockers, create, load: json => make(JSON.parse(json)) };
   if (typeof module !== 'undefined') module.exports = root.OW;
 })(typeof window !== 'undefined' ? window : globalThis);

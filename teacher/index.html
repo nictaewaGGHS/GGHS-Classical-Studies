@@ -41,6 +41,7 @@ main{max-width:1200px}
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
 <script src="../courses.js?v=48"></script>
+<script src="../olympian-wars/settings.js?v=1"></script>
 <script src="resources.js?v=3"></script>
 <script src="classes.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=10"></script>
@@ -51,15 +52,20 @@ main{max-width:1200px}
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const when = t => { const d = new Date(t); return isNaN(d) || !t ? '' : d.toLocaleString('en-NZ', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); };
   let C = ALL.y11, tab = 'tracker', view = 'grid', D = null, T = null;
-  let allRes = false;  // the "All booklets" page: every booklet and textbook for every year
-  $('years').innerHTML = Object.values(ALL).map(c => `<button data-y="${c.id}">${esc(c.year)}</button>`).join('') + `<button data-y="all" class="trk">All booklets</button>`;
-  $('years').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.y === 'all') { allRes = true; draw(); return; } allRes = false; C = ALL[b.dataset.y]; tab = 'tracker'; D = null; drawTabs(); load(); };
+  let allRes = false;  // 'all' = the "All booklets" page (every booklet and textbook for every year), 'ow' = Olympian Wars settings
+  $('years').innerHTML = Object.values(ALL).map(c => `<button data-y="${c.id}">${esc(c.year)}</button>`).join('') + `<button data-y="all" class="trk">All booklets</button><button data-y="ow" class="trk">Olympian Wars</button>`;
+  $('years').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.y === 'all' || b.dataset.y === 'ow') { allRes = b.dataset.y; draw(); return; } allRes = false; C = ALL[b.dataset.y]; tab = 'tracker'; D = null; drawTabs(); load(); };
   function allBooklets() {
     const card = r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}<span>${esc(r.d)}</span></a>`;
     out.innerHTML = Object.values(ALL).map(c => `<section class="card"><h2>${esc(c.year)}</h2>` +
       c.units.map(u => ((window.RES || {})[u.id] || []).length ? `<div class="grp">${esc(u.name)}</div><div class="res">${window.RES[u.id].map(card).join('')}</div>` : '').join('') +
       (((window.RES_EXTRA || {})[c.id] || []).length ? `<div class="grp">Other ${esc(c.year)} resources</div><div class="res">${window.RES_EXTRA[c.id].map(card).join('')}</div>` : '') +
       '</section>').join('') + '<p class="msg">Links open in a new tab. Google Drive sharing decides who can open the booklets.</p>';
+  }
+  function gameSettings() {   // the settings themselves are in ../olympian-wars/settings.js
+    if ($('ow-set')) return;   // already open: a late answer from the server must not redraw it
+    out.innerHTML = `<section class="card" id="ow-set"><h2>Olympian Wars settings</h2><p>These save on this computer and apply when you play here. They don’t change anyone else’s game yet. When the class version is ready, your computer will deal the cards, so everyone will play with these.</p></section><p class="row"><a class="btn" href="../olympian-wars/" target="_blank">Open the game</a></p>`;
+    OWSettings.form($('ow-set'), 'btn ghost');
   }
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.id; draw(); } };
   $('views').onclick = e => { const b = e.target.closest('button'); if (b) { view = b.dataset.v; draw(); } };
@@ -168,8 +174,8 @@ main{max-width:1200px}
     } catch (e) { if (here()) out.innerHTML = '<p class="empty">' + (/Unknown action/.test(e.message) ? 'The server needs its update before this can show.' : esc(e.message)) + '</p>'; }
   }
   function draw() {
-    $('years').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', allRes ? b.dataset.y === 'all' : b.dataset.y === C.id));
-    $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; allBooklets(); return; }
+    $('years').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', allRes ? b.dataset.y === allRes : b.dataset.y === C.id));
+    $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; if (allRes === 'ow') gameSettings(); else allBooklets(); return; }
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === tab));
     $('views').hidden = tab === 'tracker' || tab === 'choices' || mine();
     if (['grid', 'work', 'assess', 'sa', 'minis', 'mcq', 'models', 'sparta'].indexOf(view) < 0) view = 'grid';

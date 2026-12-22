@@ -20,7 +20,7 @@ const proven = hand => { const g = attack(hand); g.act(3, { a: 'call' }); g.act(
   const br = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
   const open = async (g, timer) => { const c = await br.newContext({ viewport: { width: 1366, height: 650 } }), p = await c.newPage(); g.take();
     await c.addInitScript(s => { localStorage.setItem('gghs_pass', JSON.stringify({ email: 'x@gghs.school.nz', until: Date.now() + 1e9 })); localStorage.setItem('olympian_wars_game', s); }, JSON.stringify({ names, s: g.save() }));
-    await p.goto(URL); await p.selectOption('#timer', timer); await p.click('#carry'); return p; };
+    await p.goto(URL); await p.evaluate(on => OWSettings.save(Object.assign(OWSettings.read(), { timer: on })), timer === '1'); await p.click('#carry'); return p; };
   const HAVE = ['athena', 'ares', 'aphrodite'], NOT = ['ares', 'aphrodite', 'hephaestus'], jobs = [];
   for (const [label, make] of [['a later turn', attack], ['the opening power', lead], ['after a redirect', bounced], ['after someone else proves Zeus is real', proven]])
     for (const hand of [HAVE, NOT]) for (const timer of ['1', '0']) jobs.push(async () => {
