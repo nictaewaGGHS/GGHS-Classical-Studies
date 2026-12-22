@@ -67,8 +67,11 @@
       overview: 'Placeholder overview. This year we look at how people lived in Rome and Sparta, what the Romans believed, and the great myths of the Greeks.',
       // Games Overview on the Course overview tab: one button per game. A game with no url shows as "Coming soon".
       // To switch a game on, give it url: (from the site root) and delete soon.
+      // Live standing on the button: id + live: (the game's script, from the site root). The script, loaded with data-live,
+      // registers window.GAMES[id] = { live: portal => [{ k: 'Label', v: 'value' }, ...] } (portal = SP.call('portal') result).
+      // See the end of units/y11-rs/game.js.
       games: [
-        { name: 'Dignitas', unit: 'Roman Society', about: 'Climb from slave to proconsul and pick your husbands from face-down cards.', url: 'units/y11-rs/dignitas/' },
+        { name: 'Dignitas', unit: 'Roman Society', about: 'Climb from slave to proconsul and pick your husbands from face-down cards.', url: 'units/y11-rs/dignitas/', id: 'y11-rs', live: 'units/y11-rs/game.js?v=16' },
         { name: 'Spartan mother', unit: 'Spartan Society', about: 'Raise a Spartan son, flip the coin of fate, and win glory or shame.', soon: true }
       ],
       units: [

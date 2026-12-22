@@ -75,13 +75,25 @@
   }
 
   const unitInfo = u => (u.exam ? 'Exam' : unitAssess(u).length > 1 ? unitAssess(u).length + ' portfolio submissions' : 'Internal assessment') + ' · ' + u.booklet.length + ' booklet sections';
+  // Live standing on a game button: each game's own script works it out from the portal call (see courses.js games).
+  const gameJs = {};
+  function gameLive(g) {
+    if (!g.live) return '';
+    if (!gameJs[g.id]) { gameJs[g.id] = 1; const sc = document.createElement('script'); sc.src = window.SITE_ROOT + g.live; sc.setAttribute('data-live', '');
+      sc.onload = () => { const el = $('games'); if (el) el.outerHTML = games(); }; document.head.appendChild(sc); }
+    const G = (window.GAMES || {})[g.id];
+    if (!SP.user) return '<span class="gl">Sign in to see your rank.</span>';
+    if (!portal || !G) return '<span class="gl">Loading your rank…</span>';
+    if (portal.error) return '<span class="gl">Couldn’t load your rank just now.</span>';
+    try { return '<span class="gl">' + G.live(portal).map(x => esc(x.k) + ': <b>' + esc(x.v) + '</b>').join('<br>') + '</span>'; } catch (e) { return ''; }
+  }
   // Games Overview: only for a year whose course lists games (courses.js games: [...]).
   function games() {
     if (!(C.games || []).length) return '';
-    return `<style>.ulist a.game{display:block;font:700 18px Arial,sans-serif;padding:14px 16px;border-radius:12px;border:2px solid #cf7a3c;background:#fff;color:#140e0b;text-decoration:none}.ulist a.game:hover{background:#f3ecdc}.ulist .game span,.ulist .game em{display:block;font-weight:400;font-size:15px;color:#5a4636;font-style:normal}.ulist .game em{color:#8a4a1c;font-weight:700}.ulist div.game{font:700 18px Arial,sans-serif;padding:14px 16px;border-radius:12px;border:2px dashed #d9c9b0;background:#faf6ee;color:#5a4636}</style>
-      <section class="card"><h2>Games Overview</h2>
+    return `<style>.ulist a.game{display:block;font:700 18px Arial,sans-serif;padding:14px 16px;border-radius:12px;border:2px solid #cf7a3c;background:#fff;color:#140e0b;text-decoration:none}.ulist a.game:hover{background:#f3ecdc}.ulist .game span,.ulist .game em{display:block;font-weight:400;font-size:15px;color:#5a4636;font-style:normal}.ulist .game em{color:#8a4a1c;font-weight:700}.ulist .game .gl{margin-top:8px;padding-top:8px;border-top:1px solid #e6dccb;font-size:16px;color:#140e0b}.ulist .game .gl b{color:#8a4a1c}.ulist div.game{font:700 18px Arial,sans-serif;padding:14px 16px;border-radius:12px;border:2px dashed #d9c9b0;background:#faf6ee;color:#5a4636}</style>
+      <section class="card" id="games"><h2>Games Overview</h2>
         <div class="ulist">${C.games.map(g => g.url && !g.soon
-          ? `<a class="game" href="${window.SITE_ROOT + g.url}">🎲 ${esc(g.name)}<em>${esc(g.unit)}</em><span>${esc(g.about)}</span></a>`
+          ? `<a class="game" href="${window.SITE_ROOT + g.url}">🎲 ${esc(g.name)}<em>${esc(g.unit)}</em><span>${esc(g.about)}</span>${gameLive(g)}</a>`
           : `<div class="game">🎲 ${esc(g.name)}<em>${esc(g.unit)} · Coming soon</em><span>${esc(g.about)}</span></div>`).join('')}</div>
       </section>`;
   }
@@ -518,6 +530,7 @@
   }
   async function loadPortal() {
     try { portal = await SP.call('portal'); } catch (e) { portal = { error: e.message }; }
+    { const el = $('games'); if (el) el.outerHTML = games(); }
     if (C.picks && (cur === 'hub' || cur === 'overview' || cur === 'term' || (cur in ui && vis().indexOf(C.units[ui[cur]]) < 0))) { if (cur in ui && vis().indexOf(C.units[ui[cur]]) < 0) ({ term, cur } = parse('t' + term)); draw(); return; }
     if (C.picks && cur in ui && $('utabs') && openPick(term).length) { draw(); return; }
     if (cur in ui) { const U = C.units[ui[cur]], f = $('eframe'), o = U.options && chosen(U);

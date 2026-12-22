@@ -10,7 +10,8 @@
 (() => {
   const UNIT = 'y11-rs', AID = 'y11-rs', $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const root = (document.currentScript && document.currentScript.src || '').replace(/game\.js.*$/, '');  // .../units/y11-rs/
+  const root = (document.currentScript && document.currentScript.src || '').replace(/game\.js.*$/, '');
+  const ME_LIVE = !!(document.currentScript && document.currentScript.hasAttribute('data-live'));  // .../units/y11-rs/
 
   // week: a rough weekly food bill in sesterces (HS). foods: what you would get. Prices are a rough guide from Pompeii around AD 79
   // (1 sesterce = 4 asses; wheat about 3 sesterces a modius) and from Cato, Plutarch and Suetonius (src).
@@ -306,6 +307,12 @@
       if (box) box.innerHTML = '<section class="dg-card"><p>Couldn’t load your dignitas: ' + esc(e.message) + '</p></section>';
     }
   }
+  // Live standing for the Games Overview on the year page (year.js calls GAMES[id].live(portal) and shows the lines).
+  // On that page this file is loaded with data-live, so it only registers this and draws nothing itself.
+  (window.GAMES = window.GAMES || {})[UNIT] = { live: j => { const s = score(j), r = rankAt(s.total), h = husband(picks());
+    return [{ k: 'Rank', v: r.name + ' (' + r.en + ')' }, { k: 'Dignitas', v: String(s.total) },
+      { k: 'Married to', v: RANKS.indexOf(r) === 0 && !h ? 'nobody: a slave cannot marry' : h ? h.o.name : 'nobody yet' }]; } };
+  if (ME_LIVE) return;
   if (window.SP) SP.ready.push(() => run());  // every sign-in and sign-out
   run();
   // After "Send my answers" works, count the new page.
