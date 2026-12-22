@@ -194,7 +194,7 @@
     stage(`<h2>${v.winner === ME ? 'You win. Olympus is yours!' : names[v.winner] + ' wins'}</h2><p>Now it can be told:</p><ol class="rank">${order.map((i, k) => `<li><b>${k + 1}. ${Nm(i)}</b> told ${v.lies[i]} ${v.lies[i] === 1 ? 'lie' : 'lies'} and ${i === ME ? 'were' : 'was'} ${v.players[i].caught ? 'caught ' + (v.players[i].caught === 1 ? 'once' : v.players[i].caught + ' times') : 'never caught'}</li>`).join('')}</ol><div class="btns"><button class="b" data-again>Play again</button><button class="b alt" data-table>Change the table</button></div>`);
   }
   $('stage').addEventListener('click', e => {
-    if (e.target.closest('[data-again]')) { const o = set(); if (dealt === table3()) start(names.length, g.s.opt); else start(o.players, { hadesOnce: o.hadesOnce, obols: o.obols, out: o.out }); }   // the same table again, unless the settings have changed since
+    if (e.target.closest('[data-again]')) { const o = set(); if (dealt === table3()) start(names.length, g.s.opt); else start(o.players, { hadesOnce: o.hadesOnce, obols: o.obols, hand: o.hand, out: o.out }); }   // the same table again, unless the settings have changed since
     if (e.target.closest('[data-table]')) setup();
     if (e.target.closest('[data-skip]')) {
       clearAll(); queue = []; let n = 0;
@@ -206,7 +206,7 @@
 
   /* ---------- starting ---------- */
   function begin() { clearAll(); run++; queue = []; bubbles = {}; win = ''; busy = false; watching = false; const v = g.view(ME); table = v.players; hand = v.hand; $('log').innerHTML = ''; $('setup').hidden = true; $('game').hidden = false; }
-  const table3 = () => { const o = set(); return [o.players, o.obols, o.hadesOnce, o.out].join('|'); }; let dealt = '', redoSetup = () => {};
+  const table3 = () => { const o = set(); return [o.players, o.obols, o.hand, o.hadesOnce, o.out].join('|'); }; let dealt = '', redoSetup = () => {};
   function start(n, opt) {
     dealt = table3();
     names = ['You'].concat(AI.names.slice().sort(() => Math.random() - .5).slice(0, n - 1));
@@ -215,19 +215,19 @@
   function setup() {
     clearAll(); run++; $('game').hidden = true; $('setup').hidden = false;
     let n = set().players, saved = null; try { saved = JSON.parse(localStorage.getItem(SAVE)); } catch (e) { /* nothing saved */ }
-    $('setup').innerHTML = `<h2>Bluff, block and outlast the gods</h2><p>You each hold three secret gods. Claim any god’s power, whether you have them or not. Lose all three and you are out. The last player with a god wins.</p>
+    $('setup').innerHTML = `<h2>Bluff, block and outlast the gods</h2><p><span id="each"></span> Claim any god’s power, whether you have them or not. Lose them all and you are out. The last player with a god wins.</p>
       <h3>How many at the table?</h3><div class="pick" id="n">${[3, 4, 5, 6].map(k => `<button data-n="${k}" aria-pressed="${k === n}">${k} players</button>`).join('')}</div>
       <h3>Who you might meet</h3><ul>${AI.names.map(x => `<li><b>${x}.</b> ${AI.WHO[x].about}</li>`).join('')}</ul>
       <p id="left"></p><p ${set().out.includes('hades') ? 'hidden' : ''}><label><input type="checkbox" id="once" ${set().hadesOnce ? 'checked' : ''}> Try a rule: Hades works only once a game for each player</label></p>
       <div class="row"><button class="b" id="go">Deal the cards</button>${saved ? '<button class="b alt" id="carry">Carry on with your last game</button>' : ''}</div>`;
-    const left = () => { const o = set().out, c = OW.copies(IDS.length - o.length, n); $('left').innerHTML = o.length ? `<b>Left out:</b> ${list(o.map(god))}.${c > 2 ? ` With ${n} players there are ${num(c)} of each god, so there are enough to deal.` : ''} Change this in <b>Settings</b>.` : ''; }; left(); redoSetup = left;
+    const left = () => { const o = set().out, c = OW.copies(IDS.length - o.length, n, set().hand); $('each').textContent = `You each hold ${num(set().hand)} secret gods.`; $('left').innerHTML = o.length ? `<b>Left out:</b> ${list(o.map(god))}.${c > 2 ? ` With ${n} players there are ${num(c)} of each god, so there are enough to deal.` : ''} Change this in <b>Settings</b>.` : ''; }; left(); redoSetup = left;
     $('n').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; n = +b.dataset.n; $('n').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); left(); });
-    $('go').addEventListener('click', () => start(n, { hadesOnce: $('once').checked, obols: set().obols, out: set().out }));
+    $('go').addEventListener('click', () => start(n, { hadesOnce: $('once').checked, obols: set().obols, hand: set().hand, out: set().out }));
     if (saved) $('carry').addEventListener('click', () => { try { names = saved.names; g = OW.load(saved.s); dealt = table3(); begin(); ask(); } catch (e) { localStorage.removeItem(SAVE); setup(); } });
   }
   // The gods in the game on the table, or in the next one if no game is open.
   const num = n => ['', '', 'two', 'three', 'four', 'five'][n] || n;
-  const inPlay = () => { const o = set(), on = g && !$('game').hidden, gods = on ? g.s.gods : IDS.filter(x => !o.out.includes(x)); return { gods, out: IDS.filter(x => !gods.includes(x)), copies: on ? g.s.copies : OW.copies(gods.length, o.players) }; };
+  const on = () => g && !$('game').hidden, inPlay = () => { const o = set(), now = on(), gods = now ? g.s.gods : IDS.filter(x => !o.out.includes(x)); return { gods, out: IDS.filter(x => !gods.includes(x)), copies: now ? g.s.copies : OW.copies(gods.length, o.players, o.hand) }; };
   const show = h => { $('dlg-in').innerHTML = h; $('dlg').showModal(); $('dlg').scrollTop = 0; };
   $('dlg-x').addEventListener('click', () => $('dlg').close());
   $('b-new').addEventListener('click', setup);
@@ -236,7 +236,7 @@
     OWSettings.form($('dlg-in'), 'b alt', () => { if (!$('setup').hidden) redoSetup(); if (g && !$('game').hidden && drawn && g.waiting().includes(ME) && !busy) { const b = document.querySelector('.bar'); if (b) b.remove(); startClock(g.view(ME)); } });
   });
   $('b-rules').addEventListener('click', () => show(`<h2>How to play</h2><ul>
-    <li><b>Start.</b> Everyone gets three secret gods and ${obols(set().obols)}. You all claim a god, true or not, and the lowest number leads with that power.</li>
+    <li><b>Start.</b> Everyone gets ${num(on() ? g.s.opt.hand || 3 : set().hand)} secret gods and ${obols(set().obols)}. You all claim a god, true or not, and the lowest number leads with that power.</li>
     <li><b>Your turn.</b> Call on any god, truly or as a bluff, or use a common card.</li>
     <li><b>Everyone else.</b> Accept it, or shout “Bluff!” The first to shout counts. If it is aimed at you, you can also block, with a god you have or as a bluff.</li>
     <li><b>Blocking.</b> A god is blocked by the same god. Athena also blocks Zeus and Ares, and Hephaestus blocks anything that loses you obols. You can bluff a block, and anyone can call that bluff.</li>

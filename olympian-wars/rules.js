@@ -36,7 +36,7 @@
   const blockers = god => [god].concat(GODS[god].kill ? ['athena'] : [], GODS[god].coins ? ['hephaestus'] : []);
 
   // Two of each god, or more when gods are left out and there would not be enough to deal and still leave a deck.
-  const copies = (gods, players) => Math.max(2, Math.ceil((players * HAND + 2) / gods));
+  const copies = (gods, players, hand) => Math.max(2, Math.ceil((players * (hand || HAND) + 2) / gods));
 
   function make(s) {
     if (!s.gods) { s.gods = IDS.filter(g => g !== 'artemis'); s.copies = 2; }   // a game saved before Artemis was added
@@ -57,7 +57,7 @@
 
     if (!s.phase) {   // deal
       s.deck = shuffle(s.gods.flatMap(g => Array(s.copies).fill(g)));
-      P.forEach(p => { p.hand = s.deck.splice(0, HAND); });
+      P.forEach(p => { p.hand = s.deck.splice(0, s.opt.hand || HAND); });
       s.open = { round: 1, claims: {}, used: {} };
       wait('open', alive());
     }
@@ -330,9 +330,9 @@
     return { s, act, auto, view, waiting: () => s.wait.slice(), take: () => { const o = out; out = []; return o; }, save: () => JSON.stringify(s) };
   }
 
-  // opt.hadesOnce: each player may resurrect only once a game (off = Nic's rules). opt.obols: how many to start with
+  // opt.hadesOnce: each player may resurrect only once a game (off = Nic's rules). opt.obols: how many to start with. opt.hand: gods each, 2 to 4 (3 if not given)
   // opt.out: gods left out of this game, such as ['athena']
-  const create = (names, seed, opt) => { let gods = IDS.filter(g => !((opt || {}).out || []).includes(g)); if (gods.length < LEAST) gods = IDS.slice(); return make({ gods, copies: copies(gods.length, names.length), opt: opt || {}, seed: seed === undefined ? (Math.random() * 4294967296) | 0 : seed | 0, count: 0, todo: [], wait: [], players: names.map(name => ({ name, hand: [], down: [], obols: opt && opt.obols >= 0 ? opt.obols : START, shown: [], claims: [] })) }); };
+  const create = (names, seed, opt) => { let gods = IDS.filter(g => !((opt || {}).out || []).includes(g)); if (gods.length < LEAST) gods = IDS.slice(); return make({ gods, copies: copies(gods.length, names.length, (opt || {}).hand), opt: opt || {}, seed: seed === undefined ? (Math.random() * 4294967296) | 0 : seed | 0, count: 0, todo: [], wait: [], players: names.map(name => ({ name, hand: [], down: [], obols: opt && opt.obols >= 0 ? opt.obols : START, shown: [], claims: [] })) }); };
   root.OW = { GODS, COMMON, IDS, LEAST, card, blockers, copies, create, load: json => make(JSON.parse(json)) };
   if (typeof module !== 'undefined') module.exports = root.OW;
 })(typeof window !== 'undefined' ? window : globalThis);

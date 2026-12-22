@@ -1,5 +1,5 @@
 /* Plays the real page in Chrome. Run from the site root with a web server on port 8766:
-   node olympian-wars/tests/screen-test.js [folder for pictures] [settings]   (settings = only the last part) */
+   node olympian-wars/tests/screen-test.js [folder for pictures] [settings or gods]   (settings = only the last part, gods = that and the games with 2 or 4 gods each) */
 const { chromium } = require('/opt/node-tools/node_modules/playwright'), AI = require('../players.js');
 const OUT = process.argv[2] || '/tmp', URL = 'http://localhost:8766/olympian-wars/'; let bad = 0;
 const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c) bad++; };
@@ -9,20 +9,20 @@ const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c) bad++; };
     await c.addInitScript(() => localStorage.setItem('gghs_pass', JSON.stringify({ email: 'x@gghs.school.nz', until: Date.now() + 1e9 })));
     p.on('pageerror', e => p.errs.push(e.message)); p.on('response', r => { if (r.status() >= 400 && r.url().startsWith(URL)) p.errs.push(r.status() + r.url()); }); await p.goto(URL); return p; };
   // Plays by clicking what is on the screen, the way a person would.
-  const play = async (label, w, h, players, shots) => {
-    const p = await open(w, h), seen = {}, over = {}; await p.evaluate(() => { window.OW_TEST_SPEED = .03; });
+  const play = async (label, w, h, players, shots, hand = 3) => {
+    const p = await open(w, h); await p.evaluate(n => OWSettings.save(Object.assign(OWSettings.read(), { hand: n })), hand); await p.reload(); const seen = {}, over = {}; await p.evaluate(() => { window.OW_TEST_SPEED = .03; });
     if (shots) await p.screenshot({ path: `${OUT}/ow-${label}-setup.png` });
     await p.click(`[data-n="${players}"]`); await p.click('#go');
     let done = false; const t0 = Date.now();
-    while (Date.now() - t0 < 50000) {
+    while (Date.now() - t0 < 80000) {
       const r = await p.evaluate(() => {
         const g = OWScreen.game, st = document.getElementById('stage'), b = [...st.querySelectorAll('button:not(:disabled)')].filter(x => !x.matches('[data-back]'));
         if (st.querySelector('[data-again]')) return { over: true };
         const mine = g.waiting().includes(0), last = b[b.length - 1];
-        return { n: b.length, phase: g.s.phase, mine, h2: (st.querySelector('h2') || {}).textContent, below: last ? last.getBoundingClientRect().bottom > innerHeight : false, wide: document.documentElement.scrollWidth > innerWidth, hand: document.getElementById('mine').getBoundingClientRect().bottom > innerHeight + 2, clip: st.scrollHeight > st.clientHeight + 2 };
+        return { minis: [...document.querySelectorAll('.minis')].some(x => x.scrollWidth > x.clientWidth + 1), dealt: g.s.players.every(x => x.hand.length + x.down.length === g.s.opt.hand) && g.s.opt.hand, n: b.length, phase: g.s.phase, mine, h2: (st.querySelector('h2') || {}).textContent, below: last ? last.getBoundingClientRect().bottom > innerHeight : false, wide: document.documentElement.scrollWidth > innerWidth, hand: document.getElementById('mine').getBoundingClientRect().bottom > innerHeight + 2, clip: st.scrollHeight > st.clientHeight + 2 };
       });
       if (r.over) { done = true; break; }
-      if (r.wide) over.wide = r.h2; if (w > 1000 && r.below) over.below = r.h2; if (w > 1000 && h >= 650 && r.hand) over.hand = r.h2; if (r.clip) over.clip = r.h2;
+      if (r.minis) over.minis = r.h2; if (r.dealt !== hand) over.dealt = r.dealt; if (r.wide) over.wide = r.h2; if (w > 1000 && r.below) over.below = r.h2; if (w > 1000 && h >= 650 && r.hand) over.hand = r.h2; if (r.clip) over.clip = r.h2;
       const k = r.phase + (/against who|Which god will you swap|Swap it/.test(r.h2) ? '2' : '');
       if (r.h2 === 'Your turn' && !(await p.evaluate(() => { const c = [...document.querySelectorAll('.com .tile')]; return !document.querySelector('.com') || (c.length === 3 && (innerWidth < 1000 || c[0].getBoundingClientRect().right < document.querySelector('.turn2 .tiles').getBoundingClientRect().left) && c.every(x => { const b = x.getBoundingClientRect(); return innerWidth < 1000 || (b.top > 0 && b.bottom <= innerHeight); })); }))) over.common = 1;
       if (r.n && !seen[k]) { seen[k] = 1; if (shots) await p.screenshot({ path: `${OUT}/ow-${label}-${k}.png` }); }
@@ -33,8 +33,10 @@ const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c) bad++; };
     if (shots) await p.screenshot({ path: `${OUT}/ow-${label}-end.png` });
     console.log('     saw', Object.keys(seen).join(', ')); await p.context().close();
   };
-  if (process.argv[3] !== 'settings') { await Promise.all([play('laptop', 1366, 650, 4, 1), play('big', 1600, 900, 6, 1), play('phone', 390, 800, 3, 1)]);
+  if (process.argv[3] !== 'settings' && process.argv[3] !== 'gods') { await Promise.all([play('laptop', 1366, 650, 4, 1), play('big', 1600, 900, 6, 1), play('phone', 390, 800, 3, 1)]);
   await Promise.all([play('a', 1366, 650, 5), play('b', 1366, 650, 6), play('c', 1280, 620, 3)]); }
+  if (process.argv[3] !== 'settings') {
+  await Promise.all([play('four', 1366, 650, 6, 1, 4), play('two', 1366, 650, 4, 1, 2), play('four-phone', 390, 800, 6, 1, 4)]); }
   // timer, pause, reload
   const p = await open(1366, 650); await p.click('#go'); await p.waitForSelector('.tile'); await p.waitForTimeout(1500);
   const w1 = await p.evaluate(() => parseFloat(document.querySelector('.bar i').style.width)); ok(w1 < 99 && w1 > 80, 'timer runs ' + w1);
@@ -53,7 +55,7 @@ const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c) bad++; };
   await p.evaluate(() => { window.OW_TEST_SPEED = .02; const s = OWScreen.game.s; s.players.forEach((x, i) => { if (i > 1) { x.down.push(...x.hand.splice(0)); x.out = true; } }); s.players[1].down.push(...s.players[1].hand.splice(0, 2)); });
   for (let i = 0; i < 2000 && !(await p.$('[data-again]')); i++) { await p.evaluate(() => { const b = [...document.querySelectorAll('#stage button:not(:disabled):not([data-back])')]; if (b.length) b[Math.floor(Math.random() * b.length)].click(); }); await p.waitForTimeout(15); }
   await p.click('[data-again]'); ok(await p.evaluate(() => OWScreen.game.s.players.map(x => x.obols).join()) === '7,7,7,7', 'Play again uses changed settings');
-  await t.click('[data-normal]'); await p.reload(); ok(JSON.stringify(await p.evaluate(() => OWSettings.read())) === '{"timer":true,"turn":30,"answer":10,"pause":2,"players":4,"obols":4,"hadesOnce":false,"out":[]}', 'back to normal');
+  await t.click('[data-normal]'); await p.reload(); ok(JSON.stringify(await p.evaluate(() => OWSettings.read())) === '{"timer":true,"turn":30,"answer":10,"pause":2,"players":4,"hand":3,"obols":4,"hadesOnce":false,"out":[]}', 'back to normal');
   // gods left out: chosen in Settings, where every card shows its power and what blocks it
   ok(await p.locator('#b-gods').count() === 0, 'no separate gods button');
   await p.click('#b-settings'); await p.focus('#dlg [data-god=hera]'); await p.keyboard.press('Space'); await p.screenshot({ path: `${OUT}/ow-settings-gods.png` }); await p.click('#dlg-x'); ok(/Left out: Hera/.test(await p.textContent('#left')), 'leaving Hera out in the game settings');

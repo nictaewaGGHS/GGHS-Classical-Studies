@@ -7,7 +7,8 @@
     { id: 'turn', name: 'Seconds for a turn', normal: 30, min: 10, max: 180, note: 'Then the player just collects 1 obol.' },
     { id: 'answer', name: 'Seconds to answer', normal: 10, min: 5, max: 90, note: 'To accept, block or call a bluff. Then it counts as Accept.' },
     { id: 'pause', name: 'Seconds between moves', normal: 2, min: 1, max: 8, note: 'How long each result stays up so everyone can read it.' },
-    { id: 'players', name: 'Players at a table', normal: 4, min: 3, max: 6, next: 1, note: 'From 3 to 6. Four is about 25 turns.' },
+    { id: 'players', name: 'Players at a table', normal: 4, min: 3, max: 6, next: 1, note: 'From 3 to 6. More players means a longer game.' },
+    { id: 'hand', name: 'Gods each player starts with', normal: 3, min: 2, max: 4, next: 1, note: 'It can be 2, 3 or 4. With 4 players, 2 gods is about 8 turns, 3 is about 25 and 4 is nearly 60.' },
     { id: 'obols', name: 'Obols to start with', normal: 4, min: 1, max: 10, next: 1, note: 'Zeus costs 3 and Divine Wrath costs 5.' },
     { id: 'hadesOnce', name: 'Hades only once a game', kind: 'tick', normal: false, next: 1, note: 'Each player can bring back one god, not more.' }
   ];
@@ -20,14 +21,14 @@
   function read() { let v = mem; try { v = JSON.parse(localStorage.getItem(KEY)) || mem; } catch (e) { /* use mem */ } const o = {}; LIST.forEach(s => { o[s.id] = tidy(s, (v || {})[s.id]); }); o.out = fewer((v || {}).out); return o; }
   // What leaving these gods out means, in plain words.
   function effects(v) {
-    const G = OW.GODS, nm = g => G[g].name, on = g => !v.out.includes(g), t = [], n = OW.IDS.length - v.out.length, c = OW.copies(n, v.players);
+    const G = OW.GODS, nm = g => G[g].name, on = g => !v.out.includes(g), t = [], n = OW.IDS.length - v.out.length, c = OW.copies(n, v.players, v.hand);
     const and = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
     [['athena', 'kill'], ['hephaestus', 'coins']].forEach(([guard, does]) => {
       const hit = OW.IDS.filter(g => G[g][does] && on(g));
       if (!on(guard) && hit.length) t.push(`Without ${nm(guard)}, ${and(hit.map(g => `only ${nm(g)} can block ${nm(g)}`))}.`);
       if (on(guard) && !hit.length) t.push(`${nm(guard)} has nothing left to block, so you may want to leave ${guard === 'athena' ? 'her' : 'him'} out too.`);
     });
-    if (c > 2) t.push(`With ${v.players} players, there will be ${c} of each god instead of 2, so there are enough to deal.`);
+    if (c > 2) t.push(`With ${v.players} players and ${v.hand} gods each, there will be ${c} of each god instead of 2, so there are enough to deal.`);
     return t;
   }
   function save(v) { mem = v; try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) { /* kept in mem */ } }
