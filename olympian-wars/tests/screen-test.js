@@ -54,7 +54,15 @@ const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c) bad++; };
   for (let i = 0; i < 2000 && !(await p.$('[data-again]')); i++) { await p.evaluate(() => { const b = [...document.querySelectorAll('#stage button:not(:disabled):not([data-back])')]; if (b.length) b[Math.floor(Math.random() * b.length)].click(); }); await p.waitForTimeout(15); }
   await p.click('[data-again]'); ok(await p.evaluate(() => OWScreen.game.s.players.map(x => x.obols).join()) === '7,7,7,7', 'Play again uses changed settings');
   await t.click('[data-normal]'); await p.reload(); ok(JSON.stringify(await p.evaluate(() => OWSettings.read())) === '{"timer":true,"turn":30,"answer":10,"pause":2,"players":4,"obols":4,"hadesOnce":false,"out":[]}', 'back to normal');
-  // gods left out
+  // gods left out, first with the ticks on the cards in the game
+  await p.click('#go'); await p.waitForSelector('.tile'); await p.click('#b-settings'); ok(await p.locator('#dlg [data-god]').count() === 0, 'no list of gods in the game settings'); await p.click('#dlg-x');
+  await p.click('#b-gods'); ok(await p.locator('.god input:checked').count() === 13, 'thirteen gods, all ticked');
+  for (const x of ['hera', 'apollo', 'athena', 'hermes', 'ares', 'hephaestus', 'zeus']) await p.locator(`[data-in=${x}]`).click();
+  ok(await p.isChecked('[data-in=zeus]') && /at least 7/.test(await p.textContent('#god-said')) && await p.locator('.god.no').count() === 6 && await p.locator('.god').count() === 13, 'six greyed out and still there, the seventh refused');
+  await p.waitForTimeout(200); await p.screenshot({ path: `${OUT}/ow-gods-ticks.png` }); ok(await p.evaluate(() => OWScreen.game.s.gods.length) === 13, 'the game being played does not change');
+  await p.click('#god-new'); ok(/Left out/.test(await p.textContent('#left')), 'New game says who is left out'); await p.click('#go'); await p.waitForSelector('.tile'); ok(await p.locator('.tile').count() === 7 && await p.evaluate(() => OWScreen.game.s.gods.length) === 7, 'the next game has seven gods');
+  await p.click('#b-settings'); await p.click('#dlg [data-normal]'); await p.click('#dlg-x'); await p.click('#b-gods'); ok(await p.locator('.god.no').count() === 6, 'Back to normal in the game settings leaves the gods alone');
+  await p.click('#god-all'); ok(await p.locator('.god input:checked').count() === 13 && await p.evaluate(() => OWSettings.read().out.length) === 0, 'Put every god in'); await p.click('#dlg-x'); await t.reload(); await t.click('[data-y=ow]');
   for (const x of ['athena', 'hera', 'apollo', 'hephaestus', 'hades', 'hermes']) await t.uncheck(`[data-god=${x}]`); await put('players', '6');
   await t.click('[data-god=zeus]'); ok(await t.isChecked('[data-god=zeus]') && /at least 7/.test(await t.textContent('[data-said]')), 'cannot go below seven gods');
   console.log('     says:', await t.textContent('[data-fx]')); await t.locator('fieldset').screenshot({ path: `${OUT}/ow-gods-out.png` });

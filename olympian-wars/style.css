@@ -67,3 +67,5 @@ dialog{max-width:min(1180px,94vw);max-height:90vh;background:#02171d;color:var(-
 @media(max-width:820px){.turn2{grid-template-columns:1fr}.turn2 .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.com{border-right:0;padding-right:0}}
 @media(min-width:821px) and (max-width:1420px){.turn2{grid-template-columns:216px minmax(0,1fr)}.turn2 .tiles .tile{grid-template-columns:34px 1fr;gap:0 6px}.turn2 .tiles .tile img{width:34px;height:34px}.turn2 .tiles .tile b{font-size:14px;overflow-wrap:normal}}
 .com .tile:disabled{opacity:.6}
+.godbar{position:sticky;top:-18px;z-index:2;background:#02171d;margin:-18px -24px 12px;padding:14px 24px 10px;border-bottom:2px solid #17626a}.godbar p{margin:4px 0}#god-fx p{font-weight:700;font-size:15px;color:var(--gold)}.godbar .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:8px}.godbar .acts .b{margin:0}#god-said{font-weight:700}
+.god label{display:flex;gap:9px;align-items:center;padding:6px 4px;font-weight:700;cursor:pointer}.god input{width:26px;height:26px}.god.no .card{filter:grayscale(1) brightness(.6)}.god.no label{color:var(--dim)}
