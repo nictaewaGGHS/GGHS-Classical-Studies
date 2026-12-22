@@ -72,7 +72,8 @@
       // See the end of units/y11-rs/game.js.
       games: [
         { name: 'Dignitas', unit: 'Roman Society', about: 'Climb from slave to proconsul and pick your husbands from face-down cards.', url: 'units/y11-rs/dignitas/', id: 'y11-rs', live: 'units/y11-rs/game.js?v=16' },
-        { name: 'With It or On It', unit: 'Spartan Society', about: 'You are a Spartan mother. Raise a son, flip the coin of fate, and win glory or shame.', url: 'units/y11-ss/mother/', id: 'y11-ss', live: 'units/y11-ss/game.js?v=17' }
+        { name: 'With It or On It', unit: 'Spartan Society', about: 'You are a Spartan mother. Raise a son, flip the coin of fate, and win glory or shame.', url: 'units/y11-ss/mother/', id: 'y11-ss', live: 'units/y11-ss/game.js?v=17' },
+        { name: 'The Next Pontifex Maximus', unit: 'Roman Religion', about: 'Please the gods, the bull and the sacred chickens. If you die, your brother takes over.', url: 'units/y11-rr/pontifex/', id: 'y11-rr', live: 'units/y11-rr/pontifex/game.js?v=1' }
       ],
       units: [
         // Roman Society is a folder unit (booklet pages + assessment Doc): see units/y11-rs/.
