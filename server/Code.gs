@@ -45,7 +45,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 12: class lists, gradebook, Sparta page 2 and card pictures.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 12: class lists, gradebook, Sparta page 2, card pictures and End of unit.');
 }
 
 function doPost(e) {
@@ -165,7 +165,7 @@ function doPost(e) {
         .map(x => ({ time: x[0], page: String(x[3]), set: x[4], score: x[5], total: x[6] }));
       const docs = {};
       D.getDataRange().getValues().slice(1).forEach(x => { if (String(x[0]).toLowerCase() === u.email) docs[x[2]] = docRow_(x); });
-      return out_({ ok: true, subs, mcq, docs, assess: ASSESS, choices: myChoices_(u.email), closed: closed_() });
+      return out_({ ok: true, subs, mcq, docs, assess: ASSESS, choices: myChoices_(u.email), closed: closed_(), goals: endGoals_(u.email) });
     }
 
     // Choices (topics and unit picks): students can choose and change until the teacher closes that choice.
@@ -369,6 +369,51 @@ function doPost(e) {
       });
     }
 
+    // End of unit page (units/end-of-unit.js). 'endreflect' = the student looking at themselves: always with their name.
+    // 'endreview' = what they thought of the unit: a student can hide their name, and then no name or email is saved with it and none is
+    // sent to the teacher page. The row is found again by a scrambled key, and rows are kept in key order with no time, so the order gives nobody away.
+    if (['endunit', 'endreflect', 'endreview', 'endclass'].indexOf(q.action) >= 0) {
+      const unit = String(q.unit), F = sheet_('Reflections', ['Unit', 'Email', 'Name', 'How sure (1 to 4)', 'Proudest of', 'Feedback used', 'Next time', 'Updated']);
+      if (!/^y1[123]-[a-z-]{2,30}$/.test(unit)) throw new Error('Unknown unit.');
+      const V = sheet_('Unit reviews', ['Unit', 'Key', 'Email', 'Name', 'Helped most', 'Dragged or lost me', 'Change next year']);
+      const text = s => { s = String(s || '').trim().slice(0, 2000); return s ? "'" + s : ''; };   // the ' keeps it exactly as typed
+      const put = (sh, col, who, row) => withLock_(() => {
+        const v = sh.getDataRange().getValues(), i = v.findIndex((x, k) => k && String(x[0]) === unit && String(x[col]).toLowerCase() === who);
+        if (i < 0) sh.appendRow(row); else sh.getRange(i + 1, 1, 1, row.length).setValues([row]);
+        if (sh === V && sh.getLastRow() > 2) sh.getRange(2, 1, sh.getLastRow() - 1, row.length).sort(2);
+        SpreadsheetApp.flush();
+      });
+      const refl = x => ({ sure: endJson_(x[3], {}), proud: String(x[4]), feedback: String(x[5]), goal: String(x[6]), updated: x[7] });
+      const rev = x => ({ helped: endJson_(x[4], []), dragged: String(x[5]), change: String(x[6]), hide: !x[2] });
+      if (q.action === 'endreflect') {
+        const sure = {};
+        Object.keys(q.sure || {}).slice(0, 60).forEach(k => { const n = Number(q.sure[k]); if (k.indexOf(unit + '-') === 0 && k.length < 60 && [1, 2, 3, 4].indexOf(n) >= 0) sure[k] = n; });
+        const t = [text(q.proud), text(q.feedback), text(q.goal)];
+        if (!Object.keys(sure).length && !t.join('')) throw new Error('Nothing to send yet.');
+        put(F, 1, u.email, [unit, u.email, safe_(u.name), JSON.stringify(sure)].concat(t, [new Date()]));
+        return out_({ ok: true });
+      }
+      if (q.action === 'endreview') {
+        const helped = END_HELPED.filter(h => (q.helped || []).indexOf(h) >= 0), t = [text(q.dragged), text(q.change)];
+        if (!helped.length && !t.join('')) throw new Error('Nothing to send yet.');
+        const key = endKey_(u.email);
+        put(V, 1, key, [unit, key, q.hide ? '' : u.email, q.hide ? '' : safe_(u.name), JSON.stringify(helped)].concat(t));
+        return out_({ ok: true });
+      }
+      const fs = F.getDataRange().getValues().slice(1).filter(x => String(x[0]) === unit), vs = V.getDataRange().getValues().slice(1).filter(x => String(x[0]) === unit);
+      if (q.action === 'endunit') {
+        const key = endKey_(u.email), f = fs.find(x => String(x[1]).toLowerCase() === u.email), v = vs.find(x => String(x[1]) === key);
+        return out_({ ok: true, reflect: f ? refl(f) : null, review: v ? rev(v) : null });
+      }
+      if (!teacher) throw new Error('Teachers only.');
+      const mine = TEACHERS.map(endKey_);   // a teacher trying the page out is marked as a test, so it isn't counted
+      return out_({
+        ok: true,
+        reflections: fs.map(x => Object.assign(refl(x), { email: String(x[1]).toLowerCase(), name: String(x[2]), test: TEACHERS.indexOf(String(x[1]).toLowerCase()) >= 0 })),
+        reviews: vs.map(x => Object.assign(rev(x), { name: x[2] ? String(x[3]) : '', test: mine.indexOf(String(x[1])) >= 0 }))
+      });
+    }
+
     throw new Error('Unknown action.');
   } catch (err) {
     return out_({ ok: false, error: String(err && err.message || err) });
@@ -430,6 +475,19 @@ const SPARTA_NAMES = {
 // From December the class page belongs to the next school year.
 function spartaYear_() { const d = new Date(), tz = 'Pacific/Auckland'; return Number(Utilities.formatDate(d, tz, 'yyyy')) + (Number(Utilities.formatDate(d, tz, 'M')) === 12 ? 1 : 0); }
 function spartaPicks_(s) { try { return JSON.parse(s) || {}; } catch (e) { return {}; } }
+
+// End of unit page. The same list of ids is in units/end-of-unit.js and teacher/analytics.js: change them together.
+const END_HELPED = ['booklet', 'talk', 'quiz', 'games', 'videos'];
+function endJson_(s, none) { try { return JSON.parse(s) || none; } catch (e) { return none; } }
+// A student's scrambled key for unit reviews: always the same for one student, but it can't be turned back into an email.
+function endKey_(email) {
+  const P = PropertiesService.getScriptProperties();
+  let k = P.getProperty('reviewKey');
+  if (!k) k = withLock_(() => { let n = P.getProperty('reviewKey'); if (!n) { n = Utilities.getUuid() + Utilities.getUuid(); P.setProperty('reviewKey', n); } return n; });
+  return 'k' + Utilities.base64EncodeWebSafe(Utilities.computeHmacSha256Signature(email, k)).replace(/[^A-Za-z0-9]/g, '').slice(0, 24).toLowerCase();
+}
+// "One thing I'll do differently", by unit: the year page shows it at the start of the next unit.
+function endGoals_(email) { const r = {}; sheet_('Reflections', ['Unit', 'Email', 'Name', 'How sure (1 to 4)', 'Proudest of', 'Feedback used', 'Next time', 'Updated']).getDataRange().getValues().slice(1).forEach(x => { if (String(x[1]).toLowerCase() === email && x[6]) r[String(x[0])] = String(x[6]); }); return r; }
 
 function trackSheet_() { return sheet_('Tracker', ['Year', 'Unit', 'Step', 'Updated']); }
 function track_() { const r = {}; trackSheet_().getDataRange().getValues().slice(1).forEach(x => { r[String(x[0])] = { unit: String(x[1]), step: Number(x[2]) || 0, updated: x[3] }; }); return r; }

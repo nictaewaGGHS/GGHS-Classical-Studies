@@ -40,10 +40,11 @@ main{max-width:1200px}
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=48"></script>
+<script src="../courses.js?v=49"></script>
 <script src="../olympian-wars/rules.js?v=6"></script><script src="../olympian-wars/art.js?v=1"></script><script src="../olympian-wars/settings.js?v=8"></script>
 <script src="resources.js?v=3"></script>
 <script src="classes.js?v=1"></script>
+<script src="analytics.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=10"></script>
 <script src="../units/y11-ss/game.js?v=17"></script>
 <script>
@@ -70,11 +71,12 @@ main{max-width:1200px}
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.id; draw(); } };
   $('views').onclick = e => { const b = e.target.closest('button'); if (b) { view = b.dataset.v; draw(); } };
   function drawTabs() {
-    $('tabs').innerHTML = `<button class="trk" data-id="tracker">Booklet tracker</button><button class="trk" data-id="classlist">Class list</button><button class="trk" data-id="gradebook">Gradebook</button>` + (C.picks ? `<button class="trk" data-id="choices">Choices</button>` : '') + C.units.map(u => `<button data-id="${u.id}" title="${esc(termLabel(u))}">${esc(u.name)} <span class="tt">${esc(termLabel(u).replace(/^Terms? /, 'T').replace(' to ', '–'))}</span></button>`).join('');
+    $('tabs').innerHTML = `<button class="trk" data-id="tracker">Booklet tracker</button><button class="trk" data-id="classlist">Class list</button><button class="trk" data-id="gradebook">Gradebook</button><button class="trk" data-id="analytics">Analytics</button>` + (C.picks ? `<button class="trk" data-id="choices">Choices</button>` : '') + C.units.map(u => `<button data-id="${u.id}" title="${esc(termLabel(u))}">${esc(u.name)} <span class="tt">${esc(termLabel(u).replace(/^Terms? /, 'T').replace(' to ', '–'))}</span></button>`).join('');
   }
   // Class list and Gradebook tabs (classes.js). They load their own data, so they don't wait for the unit answers.
   const mine = () => !allRes && (tab === 'classlist' || tab === 'gradebook');
   const classTools = ClassTools({ out, esc, when, course: () => C, all: ALL, pages: () => yearPages(), tab: () => mine() ? tab : '', open: (id, v) => { tab = id; view = v; load(); draw(); } });
+  const analytics = AnalyticsTools({ out, esc, when, course: () => C, subs: () => (D || {}).subs || [], here: () => !allRes && tab === 'analytics' });
   let openPg = {};  // booklet-pages grid: the answers open for marking
   const yearPages = () => [].concat(...C.units.map(u => [u.id].concat(unitAssess(u), (u.pages || []).map(p => p.id), ...(u.options || []).map(o => (o.pages || []).map(p => p.id)))));
   async function load() {
@@ -177,13 +179,14 @@ main{max-width:1200px}
     $('years').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', allRes ? b.dataset.y === allRes : b.dataset.y === C.id));
     $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; if (allRes === 'ow') gameSettings(); else allBooklets(); return; }
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === tab));
-    $('views').hidden = tab === 'tracker' || tab === 'choices' || mine();
+    $('views').hidden = tab === 'tracker' || tab === 'choices' || tab === 'analytics' || mine();
     if (['grid', 'work', 'assess', 'sa', 'minis', 'mcq', 'models', 'sparta'].indexOf(view) < 0) view = 'grid';
     $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === view));
     if (mine()) return classTools.show();
     if (!D) { if (SP.user) out.innerHTML = '<p class="empty">Loading…</p>'; return; }
     if (tab === 'tracker') return tracker();
     if (tab === 'choices') return choicesView();
+    if (tab === 'analytics') return analytics.show();
     const u = C.units.find(x => x.id === tab), ss = unitSetsAll(u), aids = unitAssess(u), sas = unitSa(u), multi = ss.length > 1;
     $('views').querySelector('[data-v=models]').hidden = !hasModels(u);
     $('views').querySelector('[data-v=sparta]').hidden = u.id !== 'y11-ss';

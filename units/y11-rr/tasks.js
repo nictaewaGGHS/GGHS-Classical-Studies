@@ -15,6 +15,8 @@ courseUnit('y11-rr', {
   // Built from pages.txt by tools/unit-pages/build.py. Each page sends one 'Page answers' submission saved under its id.
   // practice: true = pages have a practice quiz and model answers (practice.txt); the teacher page then has a view to check them.
   practice: true,
+  // endpage: true = the unit has an End of unit page (end/); the teacher page's Analytics tab then shows the class's answers.
+  endpage: true,
   site: 'units/y11-rr/', siteName: 'Roman Religion: booklet pages',
   pages: [
     { id: 'y11-rr-1', url: '1/', name: '1 What is Religion?' }, { id: 'y11-rr-2', url: '2/', name: '2 Early Beliefs' },

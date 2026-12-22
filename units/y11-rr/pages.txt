@@ -120,6 +120,8 @@
 @key ustrina = a public crematorium
 
 # A mini-game for each section (all in pontifex/game.js): section | address | name | one line about it
+# An End of unit page (end/): the student looks back at their work and reviews the unit.
+@endpage
 @minigame 1 | pontifex/#rock | Sacred, Profane or Just a Rock? | One of them bites.
 @minigame 2 | pontifex/#gods | There’s a God for That | One real god, two made-up ones. Please be careful with the manure.
 @minigame 3 | pontifex/#which | Which God? | Help a queue of ridiculous Romans to find the right god.

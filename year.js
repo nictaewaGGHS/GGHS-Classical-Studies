@@ -315,6 +315,14 @@
       catch (e) { m.textContent = e.message; b.disabled = false; }
     });
   }
+  // "One thing I'll do differently" from the End of unit page of the unit before (units/end-of-unit.js), until the student hides it.
+  const goalOff = u => 'goal_off_' + u.id + '_' + ((SP.user || {}).email || '');
+  function goalLine(u) {
+    const list = vis(), prev = list[list.findIndex(x => x.id === u.id) - 1], g = prev && SP.user && portal && (portal.goals || {})[prev.id];
+    if (!g || localStorage.getItem(goalOff(u))) return '';
+    return `<div class="fb"><b>After ${esc(prev.name)}, you said you’d do this differently:</b><br>${esc(g)}<div class="row"><button class="btn ghost goalhide" data-u="${u.id}">Hide this</button></div></div>`;
+  }
+  document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.goalhide'); if (!b) return; localStorage.setItem(goalOff({ id: b.dataset.u }), '1'); b.closest('.goalbox').innerHTML = ''; });
   function trackCard(u) {
     return `<section class="card" id="c-track"><h2>${esc(u.opt ? u.name + ': ' + u.opt.name : u.name)} <span class="ph">${esc(termLabel(u))}</span></h2>
         <div class="path">${u.booklet.map((b, i) => { const st = unitDone(u) ? 'done' : state(u, i), pg = !u.opt && u.site && (u.pages || [])[i];
@@ -322,6 +330,7 @@
             : `<div class="nd ${st}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : '&nbsp;'}</small><b>${esc(b)}</b></div>`; }).join('')}</div>
         ${!u.opt && u.site && u.pages ? '<p class="msg">Tap a section to open its page.</p>' : ''}
         ${hereLine(u)}
+        <div class="goalbox">${goalLine(u)}</div>
       </section>`;
   }
   function unitHtml(u) {
@@ -531,6 +540,7 @@
   async function loadPortal() {
     try { portal = await SP.call('portal'); } catch (e) { portal = { error: e.message }; }
     { const el = $('games'); if (el) el.outerHTML = games(); }
+    { const el = document.querySelector('.goalbox'); if (el && cur in ui) el.innerHTML = goalLine(C.units[ui[cur]]); }
     if (C.picks && (cur === 'hub' || cur === 'overview' || cur === 'term' || (cur in ui && vis().indexOf(C.units[ui[cur]]) < 0))) { if (cur in ui && vis().indexOf(C.units[ui[cur]]) < 0) ({ term, cur } = parse('t' + term)); draw(); return; }
     if (C.picks && cur in ui && $('utabs') && openPick(term).length) { draw(); return; }
     if (cur in ui) { const U = C.units[ui[cur]], f = $('eframe'), o = U.options && chosen(U);

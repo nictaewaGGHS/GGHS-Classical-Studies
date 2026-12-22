@@ -264,7 +264,7 @@
   const CM = $('cmenu');
   if (CM) (() => {
     const body = $('cm-body'), tog = CM.querySelector('.cm-toggle'), row = CM.parentNode, inLms = window.parent !== window;
-    const root = new URL(UP.page ? '../../../' : '../../', location.href).href, OFF = 'up_menu_off';
+    const root = new URL(UP.page || UP.deep ? '../../../' : '../../', location.href).href, OFF = 'up_menu_off';
     const narrow = () => window.innerWidth < 900;
     let off = false; try { off = localStorage.getItem(OFF) === '1'; } catch (e) {}
     const show = open => { row.classList.toggle('menu-off', !open); tog.setAttribute('aria-expanded', open); place(); };
@@ -380,7 +380,7 @@
   // listed in units/search-units.json). Key words and their meanings come first, then every part of a booklet that has all the
   // words typed: this unit, then the rest of the year, then the other years. Accents don't matter.
   if ($('cm-q')) (() => {
-    const CM = $('cmenu'), inLms = window.parent !== window, box = $('cm-q'), res = $('cm-res'), body = $('cm-body'), root = new URL(UP.page ? '../../' : '../', location.href).href, FK = 'up_find';
+    const CM = $('cmenu'), inLms = window.parent !== window, box = $('cm-q'), res = $('cm-res'), body = $('cm-body'), root = new URL(UP.page || UP.deep ? '../../' : '../', location.href).href, FK = 'up_find';
     // One letter in, one letter out, so places in the folded text are places in the real text.
     const fold = s => s.toLowerCase().replace(/[^\x00-\x7f]/g, c => c === '‘' || c === '’' ? "'" : c === '“' || c === '”' ? '"' : c.normalize('NFD')[0]);
     const words = q => [...new Set(fold(q).match(/[\p{L}\p{N}]+(?:'[\p{L}]+)*/gu) || [])].filter((w, i, a) => w.length > 1 || a.length === 1);

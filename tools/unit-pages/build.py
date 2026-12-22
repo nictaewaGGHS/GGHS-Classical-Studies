@@ -13,6 +13,7 @@ import hashlib, html, json, random, re, sys, unicodedata
 from pathlib import Path
 
 V = 16  # bump to refresh unit-pages.css / unit-pages.js in browsers
+EV = 1   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
 GV = 17  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
 
 
@@ -66,6 +67,8 @@ def parse(text):
         if line.startswith('@minigame '):  # section | address, from the unit folder | name | one line about it
             f = [x.strip() for x in line[10:].split('|')]
             unit.setdefault('minigames', {})[f[0]] = f[1:]; continue
+        if line.strip() == '@endpage':  # an End of unit page (reflection + unit review) in the folder end/
+            unit['endpage'] = True; continue
         if line.startswith('@button '):
             unit['button'] = line[8:].strip(); continue
         if line.startswith('@intro '):
@@ -491,11 +494,13 @@ def course_menu(unit, sections, here, prefix):
         lo, hi = ns.index(b['from']), ns.index(b['to'])
         rows = '<ul>' + ''.join(section(i, s) for i, s in enumerate(sections) if lo <= i <= hi) + '</ul>'
         if long:
-            on = here is not None and lo <= ns.index(here) <= hi
+            on = here in ns and lo <= ns.index(here) <= hi
             own += (f'<div class="cm-bk"><button type="button" class="cm-t" aria-expanded="{str(on).lower()}" aria-controls="cm-bk{k}">'
                     f'<span class="cm-nm"><b>{esc(b["name"])}</b><small>{esc(b["about"])}</small></span>{chev}</button>' + box(f'bk{k}', rows, on) + '</div>')
         else:
             own += f'<span class="cm-lab">{esc(b["name"])}: {esc(b["about"])}</span>' + rows
+    if unit.get('endpage'):
+        own += f'<a class="cm-home{" on" if here == "end" else ""}" href="{prefix}end/">End of unit: look back</a>'
     units = ''
     for m in menu:
         uid, name = m['id'], m['name']
@@ -543,6 +548,26 @@ def minigame(unit, n):
     url, name, about = unit['minigames'][n]
     return (f'<section class="focus" id="minigame"><p class="ak">🎲 Mini-game</p><h3>{esc(name)}</h3><p>{inline(about)}</p>'
             f'<p><a class="btn alt" href="../{esc(url)}" target="_blank">Play</a></p></section>')
+
+
+def end_page(folder, unit, sections, extra, meta, depth):
+    """@endpage: <unit>/end/, where a student looks back at the unit. Drawn by units/end-of-unit.js; nothing a student writes is in here."""
+    up = '../' * depth
+    cm = course_menu(unit, sections, 'end', '../')
+    data = dict(meta, page=None, deep=True, secs=[{'id': f'{unit["id"]}-{s["slug"]}', 'url': f'../{s["slug"]}/', 'name': f'{num(s["n"])} {plain(s["title"])}',
+                                                   'quiz': len(extra.get(s['n'], {}).get('quiz', []))} for s in sections])
+    t = tail(unit, depth, unit['id'], data).replace(f'unit-pages.js?v={V}"', f'unit-pages.js?v={V}&amp;e={EV}"')
+    page = (head(f'End of unit · {unit["name"]}', depth, unit, f'<link rel="stylesheet" href="{up}units/end-of-unit.css?v={EV}">')
+            + '<body class="up">' + top(unit, depth, '../') + node_bar(unit, sections, 'end') + '</header>'
+            + ('<div class="withmenu">' + cm if cm else '') + '<main class="wrap">'
+            + f'<section class="hero"><p class="eyebrow">{esc(unit["name"])} · End of unit</p><h1>Look back</h1>'
+              '<p class="lead">Two short parts: how you went, then what you thought of the unit.</p></section>'
+            + '<div id="endunit"><p>Loading…</p></div>'
+            + f'<nav class="pn"><a href="../{sections[-1]["slug"]}/">← {num(sections[-1]["n"])} {inline(sections[-1]["title"])}</a><a href="../">{esc(unit["name"])} home →</a></nav>'
+            + '</main>' + ('</div>' if cm else '')
+            + t.replace('</body>', f'<script src="{up}units/end-of-unit.js?v={EV}"></script>\n</body>'))
+    (folder / 'end').mkdir(exist_ok=True)
+    (folder / 'end' / 'index.html').write_text(page, encoding='utf-8')
 
 
 def build(folder):
@@ -608,7 +633,7 @@ def build(folder):
                   '<div class="arow"><button type="button" class="btn go" id="go">Send my answers</button><span class="amsg" id="gmsg" role="status"></span></div><div id="fb"></div></section>'
                 + checklist(unit, sections, s['n'], '../')
                 + '<nav class="pn">' + (f'<a href="../{prev["slug"]}/">← {num(prev["n"])} {inline(prev["title"])}</a>' if prev else f'<a href="../">← {esc(unit["name"])} home</a>')
-                + (f'<a href="../{nxt["slug"]}/">{num(nxt["n"])} {inline(nxt["title"])} →</a>' if nxt else f'<a href="../">{esc(unit["name"])} home →</a>') + '</nav>'
+                + (f'<a href="../{nxt["slug"]}/">{num(nxt["n"])} {inline(nxt["title"])} →</a>' if nxt else '<a href="../end/">End of unit: look back →</a>' if unit.get('endpage') else f'<a href="../">{esc(unit["name"])} home →</a>') + '</nav>'
                 + '</main>' + menu_close + tail(unit, depth, pid, dict(meta, page=pid, n=s['n'], title=f'{num(s["n"])} {plain(s["title"])}', **({'practice': hashlib.md5(pj.encode()).hexdigest()[:8]} if X else {}))))
         out = folder / s['slug'] / 'index.html'
         out.parent.mkdir(exist_ok=True)
@@ -639,12 +664,15 @@ def build(folder):
             + f'<p class="lead">{inline(unit.get("intro", ""))}</p><p class="here-line" id="hereline"></p>'
             + (pic(' | '.join(unit['cover']), '') if unit.get('cover') else '') + '</section>'
             + ''.join(groups)
+            + ('<section class="focus" id="end-link"><p class="ak">When you finish the unit</p><h3>End of unit: look back</h3><p>Think about how you went, then tell your teacher what you thought of the unit.</p><p><a class="btn alt" href="end/">Open the End of unit page</a></p></section>' if unit.get('endpage') else '')
             + checklist(unit, sections, None, '')
             + f'<section class="focus" id="assessment"><p class="ak">{esc(unit.get("assess_label", "Your assessment"))}</p><h3>The Assessment</h3>{"".join(ass)}'
             + f'<p><a class="btn alt out" href="{"../" * depth}{esc(unit["back"])}" target="_top">{esc(unit.get("button", "Open the Assessment tab for your Doc"))}</a></p></section>'
             + glossary(unit)
             + '</main>' + menu_close + tail(unit, depth, unit['id'], dict(meta, page=None)))
     (folder / 'index.html').write_text(home, encoding='utf-8')
+    if unit.get('endpage'):
+        end_page(folder, unit, sections, extra, meta, depth_unit + 1)
     # ---- search: this unit's index, and the list of every unit that has one (menu order)
     own = {fold(x) for ln in unit.get('keylines', []) + ['@gloss ' + g for g in unit.get('glossary', [])] for x in re.split(r' / |, ', ln.partition(' ')[2].partition(' = ')[0])}
     used = [k for i, k in enumerate(keys.keys) if i in keys.used or fold(k[0][0]) in own]
