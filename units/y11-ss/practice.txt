@@ -1,0 +1,330 @@
+# Spartan Society (Year 11): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
+# After any change run: python3 tools/unit-pages/build.py units/y11-ss
+# Left out while Nic decides: population figures 10 (1.1), helots as Messenians 11, yearly war reference 12, Arkhidamos 13 (2.4), gravestones 14, workshop of war 15 (2.5), freedom reference 16
+
+=== 1.1
+? Name the four groups who were free but not citizens. How did a Spartiate become a hypomeion, and how did a helot become a neodamode?
+= The four groups were the hypomeiones, the neodamodes, the mothakes and the perioikoi (with the Skiritai). A Spartiate became a hypomeion if he could not pay his dues at his dining hall. A helot became a neodamode by being given freedom for fighting for Sparta.
++ I named the four groups ;; I said a hypomeion could not pay his dining hall dues ;; I said a neodamode earned freedom by fighting
+quiz Who were the Spartiates? | Full Spartan citizens | Freed helots ;; Skilled free craftsmen ;; Foreign traders | They were the top layer and the only group with full political rights. | A Model of Sparta
+quiz A Spartiate cannot pay his dues at the dining hall. What does he become? | A hypomeion | A helot ;; A neodamode ;; A perioikos | He was demoted, so he lost his place as a full citizen. | Free non-citizens
+quiz How did a helot become a neodamode? | By fighting for Sparta | By paying a fee ;; By marrying a citizen ;; By joining a dining club | Neodamodes were given their freedom for this. | Free non-citizens
+quiz What did the perioikoi provide? | Skilled trades | Religious advice ;; Political leaders ;; Farm labour for citizens | They were free people who lived around Sparta. | Free non-citizens
+quiz What did helots do? | Farming and manual labour | Making laws ;; Training the boys ;; Running the dining halls | They were in servitude and greatly outnumbered the Spartans. | Helots
+
+=== 1.2
+? What does perioikoi mean? What freedoms did the perioikoi have, and what did Sparta control?
+= Perioikoi means “those who live around”. They were citizens in their own communities and mostly ran their own affairs. Sparta controlled their foreign policy, and they had to supply troops for Spartan campaigns.
++ I gave the meaning ;; I said they ran their own affairs ;; I said Sparta controlled foreign policy or took troops
+? What do Plataia (479 BC) and the story of Phrynis show about how far Sparta trusted the perioikoi?
+= The Spartans trusted them a good deal. At Plataia there were 5,000 perioikoi hoplites beside 5,000 Spartans, so they must have trained and fought together. The Spartans even risked their fleet on Phrynis’ advice.
++ I used the numbers at Plataia ;; I used Phrynis and the fleet ;; I said what this shows about trust
+? How were helots different from slaves in other Greek states? What did they have to give the Spartans?
+= Helots were not foreigners. They were a subject people who worked their own land in servitude to the Spartans, with their own families and possessions. They had to give the Spartans half of what they produced.
++ I said they were a subject people, not foreigners ;; I said they had families or possessions of their own ;; I said they gave half their produce
+? List three ways the sources say helots were treated harshly. Why would the ephors ‘declare war’ on them each year?
+= They had to hand over half of their produce, they could be killed if caught on the roads at night, and the strongest were killed in the fields. The ephors declared war each year so that killing helots would be allowed by their religion.
++ I listed three kinds of harsh treatment ;; I said the war made killing helots religiously acceptable
+? What were the 700 helots promised for fighting under Brasidas? What does this tell you about their normal status?
+= They were promised that they would be free and could live wherever they wanted. This tells us that helots were normally not free and had no choice about where they lived.
++ I said they were promised freedom ;; I said they could live where they wanted ;; I explained what this shows about normal helots
+? What happened to the 2,000 helots who claimed to be the bravest? Why might the Spartans have done this?
+= They were given garlands and thought they had been freed, but the Spartans secretly did away with them. The Spartans may have done this because the bravest helots were the ones most likely to lead a revolt.
++ I said they were secretly killed ;; I said it was a test or a trick ;; I gave a reason, such as fear of a revolt
+quiz What does ‘perioikoi’ mean? | Those who live around | Those who are equal ;; Those who tremble ;; Those who are captured | They lived in small communities of their own around Sparta. | Perioikoi
+quiz Why did Sparta need the perioikoi? | For manufacture and trade | For religious ceremonies ;; For teaching the boys ;; For ruling the helots | Spartans were forbidden to take part in manual trades. | Perioikoi
+quiz What did the Spartans risk on the advice of Phrynis? | Their fleet | Their harvest ;; Their king ;; Their city walls | He was a perioikos, so this shows real trust. | Perioikoi
+quiz How much of their produce did helots give the Spartans? | Half | All of it ;; A tenth ;; None | Tyrtaios says they were burdened like donkeys. | Helots
+quiz What did the ephors do to the helots each year? | Declared war on them | Gave them new land ;; Set some of them free ;; Counted them | This made killing a helot religiously permissible. | Helots
+quiz Who owned the helots? | The Spartan state | Individual families ;; The perioikoi ;; The two kings | This is the main difference from chattel slaves. | The status of helots
+quiz What happened to the 2,000 helots who said they were the bravest? | They were secretly killed | They were made citizens ;; They were sent to Athens ;; They became officers | The offer of freedom was a test. | The status of helots
+
+=== 1.3
+? What did the Messenians have to promise and give the Spartans? What does Tyrtaeus compare them to, and why?
+= They had to swear an oath never to rebel, and give half of all their farm produce. They also had to mourn at the funerals of kings and magistrates. Tyrtaeus compares them to donkeys because they carried heavy burdens for their masters.
++ I said they swore never to rebel ;; I said they gave half their produce ;; I explained the donkey comparison
+? Why did Spartans make helots drunk and sing ignoble songs in front of young men? What lesson was this meant to teach?
+= They wanted to show the young men what drunkenness was like, by making the helots look ridiculous. The lesson was that a free Spartan should be self-controlled and dignified, and that helots were beneath him.
++ I said it showed young men what drunkenness looked like ;; I said it made helots look ridiculous ;; I explained the lesson for free men
+? What did helots have to wear, and what happened to helots who looked too strong? What was the purpose of these rules?
+= They had to wear a dog-skin cap and leather. A helot who looked too strong was put to death, and his owner was fined. The rules were there to humiliate the helots, so that they never forgot they were slaves.
++ I named the dog-skin cap and leather ;; I said strong helots were killed ;; I said it was so they never forgot they were slaves
+? What did young men in the krypteia do? Why did the ephors declare war on the helots first?
+= They hid by day with only daggers and basic food, and at night they killed any helot they caught on the roads. They also killed the strongest helots in the fields. The ephors declared war first so that the killing would not cause religious pollution.
++ I said they hid by day and killed at night ;; I said they targeted the strongest too ;; I said the war avoided religious pollution
+? What does ‘precautionary’ mean here? Why did Spartan policy always have to think about the helots?
+= ‘Precautionary’ means done to stop trouble before it starts. The Spartans always had to think about the helots because there were so many of them, and Sparta depended on their work but feared they would rebel.
++ I explained precautionary as preventing trouble ;; I said there were many more helots ;; I said the Spartans feared a rebellion
+quiz What did the Messenians swear? | Never to rebel | To fight at sea ;; To speak no Greek ;; To worship Artemis | It was the first thing the Spartans made them do. | Primary sources
+quiz What did Messenians have to do when a Spartan king died? | Come and mourn in black | Pay a double tribute ;; Choose the next king ;; Stay inside for a month | A penalty was imposed on those who did not. | Primary sources
+quiz Why did Spartans make helots drunk in the messes? | To teach young men a lesson | To reward them for hard work ;; To make them tell secrets ;; To honour a god | The helots were made to look ridiculous. | Primary sources
+quiz What did Myron say helots had to wear? | A dog-skin cap | A red cloak ;; A bronze collar ;; A black tunic | It was part of making sure they never forgot they were slaves. | Primary sources
+quiz Who was sent out on the krypteia? | The most intelligent young men | The oldest and slowest soldiers ;; The newly freed helots ;; The perioikoi officers | They took only daggers and basic provisions. | The krypteia
+quiz When did they kill helots on the roads? | At night | At midday ;; During festivals ;; Only in wartime | By day they hid and rested. | The krypteia
+quiz What does ‘precautionary’ mean? | Done to prevent trouble | Done to win glory ;; Done out of kindness ;; Done by accident | Spartan policy always had to guard against a helot revolt. | Precaution
+
+=== 2.1
+? What did a model Spartan love most? Which two institutions socialised boys into this?
+= A model Spartan loved the state, not his family. Boys were socialised into this through the agoge and then the dining groups.
++ I said the state ;; I named the agoge ;; I named the dining groups
+? What was the agoge, and what was it meant to do to boys?
+= The agoge was the state military education system. It was meant to strengthen boys and turn them into fearless fighters.
++ I said it was run by the state ;; I said it was military education ;; I said it made fearless fighters
+? List the qualities the agoge aimed to build. At what age were boys taken from their families?
+= It aimed to build patriotism, obedience, loyalty, comradeship, community spirit and uniformity. Boys were taken from their families from the age of six.
++ I listed at least four qualities ;; I said from the age of six
+? When could a young man join a syssition? How big was it, and how often did he have to attend?
+= He could join at the age of 20, when he became an eiren. A syssition had about fifteen members, and he had to attend every night for the rest of his life.
++ I said at 20 ;; I said about fifteen members ;; I said every night for life
+? When did a Spartan become a full citizen? Why was the syssition, not the family, the centre of his life?
+= He became a full citizen at a certain age, possibly 30. The syssition was the centre of his life because he ate there every night and lived there through his twenties, so communal life came before private life.
++ I said possibly 30 ;; I said he ate or lived there ;; I said communal life came before the family
+? Why did Lykourgos want Spartans to dine together rather than at home? What does khalepotes mean?
+= He wanted them to dine together so that they could easily be watched. At home they would relax. _Khalepotes_ means severity.
++ I said they could be observed ;; I said home meant relaxing ;; I said it means severity
+? What problem did Lycurgus see with boarding at home? How were the public messes meant to fix it?
+= Lycurgus thought that eating at home led to a great deal of misconduct. The public messes were out in the open, so people would be less likely to disobey orders.
++ I said eating at home led to misconduct ;; I said the messes were in the open ;; I said this reduced disobedience
+? What does Aristotle say Spartan exercises did to boys? Does he approve? Find the words that show his view.
+= Aristotle says their exercises made boys “animal in nature”. He does not approve. The words “animal” and “laborious” show his criticism, and he says the Spartans only believed that this produced courage.
++ I said the boys became like animals ;; I said he does not approve ;; I picked out words that show his view
+? Why is Xenophon both useful and biased as a source? What is aidos?
+= Xenophon is useful because he was close to Sparta and knew it well. He is biased because he was a friend of the Spartans. _Aidos_ is a willingness to respect the moral opinion of others and avoid behaving badly in public.
++ I said he was close to Sparta ;; I said he was a friend, so he is biased ;; I explained _aidos_
+quiz What was the agoge? | State military education | A nightly dining club ;; An assembly of citizens ;; A religious festival | It was meant to make boys into fearless fighters. | Agoge
+quiz From what age were boys taken from their families? | Six | Two ;; Fourteen ;; Twenty | They trained for the next fourteen years. | Agoge
+quiz Which boys did not have to leave their families? | Heirs to the throne | Sons of officers ;; Youngest sons ;; Sons of the rich | Every other male child was removed. | Agoge
+quiz What was a syssition? | A dining club | A training ground ;; A type of spear ;; A council of elders | Each had roughly fifteen members. | Agoge
+quiz When could a young man join a syssition? | At 20 | At 6 ;; At 14 ;; At 40 | He was then called an eiren. | Agoge
+quiz Where did a married man in his twenties live? | In his syssition | With his wife ;; With his parents ;; On his farm | He could live with his wife once he was a full citizen. | Agoge
+quiz Why did Lycurgus set up public messes? | To reduce misconduct | To save money on food ;; To feed the helots ;; To please the gods | Men could easily be observed there. | Toil and suffering
+quiz What did Aristotle say Spartan training made boys like? | Animals | Heroes ;; Scholars ;; Gods | He was critical of it. | Toil and suffering
+quiz Why should we be careful with Xenophon? | He was a friend of Sparta | He had never met a Spartan ;; He wrote centuries later ;; He was a helot | His closeness also makes him an essential source. | Xenophon’s angle
+
+=== 2.2
+? Who controlled Spartan boys instead of a slave tutor? List two things the boys had to do or go without.
+= The Warden controlled them, a man from the class that filled the highest offices. The boys went barefoot, wore one garment all year, and were given so little food that they went hungry.
++ I named the Warden ;; I listed two things they did or went without
+? How was supervision in Sparta different from other Greek cities? What does Plato’s claim about ‘violence’ suggest?
+= In Sparta boys were supervised by adults of high standing, while other Greek cities used child minders. This shows how much Sparta cared about education. Plato’s claim suggests that boys obeyed because they were beaten, not because they were convinced.
++ I compared high-ranking adults with child minders ;; I said this shows education or discipline mattered ;; I explained that boys were ruled by force
+? What does the black soup story suggest about Spartan food? Why did rich and poor eat the same meal?
+= It suggests that the food was plain and horrible: the visitor joked that death would be better than eating it. Rich and poor ate the same meal so that all citizens lived alike, and nobody could show off.
++ I said the food was plain or bad ;; I used the joke about death ;; I gave a reason, such as equality
+? Why were boys punished if caught stealing? What skill was the agoge really teaching?
+= They were punished for being so bad at stealing that they got caught, not because stealing was wrong. The agoge was teaching stealth, and how to survive on their own.
++ I said they were punished for getting caught ;; I said the skill was stealth or survival
+quiz Who was in charge of the boys? | The Warden | Their fathers ;; A slave tutor ;; The two kings | He could punish them severely for misconduct. | The Warden and the boys
+quiz Why did boys go barefoot? | To harden their feet | To save leather ;; To honour a god ;; To show they were poor | Lycurgus thought it would help them climb, leap and run. | The Warden and the boys
+quiz How many garments did a boy wear in a year? | One | Two ;; Four ;; Twelve | It prepared them for changes of heat and cold. | The Warden and the boys
+quiz Why were boys given so little food? | To get used to hunger | To save it for the army ;; To punish their parents ;; To please the elders | They would be able to keep working on an empty stomach. | The Warden and the boys
+quiz What food was Sparta famous for? | Black soup | White bread ;; Honey cakes ;; Roast fish | A visitor joked that it explained why Spartans were happy to die. | Supervision and food
+quiz Why was a boy punished for stealing? | He got caught | Stealing was wrong ;; He took too little ;; He stole from a friend | Boys were expected to steal food for themselves. | Supervision and food
+
+=== 2.3
+? Why was the dining group so important to Spartan stability? What happened to a man who did not take part?
+= It brought citizens together every night, kept social traditions going, and let older men share their wisdom with younger ones. A man who did not take part was excluded from being a citizen.
++ I said it kept traditions or shared wisdom ;; I said it met nightly ;; I said a man who did not take part was not a citizen
+? What custom did Spartans share with the Egyptians? What does it show about respect for age?
+= Younger men stepped aside for their elders on the road, and stood up from their seats when they came near. It shows that Spartans had great respect for age.
++ I said they made way for elders ;; I said they stood up for them ;; I said it shows respect for age
+? How did the dining group draw a man’s loyalty away from his family? Why would Sparta want this?
+= He spent his evenings with the men he fought beside instead of with his wife and children, so his affection went to them. Sparta wanted this because family life might lead a man to put himself before the state.
++ I said he spent his time with the group, not the family ;; I said it united the fighting men ;; I said Sparta wanted the state to come first
+? What rule did Lycurgus make for newly married husbands? What did he think the result would be?
+= A husband was to be ashamed to be seen going into or leaving his wife’s room. Lycurgus thought that this would increase their desire for each other, and that their children would be stronger.
++ I said he should not be seen entering or leaving ;; I said their desire would increase ;; I said the children would be stronger
+? Why were young Spartans trained to travel at night without a torch? How did this connect to marriage?
+= They had to learn stealth and how to move safely in the dark, which was useful in war. It was also connected to marriage because a young husband had to visit his wife secretly, so couples spent little time together.
++ I linked it to stealth or war ;; I said husbands visited their wives in secret ;; I said couples had little time together
+quiz What does _homoioi_ mean? | Equals | Elders ;; Warriors ;; Strangers | It was a name for Spartan citizens. | Dining Group
+quiz What happened to a man who did not take part in a dining group? | He was not a citizen | He was sent into exile ;; He became a priest ;; He paid a small fine | Taking part was a condition of being a citizen. | Dining Group
+quiz What did young Spartans do when an elder came near? | Stood up from their seats | Sang him an old war song ;; Offered him food ;; Covered their faces | Herodotus says the Egyptians had the same custom. | Dining Group
+quiz Why did Sparta draw men away from family life? | So they put the state first | So they could travel more ;; So they had fewer children ;; So their wives could vote | Family life might make men put themselves first. | Dining and the family
+quiz What was a newly married man meant to be ashamed of? | Being seen visiting his wife | Being poorer than his wife ;; Being beaten in a race ;; Being late for dinner | It was believed that this would lead to stronger children. | Dining and the family
+quiz What were soldiers not allowed on the walk home from dinner? | A torch | A shield ;; A friend ;; A cloak | They learned to travel in the dark. | Stealth
+
+=== 2.4
+? According to Xenophon, what did Lykourgos admire in a relationship between a man and a boy, and what did he reject?
+= According to Xenophon, he approved of admiring a boy’s character. He rejected lust for the boy’s body.
++ I said he admired character ;; I said he rejected physical desire
+? What kind of relationship did Lycurgus approve of, and what kind was banned? Why might Sparta want these bonds?
+= He approved of an honest man being a friend and guide to a boy because he admired his character. A relationship based on the boy’s looks was banned as an abomination. Sparta might want bonds of friendship because they helped to train boys and made men loyal to each other.
++ I said friendship based on character was approved ;; I said attraction to looks was banned ;; I gave a reason, such as training or loyalty
+? What did Anaxibios’ young companion do? What point is Xenophon making about Spartan bonds?
+= He stayed with Anaxibios until death, while the rest of the force fled. Xenophon’s point is that personal bonds between Spartans produced exceptional loyalty.
++ I said he stayed and died with him ;; I said the others fled ;; I said it shows exceptional loyalty
+? Why were families whose men died at Lekhaion ‘radiant’? What does this show about Spartan values?
+= They were radiant because a relative who died in battle had died bravely, which brought the family honour. It shows that Spartans valued a brave death more than survival.
++ I said death in battle brought honour ;; I compared them with the gloomy families of survivors ;; I said what it shows about Spartan values
+? What happened to Pantites and Aristodemos? What does their treatment show about cowardice in Sparta?
+= Pantites was humiliated and hanged himself. Aristodemos was nicknamed “the trembler” and nobody would speak to him, until he died bravely at Plataia. This shows that being thought a coward was worse than death in Sparta.
++ I said what happened to Pantites ;; I said what happened to Aristodemos ;; I explained what it shows about cowardice
+? List four punishments for a coward. Why would these be so effective in Sparta?
+= Cowards could not find wives, men would not marry the women in their family, they were not allowed to look happy, and they had to give up their seats to younger men. These worked well because Spartans lived so much in public, and cared deeply about what the community thought.
++ I listed four punishments ;; I explained why shame was powerful in Sparta
+quiz What did Lykourgos say should be admired in a friend? | Character | Looks ;; Wealth ;; Family | Xenophon says he banned relationships based on appearance. | Male Comradery
+quiz What did Anaxibios do in a hopeless position? | Stood his ground and died | Ran away with his men ;; Surrendered to the enemy ;; Sent for help | Only his young companion stayed with him. | Loyalty
+quiz After Lekhaion, how did families of the dead look? | Radiant | Gloomy ;; Angry ;; Frightened | Families of the survivors were the gloomy ones. | Spartan Bravery in Battle
+quiz What nickname was Aristodemos given? | The trembler | The fox ;; The liar ;; The donkey | He came back alive from Thermopylai. | Spartan Bravery in Battle
+quiz How did Aristodemos end his life? | Bravely at Plataia | In exile in Athens ;; Old and rich ;; By drowning | Herodotus says he “obviously wanted to die”. | Spartan Bravery in Battle
+quiz What happened to a coward who looked happy? | He was beaten | He was forgiven ;; He was laughed at ;; He was sent to sea | Cowards were not allowed to look cheerful. | Spartan Bravery in Battle
+quiz What did a coward have to give up to younger men? | His seat | His sword ;; His house ;; His food | Normally the young stood up for their elders. | Spartan Bravery in Battle
+
+=== 2.5
+? What do most people think about the Spartan formation, and what does Xenophon say is really behind it?
+= Most people think that it was very complex. Xenophon says that it really came from great discipline.
++ I said people think it is complex ;; I said the truth is discipline
+? Who are the front-rank men? Why does Xenophon say the formation is easy to understand?
+= The front-rank men are all officers. It is easy because some men lead and the rest follow, and the orders are given out loud by an officer.
++ I said they are officers ;; I said some lead and the rest follow ;; I mentioned spoken orders
+? List three ways Spartans made themselves look frightening. Why sell captives naked?
+= They wore red cloaks, the colour of blood. They grew their hair long to look larger, and Agesilaos’ army looked like nothing but bronze and scarlet. Captives were sold naked so that his soldiers could see their soft, white bodies and feel confident.
++ I listed three ways, such as cloaks, long hair, or bronze and scarlet ;; I said the soldiers saw how soft the enemy were ;; I said it gave them confidence
+? What does Powell mean by a ‘Spartan party line’? Why should we be careful with stories of Spartan toughness?
+= Powell means that the Spartans all gave out the same impressive story about themselves, like a political party. We should be careful because stories of their toughness may be propaganda, made to frighten their enemies, and not simply the truth.
++ I explained it as an official story about themselves ;; I said image was a tactic in war ;; I said the stories may be exaggerated
+? Who decided whether a baby would be raised? What happened to babies judged weak, and why?
+= The elders of the tribes decided, not the father. A baby judged weak or deformed was sent to the Apothetae, a chasm at the foot of Mount Taÿgetus, because they thought its life would be no use to itself or the state.
++ I said the elders decided ;; I said weak babies were left at the Apothetae ;; I explained the reason given
+quiz What was the real secret of the Spartan formation? | Discipline | Complexity ;; Surprise ;; Numbers | Xenophon says it was easy to understand. | Training
+quiz Who stood in the front rank? | Officers | Helots ;; New recruits ;; Perioikoi | The rest were under orders to follow. | Training
+quiz What colour were Spartan cloaks? | Red | White ;; Black ;; Blue | Aristotle says it was the colour of blood. | Spartan Image
+quiz Why did Spartans grow their hair long? | To look more frightening | To keep warm in winter ;; To honour Artemis ;; To show their age | Lykourgos also thought it made them look larger. | Spartan Image
+quiz Why did Agesilaos sell captives naked? | To give his men confidence | To raise the price ;; To save clothing ;; To punish them for running | Their bodies were not hardened by toil. | Spartan Image
+quiz What does Powell’s ‘party line’ mean? | An image Sparta spread about itself | A queue for the dining hall ;; A battle formation used by allies ;; A law about public feasts | It means we should question stories of Spartan toughness. | Spartan Image
+quiz Who decided if a newborn baby would be raised? | The elders | The father ;; The mother ;; The king | They examined the baby at a place called Lesche. | Newborn babies
+
+=== 2.6
+? Describe the cheese-stealing challenge at the altar of Artemis Orthia. What qualities was it meant to test?
+= Boys had to reach the altar and steal as much cheese as they could, while older boys beat them with sticks. It tested their courage, their speed and their ability to put up with pain to win honour.
++ I described stealing the cheese while being beaten ;; I said it tested tolerating pain ;; I linked it to honour or military training
+? Why does the writer say life in Sparta was like a military camp? How might this lead to deceptive generals?
+= Spartans had set duties every day and could not live as they pleased, like soldiers in a camp. The boys also learned stealing and stealth, so as adults they could use the same tricks as generals.
++ I said life was controlled like an army ;; I said boys learned stealth ;; I linked this to generals using tricks
+? How long did Spartan training last? Who did a Spartan belong to, according to Plutarch?
+= It lasted into the years of full maturity, so it carried on in adult life. According to Plutarch, a Spartan belonged entirely to his country and not to himself.
++ I said training lasted into adulthood ;; I said he belonged to his country
+? What did the boy with the fox cub choose, and why?
+= He chose to stay silent while the fox cub gave him a fatal wound under his cloak. He would rather die than be found out.
++ I said he stayed silent ;; I said he preferred death to being detected
+? Why did the boy die rather than be caught? What does this story show the Spartans valued?
+= He died because being caught stealing was shameful. The story shows that the Spartans valued endurance, silence and self-control, and thought honour was worth more than life.
++ I said being caught was shameful ;; I named a value, such as endurance ;; I said honour mattered more than life
+? What does Aristophanes call the Spartans? What does this suggest Athenians thought of them?
+= He calls them “little foxes” with “treacherous souls, treacherous minds”. This suggests that Athenians saw the Spartans as sly and not to be trusted.
++ I quoted “little foxes” or “treacherous” ;; I said Athenians thought they were deceitful
+quiz What did boys try to steal from the altar of Artemis Orthia? | Cheese | Bread ;; Gold ;; Wine | Older boys beat them with sticks as they tried. | Artemis Orthia
+quiz What did the ceremony celebrate? | Bearing pain to gain honour | Giving food to the poor ;; Sharing prizes fairly ;; Thanking the gods for rain | Religion and military training went together in Sparta. | Artemis Orthia
+quiz According to Plutarch, who did a Spartan belong to? | His country | His father ;; Himself ;; His wife | No man was allowed to live as he pleased. | A military camp
+quiz What did the boy hide under his cloak? | A fox cub | A dagger ;; A loaf of bread ;; A letter | He let it wound him and did not cry out. | The fox cub
+quiz What did the boy’s silence show? | Endurance | Fear ;; Anger ;; Confusion | He would rather die than be caught. | The fox cub
+quiz What does Aristophanes call the Spartans? | Little foxes | Brave lions ;; Black crows ;; Tame dogs | He means that they were treacherous. | The fox cub
+
+=== 2.7
+? How is Sparta usually remembered, and what does the writer argue instead? Why is it hard to know how Sparta worked inside?
+= Sparta is usually remembered for glory in battle. The writer argues that trickery and deceit were key parts of being a Spartiate. It is hard to know how Sparta worked because the Spartans left no literary record from this period, and they drove foreigners out to protect their secrets.
++ I said glory in battle ;; I said trickery and deceit ;; I gave a reason, such as no Spartan writing or driving out foreigners
+? What does Cartledge say about Derkylidas, and why does the writer disagree? What does Powell mean by ‘deceptive Spartan propaganda’?
+= Cartledge says that Derkylidas’ cunning was “unSpartan”. The writer disagrees because the Spartans were masters of deception. Powell means that the image of honest Spartans was itself a trick: they fooled people into believing in their virtue.
++ I gave Cartledge’s view ;; I said the writer thinks deception was very Spartan ;; I explained that the honest image was propaganda
+? Who did the Spartans deceive? Give one example for each group.
+= They deceived their own soldiers: generals announced a victory when it was a defeat. They deceived the helots by hiding their real intentions. They deceived their enemies, as when Pasimakhos used the shields of Sikyon to trick the Argives.
++ I gave their own soldiers with an example ;; I gave the helots with an example ;; I gave their enemies with an example
+? What did Eteonicus tell his men to do and say? Why would he lie to his own soldiers?
+= He told them to sail out quietly, then come back wearing garlands and shouting that Callicratidas had won and that the Athenian ships were destroyed. He lied so that his soldiers would not panic or lose heart after the defeat.
++ I described the fake return with garlands ;; I said they claimed a victory ;; I gave a reason, such as keeping spirits up
+? What did the Spartans want to hide from the helots? Why?
+= They wanted to hide the real reason for sending some of the helots away. They were afraid that the helots would use Sparta’s troubles as a chance to rebel.
++ I said they hid why they were sending helots away ;; I said they feared a revolt
+? What did Mindaros’ men’s message say, and what does ‘laconic’ mean? How did the captured Spartan answer the Athenians?
+= It said that the good times were over, Mindaros was dead, the men were starving and they did not know what to do. ‘Laconic’ means using very few words. The captured Spartan said that an arrow would be very valuable if it could pick out the brave.
++ I gave the main points of the message ;; I said laconic means using few words ;; I gave the arrow answer
+? What did Agesilaus show Tissaphernes to be? Why was deception called ‘righteous’ in war?
+= He showed that Tissaphernes was “a child at deception”. Deception was called righteous because, once war had been declared, tricking the enemy became fair.
++ I said a child at deception ;; I said war made trickery fair
+? How did Pasimakhos trick the Argives? What did Brasidas say about stealthy actions, and how does this link to the agoge?
+= He gave his men shields from Sikyon, so the Argives thought they were facing weaker enemies and came to fight. Brasidas said that stealthy actions bring the greatest glory when they deceive the enemy and help your friends. In the agoge boys learned this by stealing.
++ I explained the trick with the shields ;; I said stealth brings glory ;; I linked it to boys stealing in the agoge
+quiz What was _xenelasia_? | Driving out foreigners | Training at night ;; Speaking in few words ;; Sharing a meal | Thucydides thought it protected Spartan secrets. | Spartan Deceit
+quiz What were _Lakonisers_? | Spartan sympathisers | Spartan spies ;; Enemies of Sparta ;; Freed helots | Xenophon was one, and most of our sources are like this. | Spartan Deceit
+quiz Why is it hard to know how Sparta worked inside? | It left no writing of its own | Its ruins have all been lost ;; Its language is unknown ;; Its enemies burned its books | We depend on outsiders for the classical period. | Spartan Deceit
+quiz What did Eteonicus tell his men to shout? | That they had won | That the king was dead ;; That a storm was coming ;; That Athens was on fire | The battle had really been lost. | Masters of deception
+quiz Why did Eteonicus’ men wear garlands? | To make a defeat look like victory | To hide their faces from the enemy ;; To thank the gods for good winds ;; To mourn their dead commander | He wanted his soldiers to believe good news. | Masters of deception
+quiz What does ‘laconic’ mean? | Using few words | Being very brave ;; Telling lies ;; Loving luxury | Mindaros’ men sent a message home in this style. | Laconic speech
+quiz What did Agesilaus show Tissaphernes to be? | A child at deception | A coward in battle ;; A friend of Sparta ;; A master of disguise | Once war was declared, trickery was fair. | Laconic speech
+quiz How did Pasimakhos trick the Argives? | With borrowed shields | With a false message ;; With a night attack ;; With a hidden bridge | The shields carried the sigma of Sikyon. | Deceiving the enemy
+quiz According to Brasidas, what do stealthy actions bring? | The greatest glory | The deepest shame ;; The favour of helots ;; The end of a war | They must deceive the enemy and help one’s friends. | Deceiving the enemy
+
+=== 3.1
+? How was a Spartan girl’s upbringing different from other Greek girls’? What was the real reason for training women?
+= Spartan girls had better food and trained in running and other contests, while other Greek girls sat quietly and worked wool. The real reason was to produce strong mothers who would have strong children, not to make women equal.
++ I said they had better food or trained ;; I compared them with girls who worked wool ;; I said the aim was strong children
+? How did Sparta break the usual rules of marriage? What was the aim?
+= An older husband could bring in another man to father children with his young wife. A man could also have children with another man’s wife if her husband agreed. The aim was more and stronger children for Sparta.
++ I gave a way the usual rules were broken ;; I said the aim was more and better children
+? What reward did fathers of three or four sons get? What role did women not have, according to Plato?
+= They did not have to do military service or pay tax. According to Plato, women had no military role and could not handle weapons.
++ I said no military service or no tax ;; I said women had no military role
+? How much of Sparta’s land did women own, and why? List the three reasons women had more freedom.
+= Women owned nearly two-fifths of the land, because many were sole heiresses and Spartans gave large dowries. They had more freedom because of their wealth, their outdoor training, and the long absences of men.
++ I said nearly two-fifths ;; I said heiresses or dowries ;; I listed the three reasons for their freedom
+? What did Kyniska achieve, and why was it unusual? What does her victory show about Spartan women’s wealth?
+= Kyniska was the first woman to breed chariot horses and to win an Olympic victory, in 396 and 392 BC. Horses were very expensive, so her victory shows that Spartan women controlled a lot of wealth.
++ I said she was the first woman to win at Olympia ;; I mentioned the chariot race or horses ;; I linked it to women’s wealth
+? What does Aristotle say Spartan women were like, and why? What problem did women’s land ownership cause?
+= Aristotle says that Spartan women were out of control, because the men were away at war for so long and the women resisted Lykourgos’ laws. Nearly two-fifths of the land belonged to them, and he thought that Sparta had failed to limit inheritances and dowries.
++ I said he thought they lacked control ;; I gave the men’s absence or resisting the laws ;; I explained the problem of land and dowries
+quiz Why did Sparta train its girls? | To have strong children | To fight in the army ;; To earn prize money ;; To make them equal to men | The motive was not feminist. | Spartan Women
+quiz What did other Greek girls do instead of training? | Worked wool | Read poetry ;; Farmed land ;; Rode horses | They were expected to sit quietly. | Spartan Women
+quiz What did a man with three or four sons not have to do? | Pay tax | Marry again ;; Dine with others ;; Worship the gods | He was also free from military service. | Spartan Women
+quiz How much of the land did Aristotle say women owned? | Nearly two-fifths | About a tenth ;; Nearly all of it ;; None of it | There were many heiresses and large dowries. | Women and wealth
+quiz Which gave Spartan women more freedom? | Men being away for long periods | Being allowed to vote in the assembly ;; Living in Athens for part of the year ;; Serving as officers in the army | Wealth and outdoor training were the other reasons. | Women and wealth
+quiz What was Kyniska the first woman to do? | Win at the Olympics | Rule Sparta alone ;; Write a history ;; Lead an army | She bred the horses for the chariot race. | Women and wealth
+quiz What did the women do when Lykourgos tried to control them? | They resisted | They left Sparta ;; They obeyed ;; They asked Athens for help | Aristotle says he gave up the attempt. | Women and wealth
+
+=== 3.2
+? How does Alcman describe a Spartan girl? Why could this not describe an Athenian girl?
+= Alcman describes a girl as a “strong, thunderous-hoofed prize winner”, like a racehorse. This could not describe an Athenian girl because Athenians did not see strength and speed as things that made a girl marriageable.
++ I quoted or described the horse image ;; I said it praises strength or speed ;; I compared this with Athenian ideas
+? What does ‘dress like a Dorian’ mean? What were Spartan girls known for wearing?
+= To ‘dress like a Dorian’ means to show yourself naked. Spartan girls were known for wearing very little, such as the short, split chiton of the runner.
++ I said it means to be naked ;; I described scanty clothing or the split chiton
+? Why did Lykourgos make girls train like boys? List two marriage rules he made and the reason for each.
+= Lykourgos thought that if both parents were strong, their children would be stronger. He made men marry when they were in their prime, so that they would have healthy children. He let an elderly husband bring in a fitter man, so that a young wife could still have strong children.
++ I said strong parents have stronger children ;; I gave two marriage rules ;; I gave a reason for each rule
+quiz What animal does Alcman’s description of a girl suggest? | A horse | A lion ;; A deer ;; A swan | He calls her “thunderous-hoofed”. | Alcman and Anacreon
+quiz What did ‘dress like a Dorian’ mean? | Show yourself naked | Wear a long red cloak ;; Cover your hair ;; Put on armour | Other Greeks thought Spartan girls wore very little. | Alcman and Anacreon
+quiz What was a _chitoniskos_? | A short split tunic | A long woollen cloak ;; A leather belt ;; A bridal veil | It was worn by the Spartan runner. | Alcman and Anacreon
+quiz Who did Lykourgos think should make the clothes? | Slave-girls | Free women ;; Young boys ;; The perioikoi | He thought a free woman’s most important job was to have children. | The upbringing of Spartan girls
+quiz When did Lykourgos say men should marry? | In their physical prime | As soon as they left the agoge ;; After fighting in a war ;; Whenever they wished | He thought it would produce fine children. | The upbringing of Spartan girls
+
+=== 3.3
+? List the sports Spartan girls did. Why does Plutarch say their nudity was not disgraceful?
+= They did running, wrestling, discus and javelin throwing. Plutarch says that their nudity was not disgraceful because they were modest and there was nothing immoral in it. It taught them simplicity and made them keen to be fit.
++ I listed the sports ;; I said modesty was present ;; I said it encouraged simplicity or fitness
+? How does Lysistrata describe Lampito? Is this a compliment or a joke? Explain.
+= She says that Lampito is beautiful, with a lovely colour and so strong that she could throttle a bull. It is both: she praises her fitness, but the exaggeration makes the audience laugh at how unlike an Athenian woman she is.
++ I used a detail, such as throttling a bull ;; I said if it is a compliment, a joke or both ;; I explained why
+? What was the bibasis? Why might a girl be honoured for doing a thousand?
+= The bibasis was a Spartan dance in which you leaped and touched your buttocks with your feet, and the jumps were counted. A girl might be honoured for a thousand because it took great strength and stamina, which Sparta admired in women.
++ I described the jump ;; I said the jumps were counted for prizes ;; I linked it to strength or fitness
+quiz Which of these sports did Spartan girls do? | Javelin throwing | Chariot fighting ;; Fishing ;; Sword fighting | They also ran, wrestled and threw the discus. | ‘The only women who bear men’
+quiz What did Plutarch say exercise would help women with? | Childbirth | Weaving ;; Fighting ;; Farming | Strong bodies would cope better with pregnancy. | ‘The only women who bear men’
+quiz What did Plutarch say was present when girls walked naked in processions? | Modesty | Shame ;; Danger ;; Laziness | He says there was nothing disgraceful in it. | ‘The only women who bear men’
+quiz What does Lysistrata say Lampito could throttle? | A bull | A lion ;; A wolf ;; A snake | It is a comic way to describe her strength. | Lampito and the bibasis
+quiz What was the bibasis? | A jumping dance | A running race ;; A wedding song ;; A type of shield | One girl was remembered for doing a thousand jumps. | Lampito and the bibasis
+
+=== 3.4
+? Choose two sayings from (1)–(4). What does each show a Spartan mother cared about most?
+= In (1) the mother tells her son to come home “with this or upon this”, which shows that she would rather he died than dropped his shield and ran. In (2) the mother only accepts the son who died bravely as hers, which shows that she cared more about courage than about his life.
++ I chose two sayings ;; I explained each one ;; I said courage or honour mattered more than survival
+? What did the mothers in (5)–(8) do to cowardly sons, or how did they react to death? What does this show about loyalty to the state?
+= Damatria and another mother killed their sons for being cowards. A third shamed the sons who had run away. The mother of five was glad to accept her sons’ deaths because Sparta had won. This shows that loyalty to the state came before love for their own children.
++ I described what at least two mothers did ;; I said the state came before family ;; I used a detail from the sayings
+quiz What did a mother hand her son with the words “Either this or upon this”? | His shield | His cloak ;; His sword ;; His crown | He should come back with it or be carried home on it. | Good Spartan Mothers
+quiz A mother says “No, he was not mine.” Why? | Her son was a coward | Her son was adopted ;; Her son had moved to Athens ;; Her son had lost a race | She was proud of the son who died fighting bravely. | Good Spartan Mothers
+quiz Who said that Spartan women “are the only women that are mothers of men”? | Gorgo | Gyrtias ;; Damatria ;; Kyniska | She was answering a woman from Attica. | Good Spartan Mothers
+quiz What did Damatria do to her cowardly son? | She killed him | She hid him ;; She forgave him ;; She sent him back to war | His epigram calls him “slain by his mother”. | Good Spartan Mothers
+quiz How did the mother of five sons feel when she heard of victory? | She accepted their deaths gladly | She wept for all five of them ;; She blamed the generals for it ;; She left Sparta for good | The state mattered more than her family. | Good Spartan Mothers

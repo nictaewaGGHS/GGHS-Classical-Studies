@@ -67,9 +67,9 @@
       overview: 'Placeholder overview. This year we look at how people lived in Rome and Sparta, what the Romans believed, and the great myths of the Greeks.',
       units: [
         // Roman Society is a folder unit (booklet pages + assessment Doc): see units/y11-rs/.
-        unit('y11-rs', 'Roman Society', 'Social Life', { terms: [1], folder: 'units/y11-rs/', v: 1 }),
+        unit('y11-rs', 'Roman Society', 'Social Life', { terms: [1], folder: 'units/y11-rs/', v: 2 }),
         // Spartan Society is a folder unit (booklet pages + assessment Doc): see units/y11-ss/.
-        unit('y11-ss', 'Spartan Society', 'Social Life', { terms: [1], folder: 'units/y11-ss/', v: 1 }),
+        unit('y11-ss', 'Spartan Society', 'Social Life', { terms: [1], folder: 'units/y11-ss/', v: 2 }),
         // Roman Religion is a folder unit: its unit page and task list live in units/y11-rr/.
         unit('y11-rr', 'Roman Religion', 'Beliefs', { terms: [2], folder: 'units/y11-rr/', v: 4 }),
         // Creation Myths is a folder unit (booklet pages + assessment Doc): see units/y11-cm/.

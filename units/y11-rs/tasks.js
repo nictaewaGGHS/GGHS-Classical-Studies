@@ -9,6 +9,7 @@ courseUnit('y11-rs', {
   booklet: ['1.1 What is Stratification?', '1.2 Stratification Systems', '2.1 Roman Class Structure', '2.2 Senatorial Class', '2.3 Equestrian Class', '2.4 Client-Patron Relationship', '3.1 Roman Slavery', '3.2 Slave Roles', '3.3 Slave Treatment', '4.1 Freedpersons', '4.2 Freedpersons Evidence', 'G1.1 What is a Social Structure?', 'G1.2 Definitions', 'G1.3 Sociology of Gender', 'G1.4 Gender Conflict Theory', 'G2.1 Roman Familia', 'G2.2 Roman Paterfamilias', 'G2.3 Cultural Expectations', 'G3.1 Ah, Marital Bliss', 'G3.2 Why Marry?', 'G3.3 How to be a good Roman wife', 'G3.4 Roman Marriage'],
   // The booklet as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y11-rs/', siteName: 'Roman Society: booklet pages',
+  practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
   pages: [
     { id: 'y11-rs-1-1', url: '1-1/', name: '1.1 What is Stratification?' },
     { id: 'y11-rs-1-2', url: '1-2/', name: '1.2 Stratification Systems' },

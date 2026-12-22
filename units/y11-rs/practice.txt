@@ -1,0 +1,481 @@
+# Roman Society (Year 11): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
+# After any change run: python3 tools/unit-pages/build.py units/y11-rs
+# Left out while Nic decides: Patricians as two classes 1 (2.1), 800,000 sesterces 3, bribery 4, Martial 5, female slave words 6, who was killed 7, sons as patricians 8, Tiro letter 9 (4.2)
+
+=== 1.1
+? In your own words, what is social stratification? Name three things a society might use to rank people.
+= Social stratification is the way a society puts people into categories and ranks them in a hierarchy. People might be ranked by wealth, race or education.
++ I said it ranks people in a hierarchy ;; I put it in my own words ;; I named three things used to rank people
+? Why does the writer describe society as layers? Who has more access to scarce resources, and why does that matter?
+= The writer uses layers because resources are spread unevenly: the people with the most are in the top layer, and each layer below has less. Those at the top have more access to scarce resources, which matters because it gives them better chances in life.
++ I explained that each layer has fewer resources than the one above ;; I said the top layer has the most access ;; I said why this matters
+? What is the difference between a closed system and an open system? How do structural-functionalists and social conflict theorists explain why stratification exists?
+= In a closed system there is little social mobility, and your position comes from birth. In an open system you can move up or down through what you achieve. Structural-functionalists say stratification rewards the positions that matter most to society. Social conflict theorists say it helps groups in power keep and grow their power.
++ I compared birth (closed) with achievement (open) ;; I explained the structural-functionalist view ;; I explained the social conflict view
+? Explain the difference between inequality and power. Give an example of each from a society you know.
+= Inequality is the unequal distribution of opportunities, rewards and power between people. Power is the ability to get others to do what you want, even against their will. An example of inequality is some families being able to pay for things that others cannot. An example of power is a government making people pay tax.
++ I explained inequality as an unequal share ;; I explained power as getting others to do what you want ;; I gave an example of each
+quiz What does social stratification do? | Ranks people in a hierarchy | Teaches people a language ;; Makes everyone equal ;; Punishes people who break rules | Society sorts people into ranked groups using things like wealth, income, race and power. | (i) What is Stratification?
+quiz What is socialisation? | Being raised into a culture | Moving up the hierarchy ;; Being ranked by wealth ;; Controlling scarce resources | It is one of the social processes that keep a society running. | (i) What is Stratification?
+quiz Who has the most access to scarce resources? | People at the top of the hierarchy | People in the middle of the hierarchy ;; People at the bottom of the hierarchy ;; Everyone in the society equally | This is why stratification matters. | (i) What is Stratification?
+quiz What is an ascribed status? | One you inherit from birth | One you earn at work ;; One you are voted into ;; One you choose yourself | A closed system is based on ascribed status. | (ii) Sociology & Stratification
+quiz Who says stratification helps powerful groups keep their power? | Social conflict theorists | Structural-functionalists ;; Religious leaders ;; Roman historians | Structural-functionalists think it rewards the most important positions instead. | (ii) Sociology & Stratification
+
+=== 1.2
+? In a class system, what decides whether a person moves up or down? Why is this harder in caste or slave societies?
+= In a class system, movement up or down comes mainly from a person’s own effort, knowledge and skills, or the lack of them. In caste and slave societies these qualities do not help people move up, because their position is fixed.
++ I said effort, knowledge and skills decide movement ;; I said these do not help in caste or slave societies
+? Why is slavery called the most closed system? Name two ancient societies that used slaves.
+= Slavery is the most closed system because one person owns another as property, and slaves have almost no power or wealth of their own to change their position. Egypt and Persia both used slaves.
++ I said people are owned as property ;; I said slaves had almost no power or wealth ;; I named two ancient societies
+? What were the two key groups in an estate system? What did serfs give in return for land?
+= The two key groups were the landed gentry (nobility) and the peasantry (serfs). Serfs gave their labour and loyalty in return for access to the land.
++ I named the gentry and the serfs ;; I said serfs gave labour ;; I said serfs gave loyalty
+? What is an ascribed status? Why can a person never change caste?
+= An ascribed status is a trait a person has because of their birth, such as race or gender. A person can never change caste because they are born into their parents’ group, and nothing they do can move them out of it.
++ I linked ascribed status to birth ;; I gave an example ;; I said caste comes from the parents and is for life
+? What is an achieved status? How does social mobility make a class system different from a caste system?
+= An achieved status is one that we earn or choose, such as a career. In a class system people can move up or down the hierarchy, while in a caste system they stay in the group they were born into.
++ I said an achieved status is earned or chosen ;; I said people can move in a class system ;; I said people cannot move in a caste system
+quiz Which system is the most closed? | Slavery | Class ;; Estate ;; Caste | Slaves are owned as property and have almost no power of their own. | Slavery
+quiz What was the estate system based on? | Control of land | Level of education ;; Skill in battle ;; Choice of career | The landed gentry owned huge expanses of land. | The estate system
+quiz How were serfs different from slaves? | They were more free | They owned the land ;; They were clergy ;; They were paid in gold | Serfs gave labour and loyalty in return for access to land. | The estate system
+quiz Someone becomes a doctor after years of study. What kind of status is this? | Achieved | Ascribed ;; Inherited ;; Closed | It was earned, not given at birth. | The class system
+quiz What is social mobility? | Movement up or down the hierarchy | Travelling to another country ;; Being given the right to vote ;; Changing from one religion to another | It is a major feature of the class system. | The class system
+
+=== 2.1
+? What did a man need to join the Senatorial class? How could you tell a senator by his clothing?
+= A man needed great wealth to join the Senatorial class, and it had to come from owning land, not from business. You could tell a senator by the broad purple stripe (_latus clavus_) on his tunic.
++ I said membership was based on wealth ;; I said the wealth came from land ;; I described the broad purple stripe
+? How were the Equites different from senators? Who were the Plebeians?
+= The Equites needed less wealth, 400,000 sesterces, and could take part in business. Their tunic had a narrow purple stripe. The Plebeians were everyone else among the citizens, and were kept out of positions of power and prestige.
++ I gave a difference in wealth or business ;; I mentioned the narrow stripe ;; I said Plebeians were kept from power and prestige
+? What was dignitas? What might a Roman noble do to protect it?
+= _Dignitas_ was the reputation of a man and his family, and the basis of the respect he was entitled to. To protect it, a Roman noble might go to war, go into exile, commit suicide, or execute his wife or son.
++ I explained it as reputation ;; I linked it to respect ;; I gave something a noble might do
+? What was auctoritas? Choose two of the things it was built from and explain how each gave a man influence.
+= _Auctoritas_ was the ability to influence events through reputation. Military reputation gave a man influence because people trusted a proven leader. Having many clients gave him influence because they would support him and vote for him.
++ I explained it as influence through reputation ;; I chose two things it was built from ;; I explained how each one gave influence
+quiz What marked out a senator’s tunic? | A broad purple stripe | A narrow purple stripe ;; A gold border ;; A red sash | The Equites wore the narrow stripe. | The classes
+quiz How were senators meant to make money? | From owning land | From trading goods ;; From a salary ;; From lending money | They had no salary, and business was not respectable for them. | The classes
+quiz Who were the Plebeians? | Ordinary citizens | Foreign slaves ;; Wealthy landowners ;; Elected priests | They were excluded from positions of power and prestige. | The classes
+quiz What was _dignitas_? | Reputation | Wealth ;; Bravery ;; Obedience | It belonged to the individual and his family. | Key Patrician Values
+quiz A man can sway events because he is so respected. What does he have? | _Auctoritas_ | _Latus clavus_ ;; _Potestas_ ;; _Peculium_ | It was built from things like family, clients and public positions. | Key Patrician Values
+
+=== 2.2
+? Why were restrictions placed on what senators could do to make money? What does this show about which jobs Romans respected?
+= Restrictions were there to stop senators having conflicts of interest or gaining an unfair financial advantage from their position. They show that Romans respected income from land, and saw trade and some other jobs as inferior and demeaning.
++ I mentioned conflicts of interest or unfair advantage ;; I said land was respected ;; I said some jobs were seen as demeaning
+? What rule did Flaminius support? Why did Romans see trade as demeaning for a senator?
+= Flaminius supported a rule that no senator, or senator’s son, should own a ship that held more than 300 amphorae. That was enough to bring in crops from his own land. Trade was demeaning because a senator’s wealth was meant to come from land, not from buying and selling.
++ I gave the 300 amphorae limit ;; I said this was enough for his own crops ;; I explained that a senator’s wealth should come from land
+? What did Augustus change about theatre seating, and why? What does this show about how status was put on display?
+= Augustus had the front row reserved for senators at public shows, after a senator at Puteoli was not offered a seat in a packed theatre. This shows that status was put on display: where you sat told everyone your rank.
++ I said the first row was kept for senators ;; I mentioned the offended senator at Puteoli ;; I said seating showed rank in public
+? Who has precedence, a man or a woman of the same rank? What reason does the Digest give, and what does this show about gender?
+= The man has precedence. The Digest says this is because the male gender has greater prestige. It even considers whether a man of a lower rank should come before a woman of consular rank. This shows that being male could count for more than rank.
++ I said the man has precedence ;; I gave the reason: the male gender has greater prestige ;; I explained what this shows about gender
+? How would a man build a career as a senator? Put the offices in order and say what each one did.
+= He would climb the _cursus honorum_ by winning elections. First he was a Quaestor, looking after Rome’s money, then an Aedile, in charge of order, markets and games, then a Praetor, running the courts, and finally a Consul, commanding Rome’s armies. Afterwards he might govern a province as a propraetor or proconsul.
++ I put the offices in the right order ;; I gave a job for each office ;; I said offices were won by election
+quiz Why were limits placed on how senators earned money? | To avoid conflicts of interest | To help them pay less tax ;; To make them leave Rome ;; To let slaves trade instead | The rules also stopped them gaining excessive financial advantages. | Senatorial Class
+quiz What could a senator’s ship be used for under Flaminius’ rule? | Bringing in his own crops | Trading grain with Egypt ;; Carrying soldiers to war ;; Fishing for profit | A 300 amphorae limit was enough for the harvest from his estate. | Primary sources
+quiz Where did senators sit at public shows? | In the front row | At the back ;; With the freedmen ;; Wherever they liked | Augustus supported this after a senator was offered no seat. | Primary sources
+quiz Which office came first on the ladder? | Quaestor | Aedile ;; Praetor ;; Consul | Quaestors looked after Rome’s money and entered the Senate automatically. | The cursus honorum
+quiz What special power did tribunes of the plebs have? | They could veto any law | They commanded the army ;; They chose the consuls ;; They ran the provinces | They were elected by the people and stood outside the ladder. | The cursus honorum
+
+=== 2.3
+? What did a man need to become an eques? Why did some choose not to enter the Senate?
+= He needed land or income worth 400,000 sesterces. Some chose not to enter the Senate so that they could pursue business.
++ I gave the 400,000 sesterces ;; I said some preferred business
+? What did Augustus inspect, and what changes did he make for older equites? How did he help equites who had lost wealth in the civil war?
+= Augustus inspected the squadrons of equites and brought back their procession. Older or disabled equites could send their horse ahead and come on foot, and those over 35 could give their horse back. Equites who had lost money in the civil war could still use their theatre seats if they or their parents had ever qualified.
++ I said he inspected the squadrons or brought back the procession ;; I gave a change for older equites ;; I explained the help with theatre seats
+? What three things did a man now need to wear the equestrian ring? Why does Pliny call the reason for this rule ‘almost ridiculous’?
+= He needed to be free born, with a free-born father and grandfather. He needed property worth 400,000 sesterces, and the right to sit in the front fourteen rows of the theatre. Pliny finds the reason ridiculous because it began with a young man attacking fast-food sellers just to impress the emperor.
++ I gave free birth over three generations ;; I gave the property and the theatre seats ;; I explained the fast-food sellers
+? Which occupations does Cicero say are the lowest of all? What does his list show about how the upper classes judged work?
+= Cicero says the lowest jobs serve the pleasures of the senses, such as fishmongers, butchers, cooks, poulterers and fishermen. His list shows that the upper classes looked down on people who worked with their hands or sold things, and saw working for wages as close to slavery.
++ I named some of the lowest jobs ;; I said manual or paid work was looked down on ;; I used a detail from Cicero
+quiz How much did a man need to be an eques? | 400,000 sesterces | 1,200 drachmas ;; 40,000 sesterces ;; 300 amphorae | It could be in land or income. | Equestrian Class
+quiz Why did some Equites avoid the Senate? | They wanted to do business | They were enemies of Augustus ;; They could not read or write ;; They were freed slaves | Senators could not take part in business. | Equestrian Class
+quiz What did Augustus bring back for the Equites? | A procession | A chariot race ;; A yearly feast ;; A set of temples | It had not been held for a long time. | Primary sources
+quiz Who had been claiming equestrian rank to avoid being found guilty? | Fast-food merchants | Retired tax collectors ;; Actors ;; Money-lenders | Galba complained about them in the Senate. | Primary sources
+quiz What does Cicero say wages turn a workman into? | A slave | A citizen ;; A soldier ;; A trader | He says being paid for manual labour “virtually makes them slaves”. | Primary sources
+
+=== 2.4
+? What did a patronus offer his cliens? Give two examples.
+= A _patronus_ offered protection and favours to his _cliens_. For example, he might speak for him in court or lend him money.
++ I said he offered protection or favours ;; I gave two examples
+? What did a cliens owe in return? Why did clients keep this obligation if it was not legally binding?
+= A _cliens_ owed his patron loyalty: he followed him around, voted the same way and supported him in a scuffle. Clients kept to this because it was a moral obligation based on the _mos maiorum_, the customs of their ancestors.
++ I gave an example of what a client did ;; I said it was a moral obligation ;; I mentioned the _mos maiorum_
+? Why is Pliny so nervous about Sextus’ election? How does this letter show patronage working at the top of society?
+= Pliny is nervous because his own honour and reputation depend on the result. He persuaded the emperor to promote Sextus, and now supports him as tribune. The letter shows that even at the top, careers depended on powerful friends asking favours of each other.
++ I said Pliny’s own reputation is at stake ;; I said he had already helped Sextus ;; I explained how favours between powerful men built careers
+? According to Seneca, what do clients really want now? How is this different from the past?
+= Seneca says clients want what they can get out of their patron: loot. In the past they wanted a politically powerful friend.
++ I said they now want money or gain ;; I said they once wanted a powerful friend
+? Describe a client’s day in Juvenal’s account. What words show how Juvenal feels about it?
+= The client waits in a crowd at his patron’s door for a tiny allowance. Then he follows him to the Forum and home again, hoping for a dinner invitation that never comes, and buys his own cabbage. Words such as “scramble”, “bored stiff” and “poor wretches” show that Juvenal finds it humiliating.
++ I described at least two parts of the day ;; I quoted words from the source ;; I explained the feeling they show
+? How does Juvenal say a patron ‘repays’ his client? What does the description of the food suggest about their relationship?
+= The patron repays his client with an occasional dinner invitation, and treats that as his debt paid. The terrible wine and the hard, mouldy bread suggest that he does not respect his client, and that the relationship is not equal.
++ I said he repays him with dinner ;; I used a detail about the food ;; I explained what this suggests about respect
+? What does Martial go through to visit his patron? What is his ‘reward’, and how does he feel about it?
+= Martial climbs a steep, wet, dirty road from the Subura, squeezing past mules and blocks of marble. His ‘reward’ is being told that his patron is not at home. He feels tired and bitter that it was all for nothing.
++ I described the journey ;; I said the patron is not at home ;; I described his feelings, such as bitter or worn out
+quiz What did a client offer his patron? | Political support | Free land ;; A yearly salary ;; Legal protection | Clients voted with their patron and followed him around. | Client-Patron Relationship
+quiz What was the client-patron bond based on? | Moral obligation | A written law ;; A court order ;; A religious vow | It came from the _mos maiorum_, and was not legally binding. | Client-Patron Relationship
+quiz Who automatically became a client? | A freed slave | A new senator ;; A Roman soldier ;; A foreign visitor | He became the client of his former master. | Client-Patron Relationship
+quiz In Juvenal, what do clients hope for at the end of the day? | A dinner invitation | A new toga ;; A seat in the theatre ;; A government job | It never comes, so they go and buy their own cabbage. | Primary sources
+quiz What does Martial’s patron do? | Has the doorman say he is out | Gives him a new winter cloak ;; Pays him double ;; Meets him at the Forum | Martial calls this the reward for “useless toil and soaking toga”. | Primary sources
+
+=== 3.1
+? Why did the number of slaves in Rome rise after the 3rd century BC? List four ways a person could become a slave.
+= After the 3rd century BC Rome won many foreign wars, which brought in large numbers of captured people. A person could become a slave by being captured in war, stolen by pirates, enslaved for debt, or born to a slave.
++ I said victory in foreign wars caused the rise ;; I listed four ways, such as capture, piracy, debt, family sale or birth
+? Match each Latin term to its English meaning. What power did the paterfamilias hold over his slaves?
+= _Dominus/Domina_ means master/mistress, _servus_ means slave, _libertus_ means a freed person, and _patronus_ means the patron of a freed person. The paterfamilias held _dominica potestas_, a master’s power over his slaves.
++ I matched the four terms ;; I named _dominica potestas_ as the master’s power over his slaves
+? What led to access to slaves? What can we learn about slaves in Patrician households from this mosaic?
+= Wars, pirates and debt gave Romans access to slaves. The mosaic shows the master and mistress seated while others bring them ducks, fruit, a hare and live cranes. This suggests that wealthy households relied on many workers, both slaves and tenants, and that the owners did not do this work themselves.
++ I gave a source of slaves ;; I used a detail from the mosaic ;; I said what it shows about work in a rich household
+? How many people paid to go free, and how many were sold? What does this source show about war as a source of slaves?
+= Fourteen thousand people paid to go free, and thirteen thousand were sold as booty. The source shows that one siege could supply thousands of slaves at once, and that captured people were treated as part of the prize.
++ I gave both numbers ;; I said war could supply slaves in huge numbers ;; I said people were treated as booty
+? Who supervised the slave markets? What would a reputable seller promise a buyer?
+= The aediles supervised the slave markets. A reputable seller would promise that the slave was healthy, was not a runaway and was not guilty of any crime.
++ I named the aediles ;; I gave at least two of the promises
+? What did the aediles’ edict require a bill of sale to show? Why would a buyer want this?
+= The bill of sale had to show exactly what disease or defect each slave had. A buyer would want this so that he was not cheated into paying full price for someone who was ill or could not work.
++ I said it showed any disease or defect ;; I explained how this protected the buyer
+? Find the slave’s name, age and price. What does this record suggest about how slaves were treated as property?
+= The slave is Dioscoroutes, aged about 25, sold for 1,200 drachmas. She has a bill of sale, a list of possible defects and a guarantee, like goods in a shop. This suggests that she was seen as property, not as a person.
++ I found the name, age and price ;; I used a detail such as the guarantee or the bill of sale ;; I explained that she is treated like goods
+quiz What caused the rapid rise in slaves in Rome? | Victory in foreign wars | A change in the law ;; A shortage of food ;; The growth of farming | Captured people were treated as war booty. | Roman Slavery
+quiz What happened to captured people who could pay a ransom? | They were set free | They became senators ;; They were sold twice ;; They joined the army | The others were sold at the slave market. | Roman Slavery
+quiz What does _dominus_ mean? | Master | Slave ;; Freedman ;; Citizen | The paterfamilias was _dominus_ over his slaves. | Roman Slavery
+quiz In Diodorus, what happened to the 13,000 who could not pay? | They were sold as booty | They were sent home ;; They were made soldiers ;; They hid in the city | One siege could produce thousands of slaves. | War and slave sales
+quiz What did the aediles’ edict protect buyers from? | Hidden defects in a slave | High prices at the market ;; Pirates ;; Slave revolts | Each bill of sale had to list any disease or defect. | War and slave sales
+
+=== 3.2
+? Name four jobs slaves did in Rome. Why was household work preferred over farm or mine work?
+= Slaves worked on construction projects, in shops, as teachers and as nurses. Household work was preferred because slaves had personal contact with their owner, were more likely to be treated humanely, and might be given some money (_peculium_).
++ I named four jobs ;; I said household slaves had better treatment or contact with the owner ;; I mentioned the _peculium_ or buying freedom
+? How did masters see farm slaves differently from household slaves? Why might household slaves be used to show off wealth?
+= Masters thought of farm slaves in much the same way as farm animals, there to produce goods for profit, and had less sympathy for them. Household slaves could show off wealth because only a rich person could afford to feed many people just for comfort.
++ I compared farm slaves with animals or producers ;; I said masters had more sympathy for household slaves ;; I explained how owning many slaves showed wealth
+? What does Seneca say a household of slaves always needs? How does he feel about his slaves?
+= Seneca says a household of slaves always needs clothing and food. He sees his slaves as a burden: he calls them greedy, complains of “thieving hands”, and says they weep and hate you.
++ I said clothing and food ;; I described a negative feeling ;; I quoted a word or phrase from Seneca
+? What work did these slave crews do? Why was their work important to the city of Rome?
+= The two crews maintained the aqueducts from the reservoirs and public baths. Their work was important because it gave the city an abundant supply of water.
++ I said they maintained the aqueducts ;; I linked this to Rome’s water supply
+? What makes a good foreman, according to Columella? How does he use hard labour and rewards to control slaves?
+= A good foreman has been hardened to farm work since he was a child and has been tested by experience. Columella uses hard labour so that slaves are too tired for anything but rest and sleep. He uses rewards too: a companion for the foreman, and time off or freedom for women who have many children.
++ I described a good foreman ;; I explained how hard labour kept control ;; I gave an example of a reward
+? Who profits from the mines and who suffers? Why might the slaves ‘pray more for death than for life’?
+= The masters make profits that are “almost beyond belief”, while the slaves are physically destroyed. They work day and night, are whipped and get no rest, so death might seem like the only escape from their suffering.
++ I said masters profit and slaves suffer ;; I used a detail of the conditions ;; I explained why death might seem better
+quiz What was a _peculium_? | Money a slave could use | A punishment for slaves ;; A slave’s uniform ;; A document of sale | Some slaves saved enough of it to buy their freedom. | Slave Roles
+quiz Which slaves were most likely to be treated humanely? | Household slaves | Slaves in mines ;; Slaves on farms ;; Gladiators | They had personal contact with their owner. | Slave Roles
+quiz What did Frontinus’ slave crews look after? | The aqueducts | The temples ;; The roads ;; The theatres | They kept water flowing to the city. | Primary sources
+quiz Why does Columella want slaves to work so hard? | So they are too tired for trouble | So they can buy their freedom ;; So they grow stronger ;; So they learn new skills | He says exhausted slaves think of rest and sleep, not fun and games. | Primary sources
+quiz Which work does Diodorus say destroyed slaves’ bodies? | Mining | Cooking ;; Teaching ;; Shopkeeping | They worked day and night under the whip. | Primary sources
+
+=== 3.3
+? List three punishments slaves could face. Why might all of a household’s slaves be executed if one was a suspect?
+= Slaves could be flogged, branded, mutilated or crucified. When a master was murdered, all of his household’s slaves might be executed because Romans believed that fear would stop slaves plotting together.
++ I listed three punishments ;; I said fear was meant to stop slaves plotting
+? How were runaway slaves identified? Why were punishments for revolts so brutal?
+= Runaways could be branded on the face or made to wear a metal collar. Punishments for revolts were brutal because Romans feared large bands of slaves rising together, and wanted to scare others out of trying.
++ I mentioned branding or collars ;; I said Romans feared revolts ;; I said harsh punishment was a warning to others
+? What does Apuleius notice about the mill slaves’ bodies and clothing? What does each detail tell you about how they were treated?
+= Apuleius notices that the slaves are scrawny, which tells us they were underfed. Their skin has purple welts and scars, which shows they were often beaten. They wear rags, and the brands on their foreheads mark them as property.
++ I gave details about their bodies ;; I gave a detail about their clothing ;; I said what the details show about their treatment
+? Why would an owner make a slave wear this collar? What does it show about how slaves were controlled?
+= The collar made it easy to catch and return a slave who ran away, because it named the master and promised a reward. It shows that slaves were controlled through shame and constant watching, and were labelled like lost property.
++ I said it helped people return a runaway ;; I mentioned the reward or the master’s name ;; I explained what it shows about control
+? Why did Vedius Pollio use the eels? What does this suggest about the power a master had over a slave?
+= Pollio used the eels because he enjoyed seeing a man torn to pieces all at once, which no land animal could do. This suggests that a master had almost unlimited power over a slave’s life, even to kill for his own entertainment.
++ I said he enjoyed watching the death ;; I said the master had power of life and death
+? Who suffers when the mistress is unhappy? What does this show about the position of household slaves?
+= The slaves suffer: the secretary is punished, others are whipped, and Psecas has her hair torn out. This shows that household slaves lived close to their owners’ moods, and could be hurt for things that were not their fault.
++ I named a slave who suffers ;; I said they were punished for things that were not their fault ;; I explained the risk of living close to the owner
+? Why might these slaves have turned on their master? How does Pliny feel about it, and why?
+= They may have turned on him because of cruel treatment, as slaves had no legal way to complain. Pliny is horrified: he calls it a “terrible fate” and says it makes him sick to report. He was a slave owner himself, so an attack like this could happen to him.
++ I gave a reason, such as cruelty ;; I described Pliny’s feelings with a quote ;; I said he was an owner himself
+? Find two ways Pliny treats his slaves well. How is he different from the owners in Sources 1–5?
+= Pliny frees slaves readily, and lets them make wills that he respects as if they were legal. He also grieves when they die. The owners in the other sources use violence and fear, but Pliny treats his slaves as people with feelings and a community.
++ I gave two kind things he does ;; I compared him with a cruel owner in another source ;; I said he sees slaves as people
+quiz What were slaves in Roman law? | Property | Citizens ;; Children ;; Clients | This meant they had no legal family and no rights. | Slave Treatment
+quiz Why was a slave tortured before giving evidence in court? | Romans assumed slaves would lie | It was an old religious rule ;; It punished the master ;; It made trials shorter | Slaves were not trusted to tell the truth. | Slave Treatment
+quiz What did Zoninus’ collar promise? | A reward for returning the slave | Freedom for the slave after ten years ;; Food for the slave ;; A fine for the owner | It says: “I have run away. Capture me.” | Primary sources
+quiz How did Vedius Pollio kill his slaves? | He threw them to eels | He sent them to the mines ;; He burned them alive ;; He sold them to gladiators | Pliny the Elder uses this as an example of cruelty. | Primary sources
+quiz How does Pliny the Younger say he comforts himself when slaves die? | He had freed them and respected their wills | He bought younger slaves to replace them ;; He built them a temple ;; He stopped owning slaves | He says those who feel nothing are “not men”. | Primary sources
+
+=== 4.1
+? What is manumission? Which slaves were most likely to be freed, and which were least likely?
+= Manumission is the freeing of a slave. Slaves in private households who were well known to their master were the most likely to be freed. Slaves who made a profit on a farm, in a mine or as a prostitute were the least likely.
++ I explained manumission ;; I said household slaves were the most likely ;; I said profitable slaves were the least likely
+? Describe the two ways a slave could be freed. Which one gave the master the benefit of the slave’s work for longer?
+= In the first way, the slave and master went to a magistrate, who touched the slave with a rod. In the second, the master freed the slave in his will. The will gave the master the slave’s work for longer, because it only took effect after his death.
++ I described the magistrate and the rod ;; I described the will ;; I chose the will and gave a reason
+? What did a freedperson owe their former master? Explain why freedom ‘did not mean independence’.
+= A freedperson owed their former master _obsequium_ (deference) and several days’ work a year (_operae_). Freedom did not mean independence because they became his client. Many kept the same job, but now had to pay for their own food and lodging.
++ I mentioned deference or _obsequium_ ;; I mentioned days of work or _operae_ ;; I explained that they were still tied to the master as a client
+? Give three reasons a master might free a slave. Which reasons benefit the master most?
+= A master might free a slave to gain a voter, to impress his friends, or to make other slaves work harder. These all benefit the master. Gaining voters helps him most if he wants a political career, because freedmen would vote for him.
++ I gave three reasons ;; I chose the ones that benefit the master ;; I explained my choice
+? What could freedmen not do? How was life different for the sons of freedmen?
+= Freedmen could not run for public office or join the equestrian or senatorial orders, even if they were rich. Their sons were free citizens who owed no work to the patron and could run for public office.
++ I said freedmen could not hold public office ;; I said they could not join the higher orders ;; I said their sons did not have these limits
+quiz What does manumission mean? | Freeing a slave | Buying a slave ;; Punishing a slave ;; Branding a slave | It was widely practised in Rome. | Manumission
+quiz What did a magistrate use to show that a slave was free? | A rod | A ring ;; A crown ;; A sword | He touched the slave with it. | Manumission
+quiz What was _obsequium_? | Deference to a former owner | The savings a slave made ;; A tax on selling slaves ;; A freedman’s vote | Freedpersons also owed several days’ work a year. | Legal Obligations
+quiz Why might a master free an old or sick slave? | To avoid paying for their upkeep | To gain a voter in the Senate ;; To marry into a rich family ;; To follow a new law | He no longer had to feed or look after them. | Rights
+quiz What could freedmen do? | Vote | Run for office ;; Become senators ;; Join the Equites | The other limits lasted for their lifetime, but not for their sons. | Rights
+
+=== 4.2
+? What two ways of gaining freedom does Dionysius describe? Why is he worried about some freed slaves?
+= Some slaves were given freedom as a gift for hard work and good service, and a few paid a ransom from honest savings. Dionysius is worried about slaves who bought freedom with money from theft and other crimes, or were freed for helping a master commit crimes, because they became citizens at once.
++ I gave freedom as a gift for good service ;; I gave paying a ransom ;; I explained the worry about criminals becoming citizens
+? How was Apolionous freed? What does the fee tell you about manumission?
+= Apolionous was freed by Achilleus and his brother Sarapis, who shared ownership and took a manumission fee of 200 silver drachmas. The fee shows that freedom was often bought, so owners could profit from it.
++ I said the owners freed the slave for a fee ;; I gave the 200 drachmas ;; I said freedom could be bought or make a profit
+? What must a freedman provide for himself? What must the patron do if he cannot?
+= A freedman must provide his own food and clothing, as well as giving his services. If he cannot support himself, his patron must give him food.
++ I said food and clothing ;; I said the patron must provide food if he cannot
+? What do these tombstones show about the relationship between patrons and freedpersons? Why was Hermes left out of the tomb?
+= The tombstones show that the bond could be close and last beyond death. One patron paid for a memorial to his “well-deserving” freedman, and others shared the family tomb with their freedpersons. Hermes was left out because of his ungrateful and offensive behaviour, which shows that respect was still expected.
++ I used a detail from a tombstone ;; I described the relationship as close or loyal ;; I said Hermes was ungrateful or offensive
+quiz What did Dionysius fear about some freed slaves? | They had bought freedom with crime | They would leave Rome for good ;; They would refuse to vote in elections ;; They would become priests | He says some used money from theft and housebreaking. | Primary sources
+quiz What did Dionysius think was the best reason for freeing a slave? | Hard work and good service | A large payment in cash ;; Help in a murder ;; Old age | This was freedom given as a gift. | Primary sources
+quiz What was the fee for Apolionous’ freedom? | 200 silver drachmas | 13,000 sesterces ;; 28 gold coins ;; 300 amphorae | The brothers recorded that they had received it. | Primary sources
+quiz Who had to feed a freedman who could not support himself? | His patron | The Senate ;; His children ;; The aediles | The Digest makes this a duty of the patron. | Primary sources
+quiz Why was Hermes kept out of the tomb? | He had been ungrateful | He was a foreigner ;; He was still a slave ;; He could not pay | The tomb was open to the other freedmen and freedwomen. | Primary sources
+
+=== G1.1
+? In your own words, what is social structure? Name three things it includes.
+= Social structure is the way human society is organised, and the patterns in how people live together. It includes class, gender and age.
++ I said it is the organisation or pattern of society ;; I named three things, such as class, ethnicity, gender or age
+? What is sociology? What does symbolic interactionism focus on?
+= Sociology is the study of human societies and how they are organised. Symbolic interactionism focuses on how people interact in everyday life, and how culture shapes them.
++ I explained sociology ;; I said symbolic interactionism looks at everyday interaction
+? Why does functionalism compare society to a body? Name two social institutions and the function each has.
+= Functionalism compares society to a body because each part has its own job that keeps the whole working. For example, the family raises children, and government makes laws and keeps order.
++ I said each part has a function, like parts of a body ;; I named two social institutions ;; I gave the function of each
+? How does conflict theory see society? What does it mean to see society as strata?
+= Conflict theory sees society as groups competing over resources and power. Seeing society as strata means seeing it in layers, from those with high status, power and wealth down to those with low status.
++ I said groups compete over resources and power ;; I explained strata as layers from high to low status
+quiz What does ‘social structure’ mean? | The organisation of human society | The way buildings are planned in a city ;; The rules of a game ;; The history of a family | It helps us see patterns in how people live together. | What is a social structure?
+quiz Which theory looks at everyday interactions? | Symbolic interactionism | Structural-functionalism ;; Conflict theory ;; Stratification | It also looks at how culture shapes people. | Sociological Theories
+quiz What does functionalism compare society to? | A body | A battle ;; A ladder ;; A theatre | Each social institution is like an organ with its own function. | Sociological Theories
+quiz Which of these is a social institution? | Education | Hair colour ;; A birthday ;; The weather | Government, the family and religion are others. | Sociological Theories
+quiz What do groups compete for in conflict theory? | Resources and power | Friendship ;; Beauty ;; Knowledge of the gods | Conflict theory sees society as layers called strata. | Sociological Theories
+
+=== G1.2
+? What is a society? What does stratification look at?
+= A society is a system of structured relationships between people, who may share a region, customs, values and laws. Stratification looks at how people are ranked, how unequal society is, and how easily someone can move up and down.
++ I explained society as organised relationships ;; I said stratification is about ranking or inequality ;; I mentioned moving up and down
+? Explain Weber’s three elements: class, status and power. Give a Roman example of each.
+= Class is a person’s economic position: a senator had great wealth from land. Status is social prestige or honour: a noble’s _dignitas_ earned him respect. Power is getting your way even when others resist: a paterfamilias had power over his household.
++ I explained class, status and power ;; I gave a Roman example of each
+? What is the difference between coerced and uncoerced domination? How are values and norms different?
+= Coerced domination is control by force, while uncoerced domination is control that people accept as legitimate. Values define what a society thinks is good or important. Norms are informal rules that guide how people act.
++ I compared force with accepted power ;; I explained values as what is good or important ;; I explained norms as rules for how to act
+? How is identity formed? What is the difference between deviance and crime?
+= Identity is formed through socialisation, the process of learning how to behave in the society and culture that raised you. Deviance is breaking social rules and norms, while a crime breaks the law and is punished legally.
++ I said identity comes from socialisation ;; I said deviance breaks norms ;; I said crime breaks the law
+? What is socioeconomic status? What is subjective social status?
+= Socioeconomic status describes people by their education, income and type of job. Subjective social status is how people see their own class compared with others.
++ I gave education, income and job ;; I said subjective status is how people see their rank compared with others
+? What is gender? How is it learned?
+= Gender is the social and cultural meaning of masculinity and femininity, including the roles expected of men and women. It is learned through socialisation.
++ I linked gender to social or cultural meanings ;; I said it is learned through socialisation
+? What is the difference between sex and gender? Give an example of a gender norm.
+= Sex refers to biological traits. Gender refers to the cultural meanings and roles attached to being masculine or feminine. An example of a gender norm is the expectation that women do the housework.
++ I said sex is biological ;; I said gender is cultural ;; I gave an example of a gender norm
+quiz What is a norm? | An informal rule for behaviour | A type of ancient government ;; A person’s job ;; A written law | When a norm is written into law it is called a codified norm. | Key Concepts
+quiz In Weber’s theory, what is status? | Social prestige | Economic position ;; Physical strength ;; Legal power | Class is economic position, and power is getting your way. | Key Concepts
+quiz People accept their ruler as legitimate. What is this? | Uncoerced domination | Coerced domination ;; Deviance ;; Inequality | Coerced domination relies on force. | Key Concepts
+quiz What is a sanction? | A reward or punishment | A religious building ;; A type of crime ;; A layer of society | It reinforces the behaviour a society expects. | Key Concepts
+quiz What does ‘sex’ refer to, compared with gender? | Biological traits | Cultural roles ;; Social class ;; Personal values | Gender is about cultural meanings and roles. | Sociological Theories of Gender
+
+=== G1.3
+? What is a gender role? Give one example of a traditional masculine role and one feminine role.
+= A gender role is the behaviour and attitudes expected of a person because of their sex. A traditional masculine role is the breadwinner who earns money outside the home. A traditional feminine role is the homemaker who raises the children.
++ I explained a gender role as expected behaviour ;; I gave a masculine example ;; I gave a feminine example
+? Why does this booklet focus on a two-gendered system? Whom does this system give power to?
+= The booklet uses a two-gendered system because it is enough of a foundation for understanding gender in the ancient world, although gender is more complex than that. The system gives men power over women.
++ I said it suits the study of the ancient world ;; I said gender is more complex than this ;; I said the system gives men power
+? According to Parsons, what qualities are boys and girls taught? How does society encourage people to conform?
+= Boys are taught instrumental qualities, such as confidence and competitiveness. Girls are taught expressive qualities, such as empathy and sensitivity. Society encourages people to conform by making them fit these stereotypes, and by rejecting those who don’t.
++ I gave the qualities taught to boys ;; I gave the qualities taught to girls ;; I said people who go against stereotypes are rejected
+? What does it mean that gender is ‘something a person does’? Give two everyday examples from the paragraph.
+= It means that gender is shown through everyday actions, not just something you are. For example, people show gender through the clothes they wear and the way they sit.
++ I said gender is shown through actions ;; I gave two examples, such as clothes, hair, sitting or conversation
+quiz Which quality did Parsons say boys are taught? | Competitiveness | Understanding ;; Sensitivity ;; Empathy | He called these ‘instrumental’ qualities, which prepare boys for work. | Structural-Functionalism
+quiz What are ‘expressive’ qualities? | Ones that suit caring for a family | Ones that suit leading an army ;; Ones that suit running a business ;; Ones that suit making laws | Parsons said girls are taught empathy and sensitivity. | Structural-Functionalism
+quiz What is a weakness of symbolic interactionism? | It misses the broader patterns | It ignores how people dress ;; It only studies men ;; It is about money | It looks at the micro, not the macro. | Symbolic Interactionism
+quiz Which example fits ‘gender is something a person does’? | How someone sits | Where someone was born ;; How tall someone is ;; How old someone is | Clothes, hair and conversation are other examples. | Symbolic Interactionism
+quiz What does a gender role describe? | Expected behaviour | Physical health ;; Legal rights ;; Family wealth | It is based on sex, and on the values and norms attached to it. | What is the sociology of gender?
+
+=== G1.4
+? How does conflict theory explain gender? What did Engels say about the relationship between men and women in the household?
+= Conflict theory says gender is a struggle in which men try to keep power and privilege at the expense of women. Engels said the household was like an owner-worker relationship, with the man as the owner and the woman as the worker.
++ I said men are the dominant group and women the subordinate group ;; I described Engels’ owner-worker relationship
+? Which of the three theories of gender best explains Roman gender roles? Why?
+= Conflict theory explains Roman gender roles best, in my view, because Rome was a patriarchy. The paterfamilias had legal power over his wife and children, which let men keep power at the expense of women.
++ I chose one theory ;; I gave a reason that fits the theory ;; I used an example from Rome
+quiz In conflict theory, who is the dominant group in gender? | Men | Women ;; Children ;; Older people | Women are seen as the subordinate group. | Gender Conflict Theory
+quiz What is a patriarchy? | A society where men hold more power | A society where the old hold more power ;; A city ruled by priests ;; A group of equal citizens | Ancient societies were organised in this way. | Gender Conflict Theory
+quiz What did Engels compare a household to? | Owner and worker | Teacher and pupil ;; Priest and god ;; Buyer and seller | He studied family structure and gender roles. | Gender Conflict Theory
+quiz Which theory would say men’s and women’s roles complement each other? | Structural-functionalism | Conflict theory ;; Symbolic interactionism ;; Engels’ theory | It sees distinct roles as helping to keep society stable. | Comparing the theories
+
+=== G2.1
+? Who was the head of the Roman family? What did he owe his family, and what did they owe him?
+= The head was the father (_pater_). He owed his wife and children protection. They owed him total obedience and deference.
++ I named the _pater_ ;; I said he owed protection ;; I said they owed obedience
+? Who belonged to a familia? What power did the paterfamilias traditionally have?
+= The _familia_ was everyone under the power of the paterfamilias: his children and descendants, and also his wife and slaves. Traditionally he had the power of life and death over them.
++ I included children or descendants ;; I included wives and slaves ;; I gave the power of life and death
+? What is the difference between potestas and patria potestas? Why was pietas important to the Roman family?
+= _Potestas_ was the authority of the head over everyone in the household. _Patria potestas_ was his power as a father over his descendants. _Pietas_ was important because it was the dutiful respect that held the family together, and was owed to gods, country and kin.
++ I explained _potestas_ as power over the household ;; I explained _patria potestas_ as power over descendants ;; I linked _pietas_ to duty or respect
+quiz What was the basic unit of Rome? | The family | The army ;; The Senate ;; The temple | Its undisputed head was the father. | The Roman Familia
+quiz What did a Roman _familia_ include besides relatives? | Slaves | Neighbours ;; Senators ;; Priests | It meant everyone under the power of the paterfamilias. | Key terms
+quiz What does _ius vitae ac necis_ mean? | The power of life and death | The right to vote in elections ;; The duty to marry ;; The law of property | It was traditionally held by the paterfamilias. | Key terms
+quiz What is _pietas_? | Dutiful respect | Personal wealth ;; Physical strength ;; Absolute power | It was owed to gods, country and kin. | Key terms
+quiz What were the _imagines maiorum_? | Death masks of ancestors | Statues of the household gods ;; Wedding rings ;; Temple records | They kept the memory of the family’s ancestors. | Key terms
+
+=== G2.2
+? What power did patria potestas give the paterfamilias? What does it mean to say Roman society was patriarchal?
+= _Patria potestas_ gave the paterfamilias a father’s power over the whole family, including the power of life and death. By the late republic extreme punishment was not common. Patriarchal means that society was structured so that men held the power and control.
++ I described his power over the family ;; I mentioned life and death ;; I explained patriarchal as men holding power
+? What could a father do to his son? Why might a father kill a son who did a noble deed?
+= A father could imprison his son, flog him, chain him for forced labour or even kill him. He might kill a son who did a noble deed because the son had acted without his orders. Obedience mattered more than bravery.
++ I gave at least two things a father could do ;; I said the deed was done without the father’s orders ;; I said obedience came first
+? When does a person become sui iuris? What happens to a household when the paterfamilias dies?
+= A person becomes _sui iuris_ (legally independent) when the paterfamilias dies, or when they are emancipated. When he dies, those who were under his power begin separate households of their own.
++ I gave the death of the paterfamilias ;; I gave emancipation ;; I said new households begin
+? Who is in a father’s potestas? Why can women not adopt?
+= Children born in a lawful marriage and adopted children are in a father’s _potestas_. Women cannot adopt because they do not have _potestas_, even over their own biological children.
++ I gave children of a lawful marriage ;; I gave adopted children ;; I said women had no _potestas_
+quiz Who was usually the paterfamilias? | The oldest male | The richest son ;; The oldest woman ;; The family priest | He held _patria potestas_ over the family. | Paterfamilias
+quiz According to Dionysius, when did a father’s power over his son end? | Not until the father died | When the son turned 14 ;; When the son married ;; When the son held office | It lasted even if the son held one of the highest offices. | Primary sources
+quiz What does _sui iuris_ mean? | Legally independent | Under a father’s power ;; Married by law ;; Born a slave | People became independent when the paterfamilias died. | Primary sources
+quiz Could a man with no children be a paterfamilias? | Yes, it was a legal status | No, he needed a son ;; Only if he adopted ;; Only if he was a senator | The Digest says it describes his legal status, not just his family. | Primary sources
+quiz What does Gaius say about the Roman father’s power? | Hardly any other people had it | It was borrowed from Greece ;; It was shared with the mother ;; It applied only to slaves | He thought Roman power over sons was almost unique. | Primary sources
+
+=== G2.3
+? What is the mos maiorum? How did it shape the role of the paterfamilias?
+= The _mos maiorum_ was the customs, or ways, of the ancestors. It made the paterfamilias head of the household with absolute power, but also expected him to use that power with moderation and justice.
++ I explained it as the customs of the ancestors ;; I said it made him head of the household ;; I said he was meant to be moderate and just
+? What did virtus mean to Romans? Why is it more than courage and strength?
+= _Virtus_ meant manliness. It included courage and strength, but also being able to tell good from evil, and having the wisdom to make informed decisions.
++ I said it meant manliness ;; I said it included courage and strength ;; I added knowing good from evil, or wisdom
+? What are disciplina, gravitas and constantia? How would a Roman man show them?
+= _Disciplina_ is training and self-control, _gravitas_ is dignified self-control, and _constantia_ is staying steady in hard times. A Roman man might show them by obeying orders in the army, behaving with dignity in public, and not letting an enemy see that he was wounded.
++ I explained all three ;; I gave an example of how a man would show them
+? What is fides? How did pietas affect a Roman’s everyday life?
+= _Fides_ is trustworthiness: a man was only as good as his word. _Pietas_ meant living by the will of the gods, so a Roman carried his religious duties into his business and everyday life, not just the temple.
++ I explained _fides_ as trustworthiness ;; I said _pietas_ meant following the will of the gods ;; I said it applied outside the temple
+? What is dignitas? Why might losing it lead to conflict or suicide?
+= _Dignitas_ is a reputation for honour and virtue: the prestige of your name. Losing it could lead to conflict or suicide because a Roman’s place in society depended on how others saw him.
++ I explained it as reputation or prestige ;; I explained why reputation mattered so much
+quiz What made a custom more sacred to Romans? | Its age | Its cost ;; Its secrecy ;; Its writer | The older a custom was, the more sacred it was held to be. | Cultural Expectations
+quiz What does _virtus_ literally mean? | Manliness | Patience ;; Truth ;; Beauty | It included courage, strength and wisdom. | Cultural Expectations
+quiz A wounded soldier hides his pain from the enemy. Which value is this? | _Constantia_ | _Fides_ ;; _Dignitas_ ;; _Potestas_ | It called on Romans to put on a brave face. | Cultural Expectations
+quiz Which value made business contracts work? | _Fides_ | _Virtus_ ;; _Gravitas_ ;; _Disciplina_ | It means being trustworthy and reliable. | Fides, pietas and dignitas
+quiz Which value meant living by the will of the gods? | _Pietas_ | _Constantia_ ;; _Dignitas_ ;; _Fides_ | It applied in everyday life, not just at the temple. | Fides, pietas and dignitas
+
+=== G3.1
+? What does Sulpicia hate, and why? What does this poem show about a young woman’s control over her own life?
+= Sulpicia hates her birthday and the country, because she has to go there without Cerinthus. The poem shows that a young woman had little control: she must go where she is told, even though it makes her sad.
++ I said she hates her birthday or the country ;; I said she is being kept from Cerinthus ;; I said she has little control over her life
+? Why is it hard to understand women in Roman society? Who wrote most of our evidence?
+= It is hard because so little evidence written by women has survived. Most of our evidence was written by men, or comes from archaeology.
++ I said little evidence by women survives ;; I said most was written by men
+? What does misogynistic mean? How did marriage shape a woman’s freedom?
+= Misogynistic means having prejudices against women. A woman passed from her father’s control to her husband’s when she married, so the freer the marriage rules were, the freer women tended to be.
++ I explained misogynistic as prejudice against women ;; I said she passed from father to husband ;; I linked marriage rules to freedom
+? What did the wife have to do when her husband died? What does this rule show about the husband’s power, even in death?
+= The wife had to mourn him, even though he had married her while she was not there and died soon after. This shows that his rights as a husband still controlled what she did after his death, and mourning normally delayed her remarrying for ten months.
++ I said she had to mourn him ;; I said she had hardly known him as a husband ;; I explained that his power lasted after death
+? What could a husband do if his wife was unfaithful? What could a wife do if her husband was? What does the difference show?
+= A husband could have his unfaithful wife put to death without a trial. A wife could do nothing if her husband was unfaithful. The difference shows that the law was unequal and protected men’s power over women.
++ I gave the husband’s right ;; I said the wife could do nothing ;; I explained what the difference shows
+quiz Why is Sulpicia unhappy about her birthday? | She must leave Cerinthus | She is getting married ;; She has no presents ;; She is ill | She would rather stay in town with him. | A poem by Sulpicia
+quiz Who wrote most of our evidence about Roman women? | Men | Roman women ;; Freed slaves ;; Greek priestesses | This makes it hard to know what women thought. | Women in the evidence
+quiz What mainly determined a woman’s role in Roman society? | Marriage | Education ;; Religion ;; Age | She passed from her father’s control to a husband’s. | Women in the evidence
+quiz How long did a widow normally mourn before remarrying? | 10 months | 9 days ;; 3 years ;; 30 days | The Digest says she must mourn even a husband she married in his absence. | Primary sources
+quiz In the old law, what could a wife do about an unfaithful husband? | Nothing | Divorce him at once ;; Take him to court ;; Claim his property | She had no legal rights against him. | Primary sources
+
+=== G3.2
+? What was the purpose of marriage? Who usually arranged it?
+= The purpose of marriage was to grow the family and produce legitimate male heirs. It was usually arranged by the parents of both families.
++ I said legitimate heirs or growing the family ;; I said the parents arranged it
+? Why does the writer say women acted like a commodity? What was their main role in marriage?
+= Women were like a commodity because they and their dowries were used to gain money, influence and connections for the families. Their main role was to have children to carry on the Roman family.
++ I said they were used for family gain ;; I mentioned the dowry or connections ;; I said their role was to have children
+? Why is Pliny’s wife’s grandfather sad? What does Pliny hope his future children will achieve?
+= He is sad because his granddaughter has had a miscarriage, and he was hoping for great-grandsons. Pliny hopes his future children will have a straightforward road to public office, thanks to a famous name and ancestry.
++ I mentioned the miscarriage ;; I said Pliny hopes for public office ;; I mentioned the famous name or ancestry
+? Who does Catullus say owns two-thirds of the bride’s virginity? What does this suggest about a bride’s choice?
+= Her father and mother own one third each. This suggests that a bride had little choice: her parents had chosen her husband, and she was told not to fight against their decision.
++ I said her father and mother ;; I said she had little say in the marriage
+? Who keeps the dowry? Why is it ‘in the interest of the state’ that women’s dowries are safe?
+= The husband keeps the dowry. It is in the interest of the state because a dowry makes it possible for a woman to marry, and marriage produces the children Rome needs.
++ I said the husband ;; I said dowries make marriage possible ;; I explained why the state wants marriages
+quiz What kind of heirs was marriage meant to produce? | Legitimate male heirs | Adopted adult heirs ;; Freed slaves as heirs ;; Wealthy daughters | They carried on the family. | Why Marry?
+quiz What did a bride’s family give with her? | A dowry | A tomb ;; A client ;; A senator’s ring | Marriage was arranged for social or financial gain. | Why Marry?
+quiz What does Pliny say the miscarriage at least shows? | His wife can have children | The gods are angry with him ;; Marriage is unlucky ;; He is too old | He calls it “evidence of her fertility”. | Primary sources
+quiz What does Catullus tell the bride to do? | Obey her parents’ choice | Choose her own husband ;; Keep her dowry ;; Return home | He says two-thirds of her virginity belongs to her parents. | Primary sources
+quiz According to the Digest, why do dowries matter to the state? | They allow women to marry | They pay for Rome’s army ;; They feed the poor ;; They free slaves | The dowry should always be in the husband’s possession. | Primary sources
+
+=== G3.3
+? List the qualities a good Roman wife was judged on. Which ones are about her husband and which are about her household?
+= A good wife was judged on being faithful, having sons, being modest, staying at home, being attractive, obeying her husband, and managing the household well and cheaply. Being faithful, attractive and obedient, and giving him sons, were about her husband. Managing efficiently and frugally was about the household.
++ I listed at least four qualities ;; I said which are about her husband ;; I said which are about the household
+? What did Pomponia say and do? Why is Cicero so angry about it?
+= Quintus kindly asked her to invite the women in, but Pomponia answered, “I’m only a visitor here myself”. She also refused to sleep with him. Cicero is angry because she was rude in front of others and did not behave as an obedient wife should.
++ I quoted or described what she said ;; I described something she did ;; I linked Cicero’s anger to how a wife should behave
+? What qualities does Claudia’s tomb praise? What does ‘That’s all’ suggest about a woman’s life?
+= The tomb praises Claudia for loving her husband, having two sons, speaking charmingly, walking like a lady, keeping house and making wool. ‘That’s all’ suggests that a woman’s life was summed up by her home and family, and that nothing more was expected of her.
++ I gave at least two qualities ;; I explained what ‘That’s all’ suggests
+? What qualities do Aurelius and Aurelia praise? How do they match the list of a good wife?
+= Aurelius praises his wife for being pure, loving and faithful, and for trying not to quarrel. Aurelia says she was chaste, modest and kept out of the public reach. These match the list because a good wife was faithful, modest, obedient and stayed at home.
++ I gave a quality from Aurelius ;; I gave a quality from Aurelia ;; I matched them to the list
+quiz What was a _matrona_ in a large household like? | A manager of slaves | A hired cook ;; A public official ;; A priestess of Vesta | She was still under a man’s control. | A good Roman wife
+quiz What annoyed Cicero about Pomponia? | Her rude reply to her husband | Her habit of buying expensive clothes ;; Her love of poetry ;; Her bad cooking | She said, “I’m only a visitor here myself”. | Primary sources
+quiz What work does Claudia’s tomb say she did? | She made wool | She wrote letters ;; She sold fish ;; She ran a school | Wool-making was part of keeping house. | Primary sources
+quiz How does Aurelia describe herself? | Chaste and modest | Rich and powerful ;; Clever and funny ;; Brave and strong | She “kept out of the public reach”. | Primary sources
+quiz Why did a wife’s fidelity matter so much? | So the children were legitimate | So she could own land herself ;; So she could vote ;; So the slaves obeyed her | A husband wanted to be sure his sons were his own. | A good Roman wife
+
+=== G3.4
+? How old were Roman brides and husbands? Why were most marriages arranged?
+= Girls usually married at 13 to 14, and most husbands were around 21, though some were much older. Most marriages were arranged for financial, social or political reasons.
++ I gave both ages ;; I gave a reason, such as money, status or politics
+? What qualities does Pliny praise in his wife? Why does he say she loves him?
+= Pliny praises his wife for being clever and living modestly, for loving him, and for taking an interest in literature. He says she loves his reputation, not his age or his body.
++ I gave at least two qualities ;; I said she loves his reputation
+? What did the woman of Larius do? Why might Pliny see this as an example of a good wife?
+= She tied herself to her sick husband and jumped into the lake with him, so that they died together. Pliny might see her as a good wife because she was loyal and brave, and stayed with her husband even in death.
++ I said she tied herself to him and jumped into the lake ;; I linked this to loyalty or courage
+? Why does Pliny think Fuscus Salinator is a good match? What does Pliny hope the marriage will produce?
+= Fuscus is a good match because he comes from a respected patrician family and is scholarly, eloquent and charming. Pliny hopes that the marriage will soon produce children.
++ I mentioned his family ;; I mentioned his character or learning ;; I said Pliny hopes for children
+? Name the types of women Juvenal mocks. What does each one do that breaks Roman expectations of women?
+= Juvenal mocks the woman without old-fashioned morals, who will not stay chaste. He mocks the ‘butch’ woman, who joins men’s parties, lifts weights and keeps her guests waiting. He mocks the fashionable woman, who covers herself in jewels and face-packs and whips her slave over a curl. Romans expected women to be modest, stay at home and manage the household.
++ I named two or three types ;; I said what each one does ;; I linked these to Roman expectations
+? Why does Pliny approve of Calpurnia, and why does Juvenal attack the women he describes? What does this show about how men defined the ideal woman?
+= Pliny approves of Calpurnia because she is devoted to him, modest, and interested in what he does. Juvenal attacks women who are sexually free, act like men, or care about their looks. Both show that men judged women by how well they served their husbands and stayed in their role.
++ I said Calpurnia is devoted to Pliny ;; I said Juvenal’s women break the rules ;; I explained that men set the ideal
+quiz At about what age did Roman girls marry? | 13 to 14 | 18 to 19 ;; 21 to 22 ;; 9 to 10 | This was when they were considered sexually mature. | Roman Marriage
+quiz What does Pliny say his wife loves about him? | His reputation | His wealth ;; His good looks ;; His youth | He says his body is slowly ageing. | Pliny
+quiz What does Pliny congratulate Servianus on? | Choosing a husband for his daughter | Becoming consul for a second time ;; Freeing his slaves ;; Winning a battle | The husband is Fuscus Salinator. | Pliny
+quiz What makes Juvenal’s fashionable woman whip her slave? | A curl out of place | A broken silver mirror ;; A lost necklace ;; A cold dinner | Juvenal suggests the girl is not to blame. | Juvenal
+quiz What do Pliny and Juvenal have in common? | They judge women by men’s ideals | They think women should vote ;; They both hate marriage ;; They wrote with their wives | One praises a devoted wife and the other attacks women who break the rules. | Pliny and Juvenal

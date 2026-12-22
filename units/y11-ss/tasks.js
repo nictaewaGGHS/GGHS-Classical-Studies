@@ -10,6 +10,7 @@ courseUnit('y11-ss', {
   booklet: ['1.1 Spartan Stratification', '1.2 Spartan Lower Classes', '1.3 Spartan Lower Classes Evidence', '2.1 Spartiate Masculinity', '2.2 Agoge Documents', '2.3 Syssition / Dining Group', '2.4 Male Comradery and Bravery', '2.5 Training', '2.6 The Spartan Image', '2.7 Spartan Deceit', '3.1 Spartan Women', '3.2 Upbringing of Spartan Girls', '3.3 Women who Bear Men', '3.4 Spartan Mothers'],
   // The booklet as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y11-ss/', siteName: 'Spartan Society: booklet pages',
+  practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
   pages: [
     { id: 'y11-ss-1-1', url: '1-1/', name: '1.1 Spartan Stratification' },
     { id: 'y11-ss-1-2', url: '1-2/', name: '1.2 Spartan Lower Classes' },
