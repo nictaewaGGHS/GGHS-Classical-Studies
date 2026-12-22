@@ -108,6 +108,7 @@ courseUnit('y13-id', {
       ] },
     { id: 'ovid', name: 'Ovid’s Metamorphoses', about: 'Study religious, philosophical and political ideas through the set scenes of Ovid’s Metamorphoses (Books 1–8), using the Ovid booklet pages.',
       site: 'units/y13-id-ovid/', siteName: 'Ovid booklet pages',
+      practice: true,   // model answers and quizzes: adds this topic to "Quiz and model answers" on the teacher page
       paths: { 'Getting started': 'Ideology, Ovid and Augustus', 'Book 1': 'Creation to Syrinx', 'Books 2–3': 'Phaethon to Pentheus', 'Books 4–8': 'Salmacis to Erysichthon', 'Ideologies': 'Pulling it together' },
       booklet: ['Getting started', 'Book 1', 'Books 2–3', 'Books 4–8', 'Ideologies'],
       sets: [{ id: 'o1', name: 'Assignment', assess: 'y13-id-ovid', mcq: null, sa: [], dnd: null }],
@@ -153,6 +154,7 @@ courseUnit('y13-id', {
       ] },
     { id: 'aristophanes', name: 'Aristophanes', about: 'Study political ideas (democracy, demagogues, war, empire, class and citizenship) through the comedies of Aristophanes, using the Aristophanes booklet pages.',
       site: 'units/y13-id-aristophanes/', siteName: 'Aristophanes booklet pages',
+      practice: true,   // model answers and quizzes: adds this topic to "Quiz and model answers" on the teacher page
       paths: { 'Part 0': 'Approaching Aristophanes', 'Parts 1–2': 'Democracy and demagogues', 'Parts 3–5': 'War, empire and class', 'Parts 6–8 and Synthesis': 'New ideas, utopia, saving the city' },
       booklet: ['Part 0', 'Parts 1–2', 'Parts 3–5', 'Parts 6–8 and Synthesis'],
       sets: [{ id: 'a1', name: 'Assignment', assess: 'y13-id-aristophanes', mcq: null, sa: [], dnd: null }],
@@ -187,6 +189,7 @@ courseUnit('y13-id', {
       ] },
     { id: 'plato', name: 'Plato', about: 'Study ideas about knowledge, religion, virtue and justice through Plato’s Euthyphro, Meno and Republic Book 1, using the Plato booklet pages.',
       site: 'units/y13-id-plato/', siteName: 'Plato booklet pages',
+      practice: true,   // model answers and quizzes: adds this topic to "Quiz and model answers" on the teacher page
       paths: { 'Booklet 1': 'Ways of Knowing', 'Booklet 2': 'Euthyphro', 'Booklet 3': 'Meno', 'Booklet 4': 'Republic Book 1' },
       booklet: ['Booklet 1: Ways of Knowing', 'Booklet 2: Euthyphro', 'Booklet 3: Meno', 'Booklet 4: Republic Book 1'],
       sets: [{ id: 'l1', name: 'Assignment', assess: 'y13-id-plato', mcq: null, sa: [], dnd: null }],

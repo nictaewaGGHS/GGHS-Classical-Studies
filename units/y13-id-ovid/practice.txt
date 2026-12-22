@@ -1,0 +1,347 @@
+# Ideologies: Ovid’s Metamorphoses (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
+# After any change run: python3 tools/unit-pages/build.py units/y13-id-ovid
+# Left out while Nic decides: 0.2 Sulmo north of Rome, 1.6 the arrow of iron, 2.4 the city named Boeotia, 3.1 the missing extract 4.358-67 (Year 13 facts to check)
+
+=== 0.1
+quiz What is an ideology? | A system of beliefs and values | A list of historical dates ;; A type of Roman poem ;; A law made by an emperor | It shapes how a society explains the world. | Ideas people live by
+quiz Which question belongs to a philosophical ideology? | What is a good life? | Who makes the laws? ;; Which temple is oldest? ;; Who won the war? | Philosophy asks how we should live. | Ideas people live by
+quiz Which of these is part of a political ideology? | Who rules and why | How to sacrifice ;; What the stars are made of ;; Which god made the sea | It is about power, the state and law. | Ideas people live by
+quiz With what does the _Metamorphoses_ begin? | The creation of the world | The fall of Troy ;; The birth of Augustus ;; The exile of Ovid | It runs down to Ovid’s own day. | Ideas people live by
+quiz What does the booklet compare Ovid’s poem to? | A labyrinth | A river ;; A battlefield ;; A mirror | It is full of stories inside stories. | Ideas people live by
+quiz What does Ovid do with the beliefs of his world? | He puts them under pressure | He leaves them out completely ;; He copies them from laws ;; He explains them to children | We see what happens when they are tested. | Ideas people live by
+
+=== 0.2
+quiz Which other writer of his time tells us about Ovid? | Seneca the Elder | Virgil ;; Livy ;; Cicero | They had met as students. | Sources
+quiz What does Seneca discuss? | Ovid’s skill as a speaker | Ovid’s wives ;; Ovid’s exile ;; Ovid’s childhood home | He tells us almost nothing about his life. | Sources
+quiz What is a persona? | A character that a poet creates | A poem about a god ;; A letter from exile ;; A Roman public office | The “I” in the poems is not simply Ovid. | Persona
+quiz What does Ovid tell Augustus in _Tristia_ 2? | My life is chaste, my Muse a jokester | My Muse is chaste, my life a joke ;; My poems are true in every word ;; My poems were written by a friend | He says that his character is different from his song. | Persona
+quiz In what year was Ovid born? | 43 BCE | 27 BCE ;; 8 CE ;; 100 BCE | He was exiled in 8 CE. | Ovid's life
+quiz For what career did his training prepare him? | Politics | Medicine ;; The army ;; Acting | He studied law and rhetoric. | Ovid's life
+quiz Where did Augustus send Ovid? | Tomis | Athens ;; Sulmo ;; Carthage | It was on the Black Sea. | Ovid's life
+quiz Why is it risky to use the poems as a biography? | The speaker is a literary construct | They are written in Greek ;; Most of them are lost ;; Seneca changed them | Ovid the author invents Ovid the persona. | Sources
+
+=== 0.3
+quiz What was _relegatio_? | A milder form of banishment | A fine paid to the emperor ;; A death sentence ;; A public apology | Ovid kept his property and citizenship. | Exile
+quiz What two reasons does Ovid give for his exile? | A song and a mistake | A murder and a lie ;; A debt and a quarrel ;; A play and a speech | In Latin they are _carmen et error_. | Exile
+quiz Which poem was the “song”? | The _Ars amatoria_ | The _Metamorphoses_ ;; The _Tristia_ ;; The _Aeneid_ | It clashed with Augustus’ laws on adultery. | Exile
+quiz What do most scholars think about the “song”? | It was just a pretext | It was the only reason ;; It was never written ;; It was dedicated to Julia | The mistake was more important. | Exile
+quiz What did Ovid refuse to do? | Say what his mistake was | Leave the city of Rome ;; Write any more poems ;; Speak to Augustus | He often mentions it, but keeps it secret. | Exile
+quiz Who else was banished in 8 CE? | Julia the Younger | Livia ;; Tiberius ;; Seneca the Elder | She was Augustus’ granddaughter. | Plausible reasons
+quiz What is the political theory? | He was mixed up in a plot over the succession | He had refused to join the army ;; He had insulted the Senate in a speech ;; He had spied for a foreign king | It was the Julians against the Claudians. | Plausible reasons
+
+=== 0.4
+quiz Which battle came before Augustus’ rule? | Actium | Philippi ;; Cannae ;; Zama | It was fought in 31 BCE. | Order after chaos
+quiz What did Augustus claim to have done? | Restored the Republic | Ended all taxes ;; Become a god ;; Freed the slaves | He really held supreme power. | Order after chaos
+quiz What does _princeps_ mean? | First citizen | High priest ;; Great king ;; Chief judge | It gives us the word Principate. | Order after chaos
+quiz What does _pietas_ mean? | Duty to gods, family and state | Peace after a war ;; Fame in battle ;; Love of poetry | Augustus wanted to revive it. | Latin words in this lesson
+quiz What did the _lex Iulia_ punish? | Adultery | Murder ;; Theft ;; Exile | It also rewarded marriage. | Latin words in this lesson
+quiz Which god was Augustus’ patron? | Apollo | Mars ;; Bacchus ;; Neptune | His house stood beside Apollo’s temple. | Order after chaos
+quiz To which goddess did the Julian family trace itself? | Venus | Diana ;; Juno ;; Ceres | The link was through Aeneas. | Order after chaos
+quiz What does _mos maiorum_ mean? | The ways of the ancestors | The peace of the gods ;; The power of the army ;; The new golden age | It stood for old Roman morals. | Latin words in this lesson
+
+=== 0.5
+quiz What does “Augustan” mean as a view of Ovid? | He agreed with the emperor’s ideology | He attacked the emperor ;; He ignored politics ;; He was related to the emperor | It sees basic, optimistic agreement. | Three views
+quiz What does “anti-Augustan” mean? | He was critical of the regime | He was loyal to the regime ;; He had no interest in politics ;; He lived before Augustus | It is the opposite view. | Three views
+quiz What does “un-Augustan” mean? | He was not interested in the emperor’s concerns | He wanted to be emperor himself ;; He was paid to praise the emperor ;; He hated all the gods | His work is set apart from politics. | Three views
+quiz What was one purpose of the exile poems? | To get Ovid called back to Rome | To teach people to farm ;; To start a civil war ;; To praise the city of Tomis | They show real feeling as well. | Three views
+quiz Which feelings do the exile poems express? | Anger, despair and homesickness | Joy, pride and love ;; Boredom, greed and envy ;; Calm, trust and hope | They fit his situation. | Three views
+
+=== 1.1
+quiz What does Ovid say his poem is about? | Bodies changed into new forms | Weapons and a man ;; The anger of Achilles ;; The art of love | He says so in the first lines. | Proem
+quiz What does _perpetuum carmen_ mean? | A continuous song | A forgotten song ;; A song of war ;; A perfect law | It runs from creation to his own day. | Latin words in this lesson
+quiz What was chaos like? | A raw, confused mass | A calm, dark sea ;; A sleeping giant ;; A burning city | The elements fought each other. | From Primal Chaos to Order
+quiz Who ended the conflict? | A god who is not named | Jupiter and Juno ;; The first man ;; Prometheus alone | Ovid says “whichever god it was”. | From Primal Chaos to Order
+quiz How is man different from the animals? | He looks up at the stars | He can swim ;; He has no fear ;; He was made first | He was given an upturned face. | From Primal Chaos to Order
+quiz What might chaos have reminded Romans of? | The civil wars | The Secular Games ;; The founding of Tomis ;; A great harvest | Augustus had only recently brought order. | 1.1: Chaos
+quiz What are the three levels in the hierarchy? | Beast, man and gods | Earth, sea and sky ;; Gold, silver and iron ;; King, priest and slave | Crossing them risks chaos. | 1.1: Chaos
+quiz What does Liveley see in the quarrel of the winds? | A political subtext | A joke about sailors ;; A love story ;; A lesson in science | It is a fight between brothers. | Genevieve Liveley
+
+=== 1.2
+? Augustus advertised a new golden age. Ovid's golden age has no laws at all, while Augustus passed laws on marriage and morals. What does that difference suggest?
+= Augustus thought that people needed laws to make them good. Ovid’s golden age needed none, because people were good by nature. So Ovid may be hinting that an age that needs laws about marriage and morals is not really golden.
++ I said that Ovid’s people were good without laws ;; I said that Augustus relied on laws ;; I explained what this suggests about Augustus’ golden age
+quiz What did people not need in the Golden Age? | Laws | Food ;; Friends ;; Trees | They were good without being forced. | The Golden Age
+quiz What was the weather like in the Golden Age? | It was always spring | It was always winter ;; It rained every day ;; The sun never rose | Flowers grew without seeds. | The Golden Age
+quiz What is the correct order of the ages? | Gold, silver, bronze, iron | Iron, bronze, silver, gold ;; Silver, gold, iron, bronze ;; Bronze, iron, gold, silver | Each is worse than the one before. | 1.2: Ages of Man
+quiz What vanished in the Iron Age? | Truth, shame and honour | War, crime and greed ;; Rivers, trees and flowers ;; Kings, priests and poets | Fraud and violence took their place. | Iron Age
+quiz What did the giants pile up to reach heaven? | Mountains | Ships ;; Bones ;; Trees | Jupiter struck them with lightning. | Giants
+quiz From what was the second race of men born? | The giants’ blood | Jupiter’s tears ;; Dragon’s teeth ;; Golden honey | They were savage and violent. | Giants
+quiz What does Liveley call the Iron Age? | A world returned to chaos | A world at rest ;; A world without gods ;; A world ruled by women | It reminds us of civil war. | Genevieve Liveley
+
+=== 1.3
+quiz What does the council of the gods look like? | A meeting of the Roman Senate | A family dinner ;; A battle at sea ;; A trial in Athens | Jupiter is like Augustus. | The council of the gods
+quiz What does Jupiter want to destroy? | The human race | The city of Rome ;; The giants’ mountain ;; The other gods | He compares it to cutting away bad flesh. | Jupiter Threatens Mankind
+quiz What did Lycaon want to test? | If his guest was a god | If his son was brave ;; If the wine was poisoned ;; If the wolves would come | He did it in a horrible way. | Lycaon's test
+quiz What did Lycaon serve at the table? | Human flesh | A sacred bull ;; Poisoned honey ;; Raw fish | He had killed a hostage. | Lycaon is turned into a wolf
+quiz Into what was Lycaon changed? | A wolf | A bear ;; A snake ;; A stag | He was the first person to become a beast. | Lycaon's test
+quiz What stayed the same after the change? | His violent face | His human voice ;; His royal clothes ;; His kind eyes | He had been like a wolf already. | Lycaon is turned into a wolf
+quiz Who tells the story of Lycaon? | Jupiter | Lycaon ;; Juno ;; Deucalion | He is biased, because he wants to justify his plan. | Lycaon's test
+quiz Which rules did Lycaon break? | The rules of hospitality | The rules of marriage ;; The rules of war ;; The rules of the games | A guest and a hostage should have been safe. | Lycaon's test
+
+=== 1.4
+? 'Who would honour their altars with incense?' Why do the gods need humans? What does that suggest about Roman religion?
+= The gods want worship and offerings, and incense only burns if people light it. It suggests that Roman religion was an exchange: humans gave honour, and the gods gave protection.
++ I said that the gods want worship or offerings ;; I said that religion was a kind of exchange
+quiz Why did Jupiter not use fire? | He feared that heaven would burn | He had no thunderbolts left ;; Neptune had stopped him ;; Humans liked fire | He chose rain instead. | Jupiter invokes the floods
+quiz Who worried the gods if humans died? | Nobody would offer incense | Nobody would guard Rome ;; Nobody would fight giants ;; Nobody would tell stories | Jupiter promised a new race. | Jupiter invokes the floods
+quiz Which two people survived? | Deucalion and Pyrrha | Cadmus and Europa ;; Echo and Narcissus ;; Perseus and Andromeda | They landed on Mount Parnassus. | Deucalion and Pyrrha
+quiz Why were they saved? | They were innocent and pious | They were rich and clever ;; They could swim ;; They were children of Jupiter | No one was more virtuous. | The Flood
+quiz What were the “bones of your great mother”? | Stones | Shells ;; Roots ;; Logs | The great mother is the earth. | Human Race Recreated
+quiz Who gave them the riddle? | Themis | Juno ;; Apollo ;; Prometheus | They had asked for help at her oracle. | Themis' riddle
+quiz What does Ovid say our stony origin explains? | Why we are tough | Why we are cruel ;; Why we grow old ;; Why we love gold | We can endure hard work. | Human Race Recreated
+quiz What is odd in the scene of the flood? | There are dolphins in the trees | There are ships in the clouds ;; There are lions in the temple ;; There are birds under the sea | The world has been turned upside down. | The World is Drowned
+
+=== 1.5
+quiz From what did new animals grow after the flood? | Warm, wet mud | Broken stones ;; Burned trees ;; Drops of blood | Heat and moisture made life. | Spontaneous animal sprouting
+quiz Which river does Ovid use as an example? | The Nile | The Tiber ;; The Po ;; The Danube | Farmers find half-made creatures in the mud. | Spontaneous animal sprouting
+quiz What was Python? | A huge snake | A wild boar ;; A giant ;; A sea monster | It frightened the new humans. | Phoebus vs Python
+quiz Who killed Python? | Apollo | Jupiter ;; Cadmus ;; Hercules | He used about a thousand arrows. | Phoebus vs Python
+quiz What did the winners at the first games wear? | Oak leaves | Laurel ;; Olive ;; Ivy | There was no laurel yet. | Phoebus vs Python
+quiz What does _concordia discors_ mean? | Discordant union | Endless peace ;; Seeds of things ;; Changed forms | Heat and moisture fight, but they create life. | Latin words in this lesson
+quiz Which Roman poet had given a scientific account of life? | Lucretius | Virgil ;; Horace ;; Homer | He wrote _On the Nature of Things_. | Genevieve Liveley
+
+=== 1.6
+quiz Why does Cupid shoot Apollo? | Apollo mocked his bow | Apollo killed his mother ;; Apollo stole his arrows ;; Apollo loved Venus | Apollo was proud of killing Python. | 1.6: Apollo & Daphne
+quiz What did Daphne ask her father? | To let her stay a virgin | To find her a husband ;; To kill Apollo ;; To turn her into a bird | She wanted to be like Diana. | Phoebus pursues Daphne
+quiz What does Apollo offer if Daphne runs more slowly? | To run more slowly too | To give her a crown ;; To let her go home ;; To carry her | It is meant to be funny. | 1.6: Apollo & Daphne
+quiz Into what does Daphne change? | A laurel tree | A reed ;; A flower ;; A spring | Only her beauty is left. | Daphne is transformed
+quiz What does Apollo do to the tree? | He kisses it | He cuts it down ;; He burns it ;; He waters it | The wood shrinks from him. | Phoebus 'honours' Daphne
+quiz Where will the laurel stand? | At Augustus’ door | On Lycaon’s table ;; In Diana’s cave ;; At the gates of Tomis | It becomes a symbol of triumph. | Phoebus 'honours' Daphne
+quiz Why is it wrong to call this a love story? | It is an attempted rape | It has no gods in it ;; It is about two brothers ;; It ends in a wedding | Daphne never agrees to anything. | 1.6: Apollo & Daphne
+quiz What does Sharrock say about Daphne’s change? | She did not get what she asked for | She became a goddess ;; She wanted to be a tree ;; She punished Apollo | Her beauty still pleased him. | Alison Sharrock
+
+=== 1.7
+quiz What did Jupiter use to hide his crime? | A cloud | A cave ;; A cloak ;; A wall of fire | Juno found it suspicious. | Sleazy Jupiter
+quiz Into what did Jupiter change Io? | A white heifer | A bear ;; A swan ;; A reed | He was trying to deceive his wife. | Jupiter Transforms Io
+quiz What did Juno say when she suspected him? | Either I’m wrong or I’m wronged | I shall blind you for this ;; Go, far away from here ;; She must be mine | She knew his habits. | Juno, Io and Inachus
+quiz Who guarded Io with a hundred eyes? | Argus | Mercury ;; Pan ;; Inachus | Juno had chosen him. | Juno, Io and Inachus
+quiz How did Io tell her father who she was? | She wrote in the dirt | She spoke in a dream ;; She sang to him ;; She sent Mercury | She could only moo. | Juno, Io and Inachus
+quiz What frightened Io? | Her own voice and reflection | A pack of hounds ;; The hundred eyes only ;; The deep water | She had a human mind in a cow’s body. | Juno, Io and Inachus
+quiz What did Inachus regret most? | His lost hopes for her marriage | His broken ship ;; His quarrel with Juno ;; His promise to Pan | He thought about a future dynasty. | Juno, Io and Inachus
+quiz Whom does Juno see as the injured party? | Herself | Io ;; Jupiter ;; Inachus | She does not think of the real victim. | Juno, Io and Inachus
+
+=== 1.8
+quiz Who tells the story of Syrinx? | Mercury | Apollo ;; Pan ;; Argus | It is a story inside a story. | Mercury tells the story of Syrinx
+quiz Which goddess did Syrinx follow? | Diana | Venus ;; Minerva ;; Ceres | She had chosen to stay a virgin. | Mercury tells the story of Syrinx
+quiz Into what did Syrinx change? | Reeds | A laurel tree ;; A bear ;; A stone | Her sisters in the river helped her. | Mercury tells the story of Syrinx
+quiz What did Pan make from her? | Pipes | A bow ;; A wreath ;; A boat | He joined the reeds with wax. | Mercury tells the story of Syrinx
+quiz Which earlier story is this one like? | Apollo and Daphne | Lycaon and Jupiter ;; Deucalion and Pyrrha ;; Apollo and Python | Only the names have changed. | 1.8: Syrinx & Pan
+quiz What does Sarah Brown say Book 1 reminds us of? | Male violence against women is an everyday event | Roman women were always safe ;; The gods protect mortals ;; Love always wins in the end | She calls it a grim reminder. | 1.8: Syrinx & Pan
+quiz What might we hear in the sound of the reeds, says Liveley? | A complaint | A joke ;; A prayer to Juno ;; A victory song | The nymph had been badly treated. | Genevieve Liveley
+
+=== 2.1
+quiz What is an ecphrasis? | A detailed description of a work of art | A change into an animal ;; A prayer to a god ;; A list of heroes | Here it describes the palace doors. | An epic ecphrasis
+quiz What do the palace doors show? | The ordered cosmos | The death of Phaethon ;; The war with the giants ;; The city of Rome | They recall the start of the poem. | An epic ecphrasis
+quiz What did Phaethon ask for? | To drive the Sun’s chariot | To become a god ;; To marry a princess ;; To see the underworld | He wanted proof of his father. | Father and son
+quiz Why could his father not refuse? | He had sworn an oath | He was asleep ;; Jupiter had ordered it ;; He wanted a rest | He regretted his promise at once. | A rash promise
+quiz Who asked Jupiter to stop the fire? | Earth | The Moon ;; Phaethon’s mother ;; Neptune | She is called Tellus. | Ovid takes up the reins
+quiz How did Phaethon die? | Jupiter struck him with a thunderbolt | The horses trampled him ;; He drowned himself ;; The Scorpion stung him | He fell from the sky. | Ovid takes up the reins
+quiz What does his epitaph praise? | He dared all | He obeyed his father ;; He saved the world ;; He loved his sisters | It admits his weakness too. | Jupiter Strikes Phaethon Down
+quiz What did the tears of his sisters become? | Amber | Pearls ;; Gold ;; Rain | They had been turned into poplar trees. | Continuity through change
+
+=== 2.2
+quiz How did Jupiter trick Callisto? | He looked like Diana | He became a bull ;; He sent a dream ;; He hid in a cloud | She greeted him as the goddess. | A new variation on the rape motif
+quiz What made Jupiter laugh? | Being called less great than Diana | Seeing Juno angry ;; Callisto’s torn dress ;; The barking of the dogs | He was in disguise and heard it himself. | Jupiter rapes Callisto
+quiz Why did Diana send Callisto away? | She was pregnant | She had lost her bow ;; She had lied to Juno ;; She was too slow | Diana did not listen to her story. | Diana and Juno
+quiz Who turned Callisto into a bear? | Juno | Diana ;; Jupiter ;; Minerva | She was jealous. | Callisto turned into a bear
+quiz What did Juno take away as well as her beauty? | Her power of speech | Her memory ;; Her sight ;; Her strength | Callisto could only growl. | Callisto turned into a bear
+quiz Who nearly killed Callisto later? | Her own son | Her father ;; Diana’s hounds ;; Apollo | He did not know who she was. | Diana and Juno
+quiz What did she and her son become in the end? | Stars | Trees ;; Swans ;; Stones | Jupiter placed them in the sky. | Diana and Juno
+quiz What stayed the same in the bear? | Her human feelings | Her smooth skin ;; Her lovely voice ;; Her hunting skill | Sharrock says that she thinks like an abused woman. | Alison Sharrock
+
+=== 2.3
+quiz What shape did Jupiter take for Europa? | A white bull | A swan ;; An eagle ;; A stag | He mixed with her father’s cattle. | Jupiter's abduction of Europa
+quiz Which two things do not go well together, says Ovid? | Royalty and love | War and peace ;; Fire and water ;; Truth and beauty | In Latin they are _maiestas_ and _amor_. | 2.3: Europa
+quiz What did Europa put on the bull? | Flowers | A saddle ;; A gold chain ;; A cloak | She thought that he was gentle. | Jupiter's abduction of Europa
+quiz Where did the bull take her? | Out to sea | Up a mountain ;; Into a cave ;; To her father’s house | He moved slowly from the shore into the waves. | Jupiter's abduction of Europa
+quiz What does Ovid laugh at in this story? | The king of the gods acting like an animal | A princess who is afraid of cows ;; A father who loses his herd ;; A bull who cannot swim | Love makes a fool of anyone. | 2.3: Europa
+quiz What had Jupiter set aside? | His royal sceptre | His golden crown ;; His thunderbolts for ever ;; His love for Juno | He gave up his dignity. | Jupiter's abduction of Europa
+quiz According to Feldherr, why is Europa tricked? | She does not see the artifice | She has been drinking ;; She trusts her father ;; She is looking for gold | The bull looks completely real. | Andrew Feldherr
+
+=== 2.4
+quiz Why did Cadmus leave home? | His father sent him to find Europa | He had killed a man ;; He wanted to be king ;; Juno had driven him mad | He could not return without her. | Cadmus searches for his sister Europa
+quiz What does _pius et sceleratus_ say about Agenor? | He was both dutiful and wicked | He was brave and strong ;; He was old and wise ;; He was rich and proud | He was cruel to one child to save another. | Cadmus, exile and epic hero
+quiz What did the oracle tell Cadmus to follow? | A cow | A star ;; A snake ;; A river | He was to build where she lay down. | Cadmus, exile and epic hero
+quiz What killed Cadmus’ men? | A huge serpent | A wild boar ;; An army ;; A storm | It lived in a cave and was sacred to Mars. | Cadmus searches for his sister Europa
+quiz What grew from the dragon’s teeth? | Armed soldiers | Golden corn ;; Poisonous snakes ;; Olive trees | They began to kill each other. | A miniature civil war
+quiz What did the soldiers’ fight remind Romans of? | Civil war | The Olympic games ;; The Trojan horse ;; The Secular Games | They were brothers fighting brothers. | A miniature civil war
+quiz What did the strange voice predict for Cadmus? | He would become a snake | He would find Europa ;; He would rule Rome ;; He would live for ever | He was staring at the dead serpent. | A miniature civil war
+quiz When should a man be called happy? | Only after he is dead | When he founds a city ;; When he has sons ;; When he wins a war | Fortune can always change. | Cadmus founds Thebes
+
+=== 2.5
+quiz What did Actaeon do wrong? | He saw Diana bathing by accident | He killed her stag ;; He mocked her nymphs ;; He stole her bow | Ovid calls it chance, not wickedness. | Prologue & The Valley
+quiz Into what was he changed? | A stag | A boar ;; A wolf ;; A hound | He could no longer speak. | Actaeon sees Diana naked and is turned into a stag
+quiz Who killed Actaeon? | His own dogs | Diana’s arrows ;; His friends’ spears ;; A wild boar | They did not know him. | Actaeon is killed by the dogs
+quiz Why might Ovid defend Actaeon? | He too was punished for a mistake | He was a hunter himself ;; He was a friend of Diana ;; He came from Thebes | His exile was for an _error_. | Ovid's own error?
+quiz What does Ovid list like an epic poet? | The names of the dogs | The names of the trees ;; The names of the nymphs ;; The names of the kings | It is a mock epic catalogue. | A mock epic catalogue
+quiz What did Semele ask Jupiter to do? | Come to her as he comes to Juno | Make her immortal ;; Kill his wife ;; Give her a crown | Juno had tricked her into asking. | Semele
+quiz What happened to Semele? | She was burned up | She became a cow ;; She was turned to stone ;; She drowned | A mortal could not survive his power. | Semele
+quiz Where was the baby Bacchus kept? | In Jupiter’s thigh | In Diana’s cave ;; In a golden box ;; Under the sea | He stayed there until he was ready to be born. | Semele
+
+=== 2.6
+quiz Why was Tiresias asked to judge? | He had lived as a man and a woman | He was the oldest man alive ;; He was Jupiter’s brother ;; He could see the future | He had hit two snakes with his stick. | Tiresias
+quiz What did Juno do to Tiresias? | She blinded him | She killed him ;; She made him a snake ;; She took his voice | He had agreed with Jupiter. | Tiresias
+quiz What did Jupiter give him in return? | Knowledge of the future | A new body ;; A bag of gold ;; Eternal life | He became a prophet. | Tiresias
+quiz When would Narcissus live a long life? | If he did not know himself | If he never fell in love ;; If he avoided the woods ;; If he married Echo | This was Tiresias’ prophecy. | Echo sees Narcissus
+quiz What was Echo’s punishment? | She could only repeat words | She could never sleep ;; She became a bear ;; She lost her sight | She had distracted Juno with her talk. | Echo & Narcissus
+quiz With whom did Narcissus fall in love? | His own reflection | Echo ;; A river god ;; Diana | He did not understand what he saw. | Narcissus sees himself & falls in love
+quiz What was left of Echo in the end? | Her voice | Her tears ;; Her shadow ;; Her hair | Her bones turned to stone. | Echo sees Narcissus
+quiz Why can Echo be a model for Ovid? | She changes other people’s words | She was sent into exile ;; She hated the gods ;; She wrote love poems | She makes them her own. | Echo as poet
+
+=== 2.7
+quiz What did Pentheus refuse to do? | Honour Bacchus as a god | Fight for his city ;; Marry his cousin ;; Speak to his mother | He thought the new religion was a fraud. | Pentheus rejects worship of Bacchus
+quiz Who warned Pentheus? | Tiresias | Cadmus ;; Actaeon ;; Apollo | Pentheus laughed at his blindness. | Prophecy
+quiz What did Bacchus make the sailors see? | Tigers and panthers | A burning ship ;; Their dead mothers ;; A giant snake | They leapt into the sea. | Roman virtues and Bacchic rites
+quiz What did the sailors become? | Dolphins | Seals ;; Rocks ;; Gulls | They had tried to cheat the god. | Roman virtues and Bacchic rites
+quiz What did his mother think Pentheus was? | A wild boar | A stag ;; A lion ;; A thief | Bacchus had made the women mad. | Profane eyes
+quiz What happened to Pentheus? | He was torn to pieces | He was struck by lightning ;; He was sent into exile ;; He was turned to stone | His mother and aunts killed him. | Death of Pentheus
+quiz Which values does Pentheus praise? | Roman manliness and honour | Greek learning and art ;; Peace and forgiveness ;; Wealth and pleasure | His speech sounds like the _Aeneid_. | Roman virtues and Bacchic rites
+quiz What had the Senate once done to the cult of Bacchus? | Banned its public rites | Paid for its temples ;; Made it the state religion ;; Moved it to Thebes | It thought that the cult was dangerous. | Elaine Fantham
+
+=== 3.1
+quiz How is Salmacis different from other nymphs? | She does not follow Diana | She cannot swim ;; She is very old ;; She hates mortals | She prefers to comb her hair by her pool. | Unlike any nymph
+quiz Who is the attacker in this story? | Salmacis | Hermaphroditus ;; Jupiter ;; Apollo | The usual roles are changed round. | A rape achieved by enclosure
+quiz What does Hermaphroditus say when she asks for a kiss? | Stop, or I will go | Yes, if you marry me ;; Ask my mother first ;; I am a god | He did not know what love was. | Salmacis sees Hermaphroditus
+quiz What does Salmacis pretend to do? | Leave him alone | Fall asleep ;; Drown in the pool ;; Pray to Diana | She really hides in the bushes. | Salmacis sees Hermaphroditus
+quiz What does Salmacis pray for? | That they will never be parted | That he will love her ;; That she will be a man ;; That the pool will dry up | The gods take her words literally. | A rape achieved by enclosure
+quiz What happens to the two bodies? | They become one | They turn to stone ;; They become trees ;; They float up to the stars | They seem “neither or either”. | Neither or either
+quiz What does Ovid compare the joined bodies to? | A twig grafted into bark | Two rivers meeting ;; A broken statue ;; Honey in wine | They grow together as one. | Neither or either
+
+=== 3.2
+quiz What did Perseus think Andromeda was at first? | A marble statue | A sea nymph ;; A goddess ;; A ghost | Then he saw her hair move. | Andromeda
+quiz What did he almost forget when he saw her? | To flap his wings | To draw his sword ;; To greet her father ;; To cover the head | It is a joke about love at first sight. | Arma and amor
+quiz What did he ask for in return for saving her? | To marry her | A new shield ;; A ship home ;; Half the sea | He bargained with her parents. | Andromeda
+quiz What was made when seaweed touched Medusa’s head? | Coral | Pearls ;; Salt ;; Snakes | It turned to stone. | A daring rescue
+quiz Why did Minerva punish Medusa? | Neptune had raped her in the temple | She had stolen the aegis ;; She had boasted of her weaving ;; She had killed a priest | She was punished for what was done to her. | Medusa
+quiz What was Medusa famous for before? | Her beautiful hair | Her strength ;; Her singing ;; Her courage | Minerva turned it into snakes. | Medusa
+quiz Who attacked the wedding? | Phineus | Atlas ;; Acoetes ;; Theseus | He had been promised Andromeda. | Epic Battle
+quiz How did Perseus beat the last 200 men? | He showed them the gorgon’s head | He flew away ;; He called for Jupiter ;; He set fire to the hall | They all turned to stone. | Epic Battle
+
+=== 3.3
+quiz What did Arachne claim? | She wove better than Minerva | She was Jupiter’s daughter ;; She could change shape ;; She had taught the nymphs | She was a mortal of low birth. | Minerva's argumentum
+quiz How did Minerva first appear to her? | As an old woman | As an owl ;; As a spider ;; As a queen | She advised her to ask for forgiveness. | The Challenge
+quiz What is in the middle of Minerva’s tapestry? | Her victory over Neptune | The fall of Troy ;; Europa and the bull ;; The birth of Venus | Twelve gods look on. | Minerva's argumentum
+quiz What does Arachne’s tapestry show? | Women deceived by the gods | Mortals punished by the gods ;; The founding of Athens ;; The labours of Hercules | It has more than twenty scenes. | Arachne's style is more 'Ovidian'
+quiz What was wrong with Arachne’s work? | Nothing | The colours were dull ;; It was unfinished ;; The border was crooked | Even Envy could not fault it. | Arachne Transformed
+quiz What did Minerva do to the tapestry? | She tore it | She gave it to Jupiter ;; She finished it ;; She hung it in a temple | She was angry at its success. | Arachne Transformed
+quiz Into what was Arachne changed? | A spider | A snake ;; A bat ;; A moth | She still spins her thread. | Arachne Transformed
+quiz Why is Arachne compared with Ovid? | Both were artists punished by authority | Both came from Athens ;; Both won a famous prize ;; Both worshipped Minerva | Her style is like his too. | Arachne's style is more 'Ovidian'
+
+=== 3.4
+quiz Why did Daedalus want to leave Crete? | He longed for his home | He had stolen treasure ;; He was afraid of the sea ;; Icarus was ill | He was tired of his long exile. | Daedalus and Icarus
+quiz What did Minos not rule? | The sky | The sea ;; The land ;; The islands | So Daedalus chose to fly. | Daedalus and Icarus
+quiz From what were the wings made? | Feathers and wax | Leaves and glue ;; Silk and wood ;; Leather and gold | Heat would melt them. | 3.4: Daedalus & Icarus
+quiz What was Daedalus’ advice? | Fly in the middle | Fly as high as you can ;; Fly close to the waves ;; Fly only at night | Both extremes were dangerous. | Daedalus and Icarus
+quiz What did people below think when they saw them? | They were gods | They were birds ;; They were thieves ;; They were stars | An angler, a shepherd and a ploughman saw them. | Daedalus and Icarus
+quiz What happened to Icarus? | He fell into the sea | He was shot by an arrow ;; He landed on Samos ;; He became a bird | He had flown too near the sun. | Daedalus and Icarus
+quiz What did Daedalus curse? | His own inventions | The sun ;; His son ;; The king’s ships | He had seen the feathers on the waves. | Daedalus and Icarus
+quiz Of whom might Minos remind Romans? | Augustus | Virgil ;; Apollo ;; Seneca | He is a ruler who controls an artist. | Genevieve Liveley
+
+=== 3.5
+quiz What had to be hunted? | A giant boar | A lion ;; A sea serpent ;; A bull | It was ruining the land of Calydon. | A delightful mock-epic romp
+quiz How did Nestor escape from it? | He vaulted into a tree | He hid under his shield ;; He swam a river ;; He rode away | He used his spear as a pole. | The Calydonian Boar Hunt
+quiz Who first wounded the boar? | Atalanta | Theseus ;; Jason ;; Castor | The men were ashamed. | A delightful mock-epic romp
+quiz What did Jason hit with his javelin? | A dog | The boar ;; His own foot ;; Meleager | The dog was innocent. | A delightful mock-epic romp
+quiz What happened to Ancaeus? | The boar gored him | He killed the boar ;; He married Atalanta ;; He ran home | He had boasted that he was better than a girl. | The Calydonian Boar Hunt
+quiz Who killed the boar? | Meleager | Telamon ;; Nestor ;; Pollux | He threw two spears. | A delightful mock-epic romp
+quiz Why is the story called mock-epic? | It makes famous heroes look silly | It was written as a play ;; It has no heroes in it ;; It is about small animals | Telamon even trips over a root. | A delightful mock-epic romp
+quiz To whom did Meleager give the prize? | Atalanta | Theseus ;; Diana ;; His uncles | He had fallen in love with her. | A delightful mock-epic romp
+
+=== 3.6
+quiz What crime did Erysichthon commit? | He cut down a sacred oak | He robbed a temple of gold ;; He killed his guest ;; He mocked Bacchus | It stood in the grove of Ceres. | Erysichthon violates the grove of Ceres
+quiz What came out of the tree? | Blood | Honey ;; Smoke ;; A snake | A nymph lived inside it. | Erysichthon violates the grove of Ceres
+quiz How was he punished? | With endless hunger | With blindness ;; With madness and fear ;; With a shipwreck | Hunger breathed into him as he slept. | Hunger
+quiz Which goddess punished him? | Ceres | Diana ;; Juno ;; Venus | The grove was hers. | Hunger
+quiz What did he sell for food? | His daughter | His crown ;; His horses only ;; His sword | She could change her shape and escape. | Mestra
+quiz Who had given Mestra her power? | Neptune | Jupiter ;; Minerva ;; Mercury | He answered her prayer by the sea. | Mestra
+quiz How did Erysichthon die? | He ate himself | He starved in prison ;; He fell from an oak ;; A nymph drowned him | It was the end of his hunger. | Mestra
+quiz With whom does Liveley contrast him? | Baucis and Philemon | Deucalion and Pyrrha ;; Echo and Narcissus ;; Daedalus and Icarus | They fed the gods, although they were poor. | Genevieve Liveley
+
+=== I.1
+quiz What was the _pax deorum_? | The peace of the gods | The altar of Augustus ;; A law about marriage ;; A war with the giants | Romans kept it by correct ritual. | Pietas and the pax deorum
+quiz What did Augustus do for religion? | He rebuilt temples | He banned sacrifices ;; He closed the priesthoods ;; He became a priest of Bacchus | He wanted Rome to look pious again. | Pietas and the pax deorum
+quiz Which pair is saved for being pious? | Deucalion and Pyrrha | Cadmus and Europa ;; Pentheus and Agave ;; Jupiter and Juno | They survived the flood. | Pietas and the pax deorum
+quiz Who was destroyed for an error, not a crime? | Actaeon | Lycaon ;; Pentheus ;; Erysichthon | He saw Diana by accident. | Pietas and the pax deorum
+quiz Which three commit deliberate impiety? | Lycaon, Pentheus and Erysichthon | Callisto, Io and Daphne ;; Actaeon, Tiresias and Cadmus ;; Echo, Icarus and Medusa | They choose to insult the gods. | Pietas and the pax deorum
+quiz What happened to Cadmus’ pious men? | They were killed while fetching water | They were turned into gods ;; They were given a city ;; They were sent home rich | Good intentions did not save them. | Pietas and the pax deorum
+
+=== I.2
+quiz What does Jupiter’s council look like? | The Roman Senate | The Athenian assembly ;; A temple of Apollo ;; A Roman army camp | It makes Jupiter like Augustus. | Augustus in the poem
+quiz What does the laurel guard? | Augustus’ doorposts | The gates of Thebes ;; The tomb of Phaethon ;; The cave of Diana | Apollo promised it. | Augustus in the poem
+quiz What happens to Cadmus’ dynasty? | It is destroyed | It rules for ever ;; It moves to Rome ;; It becomes a republic | Augustus worried about his own succession. | Augustus in the poem
+quiz What Latin word describes Minerva’s tapestry? | _Augusta_ | _Chaos_ ;; _Amor_ ;; _Error_ | It links her art to the emperor. | Augustus in the poem
+quiz Which god in the poem echoes the end of the civil wars? | The one who ends chaos | The one who loves Daphne ;; The one who drinks wine ;; The one who guides the dead | He makes peace between the elements. | Augustus in the poem
+quiz How can each link with Augustus be read? | As praise, satire or neither | Only as an insult ;; Only as praise ;; As a mistake by a copyist | Ask how well the ruler behaves. | Augustus in the poem
+
+=== I.3
+quiz What is the pattern in many of the stories? | A girl flees and is changed | A girl fights and wins ;; A god is punished ;; A father saves his child | The god then takes her in her new body. | A pattern of violence
+quiz What does _pudicitia_ mean? | Sexual purity | Courage in war ;; Love of the gods ;; Skill in weaving | Romans prized it in women. | A pattern of violence
+quiz Who is often blamed in these stories? | The victim | The attacker ;; The father ;; The poet | Juno calls Callisto an “adulteress”. | A pattern of violence
+quiz In which story is a female the attacker? | Salmacis and Hermaphroditus | Pan and Syrinx ;; Jupiter and Europa ;; Apollo and Daphne | Ovid varies the pattern. | A pattern of violence
+quiz What do Io, Callisto and Echo all lose? | Their own speech | Their memory ;; Their sight ;; Their beauty | One moos, one growls and one repeats. | A pattern of violence
+quiz Where was Medusa attacked? | In Minerva’s temple | In Diana’s wood ;; By a river ;; In her father’s house | Minerva punished her and not Neptune. | A pattern of violence
+
+=== I.4
+? How does Ovid's picture of fathers sit beside Augustus' laws encouraging marriage and children, and his title pater patriae (2 BCE)?
+= Augustus’ laws encouraged marriage and children, and his title meant “father of the country”. But Ovid’s fathers often think about their own hopes and not their children: Inachus mourns his lost dynasty, and Erysichthon sells his daughter. It suggests that power over a family, or over Rome, can be selfish.
++ I explained Augustus’ laws or title ;; I gave an example of a father in Ovid ;; I said what the comparison suggests
+quiz What was _patria potestas_? | A father’s power over his children | A mother’s right to land ;; A king’s duty to the gods ;; A son’s share of the money | It included choosing their marriages. | Fathers in the Metamorphoses
+quiz What did Peneus say that Daphne owed him? | Grandsons | An apology ;; A sacrifice ;; Gold | She wanted to stay unmarried. | Fathers in the Metamorphoses
+quiz Who loves his son but is trapped by an oath? | Sol | Agenor ;; Inachus ;; Erysichthon | He promised Phaethon anything he wanted. | Fathers in the Metamorphoses
+quiz Who sold his daughter again and again? | Erysichthon | Peneus ;; Daedalus ;; Agenor | He was always hungry. | Fathers in the Metamorphoses
+quiz What did Andromeda’s parents offer with her? | A kingdom | A ship ;; A temple ;; An army | It was her dowry. | Fathers in the Metamorphoses
+quiz What does _pater patriae_ mean? | Father of the country | Son of a god ;; Leader of the army ;; Keeper of the peace | Augustus was given this title in 2 BCE. | Think about it
+
+=== I.5
+quiz What is the Stoic _logos_? | A divine reason that orders matter | A race of golden people ;; An atom that never moves ;; A law against adultery | It is like the god who ends chaos. | Philosophies of creation
+quiz What do the gods do in Lucretius’ account of nature? | They take no part | They make humans from clay ;; They start every storm ;; They teach us to farm | His poem is Epicurean. | Philosophies of creation
+quiz From which poet do the Ages of Man come? | Hesiod | Homer ;; Virgil ;; Euripides | History runs downhill. | Philosophies of creation
+quiz Who teaches in Book 15 that everything changes? | Pythagoras | Plato ;; Lucretius ;; Tiresias | He says that nothing perishes. | Philosophies of creation
+quiz What keeps happening to order in the poem? | It falls back into chaos | It grows stronger every time ;; It is never disturbed ;; It is protected by Rome | The flood and Phaethon’s fire are examples. | Philosophies of creation
+quiz How many philosophies does Ovid choose? | He does not choose just one | He chooses only the Stoics ;; He chooses only Epicurus ;; He rejects them all openly | He uses several together. | Philosophies of creation
+
+=== I.6
+? Is Ovid teaching the golden mean, or admiring those who dare to break it? Use Phaethon's epitaph and Arachne's tapestry.
+= I think that he does both. Phaethon and Icarus fall because they leave the middle way, so the lesson is there. But the epitaph says that Phaethon “dared all”, and nobody could find a fault in Arachne’s tapestry, so Ovid seems to admire them too.
++ I used Phaethon’s epitaph ;; I used Arachne’s tapestry ;; I made a judgement
+quiz What is hubris? | Arrogance that crosses the line between mortal and god | Fear of the dark and of the sea ;; Loyalty to a friend or guest ;; Skill in making works of art | It risks bringing back chaos. | Hubris and the mean
+quiz What was Phaethon told? | Your fate is mortal | You will be king ;; Stay in the middle ;; Do not look back | He asked for something only a god could do. | Hubris and the mean
+quiz Who was told to take the middle way? | Icarus | Arachne ;; Narcissus ;; Pentheus | He flew too high. | Hubris and the mean
+quiz Who refused to give way to a goddess? | Arachne | Daphne ;; Andromeda ;; Pyrrha | She was proud of her weaving. | Hubris and the mean
+quiz What did Phaethon’s epitaph say? | He dared all | He was a fool ;; He obeyed the gods ;; He flew for ever | This complicates the lesson. | Hubris and the mean
+quiz What did Daedalus’ art make him look like? | A god | A slave ;; A madman ;; A king | The peasants were amazed. | Hubris and the mean
+
+=== I.7
+? Which metamorphoses reveal a person's true nature, and which destroy it?
+= Lycaon’s change reveals his true nature, because he was already as violent as a wolf. Arachne goes on weaving too. But Io and Callisto are destroyed in a way, because their human minds are trapped inside animals that cannot speak.
++ I gave a change that reveals someone’s nature ;; I gave a change that destroys or hides it ;; I explained the difference
+quiz What does metamorphosis test? | If identity lives in the body | If the gods can die ;; If poetry is true ;; If laws are fair | The body changes, but the mind may not. | Continuity through change
+quiz Whose body finally matches his nature? | Lycaon’s | Actaeon’s ;; Io’s ;; Callisto’s | He was already like a wolf. | Continuity through change
+quiz What does Daphne keep? | Her shining beauty | Her voice ;; Her speed ;; Her human hands | She keeps it as a tree. | Continuity through change
+quiz What does Echo keep? | Her voice | Her body ;; Her face ;; Her name only | Everything else fades away. | Continuity through change
+quiz Who has lived as both sexes? | Tiresias | Narcissus ;; Pentheus ;; Phaethon | He spent seven years as a woman. | Continuity through change
+quiz Who is “neither or either”? | Hermaphroditus | Lycaon ;; Medusa ;; Icarus | Two bodies became one. | Continuity through change
+
+=== I.8
+quiz What question do the stories about makers raise? | Who controls the story? | Who is the richest? ;; Who made the world? ;; Who should marry? | Art and power are often in conflict. | Art and authority
+quiz How is Minerva’s art described? | Ordered and didactic | Wild and funny ;; Broken and sad ;; Plain and unfinished | It is like propaganda. | Art and authority
+quiz How is Arachne’s art described? | As an ordered chaos | As a perfect circle ;; As a list of laws ;; As a portrait of Augustus | It shows the gods’ crimes. | Art and authority
+quiz What does Daedalus’ art cost him? | His son | His sight ;; His home ;; His hands | He escaped from Minos. | Art and authority
+quiz Who transforms other people’s words? | Echo | Pan ;; Vulcan ;; Diana | She can be a model for Ovid. | Art and authority
+quiz What happened to the poet himself? | He was sent away by Augustus | He was made a priest ;; He was killed by his rivals ;; He became rich and powerful | His _carmen_ had offended. | Art and authority
+
+=== I.9
+quiz What does _virtus_ mean? | Manly courage | Religious duty ;; Sexual purity ;; Good luck | It was shown in battle. | Virtus under strain
+quiz Which type of poem celebrated _virtus_? | Epic | Comedy ;; Love poetry ;; Letters | Ovid fills his poem with epic heroes. | Virtus under strain
+quiz Who defends Roman manliness and is killed by women? | Pentheus | Cadmus ;; Perseus ;; Meleager | He had opposed Bacchus. | Virtus under strain
+quiz What makes Perseus’ battle hard to believe? | He is not even scratched | He is asleep ;; He has no weapon at all ;; He fights only one man | He kills a thousand men. | Virtus under strain
+quiz At Calydon, who gives the boar its first wound? | A girl | An old king ;; A pair of twins ;; A god | The heroes blunder about. | Virtus under strain
+quiz What follows Cadmus’ victory over the serpent? | A prophecy and a civil war | A wedding and a feast ;; A flood and a fire ;; A journey back to his father | His triumph does not last. | Virtus under strain
+
+=== I.10
+quiz What is Jupiter’s role in divine justice? | He is its guarantor | He is its victim ;; He takes no part in it ;; He laughs at it | He is also the most frequent rapist. | Seeing the patterns
+quiz Whom is Jupiter a model for in the poem? | Augustus | Ovid ;; Virgil ;; Seneca | It links religion with politics. | Seeing the patterns
+quiz What else is a founding story about? | Piety and civil war | Love and weaving ;; Flying and falling ;; Hunger and greed | Cadmus and Thebes are an example. | Seeing the patterns
+quiz What should you look for in the stories? | Where the ideologies meet | Where the names repeat ;; Where the Latin is hardest ;; Where the poem is longest | They rarely appear alone. | Seeing the patterns
+quiz What else can a rape story be about? | Divine justice and political power | Farming and the seasons ;; The history of Greek art ;; The rules of the games | One story can show several ideologies. | Seeing the patterns

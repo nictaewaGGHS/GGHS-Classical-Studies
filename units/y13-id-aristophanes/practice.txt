@@ -1,0 +1,497 @@
+# Ideologies: Aristophanes (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
+# After any change run: python3 tools/unit-pages/build.py units/y13-id-aristophanes
+# Left out while Nic decides: Nothing: no Year 13 facts to check for this topic
+
+=== 0.1
+? If tone of voice can change a line's meaning, what does that do to our confidence about any 'serious' political message?
+= It makes us less confident. A line that looks serious on the page may have been spoken in a silly voice, and we have no stage directions to tell us. So we need other evidence before we call a message serious.
++ I said that a line may have been spoken as a joke ;; I said that we can’t hear the tone now ;; I said what this means for us
+quiz What was the _mēkhanē_? | A crane for flying actors | A wheeled platform ;; A painted mask ;; A water clock | It moved actors through the air. | A play is more than just a text
+quiz What was the _ekkyklema_? | A wheeled platform | A singing chorus ;; A comic costume ;; A judge’s urn | It was part of the stage equipment. | A play is more than just a text
+quiz For how many performances did Aristophanes write each play? | One | Ten ;; A hundred ;; One every week | It was for a particular day in Athens. | A play is more than just a text
+quiz What do ancient plays not have? | Stage directions | Characters ;; Jokes ;; A chorus | We have to work out the action. | A play is more than just a text
+quiz How much of Aristophanes’ work do we have? | About a quarter | All of it ;; About a half ;; Only one play | We have almost nothing by his rivals. | Paul Cartledge
+quiz What does Cartledge say about using only the text? | It is badly misleading | It is the safest method ;; It is what Athenians did ;; It is easier in Greek | The music, costumes and sense of occasion are gone. | Paul Cartledge
+quiz What does the booklet say about our understanding? | It is imperfect, not nothing | It is complete ;; It is pointless to try ;; It is better than the Athenians’ | We can still find some insight. | A play is more than just a text
+
+=== 0.2
+? Why might it matter for politics that the comic contest was judged by citizens drawn by lot from the ten tribes?
+= It made the contest part of democracy. Ordinary citizens from every tribe were chosen by chance, so no rich or powerful group controlled the result, and poets had to please the people.
++ I said that ordinary citizens judged ;; I mentioned chance or fairness ;; I said how it affected the poets
+? Which group in the audience would most enjoy jokes against a new, low-born politician? Which would enjoy jokes against the rich?
+= Rich and well-born citizens, and people who liked the old kind of leader, would enjoy jokes against a new, low-born politician. Poorer citizens would enjoy jokes against the rich.
++ I named a group for the first kind of joke ;; I named a group for the second kind
+quiz At whose festivals were the plays staged? | Dionysus’ | Zeus’ ;; Athena’s ;; Apollo’s | They were the City Dionysia and the Lenaia. | A democratic festival
+quiz How many comedies usually competed? | Five | Two ;; Ten ;; Twenty | The Arkhon chose the plays for the Dionysia. | A democratic festival
+quiz How were the ten judges chosen? | By drawing names from urns | By the poets ;; By a vote of the actors ;; By their wealth | There was one from each tribe. | A democratic festival
+quiz What did it mean to “ask for a chorus”? | To apply to put on a play | To complain about a play ;; To hire a singing teacher ;; To vote for the winner | A poet had to ask the Arkhon. | A democratic festival
+quiz Whom did Aristophanes blame when _Clouds_ lost? | The audience | The judges ;; The actors ;; Socrates | He says so in _Wasps_. | A democratic festival
+quiz Who made up most of the audience? | Adult male citizens | Slaves ;; Foreign visitors ;; Farmers’ children | The poor and country people were fewer. | So what?
+quiz How did the audience show their feelings? | They booed and drummed with their heels | They sat in complete silence ;; They threw down their votes ;; They sang with the actors | They applauded and hissed too. | Paul Cartledge
+
+=== 0.3
+? If comedy mocked everyone, how can we tell which targets Aristophanes really disliked?
+= We can look for targets that he attacks again and again, with serious charges and in many plays. Kleon is attacked in this way. But mockery alone is not proof, because comedy was expected to make fun of everybody.
++ I said to look for repeated attacks ;; I gave an example ;; I said that mockery alone is not proof
+quiz Who was mocked for throwing away his shield? | Kleonymos | Nikias ;; Dikaiopolis ;; Euripides | The story may not be true. | Obscenity, ridicule and the gods
+quiz Why is the story about the shield doubtful? | It was a serious offence | Shields were too heavy to throw ;; He had never been a citizen ;; Nobody else mentions shields | He could not have got away with it. | Obscenity, ridicule and the gods
+quiz How is Dionysos shown in comedy? | As cowardly | As cruel ;; As wise ;; As silent | He is pretentious as well. | Obscenity, ridicule and the gods
+quiz How is Herakles shown in comedy? | As greedy and stupid | As shy and clever ;; As old and ill ;; As calm and fair | Even heroes could be laughed at. | Obscenity, ridicule and the gods
+quiz Why were jokes about the gods not blasphemy? | The gods were part of the world | Nobody believed in the gods ;; The priests wrote the jokes ;; They were told in secret | Comedy was the place to laugh at everything. | Obscenity, ridicule and the gods
+quiz What was comedy expected to do? | Break the rules | Teach the law ;; Praise the rich ;; Tell true stories | Rude jokes were part of it. | Obscenity, ridicule and the gods
+
+=== 0.4
+? Find one line in this booklet where the chorus claims to teach the city. Is it serious, ironic or both?
+= “We, the sacred chorus, have a duty to the citizens: we should offer good advice and teaching” from _Frogs_. I think that it is both: it is a grand claim made in a comedy, but real advice about the city follows it.
++ I gave a line ;; I said if it is serious, ironic or both ;; I gave a reason
+? What does the chorus claim the poet has done for the city? Is the claim serious, ironic or both?
+= It claims that he has taught the Athenians not to be fooled by the flattery of foreigners. It is probably both serious and ironic, because it comes just after saying that he never boasts.
++ I said what he has done for the city ;; I judged the tone ;; I gave a reason
+? If Heath is right, what can the plays still tell us about Athenian political ideology?
+= They can show what most Athenians thought, laughed at and took for granted. A joke only works if the audience knows and shares the idea behind it.
++ I said that they show the audience’s ideas ;; I explained how jokes show this
+? Which camp do you find more convincing so far? Give one reason.
+= _If you chose the “message” camp:_ he attacks the same people for years, and Kleon took him to court. _If you chose the “no message” camp:_ his job was to win a prize by making people laugh, so we can’t know his own views.
++ I chose a camp ;; I gave a reason
+? Does Horsemen, where Dēmos himself is a foolish old man, prove the Old Oligarch wrong?
+= It seems to, because Dēmos stands for the people and is made to look foolish, and the play won first prize. But he says that he only pretends, and he is young and wise again at the end, so the insult is softened.
++ I said how it seems to prove him wrong ;; I gave a point on the other side
+quiz What does Heath call politics? | The material of comedy | The enemy of comedy ;; The aim of comedy ;; The prize of comedy | He thinks that the plays had no political aim. | Malcolm Heath and A. W. Gomme
+quiz What does Halliwell stress? | The festival setting | The poet’s private letters ;; The size of the theatre ;; The poet’s old age | The festival gave a licence for free speech. | Stephen Halliwell
+quiz Who calls Aristophanes a man of vigorous conservative views? | Ste. Croix | Heath ;; Halliwell ;; Gomme | He belongs to the “message” camp. | G. E. M. de Ste. Croix and Douglas MacDowell
+quiz What was Aristophanes’ achievement, for MacDowell? | Good advice and entertainment together | Ending the war with Sparta ;; Writing without any jokes ;; Pleasing only the rich | He never stopped entertaining. | G. E. M. de Ste. Croix and Douglas MacDowell
+quiz What does Henderson call the comic poets? | The intellectuals of the _dēmos_ | The servants of the rich ;; The enemies of the gods ;; The spies of Sparta | They argued about the big issues. | Jeffrey Henderson
+quiz What did the Old Oligarch say was not allowed? | Mocking the people | Mocking the rich ;; Mocking the gods ;; Mocking the war | Individuals could be mocked. | The Old Oligarch
+quiz How long was Aristophanes’ career? | About forty years | About five years ;; About ten years ;; About eighty years | His views may have changed. | The big problem
+
+=== 0.5
+? Put the six ideologies below in order from most to least popular with a mass audience of citizens. Justify your top choice.
+= _For example:_ I would put democracy at the top, because most of the audience were citizens who gained power and pay from it. Oligarchy would be at the bottom, because it would take away their vote.
++ I put the ideologies in order ;; I gave a reason for my top choice
+quiz What does a political ideology say? | Who should rule and how | How to write a comedy ;; What the stars are made of ;; Which foods to eat | It also says what the city is for. | Ideology
+quiz During which war were the plays written? | The Peloponnesian War | The Trojan War ;; The Persian Wars ;; The Punic Wars | They date from 425 to 405 BCE. | Ideology
+quiz What happened in 411 and in 404? | Oligarchs overthrew the democracy | Persia captured Athens ;; Women won the vote ;; The theatres were closed | Democracy was under great pressure. | Ideology
+quiz What was comedy a place for? | Public argument about beliefs | Secret meetings of oligarchs ;; Training young soldiers ;; Choosing new generals | Beliefs were tested on stage. | Ideology
+quiz What kinds of belief system does the standard name? | Religious, philosophical and political | Ancient, modern and future ;; Greek, Roman and Persian ;; Rich, middle and poor | All three are ideologies. | Ideology
+
+=== 1.1
+? What does the red-painted rope tell us about the gap between democratic ideology and democratic practice?
+= In theory every citizen wanted to take part. In practice some had to be rounded up with a rope and fined, so many people did not think it was worth their time.
++ I explained the ideal ;; I explained what the rope shows
+? Dikaiopolis finds the Pnyx empty. How does this scene answer Perikles' ideal?
+= Perikles says that a citizen who takes no part is useless. The empty Pnyx suggests that many Athenians were just that, and even the officials were late.
++ I used Perikles’ words or idea ;; I compared them with the empty Pnyx
+? Who is being mocked here: the envoys, the Assembly that sent them, or the citizens who pay for them?
+= All three. The envoys enjoy luxury and call it hardship. But the Assembly sent them and did not check, and the citizens go on paying while they sleep on rubbish.
++ I said how the envoys are mocked ;; I said how the Assembly or citizens are mocked too
+? What complaint about elections and fairness is hidden inside the insult?
+= He says that “three cuckoos” elected Lamakhos, so few people came to vote and the result was not fair. The good jobs with pay go to young men like him, while old men do the fighting.
++ I explained the “three cuckoos” ;; I explained the unfair jobs
+quiz Where did the Assembly meet? | On the Pnyx | On the Akropolis ;; In the theatre ;; In the harbour | It was a hillside. | An empty Pnyx
+quiz What was on the rope? | Red paint | Small bells ;; Wet clay ;; Sharp hooks | Anyone who was marked was fined. | An empty Pnyx
+quiz What does the name Dikaiopolis mean? | Just City | Great Fighter ;; Grape Harvester ;; Love-Kleon | He is the hero of _Akharnians_. | Akharnians (425 BCE)
+quiz For how long had the envoys been away? | Eleven years | Three days ;; Two months ;; Fifty years | They were on full pay. | Envoys and 'three cuckoos'
+quiz What did Perikles say about democracy? | It favours the many, not the few | It favours the brave, not the weak ;; It favours the old, not the young ;; It favours the city, not the country | This was the official ideal. | The ideal: Perikles' Funeral Oration
+quiz Who had not come to the meeting, even though they ran it? | The Prytaneis | The Horsemen ;; The jurors ;; The generals | They were still in the Agora. | The Pnyx is deserted
+quiz What did the old man get while the envoys were in comfort? | A bed in the rubbish | A seat in the Council ;; A share of the gold ;; A house in Thrace | He had been guarding the walls. | The envoys' hardships
+
+=== 1.2
+? Why is it significant that the sovereign people are shown as a slave-owner, and the politicians as his slaves?
+= It says that the people are the real masters, and politicians should serve them. But the joke is that the slaves trick and control their master, so the people’s power is weaker than it looks.
++ I said that the people are the masters ;; I said that politicians should serve them ;; I said that the slaves trick the master
+quiz Whom does Dēmos stand for? | The people of Athens | The city’s generals ;; The king of Sparta ;; The rich landowners | He is the citizens meeting on the Pnyx. | Dēmos personified
+quiz What is Dēmos like? | Bad-tempered and hard of hearing | Young and generous ;; Silent and afraid ;; Rich and well dressed | He is an old countryman. | Meet the master
+quiz Who are the slaves of Dēmos? | The politicians | The farmers ;; The allies ;; The jurors | They serve and flatter him. | Dēmos personified
+quiz What news made the Council forget about peace? | Sprats were cheap | Kleon was dead ;; Sparta had attacked ;; The theatre was open | They cared more about their dinner. | Sprats are cheap!
+quiz What did the Sausage-seller buy to win over the Council? | Coriander | Sausages ;; New cloaks ;; Olive oil | It cost him one obol. | Sprats are cheap!
+quiz How were members of the Council chosen? | By lot | By the generals ;; By their fathers ;; By their wealth | They were ordinary citizens. | A Council for sale
+quiz What happens to Dēmos at the end? | He is boiled and becomes young | He is driven out of his house ;; He sells his slaves ;; He goes to live in Sparta | He is like he was in the Persian Wars. | A Council for sale
+quiz Which two faults does he lose? | Being gullible and misusing money | Being greedy and lazy ;; Being angry and cruel ;; Being old and deaf | He paid jurors when he should have paid for warships. | A Council for sale
+
+=== 1.3
+? Which features of the courts were most democratic? Which could be abused?
+= Ordinary citizens volunteered, juries were large, both sides had the same time, and the jurors voted. But with no judge and no discussion, a clever speaker could mislead them, and poor men might depend on the pay.
++ I gave a democratic feature ;; I gave a second one ;; I gave something that could be abused
+? Why does Philokleon love jury service? What does this suggest about power in a democracy?
+= He loves the feeling of power, because rich and important men beg him as if he were a god. It suggests that democracy gives ordinary men real power, but that they can enjoy it for the wrong reasons.
++ I said that he loves power ;; I mentioned the begging or flattery ;; I said what this suggests about democracy
+? Write one sentence summarising Aristophanes' view of the courts in Wasps.
+= The courts themselves are not wrong, but the poor old jurors are misled and badly paid by dishonest politicians.
++ I said that the courts are not the target ;; I said that politicians mislead or use the jurors
+quiz What does the name Philokleon mean? | Love-Kleon | Loathe-Kleon ;; Old-Kleon ;; Son-of-Kleon | His son’s name means the opposite. | Jurophilia
+quiz What is Philokleon’s “disease”? | A passion for judging | A fear of wasps ;; A love of drinking ;; A hatred of cheese | He can’t sleep for thinking of the courts. | Jurophilia
+quiz How much were jurors paid a day? | Three obols | One talent ;; Ten drachmas ;; Nothing | It was very little. | Jurophilia
+quiz How did jurors vote? | With pebbles in urns | By raising their hands ;; By shouting ;; By writing on pots | They did not discuss the case. | Jurophilia
+quiz What did the old juror’s son ask for? | Dried figs | A new cloak ;; A spear ;; Honey cakes | His father could not afford them. | A juror's pittance
+quiz What do the jurors look like under their cloaks? | Wasps | Dogs ;; Birds ;; Frogs | Their votes can sting. | Who were the jurors?
+quiz Why did old men serve as jurors? | They had time and needed the money | They were forced by law ;; They were better at speaking ;; They were all rich | There was no old-age pension. | Who were the jurors?
+quiz What do accused men bring to win pity? | Their children | Their dogs ;; Gifts of wine ;; Their old shields | They roll them out one by one. | The power of a juror
+
+=== 1.4
+quiz What do the jurors accuse Bdelykleon of? | Wanting to be a tyrant | Stealing a cheese ;; Running away from battle ;; Mocking the gods | He only wants to help his father. | Everything is tyranny!
+quiz Why does his long hair make them suspicious? | Spartans had long hair | Slaves had long hair ;; Priests had long hair ;; Women had long hair | So he must be on the enemy’s side. | Everything is tyranny!
+quiz Who was the last tyrant of Athens? | Hippias | Perikles ;; Kleon ;; Solon | He had been driven out about ninety years earlier. | Everything is tyranny!
+quiz What does he say is as cheap as fish? | The word “tyranny” | A juror’s vote ;; A seat in the theatre ;; The promise of peace | Everyone was using it. | As cheap as kippers
+quiz At whom is the joke really aimed? | Kleon | Hippias ;; The Spartans ;; The fishmongers | He spread absurd accusations. | Everything is tyranny!
+quiz What happened eleven years later? | Oligarchs overthrew the democracy | Kleon became a king ;; Sparta gave up the war ;; Tyranny was made legal | So the fear was not empty. | Inverted snobbery
+quiz Who else made accusations of tyranny? | Fishmongers and grocers | Actors and poets ;; Envoys and generals ;; Farmers and sailors | They accused anyone who wanted something fancy. | Inverted snobbery
+
+=== 2.1
+? Why would an aristocratic elite feel threatened by a leather-seller who could win the crowd?
+= Leaders had always come from old, educated families. If a tradesman could win the people with a loud new style, birth and education no longer mattered, and the elite could lose its power.
++ I said that leaders used to be aristocrats ;; I said that the elite could lose its power
+? Find a line in Horsemen where Paphlagon claims to love or protect Dēmos.
+= Paphlagon “bowed down before the master and fawned and cringed and flattered”. He behaves as if he loves Dēmos, so that he can control him.
++ I gave a line or a moment ;; I said how it shows him acting as the people’s friend
+? Which of these four charges would most worry an Athenian democrat? Why?
+= _For example:_ deceiving the people through flattery, because in a democracy the people make the decisions. If they are fooled, the whole city goes wrong.
++ I chose a charge ;; I said why it matters in a democracy
+quiz What was Kleon’s family business? | Leather | Wine ;; Sausages ;; Shipping | He did not come from an old noble family. | A new kind of politician
+quiz What did Kleon do when he spoke? | He shouted and strode about | He kept his hands in his cloak ;; He read from a scroll ;; He sang | It was a new style. | A new kind of politician
+quiz How many prisoners did he bring from Pylos? | 292 | 29 ;; 1,000 ;; 5,000 | It took less than twenty days. | A new kind of politician
+quiz Who calls Kleon the most violent of the citizens? | Thucydides | Aristotle ;; Plutarch ;; Euripides | He did not like Kleon. | Thucydides on Kleon
+quiz What is Paphlagon? | A new slave in the house of Dēmos | A Spartan general ;; A priest of Athena ;; A seller of birds | He stands for Kleon. | The new slave
+quiz What does the “Spartan cake” stand for? | The victory at Pylos | A peace treaty ;; The jurors’ pay ;; The grain supply | Kleon took the credit for it. | Decoding the allegory
+quiz As what did Kleon present himself, for Connor? | The friend of the _dēmos_ | The enemy of Persia ;; The son of a god ;; The leader of the rich | He gave up his old friends. | W. R. Connor
+quiz Who are the two beaten slaves probably? | Demosthenes and Nikias | Perikles and Alkibiades ;; Aeschylus and Euripides ;; Lamakhos and Brasidas | They were real generals. | Decoding the allegory
+
+=== 2.2
+? What does the sequence of 'sellers' suggest about how Athenian leadership had changed since Perikles?
+= It suggests a decline. After Perikles, leaders came from trade and not from noble families, and each one was worse than the last. It is a snobbish view, but it does record a real change.
++ I said that the new leaders were in trade ;; I said that it shows a decline ;; I commented on the bias
+? Can a play written from the elite point of view win first prize in front of a mass democratic audience? What does that tell us?
+= Yes, because it did win. It suggests that the people could laugh at themselves and at leaders whom they voted for, and that ordinary citizens enjoyed attacks on Kleon too.
++ I said that it did win ;; I said what this shows about the audience
+? Use the Sausage-seller's 'qualifications' to support or challenge Sommerstein.
+= They support him. The Sausage-seller is chosen because he is ignorant, loud and low-born, and these are said to be what every demagogue needs. So the attack is on the whole style, and not just on Kleon.
++ I gave a qualification ;; I said that it applies to all demagogues ;; I linked it to Sommerstein
+quiz What did the oracle predict? | A series of sellers would lead Athens | A great plague would strike ;; Kleon would live for ever ;; Sparta would win the war | The last one was a sausage-seller. | Only a worse man can beat him
+quiz Why is the Sausage-seller right for the job? | He is even worse than Paphlagon | He is honest and kind ;; He is a trained soldier ;; He is a famous speaker | That is the comic logic. | Only a worse man can beat him
+quiz What must a politician not have? | Education and good character | A loud voice ;; Low birth ;; Agora manners | He must be “ignorant and loathsome”. | Qualified for politics
+quiz What is the cook’s trick? | Adding sweet words | Burning the meat ;; Hiding the bill ;; Using old bread | It wins the people over. | The cook's trick
+quiz Who were the Horsemen? | Rich young citizens | Hired foreign soldiers ;; Poor farmers ;; Spartan prisoners | They provided their own horses. | Who supports the Sausage-seller?
+quiz Why did they support the Sausage-seller? | They hated Kleon | They liked his sausages ;; He was their cousin ;; He paid them | They would back anyone against him. | Who supports the Sausage-seller?
+quiz From whose point of view is the play told? | The elite’s | The slaves’ ;; The allies’ ;; The women’s | The Horsemen are the heroes. | Who supports the Sausage-seller?
+
+=== 2.3
+? Why use dogs, cheese and a kitchen court to attack a real politician? What does the allegory let Aristophanes say safely?
+= It makes the powerful Kleon look small and silly, because he is only a greedy dog. The allegory lets Aristophanes accuse him of taking bribes without saying so directly.
++ I said that it makes Kleon look silly ;; I said that it hides the attack in a joke ;; I gave a detail, such as the cheese
+? Does this passage support Rosen or his critics?
+= _For example:_ it helps his critics, because he describes how Kleon attacked him and how people laughed. That sounds like a real quarrel. But he turns it into a joke too, so Rosen could still call it a pose.
++ I used the passage ;; I said which side it supports ;; I gave a point for the other side
+quiz According to Bdelykleon, why do politicians keep jurors poor? | To train them to obey | To save money for the war ;; To make them work harder ;; To please the gods | They know who their tamer is. | Who's your tamer?
+quiz What had the dog stolen? | A Sicilian cheese | A string of sausages ;; A Spartan cake ;; A silver cup | It hints at a general in Sicily. | The trial of the dog
+quiz Whom does the prosecuting dog stand for? | Kleon | Lakhes ;; Philokleon ;; Nikias | He comes from the same deme. | The trial of the dog
+quiz What had Kleon called himself? | The watch-dog of Athens | The father of the city ;; The lion of Greece ;; The friend of Sparta | Aristophanes turns this against him. | The trial of the dog
+quiz What does MacDowell think _Wasps_ attacks? | Kleon’s use of the jurors | The laws of Athens ;; The jurors’ old age ;; The size of juries | He sees sympathy for the old men. | Douglas MacDowell
+quiz What does Rosen warn about the quarrel with Kleon? | It may be a literary pose | It was written by a rival ;; It started after Kleon’s death ;; It was really about money | Abuse was a comic convention. | Ralph Rosen
+quiz What did people want to know when Kleon attacked the poet? | If he would make a joke | If he would leave Athens ;; If he would fight back ;; If he would say sorry | They laughed at him. | The poet's war with Kleon
+
+=== 2.4
+? Why would mocking Athens in front of the allies be more dangerous than mocking it in front of Athenians?
+= The allies paid tribute and might rebel. If they heard that Athens treated them like slaves, it could make them angry and make Athens look weak. Among Athenians it was only a family joke.
++ I said that the allies could be angered or rebel ;; I said that it was safer among Athenians
+? What does this passage reveal about the risks of political comedy in a democracy?
+= A poet could be brought before the Council by a powerful man whom he had mocked. Free speech existed, but it did not protect him completely.
++ I said what happened to him ;; I said that free speech had limits
+quiz What does _parrhēsia_ mean? | Speaking frankly | Voting in secret ;; Serving in the fleet ;; Telling lies | Athenians were proud of it. | Parrhēsia
+quiz Which lost play got Aristophanes into trouble? | _Babylonians_ | _Clouds_ ;; _Frogs_ ;; _Peace_ | It was performed in 426. | Parrhēsia
+quiz How did it seem to show the allies? | As slaves of Athens | As friends of Persia ;; As wise old men ;; As a flock of birds | Foreign visitors were watching. | Parrhēsia
+quiz Before whom did Kleon bring the poet? | The Council | The Spartans ;; The priests ;; The generals | He “nearly drowned” in lies. | Dragged before the Council
+quiz Why was the Lenaia safer? | No foreigners were there | There were no judges ;; Kleon was away ;; It was held at night | It was in January. | Parrhēsia
+quiz What was passed, at least for a time, around 440? | A decree to limit comic abuse | A law against all plays ;; A tax on actors ;; A prize for tragedies | Free speech had its limits. | Parrhēsia
+
+=== 3.1
+? Why would an argument from economics persuade a farmer audience more than an argument from beauty or morality?
+= Farmers had lost their crops and had to pay for things that they used to grow. Money and food touch their daily lives, so it is an argument that they feel directly.
++ I mentioned losing crops or buying food ;; I said why this would persuade farmers
+? Is a private peace a solution, or a selfish escape? What does it say about the individual and the city?
+= It is both. It works for him, but the rest of the city is still at war, so it is selfish. It also suggests that when the city fails its citizens, a man may put himself first.
++ I said how it is a solution ;; I said how it is selfish ;; I commented on the individual and the city
+? List the 'causes' in order. Which is serious and which is absurd? Why mix them?
+= Informers seize Megarian goods, drunk young men steal a woman from Megara, the Megarians steal two in return, and Perikles bans them from the markets. The ban is serious and the women are absurd. Mixing them makes a great war look petty.
++ I gave the causes in order ;; I said which is serious ;; I said what mixing them does
+? How far does Dikaiopolis' speech agree with Thucydides?
+= They both name the Megarian decree and Sparta’s request to cancel it. But Thucydides thinks that the real cause was Spartan fear of Athenian power, and he has no stolen women.
++ I gave something that they agree on ;; I gave a difference
+? What ideology is implied by showing ordinary people on both sides as victims of their leaders?
+= It suggests that ordinary people on both sides have more in common with each other than with their leaders. Wars are made by bad leaders, and the poor pay for them.
++ I said that ordinary people share the same suffering ;; I said that leaders are to blame
+quiz Why did Athenians leave the countryside? | To be safe inside the walls | To work in the theatre ;; To avoid a flood ;; To sell their farms | Perikles relied on the navy. | The effects of war
+quiz What did country people never say, in the hero’s memory? | “Buy!” | “Fight!” ;; “Vote!” ;; “Run!” | His land gave him everything. | No buy-man there!
+quiz In what form do the peace treaties arrive? | Wine | Bread ;; Coins ;; Scrolls | He likes the thirty-year one best. | A private peace
+quiz Which tragic hero does Dikaiopolis copy? | Telephos | Oedipus ;; Ajax ;; Orestes | He borrows his rags from Euripides. | Dressed as a tragic hero
+quiz What is his “hostage”? | A basket of charcoal | A baby ;; A pig ;; A Spartan shield | Charcoal was Akharnai’s product. | Dressed as a tragic hero
+quiz What does Lamakhos stand for? | Militarism | Honest farming ;; New ideas ;; Free trade | He has a huge crest and a Gorgon shield. | Lamakhos, militarism and the Megarian
+quiz What does the starving Megarian sell? | His daughters dressed as pigs | His last fishing boat ;; Stolen olive trees ;; Rabbits and cucumbers | We feel sorry for an enemy. | Lamakhos, militarism and the Megarian
+quiz What does Forrest say about the speech on the war? | It is parody from start to finish | It is the best history of the war ;; It was written by Euripides ;; It was never performed | MacDowell disagrees. | W. G. Forrest (1963) and Douglas MacDowell (1995)
+
+=== 3.2
+? Why is the hero of Peace, like Dikaiopolis, a farmer?
+= Farmers suffered most from the war, because their land was ruined. They also stood for honest work, so a farmer who wants peace seems like the voice of ordinary people.
++ I said that farmers suffered in the war ;; I said what a farmer stands for
+? Which Greek groups pull badly or not at all? What does the scene say about Panhellenism?
+= The Boiotians do not pull properly, the Argives laugh and make money from both sides, and Lamakhos gets in the way. It shows that Greek unity is a good idea, but the cities put their own interests first.
++ I named two groups ;; I said what this shows about Greek unity
+? Who is invited to rescue Peace? Who is the enemy? What kind of community does this imagine?
+= Farmers, merchants, builders, foreigners and islanders are invited. The enemies are the warmongers in crimson cloaks. It imagines a community of all Greeks who work, not divided by city or class.
++ I said who is invited ;; I named the enemy ;; I described the community
+? How does this explanation differ from Akharnians? What does it blame: one man, or the city's love of lawsuits?
+= In _Akharnians_ it was stolen women, but here Pheidias was in trouble over money and Perikles was afraid of being tried too. It blames both: one man’s fear, and the city’s love of lawsuits.
++ I explained the new cause ;; I compared it with _Akharnians_ ;; I said who is blamed
+? Is the ideology of these plays 'pacifist', or simply in favour of a good peace for Athens?
+= _For example:_ it is in favour of a good peace, and not pacifist. The hero wants to end a petty and costly war, but nobody says that all war is wrong, and the men of Marathon are admired.
++ I chose one ;; I gave a reason
+quiz How does Trygaios get to heaven? | On a dung beetle | On an eagle ;; By a ladder ;; In a chariot | It is a parody of Euripides. | Context
+quiz Where is Peace being kept? | In a cave | In a jar ;; On an island ;; In a temple | War has put her there. | War's mortar
+quiz What does War want to grind up? | The Greek cities | The gods ;; The farmers’ corn ;; Stolen weapons | He has a giant mortar. | War's mortar
+quiz Which two men were the lost “pestles”? | Kleon and Brasidas | Nikias and Perikles ;; Lamakhos and Hermes ;; Pheidias and Zeus | Both had died at Amphipolis. | War's mortar
+quiz Who pull Peace out in the end? | The farmers | The Spartans ;; The generals ;; The gods | They do it on their own. | War's mortar
+quiz What can an unsold breastplate be used for? | A chamber pot | A cooking pan ;; A flower pot ;; A bird bath | Trygaios is joking with an arms-dealer. | Who profits from war?
+quiz What did Hermes say the spark of the war was? | The Megarian decree | A stolen ship ;; A bad harvest ;; The death of Kleon | Perikles lit a small fire. | A tiny spark
+
+=== 3.3
+? How does the joke depend on the audience's assumptions about women?
+= Kaloniki says that women only sit around looking pretty, and the audience would expect that. The joke is that Lysistrata agrees, and will use exactly this to save Greece.
++ I said what the audience expected of women ;; I said how Lysistrata uses it
+? Why is seizing the Akropolis both a political and a religious act?
+= The Akropolis held the city’s money, so the women now control the war. It was also Athena’s sacred place, so they act under the protection of the goddess.
++ I gave the political reason ;; I gave the religious reason
+? Peisandros was a leader of the oligarchic coup of 411. Why might this joke have had a sharp edge in that year?
+= In 411 Peisandros was working to overthrow the democracy. A joke that he stole public money during the war would make people laugh nervously, because he was dangerous.
++ I said what Peisandros was doing ;; I said why the joke was risky or sharp
+? Lysistrata quotes Iliad 6. How does she turn the Homeric ideology of war upside down?
+= Hektor tells his wife that war is men’s business. Lysistrata shows that the men have made a mess of it, so now it must be women’s business.
++ I explained Hektor’s line ;; I said how she reverses it
+? What does the wool image suggest about the relationship between the household (oikos) and the city (polis)?
+= It suggests that the city can be run like a home. Women untangle wool with patience, and problems between states can be untangled in the same way with embassies.
++ I explained the wool image ;; I linked the household and the city
+? Why make the Proboulos, an emergency official appointed after Sicily, the butt of the joke?
+= The Probouloi were chosen because they were old and wise, and the city could not cope. If one of them is beaten by a woman and dressed like one, even the emergency leaders look useless.
++ I said who they were ;; I said what mocking him suggests
+? Does Foley's reading make Lysistrata a radical play or a conservative one?
+= It makes it more conservative. The women do not want to rule for ever; they want to protect the family and go back to normal life. But the picture of women taking control was still surprising.
++ I chose radical or conservative ;; I explained it with Foley’s idea
+? What is Panhellenism? Which ideas in this speech would also appeal to an Athenian conservative?
+= Panhellenism is the idea that all Greeks belong together. She says that they share altars and festivals, and should fight barbarians and not each other. A conservative would like the religion and the memory of the Persian Wars.
++ I explained Panhellenism ;; I gave an idea from the speech ;; I linked it to a conservative
+quiz What are the two plots in the play? | A sex-strike and seizing the Akropolis | A trial and a feast ;; A flight to heaven and a wedding ;; A sea battle and a truce | Together they stop the war. | Two plots
+quiz Why was the Akropolis important to the war? | The money was kept there | The ships were built there ;; The soldiers slept there ;; The enemy lived there | It was the treasury. | The Akropolis
+quiz Which Spartan woman joins the plan? | Lampito | Myrrhine ;; Kaloniki ;; Lysimache | She points out a problem. | Two plots
+quiz What do the women do as girls, according to the chorus? | Serve in religious ceremonies | Train as soldiers ;; Speak in the Assembly ;; Work in the mines | So they already serve the city. | Women and the city's religion
+quiz Who was Lysimache? | The real priestess of Athena | The actor who played Lysistrata ;; Aristophanes’ wife ;; A queen of Sparta | Lewis noticed that the names are alike. | Helene Foley and D. M. Lewis
+quiz What does Taaffe remind us about the women on stage? | They were played by men | They were all slaves ;; They sang in Spartan ;; They never spoke | The audience was male too. | Laura McClure and Lauren Taaffe
+quiz How does the play end? | With feasting and dancing | With a new law ;; With a battle ;; With a trial | No practical plan follows. | Reconciliation
+
+=== 4.1
+? Why would it be hard for a poor Athenian citizen to oppose the Empire?
+= The tribute paid for the fleet and for public pay, which gave poor citizens work and let them take part in politics. Without the Empire they would lose money and power.
++ I mentioned pay or work ;; I said what they would lose
+? Compare Kleon's view of empire with Bdelykleon's in Wasps. What do they agree on?
+= They agree that Athens should keep the Empire and that the cities should pay. They only disagree about how: Kleon wants fear, and Bdelykleon wants the money to go to ordinary citizens.
++ I said what they agree on ;; I gave a difference
+? Who does Bdelykleon think should benefit from the Empire? Who does he leave out entirely?
+= He thinks that ordinary Athenian citizens should benefit, because they rowed and fought for it. He leaves out the allies who pay the tribute, and slaves and foreigners.
++ I said who should benefit ;; I said who is left out
+? Why might the Inspector scene be a comment on Athenian imperialism in 414, the year of the Sicilian Expedition?
+= Athens was trying to conquer Sicily. The new city has only just been founded and officials arrive to control it, so the joke is that Athens can’t leave anybody alone.
++ I mentioned Sicily or Athens’ ambition ;; I explained the joke about the officials
+? How does this informer profit from the Empire? Why is the shovel line a jab at a whole class of men?
+= He flies round the allied cities and brings lawsuits against people, which must be tried in Athens. The line about the shovel says that men like him are too lazy for honest work.
++ I explained how he makes money ;; I explained the joke about the shovel
+? Which reading fits the Inspector and Decree-seller scenes better?
+= _For example:_ Dunbar’s reading fits better, because these scenes mock Athenian officials in general and don’t need Peisetairos to be Alkibiades. But the talk of empire could still remind people of him.
++ I chose a reading ;; I gave a reason from the scenes
+quiz What was _phoros_? | Tribute paid by the allies | A juror’s wage ;; A tax on farmers ;; A gift to the gods | It went to Athens. | A city that lived on tribute
+quiz What had become an Athenian empire? | The Delian League | The Thirty ;; The League of Corinth ;; The Mytilene pact | It had been formed against Persia. | A city that lived on tribute
+quiz What does Kleon call the empire in Thucydides? | A despotism | A friendship ;; A mistake ;; A gift | He wants to rule by fear. | Kleon on empire
+quiz About how much came in each year, says Bdelykleon? | 2,000 talents | 20 talents ;; 150 talents ;; 50,000 talents | Only 150 went on jurors’ pay. | Reading Bdelykleon's speech
+quiz Where does the rest of the money go? | To the politicians | To the temples ;; To Sparta ;; To the farmers | They take bribes from the cities too. | Reading Bdelykleon's speech
+quiz What does Aristophanes never say? | That the Empire is wrong | That politicians take bribes ;; That jurors are badly paid ;; That officials are bullies | He complains about who gets the money. | A city that lived on tribute
+quiz What does Peisetairos do to the Inspector? | He beats him away | He gives him a job ;; He turns him into a bird ;; He pays the tribute | The Decree-seller is treated the same. | Inspector and decree-seller
+
+=== 4.2
+? Which of these two speakers sounds most like Paphlagon in Horsemen? Which sounds most like Bdelykleon in Wasps?
+= Kleon sounds like Paphlagon, because he is violent and plays on the crowd’s feelings. Diodotus sounds more like Bdelykleon, because he uses calm arguments and figures about what is good for the citizens.
++ I matched one speaker with a reason ;; I matched the other with a reason
+? Find a scene in Horsemen or Wasps that makes the same complaint about the dēmos.
+= In _Wasps_, Bdelykleon tells the jurors that politicians train them like dogs with speeches. In _Horsemen_, Dēmos is won over by flattery and small gifts. Both say that the people are easily led by words.
++ I named a scene ;; I said how it shows the people being led by words
+? Is Diodotus' argument more or less 'moral' than Kleon's? Why does Thucydides give him the last word?
+= In one way it is less moral, because he talks only about what is useful and not about what is right. But it saves thousands of lives. Thucydides may give him the last word because calm reason defeats anger.
++ I said that he argues from self-interest ;; I judged if it is more or less moral ;; I suggested why he speaks last
+quiz Where was Mytilene? | On Lesbos | In Sicily ;; In Attica ;; In Thrace | It revolted in 428. | The Mytilene debate
+quiz What did the Assembly first decide? | To kill the men and enslave the rest | To send money and food ;; To let the city go free ;; To move the people to Athens | It changed its mind the next day. | The Mytilene debate
+quiz What does Kleon think holds an empire together? | Fear | Friendship ;; Trade ;; Religion | He wanted to keep the first decision. | The Mytilene debate
+quiz What does Kleon say Athenians treat speeches as? | A show | A prayer ;; A duty ;; A battle | They are “slaves to the pleasure of the ear”. | Kleon on the Assembly
+quiz What is ironic about Kleon’s complaint? | He is the most persuasive speaker | He never came to the Assembly ;; He had been born in Lesbos ;; He could not read | He attacks people for being persuaded. | Kleon on the Assembly
+quiz What would rebels do if they expected death? | Fight to the end | Surrender at once ;; Pay more tribute ;; Ask Sparta for peace | A ruined city pays nothing. | Diodotus on self-interest
+quiz How was Mytilene saved? | A second ship arrived just in time | The first ship sank in a storm ;; The Spartans came to help ;; Kleon changed his mind | The vote was very close. | The Mytilene debate
+
+=== 5.1
+? Why would a mostly urban audience enjoy a farmer hero?
+= Many of them had lived in the country before the war or had family there. The farmer is simple and honest, and he beats the clever politicians, so people enjoyed being on his side.
++ I gave a reason, such as country roots ;; I said what the farmer stands for
+? Who gains politically from the idea that the past was better?
+= People who want to return to older ways gain from it, such as the rich and well-born who used to lead. It makes the new leaders look like the cause of every problem.
++ I named a group that gains ;; I said how the idea helps it
+? What does the chorus contrast with the 'pretty speeches' and 'sycophancy' of the present?
+= It contrasts them with action: the old men charged with spear and shield and sailed out in triremes. They were too busy fighting to flatter anybody.
++ I mentioned fighting or action ;; I contrasted it with talking or flattery
+? Why does the 'cure' for democracy look like a return to the generation of Marathon?
+= People believed that Athens was at its best when it beat the Persians. So making Dēmos better means taking him back to the time of leaders such as Miltiades, before the demagogues.
++ I said that Marathon was seen as the best time ;; I said that new leaders are seen as the problem
+? Philokleon behaves badly at the party. Who does the scene really mock, him or the guests?
+= _For example:_ it mocks the guests more. Philokleon is drunk and rude, but he is funny and honest. The guests are snobs, and we enjoy it when he makes them uncomfortable.
++ I chose who is mocked ;; I gave a reason
+? What would you need to check before using a comedy as evidence for Athenian social classes?
+= I would check if other sources say the same, such as Thucydides, inscriptions or pots. I would also ask if the detail is exaggerated for a joke, and who the audience was.
++ I said to compare other sources ;; I said to think about jokes or the audience
+quiz What kind of man is the hero again and again? | An old countryman | A young soldier ;; A rich merchant ;; A clever slave | Dikaiopolis and Trygaios are examples. | The countryman hero
+quiz What does the farmer stand for? | Honest work and peace | Lies and lawsuits ;; Trade and profit ;; War and glory | The town stands for the opposite. | The countryman hero
+quiz What do the old jurors call lazy citizens? | Drones | Dogs ;; Frogs ;; Swallows | They have no sting. | Drones and wasps
+quiz Why did most of the jurors probably not fight the Persians? | It was too long ago | They had been slaves ;; They lived in Sparta ;; They were too rich | A man who fought at Salamis would be in his late 70s. | Nostalgia as ideology
+quiz What does Bdelykleon take his father to? | A symposium | An Assembly ;; A sea battle ;; A funeral | It was a drinking party. | The symposium
+quiz What does Philokleon do at the party? | He gets drunk and insults everyone | He falls asleep ;; He sings beautifully ;; He refuses to go in | He causes trouble on the way home. | The symposium
+quiz How did Ehrenberg use the plays? | As evidence for Athenian society | As a guide to acting ;; As proof that women voted ;; As a history of the war | Others warn that a comic poet is not a sociologist. | Victor Ehrenberg
+
+=== 6.1
+? Why is debt a good starting point for a play about the dangers of new ideas?
+= Debt is a problem that everyone understands. A desperate man will try anything, so we see how new ideas can tempt people to be dishonest.
++ I said that people understand debt ;; I said that it tempts him to be dishonest
+? Why would denying the gods be seen as a political threat in a city whose festivals, oaths and Assembly all depended on them?
+= Oaths in court and at the Assembly were sworn by the gods, and the festivals held the city together. If nobody feared the gods, promises and laws might mean nothing.
++ I mentioned oaths, festivals or the Assembly ;; I said what could go wrong without belief
+? How does the Worse Argument use traditional myth to attack traditional morality?
+= He says that Zeus chained up his own father and was never punished. So if justice is with the gods, the gods are bad examples. He uses an old story to make right and wrong seem empty.
++ I gave the story of Zeus and his father ;; I said how it attacks morality
+? List three values the Better Argument teaches. Which are political, not just personal?
+= He teaches shame, respect for parents and giving up your seat to older men. He also teaches boys to stay away from the marketplace. Respect for elders and training men for Marathon are political, because they produce loyal citizens and soldiers.
++ I gave three values ;; I said which are political, with a reason
+? Explain nomos and physis in your own words. Why does the difference matter in a democracy?
+= _Nomos_ is law or custom, made by people. _Physis_ is nature, how things are without us. In a democracy laws are made by persuasion, so if they have no deeper reason, a clever speaker could change anything.
++ I explained _nomos_ ;; I explained _physis_ ;; I said why it matters in a democracy
+? How does knowing that Clouds was revised affect how confidently we can state its ideology?
+= We must be less confident. The version that we have was changed after 423 and never staged, so the burning of the Thinkery may not have been in the first play. It may show a later view.
++ I said that our version was changed ;; I said what this does to our conclusions
+? What does this passage suggest about the real-world influence of comedy?
+= It suggests that comedy could shape what people believed about a real man. Socrates thinks that jurors who saw the play as boys still remembered it, and it helped to turn them against him.
++ I said that comedy shaped opinions ;; I linked it to the trial
+quiz Why does Strepsiades want his son to study? | To avoid paying his debts | To become a priest ;; To win at the Olympic games ;; To marry well | He wants the wrong argument. | Strepsiades and his debts
+quiz What is the Thinkery? | Socrates’ school | A law court ;; A temple ;; A prison | Strepsiades burns it down. | Strepsiades and his debts
+quiz Who makes the rain, according to Socrates in the play? | The Clouds | Zeus ;; Poseidon ;; The Frogs | He says that Zeus doesn’t exist. | Zeus doesn't exist
+quiz What does the Thinkery measure? | A flea’s jump | The size of the sun ;; The height of the Akropolis ;; The weight of air | It is a joke about real science. | Science and religion
+quiz What does Pheidippides say a son may do? | Beat his father | Sell his house ;; Leave the city ;; Choose his own gods | He says that nature is a better guide than law. | Why not beat your father?
+quiz Where did _Clouds_ come in the contest? | Third | First ;; Second ;; It was not allowed in | Aristophanes blamed the audience. | Clouds (423 BCE, later revised)
+quiz What was one charge against Socrates in 399? | Not recognising the city’s gods | Stealing public money ;; Beating his father ;; Writing comedies | Atheism was dangerous. | Science and religion
+
+=== 7.1
+? What do Peisetairos and Euelpides want to escape from? Is that a criticism of democracy itself?
+= They want to escape from fines, debts and endless lawsuits. It is not really a criticism of democracy, because they say that Athens is great, but it is a criticism of life in it.
++ I said what they escape from ;; I judged if it attacks democracy
+? What is the joke about the cicadas? What institution is the target?
+= Cicadas sing on branches for a month or two, but Athenians “sing” in the courts all their lives. The target is the law courts.
++ I explained the joke ;; I named the courts
+? Peisetairos wins over the birds by persuasion. What does this suggest about the power of rhetoric in founding a state?
+= It shows that words can create power. He owns nothing and has no army, but by speaking well he becomes a leader. It could be dangerous, because the birds never question him.
++ I said that words gave him power ;; I said why it matters or could be dangerous
+? What kind of government do the birds get: democracy, monarchy or something else?
+= He promises them kingship, but he makes the decisions himself. So it looks like freedom at first and becomes the rule of one man.
++ I named a kind of government ;; I used evidence from the play
+? Why might an Athenian audience in 414 enjoy a fantasy of total power?
+= In 414 Athens was hoping to conquer Sicily and was at its most confident. After years of war, it was also fun to imagine a man who could beat even the gods.
++ I mentioned Sicily or confidence in 414 ;; I said why the fantasy is enjoyable
+? Which stage of Konstan's sequence is most like Athens itself?
+= _For example:_ the city of “proper” laws set by its leader, because Athens had courts, trials and leaders who persuaded the people. The last stage could be a warning of where Athens was going.
++ I chose a stage ;; I gave a reason
+quiz What does the name Peisetairos mean? | Persuade-comrade | Hopeful ;; Bird-lover ;; Sky-king | He wins people over with words. | Escaping Athens
+quiz What is Tereus? | A king who became a hoopoe | A god who lost his power ;; An Athenian juror ;; A sculptor | He knows what men and birds know. | Escaping Athens
+quiz Where is the new city? | Between heaven and earth | Under the sea ;; On the Akropolis ;; In Sicily | It is called Cloudcuckooland. | A city in the sky
+quiz What do the birds threaten to do to humans? | Eat their seed | Steal their children ;; Burn their ships ;; Stop the rain | Humans must sacrifice to them. | A city in the sky
+quiz Why should birds be kings, says Peisetairos? | They are older than the gods | They can fly faster ;; They are stronger than men ;; Zeus has promised it | It is a clever argument. | Kingship belongs to the birds
+quiz What is on his barbecue at the end? | Birds who rebelled | A stolen ox ;; Fish from Athens ;; The gods’ cattle | The new city has executions. | From hero to tyrant?
+quiz Whom does he marry? | Basileia | Lysistrata ;; Iris ;; Athena | Her name means “Sovereignty”. | From hero to tyrant?
+
+=== 7.2
+? Who is included and who is excluded in Lysistrata's ideal citizen body? Why?
+= She includes foreigners who live in Athens, friendly outsiders, men in debt to the state and the colonies. She leaves out slaves and women, and wants to remove men who club together for office. She wants a stronger city, but women as voters were still a fantasy.
++ I named two groups who are included ;; I named a group that is left out ;; I gave a reason
+? Why might reconciliation between democrats and former oligarchs have seemed urgent in 405?
+= Athens was close to losing the war and needed every citizen. Men who had lost their rights after 411 could not help, and hatred between the groups made the city weaker.
++ I mentioned the danger of defeat ;; I said that divisions made Athens weak
+? Is the coin simile a call for oligarchy, or for better democratic leaders?
+= _For example:_ it asks for better leaders and not for oligarchy, because the citizens would still choose. But “fine and good” was the language of the elite, so it does favour the well-born.
++ I chose one ;; I gave evidence ;; I gave a point on the other side
+quiz To what does Lysistrata compare the city? | A fleece | A ship ;; A house ;; A garden | It must be washed clean of bad men. | Lysistrata's wool speech
+quiz Who were metics? | Foreigners living in Athens | Jurors over 60 ;; Freed prisoners ;; Rich landowners | Lysistrata wants to include them. | Lysistrata's wool speech
+quiz What would all the wool make? | A great cloak | A long rope ;; A sail ;; A carpet | It would protect Athens. | Lysistrata's wool speech
+quiz Who were the Four Hundred? | Oligarchs who took power in 411 | Judges at the theatre ;; Slaves freed after a battle ;; Spartan prisoners | Their supporters later lost their rights. | Context: 411 and Arginousai
+quiz Why were slaves freed in 406? | They had rowed at Arginousai | They had won a play contest ;; They had bought their freedom ;; They had caught a spy | They got a kind of citizenship. | Context: 411 and Arginousai
+quiz To what does the chorus compare the city’s leaders? | Coins | Birds ;; Horses ;; Pots | Athens uses the bad and not the good. | Good coins and bad
+quiz What does _kalos kagathos_ mean? | Fine and good | Rich and lucky ;; Old and wise ;; Free and equal | It was the language of the elite. | A conservative manifesto?
+
+=== 8.1
+? How might the freeing of the Arginousai rowers have changed the audience's view of a clever slave?
+= Slaves had just helped to save Athens and had been freed. A clever slave who is braver than his master would seem more real, and the audience might respect him as well as laugh.
++ I said that slaves had helped the city ;; I said how this changed the view of Xanthias
+? How can a religious procession carry a political message of unity?
+= In the procession everyone walks and sings together, whatever their class or politics. In a divided city, it was a picture of what Athens could be again.
++ I said that everyone takes part together ;; I linked it to divisions in Athens
+? Why would a contest about tragedy become a contest about how to save the city?
+= Athenians believed that poets taught citizens how to live. So choosing the best poet means choosing the best values for the city, at a time when it was close to defeat.
++ I said that poets were teachers ;; I mentioned the city’s danger
+? Is Euripides' 'democratic' theatre presented as a good or a bad thing? How can you tell?
+= It is mostly shown as bad. Euripides is proud of it, but he boasts that he taught people to twist words and suspect everyone. Aeschylus is shocked, and Dionysos chooses Aeschylus in the end.
++ I gave a judgement ;; I gave evidence from the passage ;; I mentioned the result of the contest
+? Does the play's failure to change policy prove it had no political purpose?
+= No. A play can have a purpose and still fail. Athens honoured the poet for his advice, so people did see it as advice, even if they did not follow it.
++ I said no, with a reason ;; I mentioned the honour or the second performance
+? What does Aeschylus think poetry is for? How is this a political ideology?
+= He thinks that poetry should make citizens brave and ready to fight, as Homer did. It is political because it says that the city comes first and that art should serve it.
++ I said that poetry should make men brave ;; I said why it is political
+? Why is Aeschylus' answer about the 'lion' politically risky in 405?
+= The lion is Alkibiades, who had been exiled and had helped Sparta. Saying that Athens must live with him means putting up with a man who might be a danger to democracy.
++ I said who the lion is ;; I said why he was dangerous
+quiz Whom does Dionysos want to bring back from Hades? | Euripides | Homer ;; Perikles ;; Herakles | He had died in 406. | A god in a lion-skin
+quiz Whose clothes does Dionysos wear? | Herakles’ | Zeus’ ;; Kharon’s ;; Aeschylus’ | He has a lion-skin and a club. | A god in a lion-skin
+quiz Who is Xanthias? | Dionysos’ slave | A judge of the dead ;; A tragic poet ;; The ferryman | He gets his master whipped. | A god in a lion-skin
+quiz What do both poets think a poet should do? | Make citizens better | Make people laugh ;; Praise the gods only ;; Earn a lot of money | They disagree about how. | Old and new
+quiz What does Aeschylus stand for? | The old Athens of Marathon | New and clever argument ;; The power of women ;; The wealth of Persia | He likes heroes and grand words. | Old and new
+quiz Whom does Dionysos choose in the end? | Aeschylus | Euripides ;; Sophocles ;; Alkibiades | He takes him back to Athens. | Two answers
+quiz What happened within a year of the play? | Athens was defeated | Sparta asked for peace ;; Euripides came home ;; Kleon was exiled | The Thirty then took power. | The Frogs prize
+
+=== 8.2
+? Compare Kleophon with Kleon. What pattern do you see in the kind of leader Aristophanes attacks?
+= Both were popular leaders linked with trade, both gave public money to the poor, and both were against peace with Sparta. Aristophanes attacks leaders who win the crowd and keep the war going.
++ I gave a similarity ;; I gave a second similarity ;; I described the pattern
+? The chorus calls Kleophon a non-Athenian. How is citizenship used as a political weapon here?
+= Saying that he is not a true Athenian means that he has no right to lead or to speak for the city. It is easier than answering his arguments.
++ I said that it takes away his right to lead ;; I said that it avoids his arguments
+quiz What did Kleophon make? | Lyres | Leather ;; Sausages ;; Swords | He was the leading popular politician after 410. | Kleophon, the new Kleon
+quiz What was the _diōbelia_? | A daily payment for poor citizens | A tax on foreigners ;; A kind of warship ;; A prize for comedy | It was two obols. | Kleophon, the new Kleon
+quiz What did Kleophon persuade the Assembly to refuse? | Peace with Sparta | Help from Persia ;; A new theatre ;; The return of Alkibiades | It was after Arginousai. | Kleophon, the new Kleon
+quiz According to Aristotle, how did he come to the Assembly? | Drunk and in armour | Dressed as a beggar ;; With his children ;; On horseback | It makes him look wild. | Kleophon, the new Kleon
+quiz To what bird is his speech compared? | A foreign swallow | A crowing cock ;; A wise owl ;; A hungry crow | It mocks his birth. | Kleophon, the new Kleon
+quiz What happened to Kleophon soon after _Frogs_? | He was put to death | He became a general ;; He won a prize ;; He moved to Sparta | Athens then surrendered in 404. | Kleophon, the new Kleon
+
+=== S.1
+? Which ideology do you now think Aristophanes was closest to? Give your first instinct, then test it below.
+= _For example:_ my first instinct is a moderate, conservative democrat. He admires Marathon and attacks demagogues, but he never asks to end the democracy. I would test it with _Frogs_ and _Horsemen_.
++ I named an ideology ;; I gave evidence ;; I said how I would test it
+? What is the difference between a consistent ideal and a consistent policy? Give an example from the plays.
+= An ideal is a picture of what a good city is like, and a policy is what to do now. His ideal of honest citizens in an old-style city stays the same, but his advice changes: peace in _Akharnians_, and bringing back exiled citizens in _Frogs_.
++ I explained the ideal ;; I explained the policy ;; I gave an example
+? How could you use Goldhill or Platter to reach a perceptive conclusion in an assessment?
+= I could show that a play puts several voices on stage, and that each spectator would answer differently. So my conclusion could explain why it has no single message, and not just choose one side.
++ I used Goldhill’s or Platter’s idea ;; I said how it would shape my conclusion
+? Label the ideology, the evidence, the context, the scholar and the limitation in the model paragraph.
+= The ideology is demagoguery against the elite ideal. The evidence is the lines from _Horsemen_, the context is the first prize, the scholars are Sommerstein and Heath, and the limitation is that comedy is not a political programme.
++ I found the ideology and the evidence ;; I found the context and a scholar ;; I found the limitation
+quiz What does a perceptive answer do? | It weighs the evidence | It picks one label and stops ;; It leaves out the jokes ;; It copies one scholar | It also admits the limits of comedy. | Putting it together
+quiz What does Henderson think Aristophanes supported? | Upper-class conservative ideas | The rule of women ;; The end of slavery ;; Kleon’s policies | He is close to Ste. Croix. | Jeffrey Henderson
+quiz What does Edmunds look for in the plays? | A consistent political ideal | A secret code ;; A list of enemies ;; A plan for peace | It can stay the same while policies change. | Lowell Edmunds
+quiz What does Goldhill say about the message of the plays? | There is no single fixed one | It is always against war ;; It is written in the chorus ;; It was lost in 404 | Each reader answers the question again. | Simon Goldhill and Charles Platter
+quiz What does Platter see in the plays? | Competing voices | Perfect agreement ;; Royal propaganda ;; Religious law | The conflict is not settled. | Simon Goldhill and Charles Platter
+quiz Which is a limit of comedy as a source? | It exaggerates | It was never performed ;; It was written by women ;; It is all in prose | It also uses irony. | Putting it together
