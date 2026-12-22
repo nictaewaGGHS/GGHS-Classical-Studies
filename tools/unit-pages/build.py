@@ -124,17 +124,25 @@ def practice(folder, sections):
         if kw == '===':
             cur = out[rest] = {'quiz': [], 'models': []}
             subs = [it for part in secs[rest]['parts'] for k, it in part['items'] if k == 'sub']
-            asked = [plain(r) for it in subs for k, r in it['items'] if k == 'q']
+            # short question -> the name its answer is saved under (Page.saved_as). A question asked again further down is 'Question #2'.
+            page, asked, times = Page(secs[rest]), {}, {}
+            for it in subs:
+                page.where = plain(it['title'])
+                for k, r in it['items']:
+                    if k == 'q':
+                        t = plain(r)
+                        times[t] = times.get(t, 0) + 1
+                        asked[t if times[t] == 1 else f'{t} #{times[t]}'] = page.saved_as(t)
             ids, seen = {}, {}
             for i, it in enumerate(subs):  # a second part with the same title is 'Title #2', a third 'Title #3'
                 t = plain(it['title'])
                 seen[t] = seen.get(t, 0) + 1
                 ids[t if seen[t] == 1 else f'{t} #{seen[t]}'] = f's{i + 1}'
         elif kw == '?':
-            if asked.count(plain(rest)) != 1:
-                raise SystemExit('practice.txt: not (or more than once) a short question on this page: ' + rest)
+            if plain(rest) not in asked:
+                raise SystemExit('practice.txt: not a short question on this page (or answered twice): ' + rest)
             m += 1
-            item = {'n': m, 'q': plain(rest)}
+            item = {'n': m, 'q': asked.pop(plain(rest))}
             cur['models'].append(item)
         elif kw == '=':
             item['m'] = inline(rest)
@@ -152,8 +160,6 @@ def practice(folder, sections):
         for i in x['models']:
             if not i.get('m') or not i.get('c'):
                 raise SystemExit('practice.txt: model answer or tick-list missing: ' + i['q'])
-        if len({i['q'][:60] for i in x['models']}) < len(x['models']):  # saved ticks are matched on this (unit-pages.js)
-            raise SystemExit(f'practice.txt: two questions in section {n} start with the same 60 letters')
     return out
 
 
@@ -312,16 +318,19 @@ class Page:
         return (f'<div class="tmap"><p class="ak">{label}</p>'
                 + ('' if img else f'<h4>{inline(name)}</h4>') + f'{body}</div>')
 
-    def q(self, text, cls='qa'):
-        self.qn += 1
-        k = f"q{self.qn}"
-        name = plain(text)
+    def saved_as(self, name):
         if name in self.repeats:
             name = base = f'{name} ({self.where})'
             n = 2
             while name in self.used:
                 name, n = f'{base} {n}', n + 1
             self.used.add(name)
+        return name
+
+    def q(self, text, cls='qa'):
+        self.qn += 1
+        k = f"q{self.qn}"
+        name = self.saved_as(plain(text))
         return (f'<div class="{cls}" data-k="{k}"><label for="{k}">{inline(text)}</label>'
                 f'<textarea id="{k}" rows="2" data-q="{esc(name)}" placeholder="Your answer"></textarea>'
                 '<div class="qs"><span class="qst">Not answered yet</span><button type="button" class="qsend">Send to my teacher</button></div></div>')

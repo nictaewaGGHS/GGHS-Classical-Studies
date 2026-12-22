@@ -40,7 +40,7 @@ main{max-width:1200px}
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=33"></script>
+<script src="../courses.js?v=34"></script>
 <script src="resources.js?v=3"></script>
 <script src="classes.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=9"></script>
@@ -132,18 +132,25 @@ main{max-width:1200px}
     out.querySelectorAll('select[data-g]').forEach(sel => sel.onchange = () => save({ email: sel.dataset.e, name: sel.dataset.n, unit: sel.dataset.g, option: sel.value }, 'Saved.'));
     out.querySelectorAll('.tog').forEach(b => b.onclick = () => save({ email: '*', unit: b.dataset.g, option: closed.indexOf(b.dataset.g) >= 0 ? '' : 'closed' }, closed.indexOf(b.dataset.g) >= 0 ? 'Opened: students can change their pick.' : 'Closed: students can no longer change their pick.'));
   }
+  const hasModels = u => u.practice || (u.options || []).some(o => o.practice);
   // Quiz and model answers: everything students can check themselves against, numbered so changes are easy to ask for.
-  async function modelsView(u) {
+  // A unit with topics (Ideologies) shows one topic at a time, with a button for each.
+  let topic = '';
+  async function modelsView(unit) {
+    const topics = unit.practice ? [] : unit.options.filter(o => o.practice), u = unit.practice ? unit : topics.find(o => o.id === topic) || topics[0], mineNow = u.id;
+    topic = topics.length ? u.id : topic;
     out.innerHTML = '<p class="empty">Loading…</p>';
-    const here = () => tab === u.id && view === 'models' && !allRes;
+    const here = () => tab === unit.id && view === 'models' && !allRes && (!topics.length || topic === mineNow);
     try {
       const day = '?v=' + Date.now(), S = await Promise.all(u.pages.map(p => fetch('../' + u.site + p.url + 'practice.json' + day).then(r => { if (!r.ok) throw new Error('Couldn’t load ' + p.name + '.'); return r.json(); })));
       if (!here()) return;
       out.innerHTML = `<section class="card"><h2>${esc(u.name)}: quiz and model answers</h2>
-        <p>Written from your booklets for you to check. Each one has a number, so you can say which to change (for example “change M12”). Students see a model answer only after they have sent their own.</p></section>` +
+        <p>Written from your booklets for you to check. Each one has a number, so you can say which to change (for example “change M12”). Students see a model answer only after they have sent their own.</p>
+        ${topics.length ? `<div class="row">${topics.map(o => `<button class="btn ${o === u ? 'alt' : 'ghost'} tpc" data-o="${esc(o.id)}" aria-pressed="${o === u}">${esc(o.name)}</button>`).join('')}</div>` : ''}</section>` +
         u.pages.map((p, i) => `<section class="card"><h2>${esc(p.name)}</h2>
           <details class="mchk"><summary>Model answers (${S[i].models.length})</summary>${S[i].models.map(x => `<div class="mq"><h3>M${x.n}. ${esc(x.q)}</h3><p>${x.m}</p><ul>${x.c.map(c => `<li>${c}</li>`).join('')}</ul></div>`).join('')}</details>
           <details class="mchk"><summary>Practice quiz (${S[i].quiz.length} questions)</summary>${S[i].quiz.map(x => `<div class="mq"><h3>Q${x.n}. ${x.q}</h3><p><b>Right answer:</b> ${x.a[0]}<br><b>Wrong answers:</b> ${x.a.slice(1).join(' · ')}<br><b>Explanation:</b> ${x.w}</p></div>`).join('')}</details></section>`).join('');
+      out.querySelectorAll('.tpc').forEach(b => b.onclick = () => { topic = b.dataset.o; modelsView(unit); });
     } catch (e) { if (here()) out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
   }
   function draw() {
@@ -158,8 +165,8 @@ main{max-width:1200px}
     if (tab === 'tracker') return tracker();
     if (tab === 'choices') return choicesView();
     const u = C.units.find(x => x.id === tab), ss = unitSetsAll(u), aids = unitAssess(u), sas = unitSa(u), multi = ss.length > 1;
-    $('views').querySelector('[data-v=models]').hidden = !u.practice;
-    if (view === 'models') { if (u.practice) return modelsView(u); view = 'grid'; $('views').querySelector('[data-v=grid]').setAttribute('aria-selected', true); }
+    $('views').querySelector('[data-v=models]').hidden = !hasModels(u);
+    if (view === 'models') { if (hasModels(u)) return modelsView(u); view = 'grid'; $('views').querySelector('[data-v=grid]').setAttribute('aria-selected', true); }
     const subs = D.subs.filter(x => x.page === u.id), all = D.mcq.filter(x => x.page === u.id), docs = D.docs.filter(x => aids.indexOf(x.aid) >= 0);
     const setName = aid => { const x = ss.find(y => y.assess === aid); return multi && x ? x.name : 'Assessment Doc'; };
     const docCell = d => !d ? '<span class="status s0">Not started</span>' : d.marked ? '<span class="status s3">Marked</span>' : d.submitted ? '<span class="status s2">Submitted</span>' : `<span class="status s1">In progress</span> <span class="sm">${d.words || 0} words</span>`;

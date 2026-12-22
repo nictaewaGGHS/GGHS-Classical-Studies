@@ -1,0 +1,743 @@
+# Odyssey through Time (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
+# After any change run: python3 tools/unit-pages/build.py units/y13-ot
+# Left out while Nic decides: 0.1 the first assembly in 9 years, 0.2 the treasure from Mycenae, 3.4 the Symplegades, glossary arete; 4.2i Q3 and 4.3i Q4 (they need the pages of The Infinite Horizon issue 6). Only the key questions have model answers, up to ten a page
+
+=== 0.1
+quiz How long did it take Odysseus to get home after the war? | 10 years | 2 years ;; 5 years ;; 30 years | He had already fought at Troy for 10 years. | Overview
+quiz What does _nostos_ mean? | Homecoming | Hospitality ;; Glory ;; Revenge | It is the main idea of the _Odyssey_. | Overview
+quiz Whose journey do Books 1 to 4 follow? | Telemachus’ | Penelope’s ;; Achilles’ ;; Poseidon’s | He visits Pylos and Sparta. | The 24 books
+quiz Where is Odysseus in Book 5? | On Kalypso’s island | In the underworld ;; At Pylos ;; In his own palace | We first meet him there. | The 24 books
+quiz What is the _Nekyia_? | The underworld journey | The bow contest ;; The council of the gods ;; The slaughter of the suitors | It is in Book 11. | The 24 books
+quiz What happens in Book 22? | The suitors are killed | The bow is drawn ;; Odysseus meets the Cyclops ;; Telemachus leaves home | It follows the drawing of the bow. | The 24 books
+quiz How does the poem end? | Athena stops a war | Penelope leaves Ithaca ;; Odysseus sails back to Troy ;; Poseidon destroys the palace | It happens in Book 24. | The 24 books
+
+=== 0.2
+? Who is to blame for the war: gods or mortals? Use two events from Part 1.
+= Both are to blame. The gods planned the war, because Zeus wanted to relieve the earth of people, and Aphrodite offered Helen as a bribe. But mortals made choices too: Paris took another king’s wife, and Agamemnon used the insult to bring all of Achaea under his control.
++ I gave an event where a god is to blame ;; I gave an event where a mortal is to blame ;; I made a judgement
+? What did Achilles' anger cost the Greeks, and Troy?
+= Because Achilles would not fight, the Trojans drove the Greeks back to their ships, and his friend Patroclus was killed. His anger then turned on the Trojans, and he hunted down Hector, their mightiest champion.
++ I said the Greeks suffered without him ;; I mentioned Patroclus ;; I mentioned Hector’s death
+? How did Achilles die, and what kind of glory did he win?
+= Paris shot him in the ankle with a poisoned arrow at the Scaean Gates, after he ignored Apollo’s warning. He died fighting as the greatest of the Greek warriors, so he won lasting glory in battle, but a short life.
++ I said how he died ;; I mentioned Apollo’s warning ;; I said he won glory in battle
+? Why does victory at Troy lead to suffering for the Greeks? How does this set up Odysseus' nostos?
+= The Greeks burned, looted and killed without mercy, even Hector’s baby son. Victory won in this way brings no peace: the men still have to get home, and Odysseus, whose trick took the city, will suffer for ten more years.
++ I described the cruelty at Troy ;; I said victory brought more trouble ;; I linked it to Odysseus’ long journey home
+quiz What did Aphrodite offer Paris? | The most beautiful woman in the world | Rule over Europe and Asia ;; Wisdom and skill in battle ;; A share of Priam’s throne | He chose her as the winner. | The Judgement of Paris
+quiz How did Odysseus try to avoid the war? | He pretended to be mad | He hid among women ;; He sent his son ;; He sailed to Egypt | He ploughed his land with salt. | The Warlords Assemble
+quiz Why did Apollo send a plague on the Greeks? | Agamemnon refused to return a priest’s daughter | Achilles had burned his temple ;; Odysseus had stolen his arrows ;; The Greeks had forgotten to sacrifice | Her father was called Chryses. | Arrows of Apollo
+quiz Who fought in Achilles’ armour? | Patroclus | Ajax ;; Menelaus ;; Neoptolemus | The Trojans thought that he was Achilles. | Counterfeit Achilles
+quiz Who was the queen of the Amazons? | Penthesilea | Cassandra ;; Andromache ;; Hecuba | She came to help Troy. | Penthesilea, Queen of the Amazons
+quiz Who shot the arrow that killed Achilles? | Paris | Hector ;; Memnon ;; Philoctetes | It hit his ankle. | Achilles at the Scaean Gate
+quiz Who thought of the wooden horse? | Odysseus | Calchas ;; Diomedes ;; Menelaus | Calchas had said that force would not work. | Wooden Horse
+quiz What happened to Hector’s son? | He was thrown from the walls | He escaped with Aeneas ;; He was taken to Ithaca ;; He was adopted by Menelaus | His name was Astyanax. | Aftermath
+
+=== 0.6
+quiz Which question matters most when we study influence? | Why did the later work change Homer? | Which of the two works is longer? ;; How many scenes are the same? ;; Which of the two works is better? | The answer is always the later culture. | Influence, not comparison
+quiz Which later work was written for Augustan Rome? | The _Aeneid_ | _The Infinite Horizon_ ;; The _Iliad_ ;; Nolan’s _The Odyssey_ | Virgil wrote it after a century of civil war. | Three points in time after Homer
+quiz What are the three key values of the _Aeneid_? | _Pietas_, _fatum_ and _imperium_ | _Xenia_, _kleos_ and _nostos_ ;; Freedom, trade and wealth ;; Beauty, love and youth | They mean duty, fate and rule. | Three points in time after Homer
+quiz Who is the hero of _The Infinite Horizon_? | An unnamed Captain | A Trojan prince ;; A film director ;; A Roman senator | He is trying to get home from a modern war. | Three points in time after Homer
+quiz What is “Zeus’s law” in Nolan’s film? | _Xenia_ | _Kleos_ ;; _Nostos_ ;; _Metis_ | The film is built around it. | Three points in time after Homer
+quiz What does reception studies look at? | How later cultures use Greece and Rome | How ancient food was prepared ;; How the Greek alphabet began ;; How ancient ships were built | Marshall and Kovacs explain it this way. | C. W. Marshall and George Kovacs
+quiz What does Nolan say Odysseus feels guilty about? | Changing civilisation for ever | Leaving Kalypso’s island ;; Losing the bow contest ;; Refusing to fight at Troy | He is carrying more than the trauma of war. | Christopher Nolan
+quiz What did the _Aeneid_ give the Romans? | A story of how they began | A list of their laws ;; A map of their empire ;; A guide to farming | It linked them to the Trojan War. | Virgil and Rome
+
+=== 1.1
+? The proem names the hero only by his qualities. What do we learn about him, and what do we learn about his companions?
+= He is complicated, he has travelled and suffered a great deal, and he tried to save his men. The companions are “poor fools” who ate the Sun God’s cattle, so their deaths are partly their own fault.
++ I described Odysseus’ qualities ;; I said the companions were foolish ;; I mentioned the cattle
+? Why is it significant that the Odyssey begins with ‘man’ (andra) while the Iliad begins with ‘wrath’ (mênis)?
+= The _Iliad_ is about one emotion, the anger of Achilles, and how it destroys lives. The _Odyssey_ is about a man: what a human being can do by thinking, adapting and enduring. So it celebrates survival instead of death in battle.
++ I said the _Iliad_ is about anger and destruction ;; I said the _Odyssey_ is about a human being ;; I mentioned intelligence or survival
+? Choose two of these terms. Explain how each one appears in the proem itself.
+= _If you chose atasthalia and theodicy:_ _atasthalia_, or recklessness, appears when the men eat the Sun God’s cattle. _Theodicy_, the justice of the gods, appears when the god keeps them from home as a punishment.
++ I explained two terms ;; I linked each one to a line in the proem
+? How does the proem link eating with recklessness, and why does eating matter so much in this poem?
+= The companions die because they eat cattle that belong to a god. In the same way, the suitors eat up Odysseus’ household without permission. Eating shows whether people respect the rules of _xenia_, so it separates civilised people from savage ones.
++ I linked the companions to the cattle ;; I linked eating with the suitors or _xenia_ ;; I said it shows who is civilised
+quiz What is the first word of the _Odyssey_ in Greek? | _Andra_, man | _Mēnis_, anger ;; _Nostos_, return ;; _Theos_, god | The _Iliad_ starts with anger. | Key words in the proem
+quiz What does _in media res_ mean? | In the middle of things | In the name of Zeus ;; In a distant land ;; In front of an audience | The story does not start at the beginning. | Commentary
+quiz What does _polytropon_ say about Odysseus? | He is versatile and resourceful | He is the son of a god ;; He is quick to anger ;; He is loved by everyone | It literally means “many turns”. | Key words in the proem
+quiz What does _atasthalia_ mean? | Recklessness | Homecoming ;; Hospitality ;; Good luck | People bring suffering on themselves. | Key words in the proem
+quiz Which god protects strangers and guests? | Zeus | Hermes ;; Poseidon ;; Apollo | His title for this is _xenios_. | Commentary (continued)
+quiz What did the companions eat? | The Sun God’s cattle | Kalypso’s apples ;; The suitors’ bread ;; Poseidon’s fish | It cost them their journey home. | The proem
+quiz What must a good guest not do? | Eat more than the host offers | Tell the host his name ;; Arrive on foot ;; Praise the food | The host must also give proper food. | Commentary (continued)
+
+=== 1.1i
+? What has Virgil kept from Homer's proem? What has he changed about where the hero is going, and why?
+= Virgil keeps the opening on a man, the summary of his sufferings at sea, an angry god and the call to the Muse. But Odysseus is going back to his old home, and Aeneas is going forward to found a new city. This is because Virgil wanted to explain and praise the beginnings of Rome.
++ I gave something that Virgil kept ;; I said the goal changes from return to founding ;; I linked it to Rome or Augustus
+? How does Nolan keep Homer's opening and gods while changing them for a modern audience?
+= Nolan keeps a singer who introduces the man and his story, and gods who watch and judge. But Penelope stops the song, and the only god whom we see is Athena, who may be in Odysseus’ mind. A modern audience does not believe in Zeus, so Nolan lets them decide whether the gods are real.
++ I said what he kept ;; I said how the gods are changed ;; I explained why, with the modern audience
+? How does the Captain's narration work like Homer's proem? What replaces the gods?
+= Like the proem, the Captain’s captions tell us at the start that he will get home after years of suffering. But he tells his own story and does not ask a Muse. The gods are replaced by distant leaders, fuel shortages and the word “fate”, because the comic is about the Iraq war.
++ I said it gives the shape of the story at the start ;; I said he tells it himself ;; I said what replaces the gods, and why
+quiz What do the words _arma virumque_ mean? | Arms and the man | Gods and the sea ;; Home and the wife ;; Rage and the ship | They point to both of Homer’s poems. | A Homeric proem for a Roman founder
+quiz Whose anger drives Aeneas across the sea? | Juno’s | Neptune’s ;; Venus’ ;; Minerva’s | In Homer it is Poseidon’s. | Invocation to the Muse
+quiz What did Servius say that Virgil wanted to do? | Imitate Homer and praise Augustus | Correct Homer and mock Augustus ;; Forget Homer and praise Greece ;; Translate Homer for children | It puts both halves of the influence in one sentence. | Servius
+quiz What does Penelope do to the singer in Nolan’s film? | Silences him | Pays him in gold ;; Joins in the song ;; Sends him to Troy | She wants Odysseus, not his song. | A proem sung in the hall, and gods without Olympus
+quiz Which god do we see in the film? | Athena | Zeus ;; Poseidon ;; Hermes | Only Odysseus sees her. | A proem sung in the hall, and gods without Olympus
+quiz What does the Captain call his greatest achievement? | Getting back home to his wife | Winning the war ;; Saving his country ;; Finding water | He says it on the first page. | The opening page
+quiz What did Emily Wilson want more of in the film? | The divine | The battles ;; The comedy ;; The music | The gods can be explained as natural events. | Emily Wilson
+quiz What replaces Poseidon as the first enemy in the comic? | The government’s war | A sea monster ;; A rival captain ;; An angry goddess | The leaders “ran terrified”. | A proem in the hero's own voice, and a world without gods
+
+=== 1.2
+? What does the Council of the Gods suggest about how Zeus wants the world to be run?
+= Zeus wants a just world in which wrongdoers are punished and good people are helped. The gods agree that Odysseus should go home, so the story will move towards order and not chaos.
++ I said Zeus wants justice ;; I said wrongdoers are punished ;; I mentioned Odysseus going home
+? Who does Zeus blame for human suffering? How does the story of Aegisthus support his point?
+= Zeus blames humans, who make their suffering worse by their own folly. Hermes warned Aegisthus not to kill Agamemnon or marry his wife, but he did both, and Orestes killed him. So he chose his own punishment.
++ I said humans are to blame ;; I said Aegisthus was warned ;; I said he was punished
+? What arguments does Athena use to persuade Zeus, and why does Poseidon keep Odysseus from home?
+= Athena says that Odysseus has suffered too long, that he is trapped and wants to die, and that he always sacrificed to Zeus at Troy. Poseidon is angry with him because he blinded the Cyclops, his son.
++ I gave two of Athena’s arguments ;; I explained Poseidon’s anger
+? Explain xenia in your own words. Why is breaking it an offence against Zeus?
+= _Xenia_ is the duty that hosts and guests owe each other: the host gives food, shelter and protection, and the guest respects the house. It is protected by Zeus Xenios, so breaking it is an offence against the king of the gods.
++ I explained the host’s duty ;; I explained the guest’s duty ;; I said Zeus protects it
+? List the steps Telemachus follows in welcoming the stranger. What does each step show about proper xenia?
+= He goes straight to the gate, shakes hands, takes the guest’s spear, welcomes her, and offers food before he asks any questions. Each step shows respect: the guest feels safe, and needs come before curiosity.
++ I listed at least three steps ;; I said food comes before questions ;; I said what a step shows
+? How do the suitors break both xenia and philotes? Why is the absence of an assembly a sign of a broken society?
+= They eat Odysseus’ food without being invited or giving anything back, which breaks _xenia_. They are also disloyal to the family of their king, which breaks _philotes_. With no assembly since he left, nobody has been able to deal with wrongdoing in public.
++ I explained how they break _xenia_ ;; I explained how they break _philotes_ ;; I said why the assembly matters
+? Why would Telemachus grieve less if his father had died at Troy? What does this reveal about kleos?
+= If he had died at Troy, he would have had a tomb, and his fame would have passed to his son. Now nobody knows where he is. It shows that _kleos_ needs witnesses and a grave, and that it belongs to the whole family.
++ I mentioned the tomb or fame ;; I said nobody knows his fate ;; I said what this shows about _kleos_
+? What does Athena urge Telemachus to do, and why must he ‘stop being a child’?
+= She urges him to be brave like Orestes, face the suitors, and look for news of his father. He has to become a man, because the house needs somebody to defend it, and he must help his father when he returns.
++ I said what she tells him to do ;; I mentioned Orestes ;; I said why he must grow up
+quiz Which god is away when the council meets? | Poseidon | Athena ;; Hermes ;; Apollo | He is dining in Ethiopia. | Commentary 1: Council of the Gods
+quiz Whose story does Zeus use to show human folly? | Aegisthus’ | Achilles’ ;; Hector’s ;; Paris’ | Hermes had warned him. | Zeus on blame
+quiz What are the first four books called? | The Telemachy | The Nekyia ;; The Proem ;; The Wanderings | They follow Telemachus. | Commentary 2: Xenia & Telemachy
+quiz What does the word _xenos_ mean? | Guest, host or stranger | King, father or judge ;; Slave, servant or cook ;; Enemy, thief or liar | One word covers both sides of the relationship. | Commentary 2: Xenia & Telemachy
+quiz How is Athena disguised when she visits Ithaca? | As an old friend of Odysseus | As a beggar woman ;; As a singer ;; As one of the suitors | She calls herself Mentes. | Commentary 3: The suitors
+quiz When does Telemachus ask the stranger’s name? | After she has eaten | Before he opens the gate ;; While she is asleep ;; After she has left | Physical needs come first. | Commentary 2: Xenia & Telemachy
+quiz Whom should Telemachus copy, in Athena’s view? | Orestes | Aegisthus ;; Agamemnon ;; Antinous | He avenged his father. | No longer a child
+quiz What is _philotes_? | Friendliness and loyalty | Pride and anger ;; Skill in war ;; Fear of the gods | The suitors betray it. | Commentary 3: The suitors
+
+=== 1.2i
+? Compare what Zeus promises with what Jupiter promises. Why does Virgil turn the council into a prophecy of Rome?
+= Zeus promises that one man will return to his own island. Jupiter promises Venus that Aeneas’ people will become the Romans, with an empire that has no end. Virgil does this because he wants to show that Rome’s power, and Augustus’, was part of the gods’ plan from the start.
++ I explained Zeus’ promise ;; I explained Jupiter’s promise ;; I linked it to Rome or Augustus
+? Which steps of the Homeric guest-scene appear at Dido's feast? How does Virgil turn hospitality into a trap?
+= The guests sit down, water is poured over their hands, and servants bring bread and fill the cups. Virgil turns it into a trap because one guest is Cupid in disguise. Dido’s kindness lets him make her fall in love, and this destroys her.
++ I gave two steps of the guest scene ;; I mentioned Cupid in disguise ;; I said it harms Dido
+? How does Nolan's ‘Zeus's law’ make xenia clear to a modern audience? What does Penelope's trap show?
+= “Zeus’s law” sounds like a commandment, and the characters explain it as treating others as you want to be treated. Penelope can’t throw the suitors out, because she would break the law that they are abusing. So good people are trapped by a rule that bad people ignore.
++ I explained the phrase “Zeus’s law” ;; I explained why Penelope can’t throw them out ;; I said how it helps a modern audience
+? What do the neighbours want instead of marriage, and why? How is Penelope changed?
+= The neighbours want the water from her well, because water is scarce after society has collapsed. Penelope is still clever and loyal, but she now has real power: she threatens to cut off the water until her son is safe. This suits a time when wars seemed to be about resources, and readers expect a strong heroine.
++ I said they want water, and why ;; I said Penelope uses the water as a weapon ;; I linked it to the modern world
+quiz Which goddess pleads with Jupiter for Aeneas? | Venus | Juno ;; Diana ;; Minerva | She is his mother. | Athena pleads for Odysseus, Venus pleads for Aeneas
+quiz What does _imperium sine fine_ mean? | Empire without end | War without mercy ;; Travel without rest ;; Love without hope | It is what Jupiter promises Rome. | Athena pleads for Odysseus, Venus pleads for Aeneas
+quiz Who is disguised as Ascanius at Dido’s feast? | Cupid | Mercury ;; Achates ;; Apollo | He makes Dido fall in love. | The Homeric guest-scene in Dido’s palace
+quiz In the film, why must strangers be treated well? | They might be gods in disguise | They might be rich traders ;; They might bring an army ;; They might know the way home | This is part of “Zeus’s law”. | Breaking Zeus's law
+quiz What modern thing does García-Molina compare “Zeus’ Law” to? | The Ten Commandments | A military order ;; A marriage contract ;; A trade agreement | It makes a Greek idea easy to understand. | Eduardo García-Molina
+quiz What do the neighbours want in _The Infinite Horizon_? | Water | Gold ;; Weapons ;; A new king | Penelope owns a well. | What the suitors want, and a Penelope who fights
+quiz Who kidnaps Penelope’s son in the comic? | Hull | Burke ;; Fortunato ;; Antinous | He leads the men who want her water. | Hull's threat
+quiz Why did Carthage matter to a Roman reader? | It was Rome’s old enemy | It was where Augustus was born ;; It was Homer’s home city ;; It was the first capital of Italy | Dido’s tragedy helps to explain why. | The Homeric guest-scene in Dido’s palace
+
+=== 1.3
+? What does Telemachus achieve by calling the assembly, even though it fails?
+= He shows in public that he is becoming a man, accuses the suitors in front of everyone, and lets the people hear Zeus’s warning. The assembly does nothing, but the suitors can no longer say that they were not warned.
++ I said it was a step in growing up ;; I said the suitors are accused in public ;; I mentioned the warning
+? Why does Aegyptius' question ‘Who calls us now?’ matter after so many years?
+= There has been no assembly since Odysseus left, so the question reminds us that Ithaca has had no proper leader. It also shows how brave it is for the young Telemachus to call one.
++ I said there had been none since Odysseus left ;; I said what this shows about Ithaca or Telemachus
+? What are the ‘two disasters’ Telemachus describes? How does he appeal to the gods and to shame?
+= The first disaster is the loss of his father. The second is the suitors, who are eating up his property and trying to marry his mother against her wishes. He tries to shame the people by reminding them that Odysseus was kind to them like a father.
++ I gave both disasters ;; I explained how he makes the people feel shame
+? How does Antinous shift the blame onto Penelope? What does the web trick reveal about her mētis?
+= Antinous says that Penelope has given the suitors false hope and tricked them, so it is her fault that they stay. She wove a shroud by day and undid it by night for three years. This shows her _mētis_: like her husband, she uses cunning when she has no force.
++ I said Antinous blames Penelope ;; I explained the trick ;; I linked it to _mētis_ or to Odysseus
+? Describe the omen of the eagles. How do Halitherses and Eurymachus respond, and what does this show about the suitors?
+= Two eagles fly from the mountain and rip at faces and necks. Halitherses says that Odysseus is near and that the suitors will die. Eurymachus laughs at him. This shows that the suitors have no respect for the gods or for older people.
++ I described the eagles ;; I gave Halitherses’ meaning ;; I said how Eurymachus responds, and what it shows
+quiz What happens to Telemachus at the end of his speech? | He bursts into tears | He draws his sword ;; He leaves the island ;; He forgives the suitors | He is not yet as strong as his father. | Commentary
+quiz What did Penelope say she was weaving? | A shroud for Laertes | A sail for Odysseus ;; A cloak for Athena ;; A wedding dress | She undid it every night. | Penelope's web
+quiz For how long did the trick work? | Three years | Three weeks ;; One year ;; Ten years | A slave gave her away. | Penelope's web
+quiz Which birds did Zeus send? | Two eagles | Three doves ;; A swan ;; A flock of crows | They warned the suitors. | The eagles
+quiz Who explained the omen? | Halitherses | Aegyptius ;; Antinous ;; Mentor | He was an expert at prophecy. | The eagles
+quiz Why is Eurymachus’ behaviour shocking? | He does not care about his society’s customs | He is the youngest man there ;; He speaks a foreign language ;; He has never met Odysseus | He speaks for the suitors. | Commentary
+quiz When did Halitherses say that Odysseus would return? | In the twentieth year | In the tenth year ;; In the next spring ;; After Laertes’ death | He had said so when Odysseus left for Troy. | The eagles
+
+=== 1.3i
+? How is Juturna's eagle different from Zeus's eagles? What lesson about omens and oaths does Virgil add?
+= Zeus really sent the eagles in Homer, and those who mock the sign are punished. Juturna’s eagle is a trick by a minor goddess, and those who believe it are ruined. Virgil’s lesson is that breaking a sworn treaty is wrong, and that wishing cannot change fate.
++ I said Zeus’ omen is true ;; I said Juturna’s is false ;; I explained the lesson about oaths or fate
+? How does Nolan show Telemachus growing up? What has he kept from the Telemachy?
+= Nolan keeps the insults, the secret journey, the visit to Sparta and the stories about his father. Telemachus grows up by arguing with his mother as an equal and by facing the suitors. Nolan adds the modern idea of a son who is hurt by an absent father.
++ I gave something kept from the Telemachy ;; I said how Telemachus grows up ;; I mentioned a modern change
+? How does Duggan rework Telemachus as Terrence? What is kept from Homer?
+= Terrence, like Telemachus, is a son without a father, surrounded by enemies who use him against his mother. But he is younger, and it is the enemy Hull who tries to teach him to shoot. By issue 5 he has lost hope. Duggan asks what war does to the children who are left behind.
++ I gave a similarity with Telemachus ;; I gave a difference ;; I said what Duggan is asking about war
+quiz Who sends the false omen in the _Aeneid_? | Juturna | Venus ;; Dido ;; Jupiter | She is Turnus’ sister. | Zeus’s omen in Ithaca, Juturna’s false omen in Italy
+quiz What do the Italians do after seeing the omen? | They break the treaty | They surrender ;; They kill Tolumnius ;; They sail home | The augur had told them to fight. | Zeus’s omen in Ithaca, Juturna’s false omen in Italy
+quiz What did Propertius say was “greater than the _Iliad_”? | The _Aeneid_ | The _Odyssey_ ;; His own poems ;; The city of Rome | Virgil was still writing it. | Propertius
+quiz How do Telemachus and Penelope speak in the film? | They argue as equals | They speak only by letter ;; She obeys him in silence ;; They speak through a servant | In Homer he tells her to go to her room. | The Telemachy kept, and a mother and son who argue
+quiz What does Hull try to teach Terrence? | How to shoot | How to farm ;; How to sail ;; How to read | Penelope is furious. | Hull and the rifle
+quiz What does Terrence say about his father? | He’s never coming home | He’s the best soldier ;; He’s hiding in the hills ;; He’s a liar | He has lost hope. | A son who has given up
+quiz What throne has Penelope been sitting on, in Nolan’s film? | An empty one | A stolen one ;; A golden one ;; A broken one | She has ruled for twenty years. | The Telemachy kept, and a mother and son who argue
+
+=== 1.4
+? How do the courts of Nestor and Menelaus contrast with Odysseus' house on Ithaca?
+= Nestor and Menelaus welcome strangers, feed them and give help, so their houses are orderly. On Ithaca the guests abuse the house and the host has no power. The good courts show Telemachus, and us, how his own home ought to be.
++ I described the good courts ;; I described Ithaca ;; I said what the contrast teaches
+? Identify three signs of proper xenia in Telemachus' welcome at Pylos.
+= The hosts stand up and greet the strangers with open arms, sit them on soft fleeces, and give them food and wine. They also ask them to share the prayer to Poseidon.
++ I gave two signs ;; I gave a third sign
+? What does Telemachus want from Nestor? How does he show he is growing up?
+= He wants the truth about whether his father is alive or dead, even if it is painful. He speaks clearly and politely to a famous king, and asks not to be pitied, which shows that he is growing up.
++ I said he wants news of his father ;; I said he asks for the plain truth ;; I said how this shows that he is growing up
+? What does Nestor's refusal to let Telemachus sleep on his ship show about a good host?
+= A good host gives his best, and would be ashamed to let a guest sleep on a ship while he has beds and blankets. It is a matter of honour, and Nestor expects his sons to do the same.
++ I said a host must offer his best ;; I said it is a matter of honour or shame
+? Why does Menelaus scold Eteoneus? What experience makes him generous to strangers?
+= Eteoneus asked whether to send the strangers away. Menelaus is angry because he and his men were fed by many hosts on their own way home. He knows what it is like to need help, so he gives it.
++ I said Eteoneus wanted to turn them away ;; I said Menelaus had been helped himself
+? How does Menelaus' grief for Agamemnon and Odysseus prepare Telemachus (and us) for the rest of the poem?
+= It shows that winning the war brought loss and not happiness. It makes Telemachus proud of his father but also makes him cry, and it makes us want Odysseus to return.
++ I said the victors suffer too ;; I said how it affects Telemachus ;; I said how it affects us
+? Why does Helen drug the wine? What does it suggest about memory and grief after Troy?
+= She drugs the wine because everyone is weeping about Troy, and the drug stops all grief for a day. It suggests that the memories are too painful to bear without help, but forgetting is not a real cure.
++ I said it stops grief ;; I said the memories are too painful ;; I commented on forgetting
+? What do the suitors plan? How does this raise the stakes for Telemachus' return?
+= They plan to wait in the straits with a ship and twenty men, and kill Telemachus on his way back. The suitors are now ready to murder, so he is in real danger, and they deserve their punishment even more.
++ I explained the ambush ;; I said this makes them murderers ;; I said it raises the tension
+quiz Who was the oldest and wisest of the Greeks at Troy? | Nestor | Menelaus ;; Agamemnon ;; Ajax | Telemachus visits him first. | Commentary
+quiz Who goes with Telemachus to Sparta? | Peisistratus | Eumaeus ;; Halitherses ;; Orestes | He is Nestor’s son. | Commentary
+quiz Whose family story is repeated as a warning? | Agamemnon’s | Achilles’ ;; Priam’s ;; Nestor’s | It is compared with Odysseus’ own family. | Commentary
+quiz What did Helen’s drug do? | It took away grief | It made people tell the truth ;; It made people young ;; It put people to sleep | It came from Egypt. | Helen's drug
+quiz Who told Menelaus where Odysseus was? | Proteus | Circe ;; Tiresias ;; Poseidon | He is a god of the sea. | Commentary
+quiz What does Telemachus learn about his father? | He is held on Kalypso’s island | He is buried in Egypt ;; He is living in Troy ;; He is on his way to Pylos | He now has hope. | Commentary
+quiz What makes Telemachus cry in Sparta? | Menelaus praises Odysseus | Helen insults Penelope ;; He is refused a bed ;; He hears of the suitors’ plot | He misses his father. | Menelaus' grief
+quiz Who leads the plan to kill Telemachus? | Antinous | Eteoneus ;; Aegisthus ;; Mentor | He asks for a ship and twenty men. | Suitors plot revenge
+
+=== 1.4i
+? How is Aeneas' retelling of Troy like Menelaus' grief? Whose side of the war does Virgil tell?
+= Both men tell of Troy at a feast given by a royal host, and the memory brings grief and tears. But Menelaus was one of the winners. Aeneas is a refugee who saw his own city destroyed, so Virgil tells the story from the losing side, because the Romans claimed to come from Troy.
++ I said both tell of Troy at a feast with grief ;; I said Aeneas is on the losing side ;; I linked this to Rome’s Trojan origins
+quiz Who asks Aeneas to tell his story? | Dido | Helen ;; Lavinia ;; Venus | It is at the end of her feast. | Menelaus mourns Odysseus; Aeneas renews unspeakable grief
+quiz In which books does Aeneas tell his story? | Books 2 and 3 | Books 1 and 2 ;; Books 6 and 7 ;; Books 11 and 12 | Odysseus does the same in Books 9 to 12. | Menelaus mourns Odysseus; Aeneas renews unspeakable grief
+quiz What does Virgil call Ulysses? | Fierce | Clever ;; Faithful ;; Gentle | His trick destroyed Aeneas’ city. | Menelaus mourns Odysseus; Aeneas renews unspeakable grief
+quiz What does Aeneas call his grief? | Unspeakable | Forgotten ;; Sweet ;; Useless | In Latin it is _infandum_. | Aeneas begins his story
+quiz What do the feasts in the Telemachy have in common? | The past is retold with tears | The guests fight each other ;; A god is unmasked ;; The host refuses to eat | Virgil builds on this pattern. | Menelaus mourns Odysseus; Aeneas renews unspeakable grief
+quiz From whom did the Romans claim descent? | The Trojans | The Spartans ;; The Phaeacians ;; The Egyptians | This is why Virgil tells the story from their side. | Menelaus mourns Odysseus; Aeneas renews unspeakable grief
+
+=== 1.P
+quiz What does Homer’s “man” become in Virgil? | Arms and the man | The Captain’s voice ;; The bard’s trick ;; The queen’s song | It is a new proem for the founder of Rome. | Telemachy: what later works took
+quiz What does Venus get from Jupiter that Athena did not get from Zeus? | The promise of an empire | A swift ship ;; The death of Poseidon ;; A new husband | Zeus only promised a return home. | Telemachy: what later works took
+quiz Which scene became the trap that ruined Dido? | The guest scene | The bow contest ;; The omen of the eagles ;; The assembly | Telemachus’ welcome is the model. | Telemachy: what later works took
+quiz What is different about Juturna’s eagle? | The omen is false | The omen is ignored ;; The bird is dead ;; The bird can speak | The Italians believe it. | Telemachy: what later works took
+quiz What do the suitors want in _The Infinite Horizon_? | The well | The throne ;; The bow ;; The ship | Penelope fights for her son. | Telemachy: what later works took
+quiz What is _xenia_ called in Nolan’s film? | Zeus’s law | The golden rule ;; The old way ;; Athena’s gift | The house is under siege. | Telemachy: what later works took
+
+=== 2.1
+? Summarise the three qualities of Odysseus revealed in Book 5.
+= He is cunning: he tells Kalypso tactfully that he wants to leave, and makes her swear an oath. He is resourceful and hard-working, because he builds his own craft. He has endurance, because he survives the shipwreck and swims to land.
++ I gave cunning, with evidence ;; I gave resourcefulness, with evidence ;; I gave endurance, with evidence
+? What is Zeus' plan for Odysseus, and how will he travel home?
+= Zeus decides that Odysseus must go home because he has suffered enough. He will drift for twenty days on a raft to Scheria, and the Phaeacians will then take him home by ship with rich gifts.
++ I said he must go home ;; I mentioned the raft ;; I mentioned the Phaeacians
+? How does Kalypso treat Hermes as a guest? What does Hermes' complaint about the journey suggest about her island?
+= She gives him a fine chair, food and drink before she asks for his news, so she is a good host. Hermes complains that he had to cross endless sea with no cities or sacrifices. It shows that her island is lonely and cut off from human life.
++ I described her welcome ;; I explained Hermes’ complaint ;; I said the island is isolated
+? What does this picture of Odysseus on the shore show about his feelings on Ogygia?
+= He sits weeping and staring at the sea all day, longing for home. He no longer wants Kalypso, and he has no choice about staying, so the beautiful island is really a prison.
++ I said he weeps or longs for home ;; I said he does not want to be there ;; I called it a kind of prison
+? Why does Odysseus reject immortality with Kalypso? What makes human life worth living in the Odyssey?
+= He chooses a mortal life with his own wife, home and people. On Kalypso’s island he would live for ever, but with no city, work or purpose. The poem suggests that struggle, family and community make a life worth living.
++ I said he wants his home and wife ;; I said the island has no community or work ;; I said what makes life worth living
+? How does Odysseus refuse Kalypso without insulting her? Which words show his mētis?
+= He agrees that Kalypso is more beautiful than Penelope, and calls her a “great goddess”, before he says that he still wants to go home. By praising her first he avoids her anger, which shows his _mētis_.
++ I said he praises her ;; I quoted some of his words ;; I linked it to _mētis_
+? Why does Odysseus wish he had died at Troy? What does this tell us about burial and kleos?
+= At Troy he would have had a funeral and honour from the Greeks. If he drowns, nobody will know, and there will be no tomb and no fame. So burial and witnesses are needed for _kleos_.
++ I said he would have had a funeral and honour ;; I said death at sea is unknown ;; I linked this to _kleos_
+? How is ‘kleos through nostos’ different from the kleos of the Iliad? Use the swim to shore as evidence.
+= In the _Iliad_ a hero wins glory by dying in battle. Odysseus wins it by surviving and getting home. When his raft breaks he swims for three days and then covers himself with leaves, like an ember kept alive, so staying alive is itself heroic.
++ I explained _kleos_ in the _Iliad_ ;; I explained glory through coming home ;; I used the swim or the leaves
+quiz How long did Kalypso keep Odysseus? | Seven years | Seven days ;; One year ;; Ten years | She offered him immortality. | Commentary
+quiz Who brings Zeus’s order to Kalypso? | Hermes | Athena ;; Iris ;; Apollo | He is the messenger of the gods. | Zeus' decision
+quiz By what does Kalypso swear? | The river Styx | The head of Zeus ;; The walls of Troy ;; The sun | Odysseus makes her promise. | Commentary
+quiz Who destroys Odysseus’ raft? | Poseidon | Helios ;; Aeolus ;; Kalypso | He raises a storm. | Commentary
+quiz What are Odysseus’ leaves compared to at the end of Book 5? | Ashes that keep an ember alive | Waves that cover a rock ;; A shield in battle ;; A mother’s blanket | He is still just alive. | Kleos through nostos
+quiz What does _oikos_ mean? | Household | Journey ;; Ocean ;; Fame | It is what Odysseus wants to return to. | No Immortality
+quiz What does Kalypso say is better than Penelope’s? | Her body | Her cooking ;; Her island ;; Her singing | Odysseus agrees tactfully. | The choice
+
+=== 2.1i
+? How does Virgil reverse the Hermes and Kalypso scene? What does this show about pietas?
+= In Homer, Hermes frees a prisoner who longs to go home, and speaks to the woman. In Virgil, Mercury scolds a man who is happy to stay, and orders him to leave the woman who loves him. It shows that _pietas_ means putting duty to your son, your people and fate before your own happiness.
++ I explained what Hermes does ;; I explained what Mercury does ;; I linked it to duty or _pietas_
+? What has Virgil kept from Odysseus' cry in the storm? What has changed in who is remembered?
+= Virgil keeps the storm and the cry that those who died at Troy were three and four times lucky. But Aeneas remembers the Trojan dead, such as Hector and Sarpedon, because he is on the other side.
++ I gave the words that are kept ;; I said Aeneas remembers Trojans ;; I said why
+? What does Nolan keep from Homer's Kalypso, and what does he change? Why?
+= Nolan keeps the seven years, the offer of “forever” and Odysseus’ refusal. But he adds the lotus, so Odysseus has forgotten the past and has been happy. The real obstacle is now in his own mind, because Nolan is interested in memory and guilt.
++ I gave something that he kept ;; I mentioned the lotus or memory ;; I explained why he changed it
+? Who plays the Kalypso role in the comic? What is kept and what is changed?
+= No one person plays Kalypso: her role is shared by the drug from the purple flower, which keeps the Captain lost for years, and the doctor, who helps him to leave. The lost years are kept, but the goddess becomes addiction and injury, like the problems of real veterans.
++ I mentioned the drug ;; I mentioned the doctor ;; I linked it to modern veterans
+quiz Who tells Aeneas to leave Carthage? | Mercury | Neptune ;; Anchises ;; Cupid | Jupiter sent him. | Hermes sends Odysseus home; Mercury sends Aeneas away
+quiz What is Aeneas doing when the god finds him? | Building Dido’s city | Weeping on the shore ;; Mending his ships ;; Preparing for war | He is wearing a cloak that she made. | Hermes sends Odysseus home; Mercury sends Aeneas away
+quiz Of whom must Aeneas think, according to Mercury? | His son Ascanius | His wife Creusa ;; His friend Pallas ;; King Priam | The boy will inherit Italy. | Jupiter sends Mercury to Aeneas
+quiz What does _pietas_ ask Aeneas to give up? | What he wants | His weapons ;; His name ;; His faith | He must obey fate. | Hermes sends Odysseus home; Mercury sends Aeneas away
+quiz What did Macrobius call Virgil’s work? | A mirror of Homer’s | A theft from Homer ;; An insult to Homer ;; A joke about Homer | He listed the borrowings scene by scene. | Macrobius
+quiz Which two episodes does Nolan combine? | Kalypso and the Lotus-Eaters | Circe and the Sirens ;; Scylla and the Cyclops ;; Nausicaa and Helen | The lotus clouds Odysseus’ memory. | Kalypso's island and the Lotus-Eaters, combined
+quiz What does the Captain ask the doctor to do? | Break and reset his leg | Give him more of the drug ;; Hide him from the gang ;; Send a message home | He wants to be able to walk home. | I saved your life. Now save mine.
+quiz What is the Captain scared of? | How his family will find him | How far he must walk ;; What his enemies will do ;; Where he will be buried | He is scared of home. | I saved your life. Now save mine.
+
+=== 2.2
+? Why is the world of the Wanderings described as liminal (in between)?
+= It lies between nature and culture, and between savage and civilised. The creatures there are partly human, so by meeting them Odysseus, and the audience, can see what makes people truly human.
++ I said it is between two worlds ;; I gave savage and civilised, or nature and culture ;; I said what it helps us to see
+? How does Nausikaa respond to the naked stranger, and what does it show about her?
+= The other girls run away, but she stays and listens. She offers him food, clothes and a bath, and tells him how to reach the palace. She is brave, sensible and well trained in _xenia_.
++ I said she does not run away ;; I said she offers help ;; I described her character
+? How does Odysseus flatter Nausicaa? Why compare her to Artemis?
+= He says that she is as tall and beautiful as the goddess Artemis, and that her family and future husband are lucky. Artemis is a virgin goddess, so it is respectful praise, which shows that he is not a threat.
++ I described the praise ;; I explained why Artemis is a good choice ;; I said it makes her feel safe
+? What reasons does Nausicaa give her maids for helping Odysseus? Link them to Zeus and xenia.
+= She says that the man is lost and is not an enemy, and that all foreigners and beggars come from Zeus. So helping him is a religious duty, as well as a kindness.
++ I said he is lost or no danger ;; I said strangers come from Zeus ;; I linked this to _xenia_
+? How does Odysseus handle Nausikaa's interest in him without offending her?
+= He praises her at first, but then says very little. He lets her hint at marriage without agreeing or refusing. Later he says that nothing is sweeter than home, so nobody is insulted.
++ I said he does not answer her hints ;; I said he avoids refusing directly ;; I said he hopes to get home
+? In what ways is Phaeacia an ideal society? Give two examples of Alkinoos as a perfect host.
+= Phaeacia has a sense of right and wrong, is close to the gods, and treats strangers well. Alcinous raises Odysseus from the ashes and gives him his own son’s seat, and he sends him home in a ship with gifts.
++ I said why it is an ideal society ;; I gave one example of a perfect host ;; I gave a second example
+? What do Alcinous' actions toward the suppliant show? Why does he invoke Zeus?
+= He takes Odysseus’ hand, gives him his favourite son’s chair, and feeds him before he asks any questions. He pours an offering to Zeus because Zeus protects people in need, so honouring the stranger honours the god.
++ I described his actions ;; I said Zeus protects those in need
+? Who is Odysseus compared to in the simile? Why is this surprising for the sacker of Troy?
+= He is compared to a woman crying over her dead husband as enemy soldiers drag her into slavery. It is surprising because Odysseus did exactly this to the women of Troy. The simile makes the winner feel the pain of his victims.
++ I described the woman ;; I said Odysseus caused such suffering ;; I said what the simile makes us feel
+quiz What does _liminal_ mean? | In between | Far away ;; Very old ;; Forbidden | The Wanderings are between nature and culture. | Commentary
+quiz What is Nausicaa doing when Odysseus meets her? | Washing clothes and playing ball | Praying in a temple ;; Picking flowers ;; Fishing with her father | Athena had sent her there. | Book 6: Odysseus and Nausikaa
+quiz To what is Odysseus compared as he comes out of the bushes? | A lion | A deer ;; A snake ;; A ghost | He has only a branch to cover him. | Commentary (continued)
+quiz Who is the queen of the Phaeacians? | Arete | Anticleia ;; Eurycleia ;; Helen | Odysseus is told to ask her for help. | Commentary (continued)
+quiz What is Alcinous’ greatest gift? | Transport home | A golden cup ;; His daughter ;; A herd of cattle | The ships travel as if by magic. | Civilized Phaeacia
+quiz What will happen to the Phaeacians for helping travellers? | Poseidon will punish them | They will rule the sea ;; Zeus will make them immortal ;; They will lose a war with Troy | An oracle had warned them. | Civilized Phaeacia
+quiz Which story makes Odysseus weep? | The sack of Troy | The death of Agamemnon ;; The birth of Athena ;; The journey of Heracles | Demodocus sings it. | The simile
+quiz For what does Odysseus say he is known? | His guile | His strength ;; His beauty ;; His wealth | The Greek word is _dolos_. | Civilized Phaeacia
+
+=== 2.2i
+? How does Virgil turn Nausicaa into Dido? Why did ancient critics think the simile fitted badly?
+= Virgil uses the same comparison, with Diana leading her nymphs, when Dido first appears. But Dido is a queen and a widow who is ruling a city. Ancient critics such as Probus said that the picture of a girl playing with friends did not suit a dignified ruler.
++ I mentioned the Diana or Artemis comparison ;; I said how Dido is different ;; I explained the criticism
+? Compare why Odysseus and Aeneas weep. How does Virgil change the meaning of the scene?
+= Odysseus weeps as a winner who is made to feel the pain that he caused. Aeneas weeps because he sees his own people’s defeat in the pictures. But he also takes hope, because their fame has reached even Carthage. So Virgil turns the cost of victory into comfort for the defeated.
++ I explained why Odysseus weeps ;; I explained why Aeneas weeps ;; I mentioned hope or fame
+? How does Nolan use Phaeacia and the weeping veteran? What has he added?
+= Nolan leaves out Phaeacia but keeps the veteran who weeps at songs about Troy, and moves the scene to Ithaca. He adds a confession: the Horse was a false gift that broke Zeus’s law. So Odysseus’ greatest success becomes his guilt, like the guilt of the scientist in _Oppenheimer_.
++ I said the scene is moved to Ithaca ;; I said he weeps at the songs ;; I explained the new guilt about the Horse
+? How does the comic rework hospitality and the veteran's story?
+= There is no feast and no singer. When the Captain helps his allies by taking their families aboard, the ship is sunk and the women drown. He hears them again in nightmares, so Odysseus’ tears become what we now call PTSD.
++ I said there is no feast or singer ;; I mentioned the drowned women ;; I linked it to trauma or PTSD
+quiz To which goddess is Dido compared? | Diana | Venus ;; Juno ;; Vesta | Homer compares Nausicaa to Artemis. | Nausicaa becomes Dido
+quiz What did Probus think of the comparison? | It did not suit Dido | It was better than Homer’s ;; It was written by someone else ;; It was too short | Dido is a queen in the middle of a city. | Aulus Gellius
+quiz What makes Aeneas weep in Carthage? | Pictures of the Trojan War | A song about Achilles ;; A letter from Creusa ;; The sight of his ships | They were in Juno’s temple. | Odysseus weeps at Demodocus’ song; Aeneas weeps at the frieze
+quiz What does _sunt lacrimae rerum_ express? | Sadness at human suffering | Anger at the gods ;; Joy at coming home ;; Fear of the sea | Here “there are tears for events”. | Odysseus weeps at Demodocus’ song; Aeneas weeps at the frieze
+quiz What does Nolan’s Odysseus call the Horse? | A broken gift | A brave plan ;; A lucky accident ;; A gift from Athena | It was an offering of peace that hid soldiers. | The broken gift
+quiz Which earlier Nolan film is about a man’s guilt for a weapon? | _Oppenheimer_ | _Inception_ ;; _Interstellar_ ;; _Memento_ | Reviewers linked it with this film. | No Phaeacia, but the weeping veteran stays
+quiz What does the Captain hear at night? | The women who drowned | The sound of bells ;; His wife singing ;; Enemy planes | He blames himself. | I heard them drown over and over
+
+=== 2.P
+quiz Which god replaces Hermes in Virgil? | Mercury | Apollo ;; Vulcan ;; Mars | He orders a lover to leave. | Parallel: what later works took
+quiz What do Odysseus and Aeneas both wish in a storm? | That they had died at Troy | That they had never married ;; That Poseidon would drown ;; That they had stayed in port | Virgil almost translates Homer’s words. | Parallel: what later works took
+quiz Whom does Nausicaa become in Virgil? | Dido | Juno ;; Lavinia ;; Creusa | Both are compared to a goddess with her nymphs. | Parallel: what later works took
+quiz What takes the place of Demodocus’ song in the _Aeneid_? | Pictures in a temple | A dream ;; A letter ;; A play | Aeneas sees the Trojan War. | Parallel: what later works took
+quiz How does Aeneas’ weeping differ from Odysseus’? | It also has hope in it | It is only pretence ;; It is caused by love ;; It makes him angry | He is a refugee, not a winner. | Parallel: what later works took
+quiz Where does Nolan use the veteran’s story? | In his island and homecoming scenes | In a scene at Mount Olympus ;; In a sea battle against Rome ;; In the opening at Carthage | The island is a kind of prison. | Parallel: what later works took
+
+=== 3.1
+? Why is Polyphemus called ‘a figure of violence and unreason’? What does the episode reveal about Odysseus?
+= Polyphemus eats his guests, laughs at the gods and lives without laws, so he is the opposite of civilised people. The episode shows Odysseus’ cleverness, in the plan to blind him, but also his faults: curiosity, greed for gifts, and pride when he shouts his name.
++ I explained why he is violent or lawless ;; I showed Odysseus’ cleverness ;; I showed one of his faults
+? What mistake do Odysseus' men make among the Cicones?
+= Odysseus tells them to leave at once, but they stay on the beach drinking and eating. This gives the Cicones time to bring help, and six men from each ship are killed.
++ I said they refused to leave ;; I said they were eating and drinking ;; I said what it cost
+? Why is the lotus dangerous to a homecoming? How does Odysseus deal with it?
+= Anyone who eats the lotus forgets home and wants to stay, so it destroys the wish for _nostos_. Odysseus drags his men back in tears and ties them up in the ships.
++ I said it makes them forget home ;; I linked it to _nostos_ ;; I said he forces them back
+? What kind of society do the Cyclopes have? Which features show they lack civilisation?
+= They have no farming, no councils and no shared laws, and each family lives alone in a cave. There is no community, so nobody has learned to live with others or to welcome strangers.
++ I gave two features, such as no laws or no farming ;; I said there is no community
+? Why does Odysseus choose to wait for the Cyclops instead of taking the cheese and leaving?
+= He is curious, and he hopes to receive guest-gifts. He admits that leaving would have been the better choice, because his decision costs the lives of his men.
++ I mentioned curiosity or gifts ;; I said he admits that it was a mistake
+? How does Polyphemus answer Odysseus' appeal to Zeus and xenia? What does this reveal about him?
+= Polyphemus calls him a fool and says that the Cyclopes are stronger than Zeus and do not fear the gods. Then he eats two of the men. He has no respect for gods or guests, so he is the worst possible host.
++ I said he does not fear Zeus ;; I said he eats the men ;; I said this is the opposite of _xenia_
+? How does Odysseus use the wine and a false name to trick Polyphemus? What ‘gift’ does Polyphemus offer in return?
+= Odysseus gives him strong wine until he is drunk, and says that his name is Noman. The Cyclops promises him a gift: he will eat Noman last. It is a cruel joke on the guest-gifts that a good host would give.
++ I explained the wine ;; I explained the false name ;; I explained the “gift”
+? Explain the ‘Nobody’ trick. How does it show mētis?
+= When Polyphemus shouts that Noman is killing him, the other Cyclopes think that no one is hurting him, and they go away. Odysseus planned this before he was in danger, so he defeats strength with intelligence.
++ I explained how the name works ;; I said the others go away ;; I linked it to intelligence or _mētis_
+? Why does Odysseus reveal his name? Is this hubris, kleos, or both?
+= Both. He wants the Cyclops, and the world, to know who beat him, and that is how _kleos_ works. But it is also _hubris_, because he boasts when he should be silent, and it lets the Cyclops curse him.
++ I explained _kleos_ ;; I explained _hubris_ ;; I said what the boast led to
+? What does Polyphemus ask of Poseidon? How does the curse shape the rest of the poem?
+= He asks that Odysseus should never get home, or else get home late, in another’s ship, without his men, and find trouble in his house. All of this comes true, so the curse is a plan for the rest of the poem.
++ I gave what he asks for ;; I said that it comes true ;; I gave an example from later in the poem
+quiz How many ships did Odysseus have when he left Troy? | Twelve | Three ;; Seven ;; Fifty | In the end he loses them all. | Commentary
+quiz What does the name “Outis” mean? | Nobody | Stranger ;; Sailor ;; Friend | The trick saves his life. | Commentary
+quiz How do the Greeks escape from the cave? | Under the sheep | Through a tunnel ;; In wine jars ;; On the giant’s back | The blind Cyclops does not notice. | Commentary
+quiz Who is Polyphemus’ father? | Poseidon | Zeus ;; Hades ;; Helios | He answers his son’s prayer. | Polyphemus’ curse
+quiz What stopped the Lotus-Eaters’ guests from leaving? | They forgot about home | They were tied up ;; Their ships were burned ;; They were too ill to walk | They only wanted more lotus. | The lotus
+quiz What does Polyphemus say about Zeus? | His people think nothing of him | He is afraid of him ;; He is Zeus’s brother ;; He sacrifices to him daily | He breaks every rule of _xenia_. | Zeus of strangers
+quiz Which characters at home are like Polyphemus? | The suitors | The slaves ;; The nurses ;; The singers | They also abuse _xenia_. | Commentary
+quiz In what kind of voice are the Wanderings told? | In the first person, by Odysseus | In letters, by his crew ;; In a song, by Penelope ;; In a dream, by Athena | So we hear only his side. | Commentary
+quiz What did the Greeks do in the land of the Cicones? | Sacked the town | Planted crops ;; Built a temple ;; Bought supplies | They stayed too long afterwards. | The Cicones
+
+=== 3.1i
+? What does Achaemenides add to Homer's story? How do the Trojans show the xenia Polyphemus refused?
+= He tells us what happened to a man whom Odysseus left behind, so we see the hero as a careless leader. The Trojans take him aboard, although he is a Greek enemy. Anchises gives him his hand, which is the pity for a suppliant that the Cyclops refused.
++ I said he was left behind by Odysseus ;; I said the Trojans save an enemy ;; I linked it to _xenia_ or _pietas_
+? What does Nolan keep from the Cyclops episode, and what has he made more realistic? Why?
+= Nolan keeps the cave, the men being eaten, the hot stake and the prayer to Poseidon. The Cyclops hardly speaks, and Odysseus shoots an arrow in anger and does not boast his name. Nolan wants it to feel real, and to show a commander whose anger harms his own men.
++ I gave something that he kept ;; I gave a change, such as the arrow ;; I explained why
+? How does the comic rework the Cyclops for a modern war? What is kept from Homer?
+= The Cyclops is a giant soldier in armour with one glowing eye, and his “sheep” are frightened prisoners. The Captain still wins by patience and cunning, goes for the eyes, and calls himself Nobody. But he never boasts, because in modern war staying unknown keeps you alive.
++ I described the modern Cyclops ;; I gave something kept from Homer ;; I explained why he does not boast
+quiz Who is Achaemenides? | A Greek left behind by Ulysses | A Trojan priest ;; A son of the Cyclops ;; A king of Sicily | Virgil invents a sequel to Homer. | The Cyclops episode told by a survivor
+quiz What do the Trojans do with Achaemenides? | They take him with them | They kill him ;; They leave him behind ;; They sell him as a slave | They show mercy to an enemy. | The Cyclops episode told by a survivor
+quiz In the film, why did the Cyclops not speak before? | People are like ants to him | He was under a spell ;; He did not know Greek ;; He was afraid of them | Odysseus asks, “Do you talk to ants?” | After the blinding
+quiz What does Nolan use in place of the shouted name? | An arrow | A song ;; A letter ;; A torch | Odysseus is angry, not proud. | Zeus's law in the cave, and an arrow instead of a name
+quiz What does Nolan’s crew blame Odysseus for? | Bringing a curse on them | Losing the ship’s mast ;; Eating all the food ;; Lying about the treasure | They think that he should have shown mercy. | Zeus's law in the cave, and an arrow instead of a name
+quiz Who are the “sheep” in the comic? | People held prisoner | Robots ;; Farm animals ;; Soldiers in white coats | They call the giant “the Master”. | The cave and the 'sheep'
+quiz How long does the Captain wait in the jungle? | Three hours | Three days ;; Ten minutes ;; One week | He uses patience, not strength. | Nobody
+quiz What does the Captain say when he is asked his name? | Nobody | Odysseus ;; Fortunato ;; The Master | It is Odysseus’ answer too. | Nobody
+
+=== 3.2
+? What is the theme of the Aeolus and Laestrygonian episodes? Who is responsible for each disaster?
+= Both show how badly things go when people lose control or make poor choices. The crew are to blame for the first, because they open the bag out of greed and mistrust, although Odysseus fell asleep and had not told them. He is more to blame for the second, because he let eleven ships enter a dangerous harbour.
++ I said who is to blame for the bag of winds ;; I said who is to blame for the lost ships ;; I gave a common theme
+? Why do the crew open the bag? How does this connect to the proem's ‘recklessness’?
+= They think that Aeolus gave Odysseus gold and silver, and that he is not sharing it. Their greed and jealousy make them act without thinking, which is the recklessness (_atasthalia_) that the proem says destroyed them.
++ I mentioned greed or jealousy ;; I said they thought it was treasure ;; I linked it to recklessness
+? Why does Odysseus survive when the other ships do not? Was his decision kingly?
+= He had kept his own ship outside the harbour, so he could cut the ropes and escape. It was clever but not kingly, because he did not warn the others, and a king should protect his men.
++ I said his ship was outside ;; I said he cut the ropes ;; I judged if it was kingly
+? How are Circe and Kalypso alike and opposite? What is the sexual double standard?
+= Both are goddesses on islands who could keep Odysseus from home. Circe starts as a threat and then helps him, but Kalypso starts as a helper and then keeps him prisoner. Penelope must be faithful while Odysseus sleeps with both, and this is the double standard.
++ I gave a similarity ;; I said how they are opposites ;; I explained the double standard
+? How does Circe abuse xenia? How do Hermes and Odysseus' cunning defeat her?
+= She welcomes the men with seats and food, but the food is drugged and she turns them into pigs. Hermes gives Odysseus a plant that protects him, and he uses his cunning to make her help him.
++ I said the food was drugged ;; I said they became pigs ;; I mentioned Hermes’ plant
+quiz Which wind was left out of the bag? | The west wind | The north wind ;; The south wind ;; The east wind | It would blow them home. | Commentary
+quiz Why does Aeolus refuse to help a second time? | The curse has begun to work | He has lost his powers ;; Odysseus has insulted his wife ;; He is a friend of the suitors | The Cyclops had prayed to Poseidon. | Commentary
+quiz How many ships did the Laestrygonians destroy? | Eleven | Two ;; Six ;; All twelve | Only Odysseus’ own ship escaped. | Commentary
+quiz How were the men killed by the Laestrygonians? | They were speared like fish | They were turned to stone ;; They were poisoned ;; They were drowned by a wave | Their attackers were giants. | The Laestrygonians
+quiz What stayed the same when the men became pigs? | Their minds | Their voices ;; Their hair ;; Their size | They knew what had happened to them. | Circe
+quiz Who led the men to Circe’s house? | Eurylochus | Polites ;; Elpenor ;; Eumaeus | He was second in command. | Commentary (continued)
+quiz How long did Odysseus stay with Circe? | A year | A night ;; A month ;; Seven years | Then he asked to leave. | Commentary (continued)
+
+=== 3.2i
+? Who causes the storm in Homer, and who in Virgil? Why does Virgil change the cause?
+= In Homer, the crew cause the storm by opening the bag, so it is human greed. In Virgil, Juno bribes Aeolus because she hates the Trojans. Virgil wants Aeneas to be innocent and dutiful, a hero who suffers because of the gods’ quarrel over Rome’s future.
++ I said the crew cause it in Homer ;; I said Juno causes it in Virgil ;; I explained why
+? Why does Virgil remind us of Circe only for the Trojans to sail past?
+= Virgil lets readers remember how Circe delayed Odysseus and turned his men into animals. Then Neptune blows the Trojans safely past. It shows that Aeneas is dutiful and protected, and that he will not be delayed by pleasure as Odysseus was.
++ I said it reminds us of Homer ;; I said the gods protect the Trojans ;; I compared Aeneas with Odysseus
+? How does Nolan rework Aeolus and Circe? What is kept and what is changed?
+= Nolan keeps the pigs, the witch and her directions to the land of the dead, but leaves out the gifts of Hermes. His Circe says that she only shows what the men already are, because of what they did at Troy. She becomes a judge of soldiers’ crimes, which suits a modern audience.
++ I gave something that he kept ;; I explained what the pigs now mean ;; I linked it to war crimes or a modern audience
+quiz What does Juno offer Aeolus? | A nymph as his wife | A golden sceptre ;; A new island ;; A share of Troy | She wants him to sink the Trojan ships. | Aeolus gives Odysseus the winds; Juno bribes Aeolus to let them loose
+quiz Who stops the Trojans from landing at Circe’s island? | Neptune | Juno ;; Venus ;; Mercury | He fills their sails with wind. | Odysseus stays a year; the Trojans sail straight past
+quiz What do the Trojans hear as they pass? | Lions, boars, bears and wolves | Sirens singing sweetly ;; Women weeping ;; Drums and trumpets | They were once people. | The Trojans reach the Tiber
+quiz What does Nolan’s Circe say about the pigs? | “This is who they are” | “They are my children” ;; “They asked for this” ;; “They are only dreaming” | She blames them for what they did at Troy. | This is who they are
+quiz Which herb is missing from the film? | Moly | Lotus ;; Laurel ;; Hemlock | In Homer, Hermes gives it to Odysseus. | Circe who reveals rather than transforms
+quiz What does Circe tell Odysseus about the journey home? | Only he will make it | He will die at sea ;; He must leave without a ship ;; His wife has remarried | He says that he defies the gods. | Only you
+quiz In Homer, what makes the winds escape? | Human greed | A goddess’ hatred ;; A broken ship ;; A blacksmith’s mistake | Virgil changes the cause. | Aeolus gives Odysseus the winds; Juno bribes Aeolus to let them loose
+
+=== 3.3
+? What is a catabasis? Why must a great epic hero make this journey?
+= A _catabasis_ is a journey down to the world of the dead. Facing death is the hardest test a hero can have, and Heracles did it too. Odysseus comes back with knowledge: how to get home, and what is waiting for him there.
++ I explained the word ;; I said it is a great test, like Heracles’ ;; I said what he gains
+? What does Teiresias warn about the cattle of the Sun, and what will happen if they are harmed?
+= He says that they must leave the Sun God’s cattle alone on Thrinacia. If they harm them, the ship and crew will be destroyed, and Odysseus will come home late, in someone else’s ship.
++ I said not to touch the cattle ;; I said the ship and crew will be lost ;; I said Odysseus will get home late
+? What news does Anticleia give of Ithaca, and how did she die?
+= Penelope is still loyal and weeps every day, Telemachus looks after the estate, and Laertes sleeps on the ground in rags. She herself died from missing Odysseus.
++ I gave news of Penelope or Telemachus ;; I gave news of Laertes ;; I said she died of longing for him
+? What happens when Odysseus tries to hold his mother? What does it teach about the dead?
+= He tries to hug her three times, and three times she slips away like a shadow or a dream. She explains that the dead have no flesh or bones, only a spirit, so love can’t cross from the living to the dead.
++ I said he tries three times ;; I said she is like a shadow or dream ;; I said the dead have no body
+? How did Agamemnon die? Why is his story a warning to Odysseus?
+= He was killed at a feast by Aegisthus, with the help of his own wife. It warns Odysseus not to walk in openly, and to be careful even of Penelope, although she turns out to be the opposite of Clytemnestra.
++ I said who killed him ;; I said it was at a feast or at home ;; I explained the warning
+? How does Achilles now feel about glory and death? Why is this surprising?
+= He says that he would prefer to be a poor man’s worker on earth than king of all the dead. It is surprising because in the _Iliad_ he chose a short life with glory. Here, living matters more than glory.
++ I said what he would prefer ;; I said he chose glory in the _Iliad_ ;; I said why this is surprising
+? What purposes does the Nekyia serve? Choose the two you think matter most.
+= _For example:_ it gives Odysseus directions home and a warning about the cattle, and it gives him news of his family. It also shows us the heroes of Troy again. I think that the change in values matters most, because Achilles says that life is better than glory, which is the idea of the whole _Odyssey_.
++ I gave two purposes ;; I explained why they matter ;; I used evidence
+quiz What does _catabasis_ mean? | A descent to the underworld | A feast for the gods ;; A return from war ;; A test of strength | Heracles made one too. | Commentary 1: Catabasis
+quiz Why does Odysseus need Tiresias? | To learn how to get home | To be cured of a wound ;; To ask for a new ship ;; To find his mother’s grave | Tiresias is a prophet. | Commentary 1: Catabasis
+quiz To whom do the cattle on Thrinacia belong? | The Sun God | Poseidon ;; Hades ;; Aeolus | They must not be harmed. | Tiresias
+quiz How many times does Odysseus try to hug his mother? | Three | One ;; Two ;; Seven | She slips away every time. | Anticleia
+quiz Who helped to kill Agamemnon? | His wife | His son ;; His brother ;; His cook | He was killed at a feast. | Agamemnon
+quiz Who refuses to speak to Odysseus? | Ajax | Achilles ;; Agamemnon ;; Heracles | He is still angry about Achilles’ armour. | Commentary 2: Underworld Conversations (continued)
+quiz What does Agamemnon tell Odysseus about women? | Not to trust even Penelope | To marry again ;; To send Penelope away ;; To take Circe home | He was betrayed himself. | Commentary 2: Underworld Conversations
+quiz What matters most in the _Odyssey_, according to the commentary? | Living | Winning ;; Ruling ;; Fighting | It is the opposite of the choice Achilles made. | Commentary 2: Underworld Conversations (continued)
+
+=== 3.3i
+? What has Virgil kept from the meeting with Anticleia? What does Anchises offer that Anticleia does not?
+= Virgil keeps the three failed hugs and the comparison with a dream. But Anticleia talks about the sadness at home, and Anchises shows Aeneas the souls of great Romans who are not yet born. Homer’s underworld looks back, and Virgil’s looks forward to Rome.
++ I gave something that Virgil kept ;; I said Anchises shows the future ;; I compared looking back and looking forward
+? How is Deiphobus' story like Agamemnon's? Who is now a villain?
+= Both are ghosts of men who were killed through their wives’ betrayal. But Deiphobus is a Trojan, betrayed by Helen, and Ulysses is one of the killers. So Homer’s hero becomes a villain, and our sympathy moves to the losing side.
++ I gave the pattern that they share ;; I said Deiphobus is Trojan ;; I said Ulysses is now a villain
+? How does Anchises' Roman mission answer Achilles' despair about death?
+= Achilles finds no meaning after death, and says that glory is not worth it. Anchises says that Romans have a task: to rule, to bring peace with law, to spare the conquered and defeat the proud. So a life has meaning through its service to Rome, not through one man’s fame.
++ I explained Achilles’ view ;; I explained the Roman mission ;; I compared glory for one man with service to Rome
+? How does Nolan stage the underworld? What has he kept from the Nekyia?
+= Nolan keeps the blood ritual, Tiresias’ directions and Agamemnon’s warning to come home in disguise. He replaces the first ghost, Elpenor, with Sinon, who died because of Odysseus’ lie at Troy. The dead now accuse him, so the scene is about a commander’s guilt.
++ I gave something that he kept ;; I mentioned Sinon ;; I said the scene is about guilt
+? How does the comic rework the journey to the dead?
+= The Captain does not go to Hades, but he meets the dead in his nightmares: his drowned allies, the man whom he killed, and his wife, who says that he does not belong there. Afterwards he is ready to go home. For modern readers, trauma takes the place of the underworld.
++ I said the dead come in dreams ;; I gave an example of a ghost ;; I linked it to trauma or a new purpose
+quiz Who tries to embrace his father three times? | Aeneas | Telemachus ;; Achilles ;; Orestes | Homer has the same scene with a mother. | Anticleia and Anchises
+quiz What does Anchises show his son? | Future Romans | The ruins of Troy ;; The way to Ithaca ;; A map of the sea | They are waiting to be born. | Anticleia and Anchises
+quiz Who betrayed Deiphobus? | Helen | Dido ;; Penelope ;; Lavinia | She hid his sword and opened the doors. | Agamemnon and Deiphobus
+quiz What must Romans do to the conquered? | Spare them | Forget them ;; Sell them ;; Fear them | They must also “subdue the proud”. | Anchises: the Roman mission
+quiz Who is the first ghost in Nolan’s film? | Sinon | Elpenor ;; Ajax ;; Patroclus | Nolan took him from Virgil. | New ghosts, and Agamemnon's warning kept (continued)
+quiz How should Odysseus come home, says Agamemnon’s ghost? | In disguise | With an army ;; Through the front door ;; In daylight | Agamemnon’s own welcome killed him. | Agamemnon and Tiresias
+quiz Where does the Captain meet the dead? | In his nightmares | In a cave ;; On the radio ;; In a hospital | He is haunted by guilt. | The underworld as nightmare
+quiz In the Captain’s dream, why has Penelope died? | He was not there | She drank poison ;; She was in a shipwreck ;; She ate the lotus | He got home too late. | The dream of home
+
+=== 3.4
+? Summarise the dangers Circe warns of in Book 12.
+= Circe warns him about the Sirens, whose song kills sailors, the monster Scylla, the whirlpool Charybdis, and the cattle of the Sun, which must not be touched.
++ I gave the Sirens ;; I gave Scylla or Charybdis ;; I gave the cattle of the Sun
+? How is atasthalia shown in the loss of the crew? Who is to blame?
+= The crew were told not to touch the cattle, but they were hungry and killed them anyway, so their own recklessness destroyed them. But Odysseus fell asleep, and he is the one telling the story, so he may be hiding some of his own blame.
++ I said the crew were warned ;; I called it recklessness ;; I commented on Odysseus’ part in it
+? What do the Sirens offer Odysseus? How does he manage to hear them safely?
+= They offer him knowledge and fame: they know everything that happened at Troy. He puts wax in his men’s ears and has them tie him to the mast, so he can hear the song but can’t follow it.
++ I said they offer knowledge ;; I mentioned the wax ;; I mentioned the mast
+? Why does Odysseus choose Scylla over Charybdis, and why does he hide the danger from his men?
+= Scylla will take six men, but Charybdis could swallow the whole ship, so it is the smaller loss. He does not tell the men because they might panic and stop rowing. It is a hard choice for a leader, and it takes away their chance to choose.
++ I compared the two losses ;; I explained why he hides it ;; I commented on his leadership
+? Why do the crew want to land on Thrinacia, and what oath does Odysseus make them swear?
+= They are exhausted and hungry, and Eurylochus says that sailing at night is dangerous. Odysseus makes them swear not to harm the cattle.
++ I said they are tired or hungry ;; I mentioned the danger at night ;; I gave the oath
+? How does Eurylochus persuade the men to kill the cattle? Is his reasoning sound?
+= He says that starving is the worst way to die, and that they can make it up to the god by building him a temple. It sounds sensible to hungry men, but it is not sound, because they had sworn an oath and been warned. A promise for later doesn’t undo a crime.
++ I gave his argument about starving ;; I mentioned the temple ;; I judged whether it makes sense
+? What does Helios demand, and how does Zeus respond? What does this show about divine justice?
+= Helios demands that the men be punished, or he will take his light down to the dead. Zeus destroys the ship with a thunderbolt. It shows that the gods punish those who break an oath and take what is sacred.
++ I gave Helios’ demand or threat ;; I said Zeus destroys the ship ;; I commented on divine justice
+quiz What do the Sirens say they know? | Everything that happened at Troy | The way to Hades ;; The name of every star ;; The future of Rome | They offer knowledge. | The Sirens
+quiz How many men does Scylla take? | Six | Two ;; Ten ;; All of them | They were his best fighters. | Scylla
+quiz To what does Homer compare the men caught by Scylla? | Fish on a line | Birds in a net ;; Sheep in a pen ;; Leaves in the wind | They gasp as they are lifted up. | Scylla
+quiz Who persuades the men to eat the cattle? | Eurylochus | Tiresias ;; Elpenor ;; Polites | They were starving. | The cattle
+quiz What does Helios threaten to do? | Shine only on the dead | Burn the island ;; Marry Circe ;; Flood the earth | Zeus agrees to punish the men. | Helios
+quiz What is Odysseus doing when the cattle are killed? | Sleeping | Hunting ;; Fishing ;; Fighting | He had gone away to pray. | Commentary 2: Atasthalia
+quiz Where does Odysseus float to after the shipwreck? | Kalypso’s island | Ithaca ;; Phaeacia ;; Troy | He is the only one alive. | Commentary 1: Book 12
+
+=== 3.4i
+? Compare how Odysseus and Aeneas deal with the strait. What does each choice show about leadership?
+= Odysseus chooses Scylla and loses six men to save the rest, and he hides the danger. Aeneas obeys the prophet’s warning, takes the long way round and loses nobody. Odysseus leads by cunning and accepts the cost, but Aeneas leads by obeying the gods.
++ I explained Odysseus’ choice ;; I explained Aeneas’ choice ;; I compared their leadership
+? What pattern do the cattle of Helios and the Harpies' herds share? Why are the Trojans not destroyed?
+= In both, hungry men kill animals that they should not touch, and they are cursed for it. Odysseus’ crew die because they broke an oath. The Trojans are only frightened, because they are fated to found Rome, and the curse later turns out to be harmless.
++ I gave the shared pattern ;; I said what happens to each group ;; I linked the Trojans’ survival to fate
+? How does Nolan present the Sirens and the crew's death? Why make these changes?
+= Nolan’s Sirens sing about each person’s secret wishes, and tell Odysseus that he does not really want to go home. When the crew die, Athena asks him if it is chance or consequence. Nolan makes the danger psychological, because his film is about a leader’s guilt.
++ I explained the new song ;; I mentioned the question of blame ;; I explained why Nolan changed it
+? How does the comic rework the Sirens and the loss of the crew?
+= The Sirens become a woman’s voice on the radio, who promises that people will be saved, but really they are made into slaves. The Captain then loses Fortunato, his last friend, and is alone at sea like Odysseus. Duggan shows how desperate people can be misled by the media.
++ I explained the radio voice ;; I mentioned Fortunato’s death ;; I linked it to the modern world
+quiz Who warns Aeneas about Scylla? | Helenus | Circe ;; Anchises ;; Mercury | He is a prophet. | A danger faced, a danger avoided
+quiz What does he tell Aeneas to do? | Sail the long way round | Fight the monster ;; Close his ears ;; Wait for the wind to drop | Nobody is lost. | A danger faced, a danger avoided
+quiz Who curses the Trojans for killing cattle? | Celaeno, a Harpy | Juno, the queen ;; Circe, a witch ;; Dido, a ghost | She says that they will eat their tables. | The cattle of Helios and the herds of the Harpies
+quiz What happens to that curse later? | It turns out to be harmless | It kills Anchises ;; It destroys the fleet ;; It is never mentioned again | The Trojans must live to found Rome. | The cattle of Helios and the herds of the Harpies
+quiz In the film, what secret does the song tell Odysseus? | He doesn’t really want to go home | His wife has forgotten him ;; His son is dead ;; He will be a god | It shows his guilt. | The song
+quiz What does Odysseus say about hiding the danger of Scylla? | He had every right | He had forgotten to tell them ;; He was asleep ;; He was tricked by Athena | Six men died. | Scylla
+quiz What promises safety in _The Infinite Horizon_? | A voice on the radio | A letter from home ;; A map to an island ;; A message in the sky | It leads people into slavery. | The woman on the radio
+quiz Which friend does the Captain lose? | Fortunato | Burke ;; Terrence ;; Hull | He dies in a small boat. | Adrift once again
+
+=== 3.P
+quiz What does Virgil add to the Cyclops story? | The man whom Odysseus left behind | A second Cyclops who is kind ;; The death of Polyphemus ;; A battle with the Trojans | He is called Achaemenides. | Wanderings: what later works took
+quiz Whose servant does Aeolus become in the _Aeneid_? | Juno’s | Venus’ ;; Neptune’s ;; Dido’s | She wants to wreck the Trojans. | Wanderings: what later works took
+quiz What do the Trojans do with Circe’s island? | They sail past it | They burn it ;; They spend a year there ;; They build a city there | Homer’s adventure is recalled and avoided. | Wanderings: what later works took
+quiz Who replaces Anticleia in Virgil? | Anchises | Creusa ;; Dido ;; Evander | He shows Rome’s future. | Wanderings: what later works took
+quiz What answers Achilles’ despair in the _Aeneid_? | Rome’s mission | Dido’s love ;; Helen’s drug ;; Juno’s anger | “Remember, Roman…” | Wanderings: what later works took
+quiz How do the Trojans escape Scylla? | They obey a warning | They kill her ;; They trick her ;; They give her gifts | Odysseus lost six men to her. | Wanderings: what later works took
+
+=== 4.1
+? Why does the pace slow down in the second half of the poem? What is Odysseus testing?
+= The monsters are gone, and now the danger comes from people in Odysseus’ own house, so he has to be patient and careful. He is testing who has stayed loyal to him, among his family, his slaves and his subjects.
++ I said the danger is now at home ;; I said he must be patient ;; I said he is testing loyalty
+? Why do the Phaeacians suffer for helping Odysseus? What does this show about the justice of the gods?
+= Poseidon is angry that they helped Odysseus, and turns their ship to stone, and Zeus allows it. They were perfect hosts, so it seems unfair. It suggests that the gods care about their own honour as well as about justice.
++ I said Poseidon was angry ;; I said they had done nothing wrong ;; I commented on divine justice
+? Why does Athena admire Odysseus' lies? What do they share?
+= She likes him because he is as clever and careful as she is, and lies well even to a stranger on his own island. Both are known for _mētis_: she among the gods, and he among humans.
++ I said she admires his cleverness ;; I said they share _mētis_
+? How does Eumaeus' xenia contrast with the suitors' behaviour?
+= Eumaeus is a poor slave, but he shares his food, shelter and bed-blanket with a beggar. The suitors are rich nobles, but they take another man’s food and give nothing. So good character does not depend on wealth or birth.
++ I described Eumaeus’ welcome ;; I described the suitors ;; I said what the contrast teaches
+? What does Eumaeus offer the beggar, and what does he say about the suitors and the gods?
+= He offers a seat on his own thick blanket, and says that he gives a little, but gladly. He says that Zeus watches over beggars and strangers, and that slaves live in fear of the young men who have power over them.
++ I said what he offers ;; I said Zeus protects strangers ;; I mentioned the young men in power
+? What three instructions does Odysseus give Telemachus? Why is self-control so important now?
+= Telemachus must not react if the suitors hurt his father, must take the weapons away when his father nods, and must not tell anyone who the beggar is, not even Penelope. One mistake would give them away, and they are only a few against many.
++ I gave two instructions ;; I gave the third ;; I said why self-control matters
+? How do the suitors react to the news of Telemachus' return? What do they now plan?
+= They are surprised and troubled, because their ambush failed. Antinous says that a god must have saved him, and wants to kill him on Ithaca before he can call an assembly, because the people no longer support them.
++ I said they are troubled ;; I said they plan to kill him ;; I said why they want to act quickly
+? How do father and son react when they recognise each other?
+= At first Telemachus does not believe him, and thinks that he is a god or a trick. Then they hold each other and cry loudly, like birds whose young have been taken. It shows how much time and love they have lost.
++ I said Telemachus doubts at first ;; I said they weep together ;; I mentioned the birds
+quiz How does Athena disguise Odysseus? | As a beggar | As a priest ;; As a sailor ;; As a woman | He can test people’s loyalty. | Commentary 1
+quiz What happens to the Phaeacian ship? | It turns to stone | It catches fire ;; It is given to Odysseus ;; It sinks in a storm | Poseidon punishes them. | The ship turned to stone
+quiz What is Eumaeus’ job? | Swineherd | Cook ;; Singer ;; Boatman | He is one of the few loyal slaves. | Commentary 2
+quiz What does Odysseus do when Athena asks who he is? | He lies | He weeps ;; He runs away ;; He kneels | She is pleased by his cunning. | Commentary 1
+quiz Who must not be told that the beggar is Odysseus? | Anyone at all | Only the suitors ;; Only Laertes ;; Only the slaves | Even Penelope must not know. | Commentary 3
+quiz What must Telemachus do when his father nods? | Take the weapons away | Lock the doors ;; Bring the bow ;; Call the assembly | The suitors will have nothing to fight with. | Commentary 3
+quiz To what are the weeping father and son compared? | Birds that have lost their young | Rivers in flood ;; Wolves in winter ;; Sailors in a storm | The simile shows their grief. | The reunion
+quiz What does Eumaeus serve as in the poem? | A contrast to the suitors | A messenger of Zeus ;; A rival for Penelope ;; A spy for Antinous | He respects _xenia_ although he is poor. | Commentary 2
+
+=== 4.1i
+? How is Evander like Eumaeus? Why does Virgil make the humble host a founder of Rome?
+= Both are poor hosts who offer a stranger all they have, a simple bed with an animal skin, and care about goodness more than wealth. But Evander is a king living where Rome will stand. Virgil wants to show that Rome’s greatness began with simple, old-fashioned virtue.
++ I gave a similarity ;; I said Evander is a king on the site of Rome ;; I explained Virgil’s message
+quiz Where is Evander’s house? | Where Rome will be built | On Ithaca ;; Near Carthage ;; On Mount Etna | Cattle graze where the Forum will be. | Eumaeus’ hut and Evander’s house
+quiz What does Evander tell Aeneas to scorn? | Wealth | Danger ;; Love ;; Prophecy | Hercules once stayed there too. | Evander’s house
+quiz What does Aeneas sleep on? | Leaves and a bearskin | A golden couch ;; A ship’s deck ;; A marble floor | Eumaeus gave Odysseus a goatskin. | Evander’s house
+quiz What idea do Homer and Virgil share here? | True hospitality comes from the heart | Only kings can be good hosts ;; Guests should pay for their food ;; Strangers must not be trusted | It is not about riches. | Eumaeus’ hut and Evander’s house
+quiz What does Evander’s poor hut suggest about Rome? | It began with honest virtue | It would always stay poor ;; It was built by slaves ;; It copied Greek palaces | Augustus’ grand city had a humble start. | Eumaeus’ hut and Evander’s house
+quiz Which god had visited Evander’s house? | Hercules | Mars ;; Apollo ;; Neptune | Evander is proud of this. | Evander’s house
+
+=== 4.2
+? How do Melanthius and Antinous show extreme disregard for xenia?
+= Melanthius is a servant who insults and tries to hurt a poor stranger, and he takes the suitors’ side. Antinous refuses the beggar even a crumb and throws a stool at him, although he is eating another man’s food himself.
++ I explained what Melanthius does ;; I explained what Antinous does ;; I linked it to _xenia_
+? Why is Argus' death so moving? What does the neglected dog show about the palace?
+= Argos waits twenty years, recognises his master, and then dies. Odysseus has to hide his tears. The neglected dog on the dung heap shows how the palace has been allowed to rot without its master.
++ I said he recognises Odysseus and dies ;; I said Odysseus must hide his tears ;; I said what he stands for
+? How does Antinous insult the beggar? Why is throwing the stool such a serious offence against xenia?
+= Antinous calls him a pest and tells him to get lost. Beggars and strangers are protected by Zeus, so hitting one is an attack on the god’s own law. It is worse because the food and the house are not even his.
++ I described the insults ;; I said Zeus protects beggars ;; I said it is not his house or food
+? How does the abuse of the beggar build towards the slaughter?
+= Each insult, from Irus, Melantho and Eurymachus, adds to the list of crimes, so we want them to be punished. Odysseus’ self-control makes the final violence seem like justice when it comes.
++ I gave an example of abuse ;; I said it makes the punishment seem deserved ;; I mentioned his self-control
+? How does Melantho treat the beggar, and why does it matter that she sleeps with Eurymachus?
+= She calls him insane and tells him that he will be beaten up. She is a slave of the house, but she sleeps with a leading suitor, so she has betrayed Penelope and Odysseus as well as being rude to a guest.
++ I described her insults ;; I said she sleeps with an enemy ;; I called it disloyal
+? How does Odysseus answer Eurymachus? What does his challenge to a reaping contest reveal?
+= He says that he could beat Eurymachus at reaping, ploughing or fighting. It shows that he is proud of hard work, while the suitors are lazy and only seem strong because they mix with worse men. It is also a hint of who he really is.
++ I gave the kinds of contest ;; I said it shows up the suitors’ laziness ;; I said it hints at his identity
+? How does Eurycleia recognise Odysseus, and how does he keep her silent?
+= She feels an old scar on his leg while she is washing him. He tells her to be silent, and threatens to kill her with the other slaves if she tells anyone.
++ I mentioned the scar ;; I said he threatens her or orders silence
+? What does Penelope's dream mean? Why might she tell it to the beggar?
+= An eagle kills her geese and says that it is her husband: the geese are the suitors, and Odysseus will kill them. She may be testing the beggar, or telling him in code that she knows who he is and wants him to act.
++ I explained the eagle and the geese ;; I gave a reason why she tells him
+? Why does Odysseus restrain his anger at the maids? What omen confirms Zeus is on his side?
+= If he attacked the maids now, he would lose his chance to kill the suitors. He reminds himself that he endured worse in the Cyclops’ cave. Zeus sends thunder from a clear sky, and a slave prays that this will be the suitors’ last meal.
++ I said he must not give himself away ;; I mentioned the Cyclops ;; I gave the omen
+? How does Philoetius prove his loyalty? Why does Odysseus need loyal servants?
+= Philoetius welcomes the beggar kindly, weeps for Odysseus, hates feeding the suitors, and says that he would fight for his master. Odysseus needs loyal men because he and Telemachus face a large crowd of suitors.
++ I gave evidence of his loyalty ;; I said Odysseus is outnumbered
+quiz Who is the first servant to attack Odysseus? | Melanthius | Eumaeus ;; Eurycleia ;; Philoetius | He is the opposite of Eumaeus. | Commentary 1
+quiz What does Antinous throw at the beggar? | A stool | A cup ;; A spear ;; A bone | It breaks the law of _xenia_. | The stool
+quiz How does Eurycleia recognise Odysseus? | By a scar | By his voice ;; By his ring ;; By his bow | She was his nurse. | The scar
+quiz In Penelope’s dream, what do the geese stand for? | The suitors | The gods ;; Her sons ;; The slaves | The eagle is her husband. | The dream
+quiz To what is Odysseus’ angry heart compared? | A mother dog | A burning ship ;; A wild boar ;; A stormy sea | He has to calm it down. | Be strong, my heart
+quiz What does Odysseus need in order to keep his disguise? | Self-control | A sharp sword ;; More money ;; A new cloak | The Greek word is _aidos_. | Commentary 2
+quiz What does Ctesippus throw? | An ox hoof | A stool ;; A loaf ;; A burning log | He tries to injure the beggar. | Commentary 3
+quiz How does Zeus answer Odysseus’ prayer? | With thunder | With rain ;; With an eagle ;; With a dream | The sky was clear. | The omen
+
+=== 4.2i
+? How do Antinous and Turnus each cross a limit? Why does Virgil make us pity Turnus?
+= Antinous crosses a limit when he hits a beggar in another man’s house. Turnus does so when he strips the belt from the dead Pallas and enjoys it. Antinous is simply cruel, but Turnus is young and brave, so we feel sorry that one proud moment will kill him.
++ I explained Antinous’ act ;; I explained Turnus’ act ;; I said why we pity Turnus
+? How does Nolan present the disguised Odysseus at home? What is kept from Homer?
+= Nolan keeps the beggar’s disguise, loyal Eumaeus, the dog, the insults and the washing of the feet. But Eumaeus is blind, Odysseus uses the dead Sinon’s name, and he feels too guilty to test Penelope. She becomes a ruler with her own opinions.
++ I gave something that he kept ;; I gave a change ;; I explained the new view of Penelope or guilt
+quiz What does Turnus take from Pallas? | His belt | His ring ;; His horse ;; His helmet | It will cost Turnus his life. | Antinous and Turnus
+quiz What does the narrator say about Turnus’ mind? | It does not know fate or limits | It is wiser than the gods ;; It is full of fear ;; It is under a spell | Virgil steps in to comment. | Turnus and Pallas’ belt
+quiz What is different about Eumaeus in the film? | He is blind | He is young ;; He is a king ;; He is disloyal | He still welcomes strangers. | Eumaeus, the beggar and the testing of loyalty
+quiz What name does Odysseus use in the film? | Sinon | Nobody ;; Mentor ;; Argos | It is the name of a dead comrade. | Eumaeus, the beggar and the testing of loyalty
+quiz In the film, what gives “the clearest view of a person”? | Seeing them from below | Seeing them asleep ;; Seeing them in battle ;; Seeing them with their children | This is why he begs. | The beggar's plan
+quiz Where does Penelope go to bargain for her son in the comic? | New York | The desert ;; An oil rig ;; The White House | She travels there by boat. | Upriver
+quiz What is Penelope’s advantage over the gang? | She lives upriver | She has more soldiers ;; She knows the president ;; She has a faster boat | She controls the water. | Upriver
+
+=== 4.3
+? Why does the poem present the slaughter as justice rather than revenge?
+= The suitors broke _xenia_, plotted murder and ignored every warning, so they brought it on themselves. Zeus and Athena support Odysseus. He becomes the tool of the gods’ justice, and not just an angry husband.
++ I listed the suitors’ crimes ;; I said the gods support him ;; I mentioned warnings or recklessness
+? What does the stringing of the bow prove? Look at the simile.
+= Only the true king can string it, so it proves who he is before he says his name. The string sings like a swallow, so the weapon is like an instrument in the hands of a master. Zeus thunders to agree.
++ I said it proves who he is ;; I explained the swallow or music ;; I mentioned Zeus’ thunder
+? Why does Odysseus forbid Eurycleia to rejoice? What does this show about his attitude to the dead?
+= He says that it is unholy to boast over the dead, and that fate and their own wicked deeds killed them. He sees the killing as the gods’ justice and not as something to enjoy.
++ I said boasting is unholy ;; I said the gods or their own deeds killed them ;; I said what this shows about him
+? How are the disloyal maids punished? Was this justice?
+= They are hanged in a row, like birds caught in a net. In the poem’s world, slaves who betrayed their master deserved death. But they had little power to refuse the suitors, and the sad simile makes many modern readers feel that it was cruel.
++ I said they are hanged ;; I explained the ancient view ;; I gave a modern view or my own
+? How does the poem end the cycle of revenge on Ithaca?
+= The suitors’ families come for revenge, but Athena, with Zeus’ approval, stops the fighting and makes both sides swear oaths of peace. So the killing does not go on for ever.
++ I said the families want revenge ;; I said Athena makes peace ;; I mentioned oaths
+? How does Penelope test Odysseus? Why does the bed matter so much?
+= She orders the bed to be moved. Only the real Odysseus knows that this is impossible, because he built it around a living olive tree. The bed stands for their marriage: rooted, secret and lasting.
++ I explained the trick ;; I explained the olive tree ;; I said what the bed stands for
+? Who is compared to the shipwrecked sailor? What does it say about Penelope's suffering?
+= Penelope is compared to a sailor who reaches land after a shipwreck. That was really Odysseus’ experience, so Homer shows that she has suffered as much at home as he did at sea.
++ I said it is Penelope ;; I said it matches Odysseus’ own journey ;; I said she has suffered as much
+? How do Zeus and Athena end the feud? Why is peace, not more killing, the ending?
+= Zeus throws a thunderbolt and Athena orders Odysseus to stop, then both sides swear peace. The poem began with Zeus wanting a just world. Endless revenge would destroy Ithaca, so order has to be restored.
++ I mentioned the thunderbolt or Athena’s order ;; I said both sides swear oaths ;; I said why peace is needed
+quiz Through how many axes must the arrow go? | Twelve | Three ;; Seven ;; Twenty | Only Odysseus can do it. | Commentary 1
+quiz To what is the sound of the bowstring compared? | A swallow’s song | A lion’s roar ;; A ringing bell ;; A crying child | The suitors turn pale. | The bow
+quiz What does Odysseus stop Eurycleia from doing? | Boasting over the dead | Washing the floor ;; Warning Penelope ;; Leaving the palace | He says that it is unholy. | Do not gloat
+quiz What is Odysseus’ bed built around? | An olive tree | A stone pillar ;; A ship’s mast ;; A well | It can’t be moved. | The bed
+quiz Why does Penelope order the bed to be moved? | To test him | To punish him ;; To make him rest ;; To hide it | Only her husband knows the secret. | The bed
+quiz Who tells the Ithacans to stop fighting? | Athena | Penelope ;; Laertes ;; Hermes | Zeus supports her. | Peace
+quiz What does _aristeia_ mean? | A hero’s finest moment in battle | A meeting of the gods ;; A guest’s gift ;; A song of mourning | Here it is a moral one. | Commentary 2
+quiz Who go down to Hades in the last book? | The souls of the suitors | The Phaeacians ;; Odysseus and Telemachus ;; The loyal slaves | They meet Achilles and Agamemnon. | Commentary 2
+
+=== 4.3i
+? Compare Odysseus' restraint with Aeneas' fury. Why does Virgil end his poem this way?
+= Odysseus stops the nurse from celebrating, and says that the gods have punished the suitors. Aeneas kills Turnus in rage when Turnus has already begged for mercy, although Anchises told Romans to spare the conquered. Virgil ends here so that we ask what empire costs, and whether even a good man can control his anger.
++ I described Odysseus’ restraint ;; I described Aeneas’ anger ;; I explained why the ending is troubling
+? How do both poems use the gods to end the conflict? What is different about the peace Virgil describes?
+= In both, the gods agree on a peace in heaven that ends the human war. Homer’s peace is between Odysseus and the families on one island. Virgil’s joins two peoples, Trojans and Latins, into the Romans, like the peace that Augustus claimed to bring after the civil wars.
++ I said the gods make the peace in both ;; I described Homer’s peace ;; I described Virgil’s, and linked it to Rome
+? How does Nolan change the slaughter and the ending? How does guilt replace Homer's justice?
+= Nolan keeps the bow, the axes and the locked hall, but Antinous dies last and for Sinon’s sake. No god stops the killing, and Odysseus gives up the throne and goes into exile. He is no longer a just king who is restored, but a guilty veteran who has to earn peace.
++ I gave something that he kept ;; I gave a change to the slaughter or the ending ;; I explained the guilt
+quiz What makes Aeneas kill Turnus? | He sees Pallas’ belt | He hears Juno’s voice ;; He remembers Dido ;; He is wounded | He is “blazing with fury”. | Odysseus forbids gloating; Aeneas kills in fury
+quiz What had Anchises told Romans to do? | Spare the conquered | Kill every enemy ;; Return to Troy ;; Obey Juno | Aeneas does not do it here. | Odysseus forbids gloating; Aeneas kills in fury
+quiz What does Juno ask for the Latins to keep? | Their name, language and dress | Their king, gold and ships ;; Their gods, walls and slaves ;; Their farms, horses and roads | Jupiter agrees. | Athena ends the feud; Juno yields to Jupiter
+quiz In the film, who is killed last? | Antinous | Melanthius ;; Polybus ;; Eurymachus | In Homer he is the first to die. | The bow, the axes and a slaughter with a debt
+quiz Who becomes king at the end of the film? | Telemachus | Odysseus ;; Mentor ;; Laertes | Odysseus goes into exile. | The ending
+quiz Which Homeric scene does Nolan leave out? | The test of the bed | The bow contest ;; The death of the dog ;; The Cyclops | He changes the reunion. | No bed, no peace from Athena: a new ending
+quiz What does the comic call the Captain’s greatest achievement? | The journey home | Winning a battle ;; Killing the Cyclops ;; Building the Ark | _Nostos_ matters more than _kleos_. | The comic's ending, and its first page (continued)
+quiz What troubled Emily Wilson about the film’s hero? | He is not required to be smart | He is too funny ;; He is too cruel ;; He speaks too much | Homer’s Odysseus is famous for his cleverness. | Emily Wilson
+
+=== 4.4
+quiz Which virtue does Virgil put in place of _metis_? | _Pietas_ | _Kleos_ ;; _Xenia_ ;; _Hubris_ | Duty takes the place of cunning. | What Rome took, and why
+quiz Why does Virgil make Ulysses a villain? | The Romans claimed to be Trojans | Homer had made him one ;; Augustus was a Greek ;; The gods had asked him to | He destroyed their ancestors’ city. | What Rome took, and why
+quiz What did Virgil’s epic have to show? | Rome’s empire was willed by Jupiter | Greek poetry was better than Latin ;; Dido was a Roman queen ;; War is always a mistake | It also counts the cost. | What Rome took, and why
+quiz What does the comic use in place of _kleos_? | Survival | Wealth ;; Religion ;; Revenge | The Captain wants to be nobody. | What 21st-century America took, and why
+quiz How does Duggan read Odysseus’ tears? | As trauma | As weakness ;; As a trick ;; As joy | It was written during the Iraq war. | What 21st-century America took, and why
+quiz What is Odysseus’ greatest crime in Nolan’s film? | The Wooden Horse | Leaving Penelope ;; Killing the Cyclops ;; Lying to Athena | In Homer it is his greatest triumph. | What 2026 Hollywood took, and why
+quiz What does Nolan’s Athena stand for? | Conscience | Beauty ;; Death ;; Luck | She is the only god who appears. | What 2026 Hollywood took, and why
+quiz What must every answer about influence explain? | Why the later culture made the change | Which version is more popular ;; When Homer was born ;; How long the work is | Each work belongs to its own time. | What Rome took, and why
+
+=== 4.P
+quiz Whom does Eumaeus become in Virgil? | Evander | Turnus ;; Anchises ;; Helenus | Both are humble hosts. | Returns: what later works took
+quiz What does Virgil add to the story of the proud suitor? | Pity | Laughter ;; Magic ;; A happy ending | Turnus is a tragic figure. | Returns: what later works took
+quiz How does the _Aeneid_ end? | With a killing in anger | With a wedding feast ;; With a song of peace ;; With a storm at sea | Odysseus showed restraint. | Returns: what later works took
+quiz Who end the conflict in Virgil? | Jupiter and Juno | Venus and Mars ;; Dido and Aeneas ;; Mercury and Apollo | Athena ends it in Homer. | Returns: what later works took
+quiz Which two ideas shape Nolan’s ending? | Zeus’s law and guilt | Love and money ;; Luck and magic ;; Fame and beauty | The hero cannot simply be restored. | Returns: what later works took
+quiz Where does the Captain come home to? | A broken America | A peaceful Ithaca ;; A new Rome ;; A desert island | Penelope is waiting. | Returns: what later works took

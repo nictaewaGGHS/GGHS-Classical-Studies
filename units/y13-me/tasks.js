@@ -11,6 +11,7 @@ courseUnit('y13-me', {
   booklet: ["1 Dangerous Beauty and Medusa’s Story", "2 Early Gorgons", "3 Archaic Art", "4 Classical Art", "5 Hellenistic Medusa", "6 Roman Medusa", "7 Renaissance to Baroque", "8 Modern Medusa"],
   // The booklet as web pages: one page per booklet part, in the same order as the tracker nodes above.
   site: 'units/y13-me/', siteName: "Medusa: booklet pages",
+  practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
   pages: [
     { id: 'y13-me-1', url: '1/', name: "1 Dangerous Beauty and Medusa’s Story" },
     { id: 'y13-me-2', url: '2/', name: "2 Early Gorgons" },
