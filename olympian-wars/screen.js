@@ -151,9 +151,9 @@
     }
     if (v.phase === 'turn') {
       const ids = v.gods.filter(id => !GODS[id].guard).sort((a, b) => v.hand.includes(b) - v.hand.includes(a) || GODS[a].n - GODS[b].n);
-      const why = id => c.play[id].no.replace('Your first turn must use the god you claimed', 'Not on your opening turn').replace(/^Costs/, 'Needs');
+      const why = id => c.play[id].no.replace(/^Costs/, 'Needs');
       const menu = () => {
-        redraw(`<h2>Your turn</h2><p style="margin:0">${v.forced ? `You claimed ${god(v.forced)} to lead, so you start with that power.` : 'Call on a god, truly or as a bluff, or use a common card. ' + (v.gods.some(x => GODS[x].guard) ? list(v.gods.filter(x => GODS[x].guard).map(god)) + (v.gods.filter(x => GODS[x].guard).length > 1 ? ' are' : ' is') + ' only for blocking.' : '')}</p><div class="turn2"><section class="com"><h3>Common cards</h3><p class="note">Always yours, no bluffing</p>${Object.keys(COMMON).map(id => tile(id, why(id), '', 'common')).join('')}</section><section><h3>Call on a god</h3><div class="tiles">${ids.map(id => tile(id, why(id), v.hand.includes(id) ? 'You have this' : 'Bluff', v.hand.includes(id) ? 'have' : '')).join('')}</div></section></div>`);
+        redraw(`<h2>Your turn</h2><p class="${v.forced ? '' : 'hint'}" style="margin:0">${v.forced ? `You claimed ${god(v.forced)} to lead, so you start with that power.` : 'Call on a god, truly or as a bluff, or use a common card. ' + (v.gods.some(x => GODS[x].guard) ? list(v.gods.filter(x => GODS[x].guard).map(god)) + (v.gods.filter(x => GODS[x].guard).length > 1 ? ' are' : ' is') + ' only for blocking.' : '')}</p><div class="turn2"><section class="com"><h3>Common cards</h3><p class="note">Always yours, no bluffing</p>${Object.keys(COMMON).map(id => tile(id, why(id), '', 'common')).join('')}</section><section><h3>Call on a god</h3><div class="tiles">${ids.map(id => tile(id, why(id), v.hand.includes(id) ? 'You have this' : 'Bluff', v.hand.includes(id) ? 'have' : '')).join('')}</div></section></div>`);
         on('.tile', chosen);
       };
       const chosen = id => {
@@ -220,7 +220,7 @@
       <h3>Who you might meet</h3><ul>${AI.names.map(x => `<li><b>${x}.</b> ${AI.WHO[x].about}</li>`).join('')}</ul>
       <p id="left"></p><p ${set().out.includes('hades') ? 'hidden' : ''}><label><input type="checkbox" id="once" ${set().hadesOnce ? 'checked' : ''}> Try a rule: Hades works only once a game for each player</label></p>
       <div class="row"><button class="b" id="go">Deal the cards</button>${saved ? '<button class="b alt" id="carry">Carry on with your last game</button>' : ''}</div>`;
-    const left = () => { const o = set().out, c = OW.copies(IDS.length - o.length, n); $('left').innerHTML = o.length ? `<b>Left out:</b> ${list(o.map(god))}.${c > 2 ? ` With ${n} players there are ${num(c)} of each god, so there are enough to deal.` : ''} Change this in <b>The gods</b>.` : ''; }; left(); redoSetup = left;
+    const left = () => { const o = set().out, c = OW.copies(IDS.length - o.length, n); $('left').innerHTML = o.length ? `<b>Left out:</b> ${list(o.map(god))}.${c > 2 ? ` With ${n} players there are ${num(c)} of each god, so there are enough to deal.` : ''} Change this in <b>Settings</b>.` : ''; }; left(); redoSetup = left;
     $('n').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; n = +b.dataset.n; $('n').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); left(); });
     $('go').addEventListener('click', () => start(n, { hadesOnce: $('once').checked, obols: set().obols, out: set().out }));
     if (saved) $('carry').addEventListener('click', () => { try { names = saved.names; g = OW.load(saved.s); dealt = table3(); begin(); ask(); } catch (e) { localStorage.removeItem(SAVE); setup(); } });
@@ -233,22 +233,9 @@
   $('b-new').addEventListener('click', setup);
   $('b-settings').addEventListener('click', () => {   // a change to the timer counts from the question on the screen now
     show('<h2>Settings</h2><p>Saved on this computer.</p>');
-    OWSettings.form($('dlg-in'), 'b alt', () => { if (!$('setup').hidden) redoSetup(); if (g && !$('game').hidden && drawn && g.waiting().includes(ME) && !busy) { const b = document.querySelector('.bar'); if (b) b.remove(); startClock(g.view(ME)); } }, true);
+    OWSettings.form($('dlg-in'), 'b alt', () => { if (!$('setup').hidden) redoSetup(); if (g && !$('game').hidden && drawn && g.waiting().includes(ME) && !busy) { const b = document.querySelector('.bar'); if (b) b.remove(); startClock(g.view(ME)); } });
   });
-  $('b-gods').addEventListener('click', () => {   // every card, with a tick to have that god in the next game or not
-    const playing = g && !$('game').hidden, now = inPlay();
-    show(`<div class="godbar"><h2>The gods</h2><p>${playing ? `This game has ${num(now.copies)} of each god${now.out.length ? ', without ' + list(now.out.map(god)) : ''}. ` : ''}Untick a god to leave them out. ${playing ? 'Changes start with the next new game.' : 'Then deal the cards.'}</p><div id="god-fx"></div><p class="acts">${playing ? '<button class="b" id="god-new">New game</button>' : ''}<button class="b alt" id="god-all">Put every god in</button><span id="god-said" role="status"></span></p></div>
-      <div class="cards">${IDS.map(id => `<div class="god" data-card="${id}">${card(id)}<label><input type="checkbox" data-in="${id}"> <span></span></label></div>`).join('')}</div><h3>Common cards</h3><p>Everyone can always use these.</p><div class="cards">${Object.keys(COMMON).map(id => card(id)).join('')}</div>`);
-    const draw = say => {
-      const o = set(); $('god-fx').innerHTML = OWSettings.effects(o).map(x => `<p>${x}</p>`).join(''); $('god-said').textContent = say || ''; $('god-all').hidden = !o.out.length;
-      document.querySelectorAll('.god').forEach(d => { const on = !o.out.includes(d.dataset.card); d.classList.toggle('no', !on); d.querySelector('input').checked = on; d.querySelector('label span').textContent = god(d.dataset.card) + (on ? ' is in' : ' is left out'); });
-      if (!$('setup').hidden) redoSetup();
-    };
-    draw();
-    $('dlg-in').querySelectorAll('[data-in]').forEach(b => b.addEventListener('change', () => draw(OWSettings.setGod(b.dataset.in, b.checked).say)));
-    $('god-all').addEventListener('click', () => { const o = set(); o.out = []; OWSettings.save(o); draw('Every god is in'); });
-    if (playing) $('god-new').addEventListener('click', () => { $('dlg').close(); setup(); });
-  });
+  $('b-gods').addEventListener('click', () => show(`<h2>The gods</h2><p>There are ${num(inPlay().copies)} of each god in the deck.${inPlay().out.length ? ' Left out of this game: ' + list(inPlay().out.map(god)) + '.' : ''} Everyone can always use the three common cards.</p><div class="cards">${inPlay().gods.concat(Object.keys(COMMON)).map(id => card(id)).join('')}</div>`));
   $('b-rules').addEventListener('click', () => show(`<h2>How to play</h2><ul>
     <li><b>Start.</b> Everyone gets three secret gods and ${obols(set().obols)}. You all claim a god, true or not, and the lowest number leads with that power.</li>
     <li><b>Your turn.</b> Call on any god, truly or as a bluff, or use a common card.</li>

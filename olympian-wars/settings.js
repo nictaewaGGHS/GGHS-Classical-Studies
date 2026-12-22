@@ -1,7 +1,7 @@
 /* Olympian Wars: the settings, and the one form that changes them (used on the teacher page and by the Settings button in the game).
    Saved in this browser only. In the class version the teacher's laptop is the dealer, so it should read these and use them for everyone. */
 (root => {
-  const KEY = 'olympian_wars_settings';
+  const KEY = 'olympian_wars_settings', HERE = document.currentScript.src.replace(/settings\.js.*$/, '');   // the game's folder, for the pictures when the teacher page shows this form
   const LIST = [
     { id: 'timer', name: 'Timer', kind: 'tick', normal: true, note: 'Turn it off to let everyone take as long as they like.' },
     { id: 'turn', name: 'Seconds for a turn', normal: 30, min: 10, max: 180, note: 'Then the player just collects 1 obol.' },
@@ -29,29 +29,28 @@
     return t;
   }
   function save(v) { mem = v; try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) { /* kept in mem */ } }
-  // Puts a god in or out from the next new game. Gives back what to tell the person, and whether it worked.
-  function setGod(god, on) {
-    const now = read(), out = now.out.filter(g => g !== god).concat(on ? [] : god);
-    if (OW.IDS.length - out.length < OW.LEAST) return { ok: false, say: `Keep at least ${OW.LEAST} gods, or there is nothing left to bluff about` };
-    now.out = out; save(now); return { ok: true, say: 'Saved' };
-  }
-  const CSS = '.ows{border-collapse:collapse;width:auto;max-width:760px}.ows td{padding:9px 12px 9px 0;border-bottom:1px solid #8886;vertical-align:middle;text-align:left}.ows label{font-weight:700}.ows small{display:block;font-size:15px;opacity:.85}.ows input[type=number]{width:84px;font:700 19px Arial;padding:7px;border-radius:8px;border:2px solid #7a6a5a;background:#fff;color:#140e0b}.ows input[type=checkbox],.owg input{width:26px;height:26px}fieldset{border:2px solid #8886;border-radius:10px;margin:18px 0;padding:8px 16px 12px;max-width:760px}legend{font-weight:700;padding:0 6px}fieldset small{font-size:15px}.owg{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:9px;margin:10px 0}.owg label{display:flex;gap:8px;align-items:center;cursor:pointer}fieldset [data-fx] p{margin:6px 0;font-weight:700;font-size:16px}';
-  // Draws the form in el. Every change saves straight away. The game leaves the gods out of it, because they are ticked in its "The gods" window.
-  function form(el, btn, changed, noGods) {
+  const CSS = `.ows{border-collapse:collapse;width:auto;max-width:760px}.ows td{padding:9px 12px 9px 0;border-bottom:1px solid #8886;vertical-align:middle;text-align:left}.ows label{font-weight:700}.ows small{display:block;font-size:15px;opacity:.85}.ows input[type=number]{width:84px;font:700 19px Arial;padding:7px;border-radius:8px;border:2px solid #7a6a5a;background:#fff;color:#140e0b}.ows input[type=checkbox]{width:26px;height:26px}fieldset{border:2px solid #8886;border-radius:10px;margin:18px 0;padding:8px 16px 12px;max-width:760px}legend{font-weight:700;padding:0 6px}fieldset small{font-size:15px}.owf{max-width:1180px;background:#02171d;color:#e9fbf9;border-color:#17626a}.owg{display:grid;grid-template-columns:repeat(auto-fill,272px);gap:18px;justify-content:center;margin:16px 0}.owc{position:relative;display:block;box-sizing:border-box;width:272px;height:160px;border-radius:12px;border:1px solid #1f7d83;background:linear-gradient(178deg,#000 22%,#043a46 100%);color:#fff;padding:24px 0 0 12px;text-align:left;cursor:pointer}.owc input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.owc b,.owc i,.owc em,.owc span{display:block;width:140px;font-style:normal}.owc b{font:600 15px/1.15 OwOrbitron,Arial;text-transform:uppercase}.owc b.l{font-size:13px}.owc i{font:600 9.5px OwOrbitron,Arial;text-transform:uppercase;color:#cfeeea;margin:2px 0 5px}.owc em{font:700 12px Arial;color:#35e0d2}.owc span{font:400 13.5px/1.25 Arial}.owc img{position:absolute;right:10px;top:42px;width:104px;height:104px;box-sizing:border-box;border:3px solid #35e0d2;border-radius:12px;object-fit:cover}.owc u{position:absolute;right:9px;top:7px;width:28px;height:28px;border-radius:50%;background:#35e0d2;color:#01181c;font:700 20px/28px Arial;text-align:center;text-decoration:none;visibility:hidden}.owc:has(:checked){border-color:#35e0d2;box-shadow:0 0 0 3px #35e0d2,0 0 18px 5px #35e0d2b0}.owc:has(:checked) u{visibility:visible}.owc:not(:has(:checked))>:not(input){opacity:.4}.owc:not(:has(:checked)) img{filter:grayscale(1)}.owc:hover{border-color:#fff}.owc:has(:focus-visible){outline:3px solid #ffce54;outline-offset:6px}@font-face{font-family:OwOrbitron;src:url(${HERE}orbitron.woff2) format("woff2");font-weight:400 900}[data-fx]:not(:empty){position:sticky;bottom:0;background:#02171d;padding:6px 0;border-top:2px solid #17626a}dialog [data-fx]{margin-bottom:-12px;bottom:-18px!important}.owf legend{background:#02171d;border-radius:8px;padding:2px 10px}[data-fx] .stop{color:#ffce54}fieldset [data-fx] p{margin:6px 0;font-weight:700;font-size:16px}`;
+  // Draws the form in el. Every change saves straight away.
+  function form(el, btn, changed) {
     const v = read(), wrap = document.createElement('div');
-    wrap.innerHTML = `<style>${CSS}</style><table class="ows">${LIST.map(s => `<tr><td>${s.kind === 'tick' ? `<input type="checkbox" id="ows-${s.id}" ${v[s.id] ? 'checked' : ''}>` : `<input type="number" id="ows-${s.id}" min="${s.min}" max="${s.max}" value="${v[s.id]}">`}</td><td><label for="ows-${s.id}">${s.name}</label><small>${s.note}${s.next ? ' Starts with the next new game.' : ''}</small></td></tr>`).join('')}</table>${noGods ? '' : `<fieldset><legend>Gods in play</legend><small>Untick a god to leave them out. Nobody can have, claim or bluff that god. Starts with the next new game.</small><div class="owg">${OW.IDS.map(g => `<label><input type="checkbox" data-god="${g}" ${v.out.includes(g) ? '' : 'checked'}> ${OW.GODS[g].n}. ${OW.GODS[g].name}</label>`).join('')}</div><div data-fx role="status"></div></fieldset>`}<p><button type="button" class="${btn}" data-normal>Back to normal</button> <span role="status" data-said></span></p>`;
+    wrap.innerHTML = `<style>${CSS}</style><fieldset class="owf"><legend>Gods in play</legend><small>Click a card to take that god out, and again to put them back. A card with a tick and a bright edge is in. Starts with the next new game.</small><div class="owg">${OW.IDS.map(g => { const c = OW.GODS[g]; return `<label class="owc"><b class="${c.name.length > 8 ? 'l' : ''}">${c.n}. ${c.name}</b><i>${c.title}</i><em>${c.power}</em><span>${c.text}</span><img src="${HERE}img/${g}.webp" alt=""><u aria-hidden="true">✓</u><input type="checkbox" data-god="${g}" aria-label="${c.name} is in play" ${v.out.includes(g) ? '' : 'checked'}></label>`; }).join('')}</div><div data-fx role="status"></div></fieldset><table class="ows">${LIST.map(s => `<tr><td>${s.kind === 'tick' ? `<input type="checkbox" id="ows-${s.id}" ${v[s.id] ? 'checked' : ''}>` : `<input type="number" id="ows-${s.id}" min="${s.min}" max="${s.max}" value="${v[s.id]}">`}</td><td><label for="ows-${s.id}">${s.name}</label><small>${s.note}${s.next ? ' Starts with the next new game.' : ''}</small></td></tr>`).join('')}</table><p><button type="button" class="${btn}" data-normal>Back to normal</button> <span role="status" data-said></span></p>`;
     el.append(wrap);
-    const fx = () => { if (!noGods) wrap.querySelector('[data-fx]').innerHTML = effects(read()).map(x => `<p>${x}</p>`).join(''); }; fx();
-    const said = t => { wrap.querySelector('[data-said]').textContent = t; fx(); if (changed) changed(); };
+    const fx = no => { wrap.querySelector('[data-fx]').innerHTML = (no ? `<p class="stop">${no}.</p>` : '') + effects(read()).map(x => `<p>${x}</p>`).join(''); }; fx();
+    const said = (t, no) => { wrap.querySelector('[data-said]').textContent = no ? '' : t; fx(no && t);   // a refusal shows right under the cards
+      if (changed) changed(); };
     wrap.addEventListener('change', e => {
       const god = e.target.dataset.god;
-      if (god) { const r = setGod(god, e.target.checked); if (!r.ok) e.target.checked = true; return said(r.say); }
+      if (god) {
+        const now = read(), out = now.out.filter(g => g !== god).concat(e.target.checked ? [] : god);
+        if (OW.IDS.length - out.length < OW.LEAST) { e.target.checked = true; return said(`Keep at least ${OW.LEAST} gods, or there is nothing left to bluff about`, true); }
+        now.out = out; save(now); return said('Saved');
+      }
       const s = LIST.find(x => 'ows-' + x.id === e.target.id); if (!s) return;
       const now = read(), typed = e.target.value; now[s.id] = tidy(s, s.kind === 'tick' ? e.target.checked : typed); save(now);
       if (s.kind !== 'tick') e.target.value = now[s.id];
       said(s.kind !== 'tick' && +typed !== now[s.id] ? `Saved as ${now[s.id]} (it can be ${s.min} to ${s.max})` : 'Saved');
     });
-    wrap.querySelector('[data-normal]').addEventListener('click', () => { const o = {}; LIST.forEach(s => { o[s.id] = s.normal; const i = wrap.querySelector('#ows-' + s.id); if (s.kind === 'tick') i.checked = s.normal; else i.value = s.normal; }); o.out = noGods ? read().out : []; wrap.querySelectorAll('[data-god]').forEach(i => { i.checked = true; }); save(o); said('Back to normal'); });
+    wrap.querySelector('[data-normal]').addEventListener('click', () => { const o = {}; LIST.forEach(s => { o[s.id] = s.normal; const i = wrap.querySelector('#ows-' + s.id); if (s.kind === 'tick') i.checked = s.normal; else i.value = s.normal; }); o.out = []; wrap.querySelectorAll('[data-god]').forEach(i => { i.checked = true; }); save(o); said('Back to normal'); });
   }
-  root.OWSettings = { LIST, read, save, form, setGod, effects };
+  root.OWSettings = { LIST, read, save, form };
 })(window);

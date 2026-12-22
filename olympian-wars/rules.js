@@ -318,7 +318,7 @@
       };
       if (mine) {
         const y = v.can = {};
-        if (s.phase === 'turn') { y.play = {}; s.gods.concat(Object.keys(COMMON)).forEach(id => { y.play[id] = { no: s.forced && s.forced !== id ? 'Your first turn must use the god you claimed' : playable(p, id), targets: targets(p, id) }; }); }
+        if (s.phase === 'turn') { y.play = {}; s.gods.concat(Object.keys(COMMON)).forEach(id => { y.play[id] = { no: s.forced && s.forced !== id ? 'Not on this turn' : playable(p, id), targets: targets(p, id) }; }); }
         if (s.phase === 'openCall') { y.pass = true; y.call = o.lead.filter(i => i !== p); }
         if (s.phase === 'respond') { y.pass = true; y.call = a.proven ? [] : [a.by]; y.block = a.targets.includes(p) ? guards(a.god) : []; }
         if (s.phase === 'blockCall') { y.pass = true; y.call = [a.block.p]; }
