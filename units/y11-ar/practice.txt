@@ -1,0 +1,684 @@
+# Argonautika (Year 11): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
+# After any change run: python3 tools/unit-pages/build.py units/y11-ar
+# Left out while Nic decides: Phineus' father 32 (2.2), hyperpleestatos 33 (2.1), who Aietes threatens 34 (3.3), silver apples 35 (4.5)
+
+=== 0
+? Where and for whom did Apollonius write the Argonautika?
+= He wrote in Hellenistic Alexandria, the capital of Ptolemaic Egypt. His audience was a Greek-speaking elite who lived in a foreign land.
++ I named Alexandria in Egypt ;; I said the audience was a Greek elite in a foreign land
+? What is Apollonius showing his audience through Jason, and through tyrants like Amycus?
+= Through Jason he shows what a civilised Greek leader should be like in a foreign land: he prays, sacrifices and keeps xenia. Through tyrants like Amycus, who ignore the gods, he shows what a ruler should not be.
++ I said Jason models a good, civilised leader ;; I gave something Jason does ;; I said tyrants show how not to rule
+? How does Mori say Apollonius sorts rulers? Give one example of each type.
+= Mori says he places rulers on a scale, from just and god-fearing to lying and lawless. Alcinous is an example of a good ruler, and Aietes or Amycus is an example of a lawless one.
++ I described the scale ;; I gave a just ruler, such as Alcinous ;; I gave a lawless ruler, such as Amycus or Aietes
+? What three expectations did the Alexandrian audience have of good rulers?
+= They expected a ruler to be just towards allies and subjects, to be careful about religious ritual and the will of the gods, and to be called by destiny to rule in foreign lands.
++ I said justice to others ;; I said careful ritual ;; I said a divine right to rule abroad
+? What does Stephens say Apollonius does with Egyptian mythology?
+= She says he uses Egyptian mythology in the epic to express a new idea of kingship, one that mixes Greek and Egyptian ideas.
++ I said he mixes Greek and Egyptian ideas ;; I said it is about a new idea of kingship
+? What is a ktisis, and how is the Argonauts' story one?
+= A ktisis is a foundation story. The Argonauts’ wanderings in Libya explain why there are Greeks in North Africa, and why they belong there.
++ I said it is a foundation story ;; I linked it to Greeks in North Africa
+quiz Where did Apollonius write the Argonautika? | Alexandria | Athens ;; Sparta ;; Rome | It was the capital of Ptolemaic Egypt. | Writing for Alexandria
+quiz Who were the Ptolemies? | Greco-Macedonian kings | Egyptian priests ;; Trojan princes ;; Athenian poets | They were the political heirs of Alexander the Great. | Writing for Alexandria
+quiz When is the poem set? | Just before the Trojan War | During Alexander’s conquests ;; After the fall of Rome ;; At the beginning of the world | It is the generation before the war. | Writing for Alexandria
+quiz Which ruler does Mori see as just and god-fearing? | Alcinous | Amycus ;; Aietes ;; Pelias | Good rulers in the poem look like the Ptolemies. | Mori
+quiz What is a ktisis? | A foundation story | A type of sacrifice ;; A battle speech ;; A marriage oath | It explains the Greek presence in North Africa. | Nelis
+
+=== 1.1
+? What is a proem, and what does it do?
+= A proem is a short abstract at the start of an epic poem. It acts like a compass, showing the direction the whole poem will take.
++ I said it comes at the start of an epic ;; I said it shows where the poem is going
+? Apollonius says his subject is klea andron. What does kleos mean, and how is his poem different from Homer's?
+= Kleos means glory, or fame on the lips of men. Homer’s poems focus on the kleos of one great hero, but Apollonius sings of the deeds of many men.
++ I explained kleos as glory or fame ;; I said Homer focuses on one hero ;; I said Apollonius writes about many
+? What does the proem pretend to be, and what is its real subject? What does kleos mean?
+= It pretends to be a hymn to Apollo. Its real subject is klea andron, the glorious deeds of men. Kleos means glory, or more exactly fame on the lips of men.
++ I said a hymn to Apollo ;; I said the deeds or glory of men ;; I gave the meaning of kleos
+? How is Apollonius' interest in heroes different from Homer's?
+= Homer’s myths are about the kleos of the great heroes Achilles and Odysseus. Apollonius draws on this past but changes it: he is interested in several heroes and stories.
++ I named Achilles or Odysseus ;; I said Apollonius is interested in many heroes
+? Why might Apollonius choose a word (phátis) that could mean oracle or rumour? What does this suggest about fate in the poem?
+= Because the word can mean either, we can’t be sure whether the gods planned these events or whether they happened by chance. It suggests that fate in this poem is unclear, and that people act without fully understanding it.
++ I said the word leaves us unsure ;; I said it could be the gods’ plan or chance ;; I said what this suggests about fate
+? Why is the word phátis deliberately confusing? What is amechanos amplakie?
+= It is confusing because it could mean oracle, rumour or utterance. This gives the story an accidental tone. Amechanos amplakie means a hapless error, or unfortunate accident.
++ I gave two of its meanings ;; I said it makes the story seem accidental ;; I explained amechanos amplakie
+? Pelias honours every god except Hera. Which value has he broken, and what might happen to him?
+= He has broken tima tous theous, honouring the gods. By leaving Hera out he risks her anger, so she may punish him and help his enemy.
++ I named honouring the gods, or tima tous theous ;; I said Hera could be angry or take revenge
+quiz What is a proem? | The opening of an epic poem | A prayer said before a meal ;; A song for the end of a battle ;; A speech by a messenger | It gives the direction of the whole poem. | What is a proem?
+quiz What does kleos mean? | Glory | Fate ;; Homecoming ;; Shame | It is fame on the lips of men. | Klea andron: the glorious deeds of men
+quiz What does nostos mean? | Homecoming | Sacrifice ;; Anger ;; Friendship | Pelias hopes that Jason will lose his chance of it. | Pelias, Hera and nostos
+quiz What was Pelias warned about? | A man with one sandal | A woman from Colchis ;; A ship with black sails ;; A bull with bronze feet | Jason lost a sandal in the river Anauros. | Phátis: oracle or rumour?
+quiz Which god did Pelias leave out? | Hera | Poseidon ;; Apollo ;; Zeus | He was sacrificing to his father Poseidon and all the others. | Pelias, Hera and nostos
+quiz What does amechanos amplakie mean? | A hapless error | A glorious victory ;; A sacred oath ;; A long journey | It gives the story an accidental tone. | Phátis: oracle or rumour?
+
+=== 1.2
+? How is the departure different from the original myth, and what is pathos?
+= In the original myth the departure was a giant celebration, but here it is full of sadness and doom. Pathos is a technique that appeals to the audience’s emotions.
++ I said the original was a celebration ;; I said here it is sad ;; I explained pathos
+? The women pray for nostos and lament Aison's moira. What values do their prayers and fears show?
+= Their prayers show that they honour the gods and want the men to have their nostos, their return home. Their fears show that they believe in moira, a fate that no one can control, and that they value family.
++ I mentioned nostos and praying to the gods ;; I mentioned moira or fate ;; I said what they fear or value
+? Which three scenes convey despair and powerlessness?
+= The three scenes are the simile, the speech by Alcimede (Jason’s mother), and the old priestess kissing Jason’s hand.
++ I named the simile ;; I named Alcimede’s speech ;; I named the priestess kissing his hand
+? How does the simile of the girl and her nurse create pathos?
+= Jason’s mother clings to him like a lonely girl who has no one but her old nurse to love her. The comparison makes us pity her because it shows how alone and helpless she will be without him.
++ I described the girl and the nurse ;; I said it shows his mother is alone or helpless ;; I said it makes us feel pity
+? What does Alkimede's speech show about the oikos (family) and the cost of Jason's quest?
+= It shows that a mother depends on her son. She says that she will be left like a slave in an empty palace, and wishes that she had died first so that he could bury her. The quest costs his family their happiness and protection.
++ I used a detail from the speech ;; I said the family is left without protection ;; I said the quest has a human cost
+? Why does Iphias' silence add to the sense of pathos and powerlessness?
+= She wants to speak to Jason, but the crowd pushes past and she can’t. We never learn what she wanted to say, so we feel that something important is lost, and that she is powerless.
++ I said the crowd stops her speaking ;; I said it makes us feel pity ;; I linked it to powerlessness
+quiz What does pathos do? | Appeals to the emotions | Explains the plot ;; Describes a battle ;; Lists the heroes | Here it creates despair and a sense of doom. | Departure and pathos
+quiz Who is Alkimede? | Jason’s mother | Jason’s wife ;; An old priestess ;; The queen of Lemnos | She says that she will be left like a slave. | The women pray for nostos
+quiz What does the simile compare his mother to? | A lonely girl with her nurse | A lioness with her cubs ;; A ship in a storm ;; A tree cut down in the forest | It makes her seem alone and helpless. | The simile
+quiz What does moira mean? | Fate | Courage ;; Anger ;; Honour | The women lament Aison’s moira. | The women pray for nostos
+quiz What does Iphias do? | Kisses Jason’s hand | Curses Pelias ;; Hides the ship’s oars ;; Sings a hymn | She could not speak to him though she wished to. | Iphias
+
+=== 1.3
+? How is Jason a new kind of leader compared with the Homeric hero?
+= A Homeric hero was judged on his strength and on fighting alone. Jason leads by diplomacy: he makes agreements (synthesiai), settles quarrels and keeps the group united (homonoia).
++ I said Homeric heroes rely on strength ;; I said Jason uses diplomacy or agreements ;; I mentioned group solidarity or homonoia
+? How are Herakles and Idas contrasted with Jason? Why must a leader be pious?
+= Herakles and Idas are traditional heroes who trust their own strength, while Jason leads by working together with others. A leader must be pious because his laws and customs, such as xenia, come from the gods.
++ I said Herakles and Idas rely on themselves ;; I said Jason cooperates ;; I gave a reason a leader must be pious
+? How do Aietes and Amycus abuse xenia, and how does Jason succeed instead?
+= Aietes gives his guests xenia while he plots to ruin them, and Amycus forces his guests to box with him. Jason succeeds through agreements: he uses xenia to win Medea’s help.
++ I said what Aietes does ;; I said what Amycus does ;; I said Jason succeeds through Medea’s help or agreements
+? What shift in Hellenistic values does Jason's leadership represent?
+= It represents a shift away from the hero who acts alone, towards group solidarity and political diplomacy. The Ptolemaic court valued this because it relied on groups of advisors.
++ I said away from individual heroism ;; I said towards group solidarity or diplomacy ;; I mentioned the Ptolemaic court
+? What qualities does Jason ask the crew to look for in a leader? Why does Herakles refuse?
+= Jason asks for the best man, who will look after every detail and manage both their quarrels and their agreements with foreigners. Herakles refuses because he thinks that the man who gathered the crew should lead it.
++ I said someone who manages quarrels and agreements ;; I said Herakles wants the man who gathered them to lead
+? Why does Herakles turn down the leadership, and what does Jason's election show?
+= Herakles says that Jason should lead because he brought the crew together. He is a traditional hero who doesn’t suit leading a group. Jason’s election shows that a Hellenistic leader is chosen for uniting people, not for his strength.
++ I gave Herakles’ reason ;; I said Herakles is an old-style hero ;; I said the election shows that unity matters
+? What is homonoia, and how does the Argonautika's opening differ from the Iliad's?
+= Homonoia means concord, or “together-mindedness”. The Iliad opens with a quarrel, but the Argonautika opens with the heroes agreeing on a leader.
++ I explained homonoia ;; I said the Iliad opens with a quarrel ;; I said the Argonautika opens with an agreement or election
+? According to Mori, what two sides of the Argonauts and Jason must you keep in mind?
+= The Argonauts prefer diplomacy, but are as dangerous in battle as Homer’s heroes. Jason honours the gods, but he also commits a murder that breaks the laws of Zeus.
++ I gave both sides of the Argonauts ;; I gave both sides of Jason
+? What is thusia, and what principle is it based on?
+= Thusia is animal sacrifice to the gods of the sky. It is based on charis, a cycle of giving gifts and receiving favours in return.
++ I said it is animal sacrifice ;; I named charis or gift-giving in return
+? How does Jason's prayer show charis (do ut des)? What does he promise and what does he ask for?
+= Jason asks Apollo to guide the ship there and back and to keep his men safe. In return he promises a bull for every man who comes home. This is do ut des: he gives so that the god will give.
++ I said he asks for guidance or safety ;; I said he promises bulls ;; I explained giving in order to receive
+? Which steps of thusia can you find in this gobbet? What does the murky smoke tell the Argonauts?
+= I can find throwing the barley, killing the oxen, cutting out the thighs, wrapping them in fat and burning them, and pouring unmixed wine. The dark spirals of smoke are a favourable omen that the voyage will succeed.
++ I listed at least three steps ;; I said the smoke is a good omen
+? What does 'do ut des' mean, and how does Jason's prayer at Pagasae show it?
+= It means “I give so that you may give”. At Pagasae Jason sacrifices bulls to Apollo and promises more if his men return safely.
++ I translated do ut des ;; I said Jason gives bulls now and promises more later
+? Why did sacrificing to foreign gods matter in Alexandria?
+= A sacrifice to a foreign god made the differences between two communities smaller. That mattered in Alexandria because Greeks and Egyptians lived there together.
++ I said it brings communities closer ;; I said Greeks and Egyptians lived together in Alexandria
+? Idmon knows he will die but still sails. Which values (moira, kleos) explain his choice?
+= Moira explains it because he accepts that his death is fated and can’t be avoided. Kleos explains it because he goes anyway, so that he will leave a glorious reputation at home.
++ I explained moira, his fated death ;; I explained kleos, his wish for glory
+? Why was honouring the gods so important for a Hellenistic leader?
+= Honouring the gods showed that a leader was civilised, and it was the basis of his authority. It also protected the crew from divine anger (menis) and helped them to get home.
++ I said it showed he was civilised or had authority ;; I said it avoided the gods’ anger ;; I mentioned nostos
+? How was tima tous theous a form of social control and a marker of Greek identity?
+= When everyone honoured the gods in the same way, society was more stable. It also marked people out as Greek (Hellenismos) when they lived in a foreign land.
++ I said it kept society stable ;; I said it showed Greek identity abroad
+? How do the Argonauts honour the gods at Pagasae?
+= Before they set out, Jason makes a sacrifice of two bulls to Apollo. He pours out unmixed wine and has the prophet read the omens.
++ I mentioned the two bulls for Apollo ;; I mentioned the wine or the omens
+? How do the Argonauts honour Apollo at Thynias and Anaphe?
+= At Thynias they see Apollo at dawn, so they build an altar on the shore, and offer him sacrifice and wine. At Anaphe he saves them from the darkness, and they thank him with offerings of water.
++ I described the altar and offerings at Thynias ;; I described the water offerings at Anaphe
+? Why is a good leader a 'religious steward'?
+= He looks after the group’s relationship with the gods. His rituals protect the crew from divine anger, and doing them together builds unity.
++ I said he keeps the gods’ favour for the group ;; I said rituals protect them ;; I said rituals bring the group together
+? Why does Hera support Jason against Pelias?
+= Pelias insulted Hera by leaving her out of his sacrifices. She wants revenge on him, so she helps Jason.
++ I said Pelias dishonoured Hera ;; I said helping Jason is her revenge
+? What are themis, menis and nemesis?
+= Themis is the right way, or sacred order. Menis is divine wrath. Nemesis is divine vengeance, the punishment that follows.
++ I explained themis ;; I explained menis ;; I explained nemesis
+? How are Idas, the women of Lemnos and Phineus punished or rebuked for dishonouring the gods?
+= Idas is rebuked by the Argonauts for insulting the gods. The women of Lemnos were cursed by Aphrodite, so that they killed their men. Phineus was punished by Zeus with a long, miserable old age, and Harpies who fouled his food.
++ I said Idas is rebuked ;; I described the curse on the Lemnian women ;; I described Phineus’ punishment
+? Why is Idas' boast about his spear hubris? Who is put at risk by it?
+= It is hubris because he claims that his spear gives him more strength than Zeus does, which puts him above a god. The whole crew is at risk because the gods might punish all of them.
++ I said he puts himself above Zeus ;; I said the whole group could be punished
+? What is hubris, and why is Idas' statement shocking?
+= Hubris is excessive pride or arrogance, especially towards the gods. His statement is shocking because he claims to be superior to Zeus, the king of the gods.
++ I explained hubris ;; I said he claims superiority to Zeus
+? Why did Idas' behaviour threaten the whole group?
+= An insult to the gods could bring their anger (menis) down on everyone, not only on Idas. That would put the whole quest at risk.
++ I mentioned the anger of the gods ;; I said it could fall on the whole group
+? How does Jason use the myth of the sons of Aloeus to defend tima tous theous?
+= Jason says that the sons of Aloeus were much braver than Idas, but they were still killed by Apollo’s arrows for attacking the gods. He uses the myth as a warning that no one can insult the gods safely.
++ I said they attacked the gods and were killed ;; I said they were stronger than Idas ;; I said it is a warning
+? Who were the sons of Aloeus, and why does Jason mention them?
+= They were Otus and Ephialtes, who wanted to storm Mt Olympus. Apollo killed them. Jason mentions them to show Idas what happens to people who challenge the gods.
++ I named them or said they attacked Olympus ;; I said Apollo killed them ;; I said it warns Idas
+? How is the quarrel with Idas calmed?
+= Orpheus sings a song that calms everyone down.
++ I named Orpheus ;; I said his song ends the quarrel
+? How does Mori say ritual activity shows a ruler's moral standing?
+= Mori says that the more often and the longer a ruler is shown praying and sacrificing, the better he is morally. Arrogant rulers are hardly ever shown doing rituals.
++ I said good rulers are shown doing more rituals ;; I said arrogant rulers are shown doing fewer
+? How can counting rituals help you judge a ruler? Give two examples.
+= The more rituals a ruler performs, the more just he is. Jason prays and sacrifices all through the poem, so we see him as a good leader. Amycus has no rituals at all, so we see him as a lawless one.
++ I said more rituals means a more just ruler ;; I gave one example ;; I gave a second example
+? What did the altars of Alexander and the Argonauts claim?
+= They claimed the foreign land for the Greek gods, and so for the Greeks themselves.
++ I said they claimed the land for their gods ;; I said this also claimed it for themselves
+? What happens to kings who honour or fail to honour the gods?
+= Kings who do not honour the gods, like Pelias and Amycus, are destroyed. Leaders who honour them, like Jason, are guided and protected.
++ I said bad kings are destroyed, with an example ;; I said good leaders are protected, with an example
+? How did religion legitimise political power and express Greek identity?
+= People believed that the gods watched over mortals, so a king who honoured them seemed to have the right to rule. Altars and prayers also let Greeks in Egypt show that they were Greek.
++ I said honouring the gods made a ruler seem rightful ;; I said rituals showed Greek identity
+? Why was honouring the gods important for nostos and leadership?
+= Heroes needed the gods’ help to get home safely, and leaders needed it to succeed. A good leader like Jason prays, sacrifices, keeps xenia and seeks purification when he has broken a sacred law.
++ I linked the gods’ help to getting home ;; I linked it to success as a leader ;; I gave an example of what Jason does
+quiz How does Jason lead? | By agreement and cooperation | By strength and single combat ;; By fear and punishment ;; By birth and wealth | He represents Hellenistic values. | A new kind of leader
+quiz What does homonoia mean? | Group solidarity | Divine anger ;; Personal glory ;; Animal sacrifice | One scholar calls it the most typical Argonautic virtue. | Hunter
+quiz Who does the crew choose first as leader? | Herakles | Idas ;; Orpheus ;; Idmon | He refuses and says that Jason should lead. | Electing a leader
+quiz What does ‘do ut des’ mean? | I give so that you may give | I pray so that I may live ;; I fight so that I may win ;; I come so that I may go | It is the idea of charis in three Latin words. | Mori #2
+quiz What does Jason promise Apollo? | A bull for every man who returns | A temple on the island of Lemnos ;; The golden fleece ;; A share of the treasure | He asks for guidance and safety in return. | Jason's prayer to Apollo
+quiz Why does Idmon sail if he knows that he will die? | For a glorious reputation | For a share of the gold ;; To find his lost son ;; To escape from Pelias | He chooses to go for the sake of kleos. | The prophecy of Idmon
+quiz What is Idas guilty of? | Hubris | Theft ;; Cowardice ;; Laziness | He says that his spear gives him more strength than Zeus. | Idas' blasphemy
+quiz What is nemesis? | Divine vengeance | A type of sacrifice ;; A foreign custom ;; A hero’s glory | It is the downfall of those who dishonour the gods. | When the gods are not honoured
+quiz Who calms the quarrel with a song? | Orpheus | Herakles ;; Ankaios ;; Idmon | It restores harmony to the group. | Jason's rebuke #2
+quiz According to Mori, what shows that a ruler is just? | How often he performs rituals | How many battles he wins ;; How rich his palace is ;; How many sons he has | Arrogant rulers are rarely shown praying. | Mori #4
+
+=== 1.4
+? Why were the women of Lemnos punished? What does this teach about honouring the gods?
+= They had failed to give Aphrodite her due honours for a long time, and in her anger she made them kill all of their men. It teaches that ignoring a god brings disaster on a whole community.
++ I said they failed to honour Aphrodite ;; I said her anger led to the murders ;; I said what it teaches
+? How does Herakles' reproach contrast with Jason's behaviour on Lemnos? What does this show about two kinds of hero?
+= Herakles stays with the ship and tells the men off for wasting time, while Jason forgets his mission and stays with Hypsipyle. Herakles is the old kind of hero, who thinks only of glory. Jason is a new kind, who is drawn to love and comfort.
++ I said Herakles stays out and scolds them ;; I said Jason forgets the quest ;; I compared two kinds of hero
+? What are two explanations for Herakles' lack of interest in the women of Lemnos?
+= Some scholars say that it could be related to his homosexual preferences. Others say that he is a hero in the Homeric mould, and like Achilles would not waste time there.
++ I gave the first explanation ;; I gave the second, that he is a Homeric hero
+quiz Which goddess did the women of Lemnos fail to honour? | Aphrodite | Hera ;; Athena ;; Artemis | She is called the Cyprian goddess in the text. | Lemnos: the anger of the Cyprian goddess
+quiz What had the women of Lemnos done? | Killed all of their men | Burned their own ships ;; Stolen the fleece ;; Left the island | It was called hyperbasie, a lack of respect for the gods. | Lemnos: the anger of the Cyprian goddess
+quiz Who is Hypsipyle? | The queen of Lemnos | Jason’s mother ;; A sea nymph ;; A priestess of Hera | Jason goes to her palace. | Lemnos: Herakles reproaches the crew
+quiz Who stays away from the women and scolds the crew? | Herakles | Jason ;; Orpheus ;; Idas | He is a hero in the Homeric mould. | Lemnos: Herakles reproaches the crew
+quiz What happens to the sailing while they are on Lemnos? | It is put off day after day | It is stopped by a storm ;; It is cancelled by Pelias ;; It begins at once | Jason has forgotten his mission. | Lemnos: Herakles reproaches the crew
+
+=== 1.5
+? What is xenia, and who protects it?
+= Xenia is the guest-host relationship, a social contract between a guest and a host. Zeus Xenios protects it.
++ I said it is between guest and host ;; I named Zeus or Zeus Xenios
+? Why is xenia more than a polite custom?
+= It is a divine law, watched over by Zeus. Breaking it brings down his anger, so how people treat guests shows how pious they are.
++ I said it is a divine law ;; I said breaking it brings Zeus’ anger
+? What is theoxenia?
+= Theoxenia is when gods in disguise test people’s hospitality, and then reward or punish them.
++ I said gods come in disguise ;; I said they test hospitality ;; I mentioned rewards or punishments
+? Which parts of proper xenia do Kyzikos and the Doliones carry out?
+= They greet the Argonauts in friendship, and the king gives them sweet wine and animals from his flocks. He provides what they need, as a good host should.
++ I said they welcome them warmly ;; I said they give wine or flocks
+? How are the Earthborn the opposite of a proper host?
+= A proper host welcomes strangers, gives them food and keeps them safe. The Earthborn attack without any reason, and try to trap the ship by blocking the harbour with rocks.
++ I said what a good host does ;; I said the Earthborn attack ;; I used a detail, such as the rocks
+? Why is the death of Kyzikos amechanos amplakie rather than a breach of xenia? Explain the 'great net of doom'.
+= It is an accident: it was dark, and neither side recognised the other, so no one meant to break xenia. The ‘great net of doom’ means that fate surrounds all people like a net, and no one can escape it.
++ I said neither side knew who the other was ;; I said it was not on purpose ;; I explained the net as fate that no one escapes
+? Why is Cyzicus' death so tragic, and what does it show about fate?
+= It is tragic because he had just welcomed them as friends, and then Jason killed him by mistake. It shows that good intentions can’t protect people from fate.
++ I said he had been their friend and host ;; I said it was a mistake ;; I said fate is stronger than what people intend
+quiz Who protects xenia? | Zeus | Hera ;; Apollo ;; Hermes | He has the title Xenios. | Mechanics of xenia (guest-host relationship)
+quiz What should a host do before asking questions? | Give food and a bath | Take the guest’s weapons ;; Ask for a gift ;; Call an assembly | Physical needs come first. | Kyzikos welcomes the Argonauts
+quiz Who are the Doliones? | Kyzikos’ people | Giants with many arms ;; Sea nymphs ;; Pelias’ soldiers | They welcomed the Argonauts. | Kyzikos welcomes the Argonauts
+quiz Who defeats the Earthborn at first? | Herakles | Jason ;; Kyzikos ;; Orpheus | He had stayed on the ship with the younger heroes. | The Earthborn
+quiz How does Kyzikos die? | Jason kills him by mistake | A giant throws a rock at him ;; He drowns in the harbour ;; His own men betray him | It happened at night, and no one recognised the others. | The return: ‘a great net of doom’
+quiz What does the ‘great net of doom’ stand for? | Fate | The sea ;; The harbour ;; Friendship | Mortals can never escape it. | The return: ‘a great net of doom’
+
+=== 1.6
+? What does the rowing contest and Herakles' broken oar show about Herakles as a hero in a group?
+= Herakles is so strong that he can row the ship alone when everyone else is worn out. But his strength breaks the oar and he falls over, which is funny. It shows that his power doesn’t suit a group that has to row together.
++ I said he is stronger than all the others ;; I said the oar breaks ;; I said he does not fit in a group
+? How is the loss of Hylas an example of amechanos amplakie?
+= Hylas only went to fetch water, but he happened to arrive just as the nymphs were dancing. A nymph fell for his beauty and pulled him in. Nobody planned it or could stop it, so it was a hapless accident.
++ I said he was just fetching water ;; I said a nymph pulled him in ;; I said it happened by chance
+? How does Apollonius show Herakles' grief and rage? What kind of hero does this make him?
+= His sweat pours, his dark blood boils, and he runs without stopping while his cries are heard far away. It makes him a passionate, traditional hero who is ruled by his feelings and forgets the group.
++ I used details of his body or his cries ;; I said he is ruled by strong feelings ;; I said what kind of hero this is
+? How do the crew and Jason react to losing Herakles? What does this show about homonoia and amechanie?
+= The crew quarrel bitterly, and Jason is so helpless that he can’t speak. It shows that homonoia, the unity of the group, can easily break down, and that Jason suffers from amechanie, helplessness.
++ I said the crew quarrel ;; I said Jason is silent or helpless ;; I linked this to homonoia and amechanie
+? Why does Clauss say Herakles does not fit the Argonauts?
+= Clauss says that his godlike strength and self-sufficiency don’t suit a group of talented heroes who depend on each other. He doesn’t need a team, so he doesn’t fit in one.
++ I mentioned his strength or self-sufficiency ;; I said the others depend on each other
+quiz What breaks while Herakles is rowing? | His oar | The mast ;; The keel ;; His arm | He goes to look for wood to make a new one. | The broken oar
+quiz What was Hylas sent to fetch? | Water | Firewood ;; A new oar ;; Wine | He came to a spring where nymphs were dancing. | Hylas and the nymph
+quiz What happens to Hylas? | A nymph pulls him into the water | He is killed by a wild boar ;; He is captured by the Mysians ;; He falls from the ship | She fell in love with his beauty. | Hylas and the nymph
+quiz What do the Argonauts realise after they sail? | They have left Herakles behind | They have lost the fleece ;; They are sailing the wrong way ;; They have no food left | They quarrel because they have lost the best of the heroes. | Herakles left behind
+quiz How does Jason react to losing Herakles? | He is too helpless to speak | He orders the ship to turn back ;; He laughs at the mistake ;; He blames Orpheus | This is his amechanie. | Herakles left behind
+
+=== 2.1
+? What is the theodicy of Zeus?
+= It is the belief that Zeus has supreme authority over justice and morality. He watches what mortals do, rewards the pious and punishes the unjust.
++ I said Zeus is in charge of justice ;; I said he rewards the good and punishes the unjust
+? Name three of Zeus' roles and what each protects.
+= As Zeus Xenios he protects strangers. As Zeus Hicesius he protects suppliants. As Zeus Katharsios he purifies people who are polluted.
++ I gave strangers, or Xenios ;; I gave suppliants, or Hicesius ;; I gave purification, or Katharsios
+? What does Jason say about Zeus to the sons of Phrixus?
+= He says that Zeus watches over everything, and that it is never hidden from him who respects the gods and who is unjust.
++ I said Zeus sees everything ;; I said he knows who is just and unjust
+? Why is Phineus punished, and what does his relief show?
+= Phineus is punished for revealing Zeus’ mind too exactly to people. His relief shows that Zeus’ anger has limits: people who repent and act correctly can be helped.
++ I said he revealed too much of Zeus’ mind ;; I said Zeus’ anger has limits ;; I said people can put things right
+? Why is Alcinous the ideal 'god-fearing' monarch?
+= He bases his decision about Medea on the “straight justice” of Zeus, and will not separate a wife from her husband. He uses sacred contracts, not war, to bring back peace.
++ I mentioned the justice of Zeus ;; I mentioned his decision about Medea ;; I said he avoids violence
+? Why is Pelias' reign fated to end in destruction?
+= He ignored Hera in his sacrifices, which broke divine law (themis). Zeus watches over such things, so his reign can’t last.
++ I said he neglected Hera ;; I said he broke divine law
+? How does Amycus' 'shameful ordinance' break xenia and the laws of Zeus?
+= A host should welcome strangers and let them leave safely. Amycus forces them to box with him before they can go, and many of them die. This breaks Zeus’ law, because Zeus protects strangers.
++ I said strangers must box him ;; I said a host should protect guests ;; I said Zeus protects strangers
+? How does Amycus violate xenia?
+= He forces visitors to box with him, and he usually kills them. A host should look after his guests, not harm them.
++ I said he makes guests fight ;; I said a host should care for guests
+? How is the civilised Polydeukes contrasted with the brutish Amycus?
+= Polydeukes speaks for the group, calls out Amycus’ brutishness, and agrees to fight by the rules. Amycus is violent and makes threats. One fights for justice, and the other for cruelty.
++ I described Polydeukes as fair or brave ;; I described Amycus as brutal ;; I compared the two
+? What do the similes (Typhoeus and the evening star) suggest about each fighter?
+= Amycus is compared with a child of the monster Typhoeus, so he seems savage and an enemy of Zeus. Polydeukes is like the evening star, so he seems bright, beautiful and favoured by the gods.
++ I said Typhoeus makes Amycus a monster ;; I said the star makes Polydeukes bright or noble
+? Why does the narrator call the Bebrycians 'poor fools'? Which idea from Book 1 returns here?
+= They attacked the Argonauts without knowing that their own villages were about to be raided by their enemies. The idea of the hapless error, amechanos amplakie, returns here.
++ I said they did not know their land was being attacked ;; I named amechanos amplakie or hapless error
+? The narrator says 'everything had come to pass through the plan of Zeus'. Explain how this shows dike.
+= Dike means justice. Amycus had killed strangers and broken the laws of Zeus. When he dies, it is not just luck: Zeus planned it, so justice is done.
++ I explained dike as justice ;; I said Amycus deserved punishment ;; I said Zeus was behind it
+? What does the narrator's comment about 'the plan of Zeus' reinforce?
+= It reinforces the theodicy of Zeus: the gods, not chance, make sure that justice is done.
++ I mentioned justice, or dike ;; I mentioned Zeus’ control, or theodicy
+? According to Mori, how are justice and piety linked?
+= Mori says that they are the same thing. To be just towards people, even foreigners, is to be pious towards the gods.
++ I said being just is the same as being pious ;; I said this includes foreigners
+quiz What is the theodicy of Zeus? | His moral justice over mortals | His marriage to Hera ;; His love of music ;; His war with the Titans | He rewards the pious and punishes the unjust. | The theodicy of Zeus
+quiz Who does Zeus Hicesius protect? | Suppliants | Sailors ;; Farmers ;; Musicians | Zeus Xenios protects strangers. | The theodicy of Zeus
+quiz What does Amycus make visitors do? | Box with him | Pay him in gold ;; Swear an oath ;; Race his horses | Many men were killed because of it. | Amycus, ‘most outrageous of men’
+quiz Who fights Amycus? | Polydeukes | Herakles ;; Idas ;; Jason | He offers to fight on behalf of the group. | Polydeukes takes up the challenge
+quiz What is Polydeukes compared to? | A bright star | A lion ;; A storm ;; A monster | Amycus is compared to the offspring of Typhoeus. | The boxing match
+quiz Why do the Bebrykians’ villages get raided? | Their enemies attack while they fight | The Argonauts send Herakles to burn them ;; Amycus orders it ;; A storm destroys their walls | The narrator calls them ‘poor fools’. | ‘The poor fools did not know’
+quiz According to the narrator, why did it all happen? | It was the plan of Zeus | It was Jason’s clever trick ;; It was pure luck ;; It was Hera’s jealousy | This shows dike, the justice of the gods. | ‘Through the plan of Zeus’
+quiz For Mori, what is the same as being god-fearing? | Being just | Being strong ;; Being rich ;; Being clever | She is writing about Alcinous. | Mori
+
+=== 2.2
+? Why was Phineus punished? What does this teach about the boundary between gods and mortals?
+= He used his gift of prophecy to tell people exactly what was in Zeus’ mind. It teaches that there is a line between gods and mortals: some knowledge belongs only to the gods.
++ I said he revealed too much of Zeus’ mind ;; I said there is a limit mortals must not cross
+? Why do Zetes and Calais want an oath before they help? Which value does this show?
+= They want to be sure that helping Phineus will not make the gods angry with them. It shows that they honour the gods (tima tous theous).
++ I said they fear the gods’ anger ;; I said it shows respect for the gods
+? How did Paraebius' father offend a god, and how was the curse lifted?
+= He cut down an oak tree although the nymph who lived in it begged him not to. The curse was lifted when an altar was built to her and she was given sacrifices and prayers.
++ I said he cut down the nymph’s tree ;; I said he ignored her pleas ;; I mentioned the altar, sacrifice or prayer
+? How did Paraebius avert the curse, and what is the message?
+= He followed Phineus’ advice: he built an altar to the nymph, and made a sacrifice and prayers there. The message is that you should not offend even a minor god.
++ I mentioned the altar and sacrifice ;; I said even minor gods must be respected
+? How do the Argonauts respond to Apollo's epiphany? Which values does this show?
+= They are amazed, and none of them dares to look into his eyes. Orpheus tells them to name the island after Apollo, build an altar and make a sacrifice. It shows that they honour the gods and act together.
++ I said they are struck with awe ;; I said they build an altar and sacrifice ;; I named tima tous theous or homonoia
+quiz What creatures tormented Phineus? | Harpies | Sirens ;; Furies ;; Giants | They snatched his food and left a foul smell on the rest. | Phineus: punished for revealing Zeus' mind
+quiz What did Zeus take from Phineus? | His sight | His crown ;; His voice ;; His sons | He also gave him a long old age. | Phineus: punished for revealing Zeus' mind
+quiz Who drive off the Harpies? | Zetes and Calais | Idas and Idmon ;; Jason and Herakles ;; Orpheus and Tiphys | They first make sure that the gods will not be angry. | Zetes and Calais
+quiz What did Paraebius’ father cut down? | A nymph’s oak tree | A statue of Apollo ;; A sacred laurel ;; The mast of a ship | He ignored her pleas. | Paraebius and the Hamadryad
+quiz What do the Argonauts do after seeing Apollo? | Build an altar | Turn the ship around ;; Hide in a cave ;; Hold an election | They make a sacrifice to him on the shore. | Thynias: the epiphany of Apollo
+
+=== 2.3
+? Why does Lycus send his son Daskylos with the Argonauts? Which value is he repaying?
+= The Argonauts killed Amycus, whose people had been stealing Lycus’ land. Lycus sends his son to thank them, so he is repaying their help with charis, a favour returned for a favour.
++ I said they defeated his enemies ;; I said it is a favour in return, or charis ;; I said his son will help them on their way
+? Why are the deaths of Idmon and Tiphys amechanos amplakie? What does Jason fear about kleos and nostos?
+= Idmon is killed by a wild boar without warning, and Tiphys dies of a sudden illness. Neither can be prevented. Jason fears that if they never get home, they will grow old and die without glory, so there is no kleos without nostos.
++ I said the deaths are sudden or accidental ;; I said Jason fears dying without glory ;; I linked glory to getting home
+? How does the story of Sthenelos connect kleos and nostos?
+= Sthenelos did brave deeds with Herakles but died of a wound on the way home. His ghost longs to see men from his homeland. It shows that glory feels empty if you never get home.
++ I said he died on the way back ;; I said he longed to see his countrymen ;; I linked glory with homecoming
+? What does amechanos describe, and why is it Jason's signature?
+= Amechanos describes someone who is stunned, speechless or frozen with anxiety. It is Jason’s signature because he often sits silent and helpless, just as cleverness is the signature of Odysseus.
++ I explained it as helpless or speechless ;; I said it often describes Jason ;; I compared him with Odysseus
+quiz Who had been stealing Lycus’ land? | The Bebrykians | The Colchians ;; The Doliones ;; The Amazons | The Argonauts killed their king, Amycus. | Lycus repays the Argonauts
+quiz Who does Lycus send with the Argonauts? | His son | His prophet ;; His best ship ;; His army | With him on board they will be welcomed along the coast. | Lycus repays the Argonauts
+quiz What kills Idmon? | A wild boar | An illness ;; A spear ;; A storm | His skill in prophecy did not save him. | The death of Idmon, and Tiphys
+quiz What was Tiphys’ job? | Helmsman | Prophet ;; Musician ;; Cook | His skill had led them through the Clashing Rocks. | The death of Idmon, and Tiphys
+quiz What does Jason fear after these deaths? | Dying without glory | Losing his crown ;; Meeting Medea ;; Being punished by Lycus | There is no kleos if they do not get home. | The death of Idmon, and Tiphys
+quiz What does amechanie mean? | Helplessness | Cleverness ;; Courage ;; Friendship | It is typical of Jason, as cleverness is of Odysseus. | Mori
+
+=== 2.4
+? How does Argos use supplication and Zeus Xenios to ask for help?
+= He begs them to help people in distress, and reminds them that Zeus protects both strangers and suppliants. He also says that Zeus is watching, so refusing would offend the god.
++ I said he begs as a suppliant ;; I said Zeus protects strangers and suppliants ;; I said Zeus is watching
+? How does Jason show proper xenia and belief in the theodicy of Zeus?
+= He gives them food and dry clothes at once, before he asks for anything. He also says that Zeus sees everything, and knows who respects the gods and who is unjust.
++ I said he gives food and clothing straight away ;; I said he believes Zeus sees everything
+quiz What had happened to the sons of Phrixus? | They were shipwrecked | They were sold as slaves ;; They were attacked by giants ;; They were sent by Pelias | It was another hapless accident. | The sons of Phrixus supplicate
+quiz Which god does Argos call on? | Zeus | Apollo ;; Poseidon ;; Hera | He protects strangers and suppliants. | The sons of Phrixus supplicate
+quiz What does Jason give them? | Food and dry clothes | Gold and weapons ;; A new ship ;; A share of the fleece | This is proper xenia. | Jason replies
+quiz How does Argos describe Aietes? | Savage and cruel | Old and weak ;; Wise and just ;; Kind and generous | The quest makes him very afraid. | Jason replies
+
+=== 3.1
+? Why does Apollonius call on Erato, the Muse of love poetry, instead of Phoibos? What does this tell us about Book 3?
+= Book 3 is about love, not war. Erato shares in Aphrodite’s power, so calling on her tells us that Jason will win the fleece through Medea’s love.
++ I said Erato is linked to love ;; I said Book 3 will be about love ;; I mentioned Medea’s love
+? What kind of power replaces martial power in Book 3, and what does it reflect?
+= Amatory power, the power of love and desire, replaces strength in war. Its homely scenes between Aphrodite and Eros reflect middle-class life in Alexandria, not the old heroic world.
++ I named amatory power, or love ;; I said it reflects ordinary life in Alexandria
+? How does Hera use tima tous theous and dike to persuade Aphrodite?
+= She says that Pelias insulted her by leaving her out of his sacrifices (tima tous theous), and that he must be punished for it (dike). She needs Aphrodite’s help so that he can’t escape and laugh at her.
++ I said Pelias left Hera without honour ;; I said she wants justice or punishment ;; I said she needs Aphrodite’s help
+? How does Kypris respond to Hera's supplication? What does this show about relationships between the gods?
+= Kypris is amazed that Hera is begging her, and promises to do whatever she can without expecting thanks. It shows that the gods have ranks and obligations too, and that they respect a suppliant.
++ I said she is amazed or full of awe ;; I said she agrees to help ;; I said what it shows about the gods
+? How are Aphrodite and Eros shown like an ordinary mother and child? What does Eros want?
+= Aphrodite tells Eros off for cheating at a game, and then bribes him with a toy to get him to do as he is told. He is like a spoiled child: he wants a golden ball that belonged to baby Zeus, and he wants it at once.
++ I said she scolds him ;; I said she bribes him with a toy ;; I said he wants the ball
+quiz Who is Erato? | A Muse linked to love | A queen of Colchis ;; A sister of Medea ;; A nymph of the sea | Book 3 is about the power of Medea’s love. | Invoking Erato
+quiz What kind of power matters most in Book 3? | Love | War ;; Wealth ;; Prophecy | It is called amatory power. | Amatory power replaces martial prowess
+quiz Why does Hera want Pelias punished? | He did not honour her | He stole her necklace ;; He killed her priest ;; He insulted Aphrodite | He left her “unhonoured in sacrifices”. | Hera: ‘unhonoured in sacrifices’
+quiz What game is Eros playing with Ganymede? | Knucklebones | Boxing ;; Hide and seek ;; Riddles | He is winning by cheating. | Eros and Ganymede
+quiz What does Aphrodite promise Eros? | A ball | A bow ;; A horse ;; A crown | It was a toy of Zeus when he was a baby. | Eros and Ganymede
+
+=== 3.2
+? 'Common is our need, and common all alike the right to speak.' How does Jason show homonoia and diplomacy?
+= He calls the crew together, tells them his plan and asks them to agree. He says that everyone has a right to speak, because the need is shared. He also chooses to talk to Aietes first, before using force. This shows homonoia and diplomacy.
++ I said he asks the group for its view ;; I said everyone can speak ;; I said he plans to talk before fighting
+? How does Apollonius show that Medea's love is caused by a god? Is she responsible for it?
+= Eros is a god, and he shoots her with an arrow that burns “like a flame” in her heart. She is struck speechless and can’t control it. Since a god has done this to her, she isn’t fully responsible for falling in love.
++ I said Eros shoots her with an arrow ;; I described the effect on her ;; I gave a view on whether she is responsible
+quiz What is an ekklesia? | An assembly | A sacrifice ;; A palace ;; A warship | Jason calls one to discuss the next step. | The assembly at Colchis
+quiz What does Jason plan to do first with Aietes? | Talk to him | Fight him ;; Steal from him ;; Hide from him | He wants to see if he will give the fleece in friendship. | The assembly at Colchis
+quiz How is Medea shown in Book 3? | As an innocent victim | As a bitter villain ;; As a proud queen ;; As a brave warrior | She becomes bitter in Book 4. | Eros shoots Medea
+quiz Who shoots Medea with an arrow? | Eros | Artemis ;; Apollo ;; Jason | He crouches unseen at Jason’s feet. | Eros shoots Medea
+quiz What happens to Medea when the arrow hits? | She can’t speak | She falls asleep ;; She runs away ;; She laughs | The arrow burned in her heart like a flame. | Eros shoots Medea
+
+=== 3.3
+? Which parts of proper xenia does Aietes carry out before he asks questions?
+= He gives them a banquet and warm baths, so that they are clean, fed and rested. Only then does he ask who they are and what has happened.
++ I mentioned the food ;; I mentioned the baths ;; I said the questions come afterwards
+? What stops Aietes from harming the Argonauts? What does this show about Zeus Xenios?
+= They have already eaten at his table, so they are his guests. It shows that even a cruel king fears Zeus Xenios and will not break the law of hospitality openly.
++ I said they had eaten at his table ;; I said he fears Zeus Xenios or keeps to xenia
+? Why does Aietes hold back his rage against the Argonauts?
+= He holds back because he has already given them a banquet and baths, so they are under the protection of Zeus Xenios. Harming them now would bring the god’s anger on him.
++ I said he had already treated them as guests ;; I said he fears Zeus’ punishment
+? Why does Jason accept a challenge that he believes will kill him? Which values guide him?
+= As a guest he would insult his host by refusing, which would break xenia. He also accepts his fate (moira), and says that he will risk it even if he is fated to die.
++ I said refusing would break xenia ;; I mentioned fate, or moira
+? How does xenia legitimise Ptolemaic rule?
+= The Argonauts are shown as peaceful visitors who respect hospitality in foreign lands. This makes Greek rule in Egypt look civilised and right, because the Ptolemies were Greeks ruling in a foreign land.
++ I said the Argonauts respect xenia abroad ;; I linked them to the Greeks in Egypt ;; I said it makes their rule look right
+? How do the xenia examples show the theodicy of Zeus?
+= Xenia is protected by Zeus Xenios, so people who break it face his anger. Even a tyrant like Aietes holds back because of it.
++ I said Zeus protects xenia ;; I said those who break it are punished ;; I gave an example, such as Aietes
+? What three roles does xenia play in the poem?
+= It is a marker of Greek identity and piety. It is a plot device that drives Jason’s quest. It is also a way for the poet to comment on society and politics in his own time.
++ I said it shows Greek identity ;; I said it drives the plot ;; I said it comments on society and politics
+? Why was xenia vital in a world of sea-faring adventurers?
+= Sailors often arrived in places where they knew no one. Xenia let strangers trust each other, make alliances and feel part of the same civilised world.
++ I said travellers met strangers ;; I said xenia builds trust or alliances
+? How is xenia linked to the theodicy of Zeus and to purification?
+= Xenia is a religious contract under Zeus, so breaking it brings his anger. When Jason and Medea break it by murdering Apsyrtos, they need purification to help undo the wrong.
++ I said Zeus oversees xenia ;; I said breaking it brings his anger ;; I linked Apsyrtos’ murder to purification
+? How does fear of the gods shape leaders' decisions?
+= Leaders act carefully because they fear divine punishment. For example, Aietes does not harm his guests, and Jason makes sacrifices to the gods before he acts.
++ I said leaders avoid angering the gods ;; I gave an example
+quiz What do the servants give the guests first? | Food and warm baths | Gold and new weapons ;; A list of questions ;; A tour of the palace | Physical needs come before questions. | Aietes' reception
+quiz What stops Aietes from hurting them? | They have eaten at his table | They are stronger than him ;; Medea begs him to stop ;; Jason offers him gold | He respects Zeus Xenios. | Aietes' anger
+quiz What does Aietes accuse them of wanting? | His throne | His daughter ;; His bulls ;; His palace | He does not believe their story about the fleece. | Aietes' anger
+quiz What must Jason sow in the field? | The teeth of a serpent | Grains of barley ;; Drops of blood ;; Golden seeds | They grow into armed warriors. | Jason accepts the trial
+quiz What comes out of the bulls’ mouths? | Fire | Poison ;; Water ;; Smoke | They also have bronze hooves. | Jason accepts the trial
+quiz How does Jason first react to the challenge? | He sits silent | He laughs ;; He draws his sword ;; He walks out | It is another example of his amechanie. | Jason accepts the trial
+quiz Which god’s title is Xenios? | Zeus | Apollo ;; Ares ;; Hermes | He is the protector of guests and strangers. | Conclusions
+
+=== 3.4
+? How does Apollonius show Medea's powerlessness against her feelings?
+= She can’t stop thinking about how Jason looked, spoke and walked. She cries as if he were already dead, and asks why she feels this grief. The feelings come from outside her, and she can’t control them.
++ I said she can’t stop thinking about him ;; I said she cries or grieves ;; I said she can’t control it
+? Why do the Argonauts turn to Medea rather than to force? What does this say about heroism?
+= The task seems impossible, and Medea’s magic drugs could make Jason safe. It shows that heroism in this poem is not about strength alone: it can mean accepting help, even from a young woman.
++ I said the task is impossible by force ;; I mentioned Medea’s magic ;; I said what it shows about heroism
+? How do the gods show their will through the sign? Why does Idas object?
+= A dove escapes from a hawk and lands safely in Jason’s lap. The dove is linked with Aphrodite, so Mopsos says that they should win over Medea and call on the goddess of love. Idas objects because he is ashamed that men should rely on women and love, not on war.
++ I described the dove and the hawk ;; I said Mopsos reads it as a sign to ask Medea ;; I said Idas is ashamed to rely on love or women
+? How does Idas represent traditional heroism here?
+= He believes that heroes should win by fighting. He mocks the others for calling on Aphrodite, but nobody agrees with him. He is a lone voice from the old heroic world.
++ I said he values fighting ;; I said he mocks their plan ;; I said nobody supports him
+quiz How does Medea feel about Jason? | She grieves as if he were dead | She is angry that he came ;; She has forgotten him ;; She wants to see him fail | It shows how powerless she is. | Medea cannot forget him
+quiz Which goddess gives Medea her magic? | Hekate | Hera ;; Athena ;; Artemis | Argos tells the others about her magic drugs. | Argos suggests Medea
+quiz What chases the dove? | A hawk | A snake ;; An eagle ;; A fox | It is stuck on the ship’s sternpost. | The dove and the hawk
+quiz Who explains the sign? | Mopsos | Idas ;; Orpheus ;; Argos | He says that the gods want them to win over Medea. | The dove and the hawk
+quiz Who objects to asking for a woman’s help? | Idas | Jason ;; Mopsos ;; Argos | He stands for traditional heroism. | The dove and the hawk
+
+=== 3.5
+? What does Aietes plan to do to the Argonauts? Why had he received Phrixos?
+= He plans to wait until the bulls have killed Jason, and then burn the ship with all of its crew. He had only received Phrixos because Zeus sent Hermes to tell him to.
++ I said he will burn the ship and crew ;; I said Zeus sent Hermes with the order
+? Explain the struggle between aidos and himeros in this gobbet.
+= Aidos is shame, which holds her back inside. Himeros is desire, which pushes her out to help Jason. She walks in and out of her room again and again because neither side wins.
++ I explained aidos as shame ;; I explained himeros as desire ;; I said she keeps going in and out
+? What do aidos and himeros represent for Medea?
+= Aidos represents her loyalty to her parents, and himeros represents her love for Jason.
++ I said loyalty to her parents ;; I said love for Jason
+? What does Medea's dream reveal about her hopes for marriage?
+= She dreams that Jason came to take her home as his wife, and not for the fleece at all. It shows that she hopes he loves her, and wants a proper marriage.
++ I said she dreams he came for her ;; I said she hopes to be his wife
+? What does Medea finally decide?
+= She decides to betray her parents and help Jason.
++ I said she will help Jason ;; I said she will betray her parents
+? Why does Medea call her decision 'mad folly' (ate)? What is she giving up?
+= Ate means blind recklessness. She knows that helping Jason is wrong and will bring her disgrace, but she can’t stop herself. She is giving up her good name, her family and her home.
++ I explained ate as recklessness ;; I said she knows it is wrong ;; I named something she is giving up
+quiz What does Aietes plan to burn? | The ship and its crew | The golden fleece ;; Medea’s room ;; The temple of Hekate | He wants to do it after Jason fails. | Aietes plans to burn the ship
+quiz What does aidos mean? | Shame | Desire ;; Glory ;; Anger | It holds Medea back. | Aidos and himeros
+quiz What does himeros mean? | Desire | Fate ;; Loyalty ;; Fear | Himeros was the twin of Eros. | Aidos and himeros
+quiz In Medea’s dream, why has Jason come? | To marry her | To kill the king ;; To steal her magic ;; To take the throne | It shows what she secretly hopes. | Medea's dream
+quiz What is ate? | Blind recklessness | Careful planning ;; Holy fear ;; Lasting love | Medea calls it “my mad folly”. | Ate: ‘my mad folly’
+
+=== 3.6
+? How is chthonic sacrifice different from thusia?
+= Thusia is for the gods of the sky, and is done by a group together. Chthonic sacrifice is for the gods of the underworld, and is done alone, to calm those dark powers or win their help.
++ I said thusia is communal or for sky gods ;; I said chthonic sacrifice is solitary ;; I said it is for the underworld
+? What do the recipe-like Hecate instructions reflect about Alexandria?
+= They reflect a shift towards the pharmacological: the ritual is like a scientific recipe with exact steps. It shows that Alexandrians were interested in science.
++ I said it is precise, like a recipe ;; I linked it to science or drugs in Alexandria
+? How does communal sacrifice legitimise Ptolemaic rule and mark Greek identity?
+= Sacrificing together builds unity, and shows the rulers as people who honour the gods, so their rule looks right. Doing the rituals exactly also marks people as Greek in a foreign land.
++ I said shared sacrifice supports Ptolemaic rule ;; I said correct ritual shows Greek identity
+? What anxieties of the Alexandrian world do the darker rituals reflect?
+= They reflect fears about conspiracy at court, rivalry between brothers and sisters, and political murder. These were part of life for the Ptolemaic kings.
++ I gave at least two, such as conspiracy, rivalry or murder ;; I linked them to the Ptolemies
+? Why does Jason swear a betrothal oath to Medea, and what does it show about leadership?
+= He needs her magic to survive Aietes’ trial, so he swears by Zeus and Hera to marry her. It shows that a Hellenistic leader succeeds through sacred agreements with others, not through strength alone.
++ I said he needs her magic ;; I mentioned the oath to the gods ;; I said leadership relies on agreements
+? How does Apollonius describe the physical effects of desire on Medea?
+= Her heart drops, her eyes grow misty, her cheeks flush, and she can’t move her legs. It is described like an illness.
++ I listed at least two effects ;; I said it is like a sickness or takes away her control
+? How does Jason use supplication and the promise of kleos to win Medea's help?
+= He kneels to her as a suppliant and a guest, and calls on Hekate, her parents and Zeus, so it would be wrong for her to refuse him. He also promises to make her famous, which is kleos.
++ I said he begs as a suppliant ;; I mentioned the gods he names ;; I said he promises her fame
+? What does Jason promise Medea? Why does she shudder at what she has done?
+= He promises that people will honour her like a god, and that she will be his lawful wife until death. She shudders because she knows she has betrayed her father and family.
++ I said he promises marriage ;; I said he promises honour ;; I said she has betrayed her family
+? What must Jason do to complete Aietes' trial?
+= He must collect the dragon’s teeth from Aietes, sacrifice a ewe to Hecate, and sprinkle himself and his weapons with the charm. Then he must yoke the oxen, plough the field and kill the earth-born warriors.
++ I named his preparations, such as the ewe or the charm ;; I named the tasks, such as yoking, ploughing and killing the warriors
+quiz What is chthonic sacrifice for? | The gods of the underworld | The gods of the sky ;; The heroes of Troy ;; The winds and the sea | It is solitary, while thusia is shared. | The mechanics of enagismos: chthonic sacrifice
+quiz Where do Jason and Medea meet? | In the temple of Hekate | In the palace of Aietes ;; On board the Argo ;; On the Plain of Ares | He binds their alliance with a holy oath. | The sacred betrothal oath as a tool for survival (Hecate's temple)
+quiz Which gods does Jason swear by? | Zeus and Hera | Apollo and Artemis ;; Eros and Aphrodite ;; Ares and Athena | Hera is the goddess of marriage. | The sacred betrothal oath as a tool for survival (Hecate's temple)
+quiz How is desire described in Medea? | Like a sickness | Like a song ;; Like a victory ;; Like a feast | She can’t even move her legs. | Jason and Medea meet
+quiz Where does Medea keep the drug? | In her breast-band | In a golden cup ;; Under a stone ;; In her sandal | She hands it over without hesitation. | Jason supplicates Medea
+quiz What does Medea ask of Jason? | To remember her name | To kill her father ;; To give up the fleece ;; To stay in Colchis | He replies with a promise of marriage. | ‘Remember the name of Medea’
+quiz Who is angry when Jason comes back? | Idas | Mopsos ;; Orpheus ;; Argos | He is the voice of the Homeric warrior. | ‘Remember the name of Medea’
+
+=== 4.1
+? Why does the narrator say his mind 'whirls in silent helplessness'? What two causes does he weigh?
+= He can’t decide why Medea ran away. He weighs the “mad sickening burden of desire” against a “shameful panic”.
++ I said he can’t decide why she fled ;; I gave desire ;; I gave panic or fear
+? How does Apollonius show Medea's distress through her body? Who saves her?
+= Her eyes fill with fire, her ears roar, she screams and pulls out her hair. She is about to poison herself, but Hera makes her decide to run away.
++ I gave at least two physical signs ;; I said Hera saves her
+? What does the simile of the young prisoner suggest about Medea's position?
+= It suggests that she has lost her home, her family and her status, and is powerless. Like the prisoner, she is going from a rich house to an unknown life under someone else’s control.
++ I said she has lost her home or status ;; I said she is powerless or afraid
+? How does Medea use supplication? Which gods does Jason call to witness his oath, and why?
+= She clasps the men’s knees and begs them to save her. She offers to get them the fleece and asks not to be left without a protector. Jason calls on Zeus, who watches over oaths and suppliants, and Hera, who is the goddess of marriage.
++ I said she clasps their knees or begs ;; I said she offers the fleece ;; I named Zeus and Hera ;; I gave a reason for calling on them
+quiz What is about to happen when Hera steps in? | Medea is about to kill herself | Jason is about to sail away ;; Aietes is about to burn the ship ;; The dragon is about to wake | Her death would have ruined Hera’s plans. | Fire filled her eyes
+quiz How do the palace doors open for Medea? | By her magic | With a stolen key ;; By force ;; With help from her sister | They sprang back at the sound of her incantations. | Like a young girl taken prisoner
+quiz What does Medea offer the Argonauts? | The golden fleece | Her father’s throne ;; A faster ship ;; Her jewels | She can put the dragon to sleep. | Medea supplicates the Argonauts; Jason's oath
+quiz What does Jason swear to do? | Marry Medea | Kill Aietes ;; Return the fleece ;; Build a temple | He calls on Zeus and Hera as witnesses. | Medea supplicates the Argonauts; Jason's oath
+
+=== 4.2
+? How does Medea use her betrothal to shield herself?
+= She reminds Jason that he swore by Zeus, the protector of suppliants, to marry her. If he gives her up, he breaks a sacred oath, and will bring the gods’ anger and the Furies on himself.
++ I said she reminds him of his oath ;; I said it was sworn by Zeus ;; I said breaking it brings divine punishment
+? Which gods does Aietes call on? What does he threaten his people with?
+= He calls on Helios and Zeus. He threatens that his people will feel the full weight of his rage if they don’t bring his daughter back.
++ I named Helios and Zeus ;; I said he will punish them if they fail
+? What is the synthesie (deal)? How does it break Jason's oath to Medea?
+= The deal is that the Argonauts keep the fleece, but Medea is left with the priests of Artemis. It breaks Jason’s oath because he had sworn to protect her and marry her.
++ I said they keep the fleece ;; I said Medea is left behind ;; I said he had promised to marry or protect her
+? How does Medea use the oaths sworn by Zeus to hold Jason to his word?
+= She asks him where his oaths by Zeus have gone, and says that their agreement is valid for ever. She tells him to kill her if he will not keep it. This shames him, and reminds him that Hera and Zeus are watching.
++ I said she reminds him of the oaths ;; I used a detail or quote ;; I said he fears shame or the gods
+? How does Jason's 'trick' turn xenia into a weapon?
+= Xenia should mean friendship and safety. Jason pretends to make an agreement and send gifts of friendship, but uses them to draw Apsyrtos into a trap and kill him.
++ I said xenia should be about trust or friendship ;; I said he uses it as a trap for Apsyrtos
+? Why does Mori say Medea is powerless in the synthesie?
+= The deal was made about her, without her consent. She has no more influence over Jason than she had over her father, and her only weapon is his oath.
++ I said she did not agree to the deal ;; I said she has no influence ;; I said she only has the oath
+? How do Jason and Medea lure Apsyrtus, and where is he killed?
+= They send him false gifts of friendship to draw him into a trap. Jason leaps out and kills him in the vestibule of Artemis’ temple.
++ I mentioned the false gifts ;; I said he is ambushed ;; I named the temple of Artemis
+? What is maschalismos, and why does Jason perform it?
+= Maschalismos is cutting off the extremities of a dead body. Jason does it to stop the dead man from taking revenge, and to appease the gods of the underworld.
++ I explained the rite ;; I said it stops the dead man’s vengeance
+? How does Zeus show his anger at the murder?
+= The Argo’s keel speaks with a human voice. It warns them that they will suffer storms and countless hardships until Circe has cleansed them of the murder.
++ I mentioned the speaking keel ;; I said they must suffer until they are purified
+? How do Jason and Medea behave as suppliants at Circe's hearth?
+= They do not sit on the chairs that Circe offers, but go silently to the hearth. Medea hides her face in her hands, and Jason sticks the sword he used into the ground.
++ I said they are silent ;; I said they go to the hearth ;; I mentioned Medea’s face or Jason’s sword
+? How does Circe purify them?
+= She kills a piglet over them and lets its blood wash over their hands. Then she burns cakes without wine, and prays to Zeus the Purifier to calm the Furies.
++ I mentioned the piglet’s blood ;; I mentioned the cakes without wine ;; I mentioned the prayers to Zeus
+? What does their eventual nostos confirm?
+= It confirms that they have won back the goodwill of Zeus. Even a terrible crime can be put right if the proper rituals are carried out.
++ I said Zeus’ goodwill is restored ;; I said purification worked
+? Why is sending 'gifts of friendship' to Apsyrtos false xenia?
+= Gifts between guest and host should show real friendship. These gifts are a lie, sent to make Apsyrtos trust them so that they can murder him.
++ I said gifts should show friendship ;; I said these are meant to trick or trap him
+? How does the narrator judge Eros and Medea here?
+= He blames Eros, and calls him reckless and a great curse that brings grief and strife. He says that Medea’s heart was filled with “hateful folly”, so he hates what she does, but sees that Eros has caused it.
++ I said he blames Eros ;; I quoted a word or phrase ;; I said how he sees Medea
+? How does the sacrifice simile (the slaughterer and the bull) make the murder seem worse?
+= A sacrifice should be a holy act that honours the gods. Here a man is killed like a bull at a temple, so a sacred act is turned into a crime.
++ I said sacrifice should be holy ;; I said a man is killed like an animal ;; I said it happens at a temple
+? Why is the murder of Apsyrtus a horrific transgression?
+= He is Medea’s own brother, so it is a crime against family. He was also unarmed, had been tricked by false friendship, and was killed on sacred ground.
++ I said he is her brother, or kin ;; I said he was tricked or unarmed ;; I said it was on sacred ground
+? What is the purpose of maschalismos? Why does the Fury watch?
+= It is meant to stop the dead man from taking revenge. The Fury watches because Furies punish people who murder their own family.
++ I said it prevents revenge by the dead ;; I said Furies punish this kind of murder
+? What two rites does Jason perform after the murder, and why?
+= First he cuts off the dead man’s extremities, to stop him from taking vengeance. Then he licks the blood and spits it out three times, to remove his blood-guilt.
++ I described cutting off the extremities ;; I described licking and spitting out blood ;; I gave a reason for each
+? Why is Zeus angry, and how must the Argonauts make up for the murder?
+= He is angry because they have murdered one of Medea’s family by treachery. They must be cleansed by Circe, and suffer many hardships before they can go home.
++ I said he is angry at the treacherous murder ;; I named Circe ;; I mentioned suffering on the way home
+? How is the murder written like a sacrifice gone wrong?
+= It happens at a temple, and Jason is like the slaughterer who strikes down a bull. The victim is a person, though, and it is done by treachery, so it is a corrupted sacrifice that angers the gods.
++ I mentioned the temple ;; I mentioned the ox-slayer or the bull ;; I said it is a corrupted sacrifice
+? According to Mori, what is the crime for Zeus?
+= For Zeus the crime is shedding the blood of family. The trick and the holy ground are not what matters to him here.
++ I said killing kin, or family blood ;; I said the treachery or the temple is not the main point
+quiz What does synthesie mean here? | An agreement | A storm ;; A sacrifice ;; A weapon | It lets the Argonauts keep the fleece. | The synthesie on Artemis' islands
+quiz What would happen to Medea under the deal? | She would be left with Artemis’ priests | She would become queen of Colchis ;; She would sail home with Jason ;; She would be given to the Furies | Jason had sworn to marry her. | The synthesie on Artemis' islands
+quiz Who is Apsyrtos? | Medea’s brother | Jason’s cousin ;; A Greek prophet ;; The king of Drepane | Aietes sent him to bring her back. | Aietes' threats
+quiz How is Apsyrtos drawn into the trap? | With false gifts | With a love letter ;; With the sound of music ;; With a promise of peace from Zeus | This is false xenia. | False gifts
+quiz What is Jason compared to when he kills Apsyrtos? | A man slaughtering a bull | A hawk catching a dove ;; A lion in a flock ;; A storm at sea | It makes the murder seem like a corrupted sacrifice. | The murder of Apsyrtos
+quiz Who watches the murder? | A Fury | Eros ;; Hermes ;; Circe | She punishes the shedding of family blood. | The Fury watches: maschalismos
+quiz What is maschalismos meant to stop? | Revenge from the dead man | A storm at sea ;; The Colchian fleet ;; Medea’s magic | Jason cuts off the extremities of the body. | The Fury watches: maschalismos
+quiz What part of the ship speaks? | The keel | The mast ;; The sail ;; The oars | Athena made it from an oak of Dodona. | Purification and maschalismos: from transgression to restitution
+quiz Who must cleanse them of the murder? | Circe | Hera ;; Arete ;; Artemis | Zeus also makes them suffer on the way home. | Zeus is seized by anger
+quiz What does Mori think angers Zeus most? | Killing one’s own kin | Stealing the fleece ;; Lying to Aietes ;; Spilling wine | It is the shedding of kindred blood. | Mori #3
+
+=== 4.3
+? How do the gods make the anger of Zeus known to the Argonauts?
+= Hera sends lightning flashes to hold back the Colchians, and she learns of Zeus’ anger. Then the plank in the ship’s keel speaks with a human voice, and tells the Argonauts that they will suffer until Circe has cleansed them.
++ I mentioned the speaking keel ;; I said they will suffer until Circe purifies them
+? How do Jason and Medea behave as proper suppliants at Circe's hearth?
+= They refuse the comfortable chairs and go straight to the hearth without speaking. Medea covers her face, Jason plants his sword in the ground, and neither looks Circe in the eye.
++ I said they go to the hearth in silence ;; I gave another detail, such as the sword ;; I said they keep their eyes lowered
+? Which steps of katharmos can you find? Why does Circe make offerings without wine?
+= She kills a young pig over them and soaks their hands in its blood. The impure waste is carried out of the house, and she burns cakes and prays to Zeus. She uses no wine because wine might provoke the Furies.
++ I named at least two steps ;; I said wine is left out because of the Furies
+? When are the Argonauts fully restored to human society, and why?
+= They are fully restored only when they come under the influence of King Alcinous. He is wise and respects the justice of Zeus, so his judgement brings them back into society.
++ I named Alcinous ;; I said he respects the justice of Zeus
+quiz What stops the Colchians from following the Argo? | Hera’s lightning | A wall of rocks ;; A plague ;; Poseidon’s waves | She held them back with flashes from the sky. | Hera's lightning and the speaking keel
+quiz Where do suppliants go in Circe’s house? | To the hearth | To the doorway ;; To the altar outside ;; To the bath | They would not sit in the fine chairs. | Suppliants at Circe's hearth
+quiz How does Circe know that they are murderers? | From how they behave | From a letter from Aietes ;; From the keel of the ship ;; From a dream | They were silent and kept their eyes down. | Suppliants at Circe's hearth
+quiz What does Circe use to cleanse their hands? | A piglet’s blood | Sea water ;; Red wine ;; Olive oil | It washes away the pollution of murder. | Circe's purification
+quiz Why does Circe use no wine? | Because of the Furies | Because it is too expensive ;; Because Jason hates it ;; Because it is winter | She prays that their anger will be calmed. | Circe's purification
+
+=== 4.4
+? How is marriage used to resolve the crisis on Drepane?
+= King Alcinous rules that Medea may stay if she is already married, so Queen Arete quickly arranges a wedding at midnight in a cave. The Colchians have to give up, and there is no battle.
++ I said the ruling depends on whether she is married ;; I mentioned the rushed wedding ;; I said war is avoided
+? Why does Alkinoos hold back the Colchians instead of fighting?
+= He wants to settle the quarrel with a fair judgement and not with bloodshed. He is a god-fearing king who respects the justice of Zeus.
++ I said he wants a peaceful solution ;; I said he respects Zeus’ justice
+? Why did Alcinous not want to hand Medea over, and what did Medea want from Jason?
+= He did not want to break xenia by giving up someone who was under his protection, although he also feared Aietes’ anger. Medea wanted Jason to keep the oath he had sworn to marry her.
++ I said giving her up would break xenia ;; I said she wanted Jason to keep his oath
+? Which values does Medea appeal to when she supplicates Arete and the heroes?
+= To Arete she appeals as a suppliant, and asks for pity and kindness, and she says that she is still a virgin. To the heroes she appeals to charis, because she saved them, and to their oaths and fear of the gods.
++ I said she begs Arete as a suppliant ;; I said the heroes owe her for her help ;; I mentioned oaths, or fear of the Fury
+? How does Alkinoos' judgement respect both the justice of Zeus and xenia?
+= If she is a virgin she must go back to her father, but if she is married he will not separate her from her husband. This respects Zeus’ justice because it is fair and protects marriage. It respects xenia because he does not simply hand over a guest.
++ I explained the two parts of the judgement ;; I linked it to the justice of Zeus ;; I linked it to xenia
+? What is auto-engyesis, and why was it shocking?
+= Engyesis was the betrothal contract that a father normally arranged. Auto-engyesis means that Medea arranged her own. It was shocking because a daughter was not supposed to make that decision without her father.
++ I said she arranged her own betrothal ;; I said a father should have done it ;; I said why it was shocking
+quiz Who is king on Drepane? | Alcinous | Aietes ;; Pelias ;; Lycus | He is the ideal god-fearing ruler. | Marriage as a diplomatic mechanism for peace (Drepane, Macris' cave)
+quiz Whose knees does Medea touch? | Arete’s | Circe’s ;; Hera’s ;; Chalkiope’s | She is the wife of Alcinous. | Medea's pleas
+quiz When may Medea stay with Jason? | If she is already his wife | If Jason pays a ransom ;; If Aietes agrees to it ;; If she gives up the fleece | Alcinous will not separate a wife from her husband. | Alkinoos' judgement and the Cave of Medea
+quiz Where are Jason and Medea married? | In a cave | On the Argo ;; In a palace ;; In a temple of Zeus | It was still called ‘The Cave of Medea’. | Alkinoos' judgement and the Cave of Medea
+quiz Who normally arranged a girl’s betrothal? | Her father | Her brother ;; The king ;; A priest | Medea arranged her own. | Mori
+
+=== 4.5
+? How are the Argonauts saved in Libya? What does this show about their heroism?
+= The heroines who guard Libya take pity on them, and they carry the ship across the desert for twelve days and nights. It shows that they are helpless without divine help, but also that together they have great endurance.
++ I said the Libyan nymphs or heroines help them ;; I said they carry the ship ;; I said what it shows about their heroism
+? How do the deaths of Kanthos and Mopsos show amechanos amplakie?
+= Kanthos is killed by a stone thrown by a shepherd who is only defending his sheep. Mopsos steps on a sleepy snake by accident. Neither death is glorious: both are bad luck that no one could foresee.
++ I described Kanthos’ death ;; I described Mopsos’ death ;; I said they are accidents
+? How is Talos defeated? Whose power wins, Medea's or the heroes'?
+= Medea puts a spell on his eyes. He grazes his ankle on a sharp rock, and the ichor runs out of his one weak vein. Medea’s magic wins, not the heroes’ strength.
++ I mentioned Medea’s spell ;; I mentioned the vein in his ankle ;; I said Medea’s power wins
+? How does Jason respond to the darkness? Which value saves the Argonauts?
+= He raises his hands and prays to Apollo, who comes down and holds up his golden bow to light the way. Honouring the gods (tima tous theous) saves them.
++ I said he prays to Apollo ;; I said the golden bow gives light ;; I named honouring the gods
+? How does the ending link back to the proem (klea andron, nostos, Pagasai)?
+= The proem promised the glorious deeds of heroes, and the ending addresses the heroes and says their struggles are over. They step out at Pagasai, where they set out, so they have won both their glory and their homecoming.
++ I linked it to the deeds or glory of heroes ;; I said they have their homecoming ;; I said they end where they started, at Pagasai
+quiz What do the Argonauts carry across the desert? | Their ship | Their dead ;; The fleece ;; A bronze giant | It takes them twelve days and nights. | Stranded in Libya
+quiz How does Mopsos die? | He steps on a snake | He is hit by a stone ;; He drowns in the lake ;; He is burned by the sun | His skill in prophecy did not help him. | Kanthos and Mopsos
+quiz What is Talos made of? | Bronze | Stone ;; Gold ;; Clay | He has one weak vein near his ankle. | Talos
+quiz Who defeats Talos? | Medea | Jason ;; Herakles ;; Idas | She puts a spell on his eyes. | Talos
+quiz How does Apollo save them from the darkness? | With his shining bow | With a gust of wind ;; With a song ;; With a speaking tree | Jason had prayed to him for help. | The darkness and Apollo
+quiz Where does the poem end? | Pagasai | Colchis ;; Lemnos ;; Libya | It is where the voyage began. | The ending

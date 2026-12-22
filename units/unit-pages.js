@@ -106,14 +106,17 @@
   });
   // ---- self-check: once an answer has been sent, its model answer and a tick-list appear under it. The ticks are kept on the
   // device and saved on this page's latest submission (column K, one line per question: ✓✗✓ and the start of the question).
-  const TK = 'up_ticks_' + UP.page, KEY = 60;
+  const TK = 'up_ticks_' + UP.page;
   let models = null, ticks = {}, unsaved = false, tickTimer = 0, who = '';
   // Ticks belong to the student who made them: on a shared computer the next student starts with none.
   const mine = () => { const me = (window.SP && SP.user && SP.user.email) || ''; if (!me || me === who) return; who = me; ticks = {}; unsaved = false;
     try { const t = JSON.parse(localStorage.getItem(TK) || '{}') || {}; if (t.who === me) { ticks = t.ticks || {}; unsaved = !!t.unsaved; } } catch (e) {} };
   const keep = () => { try { localStorage.setItem(TK, JSON.stringify({ who, ticks, unsaved })); } catch (e) {} };
+  // Each question is saved by its first 60 letters, or fewer on a page with many questions, so that the text always fits
+  // (the server keeps 2000 characters). Longer again if two questions on the page start the same way.
+  const tickKey = (x, rows) => { let n = Math.min(60, Math.floor(1880 / rows) - 7); while (n < x.q.length && models.some(y => y !== x && y.q.startsWith(x.q.slice(0, n)))) n++; return x.q.slice(0, n) + (x.q.length > n ? '…' : ''); };
   const tickText = () => { const rows = (models || []).filter(x => ticks[x.q] && lastSent[x.q]), all = rows.flatMap(x => x.c.map((c, i) => !!ticks[x.q][i]));
-    return rows.length ? 'Self-check: ' + all.filter(Boolean).length + ' of ' + all.length + ' points ticked\n' + rows.map(x => x.c.map((c, i) => ticks[x.q][i] ? '✓' : '✗').join('') + ' ' + x.q.slice(0, KEY) + (x.q.length > KEY ? '…' : '')).join('\n') : ''; };
+    return rows.length ? 'Self-check: ' + all.filter(Boolean).length + ' of ' + all.length + ' points ticked\n' + rows.map(x => x.c.map((c, i) => ticks[x.q][i] ? '✓' : '✗').join('') + ' ' + tickKey(x, rows.length)).join('\n') : ''; };
   const tickMsg = t => document.querySelectorAll('.selfchk .tmsg').forEach(m => { m.textContent = ticks[m.closest('.qa').querySelector('textarea').dataset.q] ? t : ''; });
   async function saveTicks() {
     clearTimeout(tickTimer); const self = tickText(); if (!self || !window.SP || !SP.user) return;
@@ -124,7 +127,7 @@
   const resaveTicks = () => { mine(); if (Object.keys(ticks).length) { unsaved = true; keep(); saveTicks(); } };
   // Ticks made on another device come back with the checklist's 'portal' call.
   window.UPself = text => { mine(); if (!models || unsaved || !text) return;
-    String(text).split('\n').slice(1).forEach(l => { const m = /^([✓✗]+) (.*?)…?$/.exec(l), x = m && models.find(y => y.q.slice(0, KEY) === m[2]); if (x) ticks[x.q] = [...m[1]].map(c => c === '✓'); });
+    String(text).split('\n').slice(1).forEach(l => { const m = /^([✓✗]+) (.*?)…?$/.exec(l), x = m && (models.find(y => y.q === m[2]) || models.find(y => y.q.startsWith(m[2]))); if (x) ticks[x.q] = [...m[1]].map(c => c === '✓'); });
     keep(); checks(); };
   checks = () => { if (!models) return; mine(); boxes.forEach(ta => {
     const q = ta.dataset.q, qa = ta.parentNode, x = models.find(y => y.q === q); if (!x) return;

@@ -12,7 +12,7 @@ tick-list for its short questions: both go into <unit>/<n>/practice.json, which 
 import hashlib, html, json, random, re, sys, unicodedata
 from pathlib import Path
 
-V = 14  # bump to refresh unit-pages.css / unit-pages.js in browsers
+V = 15  # bump to refresh unit-pages.css / unit-pages.js in browsers
 
 
 def esc(s):
@@ -125,7 +125,11 @@ def practice(folder, sections):
             cur = out[rest] = {'quiz': [], 'models': []}
             subs = [it for part in secs[rest]['parts'] for k, it in part['items'] if k == 'sub']
             asked = [plain(r) for it in subs for k, r in it['items'] if k == 'q']
-            ids = {plain(it['title']): f's{i + 1}' for i, it in enumerate(subs)}
+            ids, seen = {}, {}
+            for i, it in enumerate(subs):  # a second part with the same title is 'Title #2', a third 'Title #3'
+                t = plain(it['title'])
+                seen[t] = seen.get(t, 0) + 1
+                ids[t if seen[t] == 1 else f'{t} #{seen[t]}'] = f's{i + 1}'
         elif kw == '?':
             if asked.count(plain(rest)) != 1:
                 raise SystemExit('practice.txt: not (or more than once) a short question on this page: ' + rest)
@@ -141,7 +145,7 @@ def practice(folder, sections):
             if len(f) != 5 or plain(f[4]) not in ids:
                 raise SystemExit('practice.txt: quiz line needs question | right | wrong ;; wrong | why | part title: ' + rest)
             q += 1
-            cur['quiz'].append({'n': q, 'q': inline(f[0]), 'a': [inline(x) for x in [f[1]] + split2(f[2])], 'w': inline(f[3]), 's': ids[plain(f[4])], 't': plain(f[4])})
+            cur['quiz'].append({'n': q, 'q': inline(f[0]), 'a': [inline(x) for x in [f[1]] + split2(f[2])], 'w': inline(f[3]), 's': ids[plain(f[4])], 't': re.sub(r' #\d+$', '', plain(f[4]))})
         else:
             raise SystemExit('practice.txt: unknown line ' + line)
     for n, x in out.items():

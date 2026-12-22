@@ -11,6 +11,7 @@ courseUnit('y11-ar', {
   booklet: ['0 Background', '1.1 Proem', '1.2 Departure and pathos', '1.3 Departure: preparations', '1.4 Lemnos', '1.5 Kyzikos', '1.6 Hylas', '2.1 The Bebrycians', '2.2 Phineus', '2.3 Death of Idmon', '2.4 Sons of Phrixus', '3.1 Hera and Aphrodite', '3.2 Eros and Medea', '3.3 Aietes\' reception', '3.4 Jason and Medea', '3.5 Medea\'s anguish', '3.6 Meeting', '4.1 Medea flees', '4.2 Escape and murder', '4.3 Wrath of Zeus and purification', '4.4 Alkinoos negotiates', '4.5 Last adventures'],
   // The booklets as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y11-ar/', siteName: 'Argonautika: booklet pages',
+  practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
   pages: [
     { id: 'y11-ar-0', url: '0/', name: '0 Background' },
     { id: 'y11-ar-1-1', url: '1-1/', name: '1.1 Proem' },

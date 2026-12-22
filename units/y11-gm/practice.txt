@@ -1,0 +1,434 @@
+# Gender and Myth (Year 11): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
+# After any change run: python3 tools/unit-pages/build.py units/y11-gm
+# Left out while Nic decides: Works and Days line numbers 36 (2.2), Iphigenia going willingly 37 (3.1), line 1260 38, order of lines in the chorus and Medea exchange 39 (3.6), Pentheus' armed force 40 (3.8)
+
+=== 1.1
+? What is the difference between sex and gender?
+= Sex is the physical difference between male and female bodies. Gender is the social and cultural difference in how men and women are expected to behave.
++ I said sex is about the body ;; I said gender is about expected behaviour or culture
+? What is socialisation?
+= Socialisation is the process by which people learn their culture and gain a sense of identity.
++ I said people learn their culture ;; I said it gives a sense of identity
+? How are gender roles learnt, and how are gender differences reproduced?
+= Gender roles are learnt from family, school and the media. People take these roles in and act them out, and then the next generation learns them too, so the differences are reproduced.
++ I named where roles are learnt, such as family or school ;; I said people internalise the roles ;; I explained how they are passed on
+? What is gender? Explain hegemonic masculinity.
+= Gender is the expectations, traits and behaviour seen as right for men or for women. Hegemonic masculinity is a practice that makes men’s dominant position in society seem right, and keeps women below them.
++ I explained gender as expectations or behaviour ;; I said hegemonic masculinity keeps men dominant ;; I said it makes this seem normal or right
+quiz What does ‘sex’ mean in sociology? | Physical differences of the body | Expected behaviour in public ;; Learnt ideas about jobs ;; Rules made by the family | Gender is the social and cultural side. | (i) A Sociological View of Gender
+quiz Where are gender roles learnt? | Family, school and media | Only from books ;; Before birth ;; From the law courts | This is called gender socialisation. | (ii) Socialisation and Gender
+quiz What does ‘internalise’ mean? | Make an idea part of yourself | Reject an idea in public ;; Keep an idea secret ;; Write an idea down | Children internalise gendered ideas of who they are. | (ii) Socialisation and Gender
+quiz What is a patriarchal society? | One where men hold the power | One ruled by priests ;; One with no families ;; One where women rule | Women are in a position of subordination. | (iii) How to think about gender
+quiz What does hegemonic masculinity do? | Makes men’s dominance seem right | Gives women equal power ;; Stops men from working ;; Removes all gender roles | It legitimises men’s position in society. | (iii) How to think about gender
+
+=== 1.2
+? What is social construction? Use the money example.
+= Social construction is the idea that many things only exist because people agree that they do. Money is just paper or metal, but it has value because we have all agreed that it does.
++ I said things are real because people agree on them ;; I said money is only paper or metal ;; I said we give it its value
+? How is our identity a social construct?
+= How we think about ourselves comes from our interactions with other people, and from how we react to what society expects. We are not simply born with an identity.
++ I said identity comes from interactions ;; I mentioned the expectations of society
+? How is knowledge shaped by history and culture? Use the childhood example.
+= What counts as true depends on when and where you live. For example, some societies thought it was right for children to work in fields or factories, and others think children should be at school.
++ I said ideas depend on time and place ;; I used the example of children working or going to school
+? How is knowledge sustained by social processes, and how can it lead to social action?
+= People build up knowledge by interacting with each other, so what they see as true comes from their social experience. This can lead to action that supports or challenges the main ideas. For example, people challenged old ideas about women, and women won the vote.
++ I said knowledge comes from interactions ;; I said it can support or challenge the main ideas ;; I gave an example, such as women getting the vote
+? What does social construction mean for gender?
+= It means that gender is created by history and by people’s interactions, not by nature. So ideas about gender change over time, and are different in different societies.
++ I said gender is created by society ;; I said it changes over time ;; I said it differs between societies
+quiz Why does money have value? | Because people agree that it does | Because it is made of paper ;; Because it is old ;; Because it is hard to find | This is an example of social construction. | (i) What is Social Construction?
+quiz According to this theory, what creates our identity? | Interactions with others | The month we are born in ;; Our height and weight ;; The food we eat | It also comes from how we react to society’s expectations. | (i) What is Social Construction?
+quiz What do social constructionists say about knowledge? | It is not neutral | It never changes ;; It is found only in books ;; It is the same everywhere | It is shaped by how the world is put into categories. | (ii) Four Key Elements
+quiz Which example shows ideas changing over time? | Whether children should work | Whether the sun is hot ;; Whether water is wet ;; Whether stones are hard | Different societies have had different ideas of childhood. | (ii) Four Key Elements
+quiz What do sociologists do with ideas about gender? | Investigate how they are made | Prove that they never change ;; Write them into law ;; Keep them secret | Gender is created by history and social interaction. | So, what does this mean for gender?
+
+=== 1.3
+? What does Judith Butler mean by 'performing gender'?
+= Butler means that gender is something people do, not something they simply are. By repeating acts that fit what is expected of men or women, people make those ideas seem natural and real.
++ I said gender is made of acts ;; I said the acts are repeated ;; I said this makes gender seem natural
+? How is being female different from being a woman, according to Butler?
+= Being female can be defined by biology. Being a woman means taking on certain acts, through language, emotion and behaviour, that society expects of women.
++ I said female is about biology ;; I said being a woman is about learned or performed acts
+? How does Monique Wittig say language is used to subordinate women?
+= Wittig says that language sorts people into two opposite groups, masculine and feminine, and treats this as normal. Words carry masculine values: “virtue” comes from _virtus_, a manly value in Rome. This leaves women out, or makes them seem less than men.
++ I said language makes two opposite groups ;; I used the example of virtue ;; I said this excludes women or makes them seem lesser
+quiz Who described gender as a performance? | Judith Butler | Sherry Ortner ;; Edwin Schur ;; Ute Frevert | She wrote of the ‘stylized repetition’ of acts. | (i) Judith Butler: Gender as a Performance
+quiz What makes ideas about gender seem fixed? | Repeating the same acts | Changing roles each year ;; Avoiding other people ;; Reading about history | As performances are repeated, ideas about gender stabilise. | (i) Judith Butler: Gender as a Performance
+quiz What did Monique Wittig study? | The power of language | The history of emotions ;; The rules of marriage ;; The use of money | She says that it is used to exclude women. | Gender, Power, and Language
+quiz Where does the word ‘virtue’ come from? | Latin _virtus_ | Greek _elpis_ ;; Latin _pietas_ ;; Greek _aidos_ | It began as a masculine value in ancient Rome. | Gender, Power, and Language
+quiz What does ‘androcentric’ mean? | Centred on men | Fair to everyone ;; Ruled by the old ;; Written in Latin | Wittig says gendered language keeps women out of such a world. | Gender, Power, and Language
+
+=== 1.4
+? What does Sherry Ortner argue? Describe the first of her three elements.
+= Ortner argues that cultural thinking everywhere assumes that women are inferior. Her first element is ideology: ideas that openly devalue women, for example by giving them roles and tasks with less prestige.
++ I said cultures assume women are inferior ;; I described ideas that devalue women ;; I gave an example, such as low-prestige tasks
+? What are Ortner's other two elements, and how are women who break the male order viewed?
+= The second is symbolic value, such as linking women with being unclean. The third is social structures that shut women out of power. Women who break the male order are seen as monstrous, or as unnatural and dangerous.
++ I gave symbols, such as defilement ;; I gave social structures that exclude women ;; I said such women are seen as monstrous or unnatural
+? How did Ute Frevert say emotions became gendered? Use the example of rage.
+= Frevert says that people came to expect different emotions from men and women. Rage was acceptable in a man if it was controlled or just. The same rage in a woman was seen as a sign of weak willpower and a lack of discipline.
++ I said emotions were judged differently for men and women ;; I said men’s rage could be just ;; I said women’s rage was seen as weakness
+? How were women's emotions perceived, and what effect do these stereotypes have?
+= Women’s emotions were seen as overwhelming and dangerous, and people thought that they could lead to monstrous acts. These stereotypes shape how people judge behaviour, and even how men and women express what they feel.
++ I said they were seen as dangerous or overwhelming ;; I said the stereotypes affect how people judge others ;; I said they affect how people show feelings
+quiz What does Ortner say is found in every culture? | Women being placed below men | Men doing the housework ;; Equal power for everyone ;; A belief in one god | She calls it the ‘universality’ of female subordination. | Cultural Thinking and Gender Subordination
+quiz Which is an example of symbolic value? | Linking women with being unclean | Giving women the vote ;; Paying women more ;; Sending women to school | Symbols can make women seem inferior. | Cultural Thinking and Gender Subordination
+quiz In Ortner’s view, what does the ‘good woman’ do? | Supports the male order | Leads an army ;; Breaks social rules ;; Writes new laws | Male values are encoded in this idea. | Cultural Thinking and Gender Subordination
+quiz What did Ute Frevert study? | The history of emotions | The history of money ;; The rules of war ;; The origins of language | She explored how emotions became gendered. | Gender and Emotion
+quiz When was rage seen as acceptable? | When a man’s rage was just | When a woman was at home ;; When a child was tired ;; When a slave was hungry | In women it was blamed on weak willpower. | Gender and Emotion
+
+=== 1.5
+? How did Edwin Schur say women's gender transgressions were labelled?
+= Schur said that when women broke gender rules, they were labelled deviant, with words like “aggressive”, “bitchy” or “hysterical”. These labels damaged their reputation and made them feel shame.
++ I said they were labelled deviant ;; I gave an example of a label ;; I said labels bring shame or damage reputation
+? Why does Schur say women's deviance is a social construct?
+= What counts as deviant depends on the norms of a society, and these norms are built around male power. No act is deviant by itself. People decide that it is, and punishing it keeps women under control.
++ I said deviance depends on society’s norms ;; I said the norms are based on male power ;; I said labels keep women under control
+? What is an exceptionalism label?
+= It is a label for a woman who goes beyond what people think women can normally do. She may be described as “acting like a man”. This suggests that women are normally not able to do such things.
++ I said she goes beyond what is expected of women ;; I gave an example, such as “acting like a man” ;; I said it suggests that other women can’t
+? List the parts of the sociological model of gender construction.
+= The parts are gender performance, gendered language, cultural thinking, gendered emotion, and labels of deviance and exceptionalism.
++ I listed performance and language ;; I listed cultural thinking and emotion ;; I listed the labels of deviance and exceptionalism
+quiz What does it mean to be labelled deviant? | To be seen as breaking social norms | To be praised for being brave ;; To be given more power ;; To be treated as equal | Edwin Schur studied how women were labelled. | Labelling women Deviant
+quiz What do these labels do to women? | Bring shame and damage reputation | Protect them from the law ;; Give them public honour ;; Help them to win elections | They act as a way of keeping women in their place. | Labelling women Deviant
+quiz A woman is told that she is “acting like a man”. What label is this? | Exceptionalism | Socialisation ;; Subordination ;; Performance | It suggests that women are not normally able to do such things. | Exceptionalism label
+quiz What are Schur’s norms built around? | Masculine power | Natural law ;; Religious duty ;; Family love | That is why he calls women’s deviance a social construct. | Labelling women Deviant
+quiz Whose idea is ‘gendered emotion’ in this model? | Ute Frevert’s | Edwin Schur’s ;; Judith Butler’s ;; Monique Wittig’s | Each part of the model comes from the sections before. | A Sociological model on the social construction of gender
+
+=== 2.1
+? Which animals does Semonides use for the first types of women, and what traits do they show?
+= The pig woman is dirty and lazy. The fox woman is sly and notices everything. The dog woman is nosy and never stops barking. The other two types in these lines come from earth and sea, not from animals.
++ I named the pig, fox and dog ;; I gave a trait for each one
+? Describe two more types of women from lines 42–83.
+= The horse woman is beautiful but vain and avoids all work, so only a king could afford her. The ape woman is ugly, full of tricks and has no shame.
++ I chose two types ;; I described each one with details from the poem
+? Why is the bee woman the only good type, and what does Semonides finally say about women?
+= The bee woman is good because she runs the house well, loves her husband, and has fine children. But Semonides ends by saying that women are the greatest pain that Zeus made, and that even a wife who seems good is deceiving her husband.
++ I said what makes the bee woman good ;; I said he calls women the greatest pain ;; I said even good wives are not trusted
+? What form does the poem take, and what does it reveal about attitudes to women?
+= It is a catalogue, or list, of types of women, and most of them are matched with an animal. It shows a male view that women are lazy, greedy, nagging or deceitful by nature, and that men need to control them.
++ I said it is a list or catalogue ;; I said the women are compared to animals ;; I explained the negative attitude to women
+? What was life like for a respectable Athenian wife?
+= She spent most of her time indoors, except for religious festivals. She lived like a foreigner in her husband’s house and depended on him. She could not escape the marriage, and her duty was to have children.
++ I said she stayed mostly indoors ;; I said she depended on her husband ;; I said her duty was to continue the family
+quiz Which woman is dirty and grows fat? | The pig | The horse ;; The fox ;; The bee | Her house is “like a rolling heap of filth”. | Semonides: the types of women (lines 1–41)
+quiz Why is the sea woman “two-faced”? | Her mood changes completely | She has two husbands ;; She tells two stories ;; She wears a mask | She is calm one day and wild the next. | Semonides: the types of women (lines 1–41)
+quiz Which woman avoids work and is always washing? | The horse | The weasel ;; The ape ;; The ass | She is beautiful for others to look at, but a pain for her husband. | Semonides (lines 42–83)
+quiz Which is the only good type? | The bee | The dog ;; The sea ;; The horse | The household that she manages will thrive. | Semonides (lines 84–122)
+quiz What does Semonides say Zeus made as “the greatest pain of all”? | Woman | War ;; Hunger ;; Old age | He says this even after praising the bee woman. | Semonides (lines 84–122)
+quiz Whose point of view does the poem show? | A man’s | A wife’s ;; A goddess’s ;; A child’s | It plays on female stereotypes. | Commentary
+quiz When could an Athenian wife usually go out? | At religious festivals | On market days ;; Whenever she wished ;; During elections | She would have spent most of her time indoors. | Commentary
+
+=== 2.2
+? Why does Zeus create Pandora, and what gifts do the gods give her?
+= Zeus makes her to punish men for having fire. Hephaestus shapes her from earth and water, Athene teaches her to weave and dresses her, Aphrodite gives her grace and longing, and Hermes gives her lies and a deceitful nature.
++ I said she is a punishment for fire ;; I named at least two gods ;; I matched each god to a gift
+? How is Pandora's appearance a facade?
+= She looks like a shy, beautiful young bride, with jewels and spring flowers. But inside she has a deceitful nature. Her beauty hides the “lovely evil”, so men can’t resist her.
++ I described her beautiful appearance ;; I said it hides something evil or deceitful ;; I said men can’t resist it
+? Why does Hesiod say men cannot escape the evil of women?
+= Whatever a man does, he suffers. If he does not marry, he has no sons to support him in old age. If he marries a good wife, good and evil are still mixed. If he marries a bad one, he has endless pain.
++ I gave the man who does not marry ;; I gave the man with a good wife ;; I gave the man with a bad wife
+quiz What was Pandora the price for? | Fire | Bread ;; Wine ;; Gold | Zeus was punishing men. | Works and Days
+quiz Who shaped Pandora out of earth and water? | Hephaestus | Hermes ;; Epimetheus ;; Prometheus | He is called the Lame God. | Works and Days
+quiz What did Hermes give her? | A deceitful nature | A necklace of gold ;; Skill in weaving ;; A crown of flowers | He also put speech in her. | Works and Days
+quiz What had Prometheus told his brother? | Never take a gift from Zeus | Always keep the jar shut ;; Hide the fire from men ;; Marry a mortal woman | Epimetheus forgot, and took Pandora in. | Works and Days
+quiz What stayed in the jar? | Hope | Disease ;; Work ;; Old age | It did not fly out like the plagues. | Works and Days
+quiz What is marriage mostly about in Hesiod’s poem? | Male concerns such as sons and property | The happiness of the bride ;; A shared love of the gods ;; Friendship between equals | He thinks about lineage, the estate and the nature of the wife. | Commentary
+
+=== 2.3
+? How does the Theogony describe the 'race of women'?
+= It calls them a “deadly race” that brings men great trouble. They are like drones in a hive, who stay at home and eat what others have worked for. They help with wealth, but not with poverty.
++ I used words such as “deadly race” or “great trouble” ;; I explained the comparison with drones ;; I said women are shown as a burden on men
+? Why did Zeus punish humans with the first woman?
+= It was the price for fire. Prometheus tricked Zeus over the sacrifice and then stole fire back for humans, so Zeus punished men by making the first woman.
++ I mentioned Prometheus’ trick ;; I mentioned the theft of fire ;; I said the woman was the punishment
+? What was in Pandora's jar, and what might the jar represent?
+= It held all the evils of the world, and Hope. The jar might represent Pandora’s womb, because birth brings people into the evils of life, but is also the only hope of continuing. It might also show men’s fear of women’s power.
++ I said it held evils and Hope ;; I said it could represent the womb ;; I mentioned men’s fear or resentment
+? How does Elaine Fantham summarise the characterisation of women?
+= Fantham says that woman was created as part of man’s fall from a Golden Age into a world of death, disease and work. Her beauty hides her faults, but she is a “necessary evil” because a man needs her to have a son.
++ I mentioned the fall from the Golden Age ;; I said her beauty hides her faults ;; I explained “necessary evil”
+quiz What are women compared to in the beehive? | Drones | Worker bees ;; Honey ;; The hive itself | They “reap the toil of others”. | Theogony
+quiz What happens to a man who never marries? | No one cares for him in old age | He is punished with blindness ;; He loses his land at once ;; He is sent to Tartarus | His relatives divide his possessions when he is dead. | Theogony
+quiz What did Prometheus steal? | Fire | A jar ;; An eagle ;; A crown | Zeus had hidden it from humans. | Commentary
+quiz Why did men in a patriarchal society need women? | To have sons | To fight in wars ;; To make laws ;; To please Zeus | This gave women some control over a man’s future. | Commentary
+quiz What does Elaine Fantham call woman in this myth? | A necessary evil | A perfect gift ;; A hidden goddess ;; A lost hope | Without her a man could not have an heir. | Commentary
+
+=== 3.1
+? Why did Agamemnon sacrifice Iphigeneia?
+= Agamemnon had offended Artemis by killing one of her sacred deer, so she sent weather that stopped his ships. He was told that he must sacrifice his daughter to please the goddess, so that the army could sail to Troy.
++ I said he had offended Artemis ;; I said the weather stopped the ships ;; I said the sacrifice would let them sail
+? What has Clytemnestra done during Agamemnon's absence, and what happens when he returns?
+= She has taken over her husband’s role in the palace, taken a lover, Aegisthus, and planned revenge for Iphigenia. When Agamemnon comes home, she murders him and Cassandra, and then rules Argos with Aegisthus.
++ I said she has ruled in his place ;; I mentioned Aegisthus or the plot ;; I said she kills Agamemnon
+? How does the watchman describe Clytemnestra?
+= He calls her a tough woman whose heart is like a man’s, full of “manly hopes”.
++ I said tough ;; I said she has a heart like a man’s
+? How is Clytemnestra shown holding a masculine position?
+= She rules in place of Agamemnon, and the men of Argos respect and obey her. When they praise her, they compare her to a man: “Spoken like a man, my lady, full of self command.”
++ I said she rules in his place ;; I said she is praised as being like a man ;; I used a quote or detail
+? Why does the chorus honour Clytemnestra?
+= They honour her because she is the king’s wife and the throne has no man on it. Their respect is for her position and not for her own ability.
++ I said she is the king’s wife ;; I said there is no man on the throne
+? Which 'male' attributes does Clytemnestra display?
+= She is calculating, calm and commanding. The Greeks normally saw these qualities as belonging to men.
++ I named at least two, such as calculating, calm or commanding ;; I said these were seen as male qualities
+? What does Clytemnestra's speech show about her political judgement?
+= It shows good judgement. She warns that the winners must respect the gods and temples of Troy, and not be greedy, or they might be defeated in turn. The chorus say that she speaks “like the wisest of men”.
++ I said she warns against greed or offending the gods ;; I said this could bring defeat ;; I said the chorus praise her as wise
+quiz Which goddess did Agamemnon offend? | Artemis | Athena ;; Hera ;; Aphrodite | He killed one of her sacred deer. | Background
+quiz What was Iphigenia told to get her to come? | That she would marry Achilles | That she would sail to Troy ;; That her mother was ill ;; That the war was over | It was a trick by her father. | Background
+quiz Who is Clytemnestra’s lover? | Aegisthus | Achilles ;; Hector ;; Orestes | He helps her with the murder. | Summary
+quiz What is the watchman looking for? | A fire signal | A white sail ;; A flying eagle ;; A messenger on a horse | It will announce the fall of Troy. | Opening Scene
+quiz How does the watchman describe her heart? | Like a man’s | Like a stone ;; Like a bird’s ;; Like a child’s | He says it is full of manly hopes. | Opening Scene
+quiz Why does the chorus honour Clytemnestra? | She is the wife of the absent king | She has won a battle ;; She is a priestess ;; She was elected | The throne is “bereft of a male”. | The chorus
+quiz What does she warn the Greek soldiers about in Troy? | Greed | Bad weather ;; Homesickness ;; Hunger | They should honour the gods and temples of the city. | Clytemnestra’s speech
+
+=== 3.2
+? Why does Clytemnestra blame Agamemnon?
+= She blames him for the death of their daughter, and for his selfish wish to succeed: he killed Iphigenia to get good winds for his war.
++ I said he sacrificed their daughter ;; I said he did it for his own success
+? How is Clytemnestra's gender performance manipulated?
+= She can act the part of a passive, obedient wife when it helps her, but in fact she is commanding and powerful. She controls how others see her in order to hide her plan for revenge.
++ I said she pretends to be passive ;; I said she is really commanding ;; I said she uses this to hide her plan
+? What animal imagery is used for the eagles, and how does it connect to Iphigeneia?
+= The eagles first cry for the chicks missing from their nest. Later, two eagles tear a pregnant hare to pieces. The lost chicks remind us of a parent who has lost a child, and the helpless hare is like Iphigeneia, killed so that the men could go to war.
++ I described the eagles and their chicks, or the hare ;; I linked the image to a lost child ;; I linked the hare to Iphigeneia
+? What happens to the lion cub, and what might it represent?
+= The cub is gentle while it is small, and the family treats it like a baby. When it grows up it shows its true nature, and kills their flock. It might represent Clytemnestra, who seems loyal but hides a violent nature in the house.
++ I said it starts off tame ;; I said it turns violent ;; I said what it could represent, with a reason
+? What animal does Cassandra call Clytemnestra, and why?
+= Cassandra calls her a “bitch”, a dog that licks its master’s hand while planning to attack him. She also compares her to Skylla and to a snake. She does this because Clytemnestra pretends to love her husband but is about to kill him.
++ I named an animal, such as a dog or snake ;; I said she pretends to be loving ;; I said she is planning murder
+? How does Clytemnestra respond to the chorus, and what do they threaten?
+= She is proud and fearless. She says that she doesn’t care whether they praise or blame her, and that killing her husband was the work of her own hand. They threaten that she will be hated, cursed and driven out as an outcast.
++ I said she is proud or fearless ;; I said she admits the murder ;; I said they threaten her with exile
+? How does Frevert's theory explain Clytemnestra's rage?
+= Frevert says that women’s rage was seen as uncontrolled and dangerous. So when Clytemnestra is angry, she isn’t shown as a person with a just cause, but as a monster or an animal.
++ I said women’s rage was seen as uncontrolled ;; I said this makes her seem monstrous or like an animal
+? How does Ortner's idea of cultural thinking explain the animal imagery?
+= Ortner says that cultural thinking links women with nature and men with culture. So an angry mother is shown as a savage ‘mother animal’ who is ruled by instinct and is dangerous to men.
++ I said women are linked with nature ;; I said men are linked with culture ;; I linked this to a savage or animal image
+? How does the eagle metaphor link to Clytemnestra's maternity?
+= The eagle is the king of birds and stands for King Agamemnon. The pregnant hare that is torn apart connects to Iphigenia’s death, so it reminds us that Clytemnestra is a mother who has lost her child, and that this drives her revenge.
++ I said the eagle stands for Agamemnon ;; I linked it to Iphigenia’s death ;; I said she acts as a mother seeking revenge
+? Why can Clytemnestra's motives be seen as feminine?
+= She acts because of a mother’s love for her daughter. The wish to protect or avenge a child was seen as a feminine, maternal instinct.
++ I said she acts as a mother ;; I said she is avenging her daughter
+? How does Clytemnestra describe the murder?
+= She is proud and joyful. She says that his blood sprayed over her, and that she enjoyed it like the Earth when the spring rains come down.
++ I said she is proud or joyful ;; I used the image of blood like spring rain
+? What does this moment show about Clytemnestra's separation from humanity?
+= A person would normally feel horror at such a murder, but she celebrates it. The play shows her as cut off from culture and humanity: a monster ruled by rage and revenge.
++ I said she celebrates the killing ;; I said she is shown as a monster or animal ;; I said she is ruled by rage
+? How does Clytemnestra fit Schur's theory of exceptionalism?
+= She breaks gender norms by taking power and challenging men. Instead of being admired, she is labelled as deviant, like an animal, and capable of inhuman acts.
++ I said she breaks gender norms ;; I said she challenges male power ;; I said she is labelled deviant or inhuman
+quiz What does Clytemnestra want revenge for? | Her daughter’s death | A stolen crown ;; Her exile from Argos ;; A broken promise of gold | Agamemnon sacrificed Iphigenia for a good wind. | Revenge
+quiz In the chorus’ song, what do the two eagles kill? | A pregnant hare | A young deer ;; A white dove ;; A lion cub | Artemis is angry because she loves young animals. | Gendered Animal Imagery
+quiz What does the lion cub do when it grows up? | Kills the family’s sheep | Runs back to the wild ;; Protects the children ;; Dies of hunger | It shows the nature of its parents. | The lion cub
+quiz What does Cassandra compare Clytemnestra to? | A sea monster and a snake | A swan and a dove ;; A queen bee ;; An eagle and a hare | She names Skylla and the Amphisbaena. | Cassandra on Clytemnestra
+quiz What does the chorus say will happen to her? | She will become an outcast | She will become a goddess ;; She will win great fame ;; She will marry again | They think that the people will reject and curse her. | Clytemnestra and the chorus
+quiz What does Ortner say women are linked with? | Nature | Culture ;; Law ;; Trade | This is why an angry woman is shown as an animal. | Commentary
+quiz Who is the ‘king of birds’ a reference to? | Agamemnon | Aegisthus ;; Zeus ;; Achilles | It links the animal image to Iphigenia’s sacrifice. | Commentary
+quiz What does she compare Agamemnon’s blood to? | Spring rain | Red wine ;; A river in flood ;; Melted bronze | She describes the murder with joy. | Commentary
+
+=== 3.3
+? What archetype does Clytemnestra represent?
+= She represents the unfaithful, adulterous wife who rejects her duty at home and the sanctity of her marriage.
++ I said the unfaithful or adulterous wife ;; I said she rejects her duty or marriage
+? How does Clytemnestra present herself as a faithful wife?
+= She says that she can’t wait to welcome her beloved husband. She compares herself to a faithful dog guarding the palace, and says that she knows as little about other men as she does about dyeing bronze.
++ I mentioned the faithful dog ;; I said she claims she has not been with other men ;; I used another detail or quote
+? How does Clytemnestra use conventional femininity to her advantage?
+= She plays the part of a quiet, loving, obedient wife. Since that is what men expect to see, they believe her, and nobody stops her plan.
++ I said she acts as a loving, obedient wife ;; I said men expect this, so they believe her ;; I said it hides her plan
+? Why are her lines ironic, and how do they link to Schur's exceptionalism labels?
+= They are ironic because the audience knows that she has a lover and is planning a murder. Speaking so boldly also isn’t how a quiet, proper wife would behave. This shows her as a ‘non-standard’, exceptional woman, which fits Schur’s label.
++ I said she is lying about being faithful ;; I said the audience knows the truth ;; I linked her boldness to exceptionalism
+? Which feminine qualities does Clytemnestra pretend to have?
+= She pretends to have piety, chastity and vulnerability.
++ I named at least two, such as piety, chastity or vulnerability ;; I said she is only pretending
+? How does Clytemnestra justify killing Agamemnon?
+= She says that Agamemnon killed their own daughter to get good winds for his ships. She asks why the men of Argos did not punish or exile him for that, when they want to punish her.
++ I said he sacrificed Iphigeneia ;; I said the men did not punish him ;; I said she sees this as unfair
+? How does Clytemnestra disconnect herself from femininity?
+= She says “My heart is steel”, so she claims that she can’t be moved by feelings. The Greeks saw emotion as feminine and reason as masculine, so she is placing herself on the masculine side.
++ I used the heart of steel ;; I said women were seen as emotional ;; I said she claims to be unfeeling or rational
+? How does the chorus respond to Clytemnestra?
+= They call her arrogant and say that the murder has made her mad. They say that she has no honour and no friends, and will pay for the murder with her own blood.
++ I said they call her arrogant or mad ;; I said they threaten her with death in return
+? How is Clytemnestra an active agent?
+= She makes her own choices in a world run by men. She takes power, manipulates the people around her, and carries out her plan herself.
++ I said she makes her own decisions ;; I said she manipulates others ;; I said the world around her is run by men
+quiz What animal does she compare herself to as a wife? | A faithful dog | A gentle dove ;; A busy bee ;; A strong horse | She claims to be loyal to her husband and hostile to his enemies. | The faithful dog
+quiz What does she say she knows as little about as other men? | Dyeing bronze | Sailing ships ;; Growing crops ;; Reading stars | It is a lie, because she has a lover. | The faithful dog
+quiz Why do the men believe her performance? | It matches what they expect of a wife | She has shown them proof ;; The gods support her words ;; Agamemnon told them to | She uses conventional femininity to her advantage. | Commentary
+quiz What does she say her heart is made of? | Steel | Stone ;; Gold ;; Ice | She says that she is not a “desperate woman”. | ‘My heart is steel’
+quiz What does she say Agamemnon should have been punished for? | Killing their daughter | Losing the war ;; Taking a lover ;; Leaving her alone | She points out that the men did nothing to stop him. | ‘My heart is steel’
+quiz What does the chorus say will pay for the murder? | Her own blood | A heap of gold ;; A long prayer ;; Her crown | They say that she has no honour and no friends. | The chorus responds
+
+=== 3.4
+? When was Medea performed, and what does it emphasise?
+= It was performed in 431 BCE. It emphasises how a society’s structures can lead to female rage, shown through a powerful, violent and wrathful woman.
++ I said 431 BCE ;; I mentioned female rage ;; I linked it to society
+? Why does Creon exile Medea, and what does she persuade him to do?
+= Creon is afraid that her anger will lead to trouble. She persuades him to let her stay for one more day.
++ I said he fears her anger ;; I said she gets one more day
+? How does Jason dismiss Medea?
+= He tells her that his new wife will raise his political status in a way that she never could. He also says that it was Aphrodite, not Medea, who helped him in Colchis.
++ I said he wants higher status ;; I said he denies that Medea helped him ;; I mentioned Aphrodite
+? What deal does Medea make with Aigeus?
+= She promises to use her knowledge of drugs to help him have children. In return he will give her a safe home in Athens.
++ I said she will help him have children ;; I said he will give her a safe place
+? What does Medea decide, and how does she deceive Jason?
+= She decides to kill her two children. She pretends to be a weak and sorry wife, begs Jason to forgive her, uses his feelings as a father, and sends a wedding gift to his bride.
++ I said she decides to kill her children ;; I said she pretends to be sorry ;; I mentioned the wedding gift
+? How does Medea kill the princess and Creon, and how does she escape?
+= She sends a poisoned crown, which kills the princess when she puts it on. Creon is poisoned too when he hugs his daughter’s body. Medea escapes to Athens in the chariot of the Sun.
++ I mentioned the poisoned crown ;; I said Creon dies holding his daughter ;; I said she escapes in the Sun’s chariot
+? How does Jason die?
+= He dies lonely and unhappy, when a piece of rotting timber falls from the Argo and kills him in his sleep. Hera made sure of this because he had broken his marriage vow.
++ I mentioned the timber from the Argo ;; I said it was because he broke his vow
+? How does the nurse describe Medea before and after the rejection?
+= Before, she was the perfect wife, who never argued with Jason and was loved by the local people. After, she lies in bed, won’t eat, cries all day, and doesn’t want to look at her children.
++ I described her as a perfect wife before ;; I described her grief after ;; I used a detail, such as not eating
+? How does this moment set up Medea's transformation?
+= It shows her losing herself to her emotions, and the Greeks saw this as feminine and dangerous. The good wife is beginning to turn into an unstable, violent figure, and even the nurse is afraid of what she might do.
++ I said emotions take over ;; I said she changes from a good wife ;; I said the nurse is afraid
+? What does Medea say about women?
+= She says that women are shy, weak and afraid of weapons, but nothing is more bloodthirsty than a woman whose husband has deceived her. She also says that women are bad at doing good, but very good at doing evil.
++ I said women are timid or weak ;; I said a deceived wife is bloodthirsty ;; I said women are good at evil
+? How do Medea's words reinforce stereotypes of women?
+= She says the same things that men like Hesiod and Semonides said: that women are naturally evil and dangerous. Hearing it from a woman makes the stereotype seem true, and adds to men’s fear of women.
++ I said she repeats the idea that women are evil ;; I linked it to a male point of view ;; I mentioned men’s fear
+quiz Why is Medea so angry with Jason? | He is marrying someone else | He has stolen her gold ;; He has killed her brother ;; He has lost a war | He has broken his marriage vow. | The Story
+quiz How long does Creon let Medea stay? | One more day | One more week ;; Until winter ;; For ever | It gives her enough time for her revenge. | The Story
+quiz What does Aigeus want? | Children | Gold ;; A new ship ;; Revenge | Medea promises to help him with her magic drugs. | The Story
+quiz What gift does Medea send to the bride? | A poisoned crown | A golden sword ;; A jar of wine ;; A pair of sandals | It kills Creon too. | The Story
+quiz How does Medea escape? | In the chariot of the Sun | On board the Argo ;; On a wild horse ;; Dressed as a slave | She goes to Athens. | The Story
+quiz According to the nurse, how does a wife stay secure? | By never arguing with her husband | By having her own money ;; By living with her parents ;; By learning to fight | It shows the norm of a good wife. | The nurse
+quiz When does Medea say a woman becomes most bloodthirsty? | When her husband deceives her | When she sees a weapon ;; When she is hungry ;; When she is far from home | She says that women are normally timid. | Medea on women
+
+=== 3.5
+? What animal comparisons does the nurse make about Medea?
+= The nurse compares her to a bull when she glares at her children, and to a mother lioness.
++ I named the bull ;; I named the lioness
+? What does the bull symbolise, and what does the mother lioness suggest?
+= The bull is a symbol of masculine anger. The mother lioness suggests that she is savage and protects what is hers. But her need for revenge will make her give up being a mother.
++ I said the bull shows masculine anger ;; I said the lioness is savage or territorial ;; I linked it to being a mother
+? What do these animal comparisons show about Medea?
+= They show that she is moving away from what was expected of a woman. Her emotions are taking over, and she is becoming something inhuman that people fear.
++ I said she is moving away from femininity ;; I said her emotions overwhelm her ;; I said she seems inhuman or feared
+? What does Jason call Medea at the end, and what does this show?
+= He calls her “a lioness not a woman” and a “polluted child-murdering lioness”. It shows that she is no longer seen as a woman or a mother, but as deviant, because she has destroyed her home.
++ I quoted or described what he calls her ;; I said she is no longer seen as a woman ;; I mentioned deviance or the destroyed home
+? How does Medea show she is conflicted about killing her children?
+= She changes her mind back and forth. She sees her children smile and asks why she should hurt them when it would hurt her twice as much. Then she says that she can’t let her enemies laugh at her.
++ I said she goes back and forth ;; I said she feels love for the children ;; I said she fears being laughed at
+? Which side of Medea wins, and why?
+= Her desire for revenge wins. She can’t bear being humiliated by her enemies, and this feeling is stronger than her love as a mother.
++ I said revenge wins ;; I gave the reason, such as humiliation
+? How does the nurse describe Medea's nature?
+= She says that Medea has a savage, hateful and self-willed nature. Her grief is like a rising cloud that will burst into flames.
++ I used words such as savage or hateful ;; I described the cloud or flames image
+quiz What does the nurse say Medea glares like? | A bull | A hawk ;; A wolf ;; A snake | It is a symbol of masculine anger. | Monstrous Medea
+quiz What does Jason call Medea at the end? | A lioness, not a woman | A goddess, not a mortal ;; A child, not a wife ;; A queen, not a slave | He sees her as inhuman. | Monstrous Medea
+quiz What makes Medea hesitate? | Her children’s smile | A sign from the gods ;; Jason’s apology ;; The chorus’ song | She says that she would hurt herself twice as much. | Medea’s conflict
+quiz What does Medea fear most from her enemies? | Being laughed at | Being poisoned ;; Being forgotten ;; Being married off | She can’t stand being humiliated. | Medea’s conflict
+quiz What does the nurse compare Medea’s grief to? | A rising cloud | A deep river ;; A heavy stone ;; A cold wind | She says that it will kindle to flames. | The nurse identifies Medea’s nature
+
+=== 3.6
+? How does Medea transcend her femininity?
+= She destroys the family, which was the centre of a woman’s role, and challenges the world that men had ordered. She is compared to savage animals, and ends up more like a witch than a woman.
++ I said she destroys the family ;; I said she challenges the male order ;; I said she becomes like a witch or an animal
+? What is Medea by the end of the play?
+= She is neither a wife nor a mother. She has gone beyond any normal female role, and flies off with the bodies of her children, at a great cost to herself.
++ I said she is no longer a wife or a mother ;; I said she is beyond gender or female roles ;; I mentioned the chariot, or the cost to herself
+? What does Medea say about women's lives to the women of Corinth?
+= She says that women are the most wretched creatures alive. They pay a lot for a husband who then becomes the master of their bodies, and divorce ruins a wife’s reputation. She would rather stand in battle three times than give birth once.
++ I said women have to buy a husband or are controlled by him ;; I mentioned divorce ;; I mentioned battle and childbirth
+? How does Medea play the victim with Creon?
+= She cries that she is wretched and utterly ruined, so she seems weak and helpless, not dangerous.
++ I said she calls herself wretched or ruined ;; I said she seems helpless
+? How does Medea persuade Creon to let her stay?
+= She says that she has no power to harm rulers, and asks for just one day to plan where to go. She begs him to pity her children, because he is a father too.
++ I said she claims to be harmless ;; I said she asks for one day ;; I said she appeals to him as a father
+? Why is Medea's performance disingenuous?
+= It is disingenuous because she isn’t being honest. She acts like a helpless mother and uses Creon’s feelings for his family, but really she wants time for her revenge.
++ I said she is pretending ;; I said she uses his sympathy ;; I said she wants time for revenge
+? How does Medea react once she has duped Creon?
+= She is proud of herself. She tells the chorus that she only flattered him to get something out of it, and that she now has a day to make corpses of her three enemies.
++ I said she is proud or pleased ;; I said she flattered him for her own gain ;; I said she plans to kill
+quiz What does the chorus say Medea must be made of? | Rock or iron | Fire or air ;; Gold or silver ;; Clay or water | They think that she is heartless. | The chorus denounces her
+quiz What does Medea say she would rather do than give birth once? | Stand in battle three times | Live in exile for ten years ;; Row a ship to Colchis ;; Marry a second time | She is showing how hard women’s lives are. | Medea to the women of Corinth
+quiz What does Medea ask Creon for? | One day | A house ;; Some gold ;; A ship | She says that she needs it to plan her exile. | Medea and Creon
+quiz Which of Creon’s feelings does Medea use? | His love for his children | His fear of the gods ;; His hatred of Jason ;; His pride as a soldier | She reminds him that he is a father too. | Medea and Creon
+quiz What does Medea do once Creon has gone? | Boasts that she tricked him | Cries for her lost home ;; Thanks him to the chorus ;; Packs to leave the city | She says that she only flattered him for profit. | Commentary #2
+quiz How does Medea act in front of men like Creon? | As a helpless victim | As a proud warrior ;; As a cheerful friend ;; As a wise teacher | It is a performance of femininity. | A ruse for the men
+
+=== 3.7
+? How does Medea attack Jason in their first interaction?
+= She calls him a hateful, cowardly man, hated by gods and people. She says that he has no shame, which is the worst disease of humankind, and mocks his “so called manliness”.
++ I said she insults him as a coward ;; I said she attacks his manliness or lack of shame ;; I used a quote
+? How does Medea challenge Jason's masculinity?
+= She questions his manhood by calling him a coward. In Greek society a woman was not supposed to speak to a man like this, so she takes the dominant, masculine role herself.
++ I said she calls him a coward or not a real man ;; I said she takes the dominant role
+? How does Medea's second speech place her in a subdued role?
+= She says sorry, calls herself stupid and foolish, and praises Jason’s good sense. This puts her below him, as an obedient wife should be.
++ I said she apologises ;; I said she puts herself down ;; I said she praises him
+? How does Medea manipulate Jason in the second interaction?
+= She tells him exactly what he wants to hear: she insults herself and flatters him. She also cries over the children, so that he feels like a father and trusts her.
++ I said she flatters him ;; I said she puts herself down ;; I said she uses the children
+quiz How does Medea act in her first meeting with Jason? | Angry | Sorry ;; Afraid ;; Loving | She calls him the “vilest of creatures”. | Interaction #1
+quiz What does she say is the worst disease of humankind? | A lack of shame | A love of gold ;; A fear of death ;; A broken heart | She is accusing Jason of it. | Interaction #1
+quiz What does she call herself in the second meeting? | Stupid and foolish | Brave and clever ;; Old and tired ;; Rich and lucky | It is part of an act to make him trust her. | Interaction #2
+quiz Which feelings of Jason’s does she use? | Those of a father | Those of a soldier ;; Those of a king ;; Those of a son | She cries over the children in front of him. | Commentary #2
+quiz Why does Medea flatter Jason? | To win his trust | To thank him for his help ;; To make the chorus laugh ;; To win back her crown | She is still planning her revenge. | Commentary #2
+
+=== 3.8
+? Who is Dionysus, and why does he punish Thebes?
+= Dionysus is the god of wine, fertility and religious ecstasy. He punishes Thebes because its ruler, Pentheus, will not accept that he is a god, and has banned his worship.
++ I said he is the god of wine or ecstasy ;; I said Pentheus refuses to accept him ;; I said his worship was banned
+? Who are the maenads, and what happens to the women of Thebes?
+= The maenads are female worshippers who followed Dionysus from Lydia. The women of Thebes are driven mad by him, and go into a frenzy.
++ I said maenads are his female followers ;; I said the women of Thebes are driven mad
+? How does Pentheus spy on the women, and what happens to him?
+= He dresses up as a woman to watch them. Dionysus tells the women that he is there, and they tear him to pieces. His own mother, Agave, carries his head home, thinking that it is a lion’s.
++ I said he dresses as a woman ;; I said the women tear him apart ;; I mentioned his mother, Agave
+? How does the herdsman describe the Bacchic women?
+= At first they are peaceful: they are at one with nature, wear fawn skins and snakes, and feed young deer and wolves with their own milk. When they are hunted, they become savage. They tear cattle apart with their bare hands, and weapons can’t hurt them.
++ I described them as peaceful at first ;; I described the violence ;; I used a detail, such as the snakes or the cattle
+quiz What is Dionysus the god of? | Wine and ecstasy | War and weapons ;; The sea and storms ;; Law and justice | He is also a god of fertility. | Context
+quiz Who is Pentheus? | The ruler of Thebes | A follower of Dionysus ;; The father of Medea ;; A herdsman | He bans the worship of Dionysus. | Context
+quiz Where did the maenads come from? | Lydia | Thebes ;; Corinth ;; Athens | They followed Dionysus to Thebes. | Context
+quiz What do the women tie around their waists? | Snakes | Ropes of ivy ;; Gold chains ;; Lion skins | The snakes lick their cheeks. | 660 Herald’s Account of the Bacchic Women
+quiz What is a thyrsus? | A wand or staff | A wild dance ;; A deerskin dress ;; A cup of wine | The women use it as a weapon. | 660 Herald’s Account of the Bacchic Women
+quiz How do the women kill the cattle? | With their bare hands | With bronze axes ;; With hunting spears ;; With heavy stones | They have supernatural strength from the god. | 660 Herald’s Account of the Bacchic Women
+
+=== 3.9
+? How is Pentheus killed?
+= The maenads see him sitting in a fir tree, throw rocks at him, and then pull the tree up by its roots. His mother, Agave, tears off his arm, and the others rip his body apart. He begs her to recognise him, but she is out of her mind.
++ I mentioned the fir tree ;; I said the women tear him apart ;; I said his mother starts it and does not know him
+? How do the Bacchic women become one with nature?
+= They leave their looms and live in the wild. They dress in deerskin, carry fennel wands, and find what they need in nature.
++ I said they live in the wild ;; I mentioned the deerskin or wands ;; I said they leave their work at home
+? What do the Bacchic women represent, according to Ortner's ideas?
+= In Ortner’s terms, they represent women who have been separated from ‘culture’ and joined to nature. They are savage and passionate, but also innocent, because the god has forced them into this state.
++ I said they are separated from culture ;; I said they are linked with nature ;; I said the god has done this to them
+? How do the women become monstrous, and how did Greek men see them?
+= They hunt animals and eat raw flesh, and Agave kills her own son. They become inhuman figures who challenge the order of men, so Greek men saw them with fear and anxiety.
++ I gave an example, such as eating raw flesh or killing Pentheus ;; I said they challenge the male order ;; I said men felt fear or anxiety
+? How do the women show an animalistic motherhood?
+= They have left their own babies at home, and feed young wild animals with their milk instead. But they also tear apart cows and calves. It is a motherhood that belongs to the wild, not to the city.
++ I said they left their own children ;; I said they feed wild animals ;; I said they also kill mothers or young of farm animals
+quiz Where was Pentheus hiding? | In a fir tree | Behind a rock ;; In a cave ;; Under a cart | The women tore the tree from its roots. | Servant’s Account of the death of Pentheus
+quiz Who attacks Pentheus first? | His mother | The herdsman ;; Dionysus ;; His sister | Agave is out of her mind and does not know him. | Servant’s Account of the death of Pentheus
+quiz What does Agave think she is carrying? | The head of a lion | The head of a bull ;; A golden cup ;; A baby deer | It is really the head of her son. | Servant’s Account of the death of Pentheus
+quiz What work have the women been driven away from? | Weaving | Farming ;; Teaching ;; Trading | They leave their “looms and shuttles”. | Bacchic Women
+quiz What do the women reject by living in the wild? | The civilisation of the polis | The worship of Dionysus ;; The love of nature ;; The use of weapons | They leave behind the conventional role of women. | Bacchic Women
+quiz What animals do they feed with their own milk? | Young wild animals | Calves from the farm ;; Lambs for sacrifice ;; Dogs from the village | They have left their own babies behind. | Bacchic Women

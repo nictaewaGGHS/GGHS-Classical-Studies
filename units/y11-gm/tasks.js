@@ -10,6 +10,7 @@ courseUnit('y11-gm', {
   booklet: ['1.1 What is Gender?', '1.2 What is Social Construction?', '1.3 Gender as Performance', '1.4 Cultural Thinking and Emotion', '1.5 Deviance and Exceptionalism', '2.1 Semonides', '2.2 Hesiod: Works and Days', '2.3 Hesiod: Theogony', '3.1 Agamemnon', '3.2 Agamemnon: Animal Imagery', '3.3 Agamemnon: Performed Femininity', '3.4 Medea', '3.5 Monstrous Medea', '3.6 Medea: Beyond Femininity', '3.7 Medea and Jason', '3.8 Bacchae', '3.9 Bacchae: The Death of Pentheus'],
   // The booklets as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y11-gm/', siteName: 'Gender and Myth: booklet pages',
+  practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
   pages: [
     { id: 'y11-gm-1-1', url: '1-1/', name: '1.1 What is Gender?' },
     { id: 'y11-gm-1-2', url: '1-2/', name: '1.2 What is Social Construction?' },
