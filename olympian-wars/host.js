@@ -1,9 +1,9 @@
 /* Olympian Wars: the teacher's screen for the class game. This computer is the dealer: it runs every table (dealer.js) and passes
-   messages through Firebase (fire.js). If this page is closed the games wait, and carry on when it is opened again. */
+   messages through Firebase (room.js, fire.js). If this page is closed the games wait, and carry on when it is opened again. */
 (() => {
   const $ = id => document.getElementById(id), SAVE = 'olympian_wars_host', main = $('host'), DAY = 864e5;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  let db = null, uid = '', code = '', D = null, size = OWSettings.read().players, fill = true, plan = null, order = {}, picked = null, drag = false, dirty = false, linked = true, ticker = null, offs = [], beat = false;
+  let db = null, uid = '', code = '', D = null, size = OWSettings.read().players, fill = true, plan = null, order = {}, picked = null, drag = false;
   const saved = () => { try { const s = JSON.parse(localStorage.getItem(SAVE)); return s && Date.now() - s.at < DAY / 2 ? s : null; } catch (e) { return null; } };
   const say = t => { main.innerHTML = `<section><p style="font-size:20px">${t}</p></section>`; };
 
@@ -30,10 +30,14 @@
     uid = u.uid;
     if (!await db.get('teacher').then(() => true, e => { if (/denied/i.test(e.message)) return false; throw e; })) {   // the database only lets the teacher read this
       await db.out(); return say('Only the teacher’s account can run a class game. Refresh this page to sign in with a different account.'); }
+    try { localStorage.setItem('olympian_wars_settings_share', '1'); } catch (e) { /* no matter */ }
+    OWSettings.share.db = db; OWSettings.share(true); tidyFriends();
     const s = saved(); let same = false; try { same = !!sessionStorage.getItem(SAVE); } catch (e) { /* no matter */ }
     if (s && s.uid === uid && await db.get(`rooms/${s.code}/host`) === uid) { if (same) return carryOn(s); return welcome(s); }   // a reload goes straight back in
     welcome(null);
   }
+  // Students' games with friends that were never finished are cleared away after a day.
+  async function tidyFriends() { try { const all = await db.get('friends') || {}; for (const c of Object.keys(all)) if (!(all[c].made > Date.now() - DAY)) await db.remove('friends/' + c); } catch (e) { /* next time */ } }
   function welcome(s) {
     main.innerHTML = `<section><h2>Set up a class game</h2><p style="font-size:19px">You get a fresh code. Students open Olympian Wars, type the code and choose a nickname. The code lasts until you set up again, however many games you play.</p>${s ? `<p style="font-size:19px">Your last game, <b>${s.code}</b>, is still open.</p>` : ''}<div class="btns" style="justify-content:flex-start">${s ? '<button class="b" id="h-carry">Carry on with ' + s.code + '</button><button class="b alt" id="h-new">Set up a new one</button>' : '<button class="b" id="h-new">Set up a class game</button>'}</div><p class="note" style="margin-top:14px">Keep this page open while the class plays: your computer deals the cards. Change the timer, the gods and everything else in Settings.</p></section>`;
     $('h-new').addEventListener('click', e => { e.target.disabled = true; fresh().catch(() => say('Couldn’t set up the game. Check the internet, then refresh this page.')); });
@@ -41,44 +45,27 @@
   }
 
   /* ---------- the room ---------- */
-  const newCode = () => { const L = 'BCDFGHJKLMNPQRSTVWXZ', a = crypto.getRandomValues(new Uint32Array(5)); return Array.from(a, x => L[x % L.length]).join(''); };   // no vowels, so it never spells anything
   async function fresh() {
     const old = await db.get('last/' + uid); if (old && await db.get(`rooms/${old}/host`) === uid) await db.remove('rooms/' + old);
-    for (let i = 0; i < 9; i++) { code = newCode(); if (!await db.get(`rooms/${code}/host`)) break; }
+    for (let i = 0; i < 9; i++) { code = OWRoom.newCode(); if (!await db.get(`rooms/${code}/host`)) break; }
     await db.set('rooms/' + code, { host: uid, made: db.now, info: { on: true, paused: false } }); await db.set('last/' + uid, code); plan = null; order = {};
     run(null);
   }
   const carryOn = s => { code = s.code; size = s.size; fill = s.fill; plan = s.plan || null; order = s.order || {}; run(s.games); };
 
-  let batch = null;   // everything sent in one go travels as one message
-  function put(path, v) { if (!batch) { batch = {}; Promise.resolve().then(() => { const b = batch; batch = null; db.update(b).catch(() => { }); }); } batch[`rooms/${code}/${path}`] = v; }
-  function send(u, p, events, all) {
-    if (all) { if (batch) Object.keys(batch).forEach(k => { if (k.startsWith(`rooms/${code}/seat/${u}/`)) delete batch[k]; }); put('seat/' + u, { v: JSON.stringify(p) }); return; }
-    const whole = batch && batch[`rooms/${code}/seat/${u}`];
-    const one = (k, v) => { if (whole) { if (v !== null) k === 'v' ? whole.v = v : (whole.ev = whole.ev || {})[k.slice(3)] = v; } else put(`seat/${u}/${k}`, v); };   // the database refuses a parent and its child in one message
-    one('v', JSON.stringify(p)); events.forEach(([n, e]) => { one('ev/' + n, JSON.stringify(e)); });
-    if (events.length) for (let n = events[0][0]; n <= events[events.length - 1][0]; n++) if (n > OWDealer.KEEP) one('ev/' + (n - OWDealer.KEEP), null);
-  }
+  let R = null; const put = (path, v) => R && R.put(path, v);
   function run(games) {
-    D = OWDealer.create({ send, changed() { dirty = true; } }, OWSettings.read, games); D.wake(Date.now()); window.OWHost = { D, get code() { return code; } };   // for the tests
+    R = OWRoom.run({
+      db, root: 'rooms', code, games, options: OWSettings.read, changed() { save(); draw(); },
+      link(yes) { $('hold').hidden = yes; $('hold').innerHTML = '<div><h2>Your computer has lost the internet</h2><p>Every table is waiting. It carries on by itself when you are back.</p></div>'; },
+      lost() { stop(); say('This class game has been closed. Refresh the page to set up a new one.'); }
+    });
+    D = R.D; window.OWHost = { D, get code() { return code; } };   // for the tests
     try { sessionStorage.setItem(SAVE, '1'); } catch (e) { /* no matter */ }
-    offs.push(db.on('.info/connected', yes => {
-      linked = yes; D.tick(Date.now()); D.hold(!yes); $('hold').hidden = yes; $('hold').innerHTML = '<div><h2>Your computer has lost the internet</h2><p>Every table is waiting. It carries on by itself when you are back.</p></div>';
-      if (yes) db.bye(`rooms/${code}/info/on`, false).then(() => db.set(`rooms/${code}/info/on`, true)).catch(() => { });
-    }));
-    const lost = () => { stop(); say('This class game has been closed. Refresh the page to set up a new one.'); };
-    offs.push(db.each(`rooms/${code}/who`, (u, w) => {
-      if (!w || typeof w.name !== 'string') return; const k = D.st.who[u];
-      if (!k || k.asked !== w.name) { if (w.on) D.join(u, w.name); } else D.online(u, w.on);
-    }, lost));
-    offs.push(db.each(`rooms/${code}/move`, (u, t) => { try { D.move(u, JSON.parse(t)); } catch (e) { /* not a move */ } }, lost));
-    // The clock runs in a worker, because browsers slow a page's own timers right down when another tab is in front.
-    ticker = new Worker(URL.createObjectURL(new Blob(['setInterval(()=>postMessage(0),250)'], { type: 'text/javascript' })));
-    ticker.onmessage = () => { if (!D) return; D.tick(Date.now()); if (dirty && !beat) { beat = true; setTimeout(() => { beat = false; if (dirty) { dirty = false; save(); draw(); } }, 200); } };
     $('h-pause').hidden = $('h-end').hidden = false; pauseLabel(); awake(); frame(); save();
   }
   function save() { if (D) try { localStorage.setItem(SAVE, JSON.stringify({ at: Date.now(), uid, code, size, fill, plan, order, games: D.save() })); } catch (e) { /* carries on without */ } }
-  function stop() { offs.forEach(f => f()); offs = []; if (ticker) ticker.terminate(); ticker = null; D = null; try { localStorage.removeItem(SAVE); sessionStorage.removeItem(SAVE); } catch (e) { /* no matter */ } $('h-pause').hidden = $('h-end').hidden = true; document.body.classList.remove('playing'); $('hold').hidden = true; }
+  function stop() { if (R) R.stop(); R = D = null; try { localStorage.removeItem(SAVE); sessionStorage.removeItem(SAVE); } catch (e) { /* no matter */ } $('h-pause').hidden = $('h-end').hidden = true; document.body.classList.remove('playing'); $('hold').hidden = true; }
   window.addEventListener('pagehide', save);
   let lock = null; async function awake() { try { lock = await navigator.wakeLock.request('screen'); } catch (e) { /* not allowed: the computer may sleep */ } }
   document.addEventListener('visibilitychange', () => { if (D && !document.hidden) awake(); });
@@ -102,7 +89,7 @@
     S.addEventListener('dragover', e => { const k = tab(e); S.querySelectorAll('.over').forEach(x => x !== k && x.classList.remove('over')); if (k && drag) { e.preventDefault(); k.classList.add('over'); } });
     S.addEventListener('drop', e => { const k = tab(e); if (k && drag) { e.preventDefault(); put1(+k.dataset.k); } });
     S.addEventListener('dragend', () => { if (drag) { drag = false; picked = null; draw(); } });
-    $('h-who').addEventListener('click', e => { const b = e.target.closest('button'); if (!b || !sure(b, 'really?')) return; const u = b.dataset.u; D.remove(u); put('who/' + u, null); put('move/' + u, null); draw(); });
+    $('h-who').addEventListener('click', e => { const b = e.target.closest('button'); if (!b || !sure(b, 'really?')) return; const u = b.dataset.u; R.remove(u); draw(); });
     $('h-tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) D.again(+b.dataset.t); });
     draw();
   }
@@ -144,6 +131,6 @@
   $('h-pause').addEventListener('click', () => { D.pause(!D.st.paused); pauseLabel(); });
   $('h-end').addEventListener('click', async e => { if (!sure(e.target, 'Close it for everyone?')) return; const c = code; stop(); e.target.textContent = 'Finish and close'; say('Closing…'); try { await db.set(`rooms/${c}/info`, null); await db.remove('rooms/' + c); } catch (x) { /* the next set-up clears it */ } welcome(null); });
   $('dlg-x').addEventListener('click', () => $('dlg').close());
-  $('h-settings').addEventListener('click', () => { $('dlg-in').innerHTML = '<h2>Settings</h2><p>These apply to every table. Students can’t change them.</p>'; OWSettings.form($('dlg-in'), 'b alt', () => { if (!D || !D.st.tables.length) { size = OWSettings.read().players; draw(); } }); $('dlg').showModal(); $('dlg').scrollTop = 0; });
+  $('h-settings').addEventListener('click', () => { $('dlg-in').innerHTML = '<h2>Settings</h2><p>These apply to every table, and to games students start with friends. Students can’t change them.</p>'; OWSettings.form($('dlg-in'), 'b alt', () => { if (!D || !D.st.tables.length) { size = OWSettings.read().players; draw(); } }); $('dlg').showModal(); $('dlg').scrollTop = 0; });
   start();
 })();

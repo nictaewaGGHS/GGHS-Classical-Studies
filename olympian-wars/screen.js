@@ -264,7 +264,7 @@
     if (!alone) { $('game').hidden = true; $('setup').hidden = false; redoSetup = () => {}; $('setup').innerHTML = '<button class="b alt" id="solo">Practise on your own against the computer</button>'; $('solo').addEventListener('click', () => setup(true)); return; }
     $('game').hidden = true; $('setup').hidden = false;
     let n = set().players, saved = null; try { saved = JSON.parse(localStorage.getItem(SAVE)); } catch (e) { /* nothing saved */ }
-    $('setup').innerHTML = `${window.OW_FIRE ? '<button class="b alt back" id="tojoin">Back to joining a class</button>' : ''}<h2>Bluff, block and outlast the gods</h2><p><span id="each"></span> Claim any god’s power, whether you have them or not. Lose them all and you are out. The last player with a god wins.</p>
+    $('setup').innerHTML = `${window.OW_FIRE ? '<button class="b alt back" id="tojoin">Back to joining a game</button>' : ''}<h2>Bluff, block and outlast the gods</h2><p><span id="each"></span> Claim any god’s power, whether you have them or not. Lose them all and you are out. The last player with a god wins.</p>
       <h3>How many at the table?</h3><div class="pick" id="n">${[3, 4, 5, 6].map(k => `<button data-n="${k}" aria-pressed="${k === n}">${k} players</button>`).join('')}</div>
       <h3>Who you might meet</h3><ul>${AI.names.map(x => `<li><b>${x}.</b> ${AI.WHO[x].about}</li>`).join('')}</ul>
       <p id="left"></p>
