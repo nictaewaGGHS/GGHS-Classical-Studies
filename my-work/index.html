@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=2"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>My work · GGHS Classics</title>
-<link rel="stylesheet" href="../common.css?v=16"><script src="../tabs.js?v=1" defer></script>
+<link rel="stylesheet" href="../common.css?v=17"><script src="../tabs.js?v=1" defer></script>
 </head><body>
 <header class="top"><div><h1><a href="../" style="color:inherit;text-decoration:none">GGHS <b>Classics</b></a> · My work</h1><div class="sub"><a href="../">← Home</a> · <a href="../y11/">Year 11</a> · <a href="../y12/">Year 12</a> · <a href="../y13/">Year 13</a> · <a href="../stupid-pots/">Stupid Pots</a></div></div><div id="spauth"></div></header>
 <main>
@@ -47,7 +47,7 @@
     const docCard = S => { const aid = S.assess, a = data.assess[aid], d = data.docs[aid];
       if (!a) return `<section class="card"><h2>Assessment</h2><p class="wait">This assessment isn’t set up yet.</p></section>`;
       return `<section class="card doc" data-aid="${esc(aid)}"><h2>${esc(a.title)}</h2>
-        <div class="row" style="margin-top:0">${status(d)}${a.due ? '<span class="msg">Due ' + esc(a.due) + '</span>' : ''}</div>
+        <div class="row" style="margin-top:0">${status(d)}${a.due ? '<span class="msg">Due ' + esc(a.due) + '</span>' : ''}</div>${u.taskInfo ? `<p><a href="../${C.folder}/#t${u.terms[0]}/${u.id}/assessment">See the task, question prompts, schedule and exemplar</a></p>` : ''}
         ${!d ? `<p>Your assessment is a Google Doc that your teacher owns. Create it once, then do all your work in it.</p><div class="row"><button class="btn alt mk">Create my Doc</button><span class="msg dm"></span></div>` :
           `<div class="row"><a class="btn alt" href="${esc(d.url)}" target="_blank" rel="noopener">Open my Doc</a>
              ${d.submitted ? '' : '<button class="btn sub">Submit (locks your Doc)</button>'}<span class="msg dm"></span></div>

@@ -1,4 +1,4 @@
-// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page, card pictures and End of unit. ../Code.gs also has the class lists and gradebook, which
+// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page, card pictures, End of unit and the Roman Religion assessment. ../Code.gs also has the class lists and gradebook, which
 // are waiting for Nic. When ../Code.gs is deployed, delete this copy.
 // Stupid Pots: answers server (Google Apps Script; writes to the "Stupid Pots answers" Sheet)
 // Deploy > New deployment > Web app > Execute as: Me > Who has access: Anyone
@@ -14,7 +14,10 @@ const ASSESS = {
   // Year 11 (Argonautika is the exam unit, so it has no Doc)
   'y11-rs': { course: 'Year 11', unit: 'Roman Society', title: 'Roman Society internal assessment', due: '' },
   'y11-ss': { course: 'Year 11', unit: 'Spartan Society', title: 'Spartan Society internal assessment', due: '' },
-  // Roman Religion is split into two portfolio Docs (test of unit sets). part goes in the Doc's file name.
+  // Roman Religion: one Doc, an introduction and three characteristics. part goes in the Doc's file name. tpl = the id of the Doc that
+  // students' copies are made from (in GGHS Classics > Templates; tools/assessment-doc.js makes its words).
+  'y11-rr3': { course: 'Year 11', unit: 'Roman Religion', part: 'assessment', title: 'Roman Religion assessment: describe a social institution', tpl: '1Vdkt54Y3Ppu5MNZf0DcBKDc0HVM-E-k5kUDF8bc1rDA', due: '' },
+  // The two old portfolios. No page offers them now (since 23 Dec 2026); kept so that Docs already made still have a name.
   'y11-rr': { course: 'Year 11', unit: 'Roman Religion', part: 'Portfolio 1', title: 'Roman Religion portfolio 1: Beliefs and sacrifice', due: '' },
   'y11-rr2': { course: 'Year 11', unit: 'Roman Religion', part: 'Portfolio 2', title: 'Roman Religion portfolio 2: Divination, public and private', due: '' },
   'y11-cm': { course: 'Year 11', unit: 'Creation Myth', title: 'Creation Myth internal assessment', due: '' },
@@ -47,7 +50,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15) and End of unit.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit and Roman Religion assessment.');
 }
 
 function doPost(e) {
@@ -442,6 +445,7 @@ function folder_(names) {
 
 // Makes a placeholder template the first time an assessment is used. Replace its contents with the real task any time.
 function template_(aid) {
+  if (ASSESS[aid].tpl) return ASSESS[aid].tpl;
   const P = PropertiesService.getScriptProperties();
   let id = P.getProperty('tpl_' + aid);
   if (id) { try { DriveApp.getFileById(id); return id; } catch (e) {} }

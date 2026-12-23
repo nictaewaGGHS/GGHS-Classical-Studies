@@ -21,14 +21,14 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here }) => {
       ['Atalanta', '43323221', 'Learning all the gods.', 'I was told to explain more. I tried, but I still run out of time.', 'Ask for help sooner when I’m lost.'],
       ['Cassandra', '44444344', 'Being right about what the omens meant.', 'You said to say why the source matters, so I now end each answer with that.', 'Read the whole question before I start.'],
       ['Daphne', '33212121', 'I finished it.', 'I didn’t look at my feedback until today.', 'Check My work every Monday.'],
-      ['Electra', '43433232', 'My portfolio paragraph on prayer.', 'You said my quote was too long, so I cut it to the important words.', 'Practise with the quizzes before we write.'],
+      ['Electra', '43433232', 'My assessment paragraph on prayer.', 'You said my quote was too long, so I cut it to the important words.', 'Practise with the quizzes before we write.'],
       ['Hermione', '44444444', 'Everything, but mostly divination.', 'You said to write less. I am working on it.', 'Write shorter answers.'],
       ['Ismene', '32222121', 'Asking a question in class.', '', 'Do the reading before class.'],
       ['Phaedra', '43333222', 'The game where I didn’t lose any brothers.', 'You told me to name the source. I do that every time now.', 'Use the key words in my answers.']];
     const V = [
       ['', ['talk', 'games'], 'Section 7. There were so many politicians and I lost track of who was who.', 'A one-page chart of the politicians.'],
       ['Hermione Sample', ['booklet', 'quiz'], 'Nothing really.', 'More sources to read.'],
-      ['', ['games', 'quiz', 'talk'], 'The last two weeks felt rushed.', 'Start the portfolio earlier.'],
+      ['', ['games', 'quiz', 'talk'], 'The last two weeks felt rushed.', 'Start the assessment earlier.'],
       ['Ariadne Sample', ['booklet', 'talk'], 'Divination has a lot of new words at once.', 'Do the key words first.'],
       ['Phaedra Sample', ['games'], 'Long readings on a Friday.', 'Games on Fridays.'],
       ['', ['talk', 'videos'], 'I got lost in public religion and was too shy to ask.', 'A way to ask questions without putting my hand up.'],

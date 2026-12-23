@@ -114,3 +114,16 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{border-bottom:1px
 /* Tracker nodes that open a booklet page (units with their own pages) */
 .path .pgnd{cursor:pointer}.path .pgnd:hover b,.path .pgnd:focus-visible b{text-decoration:underline}
 .path .pgnd.open b{color:#a8501c}.path .pgnd.open::after{content:"Open below";display:block;font-size:13px;color:#a8501c;font-weight:700}
+
+/* Assessment tab: task, question prompts, schedule and exemplar above the Doc */
+.tkbox,.tkgrid section,.tkcols section{background:#fff;border:1px solid #e3d6c2;border-radius:10px;padding:10px 16px;margin-top:12px}
+.tkbox h3,.tkgrid h3,.tkcols h3{margin:4px 0;font:400 22px Georgia,serif;color:#8a4a1a}
+.tkgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px}.tkgrid section{margin:0;display:flex;flex-direction:column}
+.tkgrid p{margin:4px 0}.tkgrid ul,.tkbox ul{margin:6px 0;padding-left:22px}.tkgrid li{margin:4px 0}
+.tklinks{margin:auto 0 4px!important;padding-top:6px;display:flex;flex-wrap:wrap;gap:4px 16px}
+.pglink{border:0;background:none;padding:4px 0;font:700 16px Arial,sans-serif;color:#8a4a1a;text-decoration:underline;cursor:pointer;text-align:left}.pglink:hover{color:#140e0b}
+.tkcols{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.tkcols section{margin-top:10px;font-size:17px}.tkcols ul{padding-left:20px}.tkcols li{margin:8px 0}
+@media(max-width:860px){.tkcols{grid-template-columns:1fr}}
+.tkfold summary{cursor:pointer;font:400 26px Georgia,serif;list-style:none;display:flex;align-items:center;gap:10px}.tkfold summary::-webkit-details-marker{display:none}
+.tkfold summary::before{content:'▸';color:#cf7a3c;transition:transform .2s}.tkfold[open] summary::before{transform:rotate(90deg)}
+.tkfold summary::after{content:'Show';margin-left:auto;font:700 14px Arial,sans-serif;color:#7a6a5a}.tkfold[open] summary::after{content:'Hide'}
