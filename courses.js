@@ -2,7 +2,7 @@
    Every page (year pages, My work, teacher page) reads this file.
    Each course's overview (Course overview tab): intro paragraphs, big questions, a line about each unit, and the exams.
    The assessment table there takes the internals from each unit's taskInfo.standard, so only exams are listed here
-   (maybe: true = only some students sit it).
+   (how: what to say when not everybody sits it).
 
    Each unit:
      id       short id, used in the Sheet (never change it once students have used it)
@@ -128,13 +128,14 @@
           'y12-gr': 'Sanctuaries, cults, sacrifice, gods and heroes, Athena’s Panathenaea, the Mysteries of Demeter, and religion in the oikos, all read through two sociological theories.',
           'y12-dv': 'How a society decides who is deviant. First the demons of the Zoroastrians, then the sorcery, witches, ghosts, necromancy and curses of the Greek and Roman world.',
           'y12-il': 'The Iliad through the values of its heroes: honour, glory, shame, guest-friendship and pity. Then the film Troy: what it kept, what it changed and why.',
-          'y12-dr': 'The Gracchi, Marius and Sulla, Pompey and Crassus, Caesar and the Ides of March, then Octavian against Antony and Cleopatra. Your assessment is on the Battle of Actium.'
+          'y12-dr': 'The Gracchi, Marius and Sulla, Pompey and Crassus, Caesar and the Ides of March, then Octavian against Antony and Cleopatra. Your internal is on the Battle of Actium, and there is an exam too.'
         },
         exams: [
-          { unit: 'y12-il', std: 'Achievement Standard 91200: Examine ideas and values of the classical world', credits: 4, maybe: true },
-          { unit: 'y12-dr', std: 'Achievement Standard 91203: Examine socio-political life in the classical world', credits: 6, maybe: true }
+          { unit: 'y12-il', std: 'Achievement Standard 91200: Examine ideas and values of the classical world', credits: 4, how: 'Exam: optional, if you are new to Classics' },
+          { unit: 'y12-il', std: 'Achievement Standard 91394: Analyse ideas and values of the classical world (Level 3)', credits: 4, how: 'Exam: if you did 91200 in Year 11' },
+          { unit: 'y12-dr', std: 'Achievement Standard 91203: Examine socio-political life in the classical world', credits: 6, how: 'Exam: everyone' }
         ],
-        note: 'The two exams are only for students who are entered for them. Your teacher will tell you if that is you. If you sat 91200 in Year 11, you can skip it.'
+        note: 'Everyone sits the 91203 exam on the Death of the Roman Republic. There is also an exam on the Iliad: if you did 91200 in Year 11 you sit 91394, and if you are new to Classics this year you can choose to sit 91200.'
       },
       // The units' badge systems (units/badge-game.js + each unit's own game.js). Separate games go in games/list.js.
       games: [
@@ -147,8 +148,8 @@
         // Every Year 12 unit is a folder unit (booklet pages + assessment Doc): see units/y12-gr/, y12-dv/, y12-il/, y12-dr/.
         unit('y12-gr', 'Greek Religion', 'Belief Systems', { terms: [1], folder: 'units/y12-gr/', v: 4 }),
         unit('y12-dv', 'Deviance', 'Belief Systems', { terms: [1], folder: 'units/y12-dv/', v: 4 }),
-        unit('y12-il', 'Iliad vs Troy', 'Homeric Epic', { terms: [2], folder: 'units/y12-il/', v: 5 }),
-        unit('y12-dr', 'Death of the Roman Republic', 'Death of the Roman Republic', { terms: [2, 3], folder: 'units/y12-dr/', v: 5 })
+        unit('y12-il', 'Iliad vs Troy', 'Homeric Epic', { terms: [2], folder: 'units/y12-il/', v: 6 }),
+        unit('y12-dr', 'Death of the Roman Republic', 'Death of the Roman Republic', { terms: [2, 3], folder: 'units/y12-dr/', v: 6 })
       ]
     },
     y13: {
@@ -169,7 +170,7 @@
         },
         exams: [
           { unit: 'y13-al', std: 'Achievement Standard 91396: Analyse the impact of a significant historical figure on the classical world', credits: 6 },
-          { unit: 'y13-vi', std: 'Achievement Standard 91394: Analyse ideas and values of the classical world', credits: 4, maybe: true }
+          { unit: 'y13-vi', std: 'Achievement Standard 91394: Analyse ideas and values of the classical world', credits: 4, how: 'Exam: optional' }
         ],
         note: 'You do one Term 1 unit and one Ideologies topic, so each of those counts once. Virgil is optional.'
       },

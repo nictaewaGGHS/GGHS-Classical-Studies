@@ -74,7 +74,7 @@
     return `<p class="here">We are up to: <b>${esc(u.name)}</b> · ${s >= u.booklet.length ? 'finished' : esc(u.booklet[s])}</p>`;
   }
 
-  const unitInfo = u => (u.optional ? 'Optional extra · ' : '') + (u.exam ? 'Exam' : unitAssess(u).length > 1 ? unitAssess(u).length + ' portfolio submissions' : 'Internal assessment') + ' · ' + u.booklet.length + ' booklet sections';
+  const unitInfo = u => (u.optional ? 'Optional extra · ' : '') + (u.exam ? 'Exam' : unitAssess(u).length > 1 ? unitAssess(u).length + ' portfolio submissions' : 'Internal assessment' + (C.overview.exams.some(x => x.unit === u.id) ? ' and exam' : '')) + ' · ' + u.booklet.length + ' booklet sections';
   // Live standing on a game button: each game's own script works it out from the portal call (see courses.js games).
   const gameJs = {};
   function gameLive(g) {
@@ -106,7 +106,7 @@
     C.units.filter(u => vis().indexOf(u) >= 0 || [].concat(...open).indexOf(u.id) >= 0).forEach(u => {
       const T = u.taskInfo || ((u.options || []).find(o => o.taskInfo) || {}).taskInfo, m = T && /^(.*?), version \d+: (.*) \((\d+) credits\)$/.exec(T.standard);
       if (m) { const std = m[1] + ': ' + m[2], r = rows.find(x => x.std === std); if (r) r.names.push(u.name); else rows.push({ names: [u.name], std, credits: m[3], how: 'Internal' }); }
-      O.exams.filter(x => x.unit === u.id).forEach(x => rows.push({ names: [u.name], std: x.std, credits: x.credits, how: x.maybe ? 'Exam, if you are entered' : 'Exam' }));
+      O.exams.filter(x => x.unit === u.id).forEach(x => rows.push({ names: [u.name], std: x.std, credits: x.credits, how: x.how || 'Exam' }));
     });
     return `<section class="card" id="c-year"><h2>How the year is assessed</h2>
         <div style="overflow-x:auto"><table><thead><tr><th>Unit</th><th>Standard</th><th>Credits</th><th>How</th></tr></thead><tbody>
@@ -178,11 +178,13 @@
       <p style="margin-top:14px"><b>Past exam questions</b> (${esc(x.papersNote || 'practise planning an answer to one from each paper')})</p>
       ${x.papers.map(p => `<details style="margin-top:6px"><summary>${esc(p.name)}</summary><ol>${p.qs.map(q => `<li>${esc(q)}</li>`).join('')}</ol></details>`).join('')}`;
   }
-  // optExam: { from: a unit with examInfo, name, about }. An extra external exam that only some students sit, shown under the Doc.
+  // optExam: { name, about, choices: [{ name, about, from (a unit with examInfo) or its own examInfo }] }. The external exam that goes with an
+  // internally assessed unit, when which exam a student sits depends on the student. Shown under the Doc.
   function cardOptExam(u) {
     const o = u.optExam; if (!o) return '';
-    const x = Object.values(window.COURSES).flatMap(c => c.units).find(v => v.id === o.from).examInfo;
-    return `<section class="card exam" id="c-optexam"><h2>Optional exam: ${esc(o.name)}</h2>${o.about.map(p => `<p>${esc(p)}</p>`).join('')}${examPapers(x)}</section>`;
+    const info = c => c.examInfo || Object.values(window.COURSES).flatMap(x => x.units).find(v => v.id === c.from).examInfo;
+    return `<section class="card exam" id="c-optexam"><h2>${esc(o.name)}</h2>${o.about.map(p => `<p>${esc(p)}</p>`).join('')}
+      ${o.choices.map(c => `<h3>${esc(c.name)}</h3>${c.about.map(p => `<p>${esc(p)}</p>`).join('')}${examPapers(info(c))}`).join('')}</section>`;
   }
   // Exam unit with examInfo (themes + past papers) in its tasks.js: what the exam asks, for practice. Nothing is sent.
   function cardExam(u) {

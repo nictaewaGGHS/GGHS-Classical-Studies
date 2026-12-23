@@ -52,11 +52,28 @@ courseUnit('y12-il', {
   ],
   // Assessment: one Doc with tabs, the same way as Year 11 (Nic, 23 Dec 2026). The new Doc id keeps any Doc made from the old placeholder template as it was.
   sets: [{ id: 's1', name: 'Assessment', about: '', assess: 'y12-il2', mcq: null, sa: [], dnd: null }],
-  // Some Year 12s sat 91200 in Year 11, and students who are new to the subject might sit it now (Nic, 23 Dec 2026). The themes and past papers come from the Argonautika unit's examInfo.
-  optExam: { from: 'y11-ar', name: 'AS 91200', about: [
-    'Achievement Standard 91200, version 2: Examine ideas and values of the classical world (4 credits). This is an external exam, so there is no Doc for it.',
-    'You only need to think about this exam if you have not sat it before. If you sat it in Year 11, you can skip it. Your teacher will tell you if you are entered.',
-    'In the exam you choose ONE question. You can answer it on the Iliad, using the evidence from your short answers in Coursework.'
+  // The external exam on the Iliad (Nic, 24 Dec 2026): students new to the subject in Year 12 can choose to sit 91200; those who sat 91200 in Year 11 sit 91394 (Level 3) instead.
+  // 91200's themes and past papers come from the Argonautika unit's examInfo; 91394's past papers are the ones in exam-room/data.js.
+  optExam: { name: 'Your external exam', about: ['There is an external exam you can answer on the Iliad. Which one you sit depends on what you did in Year 11. There is no Doc for it: your short answers in Coursework build the evidence you will use.'], choices: [
+    { name: 'New to Classics this year: AS 91200', from: 'y11-ar', about: [
+      'You can choose to sit Achievement Standard 91200, version 2: Examine ideas and values of the classical world (Level 2, 4 credits). It is optional.',
+      'In the exam you choose ONE question and answer it on the Iliad.'
+    ] },
+    { name: 'You did 91200 in Year 11: AS 91394', about: [
+      'You sit Achievement Standard 91394: Analyse ideas and values of the classical world (Level 3, 4 credits).',
+      'In the exam you choose ONE question and answer it on the Iliad. It is a Level 3 standard, so the questions ask you to discuss: say how far you agree, and argue it with evidence from across the poem.'
+    ], examInfo: {
+      themes: ['Leadership', 'Identity', 'Power', 'Ideology and values'],
+      papersNote: 'practise planning an answer to one from each year',
+      papers: [
+        { name: '2026', qs: ['Discuss the extent to which one or more characters demonstrated leadership through speech rather than their actions.', 'Discuss the extent to which a relationship(s) reveals the flaws of one or more characters.', 'Discuss the ways in which one or more characters dealt with their own and/or another character’s suffering, and what this tells us about their identity.', 'Discuss the extent to which one or more characters was motivated by ethical duty. (Ethical duty: a responsibility that is based on ethics or principles of what is right.)'] },
+        { name: '2025', qs: ['Discuss the extent to which one or more characters used their power to restore peace and/or order in a time of crisis.', 'Discuss the extent to which one or more characters was a leader or a follower.', 'Discuss the ways in which the identity of one or more characters was shaped by a sense of duty and/or obligation to others.', 'Discuss the extent to which one or more character’s adherence to traditional beliefs and/or values was challenged by others.'] },
+        { name: '2024', qs: ['Discuss the extent to which leadership demonstrated by one or more characters reflected qualities valued by classical society.', 'Discuss the extent to which the power of one or more characters was enhanced or diminished by their friends and/or family. (Power means authority, status, or influence over others.)', 'Discuss the extent to which one or more characters failed in their responsibilities.', 'Discuss the extent to which the identity of one or more characters was strengthened by the challenges they faced.'] },
+        { name: '2023', qs: ['Discuss the extent to which one or more characters used their power to bring about positive change. (Power means authority, status, or influence over others.)', 'Discuss the extent to which leadership shown by one or more characters was ineffective.', 'Discuss the extent to which one or more characters were solely responsible for their own decisions and/or actions.', 'Discuss the extent to which one or more relationships between characters might be described as challenging.'] },
+        { name: '2022', qs: ['Discuss the extent to which one or more characters took responsibility for the welfare of members of their household and/or friends.', 'Discuss the extent to which one or more characters lived by the values and/or beliefs of their society.', 'Discuss the extent to which one or more relationships between characters might be described as unconventional or unique.', 'Discuss the extent to which the authority of one or more characters was challenged by others.'] },
+        { name: '2021', qs: ['Discuss the extent to which the identity of one or more characters was shaped by failure and/or success.', 'Discuss the extent to which the beliefs and/or viewpoints of one or more characters were challenged by those around them.', 'Discuss the extent to which a relationship(s) between characters can be described as tragic.', 'Discuss the extent to which one or more characters was a strong leader.'] }
+      ]
+    } }
   ] },
   // What the Assessment tab shows above the Doc. The task is Nic's "Myth and Media" (91204, 2023) without its due date; the schedule and exemplar are from Nic's 91204 schedule (12CLA),
   // with the exemplars shortened and slips corrected. The aspects and their questions are the Iliad and Troy booklet's.

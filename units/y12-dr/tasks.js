@@ -43,7 +43,7 @@ courseUnit('y12-dr', {
   // Fields: see taskInfo in units/y11-rr/tasks.js. tools/assessment-doc.js makes the Doc's template from the same words, so change both together.
   taskInfo: {
     standard: 'Achievement Standard 91202, version 3: Demonstrate understanding of a significant event in the classical world (4 credits)', level: 'NCEA Level 2 / Curriculum Level 7',
-    exam: 'This unit also gets you ready for an external exam: Achievement Standard 91203, version 2: Examine socio-political life in the classical world (6 credits). There is no Doc for the exam.',
+    exam: 'This unit has two assessments. This one is the internal. Everyone in Year 12 also sits the external exam on this unit: Achievement Standard 91203, version 2: Examine socio-political life in the classical world (6 credits). There is no Doc for the exam.',
     lead: 'This assessment requires you to undertake and complete an inquiry into a key event in ancient Roman history: the Battle of Actium.',
     task: [
       'The extent that you show insight into this event will determine your overall grade. The quality of your response is more important than the quantity.',
