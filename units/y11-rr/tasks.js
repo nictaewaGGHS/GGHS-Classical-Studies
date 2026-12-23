@@ -25,10 +25,12 @@ courseUnit('y11-rr', {
     { id: 'y11-rr-7', url: '7/', name: '7 Public Religion' }, { id: 'y11-rr-8', url: '8/', name: '8 Private Religion' }
   ],
   // Assessment: one Doc, an introduction and three characteristics (Nic, 23 Dec 2026). It replaced the two portfolios (Doc ids y11-rr and
-  // y11-rr2), so it has a new id: any Doc already made from the old template stays as it was.
+  // y11-rr2), so it has a new id: any Doc already made from an old
+  // template stays as it was. (y11-rr3 was the first version, all on one page; the Doc now has tabs.)
   // (The old sample multiple choice, short answers and drag and drop were dropped on 15 Dec 2026, Nic's call.)
-  sets: [{ id: 's1', name: 'Assessment', about: '', assess: 'y11-rr3', mcq: null, sa: [], dnd: null }],
-  // What the Assessment tab shows above the Doc: task, prompts, schedule and exemplar, in the words of Nic's Assessment Booklet 2027 (4.1 to 4.4).
+  sets: [{ id: 's1', name: 'Assessment', about: '', assess: 'y11-rr4', mcq: null, sa: [], dnd: null }],
+  // What the Assessment tab shows above the Doc: task, prompts, schedule and exemplar, in the words of Nic's Assessment Booklet 2027 (4.1 to 4.4;
+  // the exemplar's Poseidon and Lanuvium sentences were corrected on 23 Dec 2026, Nic's yes).
   // tools/assessment-doc.js makes the Doc's template from the same words, so change both together.
   taskInfo: {
     standard: 'Unit Standard 8993, version 5: Describe a social institution (4 credits)', level: 'NCEA Level 1 / Curriculum Level 6',
@@ -72,8 +74,8 @@ courseUnit('y11-rr', {
     exemplar: [
       ['Prayer is an important characteristic of Roman religion. Roman prayers followed a strict set of conventions in order to maximise their potential success and due to the potential consequences of incorrectly following the required format. A key aspect of this was the invocation where naming the right god for the right request was essential.',
         'The characteristic of prayer had a great influence on Roman society. It played an important role on individuals who would invoke requests on wax tablets with vows and tie them to the knee of a statue of a god in their temple. If the prayer was answered, the individual would then fulfil their vow out of obligation. Prayers were requested by individuals for a range of things from warding off evil to asking Venus to leave them alone in favour of someone younger.'],
-      ['One method is to invoke a range of names, epithets or known locations. Poseidon was to be evoked in his golden home in Aegae and his residence in Ethiopia. Another method was to include a general comment covering all names as the Roman Servius indicates: “Jupiter Optimus Maximus or by whatever other style you wish to be addressed”.',
-        '… Prayer was a vitally important state function. The Roman historian Livy records that in the Latin town Lanuvium a festival prayer neglected to include the words “the Roman people”. The consequence of this was that the whole festival had to be repeated… The overseeing of prayer was left to the pontifices who compiled large lists of indigitamenta in handbooks for divine invocation. This centralised official religious rules into the influence of a small elite group of around 16.'],
+      ['One method is to invoke a range of names, epithets or known locations. The poet Catullus calls the goddess Diana Juno Lucina, Trivia and Luna in one hymn (Poem 34). Another method was to include a general comment covering all names as the Roman Servius indicates: “Jupiter Optimus Maximus or by whatever other style you wish to be addressed”.',
+        '… Prayer was a vitally important state function. The Roman historian Livy records that at the Latin Festival the magistrate from the town of Lanuvium neglected to include the words “the Roman people” in a prayer. The consequence of this was that the whole festival had to be repeated… The overseeing of prayer was left to the pontifices who compiled large lists of indigitamenta in handbooks for divine invocation. This centralised official religious rules into the influence of a small elite group of around 16.'],
       ['Sociologists Rose and Jones’ model of prayer indicates that Roman prayer was bounded in style with many rules and had an outer purpose to seek external change. This is evident in the process of invocation where an appropriate and correct format was essential. The utilisation of a set of norms through the invocation of prayer was a key mechanism used to maintain the institution of religion through the hands of a small minority. A specific example of this is the secrecy of the name of the city of Rome. While Jupiter Optimus Maximus was the patron god of Rome, Rome, the city itself, was also a deity and this name was only known by the pontifices. This ensured their centrality in looking after the divine interests of the Roman people. Servius further states that they wanted to “conceal the identity” to prevent the invocation of their proper names so that they would not be “enticed away”.']
     ]
   }

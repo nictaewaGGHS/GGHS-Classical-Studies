@@ -14,8 +14,9 @@ const ASSESS = {
   'y11-ss': { course: 'Year 11', unit: 'Spartan Society', title: 'Spartan Society internal assessment', due: '' },
   // Roman Religion: one Doc, an introduction and three characteristics. part goes in the Doc's file name. tpl = the id of the Doc that
   // students' copies are made from (in GGHS Classics > Templates; tools/assessment-doc.js makes its words).
-  'y11-rr3': { course: 'Year 11', unit: 'Roman Religion', part: 'assessment', title: 'Roman Religion assessment: describe a social institution', tpl: '1Vdkt54Y3Ppu5MNZf0DcBKDc0HVM-E-k5kUDF8bc1rDA', due: '' },
-  // The two old portfolios. No page offers them now (since 23 Dec 2026); kept so that Docs already made still have a name.
+  'y11-rr4': { course: 'Year 11', unit: 'Roman Religion', part: 'assessment', title: 'Roman Religion assessment: describe a social institution', tpl: '1ALemMrqdeo6zlF52TccHo78jYO4g9WrIpWVFA1WeIKI', due: '' },
+  // The first version of that Doc and the two old portfolios. No page offers them now (since 23 Dec 2026); kept so that Docs already made still have a name.
+  'y11-rr3': { course: 'Year 11', unit: 'Roman Religion', part: 'assessment', title: 'Roman Religion assessment (first version): describe a social institution', tpl: '1Vdkt54Y3Ppu5MNZf0DcBKDc0HVM-E-k5kUDF8bc1rDA', due: '' },
   'y11-rr': { course: 'Year 11', unit: 'Roman Religion', part: 'Portfolio 1', title: 'Roman Religion portfolio 1: Beliefs and sacrifice', due: '' },
   'y11-rr2': { course: 'Year 11', unit: 'Roman Religion', part: 'Portfolio 2', title: 'Roman Religion portfolio 2: Divination, public and private', due: '' },
   'y11-cm': { course: 'Year 11', unit: 'Creation Myth', title: 'Creation Myth internal assessment', due: '' },
@@ -48,7 +49,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 12: class lists, gradebook, Sparta page 2, card pictures, End of unit and Roman Religion assessment.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 12: class lists, gradebook, Sparta page 2, card pictures, End of unit and Roman Religion assessment with tabs.');
 }
 
 function doPost(e) {
@@ -233,11 +234,11 @@ function doPost(e) {
       W.getDataRange().getValues().forEach((x, i) => { if (i && pages.indexOf(pg_(x[3])) >= 0) subs.push({ row: i + 1, time: x[0], email: x[1], name: x[2], page: pg_(x[3]), title: x[4], task: x[5], answer: x[6], mark: x[7], comment: x[8], marked: x[9], self: x[10] || '' }); });
       const R = sheet_('Retrieval', ['Time', 'Email', 'Name', 'Page', 'Set', 'Score', 'Total', 'Answers']);
       const mcq = R.getDataRange().getValues().slice(1).filter(x => pages.indexOf(String(x[3])) >= 0).map(x => ({ time: x[0], email: x[1], name: x[2], page: String(x[3]), set: x[4], score: x[5], total: x[6] }));
-      const D = docsSheet_(), docs = [];
+      const D = docsSheet_(), docs = [], given = {};
       D.getDataRange().getValues().forEach((x, i) => {
         if (!i || pages.indexOf(x[2]) < 0) return;
         const r = docRow_(x); r.row = i + 1; r.email = x[0]; r.name = x[1];
-        try { const f = DriveApp.getFileById(x[3]); r.edited = f.getLastUpdated(); r.words = (DocumentApp.openById(x[3]).getBody().getText().match(/\S+/g) || []).length; } catch (e) {}
+        try { const f = DriveApp.getFileById(x[3]); r.edited = f.getLastUpdated(); r.words = docWords_(x[3], x[2], given); } catch (e) {}
         docs.push(r);
       });
       const students = S.getDataRange().getValues().slice(1).map(x => ({ email: x[0], name: x[1], cls: x[2] }));
@@ -507,6 +508,22 @@ function folder_(names) {
   f = top.hasNext() ? top.next() : DriveApp.createFolder(ROOT_FOLDER);
   names.forEach(n => { const it = f.getFoldersByName(n); f = it.hasNext() ? it.next() : f.createFolder(n); });
   return f;
+}
+
+// How many words a student has written, over every tab of the Doc. Lines that came with the template (or were copied from it, like the
+// question prompts) don't count. given keeps each template's lines, so a class's Docs open their template only once.
+function docLines_(id) {
+  const all = [], add = t => { all.push(t.asDocumentTab().getBody().getText()); t.getChildTabs().forEach(add); };
+  DocumentApp.openById(id).getTabs().forEach(add);
+  return all.join('\n').split(/[\n\r\v]+/).map(s => s.trim()).filter(Boolean);
+}
+function docWords_(id, aid, given) {
+  if (!given[aid]) {
+    const tpl = ASSESS[aid] && ASSESS[aid].tpl;
+    given[aid] = {};
+    if (tpl) try { docLines_(tpl).forEach(s => { given[aid][s] = 1; }); } catch (e) {}
+  }
+  return docLines_(id).filter(s => !given[aid][s]).reduce((n, s) => n + s.split(/\s+/).length, 0);
 }
 
 // Makes a placeholder template the first time an assessment is used. Replace its contents with the real task any time.
