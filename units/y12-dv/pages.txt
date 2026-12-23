@@ -11,6 +11,16 @@
 @intro The social construction of deviance: how a society decides who is deviant, and why. Zoroastrian demons (the Avesta, the daevas and the Vendidad), then Greek and alien sorcery, classical witches, ghosts, necromancy, curses and erotic magic. These pages follow your two booklets section by section, with the same numbers. Read each part, answer the short questions as you go, and send your answers to your teacher. The organisers are shown on each page, but you fill them in in your paper booklet. Your assessment writing stays in your Google Doc.
 @booklet Booklet 1 | Getting started; Zoroastrian demonology; Greek and alien sorcery | 0-12
 @booklet Booklet 2 | Witches, ghosts, necromancy, curses; bringing it together | 13-17
+# An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
+@endpage
+@endpart Getting started and demonology | 0-1
+@endpart The Avesta | 2-3
+@endpart The daevas | 4-7
+@endpart The Vendidad, creation and purity laws | 8-10
+@endpart Greek and alien sorcery | 11-12
+@endpart Classical witches | 13-13
+@endpart Ghosts and necromancy | 14-15
+@endpart Curses, and bringing it together | 16-17
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
 # and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;

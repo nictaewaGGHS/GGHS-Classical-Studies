@@ -13,7 +13,7 @@ import hashlib, html, json, random, re, sys, unicodedata
 from pathlib import Path
 
 V = 16  # bump to refresh unit-pages.css / unit-pages.js in browsers
-EV = 1   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
+EV = 2   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
 GV = 17  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
 
 
@@ -69,6 +69,9 @@ def parse(text):
             unit.setdefault('minigames', {})[f[0]] = f[1:]; continue
         if line.strip() == '@endpage':  # an End of unit page (reflection + unit review) in the folder end/
             unit['endpage'] = True; continue
+        if line.startswith('@endpart '):  # name | first-last section: rate parts instead of sections (units with many sections)
+            f = [x.strip() for x in line[9:].split('|')]
+            unit.setdefault('endparts', []).append((f[0], f[1])); continue
         if line.startswith('@button '):
             unit['button'] = line[8:].strip(); continue
         if line.startswith('@intro '):
@@ -550,24 +553,73 @@ def minigame(unit, n):
             f'<p><a class="btn alt" href="../{esc(url)}" target="_blank">Play</a></p></section>')
 
 
-def end_page(folder, unit, sections, extra, meta, depth):
-    """@endpage: <unit>/end/, where a student looks back at the unit. Drawn by units/end-of-unit.js; nothing a student writes is in here."""
-    up = '../' * depth
-    cm = course_menu(unit, sections, 'end', '../')
-    data = dict(meta, page=None, deep=True, secs=[{'id': f'{unit["id"]}-{s["slug"]}', 'url': f'../{s["slug"]}/', 'name': f'{num(s["n"])} {plain(s["title"])}',
-                                                   'quiz': len(extra.get(s['n'], {}).get('quiz', []))} for s in sections])
-    t = tail(unit, depth, unit['id'], data).replace(f'unit-pages.js?v={V}"', f'unit-pages.js?v={V}&amp;e={EV}"')
+def end_secs(unit, items):
+    """What a student rates on the End of unit page: every section, or the @endpart parts. items = [{n, id, url, name, quiz}], in order."""
+    parts = unit.get('endparts')
+    if not parts:
+        return [{'id': x['id'], 'url': x['url'], 'name': x['name'], 'short': x['n'], 'pages': [{'id': x['id'], 'name': x['name'], 'quiz': x['quiz']}]} for x in items]
+    ns, out, at = [x['n'] for x in items], [], 0
+    for name, span in parts:
+        a, b = [x.strip() for x in re.split(r':|(?<=\w)-(?=\w)', span, maxsplit=1)] if ':' not in span else span.split(':')
+        lo, hi = ns.index(a), ns.index(b)
+        if lo != at or hi < lo:
+            raise SystemExit(f'@endpart {name}: the parts must cover every section once, in order')
+        at = hi + 1
+        lab = [re.sub(r'^\S*?(\d+)-(\d+)$', r'\1.\2', x) if ':' in span else x for x in (a, b)]
+        out.append({'id': f'{unit["id"]}-part-{slug(a)}', 'url': items[lo]['url'], 'name': name, 'short': lab[0] if a == b else f'{lab[0]} to {lab[1]}', 'part': True,
+                    'pages': [{'id': x['id'], 'name': x['name'], 'quiz': x['quiz']} for x in items[lo:hi + 1]]})
+    if at != len(items):
+        raise SystemExit('@endpart: the last sections are in no part')
+    return out
+
+
+def end_write(folder, unit, secs, meta, depth, nav, cm='', nodes='', task='Page answers'):
+    up, root = '../' * depth, Path(__file__).resolve().parents[2]
+    year = unit['id'].split('-')[0]
+    last = json.loads((root / 'units' / 'menus.json').read_text(encoding='utf-8'))[year][-1]['id'] == unit['id']   # no next unit to carry a goal into
+    course = re.search(r"\n    " + year + r": \{.*?\n    \}", (root / 'courses.js').read_text(encoding='utf-8'), re.S)[0]
+    data = dict(meta, page=None, deep=True, secs=secs, task=task, last=last, games='games: [' in course)
+    t = tail(unit, depth, unit['id'], data)
+    t = t.replace(f'unit-pages.js?v={V}"', f'unit-pages.js?v={V}&amp;e={EV}"') if cm else re.sub(r'<script src="[^"]*unit-pages\.js[^\n]*\n', '', t)
     page = (head(f'End of unit · {unit["name"]}', depth, unit, f'<link rel="stylesheet" href="{up}units/end-of-unit.css?v={EV}">')
-            + '<body class="up">' + top(unit, depth, '../') + node_bar(unit, sections, 'end') + '</header>'
+            + '<body class="up">' + top(unit, depth, '../' if cm else f'{up}{year}/#y13-id') + nodes + '</header>'
             + ('<div class="withmenu">' + cm if cm else '') + '<main class="wrap">'
             + f'<section class="hero"><p class="eyebrow">{esc(unit["name"])} · End of unit</p><h1>Look back</h1>'
               '<p class="lead">Two short parts: how you went, then what you thought of the unit.</p></section>'
-            + '<div id="endunit"><p>Loading…</p></div>'
-            + f'<nav class="pn"><a href="../{sections[-1]["slug"]}/">← {num(sections[-1]["n"])} {inline(sections[-1]["title"])}</a><a href="../">{esc(unit["name"])} home →</a></nav>'
-            + '</main>' + ('</div>' if cm else '')
+            + '<div id="endunit"><p>Loading…</p></div>' + f'<nav class="pn">{nav}</nav></main>' + ('</div>' if cm else '')
             + t.replace('</body>', f'<script src="{up}units/end-of-unit.js?v={EV}"></script>\n</body>'))
     (folder / 'end').mkdir(exist_ok=True)
     (folder / 'end' / 'index.html').write_text(page, encoding='utf-8')
+    # For the teacher page's Analytics tab: what each rating is about.
+    (folder / 'end' / 'secs.json').write_text(json.dumps([{'id': x['id'], 'name': x['name'], 'short': x['short'], 'part': bool(x.get('part'))} for x in secs], ensure_ascii=False), encoding='utf-8')
+
+
+def end_page(folder, unit, sections, extra, meta, depth):
+    """@endpage: <unit>/end/, where a student looks back at the unit. Drawn by units/end-of-unit.js; nothing a student writes is in here."""
+    items = [{'n': s['n'], 'id': f'{unit["id"]}-{s["slug"]}', 'url': f'../{s["slug"]}/', 'name': f'{num(s["n"])} {plain(s["title"])}',
+              'quiz': len(extra.get(s['n'], {}).get('quiz', []))} for s in sections]
+    z = sections[-1]
+    end_write(folder, unit, end_secs(unit, items), meta, depth, f'<a href="../{z["slug"]}/">← {num(z["n"])} {inline(z["title"])}</a><a href="../">{esc(unit["name"])} home →</a>',
+              course_menu(unit, sections, 'end', '../'), node_bar(unit, sections, 'end'))
+
+
+def end_only(folder):
+    """end.txt: the End of unit page of a topic that is its own website (Stupid Pots, Crusty Old Buildings). Its pages come from units/y13-id/tasks.js."""
+    folder, unit = Path(folder), {}
+    for line in (folder / 'end.txt').read_text(encoding='utf-8').splitlines():
+        f = [x.strip() for x in line.partition(' ')[2].split('|')]
+        if line.startswith('@end '):
+            unit.update(id=f[0], name=f[1], year=f[2], standard=f[3], topic=f[4], site_name=f[5], task=f[6])
+        elif line.startswith('@endpart '):
+            unit.setdefault('endparts', []).append((f[0], f[1]))
+    depth = len(folder.parts) + 1
+    tasks = (Path(__file__).resolve().parents[2] / 'units' / 'y13-id' / 'tasks.js').read_text(encoding='utf-8')
+    topic = re.search(r"\{ id: '" + unit['topic'] + r"', name.*?\n      \] \}", tasks, re.S)[0]
+    site = '../' * depth + re.search(r"site: '([^']+)'", topic)[1]
+    items = [{'n': i, 'id': i, 'url': site + u, 'name': n, 'quiz': 0} for i, u, n in re.findall(r'\{ id: "([^"]+)", url: "([^"]+)", name: "([^"]+)"', topic)]
+    meta = {'unit': unit['id'], 'name': unit['name'], 'year': unit['id'].split('-')[0], 'nodes': []}
+    end_write(folder, unit, end_secs(unit, items), meta, depth, f'<a href="{site}">← {esc(unit["site_name"])}</a><a href="{"../" * depth}y13/#y13-id">Back to Year 13 →</a>', task=unit['task'])
+    print(f'Built the End of unit page in {folder}')
 
 
 def build(folder):
@@ -691,4 +743,5 @@ def build(folder):
 
 
 if __name__ == '__main__':
-    build(sys.argv[1] if len(sys.argv) > 1 else 'units/y11-rr')
+    where = sys.argv[1] if len(sys.argv) > 1 else 'units/y11-rr'
+    (end_only if (Path(where) / 'end.txt').exists() else build)(where)

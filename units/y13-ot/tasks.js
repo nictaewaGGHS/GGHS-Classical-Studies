@@ -12,6 +12,7 @@ courseUnit('y13-ot', {
   // The booklets as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y13-ot/', siteName: "Odyssey through Time: booklet pages",
   practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
+  endpage: true,   // the unit has an End of unit page (end/), shown on the teacher page under Analytics
   pages: [
     { id: 'y13-ot-0-1', url: '0-1/', name: "0.1 Overview" },
     { id: 'y13-ot-0-2', url: '0-2/', name: "0.2 The Story of Troy" },

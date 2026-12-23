@@ -10,6 +10,15 @@
 @intro Stratification and gender in ancient Rome: the classes, slavery and freedom, the familia and marriage. These pages follow your booklet section by section, with the same numbers. Read each part, answer the short questions as you go, and send each answer to your teacher. The thinking maps stay in your paper booklet. Your assessment writing stays in your Google Doc.
 @booklet Stratification | Roman classes, client-patron, slavery and freedpersons | 1.1-4.2
 @booklet Gender | Theories of gender, the Roman familia and marriage | G1.1-G3.4
+# An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
+@endpage
+@endpart What stratification is | 1.1-1.2
+@endpart Roman classes, patrons and clients | 2.1-2.4
+@endpart Slavery | 3.1-3.3
+@endpart Freedpersons | 4.1-4.2
+@endpart Thinking about gender | G1.1-G1.4
+@endpart The Roman family | G2.1-G2.3
+@endpart Marriage | G3.1-G3.4
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
 # and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;

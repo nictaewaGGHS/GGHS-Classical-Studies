@@ -60,6 +60,8 @@
   // Site root (where courses.js lives), so pages in any folder can reach units/<id>/.
   window.SITE_ROOT = (document.currentScript && document.currentScript.src || '').replace(/courses\.js.*$/, '');
   window.unitPath = (u, file) => window.SITE_ROOT + u.folder + file;
+  // Where a unit's (or topic's) End of unit page is, from the site root: endpage: true = end/ in its own site, or the page's address.
+  window.endUrl = u => u.endpage === true ? u.site + 'end/' : u.endpage || '';
   // A unit folder's tasks.js calls courseUnit(id, fields) to fill in that unit.
   window.courseUnit = (id, fields) => { Object.values(window.COURSES).forEach(c => c.units.forEach(u => { if (u.id === id) Object.assign(u, fields); })); };
 
@@ -90,7 +92,7 @@
         // Creation Myths is a folder unit (booklet pages + assessment Doc): see units/y11-cm/.
         unit('y11-cm', 'Creation Myth', 'Beliefs', { terms: [2], folder: 'units/y11-cm/', v: 3 }),
         // Argonautika is a folder unit (booklet pages; exam unit, so no assessment Doc): see units/y11-ar/.
-        unit('y11-ar', 'Argonautika', 'Myth', { terms: [3], assess: null, exam: true, folder: 'units/y11-ar/', v: 2 }),
+        unit('y11-ar', 'Argonautika', 'Myth', { terms: [3], assess: null, exam: true, folder: 'units/y11-ar/', v: 3 }),
         // Gender and Myth is a folder unit (booklet pages + assessment Doc): see units/y11-gm/.
         unit('y11-gm', 'Gender and Myth', 'Myth', { terms: [3], folder: 'units/y11-gm/', v: 3 })
       ]
@@ -105,10 +107,10 @@
       ],
       units: [
         // Every Year 12 unit is a folder unit (booklet pages + assessment Doc): see units/y12-gr/, y12-dv/, y12-il/, y12-dr/.
-        unit('y12-gr', 'Greek Religion', 'Belief Systems', { terms: [1], folder: 'units/y12-gr/', v: 2 }),
-        unit('y12-dv', 'Deviance', 'Belief Systems', { terms: [1], folder: 'units/y12-dv/', v: 2 }),
-        unit('y12-il', 'Iliad vs Troy', 'Homeric Epic', { terms: [2], folder: 'units/y12-il/', v: 2 }),
-        unit('y12-dr', 'Death of the Roman Republic', 'Death of the Roman Republic', { terms: [2, 3], folder: 'units/y12-dr/', v: 2 })
+        unit('y12-gr', 'Greek Religion', 'Belief Systems', { terms: [1], folder: 'units/y12-gr/', v: 3 }),
+        unit('y12-dv', 'Deviance', 'Belief Systems', { terms: [1], folder: 'units/y12-dv/', v: 3 }),
+        unit('y12-il', 'Iliad vs Troy', 'Homeric Epic', { terms: [2], folder: 'units/y12-il/', v: 3 }),
+        unit('y12-dr', 'Death of the Roman Republic', 'Death of the Roman Republic', { terms: [2, 3], folder: 'units/y12-dr/', v: 3 })
       ]
     },
     y13: {
@@ -120,10 +122,10 @@
       picks: [{ id: 'y13-t1', name: 'Term 1 unit', term: 1, units: ['y13-me', 'y13-ot'], about: 'Choose one unit for Term 1.' }],
       units: [
         // Odyssey through Time and Alexander the Great are folder units (booklet pages): see units/y13-ot/ and units/y13-al/.
-        unit('y13-me', 'Medusa', 'Medusa', { terms: [1], folder: 'units/y13-me/', v: 2, blurb: 'Medusa from Archaic monster to modern symbol: her myth, Greek and Roman art, the Renaissance and today.' }),
-        unit('y13-ot', 'Odyssey through Time', 'Odyssey through Time', { terms: [1], folder: 'units/y13-ot/', v: 2, blurb: 'Homer’s Odyssey, and how Virgil’s Aeneid, the comic The Infinite Horizon and Nolan’s film The Odyssey retold it.' }),
-        unit('y13-id', 'Ideologies', 'Ideologies', { terms: [2], folder: 'units/y13-id/', v: 9, blurb: 'Compulsory. Study ideas and values through one topic: Greek vase painting, Pompeii, Ovid’s Metamorphoses, Aristophanes, Plato or Ancient Greece.' }),
-        unit('y13-al', 'Alexander the Great', 'Alexander the Great', { terms: [3], assess: null, exam: true, folder: 'units/y13-al/', v: 2, blurb: 'Compulsory. Assessed in the external exam.' })
+        unit('y13-me', 'Medusa', 'Medusa', { terms: [1], folder: 'units/y13-me/', v: 3, blurb: 'Medusa from Archaic monster to modern symbol: her myth, Greek and Roman art, the Renaissance and today.' }),
+        unit('y13-ot', 'Odyssey through Time', 'Odyssey through Time', { terms: [1], folder: 'units/y13-ot/', v: 3, blurb: 'Homer’s Odyssey, and how Virgil’s Aeneid, the comic The Infinite Horizon and Nolan’s film The Odyssey retold it.' }),
+        unit('y13-id', 'Ideologies', 'Ideologies', { terms: [2], folder: 'units/y13-id/', v: 10, blurb: 'Compulsory. Study ideas and values through one topic: Greek vase painting, Pompeii, Ovid’s Metamorphoses, Aristophanes, Plato or Ancient Greece.' }),
+        unit('y13-al', 'Alexander the Great', 'Alexander the Great', { terms: [3], assess: null, exam: true, folder: 'units/y13-al/', v: 3, blurb: 'Compulsory. Assessed in the external exam.' })
       ]
     }
   };

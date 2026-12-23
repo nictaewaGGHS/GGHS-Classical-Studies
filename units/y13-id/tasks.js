@@ -19,6 +19,7 @@ courseUnit('y13-id', {
   ],
   options: [
     { id: 'pots', name: 'Greek vase painting', about: 'Study ideas and values through painted Greek pots, using the Stupid Pots site.',
+      endpage: 'units/y13-id-pots/end/',   // its own site has no booklet pages, so this is built from units/y13-id-pots/end.txt
       site: 'stupid-pots/', siteName: 'Stupid Pots',
       paths: { 'Path 1': 'Chronological and technical', 'Path 2': 'The Life of Greek Vases', 'Path 3': 'Reading Greek Vases' },
       booklet: ['Path 1: Chronology and technique', 'Path 2: The life of Greek vases', 'Path 3: Reading Greek vases', 'Depth study: The François Vase'],
@@ -69,6 +70,7 @@ courseUnit('y13-id', {
         { id: "path3-7", url: "path3-7/", name: "3.7 Bodies and Drapery", path: "Path 3" }
       ] },
     { id: 'pompeii', name: 'Pompeii', about: 'Study ideas and values through the buildings and art of Pompeii, using the Crusty Old Buildings site.',
+      endpage: 'units/y13-id-pompeii/end/',   // its own site has no booklet pages, so this is built from units/y13-id-pompeii/end.txt
       site: 'crusty-old-buildings/', siteName: 'Crusty Old Buildings',
       paths: { 'Path 1': 'Public Architecture', 'Path 2': 'Private Architecture', 'Path 3': 'Art Works' },
       booklet: ['Path 1: Public architecture', 'Path 2: Private architecture', 'Path 3: Art works'],
@@ -108,6 +110,7 @@ courseUnit('y13-id', {
       ] },
     { id: 'ovid', name: 'Ovid’s Metamorphoses', about: 'Study religious, philosophical and political ideas through the set scenes of Ovid’s Metamorphoses (Books 1–8), using the Ovid booklet pages.',
       site: 'units/y13-id-ovid/', siteName: 'Ovid booklet pages',
+      endpage: true,   // has an End of unit page (end/), shown on the teacher page under Analytics
       practice: true,   // model answers and quizzes: adds this topic to "Quiz and model answers" on the teacher page
       paths: { 'Getting started': 'Ideology, Ovid and Augustus', 'Book 1': 'Creation to Syrinx', 'Books 2–3': 'Phaethon to Pentheus', 'Books 4–8': 'Salmacis to Erysichthon', 'Ideologies': 'Pulling it together' },
       booklet: ['Getting started', 'Book 1', 'Books 2–3', 'Books 4–8', 'Ideologies'],
@@ -154,6 +157,7 @@ courseUnit('y13-id', {
       ] },
     { id: 'aristophanes', name: 'Aristophanes', about: 'Study political ideas (democracy, demagogues, war, empire, class and citizenship) through the comedies of Aristophanes, using the Aristophanes booklet pages.',
       site: 'units/y13-id-aristophanes/', siteName: 'Aristophanes booklet pages',
+      endpage: true,   // has an End of unit page (end/), shown on the teacher page under Analytics
       practice: true,   // model answers and quizzes: adds this topic to "Quiz and model answers" on the teacher page
       paths: { 'Part 0': 'Approaching Aristophanes', 'Parts 1–2': 'Democracy and demagogues', 'Parts 3–5': 'War, empire and class', 'Parts 6–8 and Synthesis': 'New ideas, utopia, saving the city' },
       booklet: ['Part 0', 'Parts 1–2', 'Parts 3–5', 'Parts 6–8 and Synthesis'],
@@ -189,6 +193,7 @@ courseUnit('y13-id', {
       ] },
     { id: 'plato', name: 'Plato', about: 'Study ideas about knowledge, religion, virtue and justice through Plato’s Euthyphro, Meno and Republic Book 1, using the Plato booklet pages.',
       site: 'units/y13-id-plato/', siteName: 'Plato booklet pages',
+      endpage: true,   // has an End of unit page (end/), shown on the teacher page under Analytics
       practice: true,   // model answers and quizzes: adds this topic to "Quiz and model answers" on the teacher page
       paths: { 'Booklet 1': 'Ways of Knowing', 'Booklet 2': 'Euthyphro', 'Booklet 3': 'Meno', 'Booklet 4': 'Republic Book 1' },
       booklet: ['Booklet 1: Ways of Knowing', 'Booklet 2: Euthyphro', 'Booklet 3: Meno', 'Booklet 4: Republic Book 1'],
@@ -219,6 +224,7 @@ courseUnit('y13-id', {
       ] },
     { id: 'greece', name: 'Ancient Greece', about: 'Trace political, religious and philosophical ideas from Mycenae to the fall of Athens in 404: Homer, the polis, tyrants, Sparta, Athenian democracy, the Persian Wars and the Athenian empire, using the Ancient Greece booklet pages.',
       site: 'units/y13-id-greece/', siteName: 'Ancient Greece booklet pages',
+      endpage: true,   // has an End of unit page (end/), shown on the teacher page under Analytics
       practice: true,   // model answers and quizzes: adds this topic to "Quiz and model answers" on the teacher page
       paths: { 'Booklet 1': "Mycenae", 'Booklet 2': "The World of Homer", 'Booklet 3': "The Rise of the Polis", 'Booklet 4': "Tyranny", 'Booklet 5': "Sparta", 'Booklet 6': "Archaic Athens", 'Booklet 7': "Greece and Persia", 'Booklet 8': "The Athenian Empire and the Peloponnesian War" },
       booklet: ["Booklet 1: Mycenae", "Booklet 2: The World of Homer", "Booklet 3: The Rise of the Polis", "Booklet 4: Tyranny", "Booklet 5: Sparta", "Booklet 6: Archaic Athens", "Booklet 7: Greece and Persia", "Booklet 8: The Athenian Empire and the Peloponnesian War"],

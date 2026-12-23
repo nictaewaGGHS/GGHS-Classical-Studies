@@ -12,6 +12,7 @@ courseUnit('y13-me', {
   // The booklet as web pages: one page per booklet part, in the same order as the tracker nodes above.
   site: 'units/y13-me/', siteName: "Medusa: booklet pages",
   practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
+  endpage: true,   // the unit has an End of unit page (end/), shown on the teacher page under Analytics
   pages: [
     { id: 'y13-me-1', url: '1/', name: "1 Dangerous Beauty and Medusa’s Story" },
     { id: 'y13-me-2', url: '2/', name: "2 Early Gorgons" },

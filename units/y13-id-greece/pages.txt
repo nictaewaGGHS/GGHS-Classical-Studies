@@ -15,6 +15,16 @@
 @booklet Booklet 6 | Archaic Athens | 6.1-6.7
 @booklet Booklet 7 | Greece and Persia | 7.1-7.7
 @booklet Booklet 8 | The Athenian Empire and the Peloponnesian War | 8.1-8.7
+# An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
+@endpage
+@endpart Mycenae | 1.1-1.7
+@endpart The world of Homer | 2.1-2.7
+@endpart The rise of the polis | 3.1-3.7
+@endpart Tyranny | 4.1-4.7
+@endpart Sparta | 5.1-5.7
+@endpart Archaic Athens | 6.1-6.7
+@endpart Greece and Persia | 7.1-7.7
+@endpart The Athenian empire and the Peloponnesian War | 8.1-8.7
 @glossary Bronze Age = tools and weapons of bronze ;; Minoan = Crete’s civilisation, after King Minos ;; Mycenaean = mainland Greek civilisation ;; citadel = a fortified hilltop palace ;; Linear A = Minoan script: can’t be read ;; Linear B = early Greek script on clay ;; syllabary = each sign is a syllable ;; wanax = the Mycenaean king ;; Iliad = the wrath of Achilles at Troy ;; Odyssey = Odysseus’ journey home ;; epic = long poem about heroes and gods ;; oral poetry = composed and passed on by voice ;; aoidos = a singer of epic (plural aoidoi) ;; hexameter = the six-beat line of epic ;; Dark Age = c. 1100–750, no writing ;; monos = single ;; monarchia = rule of one ;; oligoi = few ;; oligarchia = rule of few ;; demos = people ;; democratia = power of the people ;; aristos = best ;; aristocratia = power of the best ;; Spartiate = full Spartan citizen ;; perioikoi = “dwellers around”: free, not citizens ;; helots = state-owned serfs who farmed ;; kleros = a citizen’s farm plot ;; agoge = Spartan boys’ training ;; syssitia = common messes (dinner clubs) ;; eunomia = good order, good laws ;; hoplite = heavy-armed foot soldier ;; Attica = the land of Athens ;; archon = one of nine top officials, chosen yearly ;; Areopagus = council of ex-archons ;; hektemoroi = farmers paying a sixth of their crop ;; seisachtheia = “shaking-off of burdens” ;; tyrant = one-man ruler who seized power ;; deme = village or suburb of Attica ;; isonomia = equality before the law ;; barbaroi = people who don’t speak Greek ;; satrap = governor of a Persian province ;; earth and water = Persian symbols of surrender ;; medize = go over to the Persian side ;; trireme = warship with three banks of oars ;; Hellenic League = “the Greeks”: the alliance of 481 ;; Delian League = alliance led by Athens, 478/7 ;; phoros = tribute paid by the allies ;; cleruchy = Athenian settlement on allied land ;; Long Walls = walls joining Athens to the Piraeus ;; Peloponnesian League = Sparta and its allies ;; stasis = civil war inside a city ;; demagogue = “leader of the people” ;; harmost = Spartan governor of a captured city
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,

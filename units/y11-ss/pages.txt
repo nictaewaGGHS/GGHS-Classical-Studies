@@ -11,6 +11,8 @@
 @booklet Stratification | Spartiates, perioikoi and helots | 1.1-1.3
 @booklet Spartiates | The agoge, the dining group, comradeship, bravery and the Spartan image | 2.1-2.7
 @booklet Spartan Women | Upbringing, physicality and Spartan mothers | 3.1-3.4
+# An End of unit page (end/): the student looks back at their work and reviews the unit.
+@endpage
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
 # and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;

@@ -11,6 +11,7 @@ courseUnit('y11-cm', {
   // The booklets as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y11-cm/', siteName: 'Creation Myths: booklet pages',
   practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
+  endpage: true,   // the unit has an End of unit page (end/), shown on the teacher page under Analytics
   pages: [
     { id: 'y11-cm-1-1', url: '1-1/', name: '1.1 Introduction to the Theogony' },
     { id: 'y11-cm-1-2', url: '1-2/', name: '1.2 Anthropomorphism & Genealogy' },
