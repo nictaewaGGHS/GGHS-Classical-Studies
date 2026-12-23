@@ -169,6 +169,10 @@
       ${examPapers(x)}
     </section>`;
   }
+  // examRoom: 'y11-ar' = this unit's text in the exam room (exam-room/). External exams only.
+  function cardExamRoom(u) {
+    return u.examRoom ? `<section class="card" id="c-examroom"><h2>Exam room</h2><p>Practise for the external exam (${esc(u.examRoom.std)}): past papers with a timer, essay plans, and quotes to learn.</p><div class="row"><a class="btn alt" href="${window.SITE_ROOT}exam-room/#${esc(u.examRoom.id)}">Open the exam room</a></div></section>` : '';
+  }
   function cardMcq(u) {
     const m = curSet(u, 'mcq').mcq;
     return `<section class="card" id="c-mcq"><h2>${KINDS.mcq} <span class="ph">Sample</span></h2>${setTabs(u, 'mcq')}${about(u, 'mcq')}
@@ -543,7 +547,7 @@
     const U = C.units[ui[cur]], u = viewUnit(U);
     const topic = U.options && u && u.opt, pt = partOf(U);
     const own = !U.options && U.site, ptask = own && part[U.id] === 'tasks';
-    $('unit').innerHTML = (U.options ? partTabs(U) : own ? pageTabs(U) : '') + (!u ? chooseHtml(U) : own ? (ptask ? cardTask(u) + cardDoc(u) + cardOptExam(u) : trackCard(u) + cardPage(u))
+    $('unit').innerHTML = (U.options ? partTabs(U) : own ? pageTabs(U) : '') + (!u ? chooseHtml(U) : own ? (ptask ? cardTask(u) + cardDoc(u) + cardOptExam(u) + cardExamRoom(u) : trackCard(u) + cardPage(u))
       : !topic ? unitHtml(u) : pt === 'assess' ? cardTask(u) + cardDoc(u) + trackCard(u) + cardMinis(u) : endBits(u) + cardPage(u));
     $('unit').onclick = e => {
       if (e.target.id === 'todoc') { $('c-doc').scrollIntoView({ block: 'start' }); return; }

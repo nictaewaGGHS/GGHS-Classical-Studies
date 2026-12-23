@@ -10,16 +10,16 @@
 <div id="out"><p class="empty">Sign in with your school account to see your work.</p></div>
 </main>
 <script>window.SP_MYWORK = './';</script>
-<script src="../courses.js?v=74"></script>
-<script src="../stupid-pots/lms.js?v=10"></script>
+<script src="../courses.js?v=75"></script>
+<script src="../stupid-pots/lms.js?v=11"></script>
 <script>
 (() => {
   const ALL = window.COURSES, $ = id => document.getElementById(id), out = $('out');
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const when = t => { const d = new Date(t); return isNaN(d) || !t ? '' : d.toLocaleString('en-NZ', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); };
-  const h = location.hash.slice(1);
+  const [h, view, spot] = location.hash.slice(1).split('/');   // #y11-rr, or from the home page #y11-rr/work/y11-rr-2 or #y11-rr/assess
   let C = Object.values(ALL).find(c => c.units.some(u => u.id === h)) || ALL[h] || ALL.y11;
-  let cur = C.units.find(u => u.id === h) || C.units[0], data = null, mview = 'grid';  // My work tabs: grid (Progress), work, assess
+  let cur = C.units.find(u => u.id === h) || C.units[0], data = null, mview = view === 'work' || view === 'assess' ? view : 'grid';  // My work tabs: grid (Progress), work, assess
   $('years').innerHTML = Object.values(ALL).map(c => `<button data-y="${c.id}">${esc(c.year)}</button>`).join('');
   $('years').onclick = e => { const b = e.target.closest('button'); if (b) { C = ALL[b.dataset.y]; cur = C.units[0]; location.hash = cur.id; tabs(); draw(); } };
   function tabs() {
@@ -31,7 +31,7 @@
   async function load() {
     if (!SP.user) { out.innerHTML = '<p class="empty">Sign in with your school account to see your work.</p>'; return; }
     out.innerHTML = '<p class="empty">Loading…</p>';
-    try { data = await SP.call('portal'); draw(); } catch (e) { out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
+    try { data = await SP.call('portal'); draw(); const el = spot && $('p-' + spot); if (el) el.scrollIntoView(); } catch (e) { out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
   }
   function status(d) {
     if (!d) return '<span class="status s0">Not started</span>';
@@ -59,7 +59,7 @@
     // Units with their own booklet pages: the answers sent from each page, with feedback.
     const pagesHtml = !u.pages ? '' : (() => { const done = u.pages.map(p => ({ p, it: data.subs.filter(x => String(x.page) === p.id) })).filter(r => r.it.length);
       return `<section class="card"><h2>Booklet pages</h2><p class="msg">Your answers from each section of the booklet pages. Send them from the bottom of each page.</p>` + (done.length ? done.map(({ p, it }) => { const l = it[it.length - 1], fb = it.filter(x => x.mark || x.comment).pop();
-        return `<h3>${esc(p.name)}</h3><div class="msg">Last sent ${esc(when(l.time))}${it.length > 1 ? ' · ' + it.length + ' versions' : ''}</div><details><summary>See my answers</summary><div class="q" style="white-space:pre-wrap;font-family:Georgia,serif">${esc(l.answer)}</div>${l.self ? `<div class="selfx" style="white-space:pre-line">${esc(l.self)}</div>` : ''}</details>${fb ? `<div class="fb">${fb.mark ? '<b>Mark:</b> ' + esc(fb.mark) + '<br>' : ''}${esc(fb.comment)}</div>` : '<p class="wait">No feedback yet.</p>'}`; }).join('') : '<p class="wait">No booklet pages sent yet.</p>') + '</section>'; })();
+        return `<h3 id="p-${esc(p.id)}">${esc(p.name)}</h3><div class="msg">Last sent ${esc(when(l.time))}${it.length > 1 ? ' · ' + it.length + ' versions' : ''}</div><details><summary>See my answers</summary><div class="q" style="white-space:pre-wrap;font-family:Georgia,serif">${esc(l.answer)}</div>${l.self ? `<div class="selfx" style="white-space:pre-line">${esc(l.self)}</div>` : ''}</details>${fb ? `<div class="fb">${fb.mark ? '<b>Mark:</b> ' + esc(fb.mark) + '<br>' : ''}${esc(fb.comment)}</div>` : '<p class="wait">No feedback yet.</p>'}`; }).join('') : '<p class="wait">No booklet pages sent yet.</p>') + '</section>'; })();
     const workHtml = pagesHtml + `
       ${!ss.some(S => S.sa.length) ? '' : `<section class="card"><h2>Short answers</h2>
         ${ss.map(S => (multi ? `<div class="grp">${esc(S.name)}</div>` : '') + S.sa.map(s => { const it = subs.filter(x => x.task === s.task), last = it[it.length - 1], fb = it.filter(x => x.mark || x.comment);
@@ -69,7 +69,7 @@
       ${(() => { const o = (u.options || []).find(x => x.id === (data.choices || {})[u.id]); if (!o) return '';
         const done = (o.pages || []).map(p => ({ p, it: data.subs.filter(x => String(x.page) === p.id) })).filter(r => r.it.length);
         return `<section class="card"><h2>Mini tasks: ${esc(o.siteName || o.name)}</h2>` + (done.length ? done.map(({ p, it }) => { const l = it[it.length - 1], fb = it.filter(x => x.mark || x.comment).pop();
-          return `<h3>${esc(p.name)}</h3><div class="msg">Last sent ${esc(when(l.time))}</div><div class="q" style="white-space:pre-wrap;font-family:Georgia,serif">${esc(l.answer)}</div>${fb ? `<div class="fb">${fb.mark ? '<b>Mark:</b> ' + esc(fb.mark) + '<br>' : ''}${esc(fb.comment)}</div>` : '<p class="wait">No feedback yet.</p>'}`; }).join('') : '<p class="wait">No mini tasks submitted yet.</p>') + '</section>'; })()}
+          return `<h3 id="p-${esc(p.id)}">${esc(p.name)}</h3><div class="msg">Last sent ${esc(when(l.time))}</div><div class="q" style="white-space:pre-wrap;font-family:Georgia,serif">${esc(l.answer)}</div>${fb ? `<div class="fb">${fb.mark ? '<b>Mark:</b> ' + esc(fb.mark) + '<br>' : ''}${esc(fb.comment)}</div>` : '<p class="wait">No feedback yet.</p>'}`; }).join('') : '<p class="wait">No mini tasks submitted yet.</p>') + '</section>'; })()}
       ${!ss.some(S => S.mcq || S.dnd) ? '' : `<section class="card"><h2>Multiple choice and drag and drop scores</h2>
         ${(() => { const rows = [].concat(...ss.map(S => [[S, 'Multiple choice', S.mcq && S.mcq.set], [S, 'Drag and drop', S.dnd && S.dnd.set]].filter(r => r[2])));
           return '<table><tr>' + (multi ? '<th>Set</th>' : '') + '<th>Activity</th><th>Best</th><th>Tries</th><th>Last done</th></tr>' + rows.map(([S, kind, set]) => { const m = mcq.filter(x => x.set === set);
@@ -87,6 +87,10 @@
     const V = { grid: 'Progress', work: 'Work', assess: 'Assessment' };
     out.innerHTML = `<div class="tabs sm" id="mviews">${Object.keys(V).map(k => `<button data-v="${k}" aria-selected="${k === mview}">${V[k]}</button>`).join('')}</div>` +
       (mview === 'work' ? workHtml : mview === 'assess' ? assessHtml : progressHtml);
+    // Feedback on show here no longer counts as new on the home page.
+    const ids = [u, ...(u.options || []).filter(o => o.id === (data.choices || {})[u.id])].flatMap(x => [x.id, ...(x.pages || []).map(p => p.id)]);
+    if (mview === 'work') SP.sawFeedback(data.subs.filter(x => ids.indexOf(String(x.page)) >= 0));
+    if (mview === 'assess') SP.sawFeedback(withDoc.map(S => data.docs[S.assess]));
     $('mviews').onclick = e => { const b = e.target.closest('button'); if (b) { mview = b.dataset.v; draw(); } };
     out.querySelectorAll('section.doc').forEach(c => {
       const aid = c.dataset.aid, mk = c.querySelector('.mk'), sub = c.querySelector('.sub'), dm = c.querySelector('.dm');

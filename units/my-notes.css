@@ -1,0 +1,27 @@
+/* My notes: the box at the right of a unit's pages (my-notes.js). It has its own column, so it never covers the reading or the course menu. */
+.withmenu{grid-template-columns:330px minmax(0,1fr) 64px}
+.withmenu.menu-off{grid-template-columns:76px minmax(0,1fr) 64px}
+.withmenu.notes-on{grid-template-columns:330px minmax(0,1fr) 350px}
+.withmenu.menu-off.notes-on{grid-template-columns:76px minmax(0,1fr) 350px}
+.withmenu>.cmenu{grid-column:1;grid-row:1}.withmenu>.wrap{grid-column:2;grid-row:1;width:100%}
+.cnotes{grid-column:3;grid-row:1;position:sticky;top:0;z-index:21;padding:16px 16px 16px 0;font-size:16px;line-height:1.4}
+.nt-toggle{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--clay);color:var(--ink);border:2px solid var(--ink);border-radius:14px;font:700 17px Arial,sans-serif;cursor:pointer}
+.nt-toggle:hover{background:#e08a4c}
+.cnotes:not(.open) .nt-toggle{writing-mode:vertical-rl;width:48px;min-height:140px;padding:14px 0}
+.cnotes.open .nt-toggle{width:100%;min-height:48px;justify-content:space-between;padding:10px 16px;border-radius:14px 14px 0 0}
+.nt-toggle .x{display:none}.cnotes.open .nt-toggle .x{display:inline}
+.nt-body{display:none;background:var(--panel);border:2px solid var(--ink);border-top:0;border-radius:0 0 14px 14px;padding:14px 16px 16px}
+.cnotes.open .nt-body{display:block}
+.nt-body label{display:block;margin-bottom:8px}.nt-body label b{display:block;font:20px/1.25 Georgia,serif}
+.nt-body textarea{width:100%;height:210px;font:18px/1.5 Georgia,serif;padding:10px 12px;border:2px solid #b8a68c;border-radius:10px;background:#fff;color:var(--ink);resize:vertical}
+.nt-body textarea:focus{outline:3px solid var(--clay);outline-offset:1px;border-color:var(--ink)}
+.nt-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:8px}
+.nt-body .btn{padding:9px 24px}
+.nt-msg{margin:10px 0 0;font-weight:700}.nt-msg:empty{display:none}
+.nt-tell{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+@media(max-width:899px){
+.cnotes{height:64px;width:max-content;margin:-64px 0 0 auto;padding:8px 12px}
+.cnotes:not(.open) .nt-toggle,.cnotes.open .nt-toggle{writing-mode:horizontal-tb;width:auto;min-height:48px;padding:10px 16px;margin-left:auto}
+.cnotes.open .nt-toggle{border-radius:14px 14px 0 0}
+.nt-body{border-top:2px solid var(--ink);border-radius:14px 0 14px 14px;width:min(350px,calc(100vw - 24px));box-shadow:0 8px 24px rgba(20,14,11,.35)}
+}

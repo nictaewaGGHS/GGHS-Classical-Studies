@@ -11,6 +11,7 @@ courseUnit('y12-dr', {
   // The booklets as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y12-dr/', siteName: "Death of the Roman Republic: booklet pages",
   practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
+  examRoom: { id: 'y12-dr', std: 'AS 91203' },   // its external exam practice (exam-room/data.js)
   endpage: true,   // the unit has an End of unit page (end/), shown on the teacher page under Analytics
   pages: [
     { id: 'y12-dr-0-1', url: '0-1/', name: "0.1 Sources and Values" },

@@ -208,6 +208,7 @@
       if (!dirty && !justSent) { const m = unpack(last.answer); boxes.forEach(t => { if (m[t.dataset.q] != null) { t.value = m[t.dataset.q]; grow(t); } }); prog(); }
       if (!justSent) msg(dirty ? 'You have changes you haven’t sent yet. Press Send again to send them.' : 'Sent ' + when(last.time) + (it.length > 1 ? ' (version ' + it.length + ')' : '') + '. Change your answers and send again any time.');
       const fb = it.filter(x => x.mark || x.comment).pop();
+      if (fb && SP.sawFeedback) SP.sawFeedback([fb]);   // no longer new on the home page
       const mw = window.SP_MYWORK || '';
       $('fb').innerHTML = fb ? `<div class="fb"><b>Feedback from your teacher</b><br>${fb.mark ? '<b>Mark:</b> ' + esc(fb.mark) + '<br>' : ''}${esc(fb.comment)}</div>` : (mw ? `<p class="ah" style="margin-top:10px"><a href="${esc(mw)}" target="_top">See all your work on My work →</a></p>` : '');
     } catch (e) {}
