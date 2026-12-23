@@ -5,7 +5,9 @@
      dead: a dead end (the universe stops; go back one step and choose again), end: an ENDINGS id.
    pasta: 1 counts towards the secret ending: the pasta choice in all six chapters, then the Flying Spaghetti Monster.
    REAL = the true Greek and Norse stories shown at the end of each chapter (reals() picks which). Checked against pages.txt.
-   Saved on this device only: the story in progress, the endings found. No server, no marking. */
+   RANKS go up with endings found; BADGES has five. SIDE says which boxes are Greek (G) or Norse (N): a universe is all Greek, or all
+   Norse, when every box in it is. Q = one question on each true story, for the True Believer badge (the secret ending has none).
+   Saved on this device only: the story in progress, endings found, stories met and answered. No server, no marking. */
 (() => {
   const $ = id => document.getElementById(id), me = document.currentScript;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -151,7 +153,7 @@
     layers: { h: N, r: 'No Greek or Viking had a beer volcano. The Norse gods did have parties where the drink never ran out. As for the beer volcano, somebody somewhere may have written that down. Keep looking.', s: 'Your booklet, section 2.5', p: ['2.5', '2-5'] },
     ate: { h: B, r: 'The Greeks. Kronos was told that his own child would overthrow him, so he swallowed them all. For the last one, his wife Rhea gave him a stone in baby clothes. He swallowed that too. The real baby was Zeus.', s: 'Hesiod, Theogony 459–491', p: ['1.8', '1-8'] },
     sickle: { h: B, r: 'The Greeks. Ouranos pushed his children back into the Earth. She made a huge sickle and asked who would help her. Only Kronos, the youngest, was brave enough, and he attacked his father with it.', s: 'Hesiod, Theogony 156–182', p: ['1.8', '1-8'] },
-    talk: { h: N, r: 'Kronos really was told that his own child would overthrow him. Hesiod never says that he tried talking about it. He swallowed five children and a stone.', s: 'Hesiod, Theogony 459–491', p: ['1.8', '1-8'] },
+    talk: { h: N, r: 'The Norse gods had this problem too. They were warned that Loki’s three children would bring disaster. Nobody held a meeting. They threw the serpent into the sea, sent Hel down to rule the dead, and brought up the wolf at home until he got too big. Then they chained him up.', s: 'Snorri Sturluson, Prose Edda 34–35', p: ['2.5', '2-5'] },
     metis: { h: B, r: 'The Greeks. Zeus swallowed his clever wife, Metis, so that no child of hers could overthrow him. Then their daughter Athena came out of his head.', s: 'Your booklet, section 1.8; Hesiod, Theogony 886–926', p: ['1.8', '1-8'] },
     jar: { h: B, r: 'The Greeks. Pandora, the first woman, was made out of earth. When she opened her jar, all the evils flew out into the world, and only Hope stayed inside. People still argue about what that means.', s: 'Your booklet, section 1.6; Hesiod, Works and Days', p: ['1.6', '1-6'] },
     trickster: { h: B, r: 'The Norse. Loki was good-looking, clever and full of tricks, and he lived with the gods. He was the one who brought evil to them.', s: 'Snorri Sturluson, Prose Edda 33', p: ['2.5', '2-5'] },
@@ -177,8 +179,47 @@
     () => [f.bad, f.evil === 'tied' || f.evil === 'loose' ? 'tied' : f.evil === 'plant' && 'plant']
   ][ch]()).filter(Boolean);
 
-  (window.GAMES = window.GAMES || {})['y11-cm'] = { live: () => { const s = load(); return [
-    { k: 'Endings found', v: (s.found || []).length + ' of ' + Object.keys(ENDINGS).length }, { k: 'Universes ended by accident', v: s.oops || 0 }]; } };
+  // ---------- ranks, badges and the True Believer questions
+  const RANKS = [[1, 'Mortal'], [3, 'Titan'], [6, 'Olympian'], [10, 'All-Father'], [14, 'Creator of Everything']];
+  const SIDE = { gap: 'G', meatball: 'G', earth: 'G', ate: 'G', sickle: 'G', metis: 'G', jar: 'G', zeus: 'G', vomit: 'G',
+    ice: 'N', cow: 'N', armpit: 'N', body: 'N', talk: 'N', trickster: 'N', tied: 'N', plant: 'N', shoe: 'N', ragnarok: 'N', tree: 'N', void: 'N' };
+  // story: [name on its button, question, right answer, two wrong ones]. The answers are shuffled on the page.
+  const Q = {
+    gap: ['The first thing of all', 'What does the word Chaos mean in Hesiod’s story?', 'A gap', 'A storm', 'A terrible mess'],
+    ice: ['The first giant', 'What did Ymir come from?', 'Drops of melting ice', 'A crack in a mountain', 'A very large egg'],
+    cow: ['The cow', 'What was Audhumla the cow licking when she found Buri?', 'Salty ice', 'Green grass', 'A giant’s foot'],
+    armpit: ['Ymir’s bad night', 'Where did a man and a woman grow while Ymir was asleep?', 'Under his left arm', 'Inside his skull', 'Between his toes'],
+    body: ['The world made from a giant', 'What did Odin and his brothers use for the sky?', 'Ymir’s skull', 'Ymir’s eyebrows', 'Ymir’s blood'],
+    earth: ['Gaia’s children', 'What was Ouranos?', 'The sky', 'The sea', 'The sun'],
+    ate: ['Kronos and the stone', 'Why did Kronos swallow his children?', 'He was told that one would overthrow him', 'He was told that they were made of food', 'He was hiding them from the giants'],
+    sickle: ['The sickle', 'Who made the huge sickle?', 'The Earth, Gaia', 'The sky, Ouranos', 'The youngest, Kronos'],
+    talk: ['Loki’s children', 'What did the gods do with the serpent?', 'They threw it into the sea', 'They chained it to a rock', 'They sent it to rule the dead'],
+    metis: ['Zeus and Metis', 'Where did Athena come from?', 'Zeus’s head', 'Zeus’s stomach', 'The sea'],
+    jar: ['Pandora’s jar', 'What stayed inside the jar?', 'Hope', 'Old age', 'Fire'],
+    trickster: ['The trickster', 'Who brought evil to the Norse gods?', 'Loki', 'Baldur', 'Buri'],
+    tied: ['Loki tied up', 'What happens when the poison hits Loki?', 'There is an earthquake', 'There is a flood', 'The sun goes out'],
+    plant: ['The small plant', 'Why didn’t Frigg ask the mistletoe to promise?', 'She thought it was too young', 'She thought it was dead', 'It ran away'],
+    zeus: ['The war with the Titans', 'Who helped Zeus to win?', 'Giants with a hundred hands each', 'Wolves that could swallow the sun', 'His father, Kronos'],
+    shoe: ['Vidar’s shoe', 'What is Vidar’s shoe made from?', 'Scraps of leather that people threw away', 'Dead people’s fingernails', 'The skin of a giant'],
+    ragnarok: ['Ragnarok', 'The Norse gods know that they will lose. What do they do?', 'They fight anyway', 'They hide in a wood', 'They ask the giants for peace'],
+    tree: ['Lif and Lifthrasir', 'Who were Lif and Lifthrasir?', 'Two people who live through Ragnarok', 'Two wolves who chase the sun and moon', 'Two of Odin’s brothers'],
+    vomit: ['Kronos brings them back', 'What did Kronos bring up first?', 'The stone', 'Zeus', 'All five children at once'],
+    void: ['Nothing again', 'In one version, what is left after Ragnarok?', 'A dark, empty gap', 'A huge wall of ice', 'Odin, all by himself']
+  };
+  const QS = Object.keys(Q), has = (s, k, x) => (s[k] || []).includes(x);
+  const answered = s => QS.filter(k => has(s, 'right', k)).length;
+  const rank = s => RANKS.filter(r => (s.found || []).length >= r[0]).map(r => r[1]).pop() || 'Nobody yet';
+  const BADGES = [
+    { i: '🏛', n: 'Very Greek', d: 'Make a universe where every true story you meet is Greek.', got: s => s.greek },
+    { i: '🪓', n: 'Proper Viking', d: 'Make a universe where every true story you meet is Norse.', got: s => s.norse },
+    { i: '🍝', n: ENDINGS.fsm, d: 'You found the secret ending.', secret: 1, got: s => has(s, 'found', 'fsm') },
+    { i: '💥', n: 'Oops', d: 'End the universe by accident five times.', got: s => s.oops >= 5, far: s => Math.min(5, s.oops || 0) + ' of 5' },
+    { i: '📜', n: 'True Believer', d: 'Meet every true story and answer a question on each one.', gold: 1, got: s => answered(s) === QS.length, far: s => answered(s) + ' of ' + QS.length }
+  ];
+  const badges = s => BADGES.filter(b => b.got(s)).map(b => b.n);
+
+  (window.GAMES = window.GAMES || {})['y11-cm'] = { live: () => { const s = load(); return [{ k: 'Rank', v: rank(s) },
+    { k: 'Endings found', v: (s.found || []).length + ' of ' + Object.keys(ENDINGS).length }, { k: 'Badges', v: badges(s).length + ' of ' + BADGES.length }]; } };
   if (me && me.hasAttribute('data-live')) return;   // on the year page: only the lines on the game button
 
   document.head.insertAdjacentHTML('beforeend', `<style>
@@ -197,6 +238,11 @@
   .lz-real{background:#f3ecdc;border-left:5px solid #cf7a3c;border-radius:10px;padding:12px 16px;font-size:17px;margin:0 0 12px}.lz-real b{display:block;margin-bottom:3px}.lz-real small{display:block;color:#5a4636;font-size:14px;margin-top:4px}.lz-real ul{margin:8px 0 0;padding-left:22px}
   .lz-myth{font:20px/1.6 Georgia,serif}.lz-myth h2{text-align:center;font-size:32px}
   .lz-ends{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;list-style:none;margin:8px 0 0;padding:0}.lz-ends li{padding:10px 12px;border-radius:10px;background:#f3ecdc;border:2px solid #cf7a3c;font-weight:700;font-size:16px}.lz-ends li.no{background:none;border:2px dashed #d9c9b0;color:#6d5a4a;font-weight:400}
+  .lz-news{background:#140e0b;color:#f3ecdc;border-radius:10px;padding:10px 14px;font-weight:700}
+  .lz-ranks{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 14px;padding:0}.lz-ranks li{padding:8px 14px;border-radius:999px;border:2px dashed #d9c9b0;color:#6d5a4a;font-size:16px}.lz-ranks li.on{border:2px solid #cf7a3c;background:#f3ecdc;color:#140e0b}.lz-ranks li.me{background:#cf7a3c;font-weight:700}
+  .lz-badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;list-style:none;margin:0;padding:0}.lz-badges li{border:2px dashed #d9c9b0;border-radius:12px;padding:12px 14px;color:#6d5a4a;font-size:16px}.lz-badges li b,.lz-badges li i{display:block;font-style:normal}.lz-badges li i{font-size:30px;line-height:1.2;filter:grayscale(1);opacity:.45}.lz-badges li.on{border:2px solid #cf7a3c;background:#f3ecdc;color:#140e0b}.lz-badges li.on.gold{background:#f7d774;border-color:#a87a10}.lz-badges li.on i{filter:none;opacity:1}.lz-badges small{display:block;font-size:14px;font-weight:700;margin-top:4px}
+  .lz-truth{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-top:8px}.lz-truth button,.lz-truth span{font:700 16px/1.3 Arial,sans-serif;text-align:left;padding:10px 12px;border-radius:10px;border:2px solid #140e0b;background:#fff;color:#140e0b}.lz-truth button{cursor:pointer}.lz-truth button:hover{background:#f3ecdc}.lz-truth span{border:2px solid #cf7a3c;background:#f3ecdc}.lz-truth span.no{border:2px dashed #d9c9b0;background:none;color:#6d5a4a;font-weight:400}
+  .lz-quiz{border:2px solid #cf7a3c;border-radius:12px;padding:14px 16px;margin:0 0 12px}.lz-quiz h3{font:23px/1.25 Georgia,serif;margin:0 0 10px;outline:0}
   .lz-small{font-size:15px;color:#5a4636}.lz-link{background:none;border:0;padding:0;font:15px Arial,sans-serif;color:#8a3d18;text-decoration:underline;cursor:pointer}
   @media(max-width:700px){.lz-top{flex-direction:column;gap:10px}.lz-top>svg{width:min(210px,70%);align-self:center}}
   @media print{header.top,.lz-back,.lz-wrap>h1,.lz-wrap>.eyebrow,.lz-bar,.lz-card:not(.lz-myth),.noprint{display:none!important}body,.lz-myth{background:#fff!important;border:0}}
@@ -253,7 +299,7 @@
   }
 
   // ---------- the story in progress: S.at = which choice, S.f = what the story remembers, S.log = [chapter, line], S.now = the outcome on screen
-  let saved, S, focusNext = false;
+  let saved, S, focusNext = false, view = false, quiz = null;   // view = looking at the badges in the middle of a story; quiz = the question that is open
   const save = () => { saved.run = S; try { localStorage.setItem(KEY(), JSON.stringify(saved)); } catch (e) {} };
   const begin = () => { S = { at: 0, f: { pasta: 0 }, log: [], now: null, open: true }; };
   const pick = l => { const fresh = l.every(o => o.end) ? l.filter(o => !(saved.found || []).includes(o.end)) : []; l = fresh.length ? fresh : l; return l[Math.floor(Math.random() * l.length)]; };   // when every result is an ending, ones not found yet come first
@@ -274,24 +320,58 @@
     S.now = now;
   }
 
+  // every box in the story so far (the ending's too, once there is one)
+  const met = () => { const last = S.now && S.now.end, done = last || (S.now && S.now.real) ? NODES[S.at].ch + (last ? 0 : 1) : NODES[S.at].ch;
+    return [0, 1, 2, 3, 4].filter(c => c < done).flatMap(c => reals(c, S.f)).concat(last ? reals(5, S.f, last) : []); };
+  function tally() {
+    const m = met(); saved.seen = [...new Set((saved.seen || []).concat(m, (saved.found || []).map(e => ENDREAL[e])))];
+    if (S.now && S.now.end) { if (m.every(k => SIDE[k] === 'G')) saved.greek = 1; if (m.every(k => SIDE[k] === 'N')) saved.norse = 1; }
+  }
+  // do something, then say which rank or badges it earned
+  const earn = fn => { const b0 = badges(saved), r0 = rank(saved); fn(); tally();
+    return [rank(saved) !== r0 && 'Your new rank: ' + rank(saved)].concat(badges(saved).filter(b => !b0.includes(b)).map(b => 'New badge: ' + BADGES.find(x => x.n === b).i + ' ' + b)).filter(Boolean); };
+  const mix = l => { l = l.slice(); for (let i = l.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [l[i], l[j]] = [l[j], l[i]]; } return l; };
+  const ask = k => { quiz = { k, mix: mix([2, 3, 4]), said: '', done: false, show: false, news: [] }; };
+  const waiting = () => QS.filter(k => has(saved, 'seen', k) && !has(saved, 'right', k));
+
   const total = Object.keys(ENDINGS).length;
   const title = () => ({ gap: 'In the Beginning, There Was a Gap', ice: 'In the Beginning, There Was a Puddle', pasta: 'In the Beginning, There Was Lasagne' }[S.f.world]);
   const paras = () => CHAPTERS.map((_, c) => S.log.filter(l => l[0] === c).map(l => l[1]).join(' ')).filter(Boolean);
   const realBox = k => { const r = REAL[k]; return `<div class="lz-real"><b>${esc(r.h)}</b>${esc(r.r)}${r.q ? `<ul>${r.q.map(q => `<li>${esc(q)}</li>`).join('')}</ul>` : ''}<small>${esc(r.s)}${r.p ? ` · <a href="../${r.p[1]}/" target="_blank">Read section ${r.p[0]}</a>` : ''}</small></div>`; };
-  const bar = () => `<div class="lz-bar"><span>Chapter <b>${NODES[S.at].ch + 1}</b> of 6: ${CHAPTERS[NODES[S.at].ch]}</span><span>Endings found: <b>${(saved.found || []).length}</b> of ${total}</span><span>Universes ended by accident: <b>${saved.oops || 0}</b></span></div>`;
+  const bar = () => `<div class="lz-bar"><span>Chapter <b>${NODES[S.at].ch + 1}</b> of 6: ${CHAPTERS[NODES[S.at].ch]}</span><span>Rank: <b>${rank(saved)}</b></span><span>Endings found: <b>${(saved.found || []).length}</b> of ${total}</span><span>Accidents: <b>${saved.oops || 0}</b></span></div>`;
   const shelf = () => `<section class="lz-card"><h2>Your endings</h2><ul class="lz-ends">${Object.keys(ENDINGS).map(k => (saved.found || []).includes(k) ? `<li>${esc(ENDINGS[k])}</li>` : `<li class="no">${k === 'fsm' ? 'A secret one. It smells of garlic.' : 'Not found yet'}</li>`).join('')}</ul></section>`;
-  const soFar = () => S.log.length ? `<section class="lz-card"><h2>Your myth so far</h2>${paras().map(p => `<p class="lz-tell">${esc(p)}</p>`).join('')}<button class="lz-link" data-do="restart">Start a new universe</button></section>` : '';
+  const newsBox = l => (l || []).map(x => `<p class="lz-news">${esc(x)}</p>`).join('');
+  function quizBox() {
+    if (!quiz) return '';
+    const q = Q[quiz.k], next = waiting()[0];
+    return `<div class="lz-quiz" id="lz-quiz"><h3 tabindex="-1">${esc(q[1])}</h3>${quiz.done
+      ? `<p><b>Yes: ${esc(q[2])}.</b></p>${newsBox(quiz.news)}${next ? `<button class="lz-go" data-q="${next}">Next question</button>` : ''}<button class="lz-go alt" data-do="shut">Close</button>`
+      : `${quiz.said ? `<p aria-live="polite">${esc(quiz.said)}</p>` : ''}<div class="lz-btns">${quiz.mix.map(i => `<button data-ans="${i}">${esc(q[i])}</button>`).join('')}</div><p style="margin:12px 0 0">${quiz.show ? '' : '<button class="lz-link" data-do="again">Show me the story again</button> · '}<button class="lz-link" data-do="shut">Close</button></p>`}</div>${quiz.show && !quiz.done ? realBox(quiz.k) : ''}`;
+  }
+  function trophies() {
+    const n = (saved.found || []).length, r = rank(saved), up = RANKS.find(x => x[0] > n);
+    return `<section class="lz-card" id="lz-prizes"><h2 tabindex="-1">Your rank: ${esc(r)}</h2>
+      <ul class="lz-ranks">${RANKS.map(x => `<li class="${x[1] === r ? 'on me' : n >= x[0] ? 'on' : ''}">${esc(x[1])} · ${x[0]}</li>`).join('')}</ul>
+      <p>${up ? `You have found ${n} of ${total} endings. ${up[0] - n} more and you will be ${up[1] === 'Creator of Everything' ? 'the' : up[1] === 'Olympian' || up[1] === 'All-Father' ? 'an' : 'a'} ${esc(up[1])}.` : 'You have found every ending there is.'}</p>
+      <ul class="lz-badges">${BADGES.map(b => { const on = b.got(saved); return b.secret && !on ? '<li><i>❔</i><b>???</b>A secret badge.</li>' : `<li class="${on ? 'on' : ''}${b.gold ? ' gold' : ''}"><i>${b.i}</i><b>${esc(b.n)}</b>${esc(b.d)}${!on && b.far ? `<small>${b.far(saved)}</small>` : ''}</li>`; }).join('')}</ul></section>
+      <section class="lz-card" id="lz-truth"><h2>True stories</h2><p>These are the ones that people really told. When you have met one in the game, answer its question. Get all ${QS.length} for the gold badge.</p>${quizBox()}
+      <div class="lz-truth">${QS.map(k => has(saved, 'right', k) ? `<span>✓ ${esc(Q[k][0])}</span>` : has(saved, 'seen', k) ? `<button data-q="${k}">${esc(Q[k][0])}</button>` : '<span class="no">Not met yet</span>').join('')}</div></section>` + shelf();
+  }
+  const prizeLink = () => `<button class="lz-link" data-do="prizes">My rank and badges${waiting().length ? ' (' + waiting().length + (waiting().length === 1 ? ' question' : ' questions') + ' waiting)' : ''}</button>`;
+  const soFar = () => `<section class="lz-card">${S.log.length ? `<h2>Your myth so far</h2>${paras().map(p => `<p class="lz-tell">${esc(p)}</p>`).join('')}` : ''}${prizeLink()}${S.log.length ? ' · <button class="lz-link" data-do="restart">Start a new universe</button>' : ''}</section>`;
 
   function paint() {
     const el = $('lz-game'), n = NODES[S.at], w = S.now; let h;
-    if (S.open) h = `<section class="lz-card"><div class="lz-top"><div><h2 tabindex="-1">You are about to create the universe</h2><p class="lz-tell">Nobody has shown you how. Choose what happens. The story remembers what you did, and so do your children.</p><p>Six chapters, ${total} endings. Sometimes fate decides.</p><button class="lz-go" data-do="open">Begin</button></div>${picture({})}</div></section>` + ((saved.found || []).length ? shelf() : '');
-    else if (w && w.end) h = bar() + `<section class="lz-card"><div class="lz-top"><div><p class="lz-small"><b>${w.end === 'fsm' ? 'The secret ending' : 'The end'}${w.isNew ? ' · new!' : ''}</b></p><h2 tabindex="-1">${esc(w.t)}</h2><p class="lz-tell">${esc(w.x)}</p>${w.luck ? '<p class="lz-fate">Fate decided that. It could have gone another way.</p>' : ''}<button class="lz-go" data-do="restart">Make another universe</button></div>${picture(S.f, w.end)}</div>${w.real.map(realBox).join('')}</section>
-      <section class="lz-card lz-myth"><h2>${esc(title())}</h2>${paras().map(p => `<p>${esc(p)}</p>`).join('')}<p style="text-align:center">The End</p><div class="noprint"><button class="lz-go alt" data-do="print">Print my myth</button><button class="lz-go alt" data-do="copy">Copy my myth</button> <span id="lz-said" aria-live="polite"></span></div></section>` + shelf();
-    else if (w) h = bar() + `<section class="lz-card"><div class="lz-top"><div><h2 tabindex="-1">${esc(w.t)}</h2><p class="lz-tell">${esc(w.x)}</p>${w.luck ? '<p class="lz-fate">Fate decided that. It could have gone another way.</p>' : ''}${w.dead ? '<p><b>That universe is over. Go back one step.</b></p>' : ''}${w.real ? '' : `<button class="lz-go" data-do="next">${w.dead ? 'Go back' : 'Next'}</button>`}</div>${picture(S.f)}</div>${w.real ? w.real.map(realBox).join('') + `<button class="lz-go" data-do="next">On to chapter ${n.ch + 2}</button>` : ''}</section>` + soFar();
+    if (view) h = `<p><button class="lz-go" data-do="back">Back to the story</button></p>` + trophies();
+    else if (S.open) h = `<section class="lz-card"><div class="lz-top"><div><h2 tabindex="-1">You are about to create the universe</h2><p class="lz-tell">Nobody has shown you how. Choose what happens. The story remembers what you did, and so do your children.</p><p>Six chapters, ${total} endings. Sometimes fate decides.</p><button class="lz-go" data-do="open">Begin</button></div>${picture({})}</div></section>` + ((saved.found || []).length || saved.oops ? trophies() : '');
+    else if (w && w.end) h = bar() + `<section class="lz-card"><div class="lz-top"><div><p class="lz-small"><b>${w.end === 'fsm' ? 'The secret ending' : 'The end'}${w.isNew ? ' · new!' : ''}</b></p><h2 tabindex="-1">${esc(w.t)}</h2><p class="lz-tell">${esc(w.x)}</p>${w.luck ? '<p class="lz-fate">Fate decided that. It could have gone another way.</p>' : ''}${newsBox(w.news)}<button class="lz-go" data-do="restart">Make another universe</button></div>${picture(S.f, w.end)}</div>${w.real.map(realBox).join('')}</section>
+      <section class="lz-card lz-myth"><h2>${esc(title())}</h2>${paras().map(p => `<p>${esc(p)}</p>`).join('')}<p style="text-align:center">The End</p><div class="noprint"><button class="lz-go alt" data-do="print">Print my myth</button><button class="lz-go alt" data-do="copy">Copy my myth</button> <span id="lz-said" aria-live="polite"></span></div></section>` + trophies();
+    else if (w) h = bar() + `<section class="lz-card"><div class="lz-top"><div><h2 tabindex="-1">${esc(w.t)}</h2><p class="lz-tell">${esc(w.x)}</p>${w.luck ? '<p class="lz-fate">Fate decided that. It could have gone another way.</p>' : ''}${w.dead ? '<p><b>That universe is over. Go back one step.</b></p>' : ''}${newsBox(w.news)}${w.real ? '' : `<button class="lz-go" data-do="next">${w.dead ? 'Go back' : 'Next'}</button>`}</div>${picture(S.f)}</div>${w.real ? w.real.map(realBox).join('') + `<button class="lz-go" data-do="next">On to chapter ${n.ch + 2}</button>` : ''}</section>` + soFar();
     else { const a = n.ask(S.f);
       h = bar() + `<section class="lz-card"><div class="lz-top"><div><h2 tabindex="-1">${esc(a[0])}</h2>${a[1].split('\n').map(x => `<p class="lz-tell">${esc(x)}</p>`).join('')}<div class="lz-btns">${n.opts.map((o, i) => `<button data-a="${i}">${esc(typeof o[0] === 'function' ? o[0](S.f) : o[0])}</button>`).join('')}</div></div>${picture(S.f)}</div></section>` + soFar(); }
     el.classList.remove('lz-moved'); el.innerHTML = h;
-    if (focusNext) { el.querySelector('h2').focus({ preventScroll: true }); if (el.getBoundingClientRect().top < 0) el.scrollIntoView(); }
+    if (focusNext === 'quiz') { const q = el.querySelector('#lz-quiz h3') || el.querySelector('#lz-truth'); if (q.tabIndex === -1 && q.tagName === 'H3') q.focus({ preventScroll: true }); const y = q.getBoundingClientRect(); if (y.top < 0 || y.top > innerHeight - 260) q.scrollIntoView({ block: 'center' }); }
+    else if (focusNext) { el.querySelector('h2').focus({ preventScroll: true }); if (el.getBoundingClientRect().top < 0) el.scrollIntoView(); }
   }
 
   // No choice may look different before a click, so the hover colour only comes on once the mouse has really moved.
@@ -301,21 +381,30 @@
   $('lz-game').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     const d = b.dataset.do;
-    if (b.dataset.a != null && !S.now && !S.open) choose(+b.dataset.a);
+    let where = true;
+    if (b.dataset.q) { ask(b.dataset.q); where = 'quiz'; }
+    else if (b.dataset.ans && quiz) { where = 'quiz';
+      if (b.dataset.ans === '2') { quiz.done = true; quiz.news = earn(() => { saved.right = [...new Set((saved.right || []).concat(quiz.k))]; }); }
+      else quiz.said = `Not “${Q[quiz.k][+b.dataset.ans]}”. Have another go.`; }
+    else if (d === 'shut') { quiz = null; where = 'quiz'; }
+    else if (d === 'again') { quiz.show = true; where = 'quiz'; }
+    else if (d === 'prizes') { view = true; quiz = null; }
+    else if (d === 'back') { view = false; quiz = null; }
+    else if (b.dataset.a != null && !S.now && !S.open) { const news = earn(() => choose(+b.dataset.a)); S.now.news = news; }
     else if (d === 'open') S.open = false;
     else if (d === 'next') { if (!S.now.dead) S.at++; S.now = null; }
-    else if (d === 'restart') { begin(); S.open = false; }
+    else if (d === 'restart') { begin(); S.open = false; quiz = null; }
     else if (d === 'print') { window.print(); return; }
     else if (d === 'copy') { const t = title() + '\n\n' + paras().join('\n\n') + '\n\nThe End';
       const old = () => { const a = document.createElement('textarea'); a.value = t; document.body.append(a); a.select(); const ok = document.execCommand('copy'); a.remove(); return ok ? Promise.resolve() : Promise.reject(); };
       (navigator.clipboard ? navigator.clipboard.writeText(t).catch(old) : old()).then(() => { $('lz-said').textContent = 'Copied. Paste it anywhere.'; }, () => { $('lz-said').textContent = 'That didn’t work. Select the story and copy it.'; }); return; }
     else return;
-    save(); focusNext = true; paint();
+    save(); focusNext = where; paint();
   });
 
   let owner = null;
-  function open() { owner = KEY(); saved = load(); if (saved.run && NODES[saved.run.at] && saved.run.f) S = saved.run; else begin(); focusNext = false; paint(); }
+  function open() { owner = KEY(); saved = load(); if (saved.run && NODES[saved.run.at] && saved.run.f) S = saved.run; else begin(); view = false; quiz = null; tally(); focusNext = false; paint(); }
   open();
   if (window.SP && SP.ready) SP.ready.push(() => { if (KEY() !== owner) open(); });   // signed in as someone else
-  window.LZ = { picture, NODES, ENDINGS, REAL, ENDREAL, reals, LOSE, WIN, chance };   // for the test
+  window.LZ = { picture, Q, SIDE, BADGES, NODES, ENDINGS, REAL, ENDREAL, reals, LOSE, WIN, chance };   // for the test
 })();
