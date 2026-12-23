@@ -133,9 +133,11 @@
     const links = a => `<p class="tklinks">${a.map(url => { const pg = u.pages.find(p => p.url === url); return `<button class="pglink" data-url="${esc(url)}">Read ${esc(pg.name)}</button>`; }).join('')}</p>`;
     const cols = a => `<div class="tkcols">${a.map((c, i) => `<section><h3>${G[i]}</h3>${c}</section>`).join('')}</div>`;
     const fold = (id, t, html) => `<details class="card tkfold" id="${id}"><summary>${t}</summary>${html}</details>`;
-    return `<section class="card" id="c-task"><h2>The task</h2>
+    // draft: words Claude wrote that Nic has not checked yet; a note at the top says so until that line is taken out of tasks.js.
+    return `<section class="card" id="c-task"><h2>The task${x.draft ? ' <span class="ph">Draft</span>' : ''}</h2>
+        ${x.draft ? `<div class="tkbox"><p><b>Draft for Nic to check.</b> ${esc(x.draft)}</p></div>` : ''}
         <p class="msg">${esc(x.standard)} · ${esc(x.level)}</p>
-        <p class="lede"><b>${esc(x.lead)}</b></p>${ps(x.task)}
+        <p class="lede"><b>${esc(x.lead)}</b></p>${ps(x.task)}${x.exam ? `<p>${esc(x.exam)}</p>` : ''}
         ${x.ideas ? `<div class="tkbox"><h3>${esc(x.ideasName)}</h3>${ul(x.ideas)}</div>` : ''}${x.thinking ? `<div class="tkbox"><h3>${esc(x.thinkingName || 'Thinking sociologically')}</h3>${ps(x.thinking)}</div>` : ''}
         <div class="row"><button class="btn alt" id="todoc">Go to my Doc ↓</button></div></section>
       <section class="card" id="c-prompts"><h2>Question prompts</h2>
@@ -144,16 +146,26 @@
         <div class="tkgrid">${st.parts.map(p => `<section><h3>${esc(p.name)}</h3>${p.about ? `<p>${esc(p.about)}</p>` : ''}${p.groups.map(([h, qs]) => (h ? `<p class="grp">${esc(h)}</p>` : '') + ul(qs)).join('')}${links(p.pages)}</section>`).join('')}</div>`).join('')}
         ${x.sources ? `<div class="tkbox"><h3>Key sources</h3>${ul(x.sources)}</div>` : ''}</section>
       ${fold('c-sched', 'Assessment schedule: how it is marked', cols(x.criteria.map((c, i) => `<p><b>${esc(c)}</b></p>` + x.schedule.map(r => ul(r[i])).join(''))))}
-      ${fold('c-exem', 'Exemplar: what each grade looks like', cols(x.exemplar.map(ps)))}`;
+      ${fold('c-exem', 'Exemplar: what each grade looks like', (x.exemplarNote ? `<p>${esc(x.exemplarNote)}</p>` : '') + cols(x.exemplar.map(ps)))}`;
+  }
+  // The exam's themes and past questions. Used by an exam unit, and by a unit with an optional exam.
+  function examPapers(x) {
+    return `<p><b>The four themes</b></p><ul>${x.themes.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+      <p style="margin-top:14px"><b>Past exam questions</b> (practise planning an answer to one from each paper)</p>
+      ${x.papers.map(p => `<details style="margin-top:6px"><summary>${esc(p.name)}</summary><ol>${p.qs.map(q => `<li>${esc(q)}</li>`).join('')}</ol></details>`).join('')}`;
+  }
+  // optExam: { from: a unit with examInfo, name, about }. An extra external exam that only some students sit, shown under the Doc.
+  function cardOptExam(u) {
+    const o = u.optExam; if (!o) return '';
+    const x = Object.values(window.COURSES).flatMap(c => c.units).find(v => v.id === o.from).examInfo;
+    return `<section class="card exam" id="c-optexam"><h2>Optional exam: ${esc(o.name)}</h2>${o.about.map(p => `<p>${esc(p)}</p>`).join('')}${examPapers(x)}</section>`;
   }
   // Exam unit with examInfo (themes + past papers) in its tasks.js: what the exam asks, for practice. Nothing is sent.
   function cardExam(u) {
     const x = u.examInfo;
     return `<section class="card exam" id="c-doc"><h2>Exam unit</h2>
       <p>${esc(u.name)} is assessed in the external exam, so there is no assessment Doc. In the exam you choose ONE question. Your short answers in Coursework build the evidence you will use.</p>
-      <p><b>The four themes</b></p><ul>${x.themes.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
-      <p style="margin-top:14px"><b>Past exam questions</b> (practise planning an answer to one from each paper)</p>
-      ${x.papers.map(p => `<details style="margin-top:6px"><summary>${esc(p.name)}</summary><ol>${p.qs.map(q => `<li>${esc(q)}</li>`).join('')}</ol></details>`).join('')}
+      ${examPapers(x)}
     </section>`;
   }
   function cardMcq(u) {
@@ -520,7 +532,7 @@
     const U = C.units[ui[cur]], u = viewUnit(U);
     const topic = U.options && u && u.opt, pt = partOf(U);
     const own = !U.options && U.site, ptask = own && part[U.id] === 'tasks';
-    $('unit').innerHTML = (U.options ? partTabs(U) : own ? pageTabs(U) : '') + (!u ? chooseHtml(U) : own ? (ptask ? cardTask(u) + cardDoc(u) : trackCard(u) + cardPage(u))
+    $('unit').innerHTML = (U.options ? partTabs(U) : own ? pageTabs(U) : '') + (!u ? chooseHtml(U) : own ? (ptask ? cardTask(u) + cardDoc(u) + cardOptExam(u) : trackCard(u) + cardPage(u))
       : !topic ? unitHtml(u) : pt === 'assess' ? trackCard(u) + cardMinis(u) + cardDoc(u) : endBits(u) + cardPage(u));
     $('unit').onclick = e => {
       if (e.target.id === 'todoc') { $('c-doc').scrollIntoView({ block: 'start' }); return; }

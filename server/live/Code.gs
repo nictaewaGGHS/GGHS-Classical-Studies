@@ -1,4 +1,4 @@
-// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page, card pictures, End of unit and the Roman Religion assessment. ../Code.gs also has the class lists and gradebook, which
+// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page, card pictures, End of unit and the Year 11 and Year 12 assessments. ../Code.gs also has the class lists and gradebook, which
 // are waiting for Nic. When ../Code.gs is deployed, delete this copy.
 // Stupid Pots: answers server (Google Apps Script; writes to the "Stupid Pots answers" Sheet)
 // Deploy > New deployment > Web app > Execute as: Me > Who has access: Anyone
@@ -27,7 +27,11 @@ const ASSESS = {
   'y11-ss': { course: 'Year 11', unit: 'Spartan Society', title: 'Spartan Society internal assessment', due: '' },
   'y11-cm': { course: 'Year 11', unit: 'Creation Myth', title: 'Creation Myth internal assessment', due: '' },
   'y11-gm': { course: 'Year 11', unit: 'Gender and Myth', title: 'Gender and Myth internal assessment', due: '' },
-  // Year 12
+  // Year 12: one Doc each with a Task tab and tabs to work in, like Year 11. The ids without a 2 are the old placeholder Docs; no page offers them now (since 23 Dec 2026).
+  'y12-gr2': { course: 'Year 12', unit: 'Greek Religion', part: 'assessment', title: 'Greek Religion assessment: examine sociological theories', tpl: '1LnBWVvE06rFqla5mNK6GZYw7Np08bAdslx92pUf4P6E', due: '' },
+  'y12-dv2': { course: 'Year 12', unit: 'Deviance', part: 'assessment', title: 'Deviance assessment: examine a social process', tpl: '1XNjH-pIib9cQ97Y0htvkXPTX4PNhdTvYcwjIgyRoaN4', due: '' },
+  'y12-il2': { course: 'Year 12', unit: 'Iliad vs Troy', part: 'assessment', title: 'Iliad vs Troy assessment: Homeric epic and modern media', tpl: '1mZ5Hi0nbVOxv9Gj0VBNz6eEVAu6aNVWyVfmZpqHPBH0', due: '' },
+  'y12-dr2': { course: 'Year 12', unit: 'Death of the Roman Republic', part: 'assessment', title: 'Death of the Roman Republic assessment: the Battle of Actium', tpl: '1Sk52LicuXi4jNOovXD5ksIeOKzLO899XtIH3LM7Xs9c', due: '' },
   'y12-gr': { course: 'Year 12', unit: 'Greek Religion', title: 'Greek Religion internal assessment', due: '' },
   'y12-dv': { course: 'Year 12', unit: 'Deviance', title: 'Deviance internal assessment', due: '' },
   'y12-il': { course: 'Year 12', unit: 'Iliad vs Troy', title: 'Iliad vs Troy internal assessment', due: '' },
@@ -55,7 +59,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit and Year 11 assessments with tabs.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11 and Year 12 assessments with tabs.');
 }
 
 function doPost(e) {
