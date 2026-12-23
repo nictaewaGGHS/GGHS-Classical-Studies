@@ -50,7 +50,7 @@
       <article class="sec" id="unit"><div class="sh"><h3>Part 2: Looking at the unit</h3></div>
         <p class="eu-who"><b>Who can read this:</b> your teacher. Nobody else in the class can see it. You choose whether your name is on it.</p>
         <p id="eu-hq"><b>What helped you learn most?</b> Tap as many as you like.</p>
-        <div class="eu-taps" role="group" aria-labelledby="eu-hq">${Object.keys(HELPED).filter(h => h !== 'games' || UP.games).map(h => `<label><input type="checkbox" data-h="${h}"${S.v.helped.indexOf(h) >= 0 ? ' checked' : ''}><span>${HELPED[h]}</span></label>`).join('')}</div>
+        <div class="eu-taps" role="group" aria-labelledby="eu-hq">${Object.keys(HELPED).map(h => `<label><input type="checkbox" data-h="${h}"${S.v.helped.indexOf(h) >= 0 ? ' checked' : ''}><span>${HELPED[h]}</span></label>`).join('')}</div>
         ${area('v', 'dragged', 'What dragged, or lost you?')}
         ${area('v', 'change', 'One thing to change for next year')}
         <label class="eu-hide"><input type="checkbox" id="eu-hide"${S.v.hide ? ' checked' : ''}><span>Don’t show my name on part 2<small>Your teacher will see your answers without your name. In a small class they may still guess who wrote it, so only write what you are happy for them to read.</small></span></label>

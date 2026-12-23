@@ -13,7 +13,8 @@ import hashlib, html, json, random, re, sys, unicodedata
 from pathlib import Path
 
 V = 16  # bump to refresh unit-pages.css / unit-pages.js in browsers
-EV = 2   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
+EV = 3   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
+MINIGAMES = False  # the @minigame buttons on section pages. Off since 23 Dec 2026, when the games moved to the Games page (games/); True and a rebuild brings them back
 GV = 17  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
 
 
@@ -66,7 +67,9 @@ def parse(text):
             unit.setdefault('keylines', []).append(line); continue
         if line.startswith('@minigame '):  # section | address, from the unit folder | name | one line about it
             f = [x.strip() for x in line[10:].split('|')]
-            unit.setdefault('minigames', {})[f[0]] = f[1:]; continue
+            if MINIGAMES:
+                unit.setdefault('minigames', {})[f[0]] = f[1:]
+            continue
         if line.strip() == '@endpage':  # an End of unit page (reflection + unit review) in the folder end/
             unit['endpage'] = True; continue
         if line.startswith('@endpart '):  # name | first-last section: rate parts instead of sections (units with many sections)
@@ -577,8 +580,7 @@ def end_write(folder, unit, secs, meta, depth, nav, cm='', nodes='', task='Page 
     up, root = '../' * depth, Path(__file__).resolve().parents[2]
     year = unit['id'].split('-')[0]
     last = json.loads((root / 'units' / 'menus.json').read_text(encoding='utf-8'))[year][-1]['id'] == unit['id']   # no next unit to carry a goal into
-    course = re.search(r"\n    " + year + r": \{.*?\n    \}", (root / 'courses.js').read_text(encoding='utf-8'), re.S)[0]
-    data = dict(meta, page=None, deep=True, secs=secs, task=task, last=last, games='games: [' in course)
+    data = dict(meta, page=None, deep=True, secs=secs, task=task, last=last)
     t = tail(unit, depth, unit['id'], data)
     t = t.replace(f'unit-pages.js?v={V}"', f'unit-pages.js?v={V}&amp;e={EV}"') if cm else re.sub(r'<script src="[^"]*unit-pages\.js[^\n]*\n', '', t)
     page = (head(f'End of unit · {unit["name"]}', depth, unit, f'<link rel="stylesheet" href="{up}units/end-of-unit.css?v={EV}">')

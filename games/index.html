@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=2"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Games · GGHS Classics</title>
+<link rel="stylesheet" href="../common.css?v=17">
+<style>
+main{max-width:1120px;padding-top:28px}
+.lead{margin:0 0 20px;font:21px/1.5 Georgia,serif}
+.gms{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.gm{display:flex;flex-direction:column;overflow:hidden;border:3px solid #140e0b;border-radius:14px;background:#fffaf2;color:#140e0b;text-decoration:none;transition:transform .15s}
+.gm:hover,.gm:focus-visible{transform:translateY(-3px);border-color:#cf7a3c}
+.gm:focus-visible{outline:3px solid #cf7a3c;outline-offset:2px}
+.gm img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;border-bottom:3px solid #140e0b}
+.gm div{padding:14px 18px 18px}
+.gm h2{margin:0 0 4px;font:400 25px/1.2 Georgia,serif}
+.gm p{margin:0;font-size:17px;line-height:1.45}
+.gm .with{margin:0 0 6px;font-size:15px;font-weight:700;color:#8a4a1c}
+.gm .live{margin-top:10px;padding-top:8px;border-top:1px solid #e6dccb;font-size:16px}
+.gm .live b{color:#8a4a1c}
+@media(prefers-reduced-motion:reduce){.gm{transition:none}}
+</style>
+</head><body>
+<header class="top"><div><h1><a href="../" style="color:inherit;text-decoration:none">GGHS <b>Classics</b></a> · Games</h1><div class="sub"><a href="../">← Home</a></div></div><div id="spauth"></div></header>
+<main>
+<p class="lead">Any year can play any game. The story games save as you go, on the computer you are using.</p>
+<div class="gms" id="gms"></div>
+</main>
+<script>window.SP_MYWORK = '../my-work/';</script>
+<script src="../stupid-pots/lms.js?v=10"></script>
+<script src="list.js?v=1"></script>
+<script>
+(() => {
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const L = window.GAME_LIST, box = document.getElementById('gms');
+  box.innerHTML = L.map((g, i) => `<a class="gm" href="../${esc(g.url)}"><img src="img/${esc(g.img)}" alt="" width="640" height="400"><div><h2>${esc(g.name)}</h2><p class="with">${g.with ? 'Goes with ' + esc(g.with) : 'For every unit'}</p><p>${esc(g.about)}</p><p class="live" id="lv${i}" hidden></p></div></a>`).join('');
+  // How far this student has got, for games they have started. Each game works it out from what it saved on this device.
+  const live = (g, i) => {
+    const G = (window.GAMES || {})[g.id], el = document.getElementById('lv' + i); if (!G) return;
+    let r = []; try { r = G.live() || []; } catch (e) {}
+    el.innerHTML = r.map(x => esc(x.k) + ': <b>' + esc(x.v) + '</b>').join('<br>'); el.hidden = !r.length;
+  };
+  const all = () => L.forEach((g, i) => g.live && live(g, i));
+  L.forEach((g, i) => { if (!g.live) return; const s = document.createElement('script'); s.src = '../' + g.live; s.setAttribute('data-live', ''); s.onload = () => live(g, i); document.head.appendChild(s); });
+  SP.ready.push(all);   // signing in or out changes whose games these are
+  window.addEventListener('pageshow', e => { if (e.persisted) all(); });   // back from a game
+})();
+</script>
+</body></html>

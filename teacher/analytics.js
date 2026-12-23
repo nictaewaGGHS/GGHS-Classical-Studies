@@ -81,7 +81,7 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
         ${P.map(p => { const c = [1, 2, 3, 4].map(n => R.filter(x => x.sure[p.id] === n).length), all = c.reduce((a, b) => a + b, 0);
           return `<div class="an-r"><span>${esc(p.name)}${p.part ? `<br><small>${esc(p.short)}</small>` : ''}</span>${all ? `<div class="an-b">${c.map((n, i) => n ? `<span class="an-l${i + 1}" style="flex:${n} 1 0" title="${RATE[i]}: ${n} of ${all}">${n}</span>` : '').join('')}</div>` : '<span class="msg">No taps yet</span>'}</div>`; }).join('')}</section>
       <section class="card"><h2>What they thought of the unit</h2><h3>What helped most</h3>
-        ${Object.keys(HELPED).filter(k => k !== 'games' || C.games).map(k => ({ k, n: V.filter(x => x.helped.indexOf(k) >= 0).length })).sort((a, b) => b.n - a.n).map(x => `<div class="an-r"><span>${HELPED[x.k]}</span><div class="an-h"><i style="width:${V.length ? x.n / V.length * 85 : 0}%"></i><b>${x.n}</b></div></div>`).join('')}
+        ${Object.keys(HELPED).map(k => ({ k, n: V.filter(x => x.helped.indexOf(k) >= 0).length })).sort((a, b) => b.n - a.n).map(x => `<div class="an-r"><span>${HELPED[x.k]}</span><div class="an-h"><i style="width:${V.length ? x.n / V.length * 85 : 0}%"></i><b>${x.n}</b></div></div>`).join('')}
         <h3>What dragged, or lost them</h3>${said('dragged')}<h3>One thing to change for next year</h3>${said('change')}</section>
       <section class="card"><h2>Each student’s reflection</h2><p class="msg">Click a name to read it. Students know you can see their name here.</p>
         ${d.reflections.slice().sort((a, b) => a.name.localeCompare(b.name)).map(x => { const low = P.filter(p => x.sure[p.id] && x.sure[p.id] < 3);

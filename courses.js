@@ -69,6 +69,7 @@
     y11: {
       id: 'y11', year: 'Year 11', title: 'Year 11 Classical Studies', folder: 'y11',
       overview: 'Placeholder overview. This year we look at how people lived in Rome and Sparta, what the Romans believed, and the great myths of the Greeks.',
+      // Only the units' own badge systems go here. Separate games go on the Games page instead: see games/list.js.
       // Games Overview on the Course overview tab: one button per game. A game with no url shows as "Coming soon".
       // To switch a game on, give it url: (from the site root) and delete soon.
       // Live standing on the button: id + live: (the game's script, from the site root). The script, loaded with data-live,
@@ -76,11 +77,7 @@
       // See the end of units/y11-rs/game.js.
       games: [
         { name: 'Dignitas', unit: 'Roman Society', about: 'Climb from slave to proconsul and pick your husbands from face-down cards.', url: 'units/y11-rs/dignitas/', id: 'y11-rs', live: 'units/y11-rs/game.js?v=16' },
-        { name: 'With It or On It', unit: 'Spartan Society', about: 'You are a Spartan mother. Raise a son, flip the coin of fate, and win glory or shame.', url: 'units/y11-ss/mother/', id: 'y11-ss', live: 'units/y11-ss/game.js?v=17' },
-        { name: 'The Next Pontifex Maximus', unit: 'Roman Religion', about: 'One silly mini-game for each section, then an emergency. If you die, your brother takes over.', url: 'units/y11-rr/pontifex/', id: 'y11-rr', live: 'units/y11-rr/pontifex/game.js?v=4' },
-        { name: 'In the Beginning, There Was Lasagne', unit: 'Creation Myths', about: 'You are the creator. Pick your path, eat your children if you must, and see how your universe ends.', url: 'units/y11-cm/lasagne/', id: 'y11-cm', live: 'units/y11-cm/lasagne/game.js?v=2' },
-        { name: 'The Argonaut Trail', unit: 'Argonautika', about: 'Sail the whole poem on Jason’s phone, rate your hosts, and then find out what it is like to be Medea.', url: 'units/y11-ar/trail/', id: 'y11-ar', live: 'units/y11-ar/trail/game.js?v=1' },
-        { name: 'The Perfect Woman (by a Man)', unit: 'Gender and Myth', about: 'You are a terrible ancient Greek man, and you are ordering the perfect wife. What could go wrong?', url: 'units/y11-gm/perfect/', id: 'y11-gm', live: 'units/y11-gm/perfect/game.js?v=2' }
+        { name: 'With It or On It', unit: 'Spartan Society', about: 'You are a Spartan mother. Raise a son, flip the coin of fate, and win glory or shame.', url: 'units/y11-ss/mother/', id: 'y11-ss', live: 'units/y11-ss/game.js?v=17' }
       ],
       units: [
         // Roman Society is a folder unit (booklet pages + assessment Doc): see units/y11-rs/.
@@ -100,12 +97,6 @@
     y12: {
       id: 'y12', year: 'Year 12', title: 'Year 12 Classical Studies', folder: 'y12',
       overview: 'Placeholder overview. This year we study Greek belief systems, Homeric epic and the fall of the Roman Republic.',
-      games: [   // see the notes at the Year 11 games
-        { name: 'Worship Me', unit: 'Greek Religion', about: 'You have decided that you are a goddess. Start your own cult, and try not to get found out.', url: 'units/y12-gr/worship/', id: 'y12-gr', live: 'units/y12-gr/worship/game.js?v=5' },
-        { name: 'Curses & Co.', unit: 'Deviance', about: 'Your great-aunt has vanished and left you her occult shop. Mix the potions, pay the rent, and find out who did it.', url: 'units/y12-dv/shop/', id: 'y12-dv', live: 'units/y12-dv/shop/game.js?v=1' },
-        { name: 'The Real Heroes of Troy', unit: 'Iliad vs Troy', about: 'You are Zeus, and the Trojan War is on the telly. Keep the ratings up, and keep your family out of the picture.', url: 'units/y12-il/telly/', id: 'y12-il', live: 'units/y12-il/telly/game.js?v=1' },
-        { name: 'Tortoise of Vengeance', unit: 'Death of the Roman Republic', about: 'You are an evil tortoise. Raise a monster to destroy the last one, until there is no Republic left.', url: 'units/y12-dr/tortoise/', id: 'y12-dr', live: 'units/y12-dr/tortoise/game.js?v=1' }
-      ],
       units: [
         // Every Year 12 unit is a folder unit (booklet pages + assessment Doc): see units/y12-gr/, y12-dv/, y12-il/, y12-dr/.
         unit('y12-gr', 'Greek Religion', 'Belief Systems', { terms: [1], folder: 'units/y12-gr/', v: 3 }),
