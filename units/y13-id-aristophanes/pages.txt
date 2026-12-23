@@ -128,9 +128,9 @@ q Dikaiopolis finds the Pnyx empty. How does this scene answer Perikles' ideal?
 ## Akharnians (425 BCE) | 9
 p _Lenaia, 1st prize · hero: Dikaiopolis (“Just City”)_
 ## The Pnyx is deserted | 9
-> Aristophanes | Akharnians 19–27 · translation from your notes | The main Assembly's due today at dawn, and yet the Pnyx is deserted! They're chattering in the Agora; up and down they run, avoiding the red-painted rope. Even the Prytaneis haven't yet arrived .... They don't care a scrap for making peace. Oh city, city!
+> Aristophanes | Akharnians 19–27 · translation from the class notes | The main Assembly's due today at dawn, and yet the Pnyx is deserted! They're chattering in the Agora; up and down they run, avoiding the red-painted rope. Even the Prytaneis haven't yet arrived .... They don't care a scrap for making peace. Oh city, city!
 ## The envoys' hardships | 9
-> Aristophanes | Akharnians 65–72 · translation from your notes | ENVOY: And we were quite worn out with travelling across Kaystrian plains, as under awnings we lay on cushions in the carriages; it was killing. DIKAIOPOLIS: I meanwhile was safe and sound: I lay in rubbish by the battlements!
+> Aristophanes | Akharnians 65–72 · translation from the class notes | ENVOY: And we were quite worn out with travelling across Kaystrian plains, as under awnings we lay on cushions in the carriages; it was killing. DIKAIOPOLIS: I meanwhile was safe and sound: I lay in rubbish by the battlements!
 q Who is being mocked here: the envoys, the Assembly that sent them, or the citizens who pay for them?
 ## Envoys and 'three cuckoos' | 9
 p Envoys were small groups sent by the Assembly to negotiate, paid a small fee for expenses. In case you don't get the joke, these envoys left when Euthymenes was Arkhon, in 437/6, so they had been away for eleven years on full pay. Aristophanes is commenting on envoys having an enjoyable time at public expense. Later Dikaiopolis says Lamakhos was elected by 'three cuckoos' (598): elections by a poorly attended Assembly do not represent the real wishes of the people, so the cushy jobs go to the wrong men.
@@ -144,12 +144,12 @@ map Organise | Reading the Assembly scene | The key moments in order, and one qu
 ## Horsemen (424 BCE) | 10
 p _Lenaia, 1st prize · an allegory of Athenian politics_
 ## Meet the master | 10
-> Aristophanes | Horsemen 40–43 · translation from your notes | The master we two have is country-tempered, bean-eating and prickly – Democracy of Pnyx, a cross old boy, and hard of hearing.
+> Aristophanes | Horsemen 40–43 · translation from the class notes | The master we two have is country-tempered, bean-eating and prickly – Democracy of Pnyx, a cross old boy, and hard of hearing.
 ## Dēmos personified | 10
 p Horsemen tells the story of the slaves of a man named Dēmos. Aristophanes means the political community of Athens assembled on the Pnyx, a collective unit that acts and reacts as one. The worst of a series of bad options might be to translate it as Democracy. If you wanted to win over the Assembly, you needed to speak as you would to a crotchety old countryman: loudly, clearly, and without offending him. The slaves who serve him are the politicians.
 q Why is it significant that the sovereign people are shown as a slave-owner, and the politicians as his slaves?
 ## Sprats are cheap! | 11
-> Aristophanes | Horsemen 667–682 · translation from your notes | He said, “he's come for peace negotiations.” But with one voice the councillors all cried “Now? Peace negotiations? Yes, of course, when they've just heard that sprats are cheap in Athens! We don't require peace; let the war go on!” .... So with an obol's worth of coriander I've won the Council over, and here I am!
+> Aristophanes | Horsemen 667–682 · translation from the class notes | He said, “he's come for peace negotiations.” But with one voice the councillors all cried “Now? Peace negotiations? Yes, of course, when they've just heard that sprats are cheap in Athens! We don't require peace; let the war go on!” .... So with an obol's worth of coriander I've won the Council over, and here I am!
 ## A Council for sale | 11
 p This scene is the largest piece of comic evidence for a meeting of the Council, a body of ordinary citizens selected by lot. It shows that they care more about their own dinners than public policy. That reflects badly on the Council, but also on the politicians who outbid each other with sacrifices and cheap fish to win favour. At the end of the play the Sausage-seller boils Dēmos down like Medea and he reappears young again, dressed as in the days of the Persian Wars, freed from his two faults: gullibility, and spending money on jurors' pay instead of warships.
 ## Lesson questions | 11
@@ -163,9 +163,9 @@ q Which features of the courts were most democratic? Which could be abused?
 ## Wasps (422 BCE) | 12
 p _Lenaia, 2nd prize · hero: Philokleon_
 ## The symptoms | 12
-> Aristophanes | Wasps 87–96 · translation from your notes | It's jurophilia, the world's worst case! He loves this judging business; it upsets him if he's not sitting on the court's front bench. He doesn't get a wink of sleep at night; or if he does drop off, still all night long his mind goes fluttering round the water-clock.
+> Aristophanes | Wasps 87–96 · translation from the class notes | It's jurophilia, the world's worst case! He loves this judging business; it upsets him if he's not sitting on the court's front bench. He doesn't get a wink of sleep at night; or if he does drop off, still all night long his mind goes fluttering round the water-clock.
 ## A juror's pittance | 12
-> Aristophanes | Wasps 291–311 · translation from your notes | BOY: Will you give me something, father? .... dried figs, dad – CHORUS: No, not if you were being hanged now! .... From this pittance I must buy meal and wood and fish for three, and you ask me now for figs!
+> Aristophanes | Wasps 291–311 · translation from the class notes | BOY: Will you give me something, father? .... dried figs, dad – CHORUS: No, not if you were being hanged now! .... From this pittance I must buy meal and wood and fish for three, and you ask me now for figs!
 ## Who were the jurors? | 12
 p Unlike Philokleon, who has a wealthy son, the chorus of old jurors need their three obols to live. When provoked they throw off their cloaks and reveal themselves as wasps with fearsome stings: through their votes they can impose severe penalties. Yet they claim they fought the Persians and built the Empire. Aristophanes seems to feel both amusement at and sincere sympathy with them. Athens had no old-age pension. An able-bodied man could earn more in a day's work, so it makes sense that the old men were the ones with time on their hands.
 ## The power of a juror | 12
@@ -183,7 +183,7 @@ q Write one sentence summarising Aristophanes' view of the courts in Wasps.
 p When the old jurors learn that Bdelykleon is keeping their colleague at home, they turn on him. He is a hater of the city (411), a hater of democracy (473), a conspirator (345, 483) and a would-be tyrant (417, 464, 470, 474, 487). Their fears are obviously exaggerated: Bdelykleon only wants to look after his father's health, not tear down the courts. Spartans wore their hair long, and so did the young aristocrats of the Horsemen; Bdelykleon's hair is long too, so by comic logic he must be conspiring with the enemy.
 p The accusation of tyranny is even more absurd. The last tyrant, Hippias, had been expelled about ninety years earlier and had tried to return with Persian help. Since then no one had seriously threatened the democracy, yet the word was still a weapon. In Horsemen it is Kleon who calls his opponents conspirators. So the jurors are on Kleon's side, and the joke is really aimed at the absurd accusations that Kleon spreads around.
 ## As cheap as kippers | 13
-> Aristophanes | Wasps 488–492 · translation from your notes | Everything is tyranny for you now, and conspirators, both in serious prosecutions and in trial ones as well! // I'd not heard a word about it, not for fifty years or more, but it's just as cheap as kippers in the Agora today. If you listen here, you'll hear the words keep rolling around and around.
+> Aristophanes | Wasps 488–492 · translation from the class notes | Everything is tyranny for you now, and conspirators, both in serious prosecutions and in trial ones as well! // I'd not heard a word about it, not for fifty years or more, but it's just as cheap as kippers in the Agora today. If you listen here, you'll hear the words keep rolling around and around.
 ## Inverted snobbery | 14
 p Bdelykleon goes on to say that fishmongers and grocers accuse anyone who wants something above the ordinary of aiming at tyranny. It is both a political and a social accusation. Ironically, the fear was not empty: in 411, eleven years later, the democracy really was overthrown by an oligarchic conspiracy, led partly by men named in Wasps' symposium scene.
 ## Lesson questions | 14
@@ -208,7 +208,7 @@ q Find a line in Horsemen where Paphlagon claims to love or protect Dēmos.
 ## Horsemen (424 BCE) | 16
 p _Kleon as Paphlagon, the new slave of Dēmos_
 ## The new slave | 16
-> Aristophanes | Horsemen 43–57 · translation from your notes | He bought a slave, a tanner, Paphlagon, very villainous and very slanderous. This tanner-Paphlagon, when he'd seen through the old man's ways, bowed down before the master and fawned and cringed and flattered and deceived him .... The other day I made a cake, a Spartan one, at Pylos; that pesky perpetrator popped in, pinched it, and served it up himself.
+> Aristophanes | Horsemen 43–57 · translation from the class notes | He bought a slave, a tanner, Paphlagon, very villainous and very slanderous. This tanner-Paphlagon, when he'd seen through the old man's ways, bowed down before the master and fawned and cringed and flattered and deceived him .... The other day I made a cake, a Spartan one, at Pylos; that pesky perpetrator popped in, pinched it, and served it up himself.
 ## Paphlagon = Kleon | 16
 map Organise | Paphlagon = Kleon | The key moments in order, and one question to interpret them. | g-17-260.png
 ## Decoding the allegory | 16
@@ -220,9 +220,9 @@ q Which of these four charges would most worry an Athenian democrat? Why?
 p Demosthenes steals Paphlagon's oracle. It predicts a sequence of 'sellers' who will lead Athens: a hemp-seller, a sheep-seller, a leather-seller (Paphlagon), and finally a sausage-seller who will drive him out. Sausage-selling was a low-class trade, dealing in the offal left over from sacrifices. So here is the comic logic: Paphlagon can only be ousted by someone more disgusting than himself. This passage is also the earliest list we have of Athens' popular leaders, which makes it important historically.
 q What does the sequence of 'sellers' suggest about how Athenian leadership had changed since Perikles?
 ## Qualified for politics | 17
-> Aristophanes | Horsemen 180–193 · translation from your notes | DEMOSTHENES: That's just the reason you're becoming great: you're bad, and brash, and from the Agora. .... SAUSAGE-SELLER: I've got no education either, squire .... DEMOSTHENES: For education and good character don't fit a man to be a demagogue; he must be ignorant and loathsome now.
+> Aristophanes | Horsemen 180–193 · translation from the class notes | DEMOSTHENES: That's just the reason you're becoming great: you're bad, and brash, and from the Agora. .... SAUSAGE-SELLER: I've got no education either, squire .... DEMOSTHENES: For education and good character don't fit a man to be a demagogue; he must be ignorant and loathsome now.
 ## The cook's trick | 17
-> Aristophanes | Horsemen 214–219 · translation from your notes | Stir up the business, mince it all together, and always get the people on your side by the cook's trick of adding sweetened phraselets! The other thing a demagogue requires, a raucous voice, low birth, and Agora ways, all that a politician needs, you have.
+> Aristophanes | Horsemen 214–219 · translation from the class notes | Stir up the business, mince it all together, and always get the people on your side by the cook's trick of adding sweetened phraselets! The other thing a demagogue requires, a raucous voice, low birth, and Agora ways, all that a politician needs, you have.
 ## The language of class | 17
 img g-18-325.png | The language of class
 ## Who supports the Sausage-seller? | 17
@@ -240,7 +240,7 @@ map Organise | Aristophanes' charges against Kleon | Aristophanes' charges again
 ## Wasps (422 BCE) | 19
 p _the jurors as Kleon's dogs_
 ## Who's your tamer? | 19
-> Aristophanes | Wasps 703–705 · translation from your notes | The truth is, they want you, you see, to be poor .... It's to train you to know who your tamer is. Then, whenever he gives you a whistle and sets you against an opponent of his, you jump out and tear them to pieces.
+> Aristophanes | Wasps 703–705 · translation from the class notes | The truth is, they want you, you see, to be poor .... It's to train you to know who your tamer is. Then, whenever he gives you a whistle and sets you against an opponent of his, you jump out and tear them to pieces.
 ## The trial of the dog | 19
 p Bdelykleon gives his father a private court at home. A dog has stolen a Sicilian cheese and another dog prosecutes. The names give it away: Kyon of Kydathenaion (Kleon's deme) prosecutes Labes of Aixone (the deme of Lakhes, who had commanded in Sicily and been attacked by Kleon). The prosecuting dog stays at home, claims a share of everything brought in, and bites if he doesn't get it. Kleon had called himself the watch-dog of Athens; Aristophanes turns the image against him.
 q Why use dogs, cheese and a kitchen court to attack a real politician? What does the allegory let Aristophanes say safely?
@@ -249,7 +249,7 @@ q Why use dogs, cheese and a kitchen court to attack a real politician? What doe
 ## Ralph Rosen | 19
 > Ralph Rosen | Old Comedy and the Iambographic Tradition (1988) | Rosen warns against taking the feud with Kleon at face value. Abusing a named target was a convention of comic and iambic poetry, and the poet's 'quarrel' with Kleon may be as much a literary pose as his quarrel with Socrates. Others reply that Kleon really did take Aristophanes before the Council after his lost play Babylonians (426).
 ## The poet's war with Kleon | 19
-> Aristophanes | Wasps 1284–1291 · translation from your notes | There are some men who asserted that I'd made my peace with him. That was at the time that Kleon charged at me and harassed me and abused me and provoked me. Then, when I was being flayed, people looked on and laughed to see me yelling out .... All they wanted to know was whether I, when Kleon squeezed me, would emit some little joke.
+> Aristophanes | Wasps 1284–1291 · translation from the class notes | There are some men who asserted that I'd made my peace with him. That was at the time that Kleon charged at me and harassed me and abused me and provoked me. Then, when I was being flayed, people looked on and laughed to see me yelling out .... All they wanted to know was whether I, when Kleon squeezed me, would emit some little joke.
 q Does this passage support Rosen or his critics?
 
 === 2.4 | Free Speech and the Comic Poet | How free was Aristophanes to attack the powerful? | Booklet | 20–21
@@ -275,14 +275,14 @@ q Why would an argument from economics persuade a farmer audience more than an a
 ## Akharnians (425 BCE) | 22
 p _the peace-loving farmer against the war party_
 ## No buy-man there! | 22
-> Aristophanes | Akharnians 32–36 · translation from your notes | I look towards the country, longing for peace, hating the town and yearning for my deme, which never said ‘Buy coals! Buy vinegar! Buy olive oil!’ It didn't know the word. It gave us everything; no buy-man there!
+> Aristophanes | Akharnians 32–36 · translation from the class notes | I look towards the country, longing for peace, hating the town and yearning for my deme, which never said ‘Buy coals! Buy vinegar! Buy olive oil!’ It didn't know the word. It gave us everything; no buy-man there!
 ## A private peace | 22
 p Dikaiopolis cannot persuade the Assembly, so he pays Amphitheos (a 'god') to go to Sparta and make a treaty for himself and his family. The treaties arrive as wine: five, ten and thirty years. He likes the thirty-year one best, drinks it, and is immediately at peace. It moves from a real problem to a fantastic solution. The Akharnians want to stone him. There is no difference between their suffering and his; the only difference is what they want to do about it. They want revenge on the Spartans; he puts peace above revenge.
 q Is a private peace a solution, or a selfish escape? What does it say about the individual and the city?
 ## Dressed as a tragic hero | 22
 p To defend himself, Dikaiopolis borrows from Euripides' Telephos (438 BCE), a tragedy in which the wounded king Telephos, disguised as a beggar, argues before the Greeks that not everything was wrong on the enemy's side, then seizes the baby Orestes as a hostage. Dikaiopolis takes a 'hostage' too, which turns out to be a basket of charcoal (Akharnai's product); he speaks with his head over a real chopping block, carrying out literally what was only rhetorical in tragedy; and he visits Euripides to borrow Telephos' rags, which act like a magic cloak that lets him speak like a tragic hero. Aristophanes often abandons a joke as soon as it has served its purpose: once he begins his speech, the block is never mentioned again.
 ## Comedy knows what is right | 22
-> Aristophanes | Akharnians 497–501 · translation from your notes | Do not resent it, men of the audience, if I, a beggar, speak to Athenians concerning Athens in comedy. For even comedy knows what is right, and what I'll say, though startling, will be right.
+> Aristophanes | Akharnians 497–501 · translation from the class notes | Do not resent it, men of the audience, if I, a beggar, speak to Athenians concerning Athens in comedy. For even comedy knows what is right, and what I'll say, though startling, will be right.
 ## The causes of the war | 23
 p Dikaiopolis' speech traces the war back to trivial disputes. Informers seized anything 'Megarian'; some drunk young Athenians stole a prostitute, Simaitha, from Megara; the Megarians stole two of Aspasia's girls in return; then 'Perikles the Olympian lightened and thundered' and banned the Megarians from the harbours and the Agora. Athens refused Sparta's requests to cancel the decree, 'and after that arose the clatter of shields' (515–39). Nothing here conflicts with Thucydides, who also names the Megarian decree, though he thought the real cause was Spartan fear of Athenian power. The chorus splits: half say every word is true (558–62).
 ## Three whores | 23
@@ -308,7 +308,7 @@ q Why is the hero of Peace, like Dikaiopolis, a farmer?
 ## Peace (421 BCE) | 24
 p _City Dionysia, 2nd prize · hero: Trygaios_
 ## Why the gods left | 24
-> Aristophanes | Peace 211–219 · translation from your notes | Because you chose to carry on the war although they often tried to make a treaty. The Spartans, if they gained a bit, would say ‘By the Two Gods the Attican shall pay!’ But if you Atticans did well and then the Spartans came to you to talk of peace, you'd say at once, ‘They're cheating, by Athena!’
+> Aristophanes | Peace 211–219 · translation from the class notes | Because you chose to carry on the war although they often tried to make a treaty. The Spartans, if they gained a bit, would say ‘By the Two Gods the Attican shall pay!’ But if you Atticans did well and then the Spartans came to you to talk of peace, you'd say at once, ‘They're cheating, by Athena!’
 ## War's mortar | 25
 p War has imprisoned Peace in a cave and plans to grind the Greek cities into a dish in his giant mortar: leeks from Prasiai, garlic from Megara, cheese from Sicily, honey from Attica. He has no pestle, because Athens and Sparta have both recently lost theirs (Kleon and Brasidas). Trygaios calls on 'farmers and merchants and carpenters and craftsmen and metics and foreigners and islanders' to haul Peace out. It is comic chaos: the Boiotians do not pull properly, Lamakhos gets in the way, the Argives laugh and profit from both sides, and the Athenians are told to stop pulling for 'trials' and give way a little towards the sea. In the end the farmers do it on their own. The message is clear: peace comes if people pull together.
 q Which Greek groups pull badly or not at all? What does the scene say about Panhellenism?
@@ -373,9 +373,9 @@ q Compare Kleon's view of empire with Bdelykleon's in Wasps. What do they agree 
 ## Wasps (422 BCE) | 30
 p _Bdelykleon's sums_
 ## Where does the money go? | 30
-> Aristophanes | Wasps 665–672 · translation from your notes | It goes to the men who declare ‘I shall never betray the Athenian rabble! I shall keep up the fight in defence of the people forever!’ .... And when once they're in power they begin taking bribes – fifty talents in every instalment! They threaten the cities to make them pay up .... ‘Pay the tribute, quick sharp, or I'll ruin your city by hurling my thunderbolt at it!’
+> Aristophanes | Wasps 665–672 · translation from the class notes | It goes to the men who declare ‘I shall never betray the Athenian rabble! I shall keep up the fight in defence of the people forever!’ .... And when once they're in power they begin taking bribes – fifty talents in every instalment! They threaten the cities to make them pay up .... ‘Pay the tribute, quick sharp, or I'll ruin your city by hurling my thunderbolt at it!’
 ## Twenty thousand in clover | 30
-> Aristophanes | Wasps 707–711 · translation from your notes | Just look at the number of cities, a thousand, that bring us the tribute at present. If each of those cities were ordered to feed twenty men and supply what they wanted, twenty thousand Athenian citizens then would be living surrounded by hare's meat .... and enjoying rewards that the country deserves, that the Marathon trophy has earned you.
+> Aristophanes | Wasps 707–711 · translation from the class notes | Just look at the number of cities, a thousand, that bring us the tribute at present. If each of those cities were ordered to feed twenty men and supply what they wanted, twenty thousand Athenian citizens then would be living surrounded by hare's meat .... and enjoying rewards that the country deserves, that the Marathon trophy has earned you.
 ## Reading Bdelykleon's speech | 30
 p Athens takes in around 2,000 talents a year; jurors' pay costs only 150. The rest, Bdelykleon claims, goes to politicians who take bribes from allied cities that do not want their tribute raised. Notice what is not said. It is right that the cities pay tribute; it is wrong that it goes to the politicians rather than to ordinary citizens who earned it 'by rowing the ships and fighting on land'. This is an imperial ideology: the Empire exists for the benefit of the Athenian dēmos.
 q Who does Bdelykleon think should benefit from the Empire? Who does he leave out entirely?
@@ -419,7 +419,7 @@ map Organise | Social groups in the plays | Social groups in the plays | g-35-47
 ## Wasps (422 BCE) | 34
 p _the Marathon men_
 ## Drones and wasps | 34
-> Aristophanes | Wasps 1114–1121 · translation from your notes | But there are some drones among us, not possessing any sting, who just stay back here in Athens, eating up what we've produced from the tribute, though they never do a stroke of work themselves. .... But I think that for the future any citizen at all, if he doesn't have a sting, should not receive three obols pay!
+> Aristophanes | Wasps 1114–1121 · translation from the class notes | But there are some drones among us, not possessing any sting, who just stay back here in Athens, eating up what we've produced from the tribute, though they never do a stroke of work themselves. .... But I think that for the future any citizen at all, if he doesn't have a sting, should not receive three obols pay!
 ## Nostalgia as ideology | 35
 p The jurors say they fought the Persians and built the Empire, and now drones eat up what they produced. In 422 a man who fought at Salamis would be in his late 70s, so most jurors probably did not fight the Persians, but they may well have fought in the wars that built the Empire. The idea that Athens was greater in the days of Marathon runs through the plays: the rejuvenated Dēmos of Horsemen, the old men of Lysistrata boasting about Kleomenes, Aeschylus in Frogs. It is a conservative ideology: the past was better, and the present is run by worse men.
 q Who gains politically from the idea that the past was better?
@@ -445,9 +445,9 @@ q Why is debt a good starting point for a play about the dangers of new ideas?
 ## Clouds (423 BCE, later revised) | 37
 p _City Dionysia, 3rd prize · Socrates and the Thinkery_
 ## The two arguments | 37
-> Aristophanes | Clouds 112–118 · translation from your notes | It's said that they have both the arguments, the one which is the better, and the worse. They say that one of these two arguments, the worse one, wins by saying what is wrong. If you learn that wrong argument for me, of all these debts I owe because of you I shan't pay anyone a single obol!
+> Aristophanes | Clouds 112–118 · translation from the class notes | It's said that they have both the arguments, the one which is the better, and the worse. They say that one of these two arguments, the worse one, wins by saying what is wrong. If you learn that wrong argument for me, of all these debts I owe because of you I shan't pay anyone a single obol!
 ## Zeus doesn't exist | 37
-> Aristophanes | Clouds 366–369 · translation from your notes | STREPSIADES: But Zeus the Olympian – surely, by earth, at least you think him a god, don't you? SOCRATES: What, Zeus! Don't be so absurd. Zeus doesn't exist. .... STREPSIADES: Who is it who rains? SOCRATES: The Clouds do, of course.
+> Aristophanes | Clouds 366–369 · translation from the class notes | STREPSIADES: But Zeus the Olympian – surely, by earth, at least you think him a god, don't you? SOCRATES: What, Zeus! Don't be so absurd. Zeus doesn't exist. .... STREPSIADES: Who is it who rains? SOCRATES: The Clouds do, of course.
 ## Science and religion | 37
 p The Thinkery measures how far a flea can jump in Persian boots and decides that a gnat hums through its rear end. Socrates hangs in a basket to 'suspend' his judgement. These are garbled versions of real theories: Anaxagoras (a friend of Perikles) on clouds and thunder, and Diogenes of Apollonia, who believed air was the source of life and thought. The key theme is the impact of science on religion. If the sun is a fiery stone, it is not the god Helios. Atheism was dangerous: Anaxagoras and Protagoras may have been prosecuted, and in 399 one charge against Socrates was 'not recognising the gods whom the city recognises'. At the end Strepsiades burns the Thinkery, shouting that they wronged the gods (1508–9).
 q Why would denying the gods be seen as a political threat in a city whose festivals, oaths and Assembly all depended on them?
@@ -458,7 +458,7 @@ q How does the Worse Argument use traditional myth to attack traditional moralit
 > Aristophanes | Clouds 985–1000 · Theodoridis translation (Poetry in Translation) | BETTER ARGUMENT: But it's precisely these teachings of mine that nurtured men fit enough to go and fight at the battle of Marathon. Whereas your boys, these modern men you teach, they're all thoroughly spoiled .... From me you will learn to: hate the market place, stay away from public bath houses, feel ashamed of what is shameful .... give up your seat to the old men about you, be respectful of your parents.
 q List three values the Better Argument teaches. Which are political, not just personal?
 ## Why not beat your father? | 38
-> Aristophanes | Clouds 1421–1424 · translation from your notes | PHEIDIPPIDES: But wasn't it a man who set up this law in the first place, like you and me, who made a speech and so convinced the ancients? And for the future, then, am I not just as much entitled to set up a new law for sons, that they should beat their fathers?
+> Aristophanes | Clouds 1421–1424 · translation from the class notes | PHEIDIPPIDES: But wasn't it a man who set up this law in the first place, like you and me, who made a speech and so convinced the ancients? And for the future, then, am I not just as much entitled to set up a new law for sons, that they should beat their fathers?
 ## Nomos and physis | 38
 p This is the political heart of the play. Pheidippides argues that laws (nomoi) are human inventions, made by persuasion, so they can be remade by persuasion. Nature (physis) is a better guide: cocks attack their fathers. Strepsiades cannot refute him and can only appeal to custom. If every law is just a successful speech, then the whole moral order of the city, from respect for parents to the gods themselves, is up for grabs. In a democracy where decisions were made by persuasion in the Assembly and courts, that was a real political fear.
 q Explain nomos and physis in your own words. Why does the difference matter in a democracy?
@@ -532,7 +532,7 @@ q How can a religious procession carry a political message of unity?
 ## Frogs (405 BCE) | 44
 p _the contest of Aeschylus and Euripides_
 ## Why admire a poet? | 45
-> Aristophanes | Frogs 1008–1010 · translation from your notes | AESCHYLUS: What quality found in a poet deserves admiration? EURIPIDES: He deserves it for skill, and for giving advice, and also because we make people become better in all of the cities.
+> Aristophanes | Frogs 1008–1010 · translation from the class notes | AESCHYLUS: What quality found in a poet deserves admiration? EURIPIDES: He deserves it for skill, and for giving advice, and also because we make people become better in all of the cities.
 ## Old and new | 45
 p In Hades, Dionysos judges a contest (agōn) between Aeschylus and Euripides for the chair of tragedy. Aeschylus stands for the old Athens of Marathon: noble heroes, grand language, citizens trained to be brave. Euripides stands for the new: clever argument, ordinary people and slaves on stage, and an audience taught to question everything. Both agree on one thing: the purpose of a poet is to make citizens better. In the end the contest becomes a question of politics.
 q Why would a contest about tragedy become a contest about how to save the city?
