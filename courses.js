@@ -102,6 +102,13 @@
     y12: {
       id: 'y12', year: 'Year 12', title: 'Year 12 Classical Studies', folder: 'y12',
       overview: 'Placeholder overview. This year we study Greek belief systems, Homeric epic and the fall of the Roman Republic.',
+      // The units' badge systems (units/badge-game.js + each unit's own game.js). Separate games go in games/list.js.
+      games: [
+        { name: 'The Goat Who Lived', unit: 'Greek Religion', about: 'You are a goat in the queue for the altar. Get further from the knife with every page.', url: 'units/y12-gr/rank/', id: 'y12-gr-rank', live: 'units/y12-gr/game.js?v=18' },
+        { name: 'The Witch’s Apprentice', unit: 'Deviance', about: 'Learn a spell every time. Some go wrong and stay wrong. A very rude weasel is judging you.', url: 'units/y12-dv/rank/', id: 'y12-dv-rank', live: 'units/y12-dv/game.js?v=18' },
+        { name: 'Glory or Home?', unit: 'Iliad vs Troy', about: 'You are nobody, at Troy, with your brother’s spear. Die famous or live long. You can’t have both.', url: 'units/y12-il/rank/', id: 'y12-il-rank', live: 'units/y12-il/game.js?v=18' },
+        { name: 'Who Do You Owe?', unit: 'Death of the Roman Republic', about: 'Go from cabbages to running Rome on loans and favours. One day they all want them back.', url: 'units/y12-dr/rank/', id: 'y12-dr-rank', live: 'units/y12-dr/game.js?v=18' }
+      ],
       units: [
         // Every Year 12 unit is a folder unit (booklet pages + assessment Doc): see units/y12-gr/, y12-dv/, y12-il/, y12-dr/.
         unit('y12-gr', 'Greek Religion', 'Belief Systems', { terms: [1], folder: 'units/y12-gr/', v: 4 }),
