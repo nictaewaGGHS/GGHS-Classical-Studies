@@ -42,6 +42,26 @@
 @key aristeia = a hero’s finest moment in battle
 @key klea andron = the famous deeds, or “glories”, of men
 
+# Mini-game: section | address | name | one line. The game is in telly/ (story.js = all the words).
+@minigame 1.0 | telly/#1 | The Real Heroes of Troy | Achilles has his hand on his sword, and you’ve got the remote.
+@minigame 1.1 | telly/#1 | The Real Heroes of Troy | Somebody has taken his prize, and he isn’t sulking. Write that down.
+@minigame 2.1 | telly/#1 | The Real Heroes of Troy | Send Agamemnon a bad dream. He’ll believe it.
+@minigame 3.1 | telly/#2 | The Real Heroes of Troy | Paris is being strangled by his own chin strap. Do something.
+@minigame 3.2 | telly/#2 | The Real Heroes of Troy | Peace has broken out, and the ratings are terrible.
+@minigame 3.3 | telly/#2 | The Real Heroes of Troy | Two men stop fighting because their grandfathers had dinner.
+@minigame 4.1 | telly/#3 | The Real Heroes of Troy | Hector has come home for ten minutes. The baby doesn’t like his hat.
+@minigame 4.2 | telly/#3 | The Real Heroes of Troy | Sarpedon explains why the best seat costs so much.
+@minigame 5.1 | telly/#4 | The Real Heroes of Troy | Diomedes can see which ones are gods, and he’s got a spear.
+@minigame 5.2 | telly/#5 | The Real Heroes of Troy | Patroclus was told to come straight home.
+@minigame 6.1 | telly/#4 | The Real Heroes of Troy | Agamemnon sends a list of presents. “Sorry” isn’t on it.
+@minigame 7.1 | telly/#5 | The Real Heroes of Troy | Your son has walked into shot. There’s a button for that.
+@minigame 7.2 | telly/#5 | The Real Heroes of Troy | Hera’s wearing perfume. Don’t fall asleep.
+@minigame 7.3 | telly/#5 | The Real Heroes of Troy | Agamemnon says that it was all your fault.
+@minigame 8.1 | telly/#6 | The Real Heroes of Troy | The last episode. The remote stops working.
+@minigame 9.1 | telly/#6 | The Real Heroes of Troy | The last episode, and an old man on the road at night.
+@minigame 10.1 | telly/#6 | The Real Heroes of Troy | The last episode. The women have something to say. Will you let them finish?
+@minigame S.1 | telly/#1 | The Real Heroes of Troy | The whole poem, from the couch. One button in every scene really happens in Homer.
+
 @assessment The Assessment
 p Your Iliad booklets work through the ideas and values of the Iliad. The supplementary booklet (AS 91204) compares the Iliad with Wolfgang Petersen’s film Troy (2004): what is kept, changed, cut and added, and why.
 p Section TS.1 (Values Map) helps you plan your comparison.

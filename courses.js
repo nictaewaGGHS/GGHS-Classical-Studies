@@ -100,7 +100,8 @@
       overview: 'Placeholder overview. This year we study Greek belief systems, Homeric epic and the fall of the Roman Republic.',
       games: [   // see the notes at the Year 11 games
         { name: 'Worship Me', unit: 'Greek Religion', about: 'You have decided that you are a goddess. Start your own cult, and try not to get found out.', url: 'units/y12-gr/worship/', id: 'y12-gr', live: 'units/y12-gr/worship/game.js?v=5' },
-        { name: 'Curses & Co.', unit: 'Deviance', about: 'Your great-aunt has vanished and left you her occult shop. Mix the potions, pay the rent, and find out who did it.', url: 'units/y12-dv/shop/', id: 'y12-dv', live: 'units/y12-dv/shop/game.js?v=1' }
+        { name: 'Curses & Co.', unit: 'Deviance', about: 'Your great-aunt has vanished and left you her occult shop. Mix the potions, pay the rent, and find out who did it.', url: 'units/y12-dv/shop/', id: 'y12-dv', live: 'units/y12-dv/shop/game.js?v=1' },
+        { name: 'The Real Heroes of Troy', unit: 'Iliad vs Troy', about: 'You are Zeus, and the Trojan War is on the telly. Keep the ratings up, and keep your family out of the picture.', url: 'units/y12-il/telly/', id: 'y12-il', live: 'units/y12-il/telly/game.js?v=1' }
       ],
       units: [
         // Every Year 12 unit is a folder unit (booklet pages + assessment Doc): see units/y12-gr/, y12-dv/, y12-il/, y12-dr/.
