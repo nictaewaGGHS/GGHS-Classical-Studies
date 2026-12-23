@@ -17,18 +17,19 @@
       db = OWFire.open(OW_FIRE, 'teacher');
       let u = await db.user(), tok = null; try { tok = JSON.parse(localStorage.getItem('sp_tok')); } catch (e) { /* none */ }
       if (!u && tok && tok.tok && tok.exp > Date.now() + 6e4) try { u = await db.google(tok.tok); } catch (e) { /* ask again below */ }
-      if (!u) return signIn(); ready(u);
+      if (!u) return signIn(); await ready(u);
     } catch (e) { say('Couldn’t reach the game’s database. Check the internet, then refresh this page.'); }
   }
   function signIn() {
     main.innerHTML = '<section><h2>Sign in to run a class game</h2><p style="font-size:19px">Use your school Google account. Students never need to do this.</p><div id="h-gb"></div></section>';
     const s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client';
-    s.onload = () => { google.accounts.id.initialize({ client_id: '769994313570-m1hrs55qfpdh6ukbcm2v7kf3absuae1j.apps.googleusercontent.com', hd: 'gghs.school.nz', callback: async r => { try { ready(await db.google(r.credential)); } catch (e) { say('That sign-in didn’t work. Refresh the page and try again.'); } } }); google.accounts.id.renderButton($('h-gb'), { theme: 'filled_black', size: 'large' }); };
+    s.onload = () => { google.accounts.id.initialize({ client_id: '769994313570-m1hrs55qfpdh6ukbcm2v7kf3absuae1j.apps.googleusercontent.com', hd: 'gghs.school.nz', callback: async r => { try { await ready(await db.google(r.credential)); } catch (e) { say('That sign-in didn’t work. Refresh the page and try again.'); } } }); google.accounts.id.renderButton($('h-gb'), { theme: 'filled_black', size: 'large' }); };
     s.onerror = () => say('Google sign-in didn’t load. Check the internet and refresh this page.'); document.head.append(s);
   }
   async function ready(u) {
     uid = u.uid;
-    if (!await db.get('teachers/' + uid)) { await db.out(); return say('Only the teacher’s account can run a class game. If this is you, tell Claude that the class game doesn’t know your account yet.'); }
+    if (!await db.get('teacher').then(() => true, e => { if (/denied/i.test(e.message)) return false; throw e; })) {   // the database only lets the teacher read this
+      await db.out(); return say('Only the teacher’s account can run a class game. Refresh this page to sign in with a different account.'); }
     const s = saved(); let same = false; try { same = !!sessionStorage.getItem(SAVE); } catch (e) { /* no matter */ }
     if (s && s.uid === uid && await db.get(`rooms/${s.code}/host`) === uid) { if (same) return carryOn(s); return welcome(s); }   // a reload goes straight back in
     welcome(null);

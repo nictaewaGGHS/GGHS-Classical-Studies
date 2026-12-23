@@ -2,15 +2,15 @@
   "rules": {
     ".read": false,
     ".write": false,
-    "teachers": { "$uid": { ".read": "auth != null && auth.uid === $uid" } },
+    "teacher": { ".read": "auth != null && auth.token.email === 'TEACHER_EMAIL' && auth.token.email_verified === true && auth.token.firebase.sign_in_provider === 'google.com'" },
     "last": { "$uid": {
       ".read": "auth != null && auth.uid === $uid",
-      ".write": "auth != null && auth.uid === $uid && root.child('teachers').child(auth.uid).exists()"
+      ".write": "auth != null && auth.uid === $uid && auth.token.email === 'TEACHER_EMAIL' && auth.token.email_verified === true && auth.token.firebase.sign_in_provider === 'google.com'"
     } },
     "rooms": {
       "$code": {
         ".read": "auth != null && data.child('host').val() === auth.uid",
-        ".write": "auth != null && root.child('teachers').child(auth.uid).exists() && (!data.exists() || data.child('host').val() === auth.uid)",
+        ".write": "auth != null && auth.token.email === 'TEACHER_EMAIL' && auth.token.email_verified === true && auth.token.firebase.sign_in_provider === 'google.com' && (!data.exists() || data.child('host').val() === auth.uid)",
         ".validate": "$code.matches(/^[A-Z]{5}$/)",
         "host": { ".read": "auth != null", ".validate": "newData.val() === auth.uid" },
         "info": { ".read": "auth != null" },
