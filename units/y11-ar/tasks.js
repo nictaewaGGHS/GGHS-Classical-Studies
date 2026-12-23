@@ -12,6 +12,7 @@ courseUnit('y11-ar', {
   // The booklets as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y11-ar/', siteName: 'Argonautika: booklet pages',
   practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
+  examRoom: { id: 'y11-ar', std: 'AS 91200' },   // its external exam practice (exam-room/data.js)
   endpage: true,   // the unit has an End of unit page (end/), shown on the teacher page under Analytics
   pages: [
     { id: 'y11-ar-0', url: '0/', name: '0 Background' },
