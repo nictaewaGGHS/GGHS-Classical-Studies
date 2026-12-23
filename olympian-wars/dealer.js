@@ -2,7 +2,8 @@
    No screen and no network in here: it is given what players do, and it hands back what each player should be sent.
      const D = OWDealer.create({ send(uid, seat, events, fresh), changed() }, options, saved)
      D.join(uid, name)   D.online(uid, yes)   D.remove(uid)   D.move(uid, { n, q, m })
-     D.deal(size, fill)  everyone who has joined, shuffled into new tables     D.again(table)   the same table again
+     D.deal(size, fill, groups)  new tables. groups: lists of who sits together ([] is a table of computer players); without it everyone is shuffled
+     D.again(table)      the same table again
      D.pause(yes)   D.hold(yes)        D.tick(now)  call this about four times a second, and D.wake(now) once before it
      D.save()            everything as JSON, so a reload of the page carries on
    options() gives the settings: { timer, turn, answer, pause, obols, hand, out } */
@@ -128,11 +129,13 @@
       },
       // How n people split into tables: as even as possible, never more than size at one table.
       split(n, size) { const k = Math.max(1, Math.ceil(n / size)); return Array.from({ length: n ? k : 0 }, (_, i) => Math.floor(n / k) + (i < n % k ? 1 : 0)); },
-      deal(size, fill) {
+      deal(size, fill, groups) {
         const all = shuffle(Object.keys(st.who).filter(u => st.who[u].on)); st.size = size; st.fill = fill;
         st.tables = []; Object.keys(live).forEach(k => delete live[k]);
-        D.split(all.length, size).forEach(n => {
-          const seats = all.splice(0, n).map(uid => ({ uid })), used = []; const total = Math.max(3, fill ? size : n);
+        const split = () => D.split(all.length, size).map(n => all.splice(0, n)), here = groups && groups.map(g => g.filter(u => all.includes(u)).slice(0, 6));
+        if (here) { const left = all.filter(u => !here.some(g => g.includes(u))); left.forEach(u => { const g = here.slice().sort((a, b) => a.length - b.length)[0]; if (g && g.length < 6) g.push(u); else here.push([u]); }); }   // nobody is ever left out
+        (here || split()).forEach(g => {
+          const seats = g.map(uid => ({ uid })), used = [], n = g.length; const total = Math.max(3, n, fill ? size : 0);
           while (seats.length < total) { const ai = pickAI(used); used.push(ai); seats.push({ uid: null, ai }); }
           shuffle(seats).forEach(s => { if (!s.ai) { s.ai = pickAI(used); used.push(s.ai); } });   // every seat has a computer player ready, in case somebody leaves
           open(seats);
@@ -155,7 +158,7 @@
         st.tables.forEach(t => {
           const L = live[t.id]; if (t.done) return;
           if (t.seats.some(s => s.uid) && !t.seats.some(s => human(s))) return;   // everybody has dropped out: wait for somebody to come back
-          if (!t.seats.some((s, i) => human(s) && !L.g.s.players[i].out)) return D.finish(t);   // only computers left: no need to make anyone sit and watch
+          if (t.seats.some(s => s.uid) && !t.seats.some((s, i) => human(s) && !L.g.s.players[i].out)) return D.finish(t);   // only computers left: no need to make anyone sit and watch. (A table that was all computers from the start plays on, for the teacher to see.)
           let moved = false;
           for (const i of L.g.waiting()) {
             const s = t.seats[i], auto = human(s);
