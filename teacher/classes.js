@@ -186,7 +186,7 @@ window.ClassTools = ({ out, esc, when, course, all, pages, tab, open }) => {
   }
   let was = '';
   return {
-    parseList,
+    parseList, sample: makeSample,
     reset() { G = null; gYear = ''; S = null; cell = null; paste = {}; note = ''; was = ''; seq++; },
     show() { const k = course().id + tab(); if (k !== was) { note = ''; removing = ''; confirmOnly = false; cell = null; was = k; } draw(); if (SP.user) fetchG(); }
   };
