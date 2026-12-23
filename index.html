@@ -11,10 +11,21 @@ main{max-width:1000px;margin:0 auto;padding:36px 20px 60px}
 a.card{display:block;text-decoration:none;border-radius:14px;padding:26px 24px;border:3px solid #140e0b;background:#cf7a3c;color:#140e0b;transition:transform .15s}
 a.card:hover,a.card:focus{transform:translateY(-3px)}
 a.card h2{margin:0 0 8px;font-size:28px}a.card p{margin:0;font-size:19px}
+header .spauth{display:flex;justify-content:center;margin-top:20px;min-height:44px}
+.lo{display:grid;grid-template-columns:3fr 2fr;gap:14px 34px;margin:0 0 26px;padding:24px 26px;border:3px solid #140e0b;border-radius:14px;background:#fffaf2}
+.lo h2{margin:0 0 12px;font-size:28px;font-weight:400}.lo h2.s{font-size:23px}
+.lo p{margin:12px 0 0;font-size:18px}.lo h2+div>p:first-child{margin-top:0}.lo p a{color:#8a3d18}
+.lo-btn{display:block;padding:18px 24px;border-radius:14px;background:#140e0b;color:#f3ecdc;text-decoration:none}
+.lo-btn span{display:block;font-size:17px}.lo-btn b{display:block;font-size:27px;line-height:1.25;color:#e08a4c;font-weight:400}.lo-btn i{font-style:normal}
+.lo-btn:hover b{text-decoration:underline}.lo a:focus-visible{outline:3px solid #cf7a3c;outline-offset:3px}
+.lo ul{list-style:none;margin:0;padding:0}.lo li a{display:block;padding:10px 14px;margin:0 0 8px;border-radius:8px;border-left:6px solid #5f8a3a;background:#e6f0e0;color:#140e0b;text-decoration:none;font-size:18px;line-height:1.35}
+.lo li a:hover b{text-decoration:underline}.lo li span{display:block;font-size:16px}
+@media(max-width:760px){.lo{grid-template-columns:1fr}}
 footer{text-align:center;font-size:16px;opacity:.7;padding:20px}
 </style></head><body>
-<header><h1>GGHS Classical Studies</h1><p>Online resources for Classical Studies at Gisborne Girls' High School.</p></header>
-<main><div class="grid">
+<header><h1>GGHS Classical Studies</h1><p>Online resources for Classical Studies at Gisborne Girls' High School.</p><div id="spauth"></div></header>
+<main><section class="lo" aria-label="Pick up where you left off"><div><h2>Pick up where you left off</h2><div id="lo-go"></div></div><div><h2 class="s">New feedback</h2><div id="lo-fb" role="status"></div></div></section>
+<div class="grid">
 <a class="card" href="stupid-pots/index.html"><h2>Stupid Pots</h2><p>Understanding Greek vase painting: three paths, the François Vase and the Seven Lenses.</p></a>
 <a class="card" href="y11/" style="background:#fff"><h2>Year 11 Classics</h2><p>Roman and Spartan society, Roman religion, creation myth and the Argonautika.</p></a>
 <a class="card" href="y12/" style="background:#fff"><h2>Year 12 Classics</h2><p>Greek religion, deviance, the Iliad and the death of the Roman Republic.</p></a>
@@ -23,4 +34,8 @@ footer{text-align:center;font-size:16px;opacity:.7;padding:20px}
 <a class="card" href="games/" style="background:#fff"><h2>Games</h2><p>Every game in one place, for every year. Olympian Wars is here too: type a code to join your class.</p></a>
 </div></main>
 <footer>Gisborne Girls' High School · Classical Studies</footer>
+<script>window.SP_MYWORK = 'my-work/';</script>
+<script src="courses.js?v=73"></script>
+<script src="stupid-pots/lms.js?v=11"></script>
+<script src="home.js?v=1"></script>
 </body></html>

@@ -22,7 +22,7 @@ details{margin-top:8px}summary{cursor:pointer;font-weight:700;font-size:17px}
 </style></head><body>
 <header><div><h1>Stupid Pots · <b>My work</b></h1><div style="font-size:15px;opacity:.85"><a href="../index.html">Back to Stupid Pots</a></div></div><div id="spauth"></div></header>
 <main><div id="out"><p class="empty">Sign in with your school account to see your work.</p></div></main>
-<script src="../lms.js?v=10"></script>
+<script src="../lms.js?v=11"></script>
 <script>
 (() => {
   const out = document.getElementById('out');
@@ -51,6 +51,7 @@ details{margin-top:8px}summary{cursor:pointer;font-weight:700;font-size:17px}
           <p style="margin:8px 0 0"><a href="${href(last.page)}">Open the page to edit and resubmit →</a></p>
         </section>`;
       }).join('');
+      SP.sawFeedback(j.items);
       if (location.hash) { const el = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (el) el.scrollIntoView(); }
     } catch (e) { out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
   }

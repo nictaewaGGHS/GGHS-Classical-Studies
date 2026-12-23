@@ -85,6 +85,17 @@
   function renew() { if (!box || !SP.user || box.querySelector('.again')) return;
     const a = document.createElement('div'); a.className = 'again'; a.innerHTML = '<p style="margin:0 0 6px">Your sign-in has run out.</p><div></div>'; box.prepend(a); SP.button(a.lastChild); }
 
+  // The last course page this student opened on this device, for "Pick up where you left off" on the home page (home.js).
+  // Booklet pages (window.UP.page) and the pages of Stupid Pots and Crusty Old Buildings count; games, unit homes and My work don't.
+  if ((window.UP && window.UP.page) || /\/(stupid-pots|crusty-old-buildings)\/(?!my-work\/|mark\/|tools\/|briefs\/)[^/]+\/(index\.html)?$/.test(location.pathname))
+    SP.draft('last_page', JSON.stringify({ path: location.pathname.replace(/index\.html$/, ''), t: Date.now() }));
+  SP.lastPage = () => { try { return JSON.parse(SP.draft('last_page')); } catch (e) { return null; } };
+  // Feedback this student has looked at on this device: { which work: when it was marked }. x = an answer or a Doc from 'portal'.
+  SP.fbKey = x => x.aid ? 'doc|' + x.aid : x.page + '|' + x.task;
+  const looked = () => { try { return JSON.parse(SP.draft('fb_seen')) || {}; } catch (e) { return {}; } };
+  SP.isNew = x => { const t = new Date(x.marked).getTime(); return !!x.marked && t > (looked()[SP.fbKey(x)] || 0); };
+  SP.sawFeedback = list => { const m = looked(); list.forEach(x => { const t = x && (x.mark || x.comment) && new Date(x.marked).getTime(); if (t) m[SP.fbKey(x)] = Math.max(t, m[SP.fbKey(x)] || 0); }); SP.draft('fb_seen', JSON.stringify(m)); };
+
   // where the sign-in sits: under the site title, or in a #spauth box on special pages
   let box = document.getElementById('spauth');
   if (!box) {
