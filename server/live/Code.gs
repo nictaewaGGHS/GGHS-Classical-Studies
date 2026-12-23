@@ -59,7 +59,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11 and Year 12 assessments with tabs, Announcements.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11 and Year 12 assessments with tabs, Announcements, Feedback bank.');
 }
 
 function doPost(e) {
@@ -307,6 +307,29 @@ function doPost(e) {
       return out_({ ok: true, announcements: announcements_() });
     }
 
+    // Feedback bank: comments the teacher uses often, one bank for every year. Only the teacher can see it.
+    if (['bank', 'banksave', 'bankremove'].indexOf(q.action) >= 0) {
+      if (!teacher) throw new Error('Teachers only.');
+      if (q.action === 'banksave') {   // a new one, or a change to the one with this id
+        const id = String(q.id || ''), text = String(q.text || '').trim().slice(0, 1000);
+        if (!text) throw new Error('Write something first.');
+        withLock_(() => {
+          const B = bankSheet_(), v = B.getDataRange().getValues();
+          if (!id) { if (!v.some((x, k) => k && String(x[1]) === text.replace(/^'/, ''))) B.appendRow([Utilities.getUuid(), safe_(text), new Date(), '']); return; }
+          const i = v.findIndex((x, k) => k && String(x[0]) === id);
+          if (i < 0) throw new Error('That comment has already been deleted.');
+          B.getRange(i + 1, 2).setValue(safe_(text)); B.getRange(i + 1, 4).setValue(new Date());
+        });
+      }
+      if (q.action === 'bankremove') {
+        withLock_(() => {
+          const B = bankSheet_(), i = B.getDataRange().getValues().findIndex((x, k) => k && String(x[0]) === String(q.id));
+          if (i > 0) B.deleteRow(i + 1);
+        });
+      }
+      return out_({ ok: true, bank: bank_() });
+    }
+
     // Spartan mother game (Year 11 Spartan Society, units/y11-ss/game.js): each student's family and results, one row per student per year.
     // No name, mother's or son's, is used twice in one year. Students get back only Spartan names and results. Real names and emails go to the teacher only, and only when the teacher page asks.
     if (['sparta', 'spartasave', 'spartareset'].indexOf(q.action) >= 0) {
@@ -464,6 +487,10 @@ function track_() { const r = {}; trackSheet_().getDataRange().getValues().slice
 function announceSheet_() { return sheet_('Announcements', ['Id', 'Year', 'Announcement', 'Posted', 'Changed']); }
 function announcements_() {   // newest first
   return announceSheet_().getDataRange().getValues().slice(1).filter(x => x[0] && x[2] !== '').map(x => ({ id: String(x[0]), year: String(x[1]), text: String(x[2]), posted: x[3], changed: x[4] })).reverse();
+}
+function bankSheet_() { return sheet_('Feedback bank', ['Id', 'Comment', 'Added', 'Changed']); }
+function bank_() {   // newest first
+  return bankSheet_().getDataRange().getValues().slice(1).filter(x => x[0] && x[1] !== '').map(x => ({ id: String(x[0]), text: String(x[1]) })).reverse();
 }
 function choicesSheet_() { return sheet_('Choices', ['Email', 'Name', 'Unit', 'Topic', 'Updated', 'Set by']); }
 function allChoices_() { return choicesSheet_().getDataRange().getValues().slice(1).map(x => ({ email: String(x[0]).toLowerCase(), name: x[1], unit: String(x[2]), option: String(x[3]), updated: x[4], by: x[5] })); }
