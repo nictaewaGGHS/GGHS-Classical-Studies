@@ -10,6 +10,14 @@
 @intro How the Greek and Norse narratives of creation, evil and cosmic conflict relate to their traditions: Hesiod’s Theogony, Prometheus and Pandora, and the Titans, then Snorri’s Edda, Loki and Baldur, and Ragnarok. These pages follow your two booklets section by section, with the same numbers. Read each part, answer the short questions as you go, and send your answers to your teacher. The organisers (thinking maps) are shown on each page, but you fill them in in your paper booklet. Your assessment writing stays in your Google Doc.
 @booklet Booklet 1: The Greek Tradition | Hesiod: creation, Prometheus and Pandora, cosmic conflict | 1.1-1.12
 @booklet Booklet 2: The Norse Tradition | The Edda: creation, Loki and Baldur, Ragnarok | 2.1-2.13
+# An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
+@endpage
+@endpart The Theogony and Greek creation | 1.1-1.4
+@endpart Prometheus and Pandora | 1.5-1.7
+@endpart Greek cosmic conflict and myths in practice | 1.8-1.12
+@endpart The Edda and Norse creation | 2.1-2.4
+@endpart Loki and Baldur | 2.5-2.8
+@endpart Ragnarok and myths in practice | 2.9-2.13
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
 # and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;

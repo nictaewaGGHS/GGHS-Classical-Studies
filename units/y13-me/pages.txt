@@ -10,6 +10,8 @@
 @unit y13-me | Medusa | Year 13 | AS 91398 Lasting influences of the classical world | y13/#t1/y13-me/assessment
 @intro Dangerous beauty, monstrous femininity: Medusa through time. How the Greeks thought about beauty and monsters, Medusa’s story in Apollodorus and Ovid, then Medusa in art from the first Archaic gorgoneia through Classical, Hellenistic and Roman art, the Renaissance and Baroque (Cellini, Rubens, Bernini, Caravaggio) and modern artists (Garbati, Hirst, PichiAvo, Moore, Versace, Muniz).
 @booklet Booklet | Dangerous Beauty, Monstrous Femininity: Medusa through Time | 1-8
+# An End of unit page (end/): the student looks back at their work and reviews the unit.
+@endpage
 @button Open the Assessment tab
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,

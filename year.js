@@ -338,11 +338,16 @@
   // "One thing I'll do differently" from the End of unit page of the unit before (units/end-of-unit.js), until the student hides it.
   const goalOff = u => 'goal_off_' + u.id + '_' + ((SP.user || {}).email || '');
   function goalLine(u) {
-    const list = vis(), prev = list[list.findIndex(x => x.id === u.id) - 1], g = prev && SP.user && portal && (portal.goals || {})[prev.id];
+    const list = vis(), prev = list[list.findIndex(x => x.id === u.id) - 1], G = (SP.user && portal && portal.goals) || {}, g = prev && (G[prev.id] || G[prev.id + '-' + ((portal && portal.choices) || {})[prev.id]]);
     if (!g || localStorage.getItem(goalOff(u))) return '';
     return `<div class="fb"><b>After ${esc(prev.name)}, you said you’d do this differently:</b><br>${esc(g)}<div class="row"><button class="btn ghost goalhide" data-u="${u.id}">Hide this</button></div></div>`;
   }
+  // The End of unit page opens in the Coursework frame like the booklet pages. A topic with its own website opens it as a page.
+  document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('.endlink'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey || !(cur in ui)) return;
+    const U = C.units[ui[cur]], v = viewUnit(U), es = v && siteOf(v); if (!es || a.href.indexOf(new URL(SITE_ROOT + es.site, location.href).href) !== 0) return;
+    e.preventDefault(); localStorage.setItem(embKey(v), a.href); part[U.id] = 'content'; draw(); });
   document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.goalhide'); if (!b) return; localStorage.setItem(goalOff({ id: b.dataset.u }), '1'); b.closest('.goalbox').innerHTML = ''; });
+  const endBits = u => (endUrl(u.opt || u) ? `<p class="msg">Finished the unit? <a class="endlink" href="${esc(SITE_ROOT + endUrl(u.opt || u))}">End of unit: look back</a></p>` : '') + `<div class="goalbox">${goalLine(u)}</div>`;
   function trackCard(u) {
     return `<section class="card" id="c-track"><h2>${esc(u.opt ? u.name + ': ' + u.opt.name : u.name)} <span class="ph">${esc(termLabel(u))}</span></h2>
         <div class="path">${u.booklet.map((b, i) => { const st = unitDone(u) ? 'done' : state(u, i), pg = !u.opt && u.site && (u.pages || [])[i];
@@ -350,7 +355,7 @@
             : `<div class="nd ${st}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : '&nbsp;'}</small><b>${esc(b)}</b></div>`; }).join('')}</div>
         ${!u.opt && u.site && u.pages ? '<p class="msg">Tap a section to open its page.</p>' : ''}
         ${hereLine(u)}
-        <div class="goalbox">${goalLine(u)}</div>
+        ${endBits(u)}
       </section>`;
   }
   function unitHtml(u) {
@@ -515,7 +520,7 @@
     const topic = U.options && u && u.opt, pt = partOf(U);
     const own = !U.options && U.site, ptask = own && part[U.id] === 'tasks';
     $('unit').innerHTML = (U.options ? partTabs(U) : own ? pageTabs(U) : '') + (!u ? chooseHtml(U) : own ? (ptask ? cardTask(u) + cardDoc(u) : trackCard(u) + cardPage(u))
-      : !topic ? unitHtml(u) : pt === 'assess' ? trackCard(u) + cardMinis(u) + cardDoc(u) : cardPage(u));
+      : !topic ? unitHtml(u) : pt === 'assess' ? trackCard(u) + cardMinis(u) + cardDoc(u) : endBits(u) + cardPage(u));
     $('unit').onclick = e => {
       if (e.target.id === 'todoc') { $('c-doc').scrollIntoView({ block: 'start' }); return; }
       const g = e.target.closest('#utabs button'); if (g) { go(g.dataset.go); return; }

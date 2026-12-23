@@ -14,6 +14,12 @@
 @booklet Booklet 2 | Euthyphro | 1.1-1.5
 @booklet Booklet 3 | Meno | 2.1-2.5
 @booklet Booklet 4 | Republic Book 1 | 3.1-3.5
+# An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
+@endpage
+@endpart Ways of knowing | 0.1-0.5
+@endpart Euthyphro | 1.1-1.5
+@endpart Meno | 2.1-2.5
+@endpart Republic Book 1 | 3.1-3.5
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
 # and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;

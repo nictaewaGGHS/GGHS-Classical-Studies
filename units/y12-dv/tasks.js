@@ -11,6 +11,7 @@ courseUnit('y12-dv', {
   // The booklets as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y12-dv/', siteName: "Deviance: booklet pages",
   practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
+  endpage: true,   // the unit has an End of unit page (end/), shown on the teacher page under Analytics
   pages: [
     { id: 'y12-dv-0', url: '0/', name: "0 Getting started" },
     { id: 'y12-dv-1', url: '1/', name: "1 Demonology 101" },

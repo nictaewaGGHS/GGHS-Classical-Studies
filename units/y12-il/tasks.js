@@ -11,6 +11,7 @@ courseUnit('y12-il', {
   // The booklets as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y12-il/', siteName: "Iliad vs Troy: booklet pages",
   practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
+  endpage: true,   // the unit has an End of unit page (end/), shown on the teacher page under Analytics
   pages: [
     { id: 'y12-il-0-1', url: '0-1/', name: "0.1 The Iliad in 52 Days" },
     { id: 'y12-il-0-2', url: '0-2/', name: "0.2 Context: Myth, History and the Homeric Question" },

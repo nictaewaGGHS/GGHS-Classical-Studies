@@ -1,0 +1,11 @@
+# The End of unit page for a topic that is its own website (no booklet pages here). After a change, run:
+#   python3 tools/unit-pages/build.py units/y13-id-pompeii
+# @end id | name | year | standard | topic in units/y13-id/tasks.js | the site's name | how its answers are saved
+# @endpart name | first-last page of the site: students say how sure they feel about each part
+@end y13-id-pompeii | Ideologies: Pompeii | Year 13 | AS 91397 Ideologies | pompeii | Crusty Old Buildings | Thick description
+@endpart The eruption, digging and building | cob-1-1:cob-1-3
+@endpart Public buildings, streets and tombs | cob-1-4:cob-1-8
+@endpart Houses | cob-2-1:cob-2-9
+@endpart Villas | cob-2-10:cob-2-11
+@endpart Mosaics | cob-3-1:cob-3-5
+@endpart Wall painting | cob-3-6:cob-3-11

@@ -12,6 +12,16 @@
 @booklet Parts 1–2 | Democracy at work; demagogues | 1.1-2.4
 @booklet Parts 3–5 | War and peace; empire; class | 3.1-5.1
 @booklet Parts 6–8 and Synthesis | New ideas; utopia and citizenship; saving the city; what were Aristophanes’ politics? | 6.1-S.1
+# An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
+@endpage
+@endpart Approaching Aristophanes | 0.1-0.5
+@endpart Democracy at work | 1.1-1.4
+@endpart Demagogues and free speech | 2.1-2.4
+@endpart War and peace | 3.1-3.3
+@endpart Empire and class | 4.1-5.1
+@endpart New ideas: Clouds | 6.1-6.1
+@endpart Utopia and citizenship | 7.1-7.2
+@endpart Saving the city, and Aristophanes’ politics | 8.1-S.1
 @glossary agōn = A formal debate between two characters. ;; Agora = The marketplace and civic centre of Athens. ;; anaideia = Shamelessness, impudence. ;; dēmos = The people; the citizen body acting as a whole. ;; demagogue = 'Leader of the people': a popular politician. ;; ekklēsia = The Assembly of male citizens on the Pnyx. ;; eisphora = A capital levy, a tax on the wealthy in wartime. ;; ekkyklema = A wheeled platform that rolled out interior scenes. ;; hybris = Insulting, excessive behaviour that dishonours others. ;; kalos kagathos = 'Fine and good': the elite ideal of a gentleman. ;; mēkhanē = The stage crane used for flying characters. ;; metic = A free foreigner living permanently in Athens. ;; nomos / physis = Law or custom against nature. ;; oligarchy = Rule by the few, usually the rich. ;; parabasis = The chorus' address to the audience. ;; phoros = The tribute paid by Athens' allies. ;; ponēros = Bad, worthless; a scoundrel. ;; Probouloi = Ten elderly commissioners appointed after Sicily (413). ;; Prytaneis = The presiding committee of the Council. ;; sophist = A teacher who gave instruction, especially in rhetoric, for a fee. ;; sykophantēs = A prosecutor for profit; an informer.
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,

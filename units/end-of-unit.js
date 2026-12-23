@@ -16,18 +16,19 @@
   const useDraft = () => { const d = stored(); ['r', 'v'].forEach(k => { if (d[k]) { S[k] = Object.assign(blank()[k], d[k]); dirty[k] = true; } }); };
 
   const best = p => { try { const v = localStorage.getItem('up_quiz_' + p + '_' + SP.who()); return v === null ? null : Number(v); } catch (e) { return null; } };
-  const mine = p => ((portal && portal.subs) || []).filter(x => String(x.page) === p && x.task === 'Page answers');
+  const mine = p => ((portal && portal.subs) || []).filter(x => String(x.page) === p && x.task === (UP.task || 'Page answers'));
   const said = x => (x.mark ? 'Mark: ' + x.mark : '') + (x.mark && x.comment ? '\n' : '') + (x.comment || '');
   function results(s) {
-    const it = mine(s.id), b = best(s.id), out = [!SP.user ? '' : !portal ? 'Checking…' : portal.error ? '' : it.length ? '✓ Answers sent' : 'Answers not sent'];
-    if (s.quiz) out.push(b === null ? '' : 'Best quiz score: ' + b + ' of ' + s.quiz);
+    const n = s.pages.filter(p => mine(p.id).length).length, all = s.pages.length, done = s.pages.filter(p => p.quiz && best(p.id) !== null);
+    const out = [s.part ? s.short : '', !SP.user ? '' : !portal ? 'Checking…' : portal.error ? '' : all === 1 ? (n ? '✓ Answers sent' : 'Answers not sent') : (n === all ? '✓ ' : '') + n + ' of ' + all + ' pages sent'];
+    if (done.length) out.push((done.length > 1 ? 'Best quiz scores: ' : 'Best quiz score: ') + done.reduce((a, p) => a + best(p.id), 0) + ' of ' + done.reduce((a, p) => a + p.quiz, 0));
     return out.filter(Boolean).join(' · ');
   }
   function feedback() {
     if (!SP.user) return '';
     if (!portal) return '<p class="eu-hint">Looking for your feedback…</p>';
     if (portal.error) return '<p class="eu-hint">Couldn’t load your feedback just now. It is on My work.</p>';
-    const list = UP.secs.map(s => ({ n: s.name, x: mine(s.id).filter(x => x.mark || x.comment).pop() })).filter(y => y.x);
+    const list = [].concat(...UP.secs.map(s => s.pages)).map(s => ({ n: s.name, x: mine(s.id).filter(x => x.mark || x.comment).pop() })).filter(y => y.x);
     Object.keys(portal.docs || {}).forEach(a => { const d = portal.docs[a], t = (portal.assess || {})[a]; if ((a === UP.unit || a.replace(/\d+$/, '') === UP.unit) && (d.mark || d.comment)) list.push({ n: (t && (t.part || t.title)) || 'Assessment', x: d }); });
     return list.length ? '<p class="eu-hint">Feedback your teacher gave you in this unit:</p>' + list.map(y => `<div class="eu-fb"><b>${esc(y.n)}</b>\n${esc(said(y.x))}</div>`).join('')
       : '<p class="eu-hint">There is no written feedback on the site for this unit yet. You can write about feedback you were given in class.</p>';
@@ -38,18 +39,18 @@
   function draw() {
     box.innerHTML = `<article class="sec" id="me"><div class="sh"><h3>Part 1: Looking at me</h3></div>
         <p class="eu-who"><b>Who can read this:</b> you and your teacher. Your teacher sees your name with it. Nobody else in the class can see it.</p>
-        <p><b>How sure do you feel about each section?</b> One tap each. Your own results are beside it. Quiz scores are from this computer, and only you can see them.</p>
+        <p><b>How sure do you feel about each ${UP.secs[0].part ? 'part' : 'section'}?</b> One tap each. Your own results are beside it.${UP.secs.some(s => s.pages.some(p => p.quiz)) ? ' Quiz scores are from this computer, and only you can see them.' : ''}</p>
         ${UP.secs.map(s => `<div class="eu-row"><div class="eu-s"><a href="${esc(s.url)}">${esc(s.name)}</a><span data-res="${esc(s.id)}">${esc(results(s))}</span></div>
           <div class="eu-taps" role="radiogroup" aria-label="${esc(s.name)}: how sure?">${RATE.map((t, i) => `<label><input type="radio" name="${esc(s.id)}" value="${i + 1}"${S.r.sure[s.id] === i + 1 ? ' checked' : ''}><span>${t}</span></label>`).join('')}</div></div>`).join('')}
         ${area('r', 'proud', 'What are you proudest of?')}
         <div id="eu-fbs" style="margin-top:22px">${feedback()}</div>
         ${area('r', 'feedback', 'What feedback did you get, and what did you do with it?')}
-        ${area('r', 'goal', 'One thing you’ll do differently next unit', 'This will pop up at the start of your next unit, to remind you.')}
+        ${UP.last ? area('r', 'goal', 'One thing you’ll do differently next time') : area('r', 'goal', 'One thing you’ll do differently next unit', 'This will pop up at the start of your next unit, to remind you.')}
         ${foot('r', 'Send part 1')}</article>
       <article class="sec" id="unit"><div class="sh"><h3>Part 2: Looking at the unit</h3></div>
         <p class="eu-who"><b>Who can read this:</b> your teacher. Nobody else in the class can see it. You choose whether your name is on it.</p>
         <p id="eu-hq"><b>What helped you learn most?</b> Tap as many as you like.</p>
-        <div class="eu-taps" role="group" aria-labelledby="eu-hq">${Object.keys(HELPED).map(h => `<label><input type="checkbox" data-h="${h}"${S.v.helped.indexOf(h) >= 0 ? ' checked' : ''}><span>${HELPED[h]}</span></label>`).join('')}</div>
+        <div class="eu-taps" role="group" aria-labelledby="eu-hq">${Object.keys(HELPED).filter(h => h !== 'games' || UP.games).map(h => `<label><input type="checkbox" data-h="${h}"${S.v.helped.indexOf(h) >= 0 ? ' checked' : ''}><span>${HELPED[h]}</span></label>`).join('')}</div>
         ${area('v', 'dragged', 'What dragged, or lost you?')}
         ${area('v', 'change', 'One thing to change for next year')}
         <label class="eu-hide"><input type="checkbox" id="eu-hide"${S.v.hide ? ' checked' : ''}><span>Don’t show my name on part 2<small>Your teacher will see your answers without your name. In a small class they may still guess who wrote it, so only write what you are happy for them to read.</small></span></label>
