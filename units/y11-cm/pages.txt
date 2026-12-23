@@ -50,6 +50,10 @@
 @key einherjar = the chosen human warriors whom Odin kept in Valhalla
 @key Vigrid = the battlefield where the gods meet their enemies at Ragnarok
 
+# The unit's game (lasagne/, hand-written, one story for the whole unit): section | address | name | one line about it
+@minigame 1.1 | lasagne/ | In the Beginning, There Was Lasagne | You are the creator. Pick your path and see how your universe ends.
+@minigame 2.13 | lasagne/ | In the Beginning, There Was Lasagne | You know the real myths now. How many of them can you find in this one?
+
 @assessment Booklet pages 3–4
 p Religious Studies 1.2 (AS 91917, 5 credits, internal): how a significant narrative relates to a religious or spiritual tradition.
 list Achievement criteria: Achieved: demonstrate understanding of how a significant narrative relates to a religious or spiritual tradition. ;; Merit: explain how a significant narrative relates to a religious or spiritual tradition. ;; Excellence: examine how a significant narrative relates to a religious or spiritual tradition.
