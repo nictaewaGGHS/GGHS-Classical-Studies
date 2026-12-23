@@ -34,3 +34,4 @@ input.gapin.right{border-color:#5f8a3a;background:#e6f0e0}input.gapin.wrong{bord
 .know{font:700 15px Arial,sans-serif;border:2px solid #7a6a5a;border-radius:999px;background:#fff;color:#140e0b;padding:6px 14px;cursor:pointer}.know[aria-pressed=true]{background:#5f8a3a;border-color:#3d5a26;color:#fff}
 .tag{display:inline-block;font-size:13px;font-weight:700;background:#efe4d0;border-radius:999px;padding:2px 10px;margin:0 6px 0 0}
 @media print{header.top,.texts,.tabs,.lead,.std,.noprint{display:none!important}body{background:#fff}.card,.essay{border:0;padding:0}}
+#mins{width:90px}.clock .btn:disabled{opacity:.45;cursor:default}

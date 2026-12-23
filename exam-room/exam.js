@@ -44,8 +44,8 @@
         <p>In the exam you choose <b>one</b> question and write one essay about ${esc(X.about)}. NZQA suggests about ${X.words[0]} to ${X.words[1]} words (${X.pages} pages).</p>
         <div class="row"><label class="f" for="yr">Paper</label><select id="yr">${years().map(v => `<option${v === y ? ' selected' : ''}>${v}</option>`).join('')}</select><a id="nz" target="_blank" rel="noopener">See the real paper at NZQA</a></div>
         <div id="qs"></div>
-        <div class="row"><label class="f" for="mins">Time</label><select id="mins">${[30, 45, 60, 75, 90].map(m => `<option value="${m}"${m === 60 ? ' selected' : ''}>${m} minutes</option>`).join('')}</select><button class="btn" id="go" disabled>Start the clock</button><span class="msg" id="pm">Choose a question first.</span></div>
-        <p class="msg">An hour is a good guess for one essay. Change it if your teacher tells you something different, or if you get extra time.</p></section>
+        <div class="row"><label class="f" for="mins">Time</label><input class="t" id="mins" type="number" min="5" max="240" step="5" value="${load('mins', 60)}"><span>minutes</span><button class="btn" id="go" disabled>Start the clock</button><span class="msg" id="pm">Choose a question first.</span></div>
+        <p class="msg">Type any time you like, from 5 to 240 minutes. You can also add or take off 5 minutes while the clock is running.</p></section>
       ${past.length ? `<section class="card"><h2>Your practice essays</h2>${past.map((p, i) => `<details class="tkfold"><summary>${esc(new Date(p.t).toLocaleDateString('en-NZ', { day: 'numeric', month: 'short' }))} · ${p.y}, question ${p.n} · ${words(p.essay)} words in ${p.used} minutes</summary><p><b>${esc(X.papers[p.y][p.n - 1])}</b></p><div class="essay">${esc(p.essay)}</div><div class="row"><button class="btn ghost" data-copy="${i}">Copy</button><button class="btn ghost" data-del="${i}">Delete</button><span class="msg"></span></div></details>`).join('')}</section>` : ''}
       <p class="msg">Questions © New Zealand Qualifications Authority, from its past papers.</p>`;
     const list = () => {
@@ -54,7 +54,7 @@
       $$('.pickq').forEach(b => b.onclick = () => { n = +b.dataset.n; $$('.pickq').forEach(c => c.setAttribute('aria-pressed', c === b)); $('#go').disabled = false; $('#pm').textContent = ''; });
     };
     $('#yr').onchange = e => { y = e.target.value; $('#pm').textContent = 'Choose a question first.'; list(); }; list();
-    $('#go').onclick = () => { const m = +$('#mins').value; save('run_' + T.id, { y: +y, n, mins: m, left: m * 60, at: Date.now(), plan: '', essay: '' }); draw(); scrollTo(0, 0); };
+    $('#go').onclick = () => { const m = Math.min(240, Math.max(5, Math.round(+$('#mins').value) || 60)); save('mins', m); save('run_' + T.id, { y: +y, n, mins: m, left: m * 60, at: Date.now(), plan: '', essay: '' }); draw(); scrollTo(0, 0); };
     $$('[data-copy]').forEach(b => b.onclick = () => copy(past[b.dataset.copy].essay, b));
     $$('[data-del]').forEach(b => b.onclick = () => { if (b.dataset.sure) { past.splice(+b.dataset.del, 1); save('past_' + T.id, past); draw(); } else { b.dataset.sure = 1; b.textContent = 'Press again to delete it'; } });
   }
@@ -65,21 +65,25 @@
   // run: left = seconds left when the clock last started or stopped; at = when it started, 0 while paused.
   const left = r => r.at ? r.left - (Date.now() - r.at) / 1000 : r.left;
   function sit(r) {
-    const id = T.id, keep = () => save('run_' + id, r), all = r.mins * 60, t1 = Math.round(r.mins / 6), t3 = Math.max(3, Math.round(r.mins / 12));
-    room.innerHTML = `<div class="clock"><b id="tm" role="timer"></b><span class="ph2" id="ph"></span><button class="btn ghost" id="pause"></button><button class="btn alt" id="fin">I’ve finished</button><div class="bar"><i></i></div></div>
+    const id = T.id, keep = () => save('run_' + id, r);
+    room.innerHTML = `<div class="clock"><b id="tm" role="timer"></b><span class="ph2" id="ph"></span><button class="btn ghost" id="less" aria-label="Take off 5 minutes">− 5 min</button><button class="btn ghost" id="more" aria-label="Add 5 minutes">+ 5 min</button><button class="btn ghost" id="pause"></button><button class="btn alt" id="fin">I’ve finished</button><div class="bar"><i></i></div></div>
       <p class="msg">${esc(T.name)} · AS ${T.exam} · ${r.y} paper, question ${r.n}</p><p class="theq">${esc(X.papers[r.y][r.n - 1])}</p>
       <h3><label for="plan">Plan</label></h3><textarea id="plan" placeholder="Your answer in one sentence, then three points with a quote for each."></textarea>
       <h3><label for="essay">Essay</label></h3><textarea id="essay" spellcheck="false"></textarea>
       <p class="msg"><span id="wc"></span> Aim for ${X.words[0]} to ${X.words[1]}. It saves as you type.</p>
       <div class="row"><button class="btn ghost" id="quit">Stop and throw this away</button></div>`;
     const show = () => {
+      const all = r.mins * 60, t1 = Math.round(r.mins / 6), t3 = Math.max(3, Math.round(r.mins / 12));
       const s = left(r), a = Math.abs(Math.round(s)), used = (all - s) / 60;
       $('#tm').textContent = (s < 0 ? '+' : '') + Math.floor(a / 60) + ':' + String(a % 60).padStart(2, '0');
       $('#ph').textContent = !r.at ? 'Paused' : s < 0 ? 'Time’s up. Finish your sentence, then press I’ve finished.' : used < t1 ? `Planning time: about ${t1} minutes` : s > t3 * 60 ? 'Writing time' : 'Last few minutes: read it through and fix it';
       $('.bar i').style.width = Math.min(100, Math.max(0, used / r.mins * 100)) + '%'; $('#pause').textContent = r.at ? 'Pause' : 'Carry on';
+      $('#less').disabled = s <= 300; $('#more').disabled = r.mins >= 240;
     };
     const count = () => { const w = words(r.essay); $('#wc').textContent = w + (w === 1 ? ' word.' : ' words.'); };
     for (const k of ['plan', 'essay']) { const el = $('#' + k); el.value = r[k]; el.oninput = () => { r[k] = el.value; keep(); if (k === 'essay') count(); }; }
+    const shift = m => { r.left += m * 60; r.mins += m; keep(); show(); };
+    $('#less').onclick = () => { if (left(r) > 300) shift(-5); }; $('#more').onclick = () => shift(5);
     $('#pause').onclick = () => { r.left = left(r); r.at = r.at ? 0 : Date.now(); keep(); show(); };
     $('#fin').onclick = () => { r.left = left(r); r.at = 0; r.done = 1; keep(); review(r); };
     $('#quit').onclick = e => { if (!e.target.dataset.sure) { e.target.dataset.sure = 1; e.target.textContent = 'Press again to throw it away'; return; } SP.draft('exam_run_' + id, ''); draw(); };
