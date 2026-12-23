@@ -10,9 +10,9 @@
 (root => {
   const OW = root.OW || require('./rules.js'), AI = root.OWPlayers || require('./players.js');
   // The longest each event stays on a player's screen, at "2 seconds between moves" (screen.js: tell). Nobody's time to answer starts before they have seen it.
-  const SHOW = { claims: 1.8, tie: 1.8, tieBroken: 1.8, openAgain: 1.8, starts: 1.6, missed: 1.3, common: 1.7, faceoff: 3.6, gain: 1.2, paid: 1.2, destroyed: 1.6, skip: 1.4, swapped: 1.5, swapGot: 2.6, hadesLeft: 2.8, bargain: 2.8, gaveUp: 1.8, box: 4.2, drew: 2.2, risen: 1.7, stirs: 1.4, whirl: 1.9, whirled: 1.6, whirlGot: 3, looks: 1.2, looked: 1.1, redirect: 2, blocked: 1.3, lost: 1.9, out: 1.8, renewed: 2.4, kept: 2.4 };
+  const SHOW = { claims: 1.8, tie: 1.8, tieBroken: 1.8, openAgain: 1.8, starts: 1.6, missed: 1.3, common: 1.7, faceoff: 3.6, gain: 1.2, paid: 1.2, destroyed: 1.6, skip: 1.4, swapped: 1.5, swapGot: 2.6, hadesLeft: 2.8, bargain: 2.8, gaveUp: 1.8, box: 4.2, drew: 2.2, risen: 1.7, stirs: 1.4, whirl: 1.9, whirled: 1.6, whirlGot: 3, looks: 1.2, looked: 1.1, redirect: 2, blocked: 1.3, lost: 1.9, out: 1.8, renewed: 2.4, kept: 2.4, ambushed: 2 };
   const AWAY = 15000, GRACE = 5000, KEEP = 60;   // away: how long a dropped player keeps their seat before the computer plays for them
-  const ANSWERS = ['respond', 'blockCall', 'openCall', 'redirect'];
+  const ANSWERS = ['respond', 'blockCall', 'openCall', 'redirect', 'ambush'];
   // Nicknames may only hold letters, numbers, spaces and a few marks, so they are always safe to put on a screen.
   const tidy = n => String(n || '').normalize('NFC').replace(/['‘`]/g, '’').replace(/[^\p{L}\p{M}\p{N} ’.-]/gu, '').replace(/\s+/g, ' ').trim().slice(0, 14).trim();
 
@@ -55,7 +55,7 @@
     // One short line for the teacher's screen. It only ever says what the whole table can see.
     function note(t, e) {
       const n = i => nameOf(t.seats[i]), c = e.god && OW.card(e.god).name;
-      const say = { starts: () => `${n(e.p)} leads with ${c}`, calls: () => `${n(e.p)} calls on ${c}`, common: () => `${n(e.p)} uses ${OW.card(e.id).name}`, faceoff: () => `${n(e.by)} calls ${n(e.p)}’s bluff: ${e.has ? 'it was true' : 'it was a lie'}`, blocks: () => `${n(e.p)} blocks with ${c}`, lost: () => `${n(e.p)} loses ${c}`, out: () => `${n(e.p)} is out`, bargain: () => 'Hekate strikes', box: () => 'Pandora’s Box is open', whirl: () => 'Whirlpool!', won: () => `${n(e.p)} wins` }[e.e];
+      const say = { starts: () => `${n(e.p)} leads with ${c}`, calls: () => `${n(e.p)} calls on ${c}`, common: () => `${n(e.p)} uses ${OW.card(e.id).name}`, faceoff: () => `${n(e.by)} calls ${n(e.p)}’s bluff: ${e.has ? 'it was true' : 'it was a lie'}`, blocks: () => `${n(e.p)} ${e.amb ? 'ambushes' : 'blocks'} with ${c}`, lost: () => `${n(e.p)} loses ${c}`, out: () => `${n(e.p)} is out`, bargain: () => 'Hekate strikes', box: () => 'Pandora’s Box is open', whirl: () => 'Whirlpool!', won: () => `${n(e.p)} wins` }[e.e];
       if (say) t.note = say();
     }
     function clocks(t) {   // sets when each seat must have answered by, whenever it is asked something new

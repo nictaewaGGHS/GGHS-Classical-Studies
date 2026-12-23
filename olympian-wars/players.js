@@ -116,6 +116,12 @@
       return m;
     }
 
+    if (v.phase === 'ambush') {   // snatch what was just stolen? More tempting the more there is
+      if (holds('artemis')) return { a: 'block', god: 'artemis' };
+      const d = danger('artemis');
+      return d < 1 && rnd() < (last ? .05 : .11) * v.act.stolen * w.lie * (1 - d * .6) ? { a: 'block', god: 'artemis' } : { a: 'pass' };
+    }
+
     // Answering: accept, block or shout "Bluff!"
     const a = v.act, hitsMe = (v.phase === 'respond' && a.targets.includes(v.me)) || v.phase === 'redirect';
     const deadly = a && GODS[a.god] && GODS[a.god].kill;

@@ -7,7 +7,7 @@
      g.act(p, move)     make a move (false if it is not allowed)
      g.auto(p)          the move made for a player who runs out of time
      g.take()           what has happened since the last call, to show on screen (an event with "to" is for that player only)
-   Moves: opening {claim}   your turn {play, target, give} (give: the god to swap, or the god to give up if a bluffed Hekate is not called)   answering {a:'pass'} {a:'block', god} {a:'call', on}
+   Moves: opening {claim}   your turn {play, target, give} (give: the god to swap, or the god to give up if a bluffed Hekate is not called)   answering {a:'pass'} {a:'block', god} {a:'call', on}   (an ambush is {a:'block', god:'artemis'} too)
           giving up a god {lose: position}   Apollo {take, give} or {take: -1}   Poseidon {give}, then {take: position in the whirlpool} */
 (root => {
   const GODS = {
@@ -22,7 +22,7 @@
     ares: { n: 9, name: 'Ares', title: 'God of war', power: 'To battle!', cost: 1, text: 'Pay 1 obol. Roll the dice, count from your right, assassinate a god.', kill: 1 },
     demeter: { n: 10, name: 'Demeter', title: 'Goddess of agriculture', power: 'Harvest festival', text: 'Take 3 obols.' },
     hephaestus: { n: 11, name: 'Hephaestus', title: 'God of the forge', power: 'Achilles’ shield', text: 'Block only: defend yourself from any action that loses you obols.', guard: 1 },
-    artemis: { n: 12, name: 'Artemis', title: 'Goddess of the hunt', power: 'The hunt', text: 'Destroy 3 obols belonging to one player.', aim: 1, coins: 1 },
+    artemis: { n: 12, name: 'Artemis', title: 'Goddess of the hunt', power: 'The hunt', text: 'Destroy 3 of a player’s obols. Or ambush: snatch stolen obols.', aim: 1, coins: 1 },
     aphrodite: { n: 13, name: 'Aphrodite', title: 'Goddess of love', power: 'Cupid’s arrow', text: 'Take 2 obols from one player.', aim: 1, coins: 1 },
     hekate: { n: 14, name: 'Hekate', title: 'Goddess of magic', power: 'Dark Bargain', text: 'Sacrifice Hekate. Three random players each lose a random god.' },
     pandora: { n: 15, name: 'Pandora', title: 'The first woman', power: 'Pandora’s Box', text: 'All hands go into the box and are dealt out again. Then Pandora leaves.' }
@@ -35,6 +35,7 @@
   const IDS = Object.keys(GODS), START = 4, HAND = 3, LEAST = 7;   // LEAST: fewest gods a game can be played with
   const LEAVE = ['hades', 'pandora', 'hekate'];
   const ONCE = ['hades', 'pandora'];   // each of these cards works once and then leaves the game
+  const STEAL = ['hera', 'aphrodite', 'dionysus', 'hermes'];   // powers that take obols from somebody, so Artemis can ambush them
   const card = id => GODS[id] || COMMON[id];
   // Which gods can answer this one: the same god, plus the two defenders.
   const blockers = god => [god].concat(GODS[god].kill ? ['athena'] : [], GODS[god].coins ? ['hephaestus'] : []);
@@ -168,6 +169,7 @@
       } else if (t.t === 'random') { if (!P[t.p].out) { s.losing = { why: 'bargain', by: a.by }; drop(t.p, int(P[t.p].hand.length)); }
       } else if (t.t === 'openNext') { openWindow(); }
       else if (t.t === 'openWon') { start(t.p); }
+      else if (t.t === 'ambush') { if (a.stolen && !P[a.by].out && s.gods.includes('artemis')) wait('ambush', others(a.by)); }   // anyone but the thief may claim Artemis and snatch the lot; the first to speak gets the chance
       else if (t.t === 'proved') {   // the claim was true, so anyone it hits who has not answered yet can still block
         a.proven = true;
         const w = a.targets.filter(i => !P[i].out && !a.answers[i]);
@@ -175,13 +177,14 @@
       } else if (t.t === 'hit') { hit(t.p); }
       else if (t.t === 'block') {
         if (P[t.p].out) return;
-        a.block = { p: t.p, god: t.god, last: t.last, passed: [] };
-        say('blocks', { p: t.p, god: t.god, last: t.last }); claimed(t.p, t.god);
+        a.block = { p: t.p, god: t.god, last: t.last, amb: t.amb, passed: [] };
+        say('blocks', { p: t.p, god: t.god, last: t.last, amb: t.amb, by: a.by }); claimed(t.p, t.god);
         wait('blockCall', others(t.p));
       } else if (t.t === 'stands') {
         a.block = null;
         if (t.god === 'athena') { const n = Math.min(P[t.p].obols, GODS.athena.cost); P[t.p].obols -= n; say('pays', { p: t.p, n }); }   // a lie that is caught costs no obols
         renew(t.p, t.god);
+        if (t.amb) { const n = Math.min(P[a.by].obols, a.stolen); P[a.by].obols -= n; P[t.p].obols += n; return say('ambushed', { p: t.p, by: a.by, n }); }
         if (t.god === 'athena' && !t.last) {
           const v = pick(others(t.p)); a.redirect = { from: t.p, to: v };
           say('redirect', { from: t.p, to: v, god: a.god });
@@ -219,16 +222,17 @@
       s.todo = a.targets.length
         ? a.targets.map(i => a.answers[i] && a.answers[i].a === 'block' ? { t: 'block', p: i, god: a.answers[i].god } : { t: 'hit', p: i })
         : [{ t: 'self' }];
+      if (STEAL.includes(a.god)) s.todo.push({ t: 'ambush' });
     }
     function hit(p) {
       const a = s.act, me = P[a.by], you = P[p];
       if (you.out) return;
       if (GODS[a.god].kill) return s.todo.unshift({ t: 'lose', p, why: 'killed', by: a.by });
-      if (a.god === 'hermes') { you.skip = true; const n = me.out ? 0 : Math.min(1, you.obols); you.obols -= n; me.obols += n; if (n) say('paid', { p, by: a.by, n }); return say('skip', { p, by: a.by }); }
+      if (a.god === 'hermes') { you.skip = true; const n = me.out ? 0 : Math.min(1, you.obols); you.obols -= n; me.obols += n; a.stolen = (a.stolen || 0) + n; if (n) say('paid', { p, by: a.by, n }); return say('skip', { p, by: a.by }); }
       if (a.god === 'artemis') { const n = Math.min(3, you.obols); you.obols -= n; say('destroyed', { p, n, god: a.god }); return; }   // back to the bank, nobody gets them
       if (me.out) return;
       const n = Math.min(you.obols, a.god === 'aphrodite' ? 2 : 1);
-      you.obols -= n; me.obols += n; say('paid', { p, by: a.by, n });
+      you.obols -= n; me.obols += n; a.stolen = (a.stolen || 0) + n; say('paid', { p, by: a.by, n });
       if (a.god === 'dionysus') {
         const i = int(me.hand.length), j = int(you.hand.length), gave = me.hand[i], got = you.hand[j];
         me.hand[i] = got; you.hand[j] = gave; changed(a.by); changed(p);
@@ -314,14 +318,20 @@
           const b = a.block;
           if (callOk) {
             const has = faceoff(b.p, b.god, p); s.wait = [];
-            s.todo.unshift(...(has ? [{ t: 'lose', p, why: 'wrong', by: b.p }, { t: 'stands', p: b.p, god: b.god, last: b.last }]
-              : [{ t: 'lose', p: b.p, why: 'caught', by: p }, { t: 'hit', p: b.p }]));
+            s.todo.unshift(...(has ? [{ t: 'lose', p, why: 'wrong', by: b.p }, { t: 'stands', p: b.p, god: b.god, last: b.last, amb: b.amb }]
+              : [{ t: 'lose', p: b.p, why: 'caught', by: p }].concat(b.amb ? [] : { t: 'hit', p: b.p })));
             run(); return true;
           }
           if (m.a !== 'pass') return false;
           done(); say('passes', { p });
-          if (!s.wait.length) { s.todo.unshift({ t: 'stands', p: b.p, god: b.god, last: b.last }); run(); }
+          if (!s.wait.length) { s.todo.unshift({ t: 'stands', p: b.p, god: b.god, last: b.last, amb: b.amb }); run(); }
           return true;
+        }
+        case 'ambush': {
+          if (m.a === 'block') { if (m.god !== 'artemis') return false; s.wait = []; s.todo.unshift({ t: 'block', p, god: 'artemis', last: true, amb: true }); }
+          else if (m.a === 'pass') { done(); say('passes', { p, amb: true }); }
+          else return false;
+          if (!s.wait.length) run(); return true;
         }
         case 'redirect': {
           if (m.a === 'block') { if (m.god !== 'athena' || !blocks(p, a.god).includes('athena')) return false; s.wait = []; s.todo.unshift({ t: 'block', p, god: 'athena', last: true }); }
@@ -375,7 +385,7 @@
         me: p, phase: s.phase, wait: s.wait.slice(), turn: s.turn, count: s.count, deck: s.deck.length, gods: s.gods.slice(), copies: s.copies, left: Object.assign({}, s.left), winner: s.winner, forced: mine && s.phase === 'turn' ? s.forced : null,
         hand: p >= 0 ? P[p].hand.slice() : [],
         players: table(), lies: s.phase === 'over' ? P.map(x => x.lies || 0) : null,
-        act: a && { by: a.by, god: a.god, targets: a.targets.slice(), dice: a.dice, common: !!a.common, proven: !!a.proven, answers: JSON.parse(JSON.stringify(a.answers || {})), block: a.block && { p: a.block.p, god: a.block.god, last: !!a.block.last }, redirect: a.redirect && Object.assign({}, a.redirect) },
+        act: a && { by: a.by, god: a.god, targets: a.targets.slice(), dice: a.dice, common: !!a.common, proven: !!a.proven, stolen: a.stolen || 0, answers: JSON.parse(JSON.stringify(a.answers || {})), block: a.block && { p: a.block.p, god: a.block.god, last: !!a.block.last, amb: !!a.block.amb }, redirect: a.redirect && Object.assign({}, a.redirect) },
         open: o && { round: o.round, claims: s.phase === 'open' ? {} : Object.assign({}, o.claims), lead: (o.lead || []).slice(), used: o.used[p] }, losing: s.losing
       };
       v.q = [v.count, v.phase, a && v.act.proven, a && a.block && a.block.p + (a.block.last ? 'x' : ''), o && o.round + '-' + v.open.lead + Object.keys(v.open.claims), s.phase === 'lose' ? s.wait[0] + '-' + P[s.wait[0]].down.length : ''].join('|');   // names the question on the table, so a late answer to an old one can be told apart
@@ -384,6 +394,7 @@
         if (s.phase === 'turn') { y.play = {}; s.gods.concat(Object.keys(COMMON)).forEach(id => { y.play[id] = { no: s.forced && s.forced !== id ? 'Not on this turn' : playable(p, id), targets: targets(p, id) }; }); }
         if (s.phase === 'openCall') { y.pass = true; y.call = o.lead.filter(i => i !== p); }
         if (s.phase === 'respond') { y.pass = true; y.call = a.proven ? [] : [a.by]; y.block = a.targets.includes(p) ? blocks(p, a.god) : []; y.poor = a.targets.includes(p) && guards(a.god).length > y.block.length; }
+        if (s.phase === 'ambush') { y.pass = true; y.block = ['artemis']; }
         if (s.phase === 'blockCall') { y.pass = true; y.call = [a.block.p]; }
         if (s.phase === 'redirect') { y.pass = true; y.block = blocks(p, a.god).filter(g => g === 'athena'); y.poor = s.gods.includes('athena') && !y.block.length; }
         if (s.phase === 'pick') { y.pool = s.pool.map(x => x.god); y.mine = s.pool.findIndex(x => x.p === p); }
