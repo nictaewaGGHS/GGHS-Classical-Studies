@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=3"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My notes (student view) · GGHS Classics</title><link rel="stylesheet" href="../common.css?v=18"></head><body>
+<main><section class="card"><h2>My notes</h2><p class="msg">In student view your notes are shown here. A real student’s notes go into their own Google Doc, under the same headings.</p><div id="notes"></div></section></main>
+<script>
+// Student view (../student-view.js): stands in for the pretend student's notes Doc. The address ends with the unit, e.g. #y11-rr.
+(() => {
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  let n = null; try { n = (JSON.parse(localStorage.getItem('sv_work')).notes || {})[location.hash.slice(1)]; } catch (e) {}
+  const heads = n ? [...new Set([...n.sections, ...n.list.map(x => x.section)])].filter(h => n.list.some(x => x.section === h)) : [];
+  document.getElementById('notes').innerHTML = heads.map(h => `<h3>${esc(h)}</h3>` + n.list.filter(x => x.section === h).map(x => `<p style="white-space:pre-line">${esc(x.note)}</p>`).join('')).join('') || '<p>No notes yet.</p>';
+})();
+</script></body></html>

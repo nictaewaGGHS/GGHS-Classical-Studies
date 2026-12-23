@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=2"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><script>try { sessionStorage.removeItem('gghs_student_view'); } catch (e) {}   // the teacher page is never in student view</script><script src="../gate.js?v=3"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Teacher · GGHS Classics</title>
 <link rel="stylesheet" href="../common.css?v=18"><script src="../tabs.js?v=1" defer></script>
 <style>
@@ -41,6 +41,7 @@ main{max-width:1200px}
 </head><body>
 <header class="top"><div><h1><a href="../" style="color:inherit;text-decoration:none">GGHS <b>Classics</b></a> · Teacher</h1><div class="sub"><a href="../">← Home</a> · Only your teacher account can load this. <a href="https://docs.google.com/spreadsheets/d/1X0dhPh3MNI4Z8yZOIB1F7gCkzYl_sld3D5T7FH3eumk/edit" target="_blank" rel="noopener">Open the master mark spreadsheet</a></div></div><div id="spauth"></div></header>
 <main>
+<div class="row" id="svrow" hidden><button class="btn alt" id="svgo"></button><span class="msg">Try anything in there. Nothing is sent or marked.</span></div>
 <div class="tabs" id="years"></div>
 <div class="tabs sm" id="tabs"></div>
 <div class="tabs sm views" id="views" hidden><button data-v="grid">Progress grid</button><button data-v="work">Work</button><button data-v="assess">Assessment</button><button data-v="models" hidden>Quiz and model answers</button><button data-v="sparta" hidden>Sparta game</button></div>
@@ -54,7 +55,7 @@ main{max-width:1200px}
 <script src="analytics.js?v=6"></script>
 <script src="announcements.js?v=1"></script>
 <script src="feedback.js?v=1"></script>
-<script src="../stupid-pots/lms.js?v=10"></script>
+<script src="../stupid-pots/lms.js?v=14"></script>
 <script src="../units/y11-ss/game.js?v=19"></script>
 <script>
 (() => {
@@ -100,9 +101,12 @@ main{max-width:1200px}
     try {
       const [d, t] = await Promise.all([SP.call('course', { pages: yearPages().concat(analytics.quizPages(C)) }), SP.call('track')]);
       if (y !== C.id) return;
-      D = d; T = t.track || {}; if (!mine()) draw();
+      D = d; T = t.track || {}; $('svrow').hidden = false; if (!mine()) draw();
     } catch (e) { if (!mine()) out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
   }
+  // "See it as a student" (../student-view.js): this tab becomes a pretend student's until the teacher page is opened again.
+  $('svgo').onclick = () => { sessionStorage.setItem('gghs_student_view', '1'); location.href = '../' + C.folder + '/'; };
+  window.addEventListener('pageshow', e => { if (e.persisted) sessionStorage.removeItem('gghs_student_view'); });
   const people = () => { const m = {}; [...D.subs, ...D.mcq, ...D.docs].forEach(x => { m[x.email] = x.name || x.email; }); return Object.keys(m).sort((a, b) => m[a].localeCompare(m[b])).map(e => ({ email: e, name: m[e] })); };
   const best = m => m.length ? Math.max(...m.map(x => x.score)) + ' / ' + m[0].total + (m.length > 1 ? ` <span class="sm">(${m.length} tries)</span>` : '') : '–';
 
@@ -191,6 +195,7 @@ main{max-width:1200px}
   }
   function draw() {
     $('years').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', allRes ? b.dataset.y === allRes : b.dataset.y === C.id));
+    $('svgo').textContent = 'See ' + C.year + ' as a student';
     $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; if (allRes === 'ow') gameSettings(); else allBooklets(); return; }
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === tab));
     $('views').hidden = tab === 'tracker' || tab === 'choices' || tab === 'analytics' || mine();

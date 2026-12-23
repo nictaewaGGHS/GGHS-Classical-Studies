@@ -10,6 +10,14 @@
   const page = PREFIX + location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '').split('/').pop();
   const title = (document.title || '').split(' · ')[0];
   const ROOT = (document.currentScript && document.currentScript.src || '').replace(/lms\.js.*$/, '');
+  // "See it as a student" (../student-view.js, switched on from the teacher page for this tab only): a pretend student is signed in,
+  // and SP.call never reaches the server, so nothing they do is saved with real students' work.
+  let VIEW = false; try { VIEW = sessionStorage.getItem('gghs_student_view') === '1'; } catch (e) {}
+  SP.view = VIEW;
+  const PRETEND = { name: 'Student', full: 'Sample Student', email: 'student.view@sample.example' };   // the email is in student-view.js too
+  const viewer = !VIEW ? null : new Promise((yes, no) => { const v = document.createElement('script'); v.src = ROOT + '../student-view.js?v=1';
+    v.onload = () => yes(window.StudentView); v.onerror = () => no(new Error('Student view couldn’t load. Refresh the page to try again.')); document.head.appendChild(v); });
+  if (viewer) viewer.catch(() => {});
   // Inside the LMS (embedded in a unit tab), My work links go to the LMS My work page.
   try { if (!window.SP_MYWORK && window.parent !== window && parent.SP_MYWORK) window.SP_MYWORK = new URL(parent.SP_MYWORK, parent.location.href).href; } catch (e) {}
 
@@ -46,10 +54,10 @@
     const p = JSON.parse(decodeURIComponent(escape(atob(tok.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')))));
     return { tok, exp: p.exp * 1000, name: p.given_name || p.name || p.email, full: p.name, email: p.email, hd: p.hd };
   }
-  SP.token = () => { const o = saved(); return o && o.tok; };
+  SP.token = () => { if (VIEW) return SP.user ? 'student-view' : null; const o = saved(); return o && o.tok; };
   // Whose work this is: the signed-in student, or the last one to sign in if their hour has run out ('' after signing out).
   // Drafts are kept under this name, so on a shared computer the next student never sees them. With no name they last only as long as the tab.
-  SP.who = () => { if (SP.user && SP.user.email) return SP.user.email; try { return JSON.parse(localStorage.getItem(K)).email || ''; } catch (e) { return ''; } };
+  SP.who = () => { if (SP.user && SP.user.email) return SP.user.email; if (VIEW) return ''; try { return JSON.parse(localStorage.getItem(K)).email || ''; } catch (e) { return ''; } };
   SP.draft = (key, val) => { const w = SP.who(), st = w ? localStorage : sessionStorage, k = key + (w ? '_' + w : '');
     try { if (val === undefined) return st.getItem(k); if (val) st.setItem(k, val); else st.removeItem(k); } catch (e) {} return null; };
   // The Sheet turns short typed text such as 8/10, 3-4 or 75% into dates and numbers. A leading ' keeps it exactly as typed (the Sheet doesn't show it).
@@ -65,7 +73,11 @@
     }
     const d = Object.assign({}, data || {});
     if (action === 'submit' && String(d.text || '').trim().length > LONGEST) throw new Error('Not sent: this is ' + (String(d.text).trim().length - LONGEST) + ' characters too long to send in one go. Shorten some answers, then send again.');
+    if (VIEW) return (await viewer).call(action, d, readReal);
     ['mark', 'comment', 'text'].forEach(k => { if (k in d) d[k] = asTyped(d[k]); });
+    return ask(action, tok, d);
+  };
+  async function ask(action, tok, d) {
     const body = JSON.stringify(Object.assign({ action, token: tok }, d));
     let j = null;
     for (let go = READS.indexOf(action) >= 0 ? 3 : 1; go > 0 && !j; go--) {
@@ -75,7 +87,13 @@
     if (!j) throw new Error('Couldn’t reach the answers server. Check your connection, then try again.');
     if (!j.ok) throw new Error(j.error || 'Something went wrong.');
     return j;
-  };
+  }
+  // Student view may ask the real server only for things that change nothing, with the teacher's own sign-in.
+  async function readReal(action, d) {
+    if (['portal', 'sparta', 'cardart', 'track'].indexOf(action) < 0) throw new Error('Not in student view.');
+    const o = saved(); if (!o) throw new Error('Your teacher sign-in has run out.');
+    return ask(action, o.tok, d || {});
+  }
   // Everything of this student's in one go. Parts of a page that ask at the same moment share one request.
   let asking = null, askedFor = '';
   SP.portal = () => { const t = SP.token(); if (asking && askedFor === t) return asking;
@@ -111,6 +129,7 @@
     if (u) {
       box.innerHTML = `<div class="who"><span>Signed in as <b>${esc(u.name)}</b></span><span class="acts"><a class="mw" href="${window.SP_MYWORK || ROOT + 'my-work/'}">My work</a><button class="out" type="button">Sign out</button></span></div>${HOME}`;
       box.querySelector('.out').onclick = () => {
+        if (VIEW) { SP.user = null; draw(); fire(); return; }   // the teacher stays signed in underneath
         localStorage.removeItem(K); SP.user = null;
         try { google.accounts.id.disableAutoSelect(); } catch (e) {}
         draw(); fire();
@@ -126,6 +145,7 @@
     const o = parse(resp.credential);
     if (o.hd !== 'gghs.school.nz') { alert('Please sign in with your GGHS school account.'); return; }
     localStorage.setItem(K, JSON.stringify(o));
+    if (VIEW) { SP.user = PRETEND; draw(); fire(); return; }
     SP.user = o; draw(); fire();
     // Signed in from inside the year page's frame as someone the year page doesn't know yet: refresh the year page to match.
     try { if (window.parent !== window && parent.SP && (!parent.SP.user || parent.SP.user.email !== o.email)) setTimeout(() => parent.location.reload(), 300); } catch (e) {}
@@ -133,7 +153,7 @@
   }
   SP.signinPrompt = () => { try { google.accounts.id.prompt(); } catch (e) {} };
 
-  const s0 = saved();
+  const s0 = VIEW ? PRETEND : saved();
   if (s0) SP.user = s0;
   const g = document.createElement('script');
   g.src = 'https://accounts.google.com/gsi/client'; g.async = true;
