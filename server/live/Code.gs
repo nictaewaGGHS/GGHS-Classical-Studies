@@ -17,7 +17,7 @@ const ASSESS = {
   'y11-rr4': { course: 'Year 11', unit: 'Roman Religion', part: 'assessment', title: 'Roman Religion assessment: describe a social institution', tpl: '1ALemMrqdeo6zlF52TccHo78jYO4g9WrIpWVFA1WeIKI', due: '' },
   'y11-rs2': { course: 'Year 11', unit: 'Roman Society', part: 'assessment', title: 'Roman Society assessment: describe a social process', tpl: '1ySrsNy-chyFOFXir7Lb9dC8j9DRVGmLVsFY2as3LU78', due: '' },
   'y11-ss2': { course: 'Year 11', unit: 'Spartan Society', part: 'assessment', title: 'Spartan Society assessment: describe a social structure', tpl: '1fc-4Ke-tyJw9QJVxamWyPGRqqZqdBCI_iqxwRYYTIlQ', due: '' },
-  'y11-cm2': { course: 'Year 11', unit: 'Creation Myth', part: 'assessment', title: 'Creation Myth assessment: how narratives relate to a religious tradition', tpl: '1QbMzMBw3qPvhitgr3QivJb_aPDVRzOldJ8AmLA6rPWQ', due: '' },
+  'y11-cm2': { course: 'Year 11', unit: 'Creation Myth', part: 'assessment', title: 'Creation Myth assessment: how narratives relate to a religious tradition', tpl: '1NX7F_uVw5951mc0_RnbYdmCNzV19XXplhb7qGbeLTwk', due: '' },
   'y11-gm2': { course: 'Year 11', unit: 'Gender and Myth', part: 'assessment', title: 'Gender and Myth assessment: explain a sociological theory', tpl: '1hf8ToTbOVO4C1X3rm5vK1p6vINX9E-l4eg9x_VU8DXM', due: '' },
   // The first version of Roman Religion's Doc, its two old portfolios, and the other units' old placeholder Docs. No page offers them now (since 23 Dec 2026); kept so that Docs already made still have a name.
   'y11-rr3': { course: 'Year 11', unit: 'Roman Religion', part: 'assessment', title: 'Roman Religion assessment (first version): describe a social institution', tpl: '1Vdkt54Y3Ppu5MNZf0DcBKDc0HVM-E-k5kUDF8bc1rDA', due: '' },
