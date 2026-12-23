@@ -46,8 +46,9 @@ courseUnit('y11-rr', {
       'You should refer to sociological theories and sociologists in your discussion.'
     ],
     intro: { name: 'Introduction: religion', pages: ['1/'], prompts: ['Describe the social institution of religion. Consider:', 'The sacred and profane', 'The types of religion', 'The three main sociological theories', 'The three main sociological theorists'] },
-    choose: 3, part: 'characteristic',
-    parts: [
+    // steps: what comes after the introduction, each with its heading and boxes. tabs: the Doc's work tabs. copyNote: the end of the Doc's "Copy the prompts" line.
+    // Other units also use ideas (a second box beside the thinking) and sources (the booklet's key sources).
+    steps: [{ head: 'Then choose 3 of these 6 characteristics:', parts: [
       { name: 'Beliefs', about: 'Describe beliefs and their influence', pages: ['2/', '3/'], groups: [
         ['Early beliefs', ['What were numina?', 'How did the belief in numina influence people?', 'What actions maintained these beliefs?', 'What norms/values reproduced these beliefs?']],
         ['Beliefs and the gods', ['What were the functions of the gods?', 'How did belief in gods influence people?', 'What norms/values reproduce these beliefs?']]] },
@@ -56,7 +57,9 @@ courseUnit('y11-rr', {
       { name: 'Divination', about: 'Describe divination and its influence', pages: ['6/'], groups: [['', ['What are augury, haruspicy, omens, and astrology?', 'How do these fit into predictive models?', 'How is divination maintained?', 'What norms and values are linked with divination?']]] },
       { name: 'Public religion', about: 'Describe public religion and its influence', pages: ['7/'], groups: [['', ['What is the role of the Vestals, Sibylline Books, and the calendar?', 'How does the state maintain religion?', 'How does the state maintain norms/values?']]] },
       { name: 'Private religion', about: 'Describe private religion and its influence', pages: ['8/'], groups: [['', ['What is the role of the lares and penates?', 'How do life events link to religion?', 'How is private religion maintained?', 'What norms/values are maintained?']]] }
-    ],
+    ] }],
+    tabs: ['Introduction', 'Characteristic 1: [write its name here]', 'Characteristic 2: [write its name here]', 'Characteristic 3: [write its name here]'],
+    copyNote: 'the introduction prompts into Introduction, and the prompts for each characteristic you choose into Characteristic 1, 2 and 3.',
     // Achieved, Merit, Excellence.
     criteria: [
       'For Achieved you must be able to describe a social institution and its influence on individuals and on society.',

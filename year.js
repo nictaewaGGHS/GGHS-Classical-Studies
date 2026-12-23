@@ -136,12 +136,13 @@
     return `<section class="card" id="c-task"><h2>The task</h2>
         <p class="msg">${esc(x.standard)} · ${esc(x.level)}</p>
         <p class="lede"><b>${esc(x.lead)}</b></p>${ps(x.task)}
-        <div class="tkbox"><h3>Thinking sociologically</h3>${ps(x.thinking)}</div>
+        ${x.ideas ? `<div class="tkbox"><h3>${esc(x.ideasName)}</h3>${ul(x.ideas)}</div>` : ''}${x.thinking ? `<div class="tkbox"><h3>${esc(x.thinkingName || 'Thinking sociologically')}</h3>${ps(x.thinking)}</div>` : ''}
         <div class="row"><button class="btn alt" id="todoc">Go to my Doc ↓</button></div></section>
       <section class="card" id="c-prompts"><h2>Question prompts</h2>
         <div class="tkbox"><h3>${esc(x.intro.name)}</h3><p>${esc(x.intro.prompts[0])}</p>${ul(x.intro.prompts.slice(1))}${links(x.intro.pages)}</div>
-        <p style="margin:18px 0 8px"><b>Then choose ${x.choose} of these ${x.parts.length} ${esc(x.part)}s:</b></p>
-        <div class="tkgrid">${x.parts.map(p => `<section><h3>${esc(p.name)}</h3><p>${esc(p.about)}</p>${p.groups.map(([h, qs]) => (h ? `<p class="grp">${esc(h)}</p>` : '') + ul(qs)).join('')}${links(p.pages)}</section>`).join('')}</div></section>
+        ${x.steps.map(st => `<p style="margin:18px 0 8px"><b>${esc(st.head)}</b></p>
+        <div class="tkgrid">${st.parts.map(p => `<section><h3>${esc(p.name)}</h3>${p.about ? `<p>${esc(p.about)}</p>` : ''}${p.groups.map(([h, qs]) => (h ? `<p class="grp">${esc(h)}</p>` : '') + ul(qs)).join('')}${links(p.pages)}</section>`).join('')}</div>`).join('')}
+        ${x.sources ? `<div class="tkbox"><h3>Key sources</h3>${ul(x.sources)}</div>` : ''}</section>
       ${fold('c-sched', 'Assessment schedule: how it is marked', cols(x.criteria.map((c, i) => `<p><b>${esc(c)}</b></p>` + x.schedule.map(r => ul(r[i])).join(''))))}
       ${fold('c-exem', 'Exemplar: what each grade looks like', cols(x.exemplar.map(ps)))}`;
   }

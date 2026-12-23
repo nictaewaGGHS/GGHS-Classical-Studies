@@ -10,15 +10,19 @@ const SHEET_ID = '1X0dhPh3MNI4Z8yZOIB1F7gCkzYl_sld3D5T7FH3eumk';  // the "Stupid
 // Assessments that live as teacher-owned Google Docs (one copy per student).
 const ASSESS = {
   // Year 11 (Argonautika is the exam unit, so it has no Doc)
-  'y11-rs': { course: 'Year 11', unit: 'Roman Society', title: 'Roman Society internal assessment', due: '' },
-  'y11-ss': { course: 'Year 11', unit: 'Spartan Society', title: 'Spartan Society internal assessment', due: '' },
-  // Roman Religion: one Doc, an introduction and three characteristics. part goes in the Doc's file name. tpl = the id of the Doc that
+  // Each has one Doc with a Task tab and tabs to work in (Roman Religion: an introduction and three characteristics). part goes in the Doc's file name. tpl = the id of the Doc that
   // students' copies are made from (in GGHS Classics > Templates; tools/assessment-doc.js makes its words).
   'y11-rr4': { course: 'Year 11', unit: 'Roman Religion', part: 'assessment', title: 'Roman Religion assessment: describe a social institution', tpl: '1ALemMrqdeo6zlF52TccHo78jYO4g9WrIpWVFA1WeIKI', due: '' },
-  // The first version of that Doc and the two old portfolios. No page offers them now (since 23 Dec 2026); kept so that Docs already made still have a name.
+  'y11-rs2': { course: 'Year 11', unit: 'Roman Society', part: 'assessment', title: 'Roman Society assessment: describe a social process', tpl: '1ySrsNy-chyFOFXir7Lb9dC8j9DRVGmLVsFY2as3LU78', due: '' },
+  'y11-ss2': { course: 'Year 11', unit: 'Spartan Society', part: 'assessment', title: 'Spartan Society assessment: describe a social structure', tpl: '1fc-4Ke-tyJw9QJVxamWyPGRqqZqdBCI_iqxwRYYTIlQ', due: '' },
+  'y11-cm2': { course: 'Year 11', unit: 'Creation Myth', part: 'assessment', title: 'Creation Myth assessment: how narratives relate to a religious tradition', tpl: '1QbMzMBw3qPvhitgr3QivJb_aPDVRzOldJ8AmLA6rPWQ', due: '' },
+  'y11-gm2': { course: 'Year 11', unit: 'Gender and Myth', part: 'assessment', title: 'Gender and Myth assessment: explain a sociological theory', tpl: '1hf8ToTbOVO4C1X3rm5vK1p6vINX9E-l4eg9x_VU8DXM', due: '' },
+  // The first version of Roman Religion's Doc, its two old portfolios, and the other units' old placeholder Docs. No page offers them now (since 23 Dec 2026); kept so that Docs already made still have a name.
   'y11-rr3': { course: 'Year 11', unit: 'Roman Religion', part: 'assessment', title: 'Roman Religion assessment (first version): describe a social institution', tpl: '1Vdkt54Y3Ppu5MNZf0DcBKDc0HVM-E-k5kUDF8bc1rDA', due: '' },
   'y11-rr': { course: 'Year 11', unit: 'Roman Religion', part: 'Portfolio 1', title: 'Roman Religion portfolio 1: Beliefs and sacrifice', due: '' },
   'y11-rr2': { course: 'Year 11', unit: 'Roman Religion', part: 'Portfolio 2', title: 'Roman Religion portfolio 2: Divination, public and private', due: '' },
+  'y11-rs': { course: 'Year 11', unit: 'Roman Society', title: 'Roman Society internal assessment', due: '' },
+  'y11-ss': { course: 'Year 11', unit: 'Spartan Society', title: 'Spartan Society internal assessment', due: '' },
   'y11-cm': { course: 'Year 11', unit: 'Creation Myth', title: 'Creation Myth internal assessment', due: '' },
   'y11-gm': { course: 'Year 11', unit: 'Gender and Myth', title: 'Gender and Myth internal assessment', due: '' },
   // Year 12
@@ -49,7 +53,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 12: class lists, gradebook, Sparta page 2, card pictures, End of unit and Roman Religion assessment with tabs.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 12: class lists, gradebook, Sparta page 2, card pictures, End of unit and Year 11 assessments with tabs.');
 }
 
 function doPost(e) {
