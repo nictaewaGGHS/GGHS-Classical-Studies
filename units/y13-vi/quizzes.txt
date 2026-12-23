@@ -1,0 +1,69 @@
+# Topic quizzes: the way up this unit’s badge ladder. Format: see units/y11-rr/quizzes.txt. Extra questions written by Claude, for Nic to check.
+
+@topic Virgil and his Rome | 0.1 to 0.2
+@topic Books 1 and 2 | 1.1 to 1.2
+@topic Books 3 and 4 | 1.3 to 1.5
+@topic Books 5 and 6 | 2.1 to 2.2
+@topic Books 7 and 8 | 2.3 to 2.5
+@topic Books 9 and 10 | 3.1 to 3.2
+@topic Books 11 and 12 | 3.3 to 3.5
+@topic The big ideas | 4.1 to 4.8
+@final All of the Aeneid
+
+=== 0.1
+quiz How did many Romans feel about the Greeks? | They admired them and distrusted them | They had never met any ;; They only admired them ;; They only feared them | A Greek tutor was a mark of status, but Greeks were also called decadent. | Greece and Rome
+quiz What does pietas mean? | Duty to gods, family and country | Pity for the poor ;; Rage in battle ;; Skill in speaking | No single English word covers it. | Words for the whole poem
+quiz What does furor mean? | Rage or madness | Fate ;; Mercy ;; Fame | It is the enemy of pietas. | Words for the whole poem
+
+=== 0.2
+quiz What is one sign that the Aeneid is unfinished? | Some lines are only half lines | The last book is lost ;; Virgil says so in Book 1 ;; Aeneas has no name | There are more than 50 of them. | Virgil
+quiz How long could a dictator normally hold power? | Six months at most | One year ;; Ten years ;; For life | It was meant for emergencies only. | From kings to civil war
+quiz What did Augustus’ laws of 18 BCE make a public crime? | Adultery | Reading Greek books ;; Leaving Rome ;; Having children | It was part of his return to old morals. | Augustus
+
+=== 1.1
+quiz What does Aeneas wish when he is caught in the storm? | That he had died at Troy | That he had stayed with Dido ;; That he had never married ;; That he could fight Neptune | It is like Odysseus’ wish in Odyssey 5. | Two sides of Aeneas
+quiz What does Aeneas hide from his men on the shore? | His worry and grief | The last of the food ;; The death of his father ;; His mother’s warning | He puts hope on his face and pushes the pain deep down. | Two sides of Aeneas
+
+=== 1.2
+quiz Who kills Priam? | Pyrrhus | Ulysses ;; Achilles ;; Sinon | He is the son of Achilles. | The impulse to die
+quiz Where was Creusa as the family left Troy? | Following at a distance | On Aeneas’ shoulders ;; Holding Iulus’ hand ;; Waiting on the ship | When Aeneas looks round, she is gone. | Father, son and wife
+
+=== 1.3
+quiz Where does Anchises die? | Drepanum, in Sicily | Delos ;; Crete ;; Carthage | No prophet had warned Aeneas. | Ulysses’ leftovers
+quiz What sign will show Aeneas the right place? | A white sow with 30 piglets | An eagle with a snake ;; A bleeding tree ;; A black ram | Helenus tells him. | Harpies, tables and pigs
+
+=== 1.4
+quiz Whose sword does Dido use? | Aeneas’ | Sychaeus’ ;; Iarbas’ ;; Her brother’s | The wound of the first lines becomes real. | Act 3: the pyre
+quiz Why does Juno want Aeneas to stay in Carthage? | It slows down fate | She has forgiven the Trojans ;; She wants Dido to be happy ;; Jupiter ordered it | Venus agrees, because it keeps him safe. | Act 1: love
+
+=== 2.1
+quiz Who is thrown overboard by the god of Sleep? | Palinurus | Misenus ;; Elpenor ;; Acestes | He is the pilot, and he is not to blame. | One life for many
+quiz What is the Lusus Troiae? | A riding display by boys | A sea battle ;; A song about Troy ;; A sacrifice of 30 pigs | Augustus had revived it in Rome. | Games for a dead father
+
+=== 2.2
+quiz Who is the sad young man at the end of the parade? | Marcellus | Pallas ;; Ascanius ;; Caesar | He was Augustus’ nephew and died in 23. | The souls of Rome
+quiz What must Aeneas find before he can go down? | The golden bough | A white sow ;; The shield of Vulcan ;; Hector’s armour | It is a gift for Proserpine. | Getting in
+
+=== 2.3
+quiz Who opens the gates of war? | Juno | Latinus ;; Turnus ;; Aeneas | Latinus refuses and shuts himself in his palace. | Raising hell
+quiz How does Turnus first react to Allecto’s disguise? | He laughs at her | He kills her ;; He runs away ;; He prays to Juno | Then she shows herself and plants a torch in his chest. | Raising hell
+
+=== 2.4
+quiz Why does Evander’s hut matter? | It teaches Aeneas to scorn wealth | It holds the golden bough ;; It is where Pallas dies ;; It is made of gold | Hercules stooped to enter it. | A tour of Rome before Rome
+quiz Which shield does Virgil copy and change? | Achilles’ | Hector’s ;; Ajax’s ;; Odysseus’ | It is in Iliad 18. | The shield
+
+=== 3.1
+quiz What does Euryalus ask Ascanius for? | Care for his mother | A golden cup ;; Turnus’ horse ;; A share of the land | She is the one woman who came all the way with them. | Nisus and Euryalus
+quiz What did Turnus say about the ships changing? | It was a good omen for him | It was a trick by Venus ;; The war was over ;; The Trojans had won | He thought the Trojans could no longer escape. | Burning the ships (again)
+
+=== 3.2
+quiz What are the eight young men captured for? | Human sacrifice | Ransom ;; Building the city ;; Rowing the ships | They will be killed on Pallas’ pyre. | Pious Aeneas goes berserk
+quiz What is pictured on Pallas’ belt? | Brides murdering their husbands | The fall of Troy ;; A lion and a boar ;; The gates of war | They are the daughters of Danaus. | The death of Pallas
+
+=== 3.3
+quiz Who kills Camilla from a safe distance? | Arruns | Aeneas ;; Pandarus ;; Ascanius | Then he runs away, and Diana has him shot. | Camilla
+quiz Who else dies in the same words as Camilla? | Turnus | Dido ;; Pallas ;; Priam | It is the last line of the whole poem. | One line, twice
+
+=== 3.4
+quiz What does Jupiter send to frighten Turnus? | A Fury in the form of an owl | A thunderbolt ;; A pair of snakes ;; The ghost of Pallas | It beats its wings in his face. | A deal in heaven
+quiz Why does Turnus’ sword break? | He picked up the wrong one | Aeneas cursed it ;; It was made of wood ;; Juno melted it | It was his driver’s sword, not his father’s. | A deal in heaven

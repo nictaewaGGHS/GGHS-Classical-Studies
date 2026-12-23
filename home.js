@@ -36,6 +36,7 @@
     const done = 'You’ve reached the end of ' + name(r) + '.', e = endUrl(r.o || r.u), end = e && ROOT + e;
     const mine = myUnits(r.c, ch), after = mine.slice(mine.indexOf(r.u) + 1);
     for (const u of after) {
+      if (u.optional) continue;
       if (u.options && !ch[u.id]) return { url: ROOT + r.c.folder + '/#hub', big: 'Choose your topic', small: u.name + ' · ' + r.c.year, why: done, end };
       const n = all.find(a => a.u === u && (!a.o || a.o.id === ch[u.id]) && !sent.has(a.p.id));
       if (n) return { url: n.url, big: n.p.name, small: name(n) + ' · ' + n.c.year, why: done + ' This is your next unit.', end };

@@ -48,7 +48,12 @@ window.RES = {
     { k: 'Unit overview', d: 'Alexander the Great', u: 'https://docs.google.com/presentation/d/19ep6p1lPwsj8tTiunWnfXfZc5_Zecni4AuEh1n1j7yE/edit' },
     { k: 'Booklet 1', d: '0.1 Sources to 1.3 Granicus', u: 'https://docs.google.com/presentation/d/1oYOLDymaRwhSFKh-P5863HNfqnD0P4zZ7Q2jo-Tgatg/edit' },
     { k: 'Booklet 2', d: '1.4 Granicus to 3.2 Conspiracy', u: 'https://docs.google.com/presentation/d/1aSa1z9OkSQBDDwaEfQZB-wVKKm3Zk9GkeNCitt9-R8E/edit' },
-    { k: 'Booklet 3', d: '3.3 Massacres to 4.6 Death', u: 'https://docs.google.com/presentation/d/14Yg7qOmNK0uQRoxWRu1rZ3x1QgpCUlxXMaBA_ZhFIi8/edit' }]
+    { k: 'Booklet 3', d: '3.3 Massacres to 4.6 Death', u: 'https://docs.google.com/presentation/d/14Yg7qOmNK0uQRoxWRu1rZ3x1QgpCUlxXMaBA_ZhFIi8/edit' }],
+  'y13-vi': [
+    { k: 'Booklet 1', d: 'To and From Carthage (Books 1 to 4)', u: 'https://docs.google.com/presentation/d/1wekuucitSltzlTnkU5MQuqQnPegrv3EMsC9RaRCQARA/edit' },
+    { k: 'Booklet 2', d: 'Journey to Latium (Books 5 to 8)', u: 'https://docs.google.com/presentation/d/1MYatueDXjg4bWZbj2F_t7SxuiGTjmkMmutGwQSn5HQc/edit' },
+    { k: 'Booklet 3', d: 'To Victory (Books 9 to 12)', u: 'https://docs.google.com/presentation/d/1kxlTzJiQWOkmX1_-Pa1T9VPBjrMDl9YGg33gQVRdllY/edit' },
+    { k: 'Booklet 4', d: 'Analysis, exam and Scholarship', u: 'https://docs.google.com/presentation/d/1X8qCbgPgE5jMD3aVUOzqiysjSn4mMyCqpT-apTeWCSg/edit' }]
 };
 window.RES_EXTRA = {
   y12: [

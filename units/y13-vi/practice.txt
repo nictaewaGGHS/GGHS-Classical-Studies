@@ -1,0 +1,1466 @@
+# Virgil’s Aeneid (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (24 Dec 2026). Format: see units/y11-rr/practice.txt. After any change run:
+#   python3 tools/unit-pages/build.py units/y13-vi
+
+=== 0.1
+? What does a foundation myth explain?
+= A foundation myth explains how a people came into existence, how their city came to be, and why it became great.
++ I said it explains how a people or city began ;; I said it explains why Rome was great
+? Name the three big ideas this poem examines.
+= Leadership, conflicting duties and desires, and the relationship between the individual and society.
++ I named leadership ;; I named conflicting duties and desires ;; I named the individual and society
+? How did Romans come into contact with Greek culture?
+= Greek settlers had colonised much of southern Italy since the 8th century. As Rome took control of Italy it met these cities, such as Tarentum, which surrendered in 272.
++ I said Greeks had settled in southern Italy ;; I said Rome met them as it expanded in Italy
+? What is a Pyrrhic victory?
+= It is a victory that costs the winner so much that it is hardly worth having. It is named after King Pyrrhus of Epirus, who beat the Romans but lost huge numbers of men.
++ I said the winner loses too much ;; I named Pyrrhus of Epirus
+? What was the Romans’ “double view” of the Greeks?
+= They looked up to the Greeks as cultural models, and a Greek tutor was a mark of status. But they also thought that Greeks were decadent, fond of luxury and not to be trusted.
++ I said they admired Greek culture ;; I said they distrusted Greeks
+? Why does Juno hate the Trojans? (There is more than one reason. Start here & add to it in 1.1.)
+= Paris chose Venus as the fairest, not Juno, so she was insulted. The Trojans are Paris’ people.
++ I named the judgement of Paris ;; I said Paris chose Venus instead of Juno
+? What is “peculiar” about the story of Romulus?
+= He killed his own brother, filled his city with criminals and runaways, and got wives by abducting the Sabine women. It is an odd thing for a people to be proud of.
++ I named the killing of Remus ;; I named the criminals and runaways, or the Sabine women
+? How does Virgil fix the 400-year gap?
+= He makes the Trojan Aeneas the ancestor of Romulus. Aeneas founds Lavinium, his son founds Alba Longa, and many generations later Romulus founds Rome.
++ I said Aeneas is the ancestor of Romulus ;; I named Lavinium or Alba Longa as the steps between
+? Where does the idea of Aeneas’ future come from?
+= From Iliad 20, where Poseidon says that Aeneas will survive and that he and his children’s children will rule the Trojans.
++ I named Iliad 20 ;; I said Poseidon says Aeneas will survive and rule
+? Why do you think Virgil chose not to write about recent events, but to have a mythological setting?
+= For example: writing about recent civil wars was dangerous and painful, because the people involved were still alive. A myth let Virgil praise Rome, and ask hard questions, from a safe distance.
++ I gave a reason to avoid recent events ;; I gave something that a myth let Virgil do
+? Why would the Romans want a Trojan ancestor? What was the emotional value of tracing their heritage to Troy?
+= For example: Troy gave the Romans a history as old and as famous as that of the Greeks. It joined them to Homer’s heroes and to the goddess Venus, without making them Greek.
++ I said Troy made them part of a famous old story ;; I said why it mattered to be linked to heroes or a goddess
+? What did Julius Caesar and Octavian gain from putting Aeneas on their coins?
+= They showed that their family went back to Venus and to a hero famous for looking after his father. It made their power look old, holy and deserved.
++ I linked them to Venus or to Aeneas ;; I said it made their power look right
+quiz What is a foundation myth? | A story of how a people or city began | A story about building a temple ;; A story told only to children ;; A story about the end of the world | The Aeneid tells the Romans how they came into existence. | Rome’s great story
+quiz Which goddess’s bribe did Paris choose? | Venus’ | Juno’s ;; Minerva’s ;; Diana’s | She offered him the most beautiful woman in the world. | Two myths made into one
+quiz What did Livius Andronicus translate into Latin? | The Odyssey | The Iliad ;; The Aeneid ;; The Annales | He is the first known author in Latin literature, from 240 BCE. | Greece and Rome
+quiz Which city does Aeneas’ son found? | Alba Longa | Lavinium ;; Rome ;; Carthage | Aeneas founds Lavinium, his son Alba Longa, and Romulus later founds Rome. | Two myths made into one
+quiz In which poem does Poseidon say that Aeneas will survive? | The Iliad | The Odyssey ;; The Annales ;; The Georgics | It is in Iliad 20. | Two myths made into one
+
+=== 0.2
+? What did each goddess offer Paris?
+= Juno offered power, Minerva offered success in war, and Venus offered the most beautiful woman in the world.
++ I got all three
+? Who was Ennius?
+= He wrote the Annales, the most important epic in Rome before Virgil.
++ I said he wrote the Annales, or an epic before Virgil
+? Who founded Alba Longa?
+= Aeneas’ son, Ascanius (also called Iulus).
++ I named Ascanius, Iulus or Aeneas’ son
+? What does pietas mean?
+= Duty to gods, family, comrades and country.
++ I said duty ;; I named at least two of the people or things it is owed to
+? Why was “dictator for life” so shocking to Romans?
+= A dictator was meant to be temporary, for six months at most, in an emergency. “For life” looked like being a king, and the Romans had thrown out their kings.
++ I said a dictator was meant to be temporary ;; I said it looked like being a king
+? Who fought whom at Actium, and who won?
+= Octavian fought Mark Antony and Cleopatra in 31. Octavian won, and gained control of the Roman world.
++ I named Octavian on one side ;; I named Antony and Cleopatra on the other ;; I said Octavian won
+? Who in the Aeneid might Antony & Cleopatra remind you of?
+= Aeneas and Dido: a leader who is kept from his duty by a foreign queen in Africa.
++ I named Aeneas and Dido ;; I gave a reason they are alike
+? What was the difference between the appearance & the reality of Augustus’ power?
+= In appearance he was only princeps, the first citizen, and had restored the Republic. In reality he was the undisputed ruler until he died in 14 CE.
++ I said he looked like a first citizen or a restorer of the Republic ;; I said he really ruled alone
+? Which of Augustus’ values can you already see in the word pietas?
+= Reverence for the gods, respect for parents and family, and duty to the state. These are the mos maiorum that he wanted to bring back.
++ I named at least two values ;; I linked them to pietas
+? What had Virgil lived through before he wrote the Aeneid?
+= Decades of civil war. He was born in 70 and saw the murder of Caesar in 44 and the battle of Actium in 31.
++ I named the civil wars ;; I gave an example, such as Caesar’s murder or Actium
+? What did Virgil want done with the poem? What did Augustus do?
+= Virgil asked for the manuscript to be burned. Augustus stepped in and had two of Virgil’s friends publish it without adding anything.
++ I said Virgil wanted it burned ;; I said Augustus had it published
+? What evidence shows the poem is unfinished?
+= More than 50 lines are only half lines, and there are inconsistencies in the plot.
++ I named the half lines ;; I named the inconsistencies
+? Where do you stand, from “Virgil praises Augustus” to “Virgil questions Augustus”? Give your reasons.
+= For example: I think he praises Augustus in the prophecies, but he also shows how many people suffer for Rome. I would put my mark near the middle for now.
++ I said where I stand ;; I gave a reason
+quiz What title was Octavian given in 27 BCE? | Augustus | Dictator ;; King ;; Consul for life | It means the revered one. | Augustus
+quiz Which battle made Octavian master of the Roman world? | Actium | Troy ;; Philippi ;; Cannae | He defeated Antony and Cleopatra there in 31. | From kings to civil war
+quiz What does mos maiorum mean? | The ways of the ancestors | The first citizen ;; Empire without end ;; The household gods | Augustus wanted to bring Rome back to them. | Augustus
+quiz Who was Virgil’s patron? | Maecenas | Cicero ;; Ennius ;; Pompey | He was a friend of Augustus. | Virgil
+quiz What did Virgil want done with the Aeneid when he fell ill? | He wanted it burned | He wanted it sent to Greece ;; He wanted it read at his funeral ;; He wanted Ennius to finish it | Augustus had it published instead. | Virgil
+
+=== 1.1
+? When was the battle of Actium?
+= 31 BCE.
++ I wrote 31 BCE
+? What does princeps mean?
+= First citizen.
++ I wrote first citizen
+? Who asked for the Aeneid to be burned?
+= Virgil did.
++ I named Virgil
+? Who fought the Punic Wars?
+= Rome and Carthage.
++ I named Rome ;; I named Carthage
+? Which Homeric poem is “arms”, & which is “the man”?
+= “Arms” is the Iliad, the poem of war. “The man” is the Odyssey, whose first word is andra, man.
++ I matched arms to the Iliad ;; I matched the man to the Odyssey
+? What does Virgil ask the Muse for? How is this different from Homer?
+= He asks her to remind him of the causes, and only in line 8, after “I sing”. Homer asks the Muse to tell him the whole story from the start.
++ I said Virgil asks for the causes ;; I said Homer asks the Muse for the whole story, or asks first
+? What does “myth with hindsight” mean?
+= Virgil is writing after the rise of Rome, so the myth is written to suit a history that has already happened.
++ I said Virgil writes after Rome became great ;; I said the myth is shaped to fit
+? Name three people or groups to whom Aeneas owes pietas.
+= For example: the gods, his father Anchises, and his son Ascanius. I could also say his comrades, his wife or his guests and hosts.
++ I named three
+? Who pays the cost of Rome?
+= Aeneas, his comrades, and the people he meets along the way.
++ I named Aeneas ;; I named others who suffer
+? List Juno’s reasons for hating the Trojans.
+= She lost the judgement of Paris, the Trojans come from Dardanus, Jupiter’s son by another woman, Jupiter took the Trojan boy Ganymede as his cupbearer, and Trojan descendants will destroy Carthage.
++ I named the judgement of Paris ;; I named Dardanus or Ganymede ;; I named Carthage
+? Which reason looks back to the past, & which looks to the future?
+= Paris, Dardanus and Ganymede look back to the past. The future destruction of Carthage looks forward.
++ I put the judgement of Paris in the past ;; I put Carthage in the future
+? Juno knows that “the fates forbid it”. Why does she fight on anyway? Use a phrase from the source.
+= Her honour is at stake. She is “queen of the gods, wife and sister of Jove”, and she asks if “anyone” will “worship Juno’s power” if she gives in.
++ I said she is defending her honour or power ;; I used a phrase from the source
+? What is compared to what in this simile?
+= Neptune calming the waves is compared to a man respected for his pietas calming a rioting crowd.
++ I named Neptune and the sea ;; I named the respected man and the crowd
+? Why would a rioting crowd be familiar to Virgil’s readers?
+= They had lived through years of civil war and unrest in the city.
++ I named civil war or violence in Rome
+? What does Jupiter promise the Romans?
+= Empire without end: no limits in space or time, and in the end peace, with Furor in chains.
++ I said empire without end ;; I added a detail, such as Rome, a Trojan Caesar or peace
+? How would Augustus feel hearing this prophecy read aloud?
+= For example: he would be pleased, because it makes his rule look like the plan of Jupiter himself. He might also feel that he now had to bring the peace it promises.
++ I said how he might feel ;; I gave a reason from the prophecy
+? The Latin only says “Caesar … Julius”: Kline’s translation adds “Augustus”. Some scholars think Virgil means Julius Caesar. Why might he have left it unclear?
+= For example: Julius Caesar was the adopted father of Augustus, so leaving it open lets the praise cover them both. It also keeps Virgil safe.
++ I gave a possible reason ;; I linked Julius Caesar and Augustus
+? Rage (Furor) is tied up, but it is still alive & roaring. What might Virgil be suggesting about peace?
+= That peace is not permanent. Violence is only held down, and it could break out again if the leader lets go.
++ I said rage is controlled but not gone ;; I said peace needs a strong hand, or may not last
+? How is the public Aeneas different from the private one?
+= In public he gives a hopeful speech and looks sure. In private he is sick with worry and wishes that he had died at Troy.
++ I described the public Aeneas ;; I described the private Aeneas
+? Is hiding your fear from your people good leadership, or a kind of lie?
+= For example: I think it is good leadership, because his people need hope to keep going. But it leaves him alone with his fear, and they don’t know the truth.
++ I gave an opinion ;; I gave a reason
+? How did Dido become queen of Carthage?
+= Her brother Pygmalion murdered her husband Sychaeus for his gold. His ghost warned her, so she took the treasure, sailed with everyone who hated the tyrant, and founded a new city.
++ I named her brother’s crime ;; I said she led people away ;; I said she founded a city
+? What makes her a good leader? Give two details.
+= For example: she gives laws and shares out the work fairly, and she welcomes strangers. She has also brought her people safely out of danger.
++ I gave two details
+? What do Dido & Aeneas have in common?
+= Both lost their homes, both lost someone they were married to, and both lead refugees who need a new city.
++ I said both lost a home ;; I gave one more thing they share
+? Why does Venus send Cupid?
+= She does not trust Carthage, which is Juno’s city, so she wants Dido to love Aeneas and keep him safe.
++ I said Venus does not trust Carthage ;; I said she wants to protect Aeneas
+? What are the similarities & differences between Virgil & Homer, as evidenced by the proem?
+= For example: both poems begin with a theme and a Muse, and Virgil’s first words recall both of Homer’s. But Virgil says “I sing”, and he cares about the founding of Rome more than the fate of one man.
++ I gave a similarity ;; I gave a difference
+? How significant is the role of the gods in Book 1? Consider this in relation to fate.
+= The gods cause nearly everything: Juno the storm, Neptune the calm, Venus the love. But Jupiter shows that fate is already fixed. Juno can delay it and make it painful, but she can’t stop it.
++ I gave examples of gods acting ;; I said fate can’t be changed ;; I said it can be delayed or made worse
+? What does Dido’s offer in Source F tell us about her values? What is sad about it, if you know what Rome will do to Carthage?
+= She is generous and fair: she offers strangers an equal share of her city. It is sad because her people’s descendants and theirs will fight three wars, and Rome will destroy Carthage in 146.
++ I named a value, such as generosity or hospitality ;; I linked it to the Punic Wars or the fall of Carthage
+? In two or three sentences: how is Aeneas characterised in Book 1? Quote at least one short phrase.
+= For example: Aeneas is dutiful, brave in front of others, and full of private grief. He tells his men to “chase away gloomy fears”, but he wishes that he had died at Troy.
++ I described his character ;; I quoted a short phrase
+quiz Which two poems do the words “arms and the man” recall? | The Iliad and the Odyssey | The Eclogues and the Georgics ;; The Annales and the Iliad ;; The Odyssey and the Annales | Arms is war, and man is the first word of the Odyssey. | Arms and the man
+quiz Who raises the storm for Juno? | Aeolus | Neptune ;; Mercury ;; Apollo | He is king of the winds, and she bribes him. | Juno and her grudges
+quiz What is Neptune compared to when he calms the sea? | A respected man calming a riot | A farmer after rain ;; A general winning a war ;; A father with his son | It is the first big simile of the poem. | Neptune calms the crowd
+quiz What does imperium sine fine mean? | Empire without end | War without mercy ;; Tears for things ;; Arms and the man | It is Jupiter’s promise to the Romans. | Venus, Jupiter and the plan
+quiz Who makes Dido fall in love with Aeneas? | Cupid, sent by Venus | Juno, disguised as Anna ;; Mercury, sent by Jupiter ;; Sychaeus’ ghost | He sits on her lap disguised as Aeneas’ son. | Dido, a leader
+
+=== 1.2
+? What does imperium sine fine mean?
+= Empire without end.
++ I wrote empire without end
+? Give two reasons for Juno’s anger.
+= For example: the judgement of Paris, and the fact that the Trojans’ descendants will destroy Carthage.
++ I gave two reasons
+? How many ships are missing after the storm?
+= Twelve are missing and one has sunk, so only seven reach the shore with him.
++ I said twelve, or that only seven were left
+? Who was Sychaeus?
+= Dido’s husband, murdered by her brother Pygmalion.
++ I said he was Dido’s husband
+? Which part of the Odyssey is Virgil copying here?
+= Books 9 to 12, where Odysseus tells his story to the Phaeacians.
++ I named Odysseus’ story to the Phaeacians
+? How is the mood of Aeneas’ story different from Odysseus’?
+= Odysseus is proud of his cleverness and his fame. Aeneas’ story is full of sorrow, and he calls it unspeakable.
++ I described Odysseus’ story ;; I described Aeneas’ story as sorrowful
+? Why can Aeneas not simply “go home”?
+= His home has been destroyed. He is an exile who has to found a new one.
++ I said Troy is destroyed ;; I said he must found a new home
+? What lie does Sinon tell about the size of the horse?
+= He says it was made so big so that the Trojans could not take it inside, because if they did, Troy would be safe.
++ I said it was too big to go in ;; I said he claimed it would protect Troy
+? Which good qualities of the Trojans cause their downfall?
+= Their honesty and their compassion. They believe Sinon because they don’t lie, and they pity him.
++ I named honesty or trust ;; I named pity or compassion
+? How do the Trojans explain the snakes?
+= They think Laocoön is being punished for throwing his spear at the horse.
++ I said he was being punished for the spear
+? What is “double motivation”?
+= It is when something has two causes at the same time, one from the gods and one from human choices.
++ I named the gods ;; I named human choices
+? What are the Penates, & why does it matter that Aeneas carries them?
+= They are the household gods. By carrying them he carries Troy’s religion to Italy, and the Roman idea of the Penates is given a very old beginning.
++ I said they are household gods ;; I said why it matters for Troy or Rome
+? What does Aeneas do instead of obeying Hector?
+= He grabs his weapons and rushes out to fight and die.
++ I said he goes to fight
+? What does Priam’s death suggest about old-fashioned heroism?
+= That it is brave but useless. Priam’s spear bounces off, he saves nobody, and he dies in his son’s blood.
++ I said it is brave ;; I said it achieves nothing
+? Why might some scholars doubt the Helen scene?
+= The lines (2.567–88) are missing from our oldest manuscripts.
++ I said they are missing from the oldest manuscripts
+? What does Aeneas see when the mist is removed?
+= He sees the gods themselves destroying Troy: Neptune, Juno, Minerva and Jupiter.
++ I said he sees the gods destroying Troy ;; I named one of them
+? What changes Anchises’ mind?
+= Omens: a harmless flame around Iulus’ head, then thunder and a shooting star.
++ I named the flame ;; I named the thunder or the shooting star
+? Where is each member of the family as they leave Troy? What does each one stand for?
+= Anchises is on his shoulders, for the past. Iulus is holding his hand, for the future. Creusa walks behind, for the home that has to be left. The household gods, held by Anchises, stand for religion.
++ I placed all three people ;; I said what each one stands for
+? What does Creusa tell Aeneas to stop doing?
+= To stop giving in to mad grief, because this is the will of the gods.
++ I said to stop grieving
+? What might Dido think as she hears this?
+= For example: she might admire a man who ran back into a burning city for his wife. She might also notice that he lost her, and that a royal wife is waiting for him somewhere else.
++ I gave a thought Dido might have ;; I linked it to something in the story
+? How does Virgil follow Homer while at the same time adding details that are not in Homer? What impression does this give us of Aeneas & the Trojans, & of Ulysses & the Greeks?
+= He follows Homer by having the hero tell his own story to a host. He adds details such as Sinon and Laocoön, which make the Trojans look honest and kind and the Greeks look like liars.
++ I said how he follows Homer ;; I named an added detail ;; I said what we think of each side
+? How significant is it that Aeneas is telling this story, particularly the fate of Creusa, to Dido?
+= For example: it makes Dido admire and pity him, and it shows her that he can lose a wife and still go on. It is also a warning, because he has already left one woman behind for fate.
++ I said how it affects Dido ;; I linked Creusa’s fate to Dido
+? Ross calls the loss of Creusa “senseless”. King sees her as the “ideal” Roman wife. Can both be right?
+= For example: yes. For a Roman she can be ideal because she puts the state first. For Aeneas and for us it can still be senseless, because she dies for no good reason in the confusion.
++ I explained Ross’ view ;; I explained King’s view ;; I said if both can be right
+? Write one paragraph: what does Aeneas learn about heroism in Book 2? Use one quotation & one Latin word.
+= For example: Aeneas learns that dying in battle is not always right. At first “furor” drives him to fight, but Hector told him to “fly”, and in the end he carries his father out. Living for others is harder than dying.
++ I said what he learns ;; I used a quotation ;; I used a Latin word
+quiz Who warns the Trojans not to trust the horse? | Laocoön | Sinon ;; Pyrrhus ;; Helenus | He is afraid of Greeks even when they bring gifts. | The Horse, the liar and the snakes
+quiz Why do the Trojans believe Sinon? | They are honest and feel pity | They are paid in gold ;; They know his father ;; They want to join the Greeks | Their own good qualities cause their downfall. | The Horse, the liar and the snakes
+quiz What does Hector’s ghost tell Aeneas to do? | Leave with the household gods | Kill Helen ;; Defend the palace ;; Burn the horse | Aeneas ignores him and grabs his weapons. | The impulse to die
+quiz What does Aeneas see when Venus removes the mist? | The gods destroying Troy | His future city ;; The ghost of Hector ;; The Greek ships leaving | Neptune is shaking the walls and Juno is at the gate. | Venus pulls back the curtain
+quiz What finally persuades Anchises to leave Troy? | Omens from the gods | A bribe from Sinon ;; The death of Creusa ;; An order from Priam | A flame circles Iulus’ head, then there is thunder and a shooting star. | Father, son and wife
+
+=== 1.3
+? What does Laocoön say about Greeks?
+= He is afraid of them, even when they bring gifts.
++ I said he fears Greeks bearing gifts
+? What does Hector tell Aeneas to take?
+= The Penates, Troy’s household gods.
++ I named the household gods or Penates
+? What does Venus show Aeneas?
+= The gods destroying Troy.
++ I said the gods destroying Troy
+? What does Creusa promise him?
+= A kingdom and a royal wife in Hesperia.
++ I named a kingdom ;; I named a royal wife
+? What goes wrong in Thrace?
+= The bush he pulls up bleeds, and the voice of the murdered prince Polydorus tells him to get away.
++ I named the bleeding bush ;; I named Polydorus
+? How does Anchises misunderstand the oracle?
+= Apollo says to seek their “ancient mother”. Anchises thinks that means Crete, but it means Italy.
++ I named the ancient mother ;; I said he thought it was Crete
+? Who finally names the right place?
+= The Penates, who appear to Aeneas in the moonlight and name Hesperia, or Italy.
++ I named the Penates ;; I named Italy or Hesperia
+? What does Celaeno say will happen before they build a city?
+= Hunger will drive them to eat their tables.
++ I said they will eat their tables
+? What sign will show Aeneas the right place?
+= A white sow with 30 piglets.
++ I named the white sow ;; I said 30 piglets
+? Why is the little copy of Troy sad? What is Andromache unable to do that Aeneas must do?
+= It is a small copy of something dead. Andromache can’t let go of the past, and Aeneas must leave Troy behind and build something new.
++ I said it is a copy of the past ;; I said Aeneas must move on
+? Why is Achaemenides in Sicily?
+= Ulysses’ men forgot him in the Cyclops’ cave when they ran away.
++ I said Ulysses’ men left him behind
+? What does his rescue show about the Trojans?
+= That they are merciful. They take in a man who begs for help, although he fought against them.
++ I said they are kind or merciful ;; I said he had been an enemy
+? What is the role of fate in Book 3? Why doesn’t fate just tell Aeneas where to go?
+= Fate sends Aeneas to Italy, but its messages are unclear and he often gets them wrong. For example: if it just told him, he would not have to learn patience, trust and leadership.
++ I said fate leads him to Italy ;; I said the messages are unclear ;; I gave a reason
+? In what ways does Book 3 mirror Greek myth, especially the Odyssey?
+= Like Odysseus, Aeneas sails from island to island, meets monsters, meets the land of the Cyclopes and receives prophecies about his journey. The Harpies come from Greek myth too.
++ I named the voyage or the monsters ;; I gave a detail from the Odyssey
+? Do you agree with King that Aeneas is “not strong enough to carry on alone”? Look for evidence for & against.
+= For example: partly. He does go wrong in Carthage soon after his father dies. But he also calms his men after the storm, and he does leave Carthage in the end.
++ I gave evidence for ;; I gave evidence against ;; I said what I think
+quiz Where does Anchises think the “ancient mother” is? | Crete | Thrace ;; Sicily ;; Epirus | They start a city there, and it is struck by plague. | The wrong home, twice
+quiz Whose voice comes from the bleeding bush in Thrace? | Polydorus’ | Hector’s ;; Creusa’s ;; Celaeno’s | He was a Trojan prince, murdered for his gold. | The wrong home, twice
+quiz What does the Harpy say the Trojans will eat? | Their tables | Their horses ;; Their sails ;; Their shields | It sounds like a curse, but it comes true in Book 7. | Harpies, tables and pigs
+quiz Who has built a little copy of Troy at Buthrotum? | Helenus and Andromache | Polydorus and Celaeno ;; Dido and Anna ;; Acestes and Nautes | They are two Trojan survivors. | Harpies, tables and pigs
+quiz What does the rescue of Achaemenides show? | The Trojans’ compassion | The Greeks’ loyalty ;; Aeneas’ anger ;; Juno’s power | Ulysses forgot him, and the Trojans took him in. | Ulysses’ leftovers
+
+=== 1.4
+? Where does Anchises die?
+= At Drepanum, in Sicily.
++ I named Drepanum or Sicily
+? What did the Harpy say about tables?
+= That the Trojans would not build their city until hunger made them eat their tables.
++ I said they would eat their tables
+? Who left Achaemenides behind?
+= Ulysses and his men.
++ I named Ulysses or his men
+? What is Hesperia?
+= The western land: Italy.
++ I named Italy or the western land
+? What are the three key words, & what does each tell us is coming?
+= Gravi, heavy with love; dolos, the tricks of Aeneas’ secret departure; and pyra, the pyre that she dies on.
++ I named love ;; I named tricks ;; I named the pyre
+? What makes Book 4 like a Greek tragedy?
+= It falls into three acts, it has long speeches back and forth, and a noble main character is destroyed. Virgil even compares her to people from the tragic stage.
++ I gave two features of tragedy
+? Virgil pictures love as a wound & as a fire. What does this suggest about love? Watch for both images to come true by the end of the book.
+= Love is something that harms you from inside and spreads. You can’t control it, and it can kill. At the end she dies of a real wound on a real fire.
++ I said love is harmful or out of control ;; I linked it to the end of the book
+? What had Dido promised, & to whom?
+= She vowed to her dead husband Sychaeus that she would never marry again.
++ I said never to remarry ;; I named Sychaeus
+? What arguments does Anna use?
+= A husband and children would be good for her city, there are enemies all round, and a Trojan army would make Carthage great.
++ I gave two of Anna’s arguments
+? Why does each goddess want the affair?
+= Venus wants to keep Aeneas safe. Juno wants to keep him in Carthage and slow down fate.
++ I gave Venus’ reason ;; I gave Juno’s reason
+? Is Dido married? What does she think, & what does Virgil say?
+= She thinks so and calls it marriage. Virgil says that she uses the word to hide her fault.
++ I gave Dido’s view ;; I gave Virgil’s view
+? Why is Iarbas angry?
+= Dido refused to marry him, and now she has taken in a foreigner.
++ I said Dido turned him down ;; I said she chose Aeneas
+? What is wrong with what Aeneas is wearing & doing?
+= He is dressed in Tyrian purple, which Dido made for him, and he is building Carthage. He should be a Trojan on his way to Italy.
++ I named the clothes ;; I said he is building the wrong city
+? Which argument does Mercury think will work on Aeneas?
+= His son. Even if he won’t do it for his own fame, he should not cheat Ascanius of his kingdom.
++ I named Ascanius or his son ;; I said it is about duty, not fame
+? What mistake does Aeneas make in how he leaves?
+= He gets the ships ready in secret and does not tell her, so she finds out for herself.
++ I said he hides it from her
+? What reasons does he give for going?
+= He never promised marriage, and the gods have ordered him to Italy. He says that he is not going of his own free will.
++ I named the gods’ command ;; I named another reason
+? Why does Virgil call him pius at this moment?
+= He is choosing duty to the gods, his son and his people over his own love. Virgil shows us that it hurts him.
++ I linked pius to duty ;; I said he gives up his own wishes
+? Whose tears do you think they are?
+= For example: I think they are Aeneas’, because Virgil has just told us that he is shaken by great love. But the Latin does not say, so they could be Dido’s or Anna’s.
++ I chose someone ;; I gave a reason
+? What does Dido tell Anna the pyre is for?
+= To burn everything that Aeneas left behind.
++ I said to burn Aeneas’ things
+? What is Dido proud of at the end?
+= She built a famous city and avenged her husband.
++ I named her city ;; I named avenging her husband
+? How do the images of Source A come true?
+= Her wound of love becomes a real wound from the sword, and the hidden fire becomes the flames of the pyre.
++ I named the wound ;; I named the fire
+? Give one reason a Roman might condemn Dido & one reason a Roman might pity her.
+= A Roman might condemn her because she was queen of Carthage, broke her vow and kept a leader from his duty. A Roman might pity her because the gods forced the love on her.
++ I gave a reason to condemn ;; I gave a reason to pity
+? What do we know about Aeneas that Dido does not?
+= That he does love her, and is acting against his own heart.
++ I said he loves her or is suffering
+? How do you read Aeneas’ character in Book 4? Is he brutally callous, or genuinely anguished but bound by destiny?
+= For example: I think he is anguished but bound by destiny. He groans and is “shaken by great love”, but he hides it, so to Dido he looks callous.
++ I chose a reading ;; I used evidence ;; I considered the other side
+? Is Dido blameworthy, given the influence on her passions by Venus & Juno?
+= For example: only partly. She breaks her vow and neglects her city, but Venus and Juno have used her, and she never had a fair chance.
++ I said how far she is to blame ;; I named what the gods did ;; I named something she chose
+? Toohey says that we should not side with Virgil’s Aeneas here. Do you think Virgil himself wants us to?
+= For example: I think Virgil wants us to feel both. He calls Aeneas pius, but he gives Dido the best speeches.
++ I gave a view ;; I used something from the text
+? Where do you stand, from “Yes: duty comes first” to “No: the cost was too high”? Give your reasons.
+= For example: I am nearer to “duty comes first”, because his people and his son depend on him. But he should have told her honestly.
++ I said where I stand ;; I gave evidence
+quiz What does infelix mean? | Unlucky and ill-fated | Guilty of a crime ;; Loyal to one man ;; Full of rage | Virgil keeps using the word of Dido. | Act 1: love
+quiz What vow had Dido made? | Never to marry again | Never to leave Tyre ;; Always to obey Juno ;; To kill her brother | She made it after Sychaeus died. | Act 1: love
+quiz What does Mercury find Aeneas doing? | Building Carthage | Packing his ships ;; Praying to Venus ;; Writing to Iarbas | He is even wearing a purple cloak that Dido made. | Jupiter sends a message
+quiz What does Italiam non sponte sequor mean? | I don’t make for Italy by my own will | I will never forget you ;; I came to Italy first ;; I follow only the gods I love | It is the end of Aeneas’ answer to Dido. | Act 2: the quarrel
+quiz Who is usually seen as the avenger that Dido calls for? | Hannibal | Iarbas ;; Turnus ;; Cleopatra | Her curse points to the Punic Wars. | Act 3: the pyre
+
+=== 1.5
+? What is infelix, & who is it used of?
+= Unhappy, unlucky and ill-fated. Virgil uses it of Dido.
++ I said unlucky or ill-fated ;; I named Dido
+? Who are the Penates?
+= The household gods that Aeneas carries from Troy.
++ I said household gods
+? Which line says “empire without end”?
+= Imperium sine fine dedi, in Jupiter’s prophecy (1.279).
++ I gave imperium sine fine ;; I said Jupiter says it, or gave the line
+? Name three people Aeneas loses in Books 2 to 4.
+= For example: Creusa, Anchises and Dido.
++ I named three
+? Who does Mercury remind Aeneas of?
+= His son Ascanius (Iulus), who is owed the kingdom of Italy.
++ I named Ascanius or Iulus
+? What does furor mean?
+= Rage, passion or madness. It is the enemy of pietas.
++ I gave a meaning
+? How many questions do you answer?
+= One question out of four, in the 2026 paper.
++ I said one
+? What is the difference between telling the plot & answering the question?
+= Telling the plot says what happens. Answering the question makes a judgement and uses moments from the plot as evidence for it.
++ I said plot is what happens ;; I said an answer argues a point with evidence
+? Why should you not stop at Book 4?
+= Many students stop there. Stronger answers also use the later books, which test Aeneas much harder.
++ I said stronger answers use later books
+? Underline the key words: “Discuss the extent to which one or more characters was motivated by ethical duty.” (2026) What does “ethical duty” mean? Which Latin word helps you?
+= It means doing what is right by the people and gods you owe something to. The Latin word is pietas. The other key words are “extent” and “motivated”.
++ I explained ethical duty ;; I named pietas ;; I noticed “extent”
+? Your answer in one sentence (your thesis). Use “mostly”, “partly” or “only when”.
+= For example: Aeneas is mostly motivated by duty, but in Troy he has to learn it, and at Carthage he pays for it with his own happiness and Dido’s life.
++ I answered in one sentence ;; I used a word like mostly, partly or only when
+? Evidence that Aeneas is driven by duty. Choose one moment from Book 2 & one from Book 4, with a short quotation for each.
+= For example: in Book 2 he carries his father: “I will carry you on my shoulders”. In Book 4 he leaves for Italy, “not of my own free will”, because the gods command it.
++ I chose a moment from Book 2 ;; I chose a moment from Book 4 ;; I quoted from each
+? Evidence against: a moment when he is driven by something else (furor, grief, love, fear).
+= For example: when Troy falls he ignores Hector and rushes to fight, driven by furor and not by duty (2.314–17).
++ I chose a moment ;; I named what drives him
+? So what? What would this have meant to Romans after the civil wars?
+= For example: after years of civil war fought for personal power, a leader who puts his people first would look like the cure. It is also how Augustus wanted to be seen.
++ I linked it to the civil wars ;; I linked it to Augustus or to Roman values
+? Turn step 3 into a full paragraph: point, quotation, what the words show, & why it mattered to Virgil’s Rome.
+= For example: Aeneas’ duty to his family is clearest when he leaves Troy. He tells Anchises “I will carry you on my shoulders: that task won’t weigh on me”. The weight is real, but he says it is not one, because pietas makes it natural. Romans, whose own coins showed this scene, saw in it the respect for fathers that Rome was built on.
++ I made a point ;; I quoted ;; I explained the words ;; I linked it to Rome
+? Which two Section A topics could you write on?
+= For example: the Aeneid and Alexander the Great, because I study both.
++ I named two topics from the list
+? Find two scholars in this booklet who disagree. What about?
+= For example: Grebe and Moore. Grebe says that Virgil celebrates Augustus’ power, and Moore says that he sets Rome’s ideals against its harsh reality.
++ I named two scholars ;; I said what they disagree about
+? “In Books 1 to 4, Virgil admires Rome’s destiny but grieves for its victims.” How far do you agree? Write your thesis, & list three passages you would use, with one scholar you would argue against.
+= For example: I agree for the most part. Jupiter’s prophecy (1.257–96) admires Rome, but Creusa (2.776–89) and Dido’s last speech (4.642–71) make us grieve. I would argue against Grebe, who sees mostly praise.
++ I wrote a thesis ;; I listed three passages ;; I named a scholar
+? Go back to the scale in 0.2 (praises or questions Augustus). Has your mark moved? Why?
+= For example: it has moved towards “questions”, because Dido’s death made the cost of Rome feel real.
++ I said if it moved ;; I gave a reason
+quiz How many essay questions did students answer in the 2026 paper for 91394? | One | Two ;; Three ;; Four | They chose one question out of four. | What the examiners want: AS 91394
+quiz What did the 2025 examiners’ report warn students against? | Retelling the story | Using Latin words ;; Quoting the text ;; Writing about Dido | The questions ask for an argument, and the plot is only evidence. | What the examiners want: AS 91394
+
+=== 2.1
+? How does Anchises die, & where?
+= He dies at Drepanum in Sicily, at the end of the voyage. Virgil does not say what killed him.
++ I said he dies in Sicily
+? What does Dido curse Aeneas’ people with?
+= Endless hatred between the two peoples, and an avenger who will rise from her bones.
++ I named hatred or war ;; I named the avenger
+? What does pietas mean?
+= Duty to gods, family, comrades and country.
++ I said duty, and to whom
+? What did Creusa’s ghost promise?
+= A kingdom and a royal wife in Hesperia.
++ I named a kingdom or a royal wife
+? Whose funeral games are these modelled on?
+= Patroclus’ funeral games, held by Achilles in Iliad 23.
++ I named Patroclus or Iliad 23
+? How does the Trojan Game connect Aeneas to Augustus?
+= Virgil says that Ascanius led the first one. Augustus had revived it with boys of noble families, so his show goes back to Aeneas’ son.
++ I said Ascanius led the first one ;; I said Augustus revived it
+? What does Anchises stand for? What do the boys stand for?
+= Anchises stands for the Trojan past. The boys stand for the Roman future.
++ I named the past ;; I named the future
+? Why might the women be easy to persuade?
+= They are tired, upset and homesick after seven years of wandering.
++ I said they are tired of wandering
+? Whose fault is the fire? Think about double motivation.
+= For example: it is both. Juno sends Iris to trick them, but the women really are worn out, so the idea is already in their hearts. That is double motivation.
++ I named Juno or Iris ;; I named the women’s own feelings
+? How does Aeneas nearly fail here?
+= He loses confidence and thinks of settling in Sicily, forgetting the fates.
++ I said he thinks of staying in Sicily
+? Who gives him good advice? What kind of leader listens?
+= Nautes, an old prophet, and then the vision of Anchises. A good leader listens to older and wiser people, and is ready to change his plan.
++ I named Nautes or Anchises ;; I said what kind of leader listens
+? Why did Virgil need the women to stay in Sicily?
+= So that Aeneas’ men could marry Italians, and the two peoples could become one.
++ I said the men must marry Italians
+? How is Palinurus different from Elpenor?
+= Elpenor died because he was drunk and careless. Palinurus was doing his job and a god killed him.
++ I described Elpenor ;; I said Palinurus was not to blame
+? Who else so far has been “one life for the many”?
+= For example: Creusa and Dido.
++ I named someone who died for Aeneas’ mission
+? Why does Juno incite the Trojan women, not the men, to burn the ships? What does this say about Virgil’s view of women?
+= For example: Virgil makes the women the ones ruled by feelings and the easiest to trick, while the men play orderly games. But he also gives them good reasons, so we can feel for them.
++ I said why the women are chosen ;; I said what it shows about Virgil’s view ;; I used a detail
+? What role does divine intervention play in Book 5?
+= The gods both harm and save. Juno and Iris start the fire, Jupiter sends rain to put it out, and Neptune asks for one life in return for a safe voyage.
++ I named a god who harms ;; I named a god who helps
+quiz Whose funeral games does Virgil copy in Book 5? | Patroclus’ | Hector’s ;; Priam’s ;; Achilles’ | They are in Iliad 23. | Games for a dead father
+quiz Who tricks the women into burning the ships? | Iris, disguised as Beroe | Venus, disguised as a huntress ;; Allecto, as a priestess ;; Mercury, as a sailor | Juno sent her. | Juno lights a fire
+quiz How many ships are destroyed by the fire? | Four | One ;; Twelve ;; All of them | Jupiter sends a storm to put it out. | Juno lights a fire
+quiz Who advises Aeneas to leave the weary behind in Sicily? | Nautes | Palinurus ;; Evander ;; Drances | Then Anchises’ ghost tells him to follow the advice. | Stay or go?
+quiz What does unum pro multis mean? | One life for the many | Many men, one mission ;; One god above all ;; Many wars, one peace | Neptune says it of the life that he will take. | One life for many
+
+=== 2.2
+? What is the Lusus Troiae?
+= The Trojan Game, a riding display by the boys, led by Ascanius.
++ I said a riding display or Trojan Game
+? How many ships are burned?
+= Four.
++ I wrote four
+? Who advises Aeneas to leave people behind?
+= Nautes.
++ I named Nautes
+? Who is thrown overboard?
+= Palinurus, the pilot.
++ I named Palinurus
+? Why is Book 6 a turning point?
+= It ends the journeys. After it Aeneas is in Latium and knows what he is fighting for.
++ I said it ends the wandering ;; I said it gives him purpose
+? How does Odysseus’ reason for going differ from Aeneas’?
+= Odysseus needs to know how to get home. Aeneas needs to see why his mission matters.
++ I gave Odysseus’ reason ;; I gave Aeneas’ reason
+? Give one more difference between the two journeys.
+= For example: the ghosts mostly come up to Odysseus, but Aeneas walks right through with the Sibyl as his guide.
++ I gave one real difference
+? This is a replay of the Trojan War. Who was the first “foreign bride”? Who will be the second? Who might “another Achilles” be?
+= The first was Helen, and the second will be Lavinia. The other Achilles is Turnus.
++ I named Helen ;; I named Lavinia ;; I named Turnus
+? What is the golden bough for? What does it prove about Aeneas?
+= It is a gift for Proserpine, queen of the dead. It only comes away easily for someone chosen by fate, so it proves that Aeneas is meant to go.
++ I said it is for Proserpine ;; I said it shows fate has chosen him
+? What does drawing his sword at shadows tell us about him?
+= His first thought is still to fight, like a Homeric hero, even when fighting is no use.
++ I said his instinct is to fight ;; I said it is useless here
+? Why might Palinurus’ story not match Book 5?
+= For example: Virgil may not have finished tidying the poem. Or Palinurus may not want to admit to his commander that he fell asleep.
++ I gave a possible reason
+? What two things is Aeneas famous for, in the Sibyl’s words?
+= Pietas and arms.
++ I named pietas ;; I named arms or fighting
+? Which Homeric hero does Dido’s silence recall?
+= Ajax, who will not speak to Odysseus in Odyssey 11.
++ I named Ajax
+? How has Virgil turned Book 4 upside down?
+= In Book 4 Dido begged and Aeneas was like stone. Now he weeps and begs, and she is like stone.
++ I described Book 4 ;; I described Book 6
+? Pick one phrase that shows Aeneas’ feeling & one that shows his duty. Does he say sorry?
+= For example: he speaks with “tender affection”, but he says “I was commanded by gods”. He asks if he was the cause of her death, but he does not quite say sorry.
++ I gave a phrase for feeling ;; I gave a phrase for duty ;; I said if he apologises
+? Name two crimes punished in Tartarus. Which are about Roman values?
+= For example: cheating clients, and following civil war or selling your country. Both are about Roman duty.
++ I named two crimes ;; I linked one to Roman values
+? How is this different from Homer’s Underworld?
+= In Homer almost everybody is equally miserable. In Virgil the wicked are punished and the good rewarded.
++ I described Homer’s Underworld ;; I described Virgil’s
+? Why do these souls matter to Aeneas? Why to Virgil’s readers?
+= They show Aeneas the future that he is fighting for. For Virgil’s readers they are Rome’s real past, and the parade makes it look like destiny.
++ I said why they matter to Aeneas ;; I said why they matter to readers
+? What are the Romans meant to be better at than the Greeks?
+= At ruling: government, law, peace and war. The Greeks may have better art, speeches and science.
++ I named ruling or government
+? Why end a parade of heroes with a dead boy?
+= It reminds us that greatness has a cost and that nobody is safe from death. It is also a tribute to Augustus’ family.
++ I named loss or grief ;; I gave a reason Virgil might end there
+? Parcere subiectis et debellare superbos: spare the conquered & subdue the proud. Which half do you think is harder? Why?
+= For example: sparing the conquered is harder, because after a battle you are angry and the enemy is in your power. Aeneas finds this out in Books 10 and 12.
++ I chose one ;; I gave a reason
+? Source E is about a civil war that Virgil lived through. Is Virgil praising Julius Caesar here, or not?
+= For example: not simply. He is one of the great souls, but Anchises begs him to throw down his sword, so the civil war is shown as a tragedy.
++ I gave a view ;; I used the words of the source
+? What are the two gates?
+= The gate of horn, for true shades, and the gate of ivory, for false dreams.
++ I named horn and true shades ;; I named ivory and false dreams
+? Which explanation do you find most convincing?
+= For example: I think that Virgil is hinting that the glorious future is only part of the truth. He could easily have chosen the other gate.
++ I chose an explanation ;; I gave a reason
+? What is the significance of Aeneas’ journey to the Underworld? Is it simply copying the Odyssey or is there a deeper significance?
+= It borrows the idea from Homer but changes its purpose. Aeneas says goodbye to his past in Dido, Deiphobus and Anchises, and he comes out ready to live for Rome’s future.
++ I named something borrowed ;; I named a deeper purpose ;; I used an example
+? Is the pageant of heroes an effective way for Virgil to praise Augustus?
+= For example: yes, because Augustus appears as the man who will bring back a golden age, foretold by Aeneas’ own father. But the parade ends with a dead boy, so the praise is mixed with grief.
++ I said how it praises him ;; I considered how well it works
+quiz Why does Aeneas go to the Underworld? | To talk to his father | To find a way home ;; To rescue Creusa ;; To fight a monster | He needs to see why his mission matters. | A Greek model with a Roman purpose
+quiz Who is “another Achilles”, born in Latium? | Turnus | Evander ;; Latinus ;; Pallas | The Sibyl warns Aeneas about him. | Your turn: the Sibyl’s prophecy
+quiz What does Dido do when Aeneas speaks to her? | She stays silent and turns away | She curses him again ;; She forgives him ;; She asks him to stay | Her silence is like that of Ajax. | Dido does not answer
+quiz What does Anchises tell the Roman to do? | Spare the conquered, subdue the proud | Make better statues ;; Forget the past ;; Never trust a Greek | Those are the arts of Rome. | The souls of Rome
+quiz Which gate does Aeneas leave by? | Ivory | Horn ;; Bronze ;; Gold | It is the gate of false dreams. | The gate of ivory
+
+=== 2.3
+? What does the Sibyl see in the Tiber?
+= Much blood.
++ I said blood
+? Who will not speak to Aeneas?
+= Dido.
++ I named Dido
+? What must a Roman remember to do?
+= To rule the nations, crown peace with law, spare the conquered and subdue the proud.
++ I named sparing the conquered or subduing the proud
+? Which gate does Aeneas leave by?
+= The gate of ivory.
++ I named ivory
+? Which half of the poem is like the Odyssey, & which is like the Iliad?
+= The first half (Books 1 to 6) is like the Odyssey, and the second half (Books 7 to 12) is like the Iliad.
++ I matched both halves
+? Why would a war in Italy feel close to home for Virgil’s readers?
+= It is set in places that they knew, and they had just lived through civil wars with good people on both sides.
++ I named the places ;; I named civil war
+? What might love have to do with this war?
+= For example: Turnus wants Lavinia, and Amata loves the idea of him as a son-in-law. People also fight for love of their land.
++ I named Turnus and Lavinia, or another kind of love
+? How is the Harpy’s curse fulfilled?
+= They eat the flat bread that they used as plates, and Iulus jokes that they are eating their tables.
++ I named the bread ;; I said it was used as plates or tables
+? Why does Latinus choose Aeneas over Turnus?
+= Prophecies told him that his daughter must marry a stranger, and that their people would rule the earth.
++ I named the prophecies ;; I said she must marry a stranger
+? What does Lavinia say about it? (Check. This is a trick question.)
+= Nothing. Lavinia never speaks in the whole poem.
++ I said nothing
+? What are Allecto’s three steps?
+= She throws a snake into Amata, plants a torch in Turnus, and makes Ascanius’ hounds hunt Silvia’s deer.
++ I named Amata ;; I named Turnus ;; I named the deer
+? What is Turnus like before the torch, & after it?
+= Before it he is calm and laughs at her. After it he is mad for war and shouts for his weapons.
++ I described before ;; I described after
+? Is Latinus a good leader here?
+= For example: no. He knows what is right, but he shuts himself in his palace and lets the war happen. He does at least refuse to open the gates of war himself.
++ I gave a view ;; I used a detail
+? Why might Virgil start the war with something so small?
+= For example: it shows how easily wars start, and how little the people who die in them have to do with the reason. The deer also makes us feel sorry for the Italians.
++ I gave a reason ;; I linked it to war or to pity
+? Juno knows she cannot win. So what can she do? What does this tell us about how fate works?
+= She can delay it and make it cost more: she can “add delays” and “destroy the people of these two kings”. So the end is fixed, but not how much people suffer.
++ I said she can delay or harm ;; I said the end can’t be changed
+? Is Turnus responsible for his anger? Use a word or phrase from Source C.
+= For example: partly. The anger was put into him by Allecto, but the source calls it “desire for the sword”, and he had something to be angry about.
++ I gave a view ;; I used a phrase from Source C
+? How significant is the role of the gods in Book 7? Would there have been a war without them?
+= The gods are very important, as Juno sends Allecto to set it going. But there was already a reason to fight: Turnus loses his bride, and strangers have arrived. There might have been a war anyway.
++ I said what the gods do ;; I named a human cause ;; I gave a view
+? What is the significance of prophecy & fate in Book 7?
+= Prophecy brings the Trojans to the right place through the tables, and tells Latinus to give his daughter to a stranger. So fate makes the marriage certain, and it also causes the war.
++ I named a prophecy ;; I linked it to fate or to the war
+quiz Which Muse does Virgil call on in Book 7? | Erato | Calliope ;; Clio ;; Urania | She is the Muse of love poetry. | Starting again
+quiz What are the “tables” that the Trojans eat? | Flat bread used as plates | Wood from their ships ;; Stone altars ;; Leaves from an oak | It is the Harpy’s curse coming true. | A stranger for Lavinia
+quiz Why does Latinus offer Lavinia to Aeneas? | Prophecies say she must marry a stranger | Turnus has died ;; Lavinia asks him to ;; Amata insists on it | Their people will rule the earth. | A stranger for Lavinia
+quiz Who is Allecto? | A Fury from the Underworld | A Latin queen ;; Turnus’ sister ;; A Trojan prophetess | Juno sends her to start a war. | Raising hell
+quiz What happens to Silvia’s pet deer? | It is shot in a hunt | It is sacrificed to Juno ;; It is given to Aeneas ;; It turns into a nymph | Her family and neighbours take up arms. | Raising hell
+
+=== 2.4
+? Who is the Muse of the second half?
+= Erato.
++ I named Erato
+? Who did Lavinia nearly marry?
+= Turnus.
++ I named Turnus
+? What does Allecto throw at Amata?
+= A snake.
++ I said a snake
+? Whose deer is shot?
+= Silvia’s.
++ I named Silvia
+? What is the sign, & what do the 30 piglets mean?
+= A white sow with 30 piglets. The 30 stand for the years until Ascanius founds Alba Longa.
++ I named the sow ;; I explained the 30
+? Why is it surprising that a Greek helps Aeneas?
+= The Greeks destroyed Troy, so they should be enemies.
++ I said the Greeks were Troy’s enemies
+? Where is Pallanteum? Why does that matter to Augustus?
+= On the Palatine hill, where Rome will be. Augustus had his own house there, so it makes his home look ancient and chosen.
++ I said where it is ;; I named Augustus’ house
+? What was on the Capitoline in Virgil’s day? What does Evander say about it?
+= The golden temple of Jupiter. Evander says that a god lives in the wood there, but nobody knows which.
++ I named the temple of Jupiter ;; I said Evander says a god lives there
+? What does Evander’s house teach about Roman values?
+= That a good leader lives simply and does not need wealth.
++ I named simple living or scorning wealth
+? What does Evander want Aeneas to do for Pallas?
+= To take him to war and teach him how to be a soldier.
++ I said to teach him war
+? What duty does Aeneas now have?
+= To protect him like a father, and to answer to Evander for him.
++ I said to protect Pallas ;; I named his duty to Evander
+? How is this shield different from Achilles’?
+= Achilles’ shield shows ordinary human life. Aeneas’ shows real events from Roman history.
++ I described Achilles’ shield ;; I described Aeneas’ shield
+? How does Virgil make Actium look like a foreign war?
+= He puts the Senate, the People and the gods of Rome on one side, and on the other foreign wealth, strange gods and an Egyptian queen.
++ I described Augustus’ side ;; I described Antony’s side as foreign
+? What does Aeneas understand about the shield?
+= Nothing. He likes the pictures, but he does not know what they mean.
++ I said he does not understand it
+? What did he carry on his shoulders in Book 2? What now?
+= In Book 2 he carried his father, the past. Now he carries his descendants, the future.
++ I named his father ;; I named the future or his descendants
+? What is the significance of the tour of Pallanteum & of Vulcan’s shield for Aeneas? What is their significance for Virgil’s readers?
+= For Aeneas they give comfort and hope, though he can’t understand them. For Virgil’s readers they join their own city and Augustus to the legend, and show what Rome should value.
++ I said what they mean for Aeneas ;; I said what they mean for readers
+? How significant are prophecy, fate & the gods in Book 8?
+= They guide everything: the river god sends the sign of the sow, Vulcan makes the shield, and the shield shows that Rome’s future is fixed. But Aeneas still has to choose to pick it up.
++ I named two examples ;; I made a point about fate
+quiz Who appears to Aeneas in a dream in Book 8? | The god of the Tiber | Anchises ;; Hector ;; Mercury | He tells him to get help from Evander. | The river speaks
+quiz Where is Evander’s town? | On the site of Rome | On the site of Carthage ;; In Sicily ;; Near Troy | Pallanteum is on the Palatine hill. | A tour of Rome before Rome
+quiz Who is Pallas? | Evander’s only son | Turnus’ brother ;; Aeneas’ son ;; An Etruscan king | Evander trusts Aeneas to look after him. | Pallas
+quiz What is at the centre of Aeneas’ shield? | The battle of Actium | The fall of Troy ;; The she-wolf and the twins ;; A wedding and a harvest | Augustus defeats Antony and Cleopatra. | The shield
+quiz How much of the shield does Aeneas understand? | None of it | All of it ;; Only the battle ;; Only the gods | He enjoys the pictures and lifts the fate of his descendants. | The shield
+
+=== 2.5
+? What does unum pro multis mean?
+= One life for the many.
++ I wrote one for many
+? What is the golden bough for?
+= It is a gift for Proserpine, and it lets Aeneas into the Underworld.
++ I named Proserpine, or going to the Underworld
+? What are the “arts” of a Roman?
+= Ruling the nations: bringing peace with law, sparing the conquered and subduing the proud.
++ I named ruling, or sparing and subduing
+? Who throws open the gates of war?
+= Juno.
++ I named Juno
+? What is at the centre of the shield?
+= The battle of Actium.
++ I named Actium
+? Who is Pallas?
+= Evander’s son, who goes to war with Aeneas.
++ I said Evander’s son
+? Give one piece of evidence that Aeneas has changed.
+= For example: before Book 6 he thinks of staying in Sicily. After it he picks up the shield and leads the war.
++ I compared an earlier and a later moment
+? Give one piece of evidence that he has not.
+= For example: he still lies awake worrying by the Tiber in Book 8, just as he worried in Book 1.
++ I gave evidence from after Book 6
+? Underline the key words: “Discuss the extent to which the identity of a character(s) in a classical text changes over time.” (2016) What is identity? List three parts of Aeneas’ identity.
+= The key words are “extent”, “identity” and “changes over time”. Identity is who a person is. For Aeneas: a Trojan, a son and father, and a leader.
++ I found the key words ;; I listed three parts of his identity
+? Your answer in one sentence (your thesis). Use “mostly”, “partly” or “only when”.
+= For example: Aeneas’ identity changes mostly in what he is loyal to, from Troy and the past to Rome and the future, but his doubts never leave him.
++ I answered in one sentence ;; I said how far
+? Evidence of the old Aeneas. Choose one moment from Books 1 to 4, with a short quotation.
+= For example: in Book 1 he wishes he had died “under Troy’s high walls”. He still belongs to the past.
++ I chose a moment from Books 1 to 4 ;; I quoted
+? Evidence of the new Aeneas. Choose one moment from Books 6 to 8, with a short quotation.
+= For example: in Book 8 he lifts the shield, “the glory and the destiny of his heirs”. He now carries the future.
++ I chose a moment from Books 6 to 8 ;; I quoted
+? So what? Why would Romans under Augustus care about a man giving up his old self for his country?
+= For example: Augustus wanted Romans to put the state before themselves after the civil wars. Aeneas shows what that costs.
++ I linked it to Augustus or the civil wars ;; I explained why it mattered
+? Turn step 4 into a full paragraph: point, quotation, what the words show, & why it mattered to Virgil’s Rome.
+= For example: by Book 8 Aeneas’ identity is tied to people he will never meet. He lifts “the glory and the destiny of his heirs” on to his shoulder, just as he once lifted his father. The word “shoulder” joins the two scenes, so we see him turn from past to future. For Romans, who saw themselves as those heirs, it made Aeneas’ sacrifice a debt they owed.
++ I made a point ;; I quoted ;; I explained the words ;; I linked it to Rome
+? “The parade of heroes & the shield are propaganda, & nothing more.” How far do you agree? Write your thesis, list three details you would use (think about Marcellus & the gate of ivory), & name one scholar you would argue with.
+= For example: I disagree in part. They do praise Augustus, but Marcellus, the gate of ivory and Aeneas’ failure to understand the shield all add doubt. I would argue against Grebe.
++ I wrote a thesis ;; I listed three details ;; I named a scholar
+? Go back to the scale in 0.2 of Booklet 1 (praises or questions Augustus). Has your mark moved? Why?
+= For example: it has moved back towards “praises”, because Augustus is at the centre of both the parade and the shield.
++ I said if it moved ;; I gave a reason
+quiz What does Brooks Otis say about Aeneas after the Underworld? | He becomes a new kind of hero | He does not change at all ;; He gives up his mission ;; He becomes like Turnus | Ross argues that Aeneas does not develop. | Two answers
+quiz Which kind of evidence best answers a question about change over time? | An early moment and a late moment | One long quotation ;; A summary of Book 6 ;; Facts about Virgil’s life | You need both to show that something has changed, or hasn’t. | Try one: plan in five steps
+
+=== 3.1
+? What did Allecto do to Turnus?
+= She planted a burning torch in his chest and made him mad for war.
++ I named the torch ;; I said it made him want war
+? Who is Pallas’ father?
+= Evander.
++ I named Evander
+? What is at the centre of the shield?
+= The battle of Actium.
++ I named Actium
+? Finish it: spare the conquered & …
+= Subdue the proud.
++ I wrote subdue the proud
+? Which scene in the Iliad is this based on? What is inverted?
+= Hector and the Trojans burning the Greek ships while Achilles is away. Here it is the Trojans who are besieged and whose ships burn.
++ I named Hector burning the ships ;; I said the Trojans are now the ones attacked
+? Why do the gods save the ships?
+= They were built from the sacred pines of Cybele, the Great Mother, and she had asked Jupiter to save them.
++ I named Cybele or the sacred trees
+? How does Turnus explain the omen? What does this tell us about him?
+= He says it is a good sign, because the Trojans can no longer escape. It shows that he is confident, but that he misreads the gods.
++ I gave his explanation ;; I said what it shows about him
+? Why are they sent out?
+= To slip through the enemy lines and take a message to Aeneas.
++ I said to take word to Aeneas
+? What gives Euryalus away? Whose fault is that?
+= The moonlight shines on the helmet that he took from a dead man. For example: it is his own fault, because he stopped for loot. But Nisus was older and should have led him better.
++ I named the helmet ;; I said whose fault it is
+? What would a sensible soldier have done? What does Nisus do?
+= A sensible soldier would have gone straight past, and Nisus would have carried on with the message. Instead he goes back and dies for his friend.
++ I said what is sensible ;; I said Nisus goes back and dies
+? How is this different from Iliad 10?
+= Odysseus and Diomedes come home safely with stolen horses. Virgil’s pair are both killed.
++ I said the Greeks survive ;; I said Virgil’s pair die
+? Virgil calls them a “happy pair”. Do you believe him? Use the simile in your answer.
+= For example: not completely. Virgil gives them fame for ever, but he compares Euryalus to a “bright flower scythed by the plough”, which makes us feel the waste of a young life.
++ I gave a view ;; I used the simile
+? What does she say about war that heroes do not?
+= That it leaves behind people who loved the dead and have nobody left. For her there is no glory in it, only loss.
++ I named grief or loss ;; I compared it with glory
+? What theme starts here?
+= Old parents grieving for young sons.
++ I named parents grieving for sons
+? What is an aristeia?
+= A scene where one hero fights magnificently and nobody can stop him.
++ I said one hero fights brilliantly
+? What was Turnus’ mistake? Why did he make it?
+= He did not open the gates to let his army in. He was carried away by rage and the love of killing.
++ I named the gates ;; I named rage or furor
+? What would Aeneas have done? (Careful. Read Book 10 first.)
+= For example: you would expect Aeneas to think of the whole army. But in Book 10 he loses control too, so perhaps he would have done the same.
++ I gave an answer ;; I thought about Book 10
+? How does the Iliad resonate through Book 9?
+= The burning of the ships, the night raid, the mother on the wall and the attack on the camp all come from the Iliad. But the roles are swapped, and there is more grief.
++ I named two scenes ;; I said something that Virgil changes
+? How would you characterise Turnus? Give one good quality & one flaw, with evidence for each.
+= For example: he is brave, because he fights alone inside the enemy camp. But he is ruled by rage: he could have ended the war and he forgot to open the gates.
++ I gave a good quality with evidence ;; I gave a flaw with evidence
+quiz What do Aeneas’ ships turn into? | Sea nymphs | Dolphins ;; Rocks ;; Sea birds | They were built from Cybele’s sacred pines. | Burning the ships (again)
+quiz What gives Euryalus away? | A shiny helmet | A barking dog ;; A dropped sword ;; His mother’s cry | The moonlight catches it. | Nisus and Euryalus
+quiz What does Nisus do when he finds that Euryalus is missing? | Goes back for him | Takes the message to Aeneas ;; Hides until morning ;; Asks Turnus for mercy | He dies on top of his friend’s body. | Nisus and Euryalus
+quiz What is an aristeia? | A hero’s finest hour | A funeral speech ;; A sacred oath ;; A night attack | One hero fights and nobody can stop him. | Turnus inside the walls
+quiz What does Turnus forget to do in the Trojan camp? | Open the gates | Light the fires ;; Kill Ascanius ;; Pray to Juno | It could have ended the war. | Turnus inside the walls
+
+=== 3.2
+? What do the ships turn into?
+= Sea nymphs.
++ I said nymphs
+? What gives Euryalus away?
+= The moonlight on the helmet that he took.
++ I named the helmet
+? What is an aristeia?
+= A scene where one hero fights magnificently.
++ I explained it
+? What should Turnus have done inside the camp?
+= Opened the gates to let his army in.
++ I said open the gates
+? Which two figures does the blazing Aeneas remind us of?
+= Achilles returning to battle in the Iliad, and Augustus at Actium on the shield.
++ I named Achilles ;; I named Augustus
+? Why is it startling to compare a Trojan to Achilles?
+= Achilles was the Greek who did most to destroy the Trojans.
++ I said Achilles was Troy’s enemy
+? This is our hero arriving to save the day. Which words do not fit that? What might Virgil be warning us about?
+= “Blood-red”, “ominous”, “drought and plague” and “sinister” do not fit. Virgil may be warning us that Aeneas is about to be as dangerous as Achilles.
++ I picked out words ;; I said what they warn us about
+? Why can’t Hercules help?
+= Every man has his fixed day to die, and even Jupiter would not save his own son Sarpedon.
++ I said the day of death is fixed
+? What does Turnus say & do that makes us dislike him?
+= He wishes that Pallas’ father were there to watch. Then he takes the sword belt as a trophy.
++ I named what he says ;; I named the belt
+? What does he do right, by the rules of war?
+= He fights Pallas one to one, and he sends the body back to Evander.
++ I named one thing that he does right
+? Why does Virgil tell us to remember the belt?
+= It will come back at the end of the poem and cost Turnus his life.
++ I linked it to the end, or to Turnus’ death
+? List three things Aeneas does in his rage.
+= For example: he takes eight young men for human sacrifice, kills Magus while he begs, and kills a priest.
++ I listed three things
+? Which advice of Anchises does he break?
+= Spare the conquered.
++ I said spare the conquered
+? What is wrong with comparing Aeneas to Aegaeon?
+= Aegaeon was a monster who fought against Jupiter. The hero of the poem should be on the side of Jupiter and order.
++ I said Aegaeon is a monster ;; I said he fought against Jupiter
+? How does Turnus feel about being saved?
+= He is so ashamed that he wants to die.
++ I said he is ashamed
+? What reason does Aeneas give? Is it a good one? Compare it with “spare the conquered, and subdue the proud”.
+= He says that Turnus ended the usual courtesies of war when he killed Pallas. It is a weak reason, because Magus did not kill Pallas, and Anchises himself said to spare the conquered.
++ I gave his reason ;; I judged it ;; I compared it with Anchises’ words
+? Who is really showing pietas here?
+= Lausus, who dies to protect his father.
++ I named Lausus
+? What stops Aeneas’ rage?
+= He looks at the face of the dead boy, and thinks of his own love for his father.
++ I named Lausus’ face ;; I named Aeneas’ love for his father
+? Why does Virgil make us feel sorry for Mezentius?
+= For example: so that we see the cost of war even for a bad man, and see that love for a son can change somebody.
++ I gave a reason
+? How do events in Book 10 reflect the Iliad?
+= For example: Aeneas acts like Achilles after the death of Patroclus: he comes back blazing, takes captives for sacrifice, and kills a man who begs. Jupiter’s words to Hercules recall Zeus and Sarpedon.
++ I linked Pallas to Patroclus ;; I gave two more links
+? How significant is Aeneas’ furor in Book 10? Can you defend him?
+= For example: it is very significant, because it makes the hero of pietas forget what his father taught him. You could defend him by saying that he has just lost a boy who was in his care. But the human sacrifice is hard to defend.
++ I said how important furor is ;; I gave evidence ;; I tried to defend him
+quiz Who does the blazing Aeneas remind us of? | Achilles and Augustus | Hector and Priam ;; Odysseus and Ajax ;; Paris and Antony | Virgil gives us both at once. | Fire on the water
+quiz What does Turnus take from Pallas’ body? | His sword belt | His ring ;; His horse ;; His shield | It is called a baldric, and it will matter at the end. | The death of Pallas
+quiz In whose name does Magus beg for mercy? | Anchises and Iulus | Venus and Cupid ;; Pallas and Evander ;; Jupiter and Juno | Aeneas kills him anyway. | Pious Aeneas goes berserk
+quiz How does Juno get Turnus off the battlefield? | With a phantom Aeneas | With a thick fog ;; With a runaway horse ;; With a false letter | He chases it on to a ship. | Pious Aeneas goes berserk
+quiz Who dies protecting Mezentius? | His son Lausus | His wife ;; Turnus ;; Camilla | Aeneas pities him and lifts up the body himself. | Lausus and Mezentius
+
+=== 3.3
+? What does Turnus take from Pallas?
+= His sword belt, the baldric.
++ I named the belt
+? What is on it?
+= The daughters of Danaus killing their husbands on their wedding night.
++ I named the daughters of Danaus or the murdered husbands
+? Who begs in the name of Anchises?
+= Magus.
++ I named Magus
+? Who dies to save his father?
+= Lausus.
++ I named Lausus
+? How does Aeneas treat the envoys? How is this different from Book 10?
+= He is gracious, and gives them a truce to bury their dead. In Book 10 he showed no mercy at all.
++ I said he is kind or merciful ;; I compared it with Book 10
+? What does Evander ask for?
+= Turnus’ death, as payment for Pallas.
++ I said he wants Turnus killed
+? Which would Anchises choose: Evander’s request, or mercy?
+= For example: mercy, because he told Aeneas to spare the conquered. But he also said to subdue the proud, and Evander would say that Turnus is proud.
++ I chose one ;; I used Anchises’ words
+? Why is Diomedes’ opinion worth so much?
+= He was one of the great Greek heroes, and he fought Aeneas at Troy. Praise from an enemy is hard to doubt.
++ I said he was an enemy ;; I said why that matters
+? What does he say about Aeneas?
+= He says that Aeneas is Hector’s equal in courage and better in pietas, and that the Latins should make peace with him.
++ I named courage ;; I named pietas or making peace
+? Is Drances right?
+= For example: he is right that Turnus should fight his own battle and that the war should end. But he says it out of hatred, so it only makes Turnus angrier.
++ I gave a view ;; I thought about his motive
+? Who stops the peace?
+= Nobody makes a final choice. The news that the Trojans are marching breaks up the debate, and Turnus is glad to fight.
++ I named the news or the Trojans marching ;; I named Turnus
+? Kline translates pietate prior as “first in virtue”. What does the Latin word tell you that “virtue” does not?
+= Pietas means duty to gods, family and country. “Virtue” only says that he was good, not whom he was good to.
++ I explained pietas ;; I said why virtue is weaker
+? What is unusual about Camilla’s childhood?
+= Her father tied her to a spear as a baby and threw her across a river, after promising her to Diana. She grew up in the forest.
++ I named the spear or the river ;; I named Diana or the forest
+? What makes her careless?
+= She wants the golden armour of Chloreus, and follows him without looking round.
++ I named Chloreus or the golden armour
+? What do Euryalus, Camilla & Turnus have in common?
+= All three die because of something shiny that was taken or wanted from an enemy.
++ I named the helmet, the armour or the belt ;; I said it leads to death
+? Is Virgil fair to her?
+= For example: not entirely. He gives her a magnificent battle, but he calls her mistake “feminine”, although men make the same mistake in this poem.
++ I gave a view ;; I used evidence
+? What might it mean that Camilla & Turnus share a line?
+= For example: that Turnus, too, is a victim. Both are young Italians who fight for their land and die angry, because they should have lived longer.
++ I gave a possible meaning ;; I found something they share
+? What key elements of Aeneas’ character are reflected through these events?
+= He is merciful to the envoys, faithful to Pallas and Evander, and wants peace. But he still sends the captives to be sacrificed, so his furor has not quite gone.
++ I named two good qualities ;; I gave evidence ;; I named something darker
+? What connections are there with the Iliad? Any differences? (Think about Priam.)
+= For example: the truce for burials and Evander’s grief recall Priam and the body of Hector. But Priam made peace with Achilles for a while, and Evander asks for revenge.
++ I named a link ;; I named a difference
+quiz How many days is the truce? | Twelve | Three ;; Seven ;; Thirty | Both sides cut wood together for the pyres. | Counting the dead
+quiz What does Evander say that Aeneas owes him? | Turnus’ death | A new city ;; Pallas’ belt ;; An army | It is a debt to be paid in blood. | Counting the dead
+quiz Who refuses to help the Latins fight Aeneas? | Diomedes | Mezentius ;; Drances ;; Camilla | He says to make peace. | An old enemy says no
+quiz Which goddess watches over Camilla? | Diana | Venus ;; Juno ;; Minerva | Her father promised her to Diana as a baby. | Camilla
+quiz What distracts Camilla before she dies? | A priest’s golden armour | Her father’s voice ;; A wounded horse ;; Aeneas’ shield | She follows Chloreus blindly. | Camilla
+
+=== 3.4
+? How long is the truce?
+= Twelve days.
++ I wrote twelve days
+? Who refuses to fight Aeneas?
+= Diomedes.
++ I named Diomedes
+? What does Evander say Aeneas owes him?
+= Turnus’ life.
++ I said Turnus’ death
+? What does Camilla chase?
+= Chloreus, a priest in golden armour.
++ I named Chloreus or the priest
+? Which scene in the Iliad is this based on?
+= Priam and Hecuba begging Hector not to fight Achilles.
++ I named Priam and Hecuba, and Hector
+? Why do you think Lavinia blushes? Why does Virgil not tell us?
+= For example: she may love Turnus, or feel ashamed that people are dying because of her. Virgil leaves it open because nobody in the poem asks her what she wants.
++ I gave a reason for the blush ;; I gave a reason that Virgil does not explain it
+? What are Aeneas’ terms if he wins? What does this show?
+= The Trojans and Italians will be equal, and Latinus will stay king. It shows that he is a fair leader who does not want power for himself.
++ I named equality, or Latinus staying king ;; I said what it shows
+? How is the treaty broken?
+= Juturna stirs up Turnus’ men and sends a false omen. An augur misreads it and throws a spear.
++ I named Juturna ;; I named the omen or the spear
+? Compare how Aeneas & Turnus react.
+= Aeneas tries to hold his men back, with no helmet on. Turnus sees that Aeneas is wounded and rushes out to kill.
++ I described Aeneas ;; I described Turnus
+? What does Aeneas tell his son? What does it say about his life?
+= To learn courage and hard work from him, and good luck from others. It shows that he thinks his life has been all effort and no luck.
++ I said courage and toil ;; I said luck from others ;; I said what it shows
+? Which earlier event does burning the city repeat?
+= The Greeks burning Troy.
++ I named the fall of Troy
+? How is Amata like Dido?
+= Both are queens who are driven mad by a god’s interference and kill themselves when Aeneas comes into their lives.
++ I named the suicide ;; I named one more likeness
+? What does Juno give up? What does she get?
+= She gives up her war against the Trojans. In return the Latins keep their name, language and clothes, and Troy disappears.
++ I said she stops the war ;; I said the Latins keep their name or language
+? What do the Trojans lose by winning?
+= Their name, their language and their customs.
++ I named two things
+? Why is it disturbing that Jupiter uses a Fury?
+= Furies belong to the Underworld and to Juno’s kind of violence. If Jupiter uses them too, it is harder to believe that he stands for calm and order.
++ I linked Furies to violence or Juno ;; I said it changes our view of Jupiter
+? What does Turnus ask for?
+= For pity: to be sent back to his father, alive or dead, and for the hatred to stop.
++ I said he asks to be returned ;; I said he asks for an end to hatred
+? Why does he mention Anchises?
+= To make Aeneas think of his own father, and pity Turnus’ father Daunus.
++ I said it makes him think of his own father ;; I named Turnus’ father
+? Pause. Before you read Source B: what should Aeneas do?
+= For example: spare him, because he has given up everything and is exactly the conquered man that Anchises described.
++ I made a choice ;; I gave a reason
+? Find three words or phrases for anger. Which Latin idea from Booklet 1 do they belong to?
+= For example: “blazing with fury”, “terrible in his anger” and “burning with rage”. They belong to furor.
++ I found three phrases ;; I named furor
+? The Latin word translated “sacrifices” is immolat, a religious word. Does it make this killing better or worse?
+= For example: worse, because he makes an act of revenge sound holy. Someone could say better, as it shows that he sees it as a duty to the dead boy.
++ I gave a view ;; I explained what the word suggests
+? The poem stops there. No funeral, no wedding, no Rome. Why might Virgil end like that?
+= For example: so that we are left with the death and have to judge it for ourselves. A wedding would have told us that it was all worth it.
++ I gave a reason ;; I said how it leaves the reader
+? Give the best reason for killing Turnus.
+= For example: Aeneas owed it to Evander, whose only son Turnus had killed and stripped.
++ I gave a strong reason
+? Give the best reason for sparing him.
+= For example: his father told him to spare the conquered, and Turnus was beaten and begging.
++ I gave a strong reason
+? Where do you stand, from “Yes: spare the conquered” to “No: he owed Evander”? Give your reasons.
+= For example: I am nearer to “yes”, because the war was already won and he killed in anger. But I can see why he felt that he owed Evander.
++ I said where I stand ;; I gave evidence
+? How is the duel of Aeneas & Turnus like the duel of Achilles & Hector? How is it different?
+= In both, a god leaves the loser alone, there is a chase, and the winner kills out of grief for a friend. But Achilles later pities Priam, and Aeneas almost shows mercy and then does not.
++ I gave a likeness ;; I gave a difference
+? How significant is the role of the gods in Book 12? Consider this in relation to fate.
+= For example: the gods decide how it ends. Juno gives in, Jupiter sends the Dira, and Juturna has to leave. But the last choice, to kill or to spare, is Aeneas’ own.
++ I named two things the gods do ;; I linked them to fate ;; I said what is left to humans
+quiz What does Lavinia do when her mother pleads with Turnus? | She blushes | She speaks up for Aeneas ;; She runs away ;; She faints | She never says a word in the whole poem. | A blush
+quiz Who is Juturna? | Turnus’ sister | Latinus’ wife ;; Aeneas’ mother ;; Camilla’s nurse | She is a water nymph who helps to break the treaty. | The broken treaty
+quiz What must the Trojans lose in Juno’s deal? | Their name and language | Their gods ;; Their king ;; Their ships | Troy must disappear, and the Latins stay Latins. | A deal in heaven
+quiz What does Aeneas see that makes him kill Turnus? | Pallas’ belt | Turnus’ sword ;; Lavinia’s face ;; Evander’s ring | He had been about to spare him. | The last fifty lines
+quiz Whose name does Aeneas say as he kills Turnus? | Pallas | Anchises ;; Lausus ;; Evander | “Pallas it is, Pallas, who sacrifices you.” | Your turn: the end of the Aeneid
+
+=== 3.5
+? Who are the four old parents who lose a son?
+= Evander (Pallas), Euryalus’ mother (Euryalus), Mezentius (Lausus) and Daunus (Turnus).
++ I named at least three
+? What is on Pallas’ belt?
+= The daughters of Danaus murdering their husbands.
++ I named the daughters of Danaus or the murder
+? What does Diomedes say of Aeneas?
+= He is Hector’s equal in courage and better in pietas.
++ I named courage or pietas
+? What does Juno ask for at the end?
+= That the Latins keep their name, language and clothes, and that Troy disappears.
++ I said the Latins stay Latin, or Troy disappears
+? Which two deaths share a line?
+= Camilla’s and Turnus’.
++ I named both
+? What does immolat mean?
+= He sacrifices.
++ I wrote sacrifices, or sacrifice
+? Underline the key words: “Discuss the extent to which a character(s) in a classical text abused their power.” (2019) What kinds of power does Aeneas have by Book 10? What would count as abusing it?
+= The key words are “extent”, “abused” and “power”. By Book 10 Aeneas is a king, a general with allies, and a man who can kill or spare. Killing people who beg would count as abuse.
++ I found the key words ;; I listed kinds of power ;; I said what abuse would be
+? Your answer in one sentence (your thesis). Use “mostly”, “partly” or “only when”.
+= For example: Aeneas abuses his power only when grief takes him over, but those moments decide how we judge him.
++ I answered in one sentence ;; I said how far
+? Evidence that Aeneas abuses his power. Choose a moment from Book 10, with a short quotation.
+= For example: Magus begs for his life and Aeneas drives “in his sword to the hilt”, although his father told him to spare the conquered.
++ I chose a moment from Book 10 ;; I quoted
+? Evidence that he uses it well. Choose a moment from Book 11 or 12, with a short quotation.
+= For example: he tells the envoys that he would “gladly grant” peace “to the living too”, and he promises that the Italians will not be made to obey the Trojans.
++ I chose a moment from Book 11 or 12 ;; I quoted
+? So what? Augustus came to power by killing his rivals & then offered peace. How might his Rome read the last scene?
+= For example: some would see a fair punishment that brings peace. Others would remember the people who were killed on Octavian’s way to power.
++ I linked it to Augustus ;; I gave more than one view
+? Turn step 3 into a full paragraph: point, quotation, what the words show, & why it mattered to Virgil’s Rome.
+= For example: Aeneas abuses his power when he kills Magus. Magus is on his knees, but Aeneas “held the helmet with his left hand” and drove in his sword. Holding the head still makes it look like a sacrifice, not a fight. Romans were told to “spare the conquered”, so Virgil shows the founder of Rome breaking its most important rule.
++ I made a point ;; I quoted ;; I explained the words ;; I linked it to Rome
+? “The real tragedy of the Aeneid is not Dido but Turnus.” How far do you agree? Write your thesis, list three passages, & name one scholar you would argue with.
+= For example: I partly agree. Turnus is maddened by a Fury and dies begging, but Dido loses more and did less wrong. I would use 7.445–66, 10.501–5 and 12.930–52, and argue against Ross, who says that no conclusions can be drawn about Turnus.
++ I wrote a thesis ;; I listed three passages ;; I named a scholar
+? Go back to the scale in 0.2 of Booklet 1 (praises or questions Augustus). Has your mark moved? Why?
+= For example: it has moved towards “questions”, because the poem ends with Aeneas in a rage and not with Rome.
++ I said if it moved ;; I gave a reason
+quiz In an essay about the abuse of power, what would best challenge your own argument? | A moment when he shows mercy | Another cruel moment ;; A list of the gods ;; The date of the poem | A good essay deals with the evidence against it. | Try one: plan in five steps
+quiz Which moment shows Aeneas using power well? | The truce with the envoys | The death of Magus ;; The eight captives ;; The death of Turnus | He says that he would grant peace to the living too. | Try one: plan in five steps
+
+=== 4.1
+? What does Aeneas see on Turnus’ shoulder?
+= Pallas’ sword belt.
++ I named the belt
+? What does Turnus forget to do in the camp?
+= Open the gates.
++ I said open the gates
+? Who begs Aeneas in the name of Anchises?
+= Magus.
++ I named Magus
+? What does Juno get in the final deal?
+= The Latins keep their name, language and clothes, and Troy disappears.
++ I named one part of the deal
+? Who tells us this story, & who is listening?
+= Aeneas tells it, and Dido and her guests are listening.
++ I named Aeneas ;; I named Dido
+? What do the three Latin words have in common?
+= They all say that what Priam does is useless.
++ I said uselessness
+? What is the “heroic impulse”?
+= The trained reflex to meet every emergency by fighting, whatever the cost.
++ I said the urge to fight ;; I said it comes without thinking, or whatever the cost
+? Should Priam have stayed at the altar? Would it have helped?
+= For example: probably yes, as it was sensible and gave him a chance. But the altar did not stop Pyrrhus, so he would very likely have died anyway.
++ I gave a view ;; I said if it would have helped
+? What is Hecuba’s argument?
+= That weapons can’t help now, and that not even Hector could save them. They should pray at the altar.
++ I said fighting is no use now ;; I named Hector or the altar
+? Why does Turnus feel that he must fight?
+= He feels ashamed when he sees his men looking at him. His honour depends on what they think.
++ I named shame or honour ;; I named his men
+? How might Virgil’s own lifetime have shaped this?
+= He had lived through years of civil war and seen what happens when proud men will not give way.
++ I named the civil wars ;; I linked them to pride or fighting
+? What is wrong with the heroic impulse? Use Priam & one other character.
+= For example: it makes brave men act without thinking. Priam dies sooner and saves nobody, and Nisus throws away his life and the message.
++ I explained the problem ;; I used Priam ;; I used one more character
+? Is there a time in the poem when it is the right thing to do?
+= For example: yes, when it protects someone. Lausus saves his father by standing in front of him, although it costs him his life.
++ I gave a view ;; I gave an example
+quiz What is the “heroic impulse”? | The urge to fight, whatever the cost | The wish to go home ;; The duty to obey the gods ;; The habit of telling stories | It is a trained reflex. | The death of Priam
+quiz What happens to the spear that Priam throws? | It does no harm | It kills Pyrrhus ;; It breaks a statue ;; It hits Polites | It clunks off the shield, because he is too weak. | The death of Priam
+quiz Who tells Priam to sit down by the altar? | Hecuba | Creusa ;; Andromache ;; Cassandra | She says that not even Hector could help now. | Hecuba, Turnus and Amata
+quiz Which real Roman might Priam’s headless body recall? | Pompey | Caesar ;; Augustus ;; Cicero | He was beheaded in Egypt in 48. | Worked example: an old man’s spear
+
+=== 4.2
+? What does nequiquam mean?
+= In vain.
++ I wrote in vain
+? Who kills Priam?
+= Pyrrhus, the son of Achilles.
++ I named Pyrrhus or Neoptolemus
+? Who tries to stop Priam?
+= Hecuba, his wife.
++ I named Hecuba
+? Who tries to stop Turnus?
+= Latinus and Amata.
++ I named Latinus and Amata
+? What do Aeneas’ shoulders carry in Book 2? In Book 8?
+= In Book 2 his father, and in Book 8 the shield with the future of his descendants.
++ I named his father ;; I named the shield or his descendants
+? Which four scenes explain the plan?
+= Jupiter’s prophecy in Book 1, the parade of souls in Book 6, the shield in Book 8, and the deal with Juno in Book 12.
++ I named three or four of them
+? Who benefits from telling the story like this?
+= Augustus. It makes his rule look like the end of a plan that began at Troy.
++ I named Augustus ;; I said why
+? List the demands of empire.
+= Put your own wishes second, win your wars, make peace, and rule with mercy.
++ I listed at least three
+? Which one does Aeneas find hardest?
+= For example: mercy. He gives it to the envoys, but not to Magus or Turnus.
++ I chose one ;; I gave evidence
+? Which side of the poem is louder for you: the plan, or the people it hurts? Give a passage for each.
+= For example: the people are louder for me. The plan is clear in Jupiter’s prophecy (1.257–96), but I remember Dido’s last words and Euryalus’ mother on the wall more.
++ I chose a side ;; I gave a passage for the plan ;; I gave a passage for the people
+quiz What did a Homeric hero want most? | Honour for himself | Peace for his people ;; A new home ;; Mercy for his enemies | Aeneas has to put the future of others first. | Not about him
+quiz Which four books hold the big scenes about destiny? | 1, 6, 8 and 12 | 2, 4, 9 and 11 ;; 3, 5, 7 and 10 ;; 1, 2, 3 and 4 | Jupiter, Anchises, the shield and Juno’s surrender. | Not about him
+quiz Which demand of empire does Aeneas find hardest? | Ruling with mercy | Winning battles ;; Leaving Troy ;; Building ships | He spares the envoys, but not Magus or Turnus. | What Rome demands
+
+=== 4.3
+? What does fatum literally mean?
+= What has been said, or decreed.
++ I wrote what has been said or decreed
+? Who calms the storm in Book 1?
+= Neptune.
++ I named Neptune
+? How long do kings rule at Alba Longa?
+= Three hundred years.
++ I wrote three hundred
+? What are the demands of empire?
+= Put yourself second, win your wars, make peace, and rule with mercy.
++ I named at least two
+? Which women in the poem lose control? Who makes them?
+= Dido, because of Venus and Cupid; the Trojan women, because of Iris and Juno; Amata, because of Allecto; and Camilla, because of her own wish for the armour.
++ I named two or more women ;; I said who or what makes them
+? Find two men who lose control. Whose fault is it?
+= For example: Turnus, because of Allecto, and Aeneas after Pallas’ death. Aeneas’ rage is his own.
++ I named two men ;; I said whose fault it is
+? What does manliness mean for Turnus? What does it mean for Virgil?
+= For Turnus it means looking tough and winning fights. For Virgil it means controlling yourself.
++ I gave Turnus’ idea ;; I gave Virgil’s idea
+? What does Creusa ask Aeneas to do?
+= To stop grieving, go on to his new kingdom, and love their son.
++ I named stopping grief ;; I named their son or the new kingdom
+? Is she an ideal, a victim, or both?
+= For example: both. She behaves as an ideal Roman wife, but she had no choice, and she dies for a future that she will never see.
++ I chose ;; I gave a reason
+? What is the strongest point against Dido?
+= For example: she breaks her vow and neglects her city, where the building stops.
++ I gave a strong reason
+? What is the strongest point for her?
+= For example: the gods made her fall in love. Virgil himself says that she did not deserve her death.
++ I gave a strong reason
+? Who is the shepherd in the deer simile? What does he not know?
+= Aeneas. He does not know that he has wounded her.
++ I named Aeneas ;; I said he does not know he has hurt her
+? Why might Virgil make us like her?
+= For example: so that we feel what Rome costs. If she were wicked, leaving her would be easy.
++ I gave a reason
+? Mercury says that a woman is always a changeable thing (4.569–70). Is that Virgil’s view, or only Mercury’s? How could you tell?
+= For example: it is only Mercury’s. He says it to scare Aeneas into leaving, and Virgil shows us that Dido’s love never changed until she was betrayed.
++ I gave a view ;; I thought about who is speaking and why
+? Compare Dido & Turnus. How does each come to be “infected”? What do they lose?
+= Both are infected by a goddess’ helper: Dido by Cupid and Turnus by Allecto. Love and rage burn in them like fire. Both lose their judgement, their good name and their lives.
++ I said how Dido is infected ;; I said how Turnus is infected ;; I said what they lose
+quiz What is a univira? | A woman married only once | A warrior queen ;; A priestess of Apollo ;; A widow with no children | Romans admired it, and Dido had hoped to be one. | The case of Dido
+quiz For Virgil, what makes someone truly manly? | Self-control | Short hair ;; Love of war ;; A royal father | Turnus looks tough, but he can’t control himself. | Women and furor
+quiz What animal is Dido compared to when she falls in love? | A wounded deer | A lioness ;; A caged bird ;; A swan | The shepherd does not know that he has hit her. | The case of Dido
+quiz What does Virgil say about Dido’s death? | She did not deserve it | It was fated from the start ;; Anna caused it ;; It saved Carthage | She died neither by fate nor by a deserved death. | The case of Dido
+
+=== 4.4
+? What is a univira?
+= A woman who has only been married to one man.
++ I explained it
+? What does Creusa’s ghost promise Aeneas?
+= A kingdom and a royal wife.
++ I named a kingdom or a royal wife
+? What animal is Dido compared to?
+= A deer.
++ I named a deer
+? Which goddesses use Dido?
+= Venus and Juno.
++ I named both
+? List four things that both heroes go through.
+= For example: a storm, an angry god, a queen who welcomes them, and a trip to the dead.
++ I listed four
+? Why does each of them wish he had died at Troy?
+= Odysseus wants the funeral and the fame. Aeneas envies those who died at home in front of their fathers.
++ I gave Odysseus’ reason ;; I gave Aeneas’ reason
+? Why can’t Aeneas have a nostos?
+= Nostos means homecoming, and Troy, his home, has been destroyed. He has to find a new one.
++ I explained nostos ;; I said his home is gone
+? How many signs does Aeneas need before he leaves Troy?
+= For example: at least six: Hector’s ghost, Priam’s death, Venus, the flame, the shooting star and Creusa’s ghost.
++ I counted at least four ;; I named them
+? Is it braver to die or to survive? What would Virgil say?
+= For example: Virgil would say that surviving is harder, because it goes on for years and is done for other people.
++ I gave a view ;; I said what Virgil would think
+? What is the difference between how & why?
+= “How” is the way to do something, which is what Odysseus learns. “Why” is the purpose, which is what Aeneas learns.
++ I explained how ;; I explained why
+? Is Aeneas a worse Odysseus, or a better Roman? Use two moments from Books 1 to 6.
+= For example: a better Roman. After the storm he hides his own fear to help his men, and in Book 4 he leaves the woman he loves because his people need him. Odysseus is cleverer, but he comes home alone.
++ I chose a side ;; I used two moments
+quiz What does Odysseus want that Aeneas can’t have? | To go home | To fight a Cyclops ;; To meet a queen ;; To talk to the dead | Troy has been destroyed. | The wrong Odysseus
+quiz According to King, what is harder than dying in the Aeneid? | Surviving | Fighting ;; Sailing ;; Ruling | It goes on for years, and it is done for others. | What do scholars think?
+quiz What does Aeneas learn from the dead? | Why his mission matters | How to sail home ;; How to beat Turnus ;; Who killed Creusa | Odysseus learns how to get home. | Learning to survive
+
+=== 4.5
+? Why does Aeneas wish he had died at Troy?
+= He envies those who died at home, under Troy’s walls, in front of their fathers.
++ I named fathers or home
+? What is a foil?
+= A character who shows up another one by contrast.
++ I explained it
+? What does Aeneas learn from the dead?
+= Why his mission matters: the future of Rome.
++ I said why, or named Rome’s future
+? How many of Odysseus’ men get home?
+= Nobody. All his men are lost, and he comes home alone.
++ I said none, or that all are lost
+? Who does the Sibyl mean?
+= Turnus.
++ I named Turnus
+? How is Turnus like Hector?
+= He burns ships, kills the hero’s young friend and strips his body, and in the end he is beaten and begs for mercy.
++ I gave two likenesses
+? How is Aeneas like Achilles?
+= He comes back to battle blazing, takes captives for sacrifice, kills men who beg, and avenges a young friend.
++ I gave two likenesses
+? What happens in Iliad 24? What is the closest thing in the Aeneid?
+= Priam comes to Achilles, they weep together, and Achilles gives back Hector’s body. The closest thing in the Aeneid is when Aeneas lifts up the dead Lausus.
++ I described Iliad 24 ;; I named Lausus
+? Why might Virgil leave it out at the end?
+= For example: so that there is no comfort at the end, and we have to face what has just happened.
++ I gave a reason
+? What does immolat suggest?
+= That the killing is a sacrifice, a religious act and not only revenge.
++ I named sacrifice or religion
+? Why should we be careful with the Perusia story?
+= Suetonius only reports it as what some writers say, long after it happened. It could be the story of Octavian’s enemies.
++ I said it is only reported by some, or later ;; I said it may be biased
+? Did Aeneas have to become Achilles to win? Use Book 10 & Book 12 in your answer.
+= For example: he had to fight as well as Achilles, but he did not need the cruelty. The sacrifice in Book 10 wins nothing, and in Book 12 he has already beaten Turnus when he kills him.
++ I gave a view ;; I used Book 10 ;; I used Book 12
+quiz By the last scene, which hero of the Iliad has Turnus become like? | Hector | Achilles ;; Paris ;; Ajax | He is wounded and begs, and Aeneas is like Achilles. | Everybody wants to be Achilles
+quiz Which book of the Iliad has no match at the end of the Aeneid? | Book 24, when enemies weep together | Book 1, the quarrel ;; Book 10, the night raid ;; Book 23, the games | Virgil leaves out the scene of pity. | What is missing
+quiz What does the word immolat suggest? | A religious sacrifice | A fair trial ;; A lucky escape ;; A sea battle | Aeneas uses it as he kills Turnus. | What is missing
+
+=== 4.6
+? Who is “another Achilles”?
+= Turnus.
++ I named Turnus
+? What happens in Iliad 24?
+= Achilles pities Priam and gives back Hector’s body.
++ I named Priam and Achilles
+? What does immolat mean?
+= He sacrifices.
++ I wrote sacrifices
+? How many youths does Aeneas take?
+= Eight.
++ I wrote eight
+? Give three reasons for Juno’s anger. Which one is really about Aeneas?
+= The judgement of Paris, Ganymede, and the future fall of Carthage. None is about anything that Aeneas has done himself. Carthage is the closest, because his descendants will destroy it.
++ I gave three reasons ;; I noticed that Aeneas has done nothing wrong
+? What are the two sides of Jupiter?
+= Sometimes he is a character with moods and favourites. Sometimes he is the calm voice of fate.
++ I described both sides
+? What does the Dira in Book 12 do to your view of him?
+= For example: it makes him seem less calm and fair, because he uses terror just as Juno did.
++ I said how my view changes ;; I gave a reason
+? What is fixed, & what is not?
+= It is fixed that Aeneas will reach Italy and that Rome will rise. How long it takes and how many people suffer are not fixed.
++ I said what is fixed ;; I said what is not
+? What is double motivation?
+= When something has a human cause and a divine cause at the same time.
++ I named both causes
+? Explain Turnus’ anger without Allecto.
+= He was going to marry Lavinia and rule. Now a stranger has been given his bride, and he has been insulted in front of everybody.
++ I named Lavinia ;; I named his pride or his land
+? What do the gods add to the story?
+= For example: they make it feel bigger, and as if it had to happen. They also let us see things that the characters don’t know.
++ I gave one thing that they add
+? Who has the better argument, Venus or Juno? Why?
+= For example: Venus, because the Trojans only did what the oracles told them. But Juno is right that nobody forced Aeneas to fight.
++ I chose one ;; I gave a reason
+? Jupiter says that he will not take sides. Is that wise, or is he dodging the question?
+= For example: he is dodging. He knows how it will end, and he could stop the deaths, but he lets the war go on.
++ I gave a view ;; I gave a reason
+? Nobody is completely right or wrong here. How might that remind a Roman of a civil war?
+= In a civil war both sides are your own people, and both have good reasons. Venus and Juno each make a fair case.
++ I explained civil war ;; I linked it to the council
+? Where do you stand, from “The gods” to “The people”? Give your reasons.
+= For example: I am nearer to “the people”, because the gods only push feelings that are already there. But Dido would have been safe if Venus had left her alone.
++ I said where I stand ;; I gave evidence
+quiz What does double motivation mean? | A human cause and a divine cause together | Two heroes who want the same thing ;; Two gods who disagree ;; Two reasons to go home | Most big events in the poem have both. | Fate, and room to move
+quiz What can Juno do about fate? | Delay it | Cancel it ;; Rewrite it ;; Nothing at all | She can also make it cost more. | Fate, and room to move
+quiz What does Jupiter say at the council in Book 10? | The fates will find a way | The Trojans must win at once ;; Juno must leave Olympus ;; Aeneas has to die | He refuses to choose a side. | Your turn: the council of the gods
+quiz Which is a human cause of Dido’s love? | She is lonely | Cupid sits on her lap ;; Venus makes a plan ;; Juno sends a storm | The others are divine causes. | Fate, and room to move
+
+=== 4.7
+? What did Juno say she could still do?
+= Delay fate and make people suffer.
++ I said delay it, or cause suffering
+? What is double motivation?
+= A human cause and a divine cause at once.
++ I named both causes
+? Who calls the council in Book 10?
+= Jupiter.
++ I named Jupiter
+? Which two reasons does Juno have to hate Trojans?
+= For example: the judgement of Paris, and the future destruction of Carthage.
++ I gave two reasons
+? What is the difference between the two schools?
+= The “European” school is optimistic and sees praise of Augustus. The “Harvard” school is pessimistic and hears a sad, critical voice.
++ I described the first ;; I described the second
+? Why is it risky to put Virgil in one box?
+= A poem can praise a ruler and still be honest about the cost. One box makes you ignore half of the evidence.
++ I said it can be both ;; I gave a reason
+? When does Aeneas change, for Heinze? For Carlsson? For Sullivan?
+= For Heinze after he lands in Italy, for Carlsson in Book 6, and for Sullivan at the sign from heaven in Book 8.
++ I got Heinze ;; I got Carlsson ;; I got Sullivan
+? What is Burck’s objection?
+= That Virgil may not be showing growth at all. Aeneas only reacts to each new situation.
++ I said he reacts to situations ;; I said it may not be growth
+? Which moment in Books 10 to 12 is the biggest problem for the idea of growth?
+= For example: his rage after Pallas dies in Book 10, because he forgets everything that he learned in the Underworld.
++ I chose a moment ;; I said why it is a problem
+? What are the three steps?
+= Say what they argue, test it against a passage, and say how far you agree.
++ I named all three
+? Which sentence in the example is the test?
+= The one about the word immolat, which checks King’s idea against the text.
++ I chose the sentence about immolat
+? Choose one scholar from this booklet. In four or five sentences: what do they argue, which passage supports them, which passage does not, & how far do you agree?
+= For example: King argues that the last killing is “a sanctimonious Roman fury”. The word immolat supports this, because Aeneas makes revenge sound religious. Evander’s demand in Book 11 does not, because it gives Aeneas a real duty. I mostly agree, since Virgil describes his rage before he mentions any duty.
++ I said what the scholar argues ;; I used a passage for ;; I used a passage against ;; I said how far I agree
+quiz What does the “Harvard school” hear in the poem? | A sad, critical voice | Simple praise of Augustus ;; A call to go to war ;; A comic story | It is often called the pessimistic view. | For Augustus, or against him?
+quiz What should you do after you say what a scholar argues? | Test it against a passage | Move on to another scholar ;; Agree with it ;; Give their date of birth | Then say how far you agree. | How to use a scholar
+quiz Which part of the poem is hardest for people who say that Aeneas grows? | His rage in Book 10 | His speech in Book 1 ;; The games in Book 5 ;; The shield in Book 8 | He forgets what Anchises told him. | Does Aeneas grow?
+
+=== 4.8
+? Give the Latin for “empire without end”.
+= Imperium sine fine.
++ I wrote imperium sine fine
+? Finish it: spare the conquered & …
+= Subdue the proud.
++ I wrote subdue the proud
+? Name a passage from Book 5, 7 or 9 that you could use.
+= For example: Aeneas’ doubt in Sicily (5.700–39), Turnus and Allecto (7.445–66), or Nisus and Euryalus (9.433–49).
++ I named one passage from the right books
+? Which line do Camilla & Turnus share?
+= “Her life, with a groan, flees angrily down to the shades” (11.831 and 12.952).
++ I gave the sense of the line, or its number
+? Who is Marcellus?
+= Augustus’ nephew, who died young. He is the last soul in the parade in Book 6.
++ I said he was Augustus’ nephew ;; I said he died young
+? Name two scholars who disagree.
+= For example: Grebe and Moore, on whether the poem supports Augustus. Or Otis and Ross, on whether Aeneas changes.
++ I named two who disagree
+? Which late passage do you know best?
+= For example: the death of Turnus (12.938–52), because I can quote it and explain both readings.
++ I chose a passage from Books 7 to 12 ;; I said why
+? What do you do if your favourite essay does not fit the question?
+= Answer the question on the paper. Keep the evidence that fits and leave out the rest.
++ I said to answer the question that is asked
+? Choose one question from the table. Write out the key words & say what they mean for the Aeneid.
+= For example: “abused their power” (2019). “Extent” asks how far. “Power” for Aeneas is being able to kill or spare, and “abuse” is using it against people who can’t fight back.
++ I chose a question ;; I explained its key words for the Aeneid
+? Your thesis. Make sure that somebody could disagree with it.
+= For example: Aeneas uses his power well when he acts for his people, and abuses it whenever he acts for his own grief.
++ I wrote one sentence ;; Somebody could disagree with it
+? Three paragraphs: one passage from Books 1 to 4, one from Books 5 to 8, one from Books 9 to 12. Write the passage & the point.
+= For example: 1.198–207, he hides his fear to help his men. 6.851–3, he is told how power should be used. 10.521–36, he kills Magus and breaks that rule.
++ I chose one passage from each part of the poem ;; I gave a point for each
+? The best argument against you, & your reply.
+= For example: someone could say that war is always cruel, so it is not abuse. My reply is that Virgil has Anchises set a rule first, so that we notice when it is broken.
++ I gave a strong argument against me ;; I replied to it
+? So what? What does your answer show about Rome under Augustus?
+= For example: Rome was hoping that one powerful man would stay merciful after a civil war. The poem shows both the hope and the fear.
++ I linked my answer to Augustus’ Rome
+? Write the whole essay on paper or on your computer, with your plan beside you. Then swap with somebody & mark this list: is there a thesis? Is there a late book? Is there Latin used correctly? Is there a “so what” in every paragraph?
+= For example: my essay has a thesis in the first paragraph, uses Book 10, uses pietas and furor correctly, and ends each paragraph with what it meant to Romans. My partner found one paragraph with no “so what”.
++ I wrote the essay ;; I checked it against the list ;; I named one thing to fix
+? Which other context could you pair with the Aeneid?
+= For example: Alexander the Great, because he wanted to be Achilles and also had to decide how to treat the people he conquered.
++ I named a context ;; I gave a reason
+? What do you do with a quotation in a question?
+= Argue with it. Decide which words are right and which are wrong, and prove it from the text.
++ I said to argue with it ;; I said to look at its words
+? “Virgil gives the victory to Aeneas, but his heart to the losers.” How far do you agree? Plan it: thesis, four passages, two scholars, one comparison with Homer.
+= For example: I mostly agree. I would use Dido’s death, Euryalus’ mother, the parade of heroes and the end of Book 12, with Ross for and Grebe against. Homer also pities Hector, but he lets the winner share the pity.
++ I wrote a thesis ;; I named four passages ;; I named two scholars ;; I compared it with Homer
+? “The gods of the Aeneid explain everything & excuse nothing.” Discuss, with close reference to at least three episodes.
+= For example: the gods explain Dido’s love, Turnus’ rage and Aeneas’ departure. But each person also makes a choice, and Virgil still shows us who was hurt. So the gods explain what happens without making it right.
++ I gave a view ;; I used three episodes
+? What does the Aeneid say about the cost of building something great? Answer for Rome, & then for now.
+= For example: Rome was built by people who gave up homes, love and lives, and many of them were never asked. Today we should also ask who pays when a country does something great, and if they had a choice.
++ I answered for Rome ;; I answered for today
+quiz Which essay plan covers the poem best? | One passage each from Books 1–4, 5–8 and 9–12 | Three passages from Book 4 ;; The plot of all twelve books ;; Only the last scene | Stronger answers go beyond the early books. | Full essay: plan in five steps
+quiz In a Scholarship essay, what should you do with a quotation in the question? | Argue with it | Agree with it politely ;; Copy it out twice ;; Leave it out | Decide which words in it are right and which are wrong. | For Scholarship

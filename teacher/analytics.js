@@ -124,7 +124,7 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
   let madeUp = {};
   function sampleData(C) {
     if (madeUp[C.id]) return madeUp[C.id];
-    const s = sampleClass(), T = {}, mid = C.units[Math.floor(C.units.filter((u, i) => { const p = pickOf(C, u); return !p || p.units[0] === u.id; }).length / 2) + (C.picks || []).length];
+    const s = sampleClass(), T = {}, mid = C.units[Math.floor(C.units.filter((u, i) => { const p = pickOf(C, u); return !u.optional && (!p || p.units[0] === u.id); }).length / 2) + (C.picks || []).length];
     T[C.id] = { unit: mid.id, step: Math.round(mid.booklet.length * .3) };
     return madeUp[C.id] = { D: s, T, list: s.list };
   }
@@ -142,7 +142,7 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
     (src.D.choices || []).forEach(c => { pick[low(c.email) + '|' + c.unit] = c.option; });
     const sent = (e, pg) => last[e + '|' + pg.id];
     const takes = (e, g) => { const p = pickOf(C, g.u), c = p && pick[e + '|' + p.id], o = g.opt && pick[e + '|' + g.u.id];
-      return p && c && c !== g.u.id || g.opt && o && o !== g.opt.id ? false : (!p || c) && (!g.opt || o) ? true : g.pages.some(pg => sent(e, pg)); };
+      return p && c && c !== g.u.id || g.opt && o && o !== g.opt.id ? false : !g.u.optional && (!p || c) && (!g.opt || o) ? true : g.pages.some(pg => sent(e, pg)); };
     gs.forEach(g => { g.who = ps.filter(p => takes(p.email, g)); g.due = duePages(C, src.T, g); g.live = g.due.filter(pg => g.who.some(p => sent(p.email, pg))); });
     return { C, demo, any, roster: roster.length, ps: ps.sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true })), gs, sent, act, docs, last, T: src.T };
   }

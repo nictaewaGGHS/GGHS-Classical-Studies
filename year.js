@@ -74,7 +74,7 @@
     return `<p class="here">We are up to: <b>${esc(u.name)}</b> · ${s >= u.booklet.length ? 'finished' : esc(u.booklet[s])}</p>`;
   }
 
-  const unitInfo = u => (u.exam ? 'Exam' : unitAssess(u).length > 1 ? unitAssess(u).length + ' portfolio submissions' : 'Internal assessment') + ' · ' + u.booklet.length + ' booklet sections';
+  const unitInfo = u => (u.optional ? 'Optional extra · ' : '') + (u.exam ? 'Exam' : unitAssess(u).length > 1 ? unitAssess(u).length + ' portfolio submissions' : 'Internal assessment') + ' · ' + u.booklet.length + ' booklet sections';
   // Live standing on a game button: each game's own script works it out from the portal call (see courses.js games).
   const gameJs = {};
   function gameLive(g) {
@@ -257,7 +257,7 @@
   const isClosed = id => !!(portal && (portal.closed || []).indexOf(id) >= 0);
   function hubHtml() {
     const head = `<section class="card hub"><h2>Choose my units <span class="ph">Pilot</span></h2>
-      <p>Some units are compulsory. For the others, pick the one you want: tap <b>Add</b>, or drag a card into <b>My year</b>. You can change your mind until your teacher closes the choice.</p>`;
+      <p>Some units are compulsory. An optional extra is there if you want it. For the others, pick the one you want: tap <b>Add</b>, or drag a card into <b>My year</b>. You can change your mind until your teacher closes the choice.</p>`;
     if (!SP.user) return head + '<p><b>Sign in to choose your units.</b></p><div class="gbtn"></div></section>';
     if (!portal) return head + '<p class="wait">Loading your choices…</p></section>';
     if (portal.error) return head + '<p class="wait">Couldn’t load your choices: ' + esc(portal.error) + '</p></section>';
@@ -270,7 +270,7 @@
       const slots = groups.filter(g => g.term === t && !ch[g.id] && (C.picks || []).some(p => p.id === g.id));
       return `<div class="hterm"><div class="grp">Term ${t}</div>
         ${comp.map(u => { const p = pickOf(C, u), tg = u.options && groups.find(g => g.id === u.id), topic = tg && tg.opts.find(o => o.id === ch[u.id]);
-          return `<div class="hmine"><b>${esc(u.name)}</b><span>${p ? 'Your choice' : u.exam ? 'Compulsory · exam' : 'Compulsory'}</span>${tg ? `<span class="htopic">${topic ? 'Topic: ' + esc(topic.name) : '<i>Topic: not chosen yet</i>'}</span>` : ''}</div>`; }).join('')}
+          return `<div class="hmine"><b>${esc(u.name)}</b><span>${p ? 'Your choice' : u.optional ? 'Optional extra · exam' : u.exam ? 'Compulsory · exam' : 'Compulsory'}</span>${tg ? `<span class="htopic">${topic ? 'Topic: ' + esc(topic.name) : '<i>Topic: not chosen yet</i>'}</span>` : ''}</div>`; }).join('')}
         ${slots.map(g => `<div class="hslot" data-g="${g.id}">Drop your ${esc(g.name.toLowerCase())} here</div>`).join('')}</div>`; }).join('');
     return head + `<div class="hub2"><div><h3>Units to choose from</h3>${left}</div><div class="myyear" id="myyear"><h3>My year</h3>${right}</div></div>
       <div class="row"><span class="msg" id="hmsg"></span></div></section>`;
@@ -293,7 +293,7 @@
   function unitTabs() {
     const list = tUnits(term);
     const op = openPick(term);
-    return list.length || op.length ? `<div class="tabs sm" id="utabs">${list.map(u => `<button data-go="t${term}/${u.id}" aria-selected="${u.id === cur}">${esc(u.name)}${(u.terms || []).length > 1 ? ` <span class="tspan">${esc(termLabel(u))}</span>` : ''}</button>`).join('')}${op.map(p => `<button data-go="hub" aria-selected="false">+ ${esc(p.name)}</button>`).join('')}</div>` : '';
+    return list.length || op.length ? `<div class="tabs sm" id="utabs">${list.map(u => `<button data-go="t${term}/${u.id}" aria-selected="${u.id === cur}">${esc(u.name)}${u.optional ? ' <span class="tspan">Optional</span>' : ''}${(u.terms || []).length > 1 ? ` <span class="tspan">${esc(termLabel(u))}</span>` : ''}</button>`).join('')}${op.map(p => `<button data-go="hub" aria-selected="false">+ ${esc(p.name)}</button>`).join('')}</div>` : '';
   }
   // Options units: which topic this student has (from the server), the part tabs, and the Choose your topic card.
   const chosen = u => portal && portal.choices && (u.options || []).find(o => o.id === portal.choices[u.id]);

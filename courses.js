@@ -119,7 +119,7 @@
     },
     y13: {
       id: 'y13', year: 'Year 13', title: 'Year 13 Classical Studies', folder: 'y13',
-      overview: 'Placeholder overview. In Term 1 you choose Medusa or the Odyssey through time. In Term 2 everyone studies ideologies, through a topic you choose: Greek vase painting, Pompeii, Ovid, Aristophanes, Plato or Ancient Greece. Term 3 is Alexander the Great, for the exam.',
+      overview: 'Placeholder overview. In Term 1 you choose Medusa or the Odyssey through time. In Term 2 everyone studies ideologies, through a topic you choose: Greek vase painting, Pompeii, Ovid, Aristophanes, Plato or Ancient Greece. Term 3 is Alexander the Great, for the exam. Virgil’s Aeneid is there too, as an optional extra for the exam and for Scholarship.',
       // The units' badge systems (units/badge-game.js + each unit's own game.js). Separate games go in games/list.js.
       games: [
         { name: 'Mind the Crew', unit: 'Odyssey through Time', about: 'Twelve ships, six hundred men and one crew list. Get as many of them home as you can.', url: 'units/y13-ot/rank/', id: 'y13-ot-rank', live: 'units/y13-ot/game.js?v=19' },
@@ -128,7 +128,8 @@
         { name: 'What Are You Now?', unit: 'Ideologies: Ovid', about: 'The gods keep turning you into things. The only bit that never changes is your eyebrows.', url: 'units/y13-id-ovid/rank/', id: 'y13-id-ovid-rank', live: 'units/y13-id-ovid/game.js?v=19' },
         { name: 'Back Row of the Chorus', unit: 'Ideologies: Aristophanes', about: 'Start as the back end of a frog. End up insulting the most powerful man in Athens.', url: 'units/y13-id-aristophanes/rank/', id: 'y13-id-aristophanes-rank', live: 'units/y13-id-aristophanes/game.js?v=19' },
         { name: 'Out of the Cave', unit: 'Ideologies: Plato', about: 'Climb up to the light, then go back down and tell the others. They won’t thank you.', url: 'units/y13-id-plato/rank/', id: 'y13-id-plato-rank', live: 'units/y13-id-plato/game.js?v=19' },
-        { name: 'Application Refused', unit: 'Ideologies: Ancient Greece', about: 'You’ve been trying to become a citizen since the Bronze Age. There’s a problem with your form.', url: 'units/y13-id-greece/rank/', id: 'y13-id-greece-rank', live: 'units/y13-id-greece/game.js?v=19' }
+        { name: 'Application Refused', unit: 'Ideologies: Ancient Greece', about: 'You’ve been trying to become a citizen since the Bronze Age. There’s a problem with your form.', url: 'units/y13-id-greece/rank/', id: 'y13-id-greece-rank', live: 'units/y13-id-greece/game.js?v=19' },
+        { name: 'Hold This a Minute', unit: 'Virgil’s Aeneid (optional)', about: 'You’re in Virgil’s poem, and you’re there to carry things. Everybody hands you something. Nobody comes back for it.', url: 'units/y13-vi/rank/', id: 'y13-vi-rank', live: 'units/y13-vi/game.js?v=19' }
       ],
       // Course selector hub (pilot): picks lists the choices students make on the "Choose my units" tab.
       // Units in a pick group appear on a student's page only if they picked them; every other unit is compulsory.
@@ -139,7 +140,10 @@
         unit('y13-me', 'Medusa', 'Medusa', { terms: [1], folder: 'units/y13-me/', v: 4, blurb: 'Medusa from Archaic monster to modern symbol: her myth, Greek and Roman art, the Renaissance and today.' }),
         unit('y13-ot', 'Odyssey through Time', 'Odyssey through Time', { terms: [1], folder: 'units/y13-ot/', v: 4, blurb: 'Homer’s Odyssey, and how Virgil’s Aeneid, the comic The Infinite Horizon and Nolan’s film The Odyssey retold it.' }),
         unit('y13-id', 'Ideologies', 'Ideologies', { terms: [2], folder: 'units/y13-id/', v: 11, blurb: 'Compulsory. Study ideas and values through one topic: Greek vase painting, Pompeii, Ovid’s Metamorphoses, Aristophanes, Plato or Ancient Greece.' }),
-        unit('y13-al', 'Alexander the Great', 'Alexander the Great', { terms: [3], assess: null, exam: true, folder: 'units/y13-al/', v: 5, blurb: 'Compulsory. Assessed in the external exam.' })
+        unit('y13-al', 'Alexander the Great', 'Alexander the Great', { terms: [3], assess: null, exam: true, folder: 'units/y13-al/', v: 5, blurb: 'Compulsory. Assessed in the external exam.' }),
+        // Virgil is an optional extra beside Alexander (Nic, 24 Dec 2026). optional: true keeps it out of “Compulsory”, out of the next unit on the home page,
+        // and out of who needs a hand on the teacher page until a student sends something from it.
+        unit('y13-vi', 'Virgil’s Aeneid', 'Virgil’s Aeneid', { terms: [3], assess: null, exam: true, optional: true, folder: 'units/y13-vi/', v: 1, blurb: 'Optional extra beside Alexander the Great, for the external exam (91394) and Scholarship.' })
       ]
     }
   };

@@ -21,7 +21,7 @@ window.ClassTools = ({ out, esc, when, course, all, pages, tab, open }) => {
       s.list.push({ email, name, cls: c.id });
       if (i % 9 !== 8) s.seen.push({ email, name, last: ago(mix(y, i, 50) * 6) });
       const pick = {}; (c.picks || []).forEach(p => { pick[p.id] = p.units[i % p.units.length]; s.choices.push({ email, unit: p.id, option: pick[p.id] }); });
-      const units = c.units.filter(u => { const p = pickOf(c, u); return !p || pick[p.id] === u.id; }), done = Math.floor(units.length / 2);
+      const units = c.units.filter(u => { const p = pickOf(c, u); return !u.optional && (!p || pick[p.id] === u.id); }), done = Math.floor(units.length / 2);
       units.forEach((u, k) => {
         const opt = u.options && u.options[i % u.options.length];
         if (opt) s.choices.push({ email, unit: u.id, option: opt.id });
@@ -148,7 +148,7 @@ window.ClassTools = ({ out, esc, when, course, all, pages, tab, open }) => {
     const extra = d.subs.filter(s => s.email === email && s.page === u.id && (s.mark || s.comment));
     // Which Docs this student should have: the topic they chose, or the unit's own.
     const due = u.options ? (opt ? unitSetsAll(u, opt.id).filter(s => s.option).map(s => s.assess).filter(Boolean) : []) : ids;
-    return { off: !!(p && ch[p.id] && ch[p.id] !== u.id) && !docs.length && !sent.length, noTopic: !!u.options && !opt, topic: opt, docs, docName, sent, extra, total: u.options && !opt ? 0 : pg.length, due };
+    return { off: !!(u.optional || p && ch[p.id] && ch[p.id] !== u.id) && !docs.length && !sent.length, noTopic: !!u.options && !opt, topic: opt, docs, docName, sent, extra, total: u.options && !opt ? 0 : pg.length, due };
   }
   const docState = x => !x ? 'Not started' : x.mark ? String(x.mark) : x.marked || x.comment ? 'Marked' : x.submitted ? 'Submitted' : 'In progress';
   function gradebook() {
@@ -156,7 +156,7 @@ window.ClassTools = ({ out, esc, when, course, all, pages, tab, open }) => {
     if (!d || (!sampleOn() && gYear !== C.id)) { out.innerHTML = banner() + `<p class="empty">${esc(err || 'Loading…')}</p>`; return; }
     const ps = inClass(d, C.id);
     const cellHtml = (x, u) => { const w = unitWork(d, C, u, x.email), on = cell && cell.e === x.email && cell.u === u.id;
-      if (w.off) return '<td><span class="sm" style="padding:8px;display:block">Not taking</span></td>';
+      if (w.off) return `<td><span class="sm" style="padding:8px;display:block">${u.optional ? 'Optional, not started' : 'Not taking'}</span></td>`;
       const docs = w.due.concat(w.docs.map(z => z.aid).filter(a => w.due.indexOf(a) < 0)), many = docs.length > 1;
       return `<td><button class="gc${on ? ' on' : ''}" data-e="${esc(x.email)}" data-u="${u.id}">${w.topic ? `<span class="nm">${esc(w.topic.name)}</span>` : w.noTopic ? '<span class="nm">No topic chosen</span>' : ''}${docs.map(a => { const z = w.docs.find(y => y.aid === a), s = docState(z); return (many ? `<span class="nm">${esc(w.docName(a))}</span>` : '') + (z && z.mark ? `<b>${esc(s)}</b>` : `<span class="status ${!z ? 's0' : z.marked || z.comment ? 's3' : z.submitted ? 's2' : 's1'}">${s}</span>`); }).join('')}${u.exam ? '<span class="nm">Exam unit</span>' : ''}
         ${w.total ? `<span class="nm" style="margin-top:3px">${w.sent.length} / ${w.total} sections${w.sent.some(s => s.m) ? ' · ' + w.sent.filter(s => s.m).length + ' marked' : ''}</span>` : ''}</button></td>`; };
