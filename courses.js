@@ -98,6 +98,9 @@
     y12: {
       id: 'y12', year: 'Year 12', title: 'Year 12 Classical Studies', folder: 'y12',
       overview: 'Placeholder overview. This year we study Greek belief systems, Homeric epic and the fall of the Roman Republic.',
+      games: [   // see the notes at the Year 11 games
+        { name: 'Worship Me', unit: 'Greek Religion', about: 'You have decided that you are a goddess. Start your own cult, and try not to get found out.', url: 'units/y12-gr/worship/', id: 'y12-gr', live: 'units/y12-gr/worship/game.js?v=1' }
+      ],
       units: [
         // Every Year 12 unit is a folder unit (booklet pages + assessment Doc): see units/y12-gr/, y12-dv/, y12-il/, y12-dr/.
         unit('y12-gr', 'Greek Religion', 'Belief Systems', { terms: [1], folder: 'units/y12-gr/', v: 2 }),
