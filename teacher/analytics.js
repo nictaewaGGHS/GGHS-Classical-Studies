@@ -1,10 +1,11 @@
-/* Teacher page: the Analytics tab. Five views:
+/* Teacher page: the Analytics tab. Six views:
      Who needs a hand     who is behind where the class is up to (the Booklet tracker), and who has gone quiet
      Section by section   how many students sent each section, questions left blank, tick-list points not ticked
      Topic quizzes        how each badge quiz is going, the questions most often missed, and who is stuck (units/topic-quiz.js)
+     Gadgets              the results of each gadget run in class (../gadgets/), from the server's 'gadgets' action
      To mark              work with no mark or comment yet, and students who have had no feedback
      End of unit          the class's End of unit answers (units/end-of-unit.js)
-   All but the last use only what the teacher page has already loaded, so they need nothing new from the server.
+   All but Gadgets and End of unit use only what the teacher page has already loaded, so they need nothing new from the server.
    Topic quizzes are the only quiz scores here. The practice quiz on each booklet page is never sent (students are told so).
    Students' answers live only on the server ('Reflections' and 'Unit reviews' in the Sheet). When a student hides their name on the
    unit review, the server sends no name and no email. The made-up class is written here and is never saved. */
@@ -23,7 +24,7 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
     .an-sec{display:grid;grid-template-columns:300px 1fr 90px;gap:12px;align-items:center;margin:7px 0;font-size:16px}.an-line{border-top:3px solid #140e0b;margin:12px 0;padding-top:4px;font:700 15px Arial}
     .an-t td:last-child{text-align:right}.an-t td{vertical-align:middle}
     @media(max-width:700px){.an-r,.an-sec{grid-template-columns:1fr;gap:3px}.an-s summary{grid-template-columns:20px 1fr}.an-s summary>*{grid-column:2}.an-s summary::before{grid-column:1;grid-row:1}}`;
-  const VIEWS = { help: 'Who needs a hand', sections: 'Section by section', quiz: 'Topic quizzes', mark: 'To mark', end: 'End of unit' };
+  const VIEWS = { help: 'Who needs a hand', sections: 'Section by section', quiz: 'Topic quizzes', gadgets: 'Gadgets', mark: 'To mark', end: 'End of unit' };
   let view = 'help';
   const nav = () => `<div class="tabs sm" id="an-views">${Object.keys(VIEWS).map(k => `<button data-av="${k}" aria-selected="${k === view}">${VIEWS[k]}</button>`).join('')}</div>`;
   let unitId = '', got = {}, err = {}, sample = null, seq = 0;   // sample: null = until real answers arrive, then true or false once chosen
@@ -289,13 +290,33 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
     out.querySelectorAll('[data-go]').forEach(b => b.onclick = () => open(b.dataset.go, b.dataset.v));
   }
 
+  // ---- Gadgets run in class ----
+  let runs = null, runErr = '', opened = {}, sureOf = '';
+  async function fetchGadgets(removeId) {
+    try { runs = (await SP.call(removeId ? 'gadgetremove' : 'gadgets', removeId ? { id: removeId } : {})).gadgets; runErr = ''; }
+    catch (e) { runErr = e.message === 'Unknown action.' ? 'The answers server needs its update before gadget results can show.' : e.message; }
+    if (here() && view === 'gadgets') draw();
+  }
+  function drawGadgets() {
+    const C = course(), L = (runs || []).filter(x => x.year === C.id), unit = x => (Gadgets.units(C.id).find(u => u.id === x.unit) || {}).name || '';
+    out.innerHTML = `<style>${CSS}${Gadgets.RESCSS}</style>${nav()}<section class="card"><h2>${esc(C.year)}: gadgets</h2><p>What your class sent each time you ran a gadget, newest first. Click one to see the answers.</p><div class="row"><a class="btn alt s" href="../gadgets/host.html" target="_blank">Launch a gadget</a></div>
+      ${runErr ? `<p class="msg">${esc(runErr)}</p>` : !runs ? '<p class="empty">Loading…</p>' : !L.length ? `<p class="empty">Nothing yet. Results arrive here when you finish a gadget with ${esc(C.year)}.</p>` : ''}</section>
+      ${L.map(x => { const o = opened[x.id]; return `<section class="card"><h2>${esc((Gadgets.kind(x.gadget) || {}).name || x.gadget)}: ${esc(x.title)}</h2><p class="msg">${[unit(x), when(x.time), plural(x.students, 'student')].filter(Boolean).map(esc).join(' · ')}</p>
+        <div class="row"><button class="btn ghost s" data-run="${esc(x.id)}">${o ? 'Hide the results' : 'See the results'}</button>${o ? `<button class="btn ghost s" data-del="${esc(x.id)}">${sureOf === x.id ? 'Click again to delete' : 'Delete these results'}</button>` : ''}</div>
+        ${o === 1 ? '<p class="empty">Loading…</p>' : typeof o === 'string' ? `<p class="msg">${esc(o)}</p>` : o ? Gadgets.results(o) : ''}</section>`; }).join('')}`;
+    out.querySelectorAll('[data-run]').forEach(b => b.onclick = async () => { const id = b.dataset.run; if (opened[id]) { delete opened[id]; return draw(); } opened[id] = 1; draw();
+      try { const g = (await SP.call('gadgets', { id })).gadget; if (opened[id]) opened[id] = g; } catch (e) { if (opened[id]) opened[id] = e.message; } if (here() && view === 'gadgets') draw(); });
+    out.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { const id = b.dataset.del; if (sureOf !== id) { sureOf = id; return draw(); } sureOf = ''; delete opened[id]; b.disabled = true; b.textContent = 'Deleting…'; fetchGadgets(id); });
+  }
+
   const goView = b => { b.onclick = () => { view = b.dataset.av; show(); const x = out.querySelector(`[data-av=${view}]`); if (x) x.focus({ preventScroll: true }); }; };
   function draw() {
-    ({ help: drawHelp, sections: drawSections, quiz: drawQuiz, mark: drawMark, end: drawEnd })[view]();
+    ({ help: drawHelp, sections: drawSections, quiz: drawQuiz, gadgets: drawGadgets, mark: drawMark, end: drawEnd })[view]();
     out.querySelectorAll('[data-av]').forEach(goView);
   }
   function show() {
     draw(); if (!SP.user) return;
+    if (view === 'gadgets') { fetchGadgets(); return; }
     if (view !== 'end') { fetchList(); return; }
     const us = units(), u = us.find(x => x.id === unitId) || us[0]; if (u) fetchIt(u);
   }

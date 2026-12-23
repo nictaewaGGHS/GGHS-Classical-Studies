@@ -1,6 +1,6 @@
 /* GGHS Classical Studies: student year page (Year 11, 12 or 13).
    The page sets window.YEAR ('y11', 'y12' or 'y13') and loads courses.js and lms.js first.
-   Tabs: Course overview, then one tab per unit in teaching order (Year 13 also has Choose my units, and shows
+   Tabs: Course overview, Gadgets (join in with a code), Games, then one tab per unit in teaching order (Year 13 also has Choose my units, and shows
    only the units a student picked). Each unit: where the class is up to in the booklet, the unit page (for a folder unit,
    loaded from units/<id>/content.html), then the assessment Doc, multiple choice, short answers and drag and drop.
    Address: #overview or #y11-rr. Old term links (#t2, #t2/y11-rr) still open the right unit. */
@@ -30,9 +30,10 @@
     }
     if (h in ui) { const u = C.units[ui[h]]; return { term: (u.terms || [TERMS[0]])[0], cur: h }; }
     if (h === 'hub' && C.picks) return { term: 0, cur: 'hub' };
+    if (h === 'gadgets' || h === 'games') return { term: 0, cur: h };
     return { term: 0, cur: 'overview' };
   }
-  const addr = () => cur in ui ? cur : cur === 'hub' ? 'hub' : 'overview';
+  const addr = () => cur in ui ? cur : ['hub', 'gadgets', 'games'].indexOf(cur) >= 0 ? cur : 'overview';
   ({ term, cur } = parse(location.hash.slice(1)));
 
   document.title = C.year + ' · GGHS Classics';
@@ -41,7 +42,7 @@
   function topTabs() {
     const k = vis().map(u => u.id).join() + '|' + TERMS.map(t => openPick(t).map(p => p.id).join()).join();
     if (k === topKey) return; topKey = k;
-    $('tabs').innerHTML = `<button data-id="overview">Course overview</button>` + (C.picks ? `<button data-id="hub" class="hubt">Choose my units</button>` : '') +
+    $('tabs').innerHTML = `<button data-id="overview">Course overview</button><button data-id="gadgets">Gadgets</button><button data-id="games">Games</button>` + (C.picks ? `<button data-id="hub" class="hubt">Choose my units</button>` : '') +
       TERMS.map(t => vis().filter(u => (u.terms || [])[0] === t).map(u => `<button data-id="${u.id}">${esc(u.name)}</button>`).join('') +
         openPick(t).map(p => `<button data-id="hub">+ ${esc(p.name)}</button>`).join('')).join('') +
       vis().filter(u => !(u.terms || []).length).map(u => `<button data-id="${u.id}">${esc(u.name)}</button>`).join('');
@@ -97,6 +98,16 @@
           ? `<a class="game" href="${window.SITE_ROOT + g.url}">🎲 ${esc(g.name)}<em>${esc(g.unit)}</em><span>${esc(g.about)}</span>${gameLive(g)}</a>`
           : `<div class="game">🎲 ${esc(g.name)}<em>${esc(g.unit)} · Coming soon</em><span>${esc(g.about)}</span></div>`).join('')}</div>${all('All the other games, for every year.')}
       </section>`;
+  }
+  // Gadgets tab: the code box. The teacher launches gadgets in class (gadgets/), and nothing shows here until there is a code to type.
+  const gadgetTab = () => `<style>.gcode{display:flex;flex-wrap:wrap;gap:12px;align-items:end}.gcode label{display:grid;gap:4px;font-weight:700}.gcode input{font:700 34px Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;width:260px;padding:10px 14px;border:3px solid #140e0b;border-radius:12px;background:#fff;box-sizing:border-box}</style>
+    <section class="card"><h2>Gadgets</h2><p>When your teacher puts a code on the board, type it here to join in: quick questions, votes, quiz battles and more.</p>
+      <form class="gcode" action="${window.SITE_ROOT}gadgets/"><label>The code<input name="code" maxlength="12" required autocomplete="off" autocapitalize="characters" spellcheck="false"></label><button class="btn alt">Join</button></form></section>`;
+  // Games tab: the year's badge systems, then every game on the Games page (games/list.js).
+  function gamesTab() {
+    if (!window.GAME_LIST && !gameJs.list) { gameJs.list = 1; const sc = document.createElement('script'); sc.src = window.SITE_ROOT + 'games/list.js?v=1'; sc.onload = () => { if (cur === 'games') draw(); }; document.head.appendChild(sc); }
+    return games() + `<style>.gms{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:12px}.gms a{display:block;overflow:hidden;border:2px solid #d9c9b0;border-radius:12px;background:#fff;color:#140e0b;text-decoration:none;font-size:16px}.gms a:hover{border-color:#cf7a3c}.gms img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover}.gms div{padding:10px 14px 14px}.gms b{display:block;font:400 21px/1.25 Georgia,serif}.gms em{display:block;font-style:normal;font-weight:700;font-size:15px;color:#8a4a1c;margin:2px 0 4px}</style>
+      <section class="card"><h2>All the games</h2><p>Any year can play any game.</p><div class="gms">${(window.GAME_LIST || []).map(g => `<a href="${window.SITE_ROOT + g.url}"><img src="${window.SITE_ROOT}games/img/${esc(g.img)}" alt="" width="640" height="400"><div><b>${esc(g.name)}</b><em>${g.with ? 'Goes with ' + esc(g.with) : 'For every unit'}</em>${esc(g.about)}</div></a>`).join('')}</div></section>`;
   }
   // How the year is assessed: internals from each unit's (or topic's) taskInfo.standard, exams from the course's overview.
   // Units that share a standard (Year 13's Term 1 choices) share a row.
@@ -565,6 +576,8 @@
       return;
     }
     if (cur === 'hub') { $('unit').innerHTML = hubHtml(); wireHub(); return; }
+    if (cur === 'gadgets') { if (!document.querySelector('.gcode')) $('unit').innerHTML = gadgetTab(); return; }   // a code half typed stays
+    if (cur === 'games') { $('unit').innerHTML = gamesTab(); return; }
     if (!(cur in ui)) {
       const op = openPick(term);
       $('unit').innerHTML = (op.length ? op.map(p => `<section class="card"><h2>Term ${term}: ${esc(p.name)}</h2><p>${esc(p.about || '')} You haven’t chosen yet.</p><div class="row"><button class="btn alt" data-go="hub">Choose my units</button></div></section>`).join('') : `<section class="card"><h2>Term ${term}</h2><p>Nothing planned for Term ${term} yet.</p></section>`);

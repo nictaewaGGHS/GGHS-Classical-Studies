@@ -1,4 +1,4 @@
-// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page, card pictures, End of unit and the Year 11, 12 and 13 assessments, Announcements, Feedback bank, My notes and Topic quizzes. ../Code.gs also has the class lists and gradebook, which
+// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page, card pictures, End of unit and the Year 11, 12 and 13 assessments, Announcements, Feedback bank, My notes, Topic quizzes and Gadgets. ../Code.gs also has the class lists and gradebook, which
 // are waiting for Nic. When ../Code.gs is deployed, delete this copy.
 // Stupid Pots: answers server (Google Apps Script; writes to the "Stupid Pots answers" Sheet)
 // Deploy > New deployment > Web app > Execute as: Me > Who has access: Anyone
@@ -75,7 +75,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank, My notes (every unit), Topic quizzes, Underworld assessment.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank, My notes (every unit), Topic quizzes, Underworld assessment, Gadgets.');
 }
 
 function doPost(e) {
@@ -359,6 +359,39 @@ function doPost(e) {
       return out_({ ok: true, bank: bank_() });
     }
 
+    // Gadgets (gadgets/): the results of each one the teacher ran in class, for Analytics. One row for the gadget (no email) and one for each student.
+    if (['gadgets', 'gadgetsave', 'gadgetremove'].indexOf(q.action) >= 0) {
+      if (!teacher) throw new Error('Teachers only.');
+      if (q.action === 'gadgetsave') {
+        const g = q.gadget || {}, id = String(g.id || ''), rows = (g.rows || []).slice(0, 200);
+        if (!id || YEARS.indexOf(String(g.year)) < 0) throw new Error('Nothing to save.');
+        const line = (email, name, r) => { const t = JSON.stringify(r || {}); if (t.length > 49000) throw new Error('That result is too long to save.'); return [id, new Date(Number(g.time) || Date.now()), String(g.gadget), String(g.year), String(g.unit || ''), safe_(String(g.title || '').slice(0, 500)), safe_(email), safe_(name), t]; };
+        const all = [line('', '', g.setup)].concat(rows.map(r => line(String(r.email).toLowerCase(), String(r.name), r.result)));
+        withLock_(() => {
+          const H = gadgetSheet_();
+          if (H.getDataRange().getValues().some(x => String(x[0]) === id)) return;   // it was sent twice
+          const at = H.getLastRow() + 1, more = at + all.length - 1 - H.getMaxRows();
+          if (more > 0) H.insertRowsAfter(H.getMaxRows(), more);
+          H.getRange(at, 1, all.length, 9).setValues(all);
+        });
+        return out_({ ok: true });
+      }
+      if (q.action === 'gadgetremove') {
+        withLock_(() => {
+          const H = gadgetSheet_(), v = H.getDataRange().getValues(), i = v.findIndex((x, k) => k && String(x[0]) === String(q.id));
+          if (i > 0) H.deleteRows(i + 1, v.filter((x, k) => k && String(x[0]) === String(q.id)).length);   // one gadget's rows sit together
+        });
+      }
+      const v = gadgetSheet_().getDataRange().getValues().slice(1).filter(x => x[0]), head = x => ({ id: String(x[0]), time: x[1], gadget: String(x[2]), year: String(x[3]), unit: String(x[4]), title: String(x[5]) });
+      if (q.id && q.action === 'gadgets') {   // one gadget, with everybody's answers
+        const mine = v.filter(x => String(x[0]) === String(q.id)), top = mine.find(x => !x[6]);
+        if (!top) throw new Error('Those results have been deleted.');
+        return out_({ ok: true, gadget: Object.assign(head(top), { setup: JSON.parse(top[8]), rows: mine.filter(x => x[6]).map(x => ({ email: String(x[6]), name: String(x[7]), result: JSON.parse(x[8]) })) }) });
+      }
+      const n = {}; v.forEach(x => { if (x[6]) n[x[0]] = (n[x[0]] || 0) + 1; });
+      return out_({ ok: true, gadgets: v.filter(x => !x[6]).map(x => Object.assign(head(x), { students: n[x[0]] || 0 })).reverse() });   // newest first
+    }
+
     // Spartan mother game (Year 11 Spartan Society, units/y11-ss/game.js): each student's family and results, one row per student per year.
     // No name, mother's or son's, is used twice in one year. Students get back only Spartan names and results. Real names and emails go to the teacher only, and only when the teacher page asks.
     if (['sparta', 'spartasave', 'spartareset'].indexOf(q.action) >= 0) {
@@ -521,6 +554,7 @@ function bankSheet_() { return sheet_('Feedback bank', ['Id', 'Comment', 'Added'
 function bank_() {   // newest first
   return bankSheet_().getDataRange().getValues().slice(1).filter(x => x[0] && x[1] !== '').map(x => ({ id: String(x[0]), text: String(x[1]) })).reverse();
 }
+function gadgetSheet_() { return sheet_('Gadgets', ['Gadget run', 'Time', 'Gadget', 'Year', 'Unit', 'Title', 'Email', 'Name', 'Result']); }
 function choicesSheet_() { return sheet_('Choices', ['Email', 'Name', 'Unit', 'Topic', 'Updated', 'Set by']); }
 function allChoices_() { return choicesSheet_().getDataRange().getValues().slice(1).map(x => ({ email: String(x[0]).toLowerCase(), name: x[1], unit: String(x[2]), option: String(x[3]), updated: x[4], by: x[5] })); }
 function closed_() { return allChoices_().filter(c => c.email === '*' && c.option === 'closed').map(c => c.unit); }

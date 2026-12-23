@@ -13,6 +13,33 @@
       ".write": "auth != null && auth.uid === $uid && auth.token.email.matches(/^[^@]+@gghs[.]school[.]nz$/i) && auth.token.email_verified === true && auth.token.firebase.sign_in_provider === 'google.com' && (!data.exists() || !newData.parent().parent().child('friends').child(data.val()).exists())",
       ".validate": "newData.isString() && newData.val().matches(/^[A-Z]{5}$/)"
     } },
+    "gadgets": {
+      ".read": "auth != null && auth.token.email === 'TEACHER_EMAIL' && auth.token.email_verified === true && auth.token.firebase.sign_in_provider === 'google.com'",
+      "$code": {
+        ".write": "auth != null && auth.token.email === 'TEACHER_EMAIL' && auth.token.email_verified === true && auth.token.firebase.sign_in_provider === 'google.com' && (!data.exists() || data.child('host').val() === auth.uid)",
+        ".validate": "$code.matches(/^[A-Z]{4,8}[2-9]{2}$/) && newData.hasChildren(['host'])",
+        "made": { ".validate": "newData.isNumber()" },
+        "host": { ".read": "auth != null", ".validate": "newData.val() === auth.uid || newData.val() === data.val()" },
+        "on": { ".read": "auth != null", ".validate": "newData.isBoolean()" },
+        "pub": { ".read": "auth != null", ".validate": "newData.isString()" },
+        "seat": { "$uid": { ".read": "auth != null && auth.uid === $uid", ".validate": "newData.isString()" } },
+        "who": { "$uid": {
+          ".read": "auth != null && auth.uid === $uid",
+          ".write": "auth != null && auth.uid === $uid && root.child('gadgets').child($code).child('host').exists() && auth.token.email.matches(/^[^@]+@gghs[.]school[.]nz$/i) && auth.token.email_verified === true && auth.token.firebase.sign_in_provider === 'google.com'",
+          ".validate": "newData.hasChildren(['name', 'email', 'on'])",
+          "name": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 60" },
+          "email": { ".validate": "newData.val() === auth.token.email" },
+          "on": { ".validate": "newData.isBoolean()" },
+          "$other": { ".validate": false }
+        } },
+        "say": { "$uid": {
+          ".read": "auth != null && auth.uid === $uid",
+          ".write": "auth != null && auth.uid === $uid && root.child('gadgets').child($code).child('who').child(auth.uid).exists()",
+          ".validate": "newData.isString() && newData.val().length < 20000"
+        } },
+        "$other": { ".validate": false }
+      }
+    },
     "friends": {
       ".read": "auth != null && auth.token.email === 'TEACHER_EMAIL' && auth.token.email_verified === true && auth.token.firebase.sign_in_provider === 'google.com'",
       "$code": {

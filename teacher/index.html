@@ -52,7 +52,8 @@ main{max-width:1200px}
 <script src="../olympian-wars/rules.js?v=12"></script><script src="../olympian-wars/art.js?v=1"></script><script src="../olympian-wars/settings.js?v=9"></script>
 <script src="resources.js?v=5"></script>
 <script src="classes.js?v=4"></script>
-<script src="analytics.js?v=7"></script>
+<script src="../gadgets/kinds.js?v=1"></script>
+<script src="analytics.js?v=8"></script>
 <script src="announcements.js?v=1"></script>
 <script src="feedback.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=14"></script>
@@ -63,15 +64,20 @@ main{max-width:1200px}
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const when = t => { const d = new Date(t); return isNaN(d) || !t ? '' : d.toLocaleString('en-NZ', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }); };
   let C = ALL.y11, tab = 'tracker', view = 'grid', D = null, T = null;
-  let allRes = false;  // 'all' = the "All booklets" page (every booklet and textbook for every year), 'ow' = Olympian Wars settings
-  $('years').innerHTML = Object.values(ALL).map(c => `<button data-y="${c.id}">${esc(c.year)}</button>`).join('') + `<button data-y="all" class="trk">All booklets</button><button data-y="ow" class="trk">Olympian Wars</button>`;
-  $('years').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.y === 'all' || b.dataset.y === 'ow') { allRes = b.dataset.y; draw(); return; } allRes = false; C = ALL[b.dataset.y]; tab = 'tracker'; D = null; drawTabs(); load(); };
+  let allRes = false;  // 'all' = the "All booklets" page (every booklet and textbook for every year), 'gadgets' = tools to launch in class (../gadgets/), 'ow' = Olympian Wars settings
+  $('years').innerHTML = Object.values(ALL).map(c => `<button data-y="${c.id}">${esc(c.year)}</button>`).join('') + `<button data-y="all" class="trk">All booklets</button><button data-y="gadgets" class="trk">Gadgets</button><button data-y="ow" class="trk">Olympian Wars</button>`;
+  $('years').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (['all', 'ow', 'gadgets'].indexOf(b.dataset.y) >= 0) { allRes = b.dataset.y; draw(); return; } allRes = false; C = ALL[b.dataset.y]; tab = 'tracker'; D = null; drawTabs(); load(); };
   function allBooklets() {
     const card = r => `<a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.k)}<span>${esc(r.d)}</span></a>`;
     out.innerHTML = Object.values(ALL).map(c => `<section class="card"><h2>${esc(c.year)}</h2>` +
       c.units.map(u => ((window.RES || {})[u.id] || []).length ? `<div class="grp">${esc(u.name)}</div><div class="res">${window.RES[u.id].map(card).join('')}</div>` : '').join('') +
       (((window.RES_EXTRA || {})[c.id] || []).length ? `<div class="grp">Other ${esc(c.year)} resources</div><div class="res">${window.RES_EXTRA[c.id].map(card).join('')}</div>` : '') +
       '</section>').join('') + '<p class="msg">Links open in a new tab. Google Drive sharing decides who can open the booklets.</p>';
+  }
+  function gadgetCards() {   // each opens its set-up on the launch page, which also shows on the board
+    out.innerHTML = `<section class="card"><h2>Gadgets</h2><p>Pick one, set it up and press Launch. You get a code for the board. Students open their year page, click <b>Gadgets</b> and type it. One code lasts the whole lesson, however many gadgets you use.</p>
+      <p>Results go to Analytics › Gadgets for that year when you finish each one.</p><div class="res">${Gadgets.LIST.map(k => `<a href="../gadgets/host.html?kind=${k.id}&year=${C.id}" target="_blank">${esc(k.name)}<span>${esc(k.about)}</span></a>`).join('')}</div></section>
+      <p class="msg">To try one on your own, launch it and click “Add a pretend class”.</p>`;
   }
   function gameSettings() {   // the settings themselves are in ../olympian-wars/settings.js
     if ($('ow-set')) return;   // already open: a late answer from the server must not redraw it
@@ -196,7 +202,7 @@ main{max-width:1200px}
   function draw() {
     $('years').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', allRes ? b.dataset.y === allRes : b.dataset.y === C.id));
     $('svgo').textContent = 'See ' + C.year + ' as a student';
-    $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; if (allRes === 'ow') gameSettings(); else allBooklets(); return; }
+    $('tabs').hidden = allRes; if (allRes) { $('views').hidden = true; if (allRes === 'ow') gameSettings(); else if (allRes === 'gadgets') gadgetCards(); else allBooklets(); return; }
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === tab));
     $('views').hidden = tab === 'tracker' || tab === 'choices' || tab === 'analytics' || mine();
     if (['grid', 'work', 'assess', 'sa', 'minis', 'mcq', 'models', 'sparta'].indexOf(view) < 0) view = 'grid';

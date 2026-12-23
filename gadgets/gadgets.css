@@ -1,0 +1,25 @@
+/* Gadgets: the teacher's screen (host.html, made to be read from the back of the room) and the students' screen (index.html) */
+main.g{max-width:1180px;font-size:20px}
+.g .card h2{font-size:32px}.g .card h3{font-size:21px}
+.gstrip{display:flex;flex-wrap:wrap;gap:8px 36px;align-items:center;justify-content:center;background:#140e0b;color:#f3ecdc;border-radius:16px;padding:16px 24px;margin:0 0 16px}
+.gstrip .code{font:700 clamp(56px,10vw,120px)/1.05 Arial,sans-serif;letter-spacing:.06em;color:#cf7a3c}.gstrip ol{margin:0;padding-left:26px;font-size:23px}
+.gstrip.on{justify-content:space-between;padding:8px 22px}.gstrip.on .code{font-size:46px}.gstrip.on ol{display:none}.gstrip .how{display:none;font-size:18px}.gstrip.on .how{display:inline}
+.gbtns{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}.gbtns .sp{margin-left:auto}
+.gpick{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.gpick button,.gpick a{display:block;text-align:left;font:18px/1.45 Arial,sans-serif;padding:16px 20px;border-radius:14px;border:2px solid #d9c9b0;background:#fff;color:#140e0b;cursor:pointer;text-decoration:none}
+.gpick button:hover,.gpick a:hover{border-color:#cf7a3c}.gpick b{display:block;font:400 26px/1.25 Georgia,serif;margin-bottom:4px}
+.gform{display:grid;gap:14px;max-width:820px}.gform label,.gform .f{display:grid;gap:4px;font-weight:700}.gform input,.gform select,.gform textarea{font:18px/1.45 Arial,sans-serif;padding:10px 12px;border:2px solid #7a6a5a;border-radius:10px;background:#fff;color:#140e0b;box-sizing:border-box;width:100%;min-height:auto}
+.gform .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}.gform small{font-weight:400;color:#5a4636;font-size:16px}
+.gchips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:8px 0;padding:0}.gchips li,.gchips button{font:700 18px Arial,sans-serif;background:#fff;border:2px solid #cf7a3c;border-radius:999px;padding:5px 16px;color:#140e0b}.gchips .off{opacity:.45;border-color:#7a6a5a}.gchips button{cursor:pointer}.gchips .done{background:#e6f2e6;border-color:#3d8b40}
+.gbig{font:400 clamp(28px,4vw,44px)/1.25 Georgia,serif;margin:6px 0 14px}.gcount{font:700 clamp(40px,6vw,72px)/1 Arial,sans-serif;color:#8a4a1a}
+.gans{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gans>*{font:700 24px/1.3 Arial,sans-serif;text-align:left;padding:18px 20px;border-radius:14px;border:3px solid #7a6a5a;background:#fff;color:#140e0b}
+.gans button{cursor:pointer}.gans button:hover:not(:disabled){border-color:#cf7a3c}.gans [aria-pressed=true]{background:#140e0b;color:#fffaf2;border-color:#140e0b}.gans button:disabled{cursor:default}.gans .right{border-color:#3d8b40;background:#e6f2e6;color:#140e0b}.gans .wrong{border-color:#b5332a;background:#fbefed;color:#140e0b}
+.gtop{list-style:none;margin:10px 0;padding:0;counter-reset:p}.gtop li{counter-increment:p;display:flex;gap:16px;align-items:baseline;font-size:28px;padding:8px 0;border-top:1px solid #d9c9b0}.gtop li::before{content:counter(p);font:700 28px Arial;color:#8a4a1a;min-width:30px}.gtop b:last-child{margin-left:auto}
+.gpickd{font:400 clamp(48px,9vw,110px)/1.1 Georgia,serif;text-align:center;padding:26px 0;color:#8a4a1a;overflow-wrap:anywhere}
+.ggroups{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.ggroups section{background:#fff;border:2px solid #d9c9b0;border-radius:12px;padding:12px 18px;font-size:22px}.ggroups h3{margin:0 0 4px;color:#8a4a1a}
+.gswap{border-top:3px solid #cf7a3c;padding-top:12px;margin-top:18px}.gswap.leave{opacity:.55}.gswap label{display:block;font-weight:700;font-size:16px;margin-top:8px}.gswap textarea{min-height:58px;font:18px/1.45 Arial,sans-serif}
+.gq5{margin:16px 0;padding:14px 18px;background:#fff;border:1px solid #e3d6c2;border-radius:12px}.gq5 h3{margin:0 0 10px;font-size:22px}.gq5 .gans>*{font-size:19px;padding:12px 16px}
+.gjoin{display:flex;flex-wrap:wrap;gap:12px;align-items:end}.gjoin label{font-weight:700;display:grid;gap:4px}.gjoin input{font:700 34px Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;width:260px;padding:10px 14px;border:3px solid #140e0b;border-radius:12px;background:#fff;box-sizing:border-box}
+.gnote{font-size:16px;color:#5a4636}.gwarn{background:#fdeedd;border:2px solid #cf7a3c;border-radius:12px;padding:10px 16px;margin:10px 0}
+.g textarea.big{min-height:220px}.g .btn:focus-visible,.g button:focus-visible,.g a:focus-visible{outline:3px solid #cf7a3c;outline-offset:2px}
+@media(max-width:640px){.gans{grid-template-columns:1fr}.gstrip ol{font-size:18px}}
