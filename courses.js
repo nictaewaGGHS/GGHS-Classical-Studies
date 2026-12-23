@@ -120,6 +120,16 @@
     y13: {
       id: 'y13', year: 'Year 13', title: 'Year 13 Classical Studies', folder: 'y13',
       overview: 'Placeholder overview. In Term 1 you choose Medusa or the Odyssey through time. In Term 2 everyone studies ideologies, through a topic you choose: Greek vase painting, Pompeii, Ovid, Aristophanes, Plato or Ancient Greece. Term 3 is Alexander the Great, for the exam.',
+      // The units' badge systems (units/badge-game.js + each unit's own game.js). Separate games go in games/list.js.
+      games: [
+        { name: 'Mind the Crew', unit: 'Odyssey through Time', about: 'Twelve ships, six hundred men and one crew list. Get as many of them home as you can.', url: 'units/y13-ot/rank/', id: 'y13-ot-rank', live: 'units/y13-ot/game.js?v=18' },
+        { name: 'Bad Hair Day', unit: 'Medusa', about: 'You touched something in a museum. Every part grows a new snake in your hair, and they don’t get on.', url: 'units/y13-me/rank/', id: 'y13-me-rank', live: 'units/y13-me/game.js?v=18' },
+        { name: 'Too Close to the King', unit: 'Alexander the Great', about: 'Go from the stable to the seat next to Alexander. The people who sit there keep disappearing.', url: 'units/y13-al/rank/', id: 'y13-al-rank', live: 'units/y13-al/game.js?v=18' },
+        { name: 'What Are You Now?', unit: 'Ideologies: Ovid', about: 'The gods keep turning you into things. The only bit that never changes is your eyebrows.', url: 'units/y13-id-ovid/rank/', id: 'y13-id-ovid-rank', live: 'units/y13-id-ovid/game.js?v=18' },
+        { name: 'Back Row of the Chorus', unit: 'Ideologies: Aristophanes', about: 'Start as the back end of a frog. End up insulting the most powerful man in Athens.', url: 'units/y13-id-aristophanes/rank/', id: 'y13-id-aristophanes-rank', live: 'units/y13-id-aristophanes/game.js?v=18' },
+        { name: 'Out of the Cave', unit: 'Ideologies: Plato', about: 'Climb up to the light, then go back down and tell the others. They won’t thank you.', url: 'units/y13-id-plato/rank/', id: 'y13-id-plato-rank', live: 'units/y13-id-plato/game.js?v=18' },
+        { name: 'Application Refused', unit: 'Ideologies: Ancient Greece', about: 'You’ve been trying to become a citizen since the Bronze Age. There’s a problem with your form.', url: 'units/y13-id-greece/rank/', id: 'y13-id-greece-rank', live: 'units/y13-id-greece/game.js?v=18' }
+      ],
       // Course selector hub (pilot): picks lists the choices students make on the "Choose my units" tab.
       // Units in a pick group appear on a student's page only if they picked them; every other unit is compulsory.
       // A unit with options (Ideologies) also shows its topic choice on the hub.
