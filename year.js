@@ -113,7 +113,7 @@
   }
 
   // Each card (Doc, multiple choice, short answers) has its own set tabs when a unit has more than one set.
-  const KINDS = { doc: 'Assessment', mcq: 'Multiple choice', sa: 'Short answers', dnd: 'Drag and drop' };
+  const KINDS = { doc: 'My assessment Doc', mcq: 'Multiple choice', sa: 'Short answers', dnd: 'Drag and drop' };
   function setTabs(u, kind) {
     const ss = unitSets(u); if (ss.length < 2) return '';
     const S = curSet(u, kind);
@@ -124,6 +124,26 @@
     if (!unitAssess(u).length) return u.exam ? (u.examInfo ? cardExam(u) : `<section class="card exam" id="c-doc"><h2>Exam unit</h2><p>${esc(u.name)} is assessed in the external exam, so there is no assessment Doc. Use the questions in Coursework to practise.</p></section>`) : '';
     const S = curSet(u, 'doc');
     return `<section class="card" id="c-doc"><h2>${KINDS.doc}</h2>${setTabs(u, 'doc')}<div id="docin">${S.assess ? docHtml(u, S.assess) : '<p class="wait">This set has no assessment Doc.</p>'}</div></section>`;
+  }
+  // Unit with taskInfo in its tasks.js: the assessment task, question prompts, schedule and exemplar, shown above the student's Doc.
+  // pages: the booklet pages that go with a part; pressing one opens it in Coursework (see .pglink in draw).
+  function cardTask(u) {
+    const x = u.taskInfo; if (!x) return '';
+    const G = ['Achieved', 'Merit', 'Excellence'], ps = a => a.map(p => `<p>${esc(p)}</p>`).join(''), ul = a => `<ul>${a.map(q => `<li>${esc(q)}</li>`).join('')}</ul>`;
+    const links = a => `<p class="tklinks">${a.map(url => { const pg = u.pages.find(p => p.url === url); return `<button class="pglink" data-url="${esc(url)}">Read ${esc(pg.name)}</button>`; }).join('')}</p>`;
+    const cols = a => `<div class="tkcols">${a.map((c, i) => `<section><h3>${G[i]}</h3>${c}</section>`).join('')}</div>`;
+    const fold = (id, t, html) => `<details class="card tkfold" id="${id}"><summary>${t}</summary>${html}</details>`;
+    return `<section class="card" id="c-task"><h2>The task</h2>
+        <p class="msg">${esc(x.standard)} · ${esc(x.level)}</p>
+        <p class="lede"><b>${esc(x.lead)}</b></p>${ps(x.task)}
+        <div class="tkbox"><h3>Thinking sociologically</h3>${ps(x.thinking)}</div>
+        <div class="row"><button class="btn alt" id="todoc">Go to my Doc ↓</button></div></section>
+      <section class="card" id="c-prompts"><h2>Question prompts</h2>
+        <div class="tkbox"><h3>${esc(x.intro.name)}</h3><p>${esc(x.intro.prompts[0])}</p>${ul(x.intro.prompts.slice(1))}${links(x.intro.pages)}</div>
+        <p style="margin:18px 0 8px"><b>Then choose ${x.choose} of these ${x.parts.length} ${esc(x.part)}s:</b></p>
+        <div class="tkgrid">${x.parts.map(p => `<section><h3>${esc(p.name)}</h3><p>${esc(p.about)}</p>${p.groups.map(([h, qs]) => (h ? `<p class="grp">${esc(h)}</p>` : '') + ul(qs)).join('')}${links(p.pages)}</section>`).join('')}</div></section>
+      ${fold('c-sched', 'Assessment schedule: how it is marked', cols(x.criteria.map((c, i) => `<p><b>${esc(c)}</b></p>` + x.schedule.map(r => ul(r[i])).join(''))))}
+      ${fold('c-exem', 'Exemplar: what each grade looks like', cols(x.exemplar.map(ps)))}`;
   }
   // Exam unit with examInfo (themes + past papers) in its tasks.js: what the exam asks, for practice. Nothing is sent.
   function cardExam(u) {
@@ -494,12 +514,13 @@
     const U = C.units[ui[cur]], u = viewUnit(U);
     const topic = U.options && u && u.opt, pt = partOf(U);
     const own = !U.options && U.site, ptask = own && part[U.id] === 'tasks';
-    $('unit').innerHTML = (U.options ? partTabs(U) : own ? pageTabs(U) : '') + (!u ? chooseHtml(U) : own ? (ptask ? cardDoc(u) : trackCard(u) + cardPage(u))
+    $('unit').innerHTML = (U.options ? partTabs(U) : own ? pageTabs(U) : '') + (!u ? chooseHtml(U) : own ? (ptask ? cardTask(u) + cardDoc(u) : trackCard(u) + cardPage(u))
       : !topic ? unitHtml(u) : pt === 'assess' ? trackCard(u) + cardMinis(u) + cardDoc(u) : cardPage(u));
     $('unit').onclick = e => {
+      if (e.target.id === 'todoc') { $('c-doc').scrollIntoView({ block: 'start' }); return; }
       const g = e.target.closest('#utabs button'); if (g) { go(g.dataset.go); return; }
       const p = e.target.closest('#ptabs button'); if (p) { part[U.id] = p.dataset.p; draw(); if (p.dataset.p === 'assess' && SP.user) loadPortal(); return; }
-      const n = e.target.closest('.pgnd'); if (n) { localStorage.setItem(embKey(U), SITE_ROOT + U.site + n.dataset.url); if (part[U.id] === 'tasks') { part[U.id] = 'content'; draw(); } else { const f = $('eframe'); if (f) f.src = SITE_ROOT + U.site + n.dataset.url; } return; }
+      const n = e.target.closest('.pgnd,.pglink'); if (n) { localStorage.setItem(embKey(U), SITE_ROOT + U.site + n.dataset.url); if (part[U.id] === 'tasks') { part[U.id] = 'content'; draw(); if (n.classList.contains('pglink')) window.scrollTo(0, 0); } else { const f = $('eframe'); if (f) f.src = SITE_ROOT + U.site + n.dataset.url; } return; }
       const b = e.target.closest('.settabs button'); if (b && u) switchSet(u, b.closest('.settabs').dataset.kind, +b.dataset.s);
     };
     if (!u) { wireChoose(U); gbtn($('unit').querySelector('.gbtn')); return; }

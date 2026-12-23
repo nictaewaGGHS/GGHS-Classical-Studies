@@ -18,6 +18,8 @@
      site     OPTIONAL (folder units): the unit's own booklet pages, e.g. 'units/y11-rr/', with pages [{ id, url, name }],
               one per booklet section in tracker order. The year page shows them in a Coursework tab, with only the assessment
               Docs in an Assessment tab. Built by tools/unit-pages/build.py from the folder's pages.txt.
+     taskInfo OPTIONAL (units with site): the assessment task, question prompts, schedule and exemplar, shown above the Doc in the
+              Assessment tab (see units/y11-rr/tasks.js). tools/assessment-doc.js makes the Doc's template from it.
      options  OPTIONAL: topics a student chooses between (see units/y13-id/tasks.js). The unit's own fields are the shared
               part everyone does; each option { id, name, about, site, booklet, sets } has its own tasks and tracker.
               The student's choice is saved on the server; the teacher can change it on the teacher page.
@@ -84,7 +86,7 @@
         // Spartan Society is a folder unit (booklet pages + assessment Doc): see units/y11-ss/.
         unit('y11-ss', 'Spartan Society', 'Social Life', { terms: [1], folder: 'units/y11-ss/', v: 2 }),
         // Roman Religion is a folder unit: its unit page and task list live in units/y11-rr/.
-        unit('y11-rr', 'Roman Religion', 'Beliefs', { terms: [2], folder: 'units/y11-rr/', v: 5 }),
+        unit('y11-rr', 'Roman Religion', 'Beliefs', { terms: [2], folder: 'units/y11-rr/', v: 6 }),
         // Creation Myths is a folder unit (booklet pages + assessment Doc): see units/y11-cm/.
         unit('y11-cm', 'Creation Myth', 'Beliefs', { terms: [2], folder: 'units/y11-cm/', v: 2 }),
         // Argonautika is a folder unit (booklet pages; exam unit, so no assessment Doc): see units/y11-ar/.
