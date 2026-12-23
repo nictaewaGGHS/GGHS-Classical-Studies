@@ -157,7 +157,7 @@
       overview: {
         intro: [
           'This year is about ideas that last, and people who left a mark. In Term 1 you choose one story and follow it through time: Medusa, the Odyssey or the underworld. You will see how each later writer or artist took what they wanted from the ancient world and changed the rest. In Term 2 everyone studies ideologies, the political, religious and philosophical ideas people lived by, through a topic you choose. In Term 3 it is Alexander the Great, for the exam.',
-          'You have more choice this year, and more of the thinking is yours. You will build your own arguments, use modern scholars and disagree with them when the evidence lets you. Virgil’s Aeneid is there as well, as an optional extra for the exam and for Scholarship.'
+          'You have more choice this year, and more of the thinking is yours. You will build your own arguments, use modern scholars and disagree with them when the evidence lets you. Virgil’s Aeneid is there as well, as an optional extra: for Scholarship, and for the 91394 exam if you haven’t done that standard already.'
         ],
         questions: ['Why do some ancient stories never go away, and what changes each time they are retold?', 'What ideas did people in the ancient world live by, and who did those ideas suit?', 'How much can one person change the world?', 'How far can we trust sources written long after the events?'],
         units: {
@@ -170,9 +170,9 @@
         },
         exams: [
           { unit: 'y13-al', std: 'Achievement Standard 91396: Analyse the impact of a significant historical figure on the classical world', credits: 6 },
-          { unit: 'y13-vi', std: 'Achievement Standard 91394: Analyse ideas and values of the classical world', credits: 4, how: 'Exam: optional' }
+          { unit: 'y13-vi', std: 'Achievement Standard 91394: Analyse ideas and values of the classical world', credits: 4, how: 'Exam: optional, if you haven’t done 91394 already' }
         ],
-        note: 'You do one Term 1 unit and one Ideologies topic, so each of those counts once. Virgil is optional.'
+        note: 'You do one Term 1 unit and one Ideologies topic, so each of those counts once. Virgil is optional: it is for Scholarship, and for 91394 if you didn’t do that standard on the Iliad in Year 12.'
       },
       // The units' badge systems (units/badge-game.js + each unit's own game.js). Separate games go in games/list.js.
       games: [
@@ -199,7 +199,7 @@
         unit('y13-al', 'Alexander the Great', 'Alexander the Great', { terms: [3], assess: null, exam: true, folder: 'units/y13-al/', v: 5, blurb: 'Compulsory. Assessed in the external exam.' }),
         // Virgil is an optional extra beside Alexander (Nic, 24 Dec 2026). optional: true keeps it out of “Compulsory”, out of the next unit on the home page,
         // and out of who needs a hand on the teacher page until a student sends something from it.
-        unit('y13-vi', 'Virgil’s Aeneid', 'Virgil’s Aeneid', { terms: [3], assess: null, exam: true, optional: true, folder: 'units/y13-vi/', v: 2, blurb: 'Optional extra beside Alexander the Great, for the external exam (91394) and Scholarship.' })
+        unit('y13-vi', 'Virgil’s Aeneid', 'Virgil’s Aeneid', { terms: [3], assess: null, exam: true, optional: true, folder: 'units/y13-vi/', v: 3, blurb: 'Optional extra beside Alexander the Great, for Scholarship, and for the external exam (91394) if you haven’t done that standard already.' })
       ]
     }
   };
