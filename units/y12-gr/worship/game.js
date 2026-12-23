@@ -161,7 +161,7 @@
     build: { html: () => { const left = S.q.left = S.q.left || shuffle(Object.keys(W.PIECES)); return h2(W.BUILD[0]) + `<p>${esc(W.BUILD[1])}</p><div class="wm-tray">${left.map(i => tray(i, W.PIECES[i])).join('')}</div><div class="wm-stage">${scene()}${overlay(SPOTXY, W.PLACES)}</div>`; },
       drop: (i, spot) => { const q = S.q, k = i + ':' + spot, ok = W.BUILDRIGHT[i] === spot; if (!q.left.includes(i) || !W.BUILDSAY[k]) return; say(W.BUILDSAY[k]); q.miss = q.miss || {};
         if (ok) { S.f.pl[i] = 1; q.left = q.left.filter(x => x !== i); good(2); } else { if (!q.miss[i]) { q.miss[i] = 1; bad(); } die(W.BUILDDEAD[k]); }
-        if (!q.left.length) { S.said = [W.PHILON]; S.graves = []; die(W.PHILONEPITAPH); go(); } } },
+        if (!q.left.length) { S.said = [W.PHILON]; S.graves = []; die(W.PHILONEPITAPH); S.f.dead.unshift(S.f.dead.pop()); go(); }   // his name starts the list, whoever else went first } },
 
     name: { html: () => h2(W.NAME[0]) + paras(W.NAME[1]) + `<div class="wm-btns">${W.NAME[2].map((n, i) => `<button data-pick="${i}">${n[0]}</button>`).join('')}</div><form class="wm-own"><label>Or type your own: <input maxlength="16" autocomplete="off" spellcheck="false"></label><button>That’s me</button></form>`,
       on: e => { const n = W.NAME[2][e.pick]; if (n) { S.f.name = n[0]; say(n[1]); go(); } } },
