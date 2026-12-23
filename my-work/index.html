@@ -5,6 +5,7 @@
 </head><body>
 <header class="top"><div><h1><a href="../" style="color:inherit;text-decoration:none">GGHS <b>Classics</b></a> · My work</h1><div class="sub"><a href="../">← Home</a> · <a href="../y11/">Year 11</a> · <a href="../y12/">Year 12</a> · <a href="../y13/">Year 13</a> · <a href="../stupid-pots/">Stupid Pots</a> · <a href="../certificates/">Hall of Certificates</a></div></div><div id="spauth"></div></header>
 <main>
+<div id="mynotes"></div>
 <div class="tabs" id="years"></div>
 <div class="tabs sm" id="tabs"></div>
 <div id="out"><p class="empty">Sign in with your school account to see your work.</p></div>
@@ -29,9 +30,16 @@
   tabs();
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { cur = C.units.find(u => u.id === b.dataset.id); location.hash = cur.id; draw(); } };
   async function load() {
-    if (!SP.user) { out.innerHTML = '<p class="empty">Sign in with your school account to see your work.</p>'; return; }
+    if (!SP.user) { data = null; notes(); out.innerHTML = '<p class="empty">Sign in with your school account to see your work.</p>'; return; }
     out.innerHTML = '<p class="empty">Loading…</p>';
-    try { data = await SP.call('portal'); draw(); const el = spot && $('p-' + spot); if (el) el.scrollIntoView(); } catch (e) { out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
+    try { data = await SP.call('portal'); notes(); draw(); const el = spot && $('p-' + spot); if (el) el.scrollIntoView(); } catch (e) { out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }
+  }
+  // My notes: a button for every notes Doc this student has, in unit order, whichever year or unit is open (the box on each unit's pages makes them).
+  function notes() {
+    const n = (data && data.notes) || {}, name = {};
+    Object.values(ALL).forEach(c => c.units.forEach(u => { name[u.id] = u.name; (u.options || []).forEach(o => { name[u.id + '-' + o.id] = u.name + ': ' + o.name; }); }));
+    const ids = [...Object.keys(name).filter(id => n[id]), ...Object.keys(n).filter(id => !name[id])];
+    $('mynotes').innerHTML = !ids.length ? '' : '<section class="card"><h2>My notes</h2><p class="msg">Your notes Docs, one for each unit.</p><div class="row">' + ids.map(id => `<a class="btn alt" href="${esc(n[id])}" target="_blank" rel="noopener">${esc(name[id] || 'My notes')}</a>`).join('') + '</div></section>';
   }
   function status(d) {
     if (!d) return '<span class="status s0">Not started</span>';

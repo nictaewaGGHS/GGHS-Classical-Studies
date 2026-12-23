@@ -17,7 +17,7 @@ V = 16  # bump to refresh unit-pages.css / unit-pages.js in browsers
 EV = 3   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
 MINIGAMES = False  # the @minigame buttons on section pages. Off since 23 Dec 2026, when the games moved to the Games page (games/); True and a rebuild brings them back
 GV = 19  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
-NV = 2   # bump to refresh units/my-notes.js and .css (the My notes box; also in stupid-pots/lms.js)
+NV = 3   # bump to refresh units/my-notes.js and .css (the My notes box; also in stupid-pots/lms.js)
 BV = 2   # bump to refresh units/badge-game.js, the shared part of the badge systems (also in y11/, y12/, y13/ and certificates/index.html)
 QV = 1   # bump to refresh units/topic-quiz.js (also in y11/, y12/, y13/ and certificates/index.html, y11-rs/dignitas and y11-ss/mother)
 

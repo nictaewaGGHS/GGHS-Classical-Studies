@@ -148,7 +148,7 @@
   // My notes, the box at the right edge of every Stupid Pots and Crusty Old Buildings page (units/my-notes.js; the booklet units load it themselves)
   if (/\/(stupid-pots|crusty-old-buildings)\/(?!my-work|mark|briefs)[^/]+\//.test(location.pathname)) {
     const l = document.createElement('link'), n = document.createElement('script');
-    l.rel = 'stylesheet'; l.href = ROOT + '../units/my-notes.css?v=2'; n.src = ROOT + '../units/my-notes.js?v=2'; document.head.append(l, n);
+    l.rel = 'stylesheet'; l.href = ROOT + '../units/my-notes.css?v=3'; n.src = ROOT + '../units/my-notes.js?v=3'; document.head.append(l, n);
   }
 
   // thick description box after the page's writing options

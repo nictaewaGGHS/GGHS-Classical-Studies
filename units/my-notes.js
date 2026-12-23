@@ -13,13 +13,13 @@
   let names = ['General notes', ...UP.nodes.map(n => (n.n + (n.n.includes('.') ? '' : '.') + ' ' + n.title).replace(/(^|[^\w])_([^_]+)_(?!\w)/g, '$1$2'))];
   const at = UP.page ? UP.nodes.findIndex(n => n.n === UP.n) + 1 : 0;
   let section = menu ? names[at] : document.title.split(' · ')[0];
-  const DK = 'up_note_' + (UP.page || UP.unit), OPEN = 'up_notes_open';
+  const DK = 'up_note_' + (UP.page || UP.unit), OPEN = 'up_notes_open', LK = 'up_notes_doc_' + UP.unit;
 
   const box = document.createElement('aside'); box.className = menu ? 'cnotes' : 'cnotes float'; box.id = 'cnotes';
   box.innerHTML = `<button type="button" class="nt-toggle" aria-expanded="false" aria-controls="nt-body"><span>My notes</span><span class="x" aria-hidden="true">✕</span></button>
     <div class="nt-body" id="nt-body"><label for="nt-text">Add a note to <b></b></label><textarea id="nt-text" maxlength="5000"></textarea>
-    <div class="nt-row"><button type="button" class="btn" id="nt-add">Add</button><a id="nt-open" target="_blank" rel="noopener" hidden>Open my notes</a></div>
-    <p class="nt-msg" role="status"></p><div class="nt-in"></div>
+    <div class="nt-row"><button type="button" class="btn" id="nt-add">Add</button></div>
+    <p class="nt-msg" role="status"></p><div class="nt-in"></div><a class="nt-open" id="nt-open" target="_blank" rel="noopener" hidden>Open my notes Doc</a>
     <p class="nt-tell">Your notes are kept in a Google Doc for this unit. Your teacher can open it too.</p></div>`;
   if (menu) menu.insertAdjacentElement('afterend', box); else document.body.appendChild(box);
   const $ = s => box.querySelector(s), tog = $('.nt-toggle'), ta = $('textarea'), add = $('#nt-add'), link = $('#nt-open');
@@ -67,7 +67,9 @@
   let owner = SP.who(), asked = '';
   ta.value = SP.draft(DK) || '';
   ta.addEventListener('input', () => { SP.draft(DK, ta.value); msg(''); });
-  const setLink = url => { link.hidden = !url; if (url) link.href = url; };
+  // The Doc's address is remembered on this device under the student's name, so the button is there at once, even when the sign-in has run out.
+  const setLink = url => { link.hidden = !url; if (url) link.href = url; if (SP.who()) SP.draft(LK, url); };
+  setLink((SP.who() && SP.draft(LK)) || '');
   add.addEventListener('click', async () => {
     const note = ta.value.trim(); if (!note) { msg('Write a note first.'); ta.focus({ preventScroll: true }); return; }
     const me = SP.who(); add.disabled = ta.readOnly = true; msg(link.hidden ? 'Making your notes Doc. This takes a few seconds the first time…' : 'Adding…');
@@ -82,10 +84,10 @@
   function swap() {
     if (SP.token()) $('.nt-in').innerHTML = '';
     const me = SP.who();
-    if (me !== owner) { const typed = owner ? '' : ta.value; owner = me; setLink('');
+    if (me !== owner) { const typed = owner ? '' : ta.value; owner = me; setLink((me && SP.draft(LK)) || '');
       if (typed.trim()) { SP.draft(DK, typed); try { sessionStorage.removeItem(DK); } catch (e) {} } else ta.value = SP.draft(DK) || '';
       msg(''); }
-    if (SP.user && SP.token() && asked !== me) { asked = me; SP.portal().then(j => { if (SP.who() === me) { const u = (j.notes || {})[UP.unit]; if (u) setLink(u); } }).catch(() => { asked = ''; }); }
+    if (SP.user && SP.token() && asked !== me) { asked = me; SP.portal().then(j => { if (SP.who() === me) setLink((j.notes || {})[UP.unit] || ''); }).catch(() => { asked = ''; }); }
     if (!SP.user) asked = '';
   }
   SP.ready.push(swap); swap();

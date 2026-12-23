@@ -18,6 +18,8 @@
 .nt-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:8px}
 .nt-body .btn{padding:9px 24px}
 .nt-msg{margin:10px 0 0;font-weight:700}.nt-msg:empty{display:none}
+.nt-body a.nt-open{display:block;margin-top:14px;padding:11px 16px;border:2px solid var(--ink);border-radius:999px;background:var(--clay);color:var(--ink);font:700 17px/1.3 Arial,sans-serif;text-align:center;text-decoration:none}
+.nt-body a.nt-open:hover{background:#e08a4c}.nt-body a.nt-open[hidden]{display:none}
 .nt-tell{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
 @media(max-width:899px){
 .cnotes{height:64px;width:max-content;margin:-64px 0 0 auto;padding:8px 12px}
@@ -32,6 +34,5 @@
 .cnotes.float.open{right:12px;width:min(340px,calc(100vw - 24px))}
 .cnotes.float.open .nt-toggle{width:100%}
 .cnotes.float .nt-body{width:auto;border-top:0;border-radius:0 0 14px 14px;box-shadow:0 8px 24px rgba(20,14,11,.35)}
-.cnotes.float a{color:#8a3d18}
 .cnotes.float .btn{background:var(--ink);color:var(--cream);border:2px solid var(--ink);border-radius:999px;font:700 17px Arial,sans-serif;cursor:pointer}
 .cnotes.float .btn:hover{background:#3a2e25}.cnotes.float .btn:disabled{opacity:.5}
