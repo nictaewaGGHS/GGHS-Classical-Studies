@@ -1,0 +1,1168 @@
+# The Underworld through Time (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
+# Written by Claude from the booklet text in pages.txt, for Nic to check (24 Dec 2026). Format: see units/y11-rr/practice.txt. After any change run:
+#   python3 tools/unit-pages/build.py units/y13-uw
+
+
+=== 1.1
+? Where did the Greeks think happiness had to be found?
+= In this life, in the mortal world, while you still had a body to enjoy it with. The afterlife was thought to be bleak.
++ I said happiness was in this life ;; I said the afterlife was bleak
+? Name two ways that figures in myth escaped death.
+= They became gods, or they were whisked away to a paradise at the edge of the world.
++ I said some became gods ;; I said some were taken to a paradise
+? List the three kinds of cause of death.
+= Death could come from the natural world, such as a storm or an animal; from another human, such as an enemy soldier; or from divine and magical forces, such as gods, ghosts or disease.
++ I named the natural world ;; I named other humans ;; I named divine or magical forces
+? How could a lion attack be a god’s fault?
+= The Greeks saw choice and action behind everything. The lion may have been hungry, but a god or a malevolent spirit could have sent it.
++ I said a god or spirit could be behind it ;; I said the Greeks looked for a reason behind events
+? How did Hades get his kingdom?
+= He and his brothers, Zeus and Poseidon, drew lots for the world. Hades got the realm of the dead.
++ I said the three brothers drew lots ;; I said Hades got the world of the dead
+? Why is the god of the dead called “the enricher”?
+= Minerals and crops come up from beneath the earth, which is his kingdom, so he makes people rich.
++ I said riches such as crops or minerals come from the earth ;; I linked this to his kingdom below
+? What is polite about “host to many”?
+= It makes him sound like a kind man with many guests. What it means is that everybody dies, and nobody goes home.
++ I said it sounds like a welcome ;; I said what it really means
+? In your own words, what is the Greek view of death? Use Sources A and B.
+= The Greeks thought that the dead live on in a dark kingdom under the earth, where nothing good happens. In Source A Sappho says that a woman without poetry will be forgotten and will flit about “among the dim dead”. In Source B Hades wins “the murky darkness” while Zeus gets the sky. So death is not a punishment, but it is gloomy, and being remembered matters more than being good.
++ I described the afterlife as dark or gloomy ;; I used Source A ;; I used Source B
+quiz Where did the Greeks think you should look for happiness? | In this life | In Hades’ house ;; In dreams ;; On Olympus | You still had a body to enjoy it with. | A bleak place
+quiz What did Sappho mean by “the roses of Pieria”? | Poetry | A wedding crown ;; Her garden on Lesbos ;; The gates of Hades | Pieria was the home of the Muses. | Worked example: you will be forgotten
+quiz What does Sappho say will happen to the woman in fragment 55? | Nobody will remember her | She will be punished ;; She will come back to life ;; She will marry Hades | She will flit about unnoticed among the dim dead. | Worked example: you will be forgotten
+quiz What did the Greeks connect Hades’ name with? | Being unseen | Being angry ;; Being rich in cattle ;; Being the eldest | The dead are buried in the earth and become unseen. | Hades, the unseen one
+quiz How did the three brothers divide up the world? | They drew lots | They fought a war ;; Their mother chose ;; They took turns | Poseidon says so in Iliad 15. | Your turn: three brothers, three kingdoms
+quiz Which part of the world did Zeus win? | The broad sky | The grey sea ;; The murky darkness ;; The islands | Poseidon got the sea and Hades the darkness. | Your turn: three brothers, three kingdoms
+quiz Why was Hades also called Pluto, “the enricher”? | Crops and minerals come from the earth | He paid Charon’s wages ;; He gave gold to dead kings ;; He taxed the living | His kingdom lies under the ground. | Hades, the unseen one
+quiz What does Polyxenos mean? | Host to many | Judge of all ;; Lord of dogs ;; Hidden one | Everybody comes to stay and nobody goes home. | Hades, the unseen one
+quiz Which god hit Patroclus before Hektor did? | Apollo | Ares ;; Hermes ;; Poseidon | In the Iliad the gods sometimes do it themselves. | What kills you?
+quiz What is a limit of Sappho’s poem as evidence? | It is an insult to a rival | It was written by a man ;; It is a Roman copy ;; It is a law code | It is not a statement of belief. | Worked example: you will be forgotten
+
+=== 1.2
+? Which god ruled the dead?
+= Hades.
++ I named Hades
+? What does Pluto mean?
+= It means “the enricher”.
++ I gave the meaning “enricher” or “rich one”
+? Which part of the world did Poseidon get?
+= The sea.
++ I said the sea
+? What are the “roses of Pieria”?
+= Poetry, because Pieria was the home of the Muses.
++ I said poetry
+? What is an eidolon?
+= An image or phantom of a dead person. It looks like the person but there is nothing solid there.
++ I said image or phantom ;; I said it is not solid
+? How do the Greek and Latin words link soul and breath?
+= Greek psyche (soul) is related to the word for breathing. Latin anima means both breath and soul, and spiritus means breath as well.
++ I explained psyche ;; I explained anima or spiritus
+? Which two things in the body hold life?
+= Breath and blood.
++ I named breath ;; I named blood
+? Why has Patroclus not been buried yet?
+= Achilles has been so busy being angry about his death that he has not held the funeral.
++ I said Achilles has not held the funeral ;; I said why
+? What does the ghost want, and what will happen when he gets it?
+= Patroclus wants to be buried quickly. Then he can cross the river and go in through the gates of Hades, and he will never come back.
++ I said he wants to be buried ;; I said he will pass into Hades ;; I said he will not return
+? What is the ghost like to touch and to hear? Quote a word or two for each.
+= Achilles can’t hold him, because he is “like a vapour”. He makes a faint sound: he goes “gibbering faintly”.
++ I quoted something about touch ;; I quoted something about sound
+? Achilles says the mind is not there. Does Source A agree with him? Explain.
+= Not really. In Source A the ghost remembers his friendship, complains that he has been forgotten and gives clear instructions, so there is a mind there. Achilles may be saying that the dead are only a shadow of the living person.
++ I said whether they agree ;; I used Source A as evidence ;; I explained what Achilles might mean
+quiz What does eidolon mean? | Image | Breath ;; Tomb ;; Guide | It looked like you, but nothing solid was there. | Breath and shadow
+quiz Which Latin word means both breath and soul? | Anima | Obol ;; Nekyia ;; Pluto | Spiritus also means breath. | Breath and shadow
+quiz Besides breath, where did the Greeks think life was? | In the blood | In the hair ;; In the feet ;; In the shadow | Bleed out and you die. | Breath and shadow
+quiz Why does the ghost of Patroclus visit Achilles? | He wants to be buried | He wants revenge on Hektor ;; He wants his armour back ;; He wants a drink of blood | Achilles has not held the funeral yet. | The ghost of Patroclus
+quiz Who is keeping Patroclus out of Hades? | The other spirits | Cerberus ;; Charon ;; Zeus | “Afar do the spirits keep me aloof.” | Worked example: bury me
+quiz What does the ghost do when Achilles tries to hold him? | Goes under the earth like a vapour | Turns into a snake ;; Hugs him back ;; Bursts into flames | There is no body to hold. | Your turn: three words, no body
+quiz How does the ghost of Patroclus come to Achilles? | In a dream | At his tomb ;; On a ship ;; At a festival | He turns up in the night while Achilles is asleep. | Worked example: bury me
+quiz What do Patroclus’ words show about burial? | It lets the soul move on | It brings the body back ;; It was only for kings ;; It frightened the gods | Without his “due of fire” he is stuck. | The ghost of Patroclus
+quiz What does Liapis say about Homer’s picture of the dead? | It is not consistent | It is copied from Plato ;; It is always frightening ;; It is a joke | Patroclus’ ghost speaks as if he were still a living person. | What do modern scholars think?
+quiz What is a limit of Iliad 23 as evidence? | It is a dream in a heroic poem | It was written by a Roman ;; It is about a comic play ;; It leaves out burial | It is not a report of what ordinary Greeks did. | Worked example: bury me
+
+=== 1.3
+? What does eidolon mean?
+= An image or phantom of a dead person.
++ I said image or phantom
+? Who visits Achilles in a dream?
+= The ghost of Patroclus.
++ I named Patroclus
+? What does he ask for?
+= To be buried as fast as possible.
++ I said burial
+? What does Latin anima mean?
+= Breath and soul.
++ I gave breath or soul
+? What does the Gold race do after death?
+= They become kindly spirits who watch over the living.
++ I said they become good spirits ;; I said they guard people
+? Why might a ghost be envious of you?
+= Ghosts miss life above ground. You still have a nice intact body and can enjoy things.
++ I said ghosts miss life ;; I said the living still have bodies
+? List three things you could do to please the dead.
+= For example: bury them with their valued possessions, wear dark clothes and mourn loudly, and give them a tomb with honey cakes.
++ I gave three things
+? What form might a good spirit take?
+= A friendly snake, which was called an agathos daimon.
++ I said a snake
+? What did the ghost of Achilles demand?
+= The Trojan princess Polyxena. The Greeks cut her throat over his tomb.
++ I named Polyxena ;; I said she was sacrificed
+? What might explain Oedipus’ pinned ankles?
+= Somebody may have wanted to stop his ghost from walking home.
++ I linked the pins to stopping his ghost
+? Why do the dead need Hermes?
+= The dead were not thought to be very bright and might get lost. Hermes is their guide, the psychopompos.
++ I said the dead could get lost ;; I said Hermes is their guide
+? Why make a noise at a wedding?
+= Ghosts liked to ruin happy ceremonies, and noise was thought to keep them away.
++ I said ghosts wanted to spoil it ;; I said noise keeps them away
+? What happened at the end of the Anthesteria?
+= There was a loud cry that told someone to get out, because the Anthesteria was over.
++ I said there was a shout ;; I said it told them to go
+? Why do scholars disagree about the shout?
+= The Greek word is spelt in two ways in our sources. It may mean the souls of the dead, or it may mean the slaves who had the day off.
++ I said there are two spellings ;; I gave both meanings
+? Why isn’t a likeness enough to prove influence?
+= Two cultures can have the same worry without knowing about each other. You need a link that shows how one reached the other.
++ I said similar things can happen separately ;; I said you need proof of a link
+? You have a ghost in the house. Write three pieces of advice an Athenian might give you, with a reason for each.
+= For example: 1. Check that the body was buried, because an unburied soul can’t rest. 2. Take honey cakes to the tomb, because a ghost who feels honoured won’t be angry. 3. Make a lot of noise, because ghosts don’t like it.
++ I gave three pieces of advice ;; I gave a reason for each ;; I used customs from this section
+? Are Greek ghosts more frightening or more pitiful? Use evidence from 1.2 and 1.3.
+= For example: they are more pitiful. Patroclus begs to be buried and can’t even be hugged. But the ghost of Achilles demands a girl’s death, so a ghost who feels wronged can be dangerous.
++ I gave a clear opinion ;; I used evidence from 1.2 ;; I used evidence from 1.3
+quiz What did the Gold race become after death, according to Hesiod? | Kindly spirits | Snakes with wings ;; Judges ;; Stars | They roam the earth as guardians. | Good ghosts, bad ghosts
+quiz What shape did an agathos daimon often take? | A snake | A dog ;; An owl ;; A horse | It ate the honey cakes you had left out. | How to please a ghost
+quiz Whose ghost demanded the death of Polyxena? | Achilles | Patroclus ;; Oedipus ;; Hektor | He wanted his share of the Trojan captives. | How to please a ghost
+quiz What does psychopompos mean? | Guide of souls | Drink offering ;; Ghost at a wedding ;; Keeper of the gate | It was Hermes’ job. | How to stop a ghost
+quiz Why might somebody put a heavy stone on a corpse? | To hold the ghost down | To mark a hero ;; To pay Charon ;; To keep the body cool | It was one of the harsher ways to stop a ghost. | How to stop a ghost
+quiz When was the Anthesteria? | Early spring | Midwinter ;; Harvest time ;; Midsummer | It was a festival of flowers and new wine. | Out the door you go
+quiz Who might the shout at the Anthesteria have been aimed at, apart from ghosts? | Slaves | Foreign kings ;; Snakes ;; The priests | They had been given the day off. | Out the door you go
+quiz What does the Halloween example teach us? | A likeness does not prove influence | All festivals are Greek ;; Ghosts are real ;; Christians copied Athens | Different cultures can have the same worry. | Out the door you go
+quiz Why were ghosts thought to envy the living? | The living still have bodies | The living have more gold ;; The living have better clothes ;; The living can talk to gods | They missed life above ground and its pleasures. | Good ghosts, bad ghosts
+quiz What did women of the family do at a funeral? | Wailed and scratched their faces | Sang wedding songs ;; Stayed silent for a year ;; Drank new wine | You had to look sad. | How to please a ghost
+
+=== 2.1
+? Who is the psychopompos?
+= Hermes, the guide of souls.
++ I named Hermes
+? What is an agathos daimon?
+= A good spirit, which might appear as a friendly snake.
++ I said a good spirit
+? Whose ghost demanded Polyxena?
+= Achilles’ ghost.
++ I named Achilles
+? In which season was the Anthesteria?
+= Early spring.
++ I said spring
+? Why does Odysseus need Tiresias?
+= Tiresias is the prophet who can tell him how to get home, and he is dead.
++ I said Tiresias knows the way home ;; I said he is a prophet
+? Why did Zeus give Tiresias prophecy?
+= Hera had blinded him. One god can’t undo what another has done, so Zeus gave him prophecy to make up for it.
++ I said Hera blinded him ;; I said Zeus was making up for it
+? Who is telling this story? Why does that matter?
+= Odysseus himself, at a banquet on Phaeacia. He is a very good storyteller who wants help from his hosts, so we should be careful about believing him.
++ I said Odysseus ;; I said why we should be careful
+? What do the offerings do for the dead?
+= They feed the strengthless shades and let them speak.
++ I said they give strength ;; I said they let the dead speak
+? What is the difference between a nekyia and a katabasis?
+= A nekyia is calling the dead up to you. A katabasis is a journey down to them.
++ I explained nekyia ;; I explained katabasis
+? What does Elpenor want, and who else wanted it?
+= He wants a proper burial, with his oar on top. Patroclus wanted to be buried too.
++ I said burial ;; I named Patroclus
+? How did Anticleia die?
+= She says that she died of missing Odysseus.
++ I said she missed her son
+? Why should you remember the three hugs?
+= Virgil copies them when Aeneas meets his father, and Dante copies them as well, so they are good evidence of influence.
++ I said later poets copied the scene ;; I named Virgil or Dante
+? What had Achilles chosen when he was alive?
+= A short life with everlasting glory (kleos), instead of a long and quiet one at home.
++ I said glory ;; I said he gave up a long life
+? What is Minos’ job in Homer?
+= He settles the quarrels of the dead, as a king would. He does not decide who is punished.
++ I said he settles quarrels ;; I said he doesn’t send people to punishment
+? How does Orion show that life goes on?
+= He is still hunting the same animals that he killed when he was alive.
++ I said he is still hunting
+? What do the three sinners have in common?
+= They all offended the gods in person.
++ I said they offended the gods
+? Why does Menelaus get into Elysium?
+= He is married to Helen, the daughter of Zeus. It isn’t because he is good.
++ I said he married Helen ;; I said it isn’t about being good
+? What are the souls of the suitors compared to?
+= Bats squeaking in a cave.
++ I said bats
+? Where do you stand, from “Torture” to “Paradise”? Give your reasons.
+= For example: I would put it in the middle. Sisyphus is in torment and Achilles hates it there, but Orion still does what he loved and Menelaus gets a paradise. For most people it is only dull.
++ I said where I stand ;; I used at least two of the four people ;; I gave a reason
+quiz Whom has Odysseus come to consult? | Tiresias | Achilles ;; Minos ;; Anticleia | Circe told him that he must ask the dead prophet. | To the edge of the world
+quiz What does Odysseus pour first around the pit? | Milk and honey | Blood ;; Barley ;; Olive oil | Then sweet wine, then water. | Worked example: how to call up the dead
+quiz What is a nekyia? | Calling up the dead | Burying a friend ;; Rowing across a river ;; Judging a soul | A katabasis is a journey down. | Blood and a sword
+quiz How did Elpenor die? | He fell off a roof | He drowned ;; He was killed by a spear ;; He ate the cattle of the sun | He was drunk and forgot about the ladder. | Elpenor and Anticleia
+quiz How many times does Odysseus try to hug his mother? | Three | One ;; Seven ;; Nine | Each time she slips through his arms. | Your turn: a mother and a son
+quiz What would Achilles rather be than king of the dead? | A poor man’s servant | A god on Olympus ;; A sailor with Odysseus ;; A prophet | It is one of the most famous lines about the Greek afterlife. | Your turn: better a poor man’s servant
+quiz What is Minos doing in Homer’s underworld? | Settling quarrels | Guarding a gate ;; Rowing a boat ;; Punishing Sisyphus | He keeps order, as a king would. | Life goes on, sort of
+quiz What do Tityos, Tantalus and Sisyphus have in common? | They offended the gods | They died at Troy ;; They were not buried ;; They were Odysseus’ men | Ordinary people are not punished in Homer. | Life goes on, sort of
+quiz Why will Menelaus go to Elysium? | He is Zeus’ son-in-law | He was a good king ;; He won the war alone ;; He joined the Mysteries | He is married to Helen. | The right connections
+quiz What are the ghosts of the suitors compared to? | Squeaking bats | Falling leaves ;; A swarm of bees ;; Barking dogs | They follow Hermes down like bats in a cave. | The right connections
+
+=== 2.2
+? Whom does Odysseus go to consult?
+= Tiresias, the blind prophet.
++ I named Tiresias
+? What do the shades drink?
+= Blood.
++ I said blood
+? What would Achilles rather be?
+= A poor man’s servant, alive on earth.
++ I said a servant who is alive
+? Why does Menelaus go to Elysium?
+= He is married to Helen, the daughter of Zeus.
++ I linked it to Helen or Zeus
+? Why are the hymns called “Homeric”?
+= They use the same style of Greek and the same rhythm as the Iliad and Odyssey. Homer didn’t write them.
++ I said the style or rhythm is like Homer’s ;; I said Homer didn’t write them
+? Who gave permission for the marriage? Who was not asked?
+= Zeus, her father, gave permission. Demeter and Persephone were not asked or told.
++ I said Zeus allowed it ;; I said Demeter or Persephone was not asked
+? Who tells Demeter the truth?
+= Helios, the sun, who sees everything.
++ I named Helios
+? What is Demeter’s weapon?
+= She stops the seed from growing, so there is a famine.
++ I said nothing will grow
+? Why does Zeus finally act?
+= If humans starve, there will be no more sacrifices for the gods.
++ I said humans would die out ;; I said the gods would lose their sacrifices
+? What does eating the seed mean?
+= If you eat in the underworld, you belong there. Persephone has to come back.
++ I said eating ties her to the underworld
+? How is the year divided?
+= She spends one third below with Hades and two thirds above with her mother.
++ I gave the thirds the right way round
+? How does the hymn change your view of “dread Persephone”?
+= For example: in Homer she is a frightening queen. In the hymn she was once a girl picking flowers who was taken against her will, so I feel sorry for her.
++ I described Homer’s Persephone ;; I described the girl in the hymn
+? What does the myth show about Greek marriage?
+= The husband and the father arranged it, the bride might not be asked, and she moved to her husband’s home, away from her mother.
++ I said the men arranged it ;; I said the bride moved away or wasn’t asked
+? How is Persephone’s marriage like a death?
+= She is taken down among the dead, away from everyone she knows, and her mother mourns for her.
++ I said she goes to the world of the dead ;; I said her mother mourns her
+? What are humans for, according to the hymn?
+= They are useful to the gods, because they give sacrifices.
++ I said humans give sacrifices
+? How do the Mysteries change Homer’s picture?
+= In Homer everyone shares the same gloom. Now people who have been initiated are promised something better after death.
++ I said Homer’s dead share the same fate ;; I said initiates get something better
+? Why don’t we know what happened there?
+= It was a secret, and thousands of people kept it.
++ I said it was kept secret
+? Is Hades the villain of this story, or is Zeus? Use Sources A and B.
+= For example: Zeus is more to blame, because Source A says that the flower grew “at the will of Zeus”. Hades takes her and tricks her with the seed in Source B, but he also offers her honour as a queen.
++ I chose and gave a reason ;; I used Source A ;; I used Source B
+? What does this myth add to our picture of the underworld that Homer does not have?
+= It gives the underworld a queen with a story, and it shows a way to a better afterlife through the Mysteries.
++ I said something about Persephone as queen ;; I said something about the Mysteries
+quiz Who gave Hades permission to take Persephone? | Zeus | Demeter ;; Helios ;; Hermes | He was her father. | A hymn that isn’t by Homer
+quiz Which flower was the trap? | The narcissus | The rose ;; The poppy ;; The lily | Earth made it grow at the will of Zeus. | Worked example: the narcissus
+quiz Who tells Demeter what happened? | Helios | Iris ;; Hecate’s dog ;; Charon | The sun sees everything. | A mother on strike
+quiz How does Demeter force Zeus to act? | She stops the crops | She burns Olympus ;; She steals his thunderbolt ;; She kidnaps Hera | Without humans there are no sacrifices. | A mother on strike
+quiz What does Persephone eat? | Pomegranate seed | Honey cake ;; Barley bread ;; Figs | Hades gave it to her secretly. | Your turn: Hades makes an offer
+quiz In the hymn, how much of the year does she spend with Hades? | A third | Half ;; Two thirds ;; A single day | Ovid changes it to half. | The pomegranate
+quiz What does patrilocal mean? | The wife moves to her husband’s home | The father chooses the food ;; The bride keeps her name ;; The uncle pays the dowry | A mother and daughter might hardly see each other again. | What is it really about?
+quiz Where were the Mysteries of Demeter held? | Eleusis | Delphi ;; Sparta ;; Cumae | It is a town near Athens. | A way out: the Mysteries
+quiz What did you need for a better afterlife in the Mysteries? | To be initiated | To be a hero ;; To be rich ;; To die in battle | You didn’t even have to be especially good. | A way out: the Mysteries
+quiz What does the hymn say humans are for? | Giving the gods sacrifices | Farming for Demeter ;; Fighting for Zeus ;; Filling the underworld | Zeus ends the famine for the gods’ own good. | What is it really about?
+
+=== 2.3
+? Which flower was the trap?
+= The narcissus.
++ I named the narcissus
+? What did Persephone eat?
+= Pomegranate seed.
++ I said pomegranate
+? How much of the year is she below?
+= One third.
++ I said a third
+? Where were the Mysteries held?
+= At Eleusis, near Athens.
++ I named Eleusis
+? Who set the labour, and why this one?
+= King Eurystheus. It was the most dangerous one, and he must have been sure that Herakles would never come back.
++ I named Eurystheus ;; I said it was the most dangerous
+? What is Cerberus’ job?
+= He guards the gate and stops anyone from leaving.
++ I said he stops the dead from leaving
+? How many heads does he have, and says who?
+= Hesiod says fifty. Later writers settle on three.
++ I gave a number with its writer ;; I said writers disagree
+? Why did Herakles go to Eleusis first?
+= To be initiated into the Mysteries, which gave him a better chance in the underworld.
++ I named the Mysteries ;; I said they would help him below
+? Where was the way down?
+= A cave at Taenarum, in the south of the Peloponnese.
++ I named Taenarum
+? Why was Pirithous left behind?
+= When Herakles tried to pull him free, the earth shook, so he let go.
++ I said the earth shook
+? How does Herakles behave towards Hades?
+= He is polite. He asks first, keeps to the rule about weapons and brings the dog back.
++ I said he asks permission ;; I said he keeps the rule or returns the dog
+? Why does the reason for a descent matter?
+= It shows what a culture thought was worth dying for: information, a trophy, love, duty or your soul.
++ I said the reason shows a culture’s values ;; I gave an example
+quiz Who ordered Herakles to fetch Cerberus? | Eurystheus | Hades ;; Theseus ;; Zeus | It was the twelfth labour. | The last labour
+quiz Who first gives Cerberus his name in the texts we have? | Hesiod | Homer ;; Virgil ;; Aristophanes | Homer only calls him the hound of Hades. | The last labour
+quiz How many heads does Hesiod give Cerberus? | Fifty | One ;; Three ;; Seven | Later writers settle on three. | The last labour
+quiz How does Cerberus treat people who are going in? | He wags his tail | He asks for a coin ;; He falls asleep ;; He eats them | He only eats the ones who try to leave. | Your turn: the hound
+quiz Why did Herakles go to Eleusis first? | To join the Mysteries | To buy a weapon ;; To meet Hades ;; To hide from Hera | They gave you a better chance down there. | Preparing for the trip
+quiz Where was the cave that he used? | Taenarum | Avernus ;; Cumae ;; Troezen | It is in the south of the Peloponnese. | Preparing for the trip
+quiz Which friend did Herakles pull free? | Theseus | Pirithous ;; Meleager ;; Patroclus | The earth shook when he tried Pirithous. | Preparing for the trip
+quiz What was Hades’ condition? | No weapons | No looking back ;; No eating ;; No speaking | Herakles wrestled the dog with his bare hands. | Worked example: wrestling the dog
+quiz What did Herakles do with Cerberus at the end? | Took him back | Killed him ;; Gave him to Athena ;; Set him free on earth | He had shown him to Eurystheus first. | Worked example: wrestling the dog
+quiz Who guided Herakles, according to Homer? | Hermes and Athena | Circe and Tiresias ;; The Sibyl ;; Charon | He says so himself in Odyssey 11. | Your turn: Herakles remembers
+
+=== 2.4
+? Which labour was Cerberus?
+= The twelfth and last.
++ I said the twelfth or the last
+? Where was the cave?
+= At Taenarum, in the south of the Peloponnese.
++ I named Taenarum
+? Whom did Herakles rescue?
+= Theseus.
++ I named Theseus
+? What rule did Hades make?
+= He could take the dog if he beat it without weapons.
++ I said no weapons
+? Why does Dionysos go down?
+= There are no good poets left in Athens, so he wants to bring one back to save the city.
++ I said he wants a poet ;; I said it is to help Athens
+? Why is he dressed as Herakles?
+= Herakles has been down before and is brave, and Dionysos is a coward who hopes to look like him.
++ I said Herakles has been there ;; I said Dionysos wants to seem brave
+? Why is a comedy good evidence for what people knew?
+= A joke only works if the audience already knows the thing that is being made fun of.
++ I said people must know something to laugh at it
+? How is the lake different from what Herakles said?
+= Herakles said it was enormous. It is really a marsh, small enough to hear the frogs on the bank all the way over.
++ I said it was meant to be huge ;; I said it is a small marsh
+? What is funny about Charon?
+= He sounds like a bored bus driver calling out the stops.
++ I said he talks like a driver or an ordinary worker
+? Who isn’t allowed on the boat?
+= Slaves, so Xanthias has to walk round the lake.
++ I said slaves ;; I named Xanthias
+? Which real crimes put you in the muck?
+= Wronging a guest or stranger, hitting your parents and breaking an oath.
++ I named at least two of the crimes
+? How are the initiates’ lives different?
+= They live near Hades’ gate with sunshine and dancing.
++ I mentioned sunshine or dancing ;; I said they are better off
+? What has changed since Homer?
+= Ordinary people now have two different fates. In Homer they nearly all share one gloomy meadow.
++ I said there are now different fates ;; I compared this with Homer
+? Why is it a mistake to say “I am Herakles”?
+= Herakles is the man who stole the dog, so the doorkeeper is furious with him.
++ I said Herakles stole Cerberus ;; I said the doorkeeper is angry
+? What is ordinary about the house of Hades?
+= It is on an ordinary street, it has a doorkeeper, and there is a landlady next door with an unpaid bill.
++ I gave an ordinary detail
+? Whom does Dionysos bring back, and why?
+= Aeschylus. He came for Euripides, but the city needs the advice of Aeschylus more.
++ I named Aeschylus ;; I said his advice would help the city
+? How is his journey like that of Odysseus?
+= Both go down to get wisdom from a dead man: Odysseus from Tiresias, and Dionysos from a poet.
++ I said both want advice from the dead ;; I named who each one asks
+? Choose one joke from the Frogs. Explain what the audience must already have known about the underworld to find it funny.
+= For example: Charon charges two obols. The audience must have known that you pay a ferryman, and that the usual fare was one obol, to see that the price has gone up.
++ I chose one joke ;; I explained what the audience had to know ;; I said why it is funny
+? Eliade thinks that a descent changes the hero. Does it change Dionysos? Does it change Odysseus or Herakles?
+= For example: Dionysos arrives as a coward and is one most of the way, but he chooses the poet who will help Athens, so perhaps he has learned something. Odysseus learns how to get home. Herakles gets a dog and doesn’t seem to change.
++ I said whether Dionysos changes ;; I compared him with another hero ;; I gave evidence
+quiz When was the Frogs first put on? | 405 | 480 ;; 700 ;; 19 | Athens was close to losing the war with Sparta. | A god in a lion skin
+quiz Which god goes down in the Frogs? | Dionysos | Hermes ;; Apollo ;; Hades | He is the god of the theatre. | A god in a lion skin
+quiz Whose clothes does he copy? | Herakles’ | Odysseus’ ;; Charon’s ;; Orpheus’ | He wears a lion skin over his yellow party dress. | A god in a lion skin
+quiz What does Charon charge in the play? | Two obols | One gold cup ;; A honey cake ;; Nothing | The usual payment was probably one. | Worked example: directions to Hades
+quiz Why does Xanthias have to walk? | Charon won’t take slaves | He is too heavy ;; He is afraid of water ;; He lost his coin | He walks round the lake with the luggage. | Obstacle 1: the water
+quiz Who enjoys sunshine and dancing? | The initiates | The frogs ;; The poets ;; The Titans | They live close to Hades’ gate. | Obstacle 2: lost in the muck
+quiz Which of these puts you in the muck? | Breaking an oath | Losing a war ;; Being poor ;; Not paying Charon | So does hitting your parents or wronging a guest. | Obstacle 2: lost in the muck
+quiz Why is the doorkeeper angry with “Herakles”? | He stole the dog | He broke the door ;; He insulted Hades ;; He ate the feast | Cerberus was the doorkeeper’s charge. | Your turn: the doorkeeper
+quiz Which poet does Dionysos bring back? | Aeschylus | Euripides ;; Sophocles ;; Homer | He came for Euripides but changed his mind. | Who comes back?
+quiz What does the play show that has changed since Homer? | Ordinary people have different fates | There are no rivers ;; Hades has moved to the sky ;; Nobody dies | Initiates and wrongdoers are treated differently. | Obstacle 2: lost in the muck
+
+=== 2.5
+? In which year was the Frogs performed?
+= 405.
++ I said 405
+? What does Charon charge?
+= Two obols.
++ I said two obols
+? Who gets sunshine and dancing?
+= The mystai, the initiates of the Mysteries.
++ I said the initiates
+? Which poet comes back?
+= Aeschylus.
++ I named Aeschylus
+? Which words of Homer’s create the mood?
+= For example, “pale fear seized me”. The land where the sun never shines and the dark of Erebus also make it gloomy.
++ I quoted or named a word or detail ;; I linked it to fear or gloom
+? What does the gloom say about life?
+= It makes life look better. Even Achilles would rather be a servant who is alive.
++ I said life looks better ;; I used an example
+? What do two of the river names mean?
+= Pyriphlegethon means blazing fire and Cocytus means wailing. Lethe is forgetting.
++ I gave two rivers with their meanings
+? How does Tartarus change over time?
+= In Homer and Hesiod it is a prison for Titans. Later it is where wicked humans are punished.
++ I said it was for Titans ;; I said it was later for wicked people
+? Where is Elysium in Homer?
+= At the edge of the world, not under the ground.
++ I said at the edge of the world
+? Find two things on the map that are in Homer, and one that you have not met yet.
+= For example: the Styx and the Asphodel meadow are in Homer. An area that belongs to Virgil is new to me.
++ I named two things from Homer ;; I named one new thing
+? Why could it be misleading to call this “the Greek underworld”?
+= The map puts different writers from different centuries together. No Greek writer drew a map, and they don’t agree with each other.
++ I said it mixes writers or times ;; I said the Greeks didn’t agree
+? Put these in order: Charon, burial, Cerberus, Hermes.
+= Burial, Hermes, Charon, Cerberus.
++ I put burial first ;; I put Cerberus last
+? Who are the three judges?
+= Minos, Rhadamanthus and Aeacus.
++ I named all three
+? What is the big change between Homer and Plato?
+= In Homer nearly everybody has the same fate. In Plato people are judged and get what they deserve.
++ I said Homer’s dead are mostly together ;; I said Plato’s dead are judged
+? Choose the two features of the Greek underworld that you think are most likely to last. Give your evidence for each.
+= For example: Charon, because he already appears in the Frogs and is easy to picture, and punishment of the wicked, because Plato’s Gorgias sends the wicked to Tartarus.
++ I chose two features ;; I gave evidence for each
+? What did the Greeks need the underworld to do: comfort people, frighten them, or explain something? Use two sources.
+= For example: it explains, because the Hymn to Demeter says why there are seasons. It also comforts, because the same hymn says that initiates are happy after death. But Odyssey 11 is more frightening than comforting.
++ I chose a purpose ;; I used two sources ;; I explained how they show it
+? What can your evidence not tell you? Think about who was writing, for whom, and what has been lost.
+= Most of it was written by poets, who were men and wanted to entertain. It doesn’t show what ordinary people believed, and a lot has been lost, such as what happened in the Mysteries.
++ I said who was writing ;; I said what is missing or lost
+? Where do you stand, from “One clear picture” to “Many different pictures”? Give your reasons.
+= For example: nearer to many pictures. Homer has one meadow for almost everyone, Aristophanes has muck and sunshine, and Plato has judges. But the rivers, the gates and Hades himself stay the same.
++ I said where I stand ;; I used at least two writers
+? Achilles says that he would rather be a servant than king of the dead. Do you agree with him? (Next, Booklet 2: Virgil and Ovid borrow almost everything.)
+= For example: I agree with him, because even a hard life has light, food and people in it. But he chose glory himself, and he is still proud when he hears that his son is brave.
++ I gave my opinion ;; I gave a reason
+quiz What does Pyriphlegethon mean? | Blazing fire | Wailing ;; Forgetting ;; Sorrow | Cocytus means wailing. | Geography
+quiz Where do the ordinary dead go in Homer? | The Asphodel meadow | Tartarus ;; Elysium ;; The Isles of the Blest | Elysium is for a lucky few. | Geography
+quiz Who is Tartarus for in Homer and Hesiod? | Titans | Poets ;; Slaves ;; Initiates | Later it becomes a place to punish wicked humans. | Geography
+quiz Why were the dead given an obol? | To pay Charon | To feed Cerberus ;; To bribe Minos ;; To buy a tomb | It was put in the mouth. | Souls
+quiz Who are Plato’s three judges? | Minos, Rhadamanthus and Aeacus | Zeus, Hades and Poseidon ;; Hermes, Charon and Styx ;; Homer, Hesiod and Sappho | Minos has the final decision. | Your turn: where two roads meet
+quiz What is the big change between Homer and Plato? | The dead get what they deserve | The dead can come back ;; The rivers disappear ;; Women rule the dead | Homer’s dead are mostly all in it together. | Souls
+quiz Where are Plato’s dead judged? | In a meadow where the road divides | On a boat ;; At their own tomb ;; On Mount Olympus | One road goes to the Isles of the Blest and the other to Tartarus. | Your turn: where two roads meet
+quiz Why is it hard to draw a map of the Greek underworld? | The writers disagree | The maps were burned ;; It was forbidden ;; It was too small | No Greek writer gives us a clear map. | Geography
+quiz What does Bernabé say about judges in the underworld? | They were not a widespread Greek idea | They came from Egypt ;; Homer invented them ;; Every Greek believed in them | Plato presents them as an old belief. | What do modern scholars think?
+quiz What does the gloom of Homer’s Hades make us think about life? | It is worth enjoying | It is too long ;; It is a punishment ;; It is a dream | Achilles would rather be a servant who is alive. | Mood
+
+=== 3.1
+? What could Orpheus’ music do?
+= It enchanted wild animals, stopped birds in flight and uprooted trees and rocks.
++ I gave one or two things his music could do
+? Why has Aristaeus lost his bees?
+= He chased Eurydice, and she was bitten by a snake as she ran from him. He is being punished.
++ I said he chased Eurydice ;; I said she died because of it
+? Who do you feel sorriest for in this story? Why?
+= For example: Eurydice, because she did nothing wrong, dies twice, and the farmer who caused it gets his bees back.
++ I chose somebody ;; I gave a reason from the story
+? What is the one condition?
+= He must not look back at Eurydice until they are out.
++ I said he must not look back ;; I said until when
+? Why does Virgil say he looked?
+= A “sudden mad desire” takes hold of him. It is love that ruins him.
++ I said a sudden desire or love ;; I quoted or used Virgil’s words
+? Is it his fault? What do you think?
+= For example: partly. He knew the rule and broke it. But Virgil says that his fault could be forgiven, if the gods below knew how to forgive.
++ I gave my opinion ;; I gave a reason
+? Who stops Orpheus going back down?
+= The ferryman, who won’t take him a second time.
++ I said the ferryman
+? Why do the women attack him?
+= He would not look at another woman, and they took it badly.
++ I said he turned away from other women
+? Which part of the story is not in Virgil?
+= Apollo telling the head to be quiet on Lesbos. Later writers added that.
++ I said the prophesying head or Apollo on Lesbos
+? List three features of the underworld in Source A that you already met in Booklet 1.
+= For example: the cave at Taenarus, Cerberus with three mouths, and Ixion or the Furies.
++ I named three features ;; I met them in Booklet 1
+? In Source B, how does Virgil make us feel sorry for both of them?
+= Eurydice asks what madness has ruined them both, so she is hurt and he is guilty. She holds out “these helpless hands” and he can’t reach her.
++ I said something about Eurydice ;; I said something about Orpheus ;; I quoted the source
+? Look at Source C. How does the painter show that he is on Orpheus’ side?
+= The head has a glow around it like a halo, doves fly beside it, and the body still holds the lyre, so he looks like a saint or a hero.
++ I named a detail in the painting ;; I explained how it makes him look good
+quiz What are the Georgics about? | Farming | War ;; The sea ;; Marriage | Orpheus comes into it because of a beekeeper. | The man with the lyre
+quiz What had Aristaeus lost? | His bees | His sheep ;; His wife ;; His ship | He asks Proteus why. | The man with the lyre
+quiz What killed Eurydice? | A snake bite | A spear ;; A fever ;; A fall | She did not see it in the long grass. | The man with the lyre
+quiz What stood still while Orpheus sang? | Ixion’s wheel | Charon’s boat ;; The sun ;; The Styx | Cerberus and the Furies stopped as well. | Worked example: the song that stopped the underworld
+quiz Who set the rule that Eurydice must follow behind? | Proserpina | Proteus ;; Cerberus ;; Apollo | Virgil says that she had ruled it so. | Don’t look back
+quiz What does Virgil say made Orpheus look? | A sudden mad desire | A loud noise ;; A trick by Cerberus ;; Eurydice’s cry | Love ruins him. | Don’t look back
+quiz What does Eurydice vanish like? | Smoke | Snow ;; A stone ;; A bird | Like smoke dissolving into empty air. | Your turn: the second death
+quiz How long does Virgil’s Orpheus weep? | Seven months | Seven days ;; Three years ;; One night | Ovid cuts it to seven days. | What happened to his head
+quiz What does the head of Orpheus say as it floats away? | Eurydice’s name | A prophecy ;; A curse ;; Nothing at all | The banks of the river say it back. | What happened to his head
+quiz What did Virgil’s version do to later poets, according to Fantham? | It made the sad ending the normal one | It stopped them using the myth ;; It taught them farming ;; It made them write in Greek | Before Virgil the myth had celebrated the recovery of his bride. | What do modern scholars think?
+
+=== 3.2
+? Who chased Eurydice?
+= Aristaeus, the beekeeper.
++ I named Aristaeus
+? What was the one condition?
+= Orpheus must not look back until they were out.
++ I said not looking back
+? How many months did Orpheus weep?
+= Seven.
++ I said seven
+? What did his head call out?
+= Eurydice’s name.
++ I said Eurydice
+? Why must Aeneas go down?
+= He has to speak to his dead father, Anchises, before he can go on and start the people who become the Romans.
++ I said he must see his father ;; I linked it to his job in Italy
+? Who shows him the way?
+= The Sibyl, Apollo’s prophetess at Cumae.
++ I named the Sibyl
+? Why does he list Orpheus, Theseus and Hercules?
+= They were heroes who went down and came back. He is saying that he belongs with them, since his family comes from Jupiter as well.
++ I said they had made the journey ;; I said he belongs on the list
+? Who is the bough for?
+= Proserpina, the queen of the underworld.
++ I named Proserpina
+? How does the bough prove that Aeneas is the right man?
+= It only comes away easily for somebody chosen by the Fates.
++ I said it comes off easily for the right person ;; I mentioned fate
+? What has been copied from Odysseus’ ritual in 2.1?
+= For example: he kills black animals for the powers below, buries a dead companion and keeps his sword drawn.
++ I named at least two things that match
+? How long must the unburied wait?
+= A hundred years.
++ I said a hundred years
+? Who does Palinurus remind you of?
+= Elpenor, who also died by accident and begged Odysseus for burial.
++ I named Elpenor ;; I said both ask for burial
+? Why does the boat nearly sink?
+= It is made for ghosts, who weigh nothing, and Aeneas has a real body.
++ I said ghosts have no weight ;; I said Aeneas is alive
+? How do they get past Cerberus?
+= The Sibyl throws him a honey cake with drugs in it, and he falls asleep.
++ I said a drugged cake
+? What groups died “too soon”?
+= Babies, people condemned on false charges, and people who took their own lives.
++ I named at least two groups
+? Why won’t Dido speak?
+= Aeneas left her and she died because of it. She is still too hurt or angry to answer him, and she goes back to her first husband.
++ I said Aeneas left her ;; I said how she feels
+? Why can’t Aeneas go into Tartarus?
+= It is forbidden for good people to cross that threshold.
++ I said the good are not allowed in
+? What is new about Virgil’s sinners?
+= Ordinary people are punished for wronging their family, their clients or their country, and not only great sinners who fought the gods.
++ I said ordinary people are there ;; I gave an example of a crime
+? What is new about the people in Elysium?
+= They earned it. They fought for their country, were good priests or poets, or made life better. In Homer you got in through your family.
++ I said they deserve it ;; I gave an example ;; I compared this with Homer
+? What scene in the Odyssey has Virgil copied?
+= Odysseus trying three times to hug his mother, Anticleia.
++ I named Odysseus and his mother ;; I mentioned the three hugs
+? How are souls cleaned?
+= By wind, water or fire. Then after a thousand years they drink from Lethe and are born again.
++ I named wind, water or fire ;; I said they are born again
+? What does Aeneas see that Odysseus never saw?
+= The future: the souls of Romans who have not been born yet, up to Augustus.
++ I said he sees the future ;; I said they are Romans
+? Virgil clearly copies the Odyssey. Choose one change that he made and explain what it tells us about Roman values. Use evidence from Sources A to J.
+= For example: in Homer Menelaus goes to Elysium because he married Helen. In Virgil it is for “those who suffered wounds fighting for their country”. This shows that Romans valued service to the state above family connections.
++ I chose one change ;; I quoted Virgil ;; I explained a Roman value
+? Why might Virgil send Aeneas out through the gate of false dreams? Give your own answer.
+= For example: Virgil may be hinting that the glorious future is not the whole truth, because he had lived through civil war. Or it may only mean that Aeneas is not a real ghost, so he can’t use the gate for true shades.
++ I gave a reason ;; I linked it to the false dreams or the parade
+? Where do you stand, from “Greek” to “Roman”? Give your reasons.
+= For example: just past the middle, towards Roman. Charon and Tartarus are Greek, but Dido and the parade are about Rome’s own history, and even Tartarus now punishes Roman crimes.
++ I said where I stand ;; I used two of the four ;; I gave a reason
+quiz What does the Sibyl say is the hard part? | Coming back up | Going down ;; Finding the cave ;; Paying Charon | “That is work, that is the task.” | Worked example: easy down, hard up
+quiz Who is the golden bough a gift for? | Proserpina | Charon ;; Anchises ;; Venus | She is called the underworld’s Juno. | The golden bough
+quiz What does the name Aornos mean? | Bird-less | Black water ;; No return ;; Deep cave | The fumes were said to kill anything that flew over it. | The golden bough
+quiz What hangs under every leaf of the elm tree? | False dreams | Golden apples ;; Sleeping bats ;; Lost coins | It stands in the middle of the entrance. | Your turn: at the entrance
+quiz What are the souls on the river bank compared to? | Autumn leaves | Grains of sand ;; Hungry wolves ;; Drops of rain | Dante borrows this picture. | Your turn: the ferryman
+quiz How does Dido answer Aeneas? | She says nothing | She forgives him ;; She curses him ;; She asks him to stay | Her eyes are fixed on the ground. | Your turn: Dido
+quiz Which way is Tartarus? | To the left | To the right ;; Straight ahead ;; Across the sea | Elysium is on the right. | Left for Tartarus, right for Elysium
+quiz Who guards the gate of Tartarus? | Tisiphone | Minos ;; Dido ;; The Sibyl | The Fury sits there in a dress wet with blood. | Left for Tartarus, right for Elysium
+quiz What does Lethe make souls do? | Forget | Sleep for ever ;; Speak the truth ;; Turn to stone | Then they can be born again. | Father and son
+quiz What does Anchises say is Rome’s special skill? | Ruling other nations | Making statues ;; Studying the stars ;; Pleading in court | Others will be better at the arts. | Your turn: the point of the journey
+
+=== 3.3
+? What did Aeneas give Proserpina?
+= The golden bough.
++ I said the golden bough
+? Who sits at the gate of Tartarus?
+= The Fury Tisiphone.
++ I named Tisiphone
+? What does the river Lethe do?
+= It makes souls forget, so that they can be born again.
++ I said it makes them forget
+? Which gate does Aeneas leave by?
+= The gate of ivory, which false dreams go through.
++ I said the ivory gate
+? Why does Juno hate Ino?
+= Ino is bringing up Bacchus, Jupiter’s son by another woman, and she is proud of it.
++ I said Ino looks after Bacchus ;; I said Bacchus is Jupiter’s son
+? What has Juno learned from Bacchus?
+= That madness is a powerful punishment.
++ I said madness
+? How is her reason for going down different from Aeneas’?
+= Aeneas goes out of duty, to see his father. Juno goes out of spite, to hurt people who have done nothing wrong.
++ I gave Aeneas’ reason ;; I gave Juno’s reason
+? What are the Furies doing when Juno arrives?
+= They are sitting by the prison gates and combing the black snakes in their hair.
++ I said they are combing their hair or snakes
+? Which sinners did you also meet in Homer?
+= Tityos, Tantalus and Sisyphus.
++ I named at least two
+? What is funny about this scene?
+= For example: the terrible Furies are doing their hair, and Tisiphone tells the queen of the gods to stop talking.
++ I named a funny detail ;; I said why it is surprising
+? What does Athamas think he sees?
+= He thinks his wife and children are a lioness and her two cubs.
++ I said a lioness ;; I said the cubs
+? How does Venus help?
+= She asks Neptune to turn Ino and her child into sea-gods.
++ I said she asks Neptune ;; I said they become gods
+? What happens to people who criticise Juno?
+= She turns them to stone or into birds.
++ I said she changes their shape
+? What makes the underworld in Source A sound like a Roman city?
+= It has gates, a forum and a palace, and the dead go on with their trades.
++ I named at least two details
+? In Virgil, Tisiphone punishes the guilty. Who does she punish in Ovid? What does that suggest about Ovid’s gods?
+= She punishes Ino and Athamas, who are innocent. It suggests that Ovid’s gods use their power for themselves, not for justice.
++ I said Ino and Athamas are innocent ;; I said something about the gods’ behaviour
+? Which details from Source B can you find in the engraving, Source C?
+= For example: Tisiphone’s snakes and her torch, and the two frightened victims.
++ I named at least two details
+quiz How is Ino related to Bacchus? | She is his foster mother | She is his sister ;; She is his wife ;; She is his priestess | Semele, his real mother, is dead. | A god with a grudge
+quiz What does Metamorphoses mean? | Changes of shape | Songs of war ;; Journeys down ;; Letters from exile | People and things change in nearly every story. | A god with a grudge
+quiz How many entrances does Ovid’s city of the dead have? | A thousand | One ;; Two ;; Nine | It is never too small for the crowds. | Worked example: the city of the dead
+quiz Which Roman feature does Ovid give the underworld? | A forum | A circus ;; An aqueduct ;; A bath house | The dead crowd into it. | Worked example: the city of the dead
+quiz What is the Furies’ hair made of? | Black snakes | Flames ;; Seaweed ;; Iron chains | They are combing it when Juno arrives. | Hiring a Fury
+quiz What does Tisiphone wound? | The mind | The heart ;; The eyes ;; The hands | “It is the mind that feels the dreadful stroke.” | Your turn: Tisiphone gets dressed
+quiz What does Athamas see instead of his family? | A lioness and cubs | A nest of snakes ;; Three thieves ;; A herd of deer | The Fury has driven him mad. | What madness does
+quiz What does Ino become? | A sea goddess | A stone ;; An owl ;; A Fury | Neptune gives her a new name, Leucothoë. | What madness does
+quiz Which earlier poem does Ovid borrow from here, according to Liveley? | Virgil’s Aeneid | Homer’s Iliad ;; Aristophanes’ Frogs ;; Hesiod’s Theogony | She calls it a mini epic adventure. | What do modern scholars think?
+quiz What is different about Tisiphone’s job in Ovid? | She punishes innocent people | She rows the boat ;; She judges the dead ;; She guards the bough | In Virgil she punishes the guilty. | Use Sources A, B and C
+
+=== 3.4
+? Why did Juno go to the underworld?
+= To get the Furies to drive Ino and Athamas mad.
++ I said revenge or hiring a Fury
+? What were the Furies doing?
+= Combing the snakes in their hair.
++ I said combing snakes or hair
+? What did Athamas think his family were?
+= A lioness and her cubs.
++ I said a lioness
+? Who became Leucothoë?
+= Ino.
++ I named Ino
+? Where did you first meet this story?
+= In the Homeric Hymn to Demeter, in 2.2.
++ I named the Homeric Hymn to Demeter
+? Name three parts that stay the same.
+= For example: she is picking flowers, the king of the dead takes her, and her mother makes the crops fail.
++ I named three parts
+? Who is behind the abduction in the Hymn, and who in Ovid?
+= Zeus in the Hymn. Venus, who uses Cupid, in Ovid.
++ I named Zeus ;; I named Venus or Cupid
+? Why was Dis up in Sicily?
+= He was checking that the giant under Mount Etna had not cracked open the roof of his kingdom.
++ I said he was checking the ground ;; I mentioned the giant or Etna
+? What does the detail about the flowers do to the reader?
+= It reminds us how young she is, so it makes us feel sorry for her.
++ I said she is young ;; I said how the reader feels
+? What happens to Cyane?
+= She tells Dis to stop. He opens a road through her pool, and she weeps until she melts into the water.
++ I said she tried to stop him ;; I said she turned into water
+? Why does Ceres attack Sicily?
+= Her daughter’s belt was found there, so she blames the land for letting it happen.
++ I said she blames Sicily ;; I mentioned the belt or the place
+? How does Jupiter defend his brother? Does it work on you?
+= He says that it is love, not an insult, and that Dis is a good match. For example: it doesn’t work on me, because nobody asked Proserpina.
++ I gave Jupiter’s argument ;; I gave my own view
+? How is the year divided in the Hymn and in Ovid?
+= In the Hymn she spends a third below and two thirds above. In Ovid it is half and half.
++ I gave the thirds ;; I gave the halves
+? Whose side is Ovid on? Use evidence from Sources A to D.
+= For example: he is on the side of the women. In Source B Cyane says that “the girl should have been asked”, and Ovid makes us see Proserpina’s fear. But in Source C he also shows that she becomes a powerful queen.
++ I chose a side ;; I quoted at least one source ;; I looked at another source as well
+? Why might the Romans have moved this story to Sicily?
+= Sicily was close to Rome and fed it with grain, so a story about the goddess of crops fits there.
++ I said Sicily grew grain or fed Rome ;; I linked it to Ceres
+quiz Who plans the abduction in Ovid? | Venus | Jupiter ;; Juno ;; Ceres | In the Hymn it was Zeus. | An old story told again
+quiz What does Venus want? | Power over the underworld | A new husband ;; Revenge on Ceres’ crops ;; Cupid’s arrows | She already rules heaven and the sea. | Worked example: Venus wants an empire
+quiz Which ruler’s family claimed to come from Venus? | Augustus’ | Cleopatra’s ;; Eurystheus’ ;; Alexander’s | So her empire sounds political. | Worked example: Venus wants an empire
+quiz Where does Ovid set the story? | Sicily | Eleusis ;; Crete ;; Lesbos | It happens near Enna. | Taken
+quiz What does Cyane say Dis should have done? | Asked the girl | Paid Ceres ;; Come at night ;; Sent a messenger | “The girl should have been asked, and not abused.” | Your turn: Cyane says no
+quiz What does Cyane turn into? | Water | A tree ;; A stone ;; A bird | She melts into her own pool. | Taken
+quiz How many pomegranate seeds does Proserpina eat in Ovid? | Seven | One ;; Three ;; Twelve | She picked the fruit in the garden. | Seven seeds
+quiz What happens to Ascalaphus, who told on her? | He becomes an owl | He is drowned ;; He becomes a judge ;; He is sent to Tartarus | A screech owl, a sign of bad luck. | Seven seeds
+quiz How does Ovid divide the year? | Half and half | A third below ;; A quarter below ;; All of it below | The Hymn gives a third and two thirds. | Seven seeds
+quiz How does Arethusa describe Proserpina in the underworld? | Sad, but a queen | Happy and singing ;; Asleep ;; Turned to stone | Her face was still fearful. | Your turn: a queen in the dark
+
+=== 3.5
+? Who told Cupid to shoot Dis?
+= Venus.
++ I named Venus
+? Who tried to stop the chariot?
+= Cyane, the water nymph.
++ I named Cyane
+? How many seeds did Proserpina eat?
+= Seven.
++ I said seven
+? What did Ascalaphus turn into?
+= A screech owl.
++ I said an owl
+? Which parts of Virgil’s story has Ovid cut?
+= Aristaeus, the attempted rape and the bees.
++ I named at least two
+? What were the bad signs at the wedding?
+= Hymen, the god of weddings, looked miserable, and his torch only smoked.
++ I mentioned Hymen ;; I mentioned the torch
+? Does Ovid’s Orpheus seem heartbroken to you?
+= For example: not completely. He mourns “greatly, in the upper world”, which sounds like a performance, and his speech is very clever. But he does offer to die.
++ I gave an opinion ;; I used a detail from Ovid
+? What do the sinners do when he sings?
+= They stop. Tantalus forgets his water, Ixion’s wheel stands still and Sisyphus sits on his rock.
++ I named at least two sinners and what they do
+? Which detail did Ovid take from Virgil?
+= Ixion’s wheel standing still.
++ I said Ixion’s wheel
+? Why does Orpheus look back this time?
+= He is afraid that she isn’t there, and he is eager to see her.
++ I said he was afraid ;; I said he wanted to see her
+? Seven months or seven days: what is the difference to the reader?
+= Seven months feels like a grief that takes over his life. Seven days is much shorter, so Ovid may be making fun of Virgil, or being more realistic.
++ I said what seven months suggests ;; I said what seven days suggests
+? How do the women beat his music?
+= They make so much noise with drums, flutes and howling that the stones can’t hear the music.
++ I said they drown it out ;; I mentioned drums, flutes or howling
+? What does Apollo do?
+= He turns the snake to stone before it can bite the head.
++ I said he stops the snake
+? Which version would Dis have found more convincing, and why? Use both poets.
+= For example: Ovid’s, because it argues well: love joined Dis and Proserpina too, and he will get Eurydice back in the end. Virgil’s Orpheus only has his music, but Virgil says that even Cerberus stood with his mouths open.
++ I chose a version ;; I used Ovid ;; I used Virgil
+? Is Ovid making fun of love, or of Virgil? Explain with evidence.
+= For example: he is making fun of Virgil more than of love. He changes seven months to seven days and gives Orpheus a long speech, but he lets the two of them walk together at the end, which is kind to love.
++ I made a choice ;; I used at least two details
+? Where do you stand, from “Tragedy” to “Comedy”? Give your reasons.
+= For example: in the middle. The story still has a death and a second death, but the wedding, the resting Sisyphus and the happy ending are lighter than Virgil’s. The Frogs is the real comedy.
++ I said where I stand ;; I compared at least two of the texts
+quiz Who has Ovid left out of the story? | Aristaeus | Eurydice ;; Proserpina ;; The Maenads | There are no bees either. | Same story, different poet
+quiz What did Hymen’s torch do at the wedding? | It smoked and would not light | It burned the house ;; It turned to gold ;; It sang | It was a bad sign. | Same story, different poet
+quiz What does Ovid give us that Virgil left out? | The words of the song | The name of the snake ;; The colour of the lyre ;; The price of the boat | Orpheus argues like a lawyer. | Worked example: a very clever speech
+quiz What does Orpheus say brought Dis and Proserpina together? | Love | War ;; Money ;; Fate | “You also were wedded by Amor.” | Worked example: a very clever speech
+quiz What does Sisyphus do during the song? | Sits on his rock | Drops his rock in the river ;; Dances ;; Escapes | The other sinners stop as well. | The underworld takes a break
+quiz What does Eurydice say as she dies again? | A faint farewell | A long complaint ;; A curse on Dis ;; A prophecy | What could she complain of, except being loved? | Your turn: the look
+quiz How long does Ovid’s Orpheus go without food? | Seven days | Seven months ;; Three years ;; One night | Virgil has seven months of weeping. | Seven days
+quiz Why do the first stones not hurt Orpheus? | The music charms them | He wears armour ;; Apollo catches them ;; They miss | They fall at his feet as if they were sorry. | Seven days
+quiz How does Ovid end the story? | The two are together again | Orpheus is punished ;; Eurydice comes back to life ;; Apollo kills the women | They walk side by side in the fields of the Blessed. | Your turn: together again
+quiz What does bathos mean? | A drop from serious to silly | Deep pity ;; Love of poetry ;; A long speech | Liveley says that Ovid turns pathos into bathos. | What do modern scholars think?
+
+=== 3.6
+? Who is missing from Ovid’s version?
+= Aristaeus.
++ I named Aristaeus
+? What did the stones do?
+= They fell at his feet as if they were sorry.
++ I said they fell at his feet or did not hurt him
+? How long did Ovid’s Orpheus fast?
+= Seven days.
++ I said seven days
+? How does Ovid’s story end?
+= Orpheus and Eurydice are together again in the underworld.
++ I said they are reunited
+? Find three things that Virgil uses to frighten us.
+= For example: Grief, Fear and Death at the entrance, Charon’s eyes of flame, and the sound of the lash and chains from Tartarus.
++ I named three things
+? What is good about Elysium?
+= It has light, its own sun and stars, sport, dancing and music.
++ I named at least two good things
+? What is new about how the dead are arranged?
+= Everybody has a district, depending on how they died or how they lived.
++ I said the dead are sorted ;; I gave an example of a group
+? Which way is Tartarus?
+= To the left.
++ I said left
+? What has Virgil taken from Homer here?
+= For example: the unburied friend, the hero with a sword, the rivers, and the king called Minos.
++ I named at least two things
+? Which parts of this map are also on the Greek map in 2.5? Which are new?
+= For example: the rivers, Charon and Cerberus are on both. The fork with Tartarus on one side and Elysium on the other, the Fields of Mourning and the souls waiting to be born again are new.
++ I named something on both maps ;; I named something new
+? Why do you think Virgil gives Tartarus walls and a gate, when Homer didn’t?
+= In Homer only a few famous sinners suffer. In Virgil it is a prison for many wicked people, so it needs walls and a guard.
++ I said it is like a prison ;; I compared this with Homer
+? What did Pirithous want?
+= To marry Persephone, a daughter of Zeus.
++ I said he wanted Persephone
+? How does Virgil change what happens to Theseus?
+= In the Greek story Herakles rescues him. In Virgil he sits there for ever.
++ I gave the Greek ending ;; I gave Virgil’s ending
+? Why might a Roman poet want a harsher ending?
+= For example: Virgil wants Tartarus to be about justice, so nobody should escape just because he has a famous friend.
++ I gave a reason ;; I linked it to justice or Roman values
+? What does Aeneas need before he can go in?
+= The Sibyl to guide him, the golden bough, the burial of Misenus and the right sacrifices.
++ I named at least three things
+? What is pietas, and how does he show it?
+= Duty to the gods, your family and Rome. He shows it by making a terrible journey to see his father and by accepting his job.
++ I explained pietas ;; I gave an example
+? How is Juno the opposite of Aeneas?
+= Aeneas goes out of duty and comes back to help his people. Juno goes out of spite and comes back having hurt an innocent family.
++ I described Aeneas ;; I described Juno
+? What decides where you go in Virgil?
+= What you did in your life.
++ I said how you lived
+? Why are souls cleaned?
+= Living in a body leaves dirt on them. It must be removed before they can rest or be born again.
++ I said the body makes them dirty ;; I said they are made ready for rest or a new life
+? Who do you think the poet from Florence is?
+= Dante.
++ I named Dante
+? Choose one Greek feature. Explain how a Roman writer used it, what was changed, and why. Quote at least one Greek source and one Roman source.
+= For example: the unburied friend. In the Iliad the ghost of Patroclus begs Achilles, “Bury me with all speed”, and it is about one man’s funeral. In Virgil, Palinurus is one of a whole crowd “pleading to be first to make the crossing”, and they must wait a hundred years, so there is a law for everybody. This shows that Virgil turned a sad meeting into an organised system.
++ I chose one feature ;; I gave a Greek source ;; I gave a Roman source ;; I explained what changed and why
+? Was the Roman underworld a copy of the Greek one? Give your view with two pieces of evidence, then one piece of evidence against it.
+= For example: it was more than a copy. Virgil’s Elysium is for people who earned it, and the parade shows Rome’s future. However, Charon, Cerberus and the three hugs are all Greek.
++ I gave a view ;; I gave two pieces of evidence for it ;; I gave one against it
+? Where do you stand, from “Copied Greece” to “Made something new”? Give your reasons.
+= For example: closer to something new. Virgil keeps the Greek places but uses them to talk about Rome, and Ovid keeps the stories but laughs at them.
++ I said where I stand ;; I mentioned Virgil and Ovid
+? Which Roman descent would make the best film, and why?
+= For example: Aeneas, because it has a monster, a boat, a lost love and a prison full of screams.
++ I chose a descent ;; I gave a reason
+? What is one thing you still want to know about the Roman underworld?
+= For example: I want to know whether ordinary Romans believed in Charon or only read about him.
++ I asked a question about the topic
+quiz What creates fear before Aeneas is even inside? | Grief, Fear and Hunger as living figures | A giant wave ;; Silent judges ;; A locked gate | These are personifications. | Mood
+quiz What does Elysium have in Virgil? | Its own sun and stars | A frozen lake ;; A thousand gates ;; Only darkness | There is sport, dancing and music too. | Mood
+quiz What is new in Virgil’s underworld? | The dead are sorted into areas | There is a river ;; There is a dog ;; There is a king | Everybody has a district. | Geography
+quiz Which of these did Virgil take from Homer? | The unburied friend | The golden bough ;; The gate of ivory for Aeneas ;; The parade of Romans | Elpenor becomes Palinurus. | Geography
+quiz What happens to Theseus in Virgil? | He sits there for ever | He is rescued ;; He becomes a judge ;; He marries Persephone | In the Greek story Herakles pulls him free. | Three lessons from Theseus
+quiz What happens when you pick the golden bough? | Another one grows | The tree dies ;; The doves attack ;; The cave closes | A second gold branch never fails to appear. | Katabasis
+quiz What is pietas? | Duty to gods, family and Rome | Pity for the dead ;; Fear of the gods ;; Skill in war | It is why Aeneas makes the journey. | Katabasis
+quiz Which character goes down out of spite? | Juno | Aeneas ;; Orpheus ;; Herakles | She wants a Fury to hurt Ino. | Katabasis
+quiz How long do souls wait before they are born again? | A thousand years | A hundred years ;; Seven years ;; One night | A hundred years is the wait for the unburied. | Soul
+quiz What is most punishment for in Virgil? | Making souls clean | Entertaining the gods ;; Paying Charon ;; Frightening Aeneas | For most people it has an end and a purpose. | Soul
+
+=== 4.1
+? Who were the Guelfs and the Ghibellines?
+= Two political sides. The Guelfs mostly backed the Pope and the Ghibellines backed the Emperor.
++ I explained the Guelfs ;; I explained the Ghibellines
+? Why could Dante not go home?
+= His enemies, the Black Guelfs, took over in 1302 and exiled him. He would have been burned alive if he came back.
++ I said his enemies took over ;; I said he was exiled or threatened with death
+? How might exile change what he writes?
+= For example: he may put his enemies in hell and write about justice, because he had lost his home.
++ I linked exile to something in his writing
+? Why is it called a comedy?
+= In his day a comedy was a story that starts badly and ends well, and his ends in heaven.
++ I said it ends well
+? Why are there threes everywhere?
+= God is three in one for Christians, so the poem is built in threes.
++ I linked threes to God ;; I gave an example of a three
+? What is the difference between the poet and the pilgrim?
+= The poet wrote the poem and knows how it ends. The pilgrim is the character who is frightened and has to learn.
++ I explained the poet ;; I explained the pilgrim
+? Give two reasons for choosing Virgil.
+= For example: Dante loved the Aeneid, and Book 6 is the best guide to the underworld in Latin.
++ I gave two reasons
+? What did Dante think the Roman empire was for?
+= God had planned it to make the world ready for Christ.
++ I said it was part of God’s plan
+? How did Greek myth reach Dante?
+= Through Roman writers such as Virgil and Ovid, because he couldn’t read Greek.
++ I named a Roman writer ;; I said he didn’t read Greek
+? What does the dark wood stand for?
+= A life that has gone wrong. He has lost the right path.
++ I said he is lost in his life
+? What does Virgil say about his own gods? Why does Dante make him say it?
+= He calls them “false and lying gods”. Dante is a Christian, so he makes Virgil agree with his religion.
++ I quoted or described what Virgil says ;; I said Dante is a Christian
+? In Source C, what does Dante say that he owes to Virgil?
+= His “beautiful style” of writing. Virgil is his master and his author.
++ I said his style ;; I used words from the source
+quiz Which city was Dante from? | Florence | Rome ;; Venice ;; Naples | He was exiled from it in 1302. | A man without a city
+quiz Whom did the Guelfs mostly support? | The Pope | The Emperor ;; The king of France ;; The people of Troy | The Ghibellines backed the Emperor. | A man without a city
+quiz In which year is the Comedy set? | 1300 | 1265 ;; 1321 ;; 1492 | Dante was 35. | Dante’s life
+quiz What are the three parts of the Comedy? | Inferno, Purgatorio, Paradiso | Iliad, Odyssey, Aeneid ;; Guelf, Ghibelline, White ;; Lust, Greed, Fraud | Hell, Purgatory and heaven. | What did he write?
+quiz Which language did Dante write it in? | Italian | Latin ;; Greek ;; French | Serious books were supposed to be in Latin. | What did he write?
+quiz What is terza rima? | Rhyme in threes | A ring of hell ;; A kind of hymn ;; A poem with no rhyme | It goes aba bcb cdc. | What did he write?
+quiz Who guides Dante through hell? | Virgil | St Paul ;; Homer ;; Beatrice | Dante knew the Aeneid very well. | Why Virgil?
+quiz How did Greek myth reach Dante? | Through Roman poets | He read Homer in Greek ;; From travellers to Athens ;; From Plato’s letters | He couldn’t read Greek. | Why Virgil?
+quiz What does Virgil call the Roman gods? | False and lying | Wise and just ;; Weak and old ;; Lost and forgotten | Dante is making him speak like a Christian. | Your turn: meeting your hero
+quiz What does Cook and Herzman say Dante took from Virgil? | Much of his geography | His love of Florence ;; His rhyme scheme ;; His enemies | He also took the idea that you get the afterlife you deserve. | What do modern scholars think?
+
+=== 4.2
+? When was Dante exiled?
+= 1302.
++ I said 1302
+? What does “comedy” mean here?
+= A story that starts badly and ends well.
++ I said it ends well
+? What are the three parts of the poem?
+= Inferno, Purgatorio and Paradiso.
++ I named all three
+? Why couldn’t Dante read Homer?
+= He didn’t know Greek, and there was no Latin Homer for him to read.
++ I said he couldn’t read Greek
+? Name the three animals.
+= A leopard (or panther), a lion and a she-wolf.
++ I named all three
+? Why do scholars disagree about them?
+= Dante never explains them. They may be lust, pride and greed, or they may match the three kinds of sin in hell.
++ I said Dante doesn’t explain ;; I gave one of the meanings
+? Why can’t Virgil go all the way?
+= He is a pagan, so he is not allowed into heaven.
++ I said he is a pagan or not a Christian
+? Which two travellers does Dante compare himself with?
+= Aeneas and St Paul.
++ I named both
+? Who sent Virgil?
+= Beatrice. She was helped by the Virgin Mary and St Lucy.
++ I named Beatrice
+? How is this different from Aeneas’ reason for going?
+= Aeneas goes to do his duty and found Rome. Dante goes because he needs to be rescued.
++ I gave Aeneas’ reason ;; I gave Dante’s reason
+? Who made this gate?
+= God.
++ I said God
+? What did these people do wrong?
+= They never chose between good and evil.
++ I said they never chose a side
+? What is contrapasso? Use the banner to explain.
+= The punishment fits the sin. They never followed anything in life, so now they run after a banner for ever.
++ I said the punishment fits the sin ;; I used the banner
+? What is the same about Charon?
+= For example: he is old, he has fire round his eyes, he is the ferryman, and he tells a living man to go away.
++ I named at least two things
+? What does Virgil use instead of the golden bough?
+= He says that the journey is wanted in heaven, where what is wanted gets done.
++ I said heaven or God wants it
+? What do the souls do differently from Virgil’s?
+= Virgil’s souls beg to cross. Dante’s curse God and their parents, and throw themselves in.
++ I said what Virgil’s souls do ;; I said what Dante’s souls do
+? Who lives in Limbo, and why?
+= Babies who were not baptised and good people who lived before Christ. They did not sin, but they were not Christians.
++ I named a group ;; I said why they are there
+? What is the castle copied from?
+= Virgil’s Elysium.
++ I named Elysium
+? Which katabasis does Virgil describe?
+= The Harrowing of Hell, when Christ came down and took Adam, Moses and others away.
++ I said Christ came down ;; I said who he took
+? Is Limbo a compliment or an insult to the classical world? Use Sources F and G.
+= For example: both. In Source G the poets are honoured and Homer is the “Poet sovereign”, but in Source F they must live “without hope” because of something they couldn’t help.
++ I gave a view ;; I used Source F ;; I used Source G
+quiz Which animal is not one of Dante’s three? | A bear | A lion ;; A leopard ;; A she-wolf | They block his way up the hill. | Three beasts and a poet (Canto 1)
+quiz Whom does Dante say he is not? | Aeneas or Paul | Homer or Virgil ;; Orpheus or Christ ;; Caesar or Brutus | Both had been to the next world alive. | Worked example: a classical hero and a saint
+quiz Who asked Virgil to help Dante? | Beatrice | Charon ;; Homer ;; The Pope | She came down to Limbo herself. | I am not Aeneas (Canto 2)
+quiz What must you leave behind at the gate? | All hope | Your name ;; Your sword ;; Your gold | “All hope abandon, ye who enter in!” | Your turn: the gate
+quiz What do the people who never chose run after? | A banner | A chariot ;; A golden bird ;; Their children | Wasps and hornets sting them. | Abandon all hope (Canto 3)
+quiz What is contrapasso? | A punishment that fits the sin | A bridge in hell ;; A rhyme scheme ;; A prayer for the dead | It works all the way down. | Abandon all hope (Canto 3)
+quiz What gets them past Charon? | Heaven wants the journey | A golden bough ;; A coin ;; A song | Virgil tells him so. | Our friend the ferryman
+quiz What does Dante’s Charon do to slow souls? | Hits them with his oar | Leaves them for a hundred years ;; Charges them double ;; Sings to them | He is now a demon. | Your turn: Charon again
+quiz Who are the four poets that Dante meets in Limbo? | Homer, Horace, Ovid and Lucan | Homer, Sappho, Plato and Virgil ;; Ovid, Orpheus, Dido and Paul ;; Hesiod, Horace, Caesar and Lucan | They invite him to join them. | Your turn: the good pagans
+quiz What is the punishment in Limbo? | Longing for God without hope | Fire ;; Ice ;; Being eaten by a dog | Nobody is tortured there. | Limbo, or the best people in hell (Canto 4)
+
+=== 4.3
+? What is written on the gate?
+= Among other things, “All hope abandon, ye who enter in!”
++ I mentioned leaving hope behind
+? What do the undecided chase?
+= A banner.
++ I said a banner
+? Who are the four poets in Limbo?
+= Homer, Horace, Ovid and Lucan.
++ I named all four
+? Who took people out of Limbo?
+= Christ, the “Mighty One”.
++ I named Christ
+? How has Minos changed since Homer?
+= In Homer he is a king who settles quarrels. In Virgil he runs a court. In Dante he is a snarling demon with a tail.
++ I described Homer’s Minos ;; I described Dante’s Minos
+? How does he give his sentence?
+= He wraps his tail around himself. The number of times is the number of circles down.
++ I mentioned his tail ;; I said it counts the circles
+? What job do the old monsters have in Dante’s hell?
+= They guard and punish sinners, so they work for God.
++ I said they are guards or punishers ;; I said they serve God
+? Why a storm?
+= In life they let their feelings blow them around, so now a storm does it.
++ I linked the storm to their feelings
+? How does Dante change Dido?
+= In Virgil she is a victim we feel sorry for. Dante says that she broke her promise to her dead husband, and puts her with the lustful.
++ I described Virgil’s Dido ;; I described Dante’s Dido
+? What does Francesca blame?
+= Love, and the book about Lancelot that they were reading. She doesn’t blame herself.
++ I named love or the book ;; I said she doesn’t blame herself
+? How does Virgil deal with Cerberus?
+= He throws dirt into his three mouths.
++ I said he throws dirt or earth
+? What has happened to the river Styx?
+= It is a swamp full of angry people fighting.
++ I said a swamp ;; I said it is for the angry
+? Which scene in the Aeneid does the boat copy?
+= Aeneas getting into Charon’s boat, which groans because he has a real body.
++ I named Aeneas and Charon’s boat ;; I mentioned his weight
+? What is the city named after?
+= Dis, the Roman god of the dead.
++ I named Dis
+? What do the Furies want Medusa to do?
+= Turn Dante to stone.
++ I said turn him to stone
+? Why might Dante need an angel here, and not only Virgil?
+= For example: Virgil stands for reason and good poetry. Dante is showing that some evil can only be beaten with God’s help.
++ I said what Virgil can’t do ;; I linked the angel to God
+? Which scene in the Aeneid is this based on?
+= Aeneas pulling at the bush that bleeds and speaks, which is the murdered Polydorus, in Book 3.
++ I mentioned the bleeding bush ;; I named Polydorus or Aeneas
+? How is Virgil’s view different from the Church’s?
+= Virgil put them with people who died too soon and was sorry for them. The Church called it a sin.
++ I gave Virgil’s view ;; I gave the Church’s view
+? Why is Ulysses in hell?
+= He used his cleverness to trick people, especially with the wooden horse.
++ I said he tricked people ;; I mentioned the horse
+? Why would a Roman and a Greek disagree about him?
+= To a Greek the horse was clever. Romans thought that they came from the Trojans, so to them it was a crime.
++ I gave the Greek view ;; I gave the Roman view
+? What did Dante invent?
+= The last voyage, when Ulysses sails past the edge of the known world and drowns.
++ I said the last voyage
+? Why is Lucifer’s lake frozen?
+= Lucifer’s bat wings make a freezing wind.
++ I mentioned his wings or the wind
+? Why are Brutus and Cassius there?
+= They betrayed and killed Julius Caesar. Dante thought that the Roman empire was part of God’s plan.
++ I said they killed Caesar ;; I linked it to Rome or God’s plan
+? How do they get out?
+= They climb down Lucifer’s hairy side, through the centre of the earth, and then up until they see the stars.
++ I said they climb on Lucifer ;; I said they come out on the other side
+? Choose Minos, Dido, Cerberus or Ulysses. How has Dante changed this figure, and what does the change tell us about his world?
+= For example: Minos. Homer and Virgil show a king and a judge, but Dante gives him a tail and a snarl. This shows that in a Christian world the old figures could stay only if they became demons who carry out God’s justice.
++ I chose one figure ;; I said what had changed ;; I explained what it shows about Dante’s world
+? Where do you stand, from “He attacks it” to “He admires it”? Give your reasons.
+= For example: in the middle, but nearer to admiring it. He turns Cerberus and Minos into demons, but he honours the poets in Limbo and thinks that killing Caesar was one of the worst crimes ever.
++ I said where I stand ;; I used at least two of the examples
+quiz How many circles does Dante’s hell have? | Nine | Three ;; Seven ;; Twelve | They get smaller as the sins get worse. | The judge with a tail
+quiz How does Minos count the circles? | With his tail | With coins ;; On his fingers ;; With an urn | In Virgil he shakes an urn. | Worked example: Minos
+quiz Which circle is Dido in? | Lust | Limbo ;; Violence ;; Treachery | Dante says that she broke faith with her husband. | Dido, again
+quiz What does Virgil feed Cerberus in the Inferno? | Dirt | A honey cake ;; Meat ;; Nothing | In the Aeneid it was a drugged cake. | Bad dog
+quiz Whom do the Furies call for? | Medusa | Lucifer ;; Minos ;; Persephone | She could turn Dante to stone. | Your turn: call Medusa
+quiz Who opens the gate of the city of Dis? | An angel | Virgil ;; Charon ;; Theseus | Reason alone can’t do it. | The city of Dis
+quiz What does Ulysses say he wanted more than home? | Experience of the world | Gold ;; Revenge ;; Peace | Not even Penelope could keep him. | Your turn: Ulysses’ last voyage
+quiz What is at the very bottom of hell? | A frozen lake | A sea of fire ;; An empty throne ;; A river of blood | It is Cocytus, frozen by Lucifer’s wings. | The bottom
+quiz Who are the three traitors in Lucifer’s mouths? | Judas, Brutus and Cassius | Judas, Caesar and Paris ;; Brutus, Minos and Ulysses ;; Cassius, Dido and Helen | Two of them killed Julius Caesar. | Your turn: three mouths, and the way out
+quiz What do Cook and Herzman call Ulysses? | An anti-Aeneas | A second Dante ;; A Christian hero ;; A new Orpheus | He has none of Aeneas’ loyalty. | What do modern scholars think?
+
+=== 4.4
+? How does Minos give a sentence?
+= He wraps his tail round himself to show how many circles down.
++ I mentioned the tail
+? What does Virgil throw at Cerberus?
+= Dirt.
++ I said dirt or earth
+? Why is Ulysses in hell?
+= For tricks such as the wooden horse.
++ I said he tricked people
+? Who are in Lucifer’s three mouths?
+= Judas, Brutus and Cassius.
++ I named all three
+? How does the mood change from Homer to Virgil to Dante?
+= Homer is sad, Virgil is frightening in places but hopeful in others, and Dante takes away all hope at the gate.
++ I described at least two of them ;; I said how the mood changes
+? What is Dante trying to do to his reader?
+= Frighten them, so that they change how they live.
++ I said he wants readers to change
+? Name four things on the map that come from Greece or Rome.
+= For example: Charon, Cerberus, the river Styx and Minos.
++ I named four things
+? What is a moral geography?
+= A map where the place shows how bad the sin is. The deeper you go, the worse it is.
++ I said deeper means worse
+? Which Greek philosopher helped to sort the sins?
+= Aristotle.
++ I named Aristotle
+? Underline everything on the map that comes from Greek or Roman myth. How many did you find?
+= For example, at least ten: Acheron, Charon, Minos, Cerberus, Plutus, the Styx, Phlegyas, Dis, the Furies, Medusa, the Minotaur, the centaurs, the Harpies, Geryon, Ulysses and Cocytus.
++ I found at least six
+? Which circle surprises you most? Why?
+= For example: the ninth, because I expected fire and it is ice.
++ I chose a circle ;; I gave a reason
+? How is Dante’s reason for going down new?
+= He isn’t fetching anything or anyone. He goes to understand evil and save his own soul.
++ I said he goes for his soul or to learn ;; I compared him with another traveller
+? Why does Easter matter?
+= Christ died, went down and rose again at Easter, so Dante’s journey follows the same pattern.
++ I linked Easter to Christ’s death and rising ;; I linked it to Dante’s journey
+? Where do the three hugs come from?
+= From Homer, where Odysseus tries to hug his mother. Virgil passed the scene on.
++ I named Homer ;; I said Virgil passed it on
+? What happens to most souls in Homer, Virgil and Dante?
+= In Homer they share a dull afterlife. In Virgil they are cleaned and born again. In Dante they are judged once, for ever.
++ I described Homer ;; I described Virgil ;; I described Dante
+? What did Dante take from Virgil for Purgatory?
+= The idea that souls are made clean before they can be happy, by wind, water and fire.
++ I said souls are cleaned
+? Do you agree with the last two sentences?
+= For example: mostly. The places and the guards are classical and the rules are Christian. But Dante also took the idea of deserving your fate from Virgil, so some of the rules are classical too.
++ I agreed or disagreed ;; I gave a reason
+? What are your three points in time?
+= Greece, Rome and Dante’s Italy.
++ I named three points in time
+? What does “to what extent” ask you to do?
+= To judge how far something is true, with evidence for and against.
++ I said it asks for a judgement ;; I mentioned how much or how far
+? Why is it not enough to list things that are the same?
+= A list describes. You have to show what changed, and explain why, to prove influence.
++ I said I must explain changes ;; I said I must give reasons
+? Answer the essay question in one or two sentences. Say how far, and say why.
+= For example: the classical underworld lasted to a great extent, because Rome and Dante both kept its rivers, guards and journeys, but each culture changed its rules to fit what it believed about how to live.
++ I said how far ;; I said why ;; I wrote one or two sentences
+? What is the strongest evidence against your thesis? How will you deal with it?
+= For example: Dante’s hell is ruled by the Christian God, which is new. I would say that even so, he explains God’s justice with Minos, Charon and Virgil’s map.
++ I gave evidence against my view ;; I said how I would answer it
+? Where do you stand, from “Only the names lasted” to “It never went away”? Give your reasons.
+= For example: close to “It never went away”. Dante is full of classical figures, and a three-headed dog who falls asleep to music is in Harry Potter. But most people today don’t believe in any of it, so it has become a story.
++ I said where I stand ;; I used at least two of Rome, Dante and today
+? Whose underworld would you least like to end up in, and why?
+= For example: Dante’s, because there is no way out. In Virgil most souls get a second life.
++ I chose one ;; I gave a reason
+? What has this unit changed about how you see hell in films, games or books?
+= For example: I now notice that a boatman, a dog or a river in a film comes from Greek myth.
++ I named something I now notice ;; I linked it to this unit
+quiz What does the gate of hell take away first? | Hope | Memory ;; Speech ;; Sleep | It changes the mood at once. | Mood
+quiz Which river has Dante moved to the mountain of Purgatory? | Lethe | Styx ;; Acheron ;; Cocytus | It is the river of forgetting. | Geography
+quiz What is a moral geography? | The place shows how bad the sin is | A map made by priests ;; A list of holy cities ;; A journey to Rome | The deeper you go, the worse the sin. | Geography
+quiz Which kind of sin is lowest in Dante’s hell? | Betraying people | Losing your temper ;; Eating too much ;; Falling in love | Lack of self-control is near the top. | Read the map
+quiz Why does Dante go down? | He is lost | He wants his wife ;; He needs a dog ;; He must found a city | Looking at evil is the way to get better. | Katabasis
+quiz At what time of year is the journey set? | Easter | Christmas ;; Midsummer ;; Harvest | Christ died, went down and rose again. | Katabasis
+quiz Who is Casella? | A friend Dante tries to hug | A judge in hell ;; A Fury ;; The wife of Virgil | It is Homer’s scene, passed on by Virgil. | Katabasis
+quiz What happens to souls in Virgil, but not in Dante’s hell? | They are born again | They are judged ;; They are punished ;; They speak | In Dante’s hell the punishment is for ever. | Soul
+quiz How many points in time does your essay need? | At least three | One ;; Two ;; Ten | Greece, Rome and Dante give you three. | Build your 91398 essay
+quiz What makes an essay more than a list? | Explaining why things changed | Adding more names ;; Using longer quotes ;; Telling every story | “To what extent” asks for a judgement. | Build your 91398 essay

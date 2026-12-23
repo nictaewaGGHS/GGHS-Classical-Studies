@@ -38,6 +38,10 @@ window.RES = {
     { k: 'Booklet 1', d: 'Background and Telemachy', u: 'https://docs.google.com/presentation/d/1xVsDCPM0h_5mr6ObQynqXIhz0Io4OMKoEEdRpBMcdj8/edit' },
     { k: 'Booklet 2', d: 'Parallel and Wanderings', u: 'https://docs.google.com/presentation/d/1CCV7sd2GWf-7CofP4E3cIJfyPVA2ZfxMBEFK3kFqte4/edit' },
     { k: 'Booklet 3', d: 'Wanderings and Returns', u: 'https://docs.google.com/presentation/d/1MaeYqFITxsQPWPIeQ6qgGRr5YJKwK8EC5o4XyyprxIs/edit' }],
+  'y13-uw': [
+    { k: 'Booklet 1', d: 'The Greek Underworld (1.1 to 2.5)', u: 'https://docs.google.com/presentation/d/1vlPjHN9NNSjx24RuFl8gvIIXF68HXW2rWVfHe4diAhg/edit' },
+    { k: 'Booklet 2', d: 'The Roman Underworld (3.1 to 3.6)', u: 'https://docs.google.com/presentation/d/1j3hfQnHa2JegMt-dqzy77nFSIjfC3NO0Uo4LPN4saKU/edit' },
+    { k: 'Booklet 3', d: 'Dante’s Inferno (4.1 to 4.4)', u: 'https://docs.google.com/presentation/d/1WMcDIa6REykWcTLQnXzqPnAEcfO6TwM8UxbY2PbCykg/edit' }],
   'y13-id': [
     { k: 'Aristophanes', d: 'Comedy and Political Ideology (unit overview)', u: 'https://docs.google.com/presentation/d/1-6bf4Abjy1Gn9R_DhaX7AooR02zlzrnnLjiPeqQpu-c/edit' },
     { k: 'Plato 1', d: 'Ways of Knowing', u: 'https://docs.google.com/presentation/d/1o5myfcwyLGo0eO3yhS7OU47YM-MPCHGaI1D1fADaoS4/edit' },

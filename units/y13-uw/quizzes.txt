@@ -1,0 +1,13 @@
+# Topic quizzes: the way up this unit's badge ladder (units/topic-quiz.js). One line for each quiz, in order:
+# @topic name | first section to last section     @final name = the last quiz, drawn from the whole unit
+# There must be exactly one quiz for each step up the ladder. Then extra questions, only used here, under === section (see units/y11-rr/quizzes.txt).
+# A topic uses the practice quiz questions of its sections (practice.txt): 20 to 40 in each topic here, so there are no extra ones yet.
+
+@topic Greek death, souls and ghosts | 1.1 to 1.3
+@topic Odysseus and Persephone | 2.1 to 2.2
+@topic Herakles, the Frogs and the Greek map | 2.3 to 2.5
+@topic Virgil’s underworld | 3.1 to 3.2
+@topic Ovid’s underworld | 3.3 to 3.6
+@topic Dante enters hell | 4.1 to 4.2
+@topic The bottom of hell | 4.3 to 4.4
+@final The underworld through time
