@@ -45,6 +45,21 @@ courseUnit('y13-al', {
     { id: 'y13-al-4-5', url: '4-5/', name: "4.5 Mutiny at Opis" },
     { id: 'y13-al-4-6', url: '4-6/', name: "4.6 Death and Last Plans" }
   ],
+  // What the Assessment tab shows: the standard, how to plan (from Nic's 2020 planning Doc) and the past questions (NZQA papers, checked 24 Dec 2026; the 2023 paper wasn't found).
+  examInfo: {
+    about: ['The standard is Achievement Standard 91396, version 2: Analyse the impact of a significant historical figure on the classical world (external, 6 credits). You write one essay about Alexander and support it with evidence from the ancient sources.'],
+    themesName: 'Plan an answer: a thesis and four scenes',
+    themes: ['To what extent was Alexander the Great a successful role model who led by example?', 'To what extent was Alexander the Great successful in military campaigns?', 'To what extent was Alexander the Great successful in resolving conflict?', 'To what extent were Alexander the Great’s actions motivated by status?'],
+    themesNote: 'For each question, write a one-sentence thesis. Then choose four scenes from his life that test it, with ancient evidence for each.',
+    papersNote: 'practise planning an answer to one from each year. Every question says “a significant classical figure”: yours is Alexander',
+    papers: [
+      { name: '2026', qs: ['Discuss the extent to which a significant classical figure’s reforms were met with resistance or acceptance.', 'Discuss the ways in which the character traits of a significant classical figure had an impact on the progression and/or outcome of a conflict.', 'Discuss the extent to which a significant classical figure led for the benefit of others rather than personal ambition.', 'Discuss the extent to which a significant classical figure acted in accordance with their society’s values and beliefs.'] },
+      { name: '2025', qs: ['Discuss the extent to which a significant classical figure’s leadership could be described as strategic.', 'Discuss the extent to which a significant classical figure’s status was challenged by others.', 'Discuss whether a change(s) introduced by a significant classical figure was for the better or for the worse.', 'Discuss how a significant classical figure’s reputation was impacted by their involvement in a conflict(s).'] },
+      { name: '2024', qs: ['In what ways did a conflict(s) involving a significant classical figure help or harm their relationship with an individual or group?', 'Discuss the extent to which a significant classical figure’s status was damaged by their own behaviour.', 'Discuss the impact that popular support had on a significant classical leader’s decisions and actions.', 'Discuss the extent to which an ideology held by a significant classical figure was unconventional or innovative.'] },
+      { name: '2022', qs: ['Discuss the extent to which a significant classical figure’s ideology gained them more enemies than allies.', 'Discuss the extent to which a significant classical figure successfully dealt with one or more challenges to their leadership.', 'Discuss the extent to which a significant classical figure used one or more relationships to bring about social and/or political change.', 'Discuss the extent to which conflict involving a significant classical figure was peacefully resolved.'] },
+      { name: '2021', qs: ['Discuss the extent to which a significant classical figure’s decisions and/or actions restricted the freedom of others.', 'Discuss the extent to which a significant classical figure took risks.', 'Discuss the extent to which a significant classical figure challenged established ideas and beliefs.', 'Discuss the extent to which the actions of a significant classical figure caused conflict.'] }
+    ]
+  },
   // Exam unit: no assessment Doc. The short questions live in the booklet pages (Coursework).
   sets: [
     { id: 's1', name: 'Alexander the Great exam', about: 'External exam (AS 91396): the impact of Alexander the Great (all three booklets).', assess: null, mcq: null, sa: [], dnd: null }

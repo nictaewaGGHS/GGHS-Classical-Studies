@@ -1,4 +1,4 @@
-// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page, card pictures, End of unit and the Year 11 and Year 12 assessments. ../Code.gs also has the class lists and gradebook, which
+// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page, card pictures, End of unit and the Year 11, 12 and 13 assessments. ../Code.gs also has the class lists and gradebook, which
 // are waiting for Nic. When ../Code.gs is deployed, delete this copy.
 // Stupid Pots: answers server (Google Apps Script; writes to the "Stupid Pots answers" Sheet)
 // Deploy > New deployment > Web app > Execute as: Me > Who has access: Anyone
@@ -38,15 +38,23 @@ const ASSESS = {
   'y12-dr': { course: 'Year 12', unit: 'Death of the Roman Republic', title: 'Death of the Roman Republic internal assessment', due: '' },
   // Year 13
   'y13-me': { course: 'Year 13', unit: 'Medusa', title: 'Medusa internal assessment', due: '' },
+  'y13-me2': { course: 'Year 13', unit: 'Medusa', part: 'assessment', title: 'Medusa assessment: lasting influences', due: '', tpl: '1ynGePQaLzCHKeaJtIoOIgJdg2omy4-gCMORj0ENmgDY' },
   'y13-ot': { course: 'Year 13', unit: 'Odyssey through Time', title: 'Odyssey through Time internal assessment', due: '' },
+  'y13-ot2': { course: 'Year 13', unit: 'Odyssey through Time', part: 'assessment', title: 'Odyssey through Time assessment: lasting influences', due: '', tpl: '1x-vIBQdqemViGmPw678TGY2FoHLhNQ5CkqUDbTQtVHI' },
   'y13-id': { course: 'Year 13', unit: 'Ideologies', title: 'Ideologies internal assessment', due: '' },
   // Ideologies topic options (test): one Doc per topic.
   'y13-id-pots': { course: 'Year 13', unit: 'Ideologies', part: 'Greek vase painting', title: 'Ideologies: Greek vase painting', due: '' },
+  'y13-id-pots2': { course: 'Year 13', unit: 'Ideologies', part: 'Greek vase painting', title: 'Ideologies: Greek vase painting', due: '', tpl: '1Df-OHfwlNINu-z9ZFno0qIjzylDjlTyDrGJrbygtgTU' },
   'y13-id-pompeii': { course: 'Year 13', unit: 'Ideologies', part: 'Pompeii', title: 'Ideologies: Pompeii', due: '' },
+  'y13-id-pompeii2': { course: 'Year 13', unit: 'Ideologies', part: 'Pompeii', title: 'Ideologies: Pompeii', due: '', tpl: '1H1xrm0B9QfkrDoGiTFjerrxGx-Oe9O8Y7xSesZYasC0' },
   'y13-id-ovid': { course: 'Year 13', unit: 'Ideologies', part: 'Ovid’s Metamorphoses', title: 'Ideologies: Ovid’s Metamorphoses', due: '' },
+  'y13-id-ovid2': { course: 'Year 13', unit: 'Ideologies', part: 'Ovid’s Metamorphoses', title: 'Ideologies: Ovid’s Metamorphoses', due: '', tpl: '1TaxPkApdI_yOZ2Zous5I9IQfl-CMdiWxSGT2GbmpGuk' },
   'y13-id-aristophanes': { course: 'Year 13', unit: 'Ideologies', part: 'Aristophanes', title: 'Ideologies: Aristophanes', due: '' },
+  'y13-id-aristophanes2': { course: 'Year 13', unit: 'Ideologies', part: 'Aristophanes', title: 'Ideologies: Aristophanes', due: '', tpl: '1-LdQBjfyjq3jjfBrl6-R-WvJ7-FXSyVj7yfaJLrT4Ho' },
   'y13-id-plato': { course: 'Year 13', unit: 'Ideologies', part: 'Plato', title: 'Ideologies: Plato', due: '' },
+  'y13-id-plato2': { course: 'Year 13', unit: 'Ideologies', part: 'Plato', title: 'Ideologies: Plato', due: '', tpl: '1d7QQCdIHr8fY-dLE1lFIKAxhMOWpvw9qqeKrymRXCDE' },
   'y13-id-greece': { course: 'Year 13', unit: 'Ideologies', part: 'Ancient Greece', title: 'Ideologies: Ancient Greece', due: '' },
+  'y13-id-greece2': { course: 'Year 13', unit: 'Ideologies', part: 'Ancient Greece', title: 'Ideologies: Ancient Greece', due: '', tpl: '1vKNcHLR5yPVf_u_lX4tiNqMoohsFmmryCN3EO-IacGg' },
   'y13-al': { course: 'Year 13', unit: 'Alexander the Great', title: 'Alexander the Great internal assessment', due: '' }
 };
 const YEARS = ['y11', 'y12', 'y13'];
@@ -59,7 +67,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11 and Year 12 assessments with tabs, Announcements, Feedback bank.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank.');
 }
 
 function doPost(e) {

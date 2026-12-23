@@ -23,7 +23,7 @@
   // Read the address: #overview, #t2, #t2/y11-rr or #y11-rr.
   function parse(h) {
     const m = /^t(\d)(?:\/(.+))?$/.exec(h);
-    if (m && m[2] && /\/(tasks|content|assessment|coursework)$/.test(m[2])) { const [id, pt] = m[2].split('/'); if (id in ui) part[id] = { assessment: 'tasks', coursework: 'content' }[pt] || pt; m[2] = id; }
+    if (m && m[2] && /\/(tasks|content|assessment|coursework)$/.test(m[2])) { const [id, pt] = m[2].split('/'); if (id in ui) part[id] = { assessment: C.units[ui[id]].options ? 'assess' : 'tasks', coursework: 'content' }[pt] || pt; m[2] = id; }
     if (m && TERMS.indexOf(+m[1]) >= 0) {
       const t = +m[1], list = tUnits(t), id = m[2] in ui && list.some(u => u.id === m[2]) ? m[2] : (lastUnit[t] || (list[0] && list[0].id) || '');
       return { term: t, cur: id || (openPick(t).length ? 'hub' : 'overview') };
@@ -131,7 +131,7 @@
   function cardTask(u) {
     const x = u.taskInfo; if (!x) return '';
     const G = ['Achieved', 'Merit', 'Excellence'], ps = a => a.map(p => `<p>${esc(p)}</p>`).join(''), ul = a => `<ul>${a.map(q => `<li>${esc(q)}</li>`).join('')}</ul>`;
-    const links = a => `<p class="tklinks">${a.map(url => { const pg = u.pages.find(p => p.url === url); return `<button class="pglink" data-url="${esc(url)}">Read ${esc(pg.name)}</button>`; }).join('')}</p>`;
+    const links = a => !a.length ? '' : `<p class="tklinks">${a.map(url => { const pg = u.pages.find(p => p.url === url); return `<button class="pglink" data-url="${esc(url)}">Read ${esc(pg.name)}</button>`; }).join('')}</p>`;
     const cols = a => `<div class="tkcols">${a.map((c, i) => `<section><h3>${G[i]}</h3>${c}</section>`).join('')}</div>`;
     const fold = (id, t, html) => `<details class="card tkfold" id="${id}"><summary>${t}</summary>${html}</details>`;
     // draft: words Claude wrote that Nic has not checked yet; a note at the top says so until that line is taken out of tasks.js.
@@ -147,12 +147,12 @@
         <div class="tkgrid">${st.parts.map(p => `<section><h3>${esc(p.name)}</h3>${p.about ? `<p>${esc(p.about)}</p>` : ''}${p.groups.map(([h, qs]) => (h ? `<p class="grp">${esc(h)}</p>` : '') + ul(qs)).join('')}${links(p.pages)}</section>`).join('')}</div>`).join('')}
         ${x.sources ? `<div class="tkbox"><h3>Key sources</h3>${ul(x.sources)}</div>` : ''}</section>
       ${fold('c-sched', 'Assessment schedule: how it is marked', cols(x.criteria.map((c, i) => `<p><b>${esc(c)}</b></p>` + x.schedule.map(r => ul(r[i])).join(''))))}
-      ${fold('c-exem', 'Exemplar: what each grade looks like', (x.exemplarNote ? `<p>${esc(x.exemplarNote)}</p>` : '') + cols(x.exemplar.map(ps)))}`;
+      ${x.exemplar ? fold('c-exem', 'Exemplar: what each grade looks like', (x.exemplarNote ? `<p>${esc(x.exemplarNote)}</p>` : '') + cols(x.exemplar.map(ps))) : ''}`;
   }
   // The exam's themes and past questions. Used by an exam unit, and by a unit with an optional exam.
   function examPapers(x) {
-    return `<p><b>The four themes</b></p><ul>${x.themes.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
-      <p style="margin-top:14px"><b>Past exam questions</b> (practise planning an answer to one from each paper)</p>
+    return `${(x.about || []).map(p => `<p>${esc(p)}</p>`).join('')}<p><b>${esc(x.themesName || 'The four themes')}</b></p>${x.themesNote ? `<p>${esc(x.themesNote)}</p>` : ''}<ul>${x.themes.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+      <p style="margin-top:14px"><b>Past exam questions</b> (${esc(x.papersNote || 'practise planning an answer to one from each paper')})</p>
       ${x.papers.map(p => `<details style="margin-top:6px"><summary>${esc(p.name)}</summary><ol>${p.qs.map(q => `<li>${esc(q)}</li>`).join('')}</ol></details>`).join('')}`;
   }
   // optExam: { from: a unit with examInfo, name, about }. An extra external exam that only some students sit, shown under the Doc.
@@ -544,12 +544,14 @@
     const topic = U.options && u && u.opt, pt = partOf(U);
     const own = !U.options && U.site, ptask = own && part[U.id] === 'tasks';
     $('unit').innerHTML = (U.options ? partTabs(U) : own ? pageTabs(U) : '') + (!u ? chooseHtml(U) : own ? (ptask ? cardTask(u) + cardDoc(u) + cardOptExam(u) : trackCard(u) + cardPage(u))
-      : !topic ? unitHtml(u) : pt === 'assess' ? trackCard(u) + cardMinis(u) + cardDoc(u) : endBits(u) + cardPage(u));
+      : !topic ? unitHtml(u) : pt === 'assess' ? cardTask(u) + cardDoc(u) + trackCard(u) + cardMinis(u) : endBits(u) + cardPage(u));
     $('unit').onclick = e => {
       if (e.target.id === 'todoc') { $('c-doc').scrollIntoView({ block: 'start' }); return; }
       const g = e.target.closest('#utabs button'); if (g) { go(g.dataset.go); return; }
       const p = e.target.closest('#ptabs button'); if (p) { part[U.id] = p.dataset.p; draw(); if (p.dataset.p === 'assess' && SP.user) loadPortal(); return; }
-      const n = e.target.closest('.pgnd,.pglink'); if (n) { localStorage.setItem(embKey(U), SITE_ROOT + U.site + n.dataset.url); if (part[U.id] === 'tasks') { part[U.id] = 'content'; draw(); if (n.classList.contains('pglink')) window.scrollTo(0, 0); } else { const f = $('eframe'); if (f) f.src = SITE_ROOT + U.site + n.dataset.url; } return; }
+      const n = e.target.closest('.pgnd,.pglink');
+      if (n && topic) { localStorage.setItem(embKey(u), SITE_ROOT + u.opt.site + n.dataset.url); part[U.id] = 'content'; draw(); window.scrollTo(0, 0); return; }
+      if (n) { localStorage.setItem(embKey(U), SITE_ROOT + U.site + n.dataset.url); if (part[U.id] === 'tasks') { part[U.id] = 'content'; draw(); if (n.classList.contains('pglink')) window.scrollTo(0, 0); } else { const f = $('eframe'); if (f) f.src = SITE_ROOT + U.site + n.dataset.url; } return; }
       const b = e.target.closest('.settabs button'); if (b && u) switchSet(u, b.closest('.settabs').dataset.kind, +b.dataset.s);
     };
     if (!u) { wireChoose(U); gbtn($('unit').querySelector('.gbtn')); return; }

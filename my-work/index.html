@@ -10,7 +10,7 @@
 <div id="out"><p class="empty">Sign in with your school account to see your work.</p></div>
 </main>
 <script>window.SP_MYWORK = './';</script>
-<script src="../courses.js?v=72"></script>
+<script src="../courses.js?v=73"></script>
 <script src="../stupid-pots/lms.js?v=10"></script>
 <script>
 (() => {
@@ -47,7 +47,7 @@
     const docCard = S => { const aid = S.assess, a = data.assess[aid], d = data.docs[aid];
       if (!a) return `<section class="card"><h2>Assessment</h2><p class="wait">This assessment isn’t set up yet.</p></section>`;
       return `<section class="card doc" data-aid="${esc(aid)}"><h2>${esc(a.title)}</h2>
-        <div class="row" style="margin-top:0">${status(d)}${a.due ? '<span class="msg">Due ' + esc(a.due) + '</span>' : ''}</div>${u.taskInfo ? `<p><a href="../${C.folder}/#t${u.terms[0]}/${u.id}/assessment">See the task, question prompts, schedule and exemplar</a></p>` : ''}
+        <div class="row" style="margin-top:0">${status(d)}${a.due ? '<span class="msg">Due ' + esc(a.due) + '</span>' : ''}</div>${u.taskInfo || (u.options || []).some(o => o.taskInfo && o.id === S.option) ? `<p><a href="../${C.folder}/#t${u.terms[0]}/${u.id}/assessment">See the task, question prompts, schedule and exemplar</a></p>` : ''}
         ${!d ? `<p>Your assessment is a Google Doc that your teacher owns. Create it once, then do all your work in it.</p><div class="row"><button class="btn alt mk">Create my Doc</button><span class="msg dm"></span></div>` :
           `<div class="row"><a class="btn alt" href="${esc(d.url)}" target="_blank" rel="noopener">Open my Doc</a>
              ${d.submitted ? '' : '<button class="btn sub">Submit (locks your Doc)</button>'}<span class="msg dm"></span></div>

@@ -2,6 +2,7 @@
 // table, on one page) and then a tab to work in for each part: for Roman Religion, Introduction and Characteristic 1, 2 and 3 (Nic's layout, 23 Dec 2026).
 // 1. From the repo root: node tools/assessment-doc.js units/y11-rr "Roman Religion assessment" > task.html
 //    Import that into Drive (GGHS Classics > Templates) as a Google Doc: it is the Task tab.
+//    For a unit with topics, name the topic too: 'units/y13-id#ovid'.
 // 2. node tools/assessment-doc.js units/y11-rr tabs   prints the Google Docs requests that name the Task tab, set the margins and add the work tabs.
 // 3. With the new tabs' ids: node tools/assessment-doc.js units/y11-rr fill id1 id2 ...   prints the requests that put the headings in.
 // Export it as a PDF to check that the Task tab is one page. If it isn't (Creation Myths), widen the table's columns, make its text 9 pt and its bullets'
@@ -9,7 +10,8 @@
 // Put the Doc's id in tpl: for that assessment in ASSESS (server/Code.gs). After that the Doc can be edited by hand: students' copies are made from it.
 const fs = require('fs'), vm = require('vm');
 const [folder, what, ...ids] = process.argv.slice(2);
-let x; vm.runInNewContext(fs.readFileSync(folder + '/tasks.js', 'utf8'), { courseUnit: (id, u) => { x = u.taskInfo; } });
+const [dir, topic] = folder.split('#');   // units/y13-id#ovid: a topic of a unit with options
+let x; vm.runInNewContext(fs.readFileSync(dir + '/tasks.js', 'utf8'), { courseUnit: (id, u) => { x = (topic ? u.options.find(o => o.id === topic) : u).taskInfo; } });
 const work = x.tabs, short = t => t.replace(/: \[.*$/, '');   // tabs: one line per work tab; a [part in brackets] is only in the heading
 const pt = magnitude => ({ magnitude, unit: 'PT' }), A4 = { width: pt(595.3), height: pt(841.9) };
 
@@ -22,7 +24,7 @@ if (what === 'tabs') {
 } else if (what === 'fill') {
   const color = (red, green, blue) => ({ color: { rgbColor: { red, green, blue } } }), reqs = [];
   work.forEach((title, i) => {
-    const tabId = ids[i], h = title + '\n', note = 'Copy the prompts you need from the Task tab and paste them here. Then write your answer.\n';
+    const tabId = ids[i], h = title + '\n', note = ((x.tabNotes || {})[title] || 'Copy the prompts you need from the Task tab and paste them here. Then write your answer.') + '\n';
     const a = { startIndex: 1, endIndex: 1 + h.length, tabId }, b = { startIndex: a.endIndex, endIndex: a.endIndex + note.length, tabId };
     reqs.push({ updateDocumentStyle: { documentStyle: { pageSize: A4 }, fields: 'pageSize', tabId } }, { insertText: { text: h + note + '\n', location: { index: 1, tabId } } },
       { updateParagraphStyle: { range: a, paragraphStyle: { namedStyleType: 'HEADING_1' }, fields: 'namedStyleType' } },
