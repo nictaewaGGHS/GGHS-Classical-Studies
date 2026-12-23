@@ -55,6 +55,7 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{border-bottom:1px
 .grp{font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#8a4a1a;margin:18px 0 4px}
 .ulist{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .ulist button{font:700 18px Arial,sans-serif;text-align:left;padding:14px 16px;border-radius:12px;border:2px solid #d9c9b0;background:#fff;cursor:pointer;color:#140e0b}
+.ulist button{display:flex;flex-direction:column;justify-content:flex-start}.ulist button .uabout{margin-top:8px;font-size:16px;line-height:1.45;color:#140e0b}
 .ulist button:hover{border-color:#cf7a3c}.ulist button span{display:block;font-weight:400;font-size:15px;color:#5a4636}
 /* drag and drop: match terms to meanings */
 .dnd .bank{display:flex;flex-wrap:wrap;gap:10px;min-height:52px;padding:10px;border:2px dashed #d9c9b0;border-radius:12px;margin:10px 0}

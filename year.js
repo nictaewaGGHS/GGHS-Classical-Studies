@@ -98,15 +98,38 @@
           : `<div class="game">🎲 ${esc(g.name)}<em>${esc(g.unit)} · Coming soon</em><span>${esc(g.about)}</span></div>`).join('')}</div>${all('All the other games, for every year.')}
       </section>`;
   }
+  // How the year is assessed: internals from each unit's (or topic's) taskInfo.standard, exams from the course's overview.
+  // Units that share a standard (Year 13's Term 1 choices) share a row.
+  function assessTable() {
+    const O = C.overview, rows = [];
+    const open = [].concat(...TERMS.map(t => openPick(t).map(p => p.units)));  // a choice not made yet: show all of its units
+    C.units.filter(u => vis().indexOf(u) >= 0 || [].concat(...open).indexOf(u.id) >= 0).forEach(u => {
+      const T = u.taskInfo || ((u.options || []).find(o => o.taskInfo) || {}).taskInfo, m = T && /^(.*?), version \d+: (.*) \((\d+) credits\)$/.exec(T.standard);
+      if (m) { const std = m[1] + ': ' + m[2], r = rows.find(x => x.std === std); if (r) r.names.push(u.name); else rows.push({ names: [u.name], std, credits: m[3], how: 'Internal' }); }
+      O.exams.filter(x => x.unit === u.id).forEach(x => rows.push({ names: [u.name], std: x.std, credits: x.credits, how: x.maybe ? 'Exam, if you are entered' : 'Exam' }));
+    });
+    return `<section class="card" id="c-year"><h2>How the year is assessed</h2>
+        <div style="overflow-x:auto"><table><thead><tr><th>Unit</th><th>Standard</th><th>Credits</th><th>How</th></tr></thead><tbody>
+        ${rows.map(r => `<tr><td><b>${r.names.map(esc).join('</b> or <b>')}</b></td><td>${esc(r.std)}</td><td>${esc(r.credits)}</td><td>${r.how}</td></tr>`).join('')}</tbody></table></div>
+        ${O.note ? `<p>${esc(O.note)}</p>` : ''}
+        <p>The task, the marking schedule and your Doc are on each unit’s Assessment tab. Past papers and essay plans for the exams are in the <a href="${window.SITE_ROOT}exam-room/">Exam room</a>.</p>
+      </section>`;
+  }
   function overview() {
-    return `<section class="card"><h2>${esc(C.title)} <span class="ph">Placeholder text</span></h2>
-        <p>${esc(C.overview)}</p>
+    const O = C.overview;
+    return `<section class="card"><h2>${esc(C.title)}</h2>
+        ${O.intro.map(p => `<p>${esc(p)}</p>`).join('')}
+        <h3>Big questions for the year</h3>
+        <ul>${O.questions.map(q => `<li>${esc(q)}</li>`).join('')}</ul>
+      </section>
+      <section class="card"><h2>Where we are up to</h2>
         <div class="path">${vis().map(u => { const st = unitDone(u) ? 'done' : state(u); return `<button class="nd ${st}" data-go="${u.id}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : esc(termLabel(u))}</small><b>${esc(u.name)}</b></button>`; }).join('')}</div>
         ${hereLine()}
       </section>
       ${games()}<section class="card"><h2>Units</h2>
-        <div class="ulist">${TERMS.map(t => openPick(t).map(p => `<button data-go="hub" class="pickme">${esc(p.name)}: choose yours<span>${esc(p.about || '')}</span></button>`).join('') + tUnits(t).filter(u => (u.terms || [])[0] === t).map(u => `<button data-go="${u.id}">${esc(u.name)}<span>${esc(termLabel(u))} · ${unitInfo(u)}</span></button>`).join('')).join('')}</div>
+        <div class="ulist">${TERMS.map(t => openPick(t).map(p => `<button data-go="hub" class="pickme">${esc(p.name)}: choose yours<span>${esc(p.about || '')}</span></button>`).join('') + tUnits(t).filter(u => (u.terms || [])[0] === t).map(u => `<button data-go="${u.id}">${esc(u.name)}<span>${esc(termLabel(u))} · ${unitInfo(u)}</span><span class="uabout">${esc(O.units[u.id] || '')}</span></button>`).join('')).join('')}</div>
       </section>
+      ${assessTable()}
       <section class="card"><h2>Your work and feedback</h2>
         <p>Your teacher’s marks and comments, your assessment Docs and your scores are all on My work.</p>
         <div class="row"><a class="btn alt" href="${MW}#${C.units[0].id}">Open My work</a></div>
