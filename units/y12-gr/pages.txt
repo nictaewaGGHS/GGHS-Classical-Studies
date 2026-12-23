@@ -77,12 +77,12 @@
 @minigame 2 | worship/#2 | Worship Me | You have decided that you are a goddess. Pick your spot and build your sanctuary.
 @minigame 3 | worship/#3 | Worship Me | Invent your cult. Choose your name, your title and your sacred animal, and design your statue.
 @minigame 4 | worship/#4 | Worship Me | Your first big sacrifice. Who gets the steak? (It isn’t you.)
-@minigame 5 | worship/#5 | Worship Me | Fake a miracle, with a ladder, a bucket of smoke and a talking animal.
+@minigame 5 | worship/#5 | Worship Me | Fake a miracle, with a ladder, a cloud and a talking animal.
 @minigame 6 | worship/#6 | Worship Me | Pull the lever on the Myth Machine, and find out if the Greeks were sillier than you.
 @minigame 7 | worship/#7 | Worship Me | It’s your birthday. Line up your procession, and think about where to put the bulls.
 @minigame 8 | worship/#8 | Worship Me | Guard the door of your Mysteries. There’s nothing inside, and nobody may say so.
-@minigame 9 | worship/#9 | Worship Me | Climb into somebody’s house at night, and meet the gods who live there already.
-@minigame 10 | worship/#10 | Worship Me | Zeus has noticed. Two experts, one for each theory, are all that you have.
+@minigame 9 | worship/#9 | Worship Me | You have broken into a house and knocked over all its gods. Put them back before breakfast.
+@minigame 10 | worship/#10 | Worship Me | The ghosts of your cultists have put you on trial. Two experts, one for each theory, are all that you have.
 
 @assessment The Assessment
 p Unit Standard 8990: Examine sociological theories, applied to ancient Greek religion.
