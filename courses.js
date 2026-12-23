@@ -145,7 +145,7 @@
         unit('y13-al', 'Alexander the Great', 'Alexander the Great', { terms: [3], assess: null, exam: true, folder: 'units/y13-al/', v: 5, blurb: 'Compulsory. Assessed in the external exam.' }),
         // Virgil is an optional extra beside Alexander (Nic, 24 Dec 2026). optional: true keeps it out of “Compulsory”, out of the next unit on the home page,
         // and out of who needs a hand on the teacher page until a student sends something from it.
-        unit('y13-vi', 'Virgil’s Aeneid', 'Virgil’s Aeneid', { terms: [3], assess: null, exam: true, optional: true, folder: 'units/y13-vi/', v: 1, blurb: 'Optional extra beside Alexander the Great, for the external exam (91394) and Scholarship.' })
+        unit('y13-vi', 'Virgil’s Aeneid', 'Virgil’s Aeneid', { terms: [3], assess: null, exam: true, optional: true, folder: 'units/y13-vi/', v: 2, blurb: 'Optional extra beside Alexander the Great, for the external exam (91394) and Scholarship.' })
       ]
     }
   };

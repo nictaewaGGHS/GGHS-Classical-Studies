@@ -1,5 +1,5 @@
 .lead{margin:0 0 14px;font:21px/1.5 Georgia,serif}
-.texts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 20px}
+.texts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:0 0 20px}
 .texts button{font:400 23px/1.2 Georgia,serif;text-align:left;padding:14px 16px;border-radius:12px;border:3px solid #d9c9b0;background:#fff;color:#140e0b;cursor:pointer}
 .texts button small{display:block;font:700 14px Arial,sans-serif;color:#8a4a1a;margin-bottom:3px}
 .texts button:hover{border-color:#cf7a3c}.texts button[aria-pressed=true]{background:#140e0b;border-color:#140e0b;color:#fffaf2}.texts button[aria-pressed=true] small{color:#e08a4c}

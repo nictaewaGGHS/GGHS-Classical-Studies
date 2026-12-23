@@ -33,6 +33,19 @@ window.EXAM_ROOM = {
       },
       checks: ['I answered every part of the question, and used its key words all the way through.', 'I explained why things happened and what they led to. I didn’t just tell the story.', 'Every paragraph has evidence from an ancient source, with its author named.', 'I said where a source might be biased, late or limited.', 'I linked my point to Roman society more widely, or to its long-term consequences.']
     },
+    '91394': {
+      name: 'AS 91394: Analyse ideas and values of the classical world', level: 'Level 3, 4 credits', words: [800, 900], pages: '5 to 6', about: 'a classical literary text',
+      themes: { L: 'Leadership', I: 'Identity', P: 'Power', V: 'Ideology and values' },
+      papers: {
+        2026: ['Discuss the extent to which one or more characters demonstrated leadership through speech rather than their actions.', 'Discuss the extent to which a relationship(s) reveals the flaws of one or more characters.', 'Discuss the ways in which one or more characters dealt with their own and/or another character’s suffering, and what this tells us about their identity.', 'Discuss the extent to which one or more characters was motivated by ethical duty. (Ethical duty: a responsibility that is based on ethics or principles of what is right.)'],
+        2025: ['Discuss the extent to which one or more characters used their power to restore peace and/or order in a time of crisis.', 'Discuss the extent to which one or more characters was a leader or a follower.', 'Discuss the ways in which the identity of one or more characters was shaped by a sense of duty and/or obligation to others.', 'Discuss the extent to which one or more character’s adherence to traditional beliefs and/or values was challenged by others.'],
+        2024: ['Discuss the extent to which leadership demonstrated by one or more characters reflected qualities valued by classical society.', 'Discuss the extent to which the power of one or more characters was enhanced or diminished by their friends and/or family. (Power means authority, status, or influence over others.)', 'Discuss the extent to which one or more characters failed in their responsibilities.', 'Discuss the extent to which the identity of one or more characters was strengthened by the challenges they faced.'],
+        2023: ['Discuss the extent to which one or more characters used their power to bring about positive change. (Power means authority, status, or influence over others.)', 'Discuss the extent to which leadership shown by one or more characters was ineffective.', 'Discuss the extent to which one or more characters were solely responsible for their own decisions and/or actions.', 'Discuss the extent to which one or more relationships between characters might be described as challenging.'],
+        2022: ['Discuss the extent to which one or more characters took responsibility for the welfare of members of their household and/or friends.', 'Discuss the extent to which one or more characters lived by the values and/or beliefs of their society.', 'Discuss the extent to which one or more relationships between characters might be described as unconventional or unique.', 'Discuss the extent to which the authority of one or more characters was challenged by others.'],
+        2021: ['Discuss the extent to which the identity of one or more characters was shaped by failure and/or success.', 'Discuss the extent to which the beliefs and/or viewpoints of one or more characters were challenged by those around them.', 'Discuss the extent to which a relationship(s) between characters can be described as tragic.', 'Discuss the extent to which one or more characters was a strong leader.']
+      },
+      checks: ['I answered every part of the question, and said how far I agree.', 'I analysed ideas and values. I didn’t just retell the story.', 'I used the whole poem, with at least one passage from Books 9 to 12.', 'Each paragraph has a short quote or a Latin term, and says how it proves my point.', 'I linked my point to Augustus’ Rome, and brought in a scholar or Homer.']
+    },
     '91396': {
       name: 'AS 91396: Analyse the impact of a significant historical figure on the classical world', level: 'Level 3, 6 credits', words: [800, 900], pages: '5 to 6', about: 'a historical figure of the classical world',
       themes: { S: 'Status', F: 'Conflict', L: 'Leadership', C: 'Change' },
@@ -280,6 +293,71 @@ window.EXAM_ROOM = {
             ['Challenges at court: trials and killings.', ['x14', 'x29', 'x19'], 'Philotas and Parmenion were gone within weeks. It worked, but it fed the hatred behind the pages’ plot.'],
             ['Challenges from the army: one loss, one win.', ['x23', 'x30', 'x27'], 'He had to turn back in India. By Opis he had 30,000 Persian replacements, so the men gave in first.']],
           wide: 'Macedonian kings ruled with the army’s consent. Follow how much Alexander still needed it by 324.', watch: 'Decide what successful means: did the challenge end, or did the reason for it go away?' }
+      ] },
+    // Virgil: an optional extra beside Alexander. Nic said yes to adding it, 24 Dec 2026.
+    { id: 'y13-vi', year: 'Year 13 (optional)', name: 'Virgil’s Aeneid', exam: '91394', unit: 'units/y13-vi/',
+      quotes: [
+        ['x1', '1-1', 'Virgil sums up his hero in the opening lines', '{exiled by fate}, first came from the coast of Troy to {Italy}', 'Aeneid 1.1–11', 'I'],
+        ['x2', '1-1', 'Virgil asks why Juno makes a good man suffer', 'Can there be such {anger} in the minds of the {gods}?', 'Aeneid 1.1–11', 'V'],
+        ['x3', '1-1', 'Jupiter’s promise to Rome', 'I’ve given them {empire without end}', 'Aeneid 1.278–96', 'PV'],
+        ['x4', '1-1', 'Aeneas in the storm, wishing he had died at Troy', 'three, four times {fortunate} were those who chanced to {die} in front of their father’s eyes', 'Aeneid 1.94–101', 'IL'],
+        ['x5', '1-1', 'Aeneas cheers up his men on the shore', 'perhaps one day you’ll even {delight in remembering} this', 'Aeneid 1.198–207', 'L'],
+        ['x6', '1-1', 'Dido welcomes the Trojans', 'Trojans and Tyrians will be treated by me {without distinction}', 'Aeneid 1.562–78', 'LP'],
+        ['x7', '1-2', 'Aeneas picks up his father', 'I will carry you on {my shoulders}: that task {won’t weigh} on me', 'Aeneid 2.707–11', 'VI'],
+        ['x8', '1-2', 'Creusa’s ghost tells Aeneas to let her go', 'This has not happened without the {divine will}', 'Aeneid 2.776–84', 'V'],
+        ['x9', '1-4', 'Virgil on Dido and the cave', 'she calls it {marriage}: and with that name disguises her {sin}', 'Aeneid 4.165–72', 'VI'],
+        ['x10', '1-4', 'Mercury tells Aeneas off in Carthage', 'Alas, {forgetful} of your {kingdom and fate}!', 'Aeneid 4.265–76', 'LV'],
+        ['x11', '1-4', 'Dido finds out that Aeneas is leaving', 'because of you all {shame} too is lost, the {reputation} I had', 'Aeneid 4.305–30', 'IP'],
+        ['x12', '1-4', 'Aeneas’ last words to Dido before he goes', 'I do not take course for {Italy} of my own {free will}', 'Aeneid 4.333–61', 'VI'],
+        ['x13', '1-4', 'Dido’s curse', 'Let there be no {love or treaties} between our peoples', 'Aeneid 4.621–9', 'P'],
+        ['x14', '2-1', 'Neptune’s price for a safe trip to Italy', '{one life} that will be given for {the many}', 'Aeneid 5.812–15', 'V'],
+        ['x15', '2-2', 'Aeneas meets Dido among the dead', 'I was {commanded by gods}, who drove me by their {decrees}', 'Aeneid 6.455–76', 'VI'],
+        ['x16', '2-2', 'Anchises tells Romans what their skill is', 'to {spare the conquered}, and {subdue the proud}', 'Aeneid 6.851–3', 'PLV'],
+        ['x17', '2-2', 'Anchises begs Caesar and Pompey to stop', 'never turn the powerful forces of your {country} on {itself}', 'Aeneid 6.832–5', 'PV'],
+        ['x18', '2-3', 'Juno can’t change fate, but she can make trouble', 'if I cannot sway the gods, I’ll {stir the Acheron}', 'Aeneid 7.310–18', 'P'],
+        ['x19', '2-3', 'Turnus after Allecto’s visit', 'desire for the sword raged in him, and the {accursed madness of war}', 'Aeneid 7.458–62', 'I'],
+        ['x20', '2-4', 'Aeneas picks up the shield', 'lifting to his shoulder the {glory} and the {destiny} of his heirs', 'Aeneid 8.729–31', 'IV'],
+        ['x21', '3-1', 'Turnus answers the omens', 'I have my own {counter destiny}, to root out the {guilty race}', 'Aeneid 9.133–9', 'LI'],
+        ['x22', '3-1', 'Why Turnus didn’t open the gates and win the war', '{rage} and insane desire for {slaughter} drove him', 'Aeneid 9.756–61', 'LI'],
+        ['x23', '3-2', 'Jupiter comforts Hercules before Pallas dies', 'virtue’s task is this, to {increase fame by deeds}', 'Aeneid 10.467–9', 'V'],
+        ['x24', '3-2', 'Aeneas kills a man who is begging for his life', 'bending the {suppliant’s} neck backwards, drove in his {sword} to the hilt', 'Aeneid 10.523–36', 'IV'],
+        ['x25', '3-3', 'The Latins ask to bury their dead, and Aeneas answers', 'I would gladly grant it to the {living} too', 'Aeneid 11.108–18', 'LP'],
+        ['x26', '3-3', 'A Greek enemy’s opinion of Aeneas', 'Aeneas was {first in virtue}', 'Aeneid 11.285–93', 'VI'],
+        ['x27', '3-4', 'Aeneas nearly spares Turnus', 'the words began to {move him} more deeply', 'Aeneid 12.938–52', 'V'],
+        ['x28', '3-4', 'Aeneas kills Turnus', '{burning with rage}, he buried his sword deep in Turnus’s breast', 'Aeneid 12.938–52', 'IV'],
+        ['x29', '1-2', 'King on what living through it costs', 'In the Aeneid, {survival} is psychically far more difficult than {dying}.', 'K. C. King, Ancient Epic, p. 153', 'I', 's'],
+        ['x30', '1-4', 'King on Virgil’s Dido', 'an {admirable woman} worthy of Aeneas’ love', 'K. C. King, Ancient Epic, p. 152', 'I', 's'],
+        ['x31', '2-5', 'Ross on whether Aeneas changes', 'Aeneas {does not develop} and change in the course of Virgil’s narrative', 'D. O. Ross, Virgil’s Aeneid, p. 28', 'I', 's'],
+        ['x32', '3-2', 'Ross on Aeneas’ killing spree in Book 10', 'a study in {pietas} totally {inverted}', 'D. O. Ross, Virgil’s Aeneid, p. 26', 'V', 's'],
+        ['x33', '3-4', 'King on the last scene', 'Virgil has made it impossible, however, to feel {happy} about Aeneas’ {choice}.', 'K. C. King, Ancient Epic, p. 166', 'V', 's'],
+        ['x34', '4-3', 'Ross on Dido’s chances', 'Dido doesn’t have a {chance}.', 'D. O. Ross, Virgil’s Aeneid, p. 70', 'P', 's'],
+        ['x35', '4-7', 'Moore on what Virgil thinks of Rome', 'contrasting its {noble ideals} with its {harsh reality}', 'Nicole Moore, “Subversive Interpretation in the Commissioned Epic”', 'PV', 's']
+      ],
+      plans: [
+        { y: 2026, n: 4, line: 'Aeneas is mostly driven by duty, and it costs him what he wants. But when Pallas dies, duty and revenge get so mixed up that he can’t tell them apart, and Virgil makes sure that we notice.',
+          paras: [
+            ['At Troy he learns that duty means living.', ['x7', 'x8', 'x29'], 'A Homeric hero could die for glory. Aeneas has to carry his father, his son and his gods out, and lose Creusa.'],
+            ['In Carthage duty hurts somebody else.', ['x10', 'x12', 'x15'], 'He obeys Jupiter, so he is acting from pietas. But he says himself that he was ordered to go, so ask whether obeying is the same as being ethical.'],
+            ['In the war, duty turns into fury.', ['x24', 'x32', 'x28'], 'He owes Evander and Pallas something. But Anchises told him to spare the conquered, and Turnus is on his knees.']],
+          wide: 'Pietas was a virtue that Augustus claimed for himself. A poem that shows what it costs is asking Rome a hard question.', watch: 'Pietas is close to ethical duty, but it isn’t the same. Say what you mean by each one.' },
+        { y: 2026, n: 1, line: 'Aeneas leads through speech when his people need hope or peace, but it is actions that decide things in this poem, and his last action goes against the words his father gave him.',
+          paras: [
+            ['His words hold the Trojans together.', ['x4', 'x5'], 'In the storm he wished that he was dead. On the shore he hides it and gives his men a future. That is leadership through speech.'],
+            ['His words offer peace, even in a war.', ['x25', 'x26'], 'He gives the Latins more than they ask for. Even Diomedes, who fought him at Troy, tells them to join him.'],
+            ['Actions still have the last word.', ['x7', 'x16', 'x28'], 'He leads out of Troy by carrying his father. At the end Turnus’ speech nearly works, and then the sword answers it.']],
+          wide: 'Romans expected a leader to speak well and to fight well. Compare Turnus, whose brave speech in Book 9 is followed by a rage that loses him the war.', watch: 'The question says rather than. You need to weigh speech against action, not write about one and then the other.' },
+        { y: 2023, n: 3, line: 'Nobody in the Aeneid acts completely alone, because the gods push everyone. But the gods mostly push people the way they were already leaning, so the characters still share the blame.',
+          paras: [
+            ['Dido is pushed by gods, and then she chooses.', ['x9', 'x34', 'x11'], 'Venus and Juno set her up. But Virgil also uses the word sin, and she knows what she has lost.'],
+            ['Turnus is pushed by Allecto, and then he carries on by himself.', ['x18', 'x19', 'x22'], 'The Fury starts his rage in Book 7. In Book 9 no god stops him opening the gates. His own rage does.'],
+            ['Aeneas says that the gods made him go, but nobody makes him kill Turnus.', ['x12', 'x27', 'x28'], 'He stops and he thinks. No god speaks. This is the decision that is most his own.']],
+          wide: 'Fate fixes where the story ends: Rome. It doesn’t fix how much people suffer on the way, and Juno says so herself in Book 7.', watch: 'Solely is the key word. Showing that a god was involved is not enough. Say how much was left for the human to decide.' },
+        { y: 2021, n: 3, line: 'The relationship between Dido and Aeneas is tragic to a great extent, because two good leaders are destroyed or damaged by something that neither of them started.',
+          paras: [
+            ['It starts with two people who are alike.', ['x6', 'x30'], 'Both are exiles who lead their people. She offers equality, so she has a long way to fall.'],
+            ['It ends in a clash between love and duty.', ['x10', 'x11', 'x12'], 'She loses her name and her future. He loses the choice. Neither of them can win.'],
+            ['The damage goes on after she dies.', ['x13', 'x15'], 'Her curse points to Hannibal and the wars with Carthage. In the Underworld she turns away, and it is Aeneas who weeps.']],
+          wide: 'Compare Aeneas and Pallas, which gives you a late book. That relationship kills Pallas, breaks Evander and leads straight to the death of Turnus.', watch: 'Tragic means more than sad. Use the idea of a good person brought down by a mistake, or by forces that are too big for them.' }
       ] }
   ]
 };

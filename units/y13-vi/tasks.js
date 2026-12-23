@@ -40,6 +40,7 @@ courseUnit('y13-vi', {
     { id: 'y13-vi-4-7', url: '4-7/', name: "4.7 What Scholars Argue" },
     { id: 'y13-vi-4-8', url: '4-8/', name: "4.8 Exam and Scholarship" }
   ],
+  examRoom: { id: 'y13-vi', std: 'AS 91394' },   // its external exam practice (exam-room/data.js)
   // What the Assessment tab shows: the standard, how to plan, and the past questions that are quoted in the booklets (from NZQA papers).
   examInfo: {
     about: ['This unit is an optional extra. It gets you ready for Achievement Standard 91394: Analyse ideas and values of the classical world (external, 4 credits). You write one essay about the Aeneid and support it with evidence from the poem.', 'It is also one of the topics you can use for Scholarship Classical Studies. In the 2026 Scholarship paper you wrote on two topics out of six, and then on sources about gods and mortals that you had not seen before. Section 4.8 shows you how.'],
