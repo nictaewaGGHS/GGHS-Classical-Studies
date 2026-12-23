@@ -69,3 +69,4 @@ dialog{max-width:min(1180px,94vw);max-height:90vh;background:#02171d;color:var(-
 @media(min-width:821px) and (max-width:1420px){.turn2{grid-template-columns:216px minmax(0,1fr)}.turn2 .tiles .tile{grid-template-columns:34px 1fr;gap:0 6px}.turn2 .tiles .tile img{width:34px;height:34px}.turn2 .tiles .tile b{font-size:14px;overflow-wrap:normal}}
 .com .tile:disabled{opacity:.6}
 .ans .btns .b:disabled{background:#0a1a1f;color:#9fb3b3;border:2px dashed #4b6466;cursor:not-allowed}
+@media(min-width:821px){#mine.many .card{zoom:.74}}@media(min-width:821px) and (max-height:800px){#stage .pool:has(>:nth-child(5)) .card{zoom:.68}}

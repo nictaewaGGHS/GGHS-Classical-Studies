@@ -8,12 +8,12 @@
      g.auto(p)          the move made for a player who runs out of time
      g.take()           what has happened since the last call, to show on screen (an event with "to" is for that player only)
    Moves: opening {claim}   your turn {play, target, give} (give: the god to swap, or the god to give up if a bluffed Hekate is not called)   answering {a:'pass'} {a:'block', god} {a:'call', on}
-          giving up a god {lose: position}   Apollo {take, give} or {take: -1} */
+          giving up a god {lose: position}   Apollo {take, give} or {take: -1}   Poseidon {give}, then {take: position in the whirlpool} */
 (root => {
   const GODS = {
     zeus: { n: 1, name: 'Zeus', title: 'God of thunder', power: 'Thunder strike', cost: 3, text: 'Pay 3 obols and assassinate a god.', aim: 1, kill: 1 },
     hera: { n: 2, name: 'Hera', title: 'Goddess of marriage', power: 'Wedding gift', text: 'Three random players each pay you 1 obol.', coins: 1 },
-    poseidon: { n: 3, name: 'Poseidon', title: 'God of the sea', power: 'Tidal wave', text: 'One player must return all their obols.', aim: 1, coins: 1 },
+    poseidon: { n: 3, name: 'Poseidon', title: 'God of the sea', power: 'Whirlpool', text: 'Throw in a god, with a random one from each player. Take one back.' },
     hades: { n: 4, name: 'Hades', title: 'God of the underworld', power: 'Katabasis', cost: 2, text: 'Pay 2 obols to swap a fallen god for a new one. This Hades then leaves the game.' },
     apollo: { n: 5, name: 'Apollo', title: 'God of prophecy', power: 'Consult the oracle', text: 'Look at the top two cards of the deck. You may swap one.' },
     athena: { n: 6, name: 'Athena', title: 'Goddess of wisdom', power: 'Strategic planning', cost: 2, text: 'Block only: pay 2 obols to send Zeus or Ares on to a random other player.', guard: 1 },
@@ -89,10 +89,10 @@
       if ((c.cost || 0) > me.obols) return `Costs ${c.cost} obols`;
       if (id === 'hades' && !me.down.length) return 'None of your gods have fallen';
       if (id === 'hekate' && me.hand.length < 2) return 'Not with your last god';
-      if (['hera', 'poseidon', 'artemis', 'aphrodite'].includes(id) && !others(p).some(i => P[i].obols)) return 'Nobody has any obols';
+      if (['hera', 'artemis', 'aphrodite'].includes(id) && !others(p).some(i => P[i].obols)) return 'Nobody has any obols';
       return '';
     }
-    const targets = (p, id) => !card(id).aim ? [] : others(p).filter(i => !['poseidon', 'artemis', 'aphrodite'].includes(id) || P[i].obols);
+    const targets = (p, id) => !card(id).aim ? [] : others(p).filter(i => !['artemis', 'aphrodite'].includes(id) || P[i].obols);
 
     /* The opening: everyone claims a god at once and the lowest number leads. */
     function leaders() {
@@ -197,6 +197,7 @@
           const got = draw(); me.hand.push(got); me.claims = [];
           say('risen', { p: a.by, god: back, away: !s.gods.includes(back), left: s.left.hades }); swaps.forEach(x => say('hadesLeft', x)); say('drew', { p: a.by, god: got, to: a.by });
         }
+        if (a.god === 'poseidon') { say('stirs', { p: a.by }); wait('throw', [a.by]); }
         if (a.god === 'apollo') { say('looks', { p: a.by }); wait('apollo', [a.by]); }
       }
     }
@@ -212,7 +213,7 @@
       if (you.out) return;
       if (GODS[a.god].kill) return s.todo.unshift({ t: 'lose', p, why: 'killed', by: a.by });
       if (a.god === 'hermes') { you.skip = true; return say('skip', { p, by: a.by }); }
-      if (a.god === 'poseidon' || a.god === 'artemis') { const n = a.god === 'artemis' ? Math.min(3, you.obols) : you.obols; you.obols -= n; say('destroyed', { p, n, god: a.god }); return; }   // back to the bank, nobody gets them
+      if (a.god === 'artemis') { const n = Math.min(3, you.obols); you.obols -= n; say('destroyed', { p, n, god: a.god }); return; }   // back to the bank, nobody gets them
       if (me.out) return;
       const n = Math.min(you.obols, a.god === 'aphrodite' ? 2 : 1);
       you.obols -= n; me.obols += n; say('paid', { p, by: a.by, n });
@@ -320,6 +321,18 @@
           if (!P[p].hand[m.lose]) return false;
           drop(p, m.lose); run(); return true;
         }
+        case 'throw': {   // gods stay in their hands, marked, until the whirlpool stops
+          if (!P[p].hand[m.give]) return false;
+          s.pool = shuffle(alive().map(i => ({ p: i, at: i === p ? m.give : int(P[i].hand.length) }))); s.pool.forEach(x => { x.god = P[x.p].hand[x.at]; });
+          say('whirl', { p }); wait('pick', [p]); return true;
+        }
+        case 'pick': {
+          const pool = s.pool, mine = pool.findIndex(x => x.p === p); if (!pool[m.take]) return false;
+          const rest = pool.map(x => x.god), got = rest.splice(m.take, 1)[0]; shuffle(rest);
+          s.pool = null; s.wait = []; say('whirled', { p });
+          pool.forEach((x, i) => { const g = i === mine ? got : rest.pop(); P[x.p].hand[x.at] = g; changed(x.p); say('whirlGot', { to: x.p, gave: x.god, got: g }); });
+          run(); return true;
+        }
         case 'apollo': {
           const top = s.deck.slice(0, 2);
           if (m.take >= 0) {
@@ -338,6 +351,8 @@
         case 'open': return { claim: P[p].hand.find(g => g !== s.open.used[p]) || s.gods.find(g => g !== s.open.used[p]) };
         case 'turn': return s.forced ? { play: s.forced, target: targets(p, s.forced)[0], give: 0 } : { play: 'sacrifice' };
         case 'lose': return { lose: Math.floor(Math.random() * P[p].hand.length) };
+        case 'throw': return { give: 0 };
+        case 'pick': return { take: 0 };
         case 'apollo': return { take: -1 };
         default: return { a: 'pass' };
       }
@@ -358,6 +373,7 @@
         if (s.phase === 'respond') { y.pass = true; y.call = a.proven ? [] : [a.by]; y.block = a.targets.includes(p) ? blocks(p, a.god) : []; y.poor = a.targets.includes(p) && guards(a.god).length > y.block.length; }
         if (s.phase === 'blockCall') { y.pass = true; y.call = [a.block.p]; }
         if (s.phase === 'redirect') { y.pass = true; y.block = blocks(p, a.god).filter(g => g === 'athena'); y.poor = s.gods.includes('athena') && !y.block.length; }
+        if (s.phase === 'pick') { y.pool = s.pool.map(x => x.god); y.mine = s.pool.findIndex(x => x.p === p); }
         if (s.phase === 'apollo') y.top = s.deck.slice(0, 2);
       }
       return v;

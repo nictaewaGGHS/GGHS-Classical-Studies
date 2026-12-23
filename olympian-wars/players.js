@@ -58,6 +58,8 @@
       let worst = 0, lo = 99; v.hand.forEach((g, i) => { const k = KEEP[g] + rnd() * 1.5 - (me.shown.includes(g) ? 1 : 0) - (v.hand.indexOf(g) !== i ? 2 : 0); if (k < lo) { lo = k; worst = i; } });
       return { lose: worst };
     }
+    if (v.phase === 'throw') { let give = 0; v.hand.forEach((g, i) => { if (KEEP[g] < KEEP[v.hand[give]]) give = i; }); return { give }; }
+    if (v.phase === 'pick') { let take = 0; c.pool.forEach((g, i) => { if (KEEP[g] > KEEP[c.pool[take]]) take = i; }); return { take }; }
     if (v.phase === 'apollo') {
       let give = 0; v.hand.forEach((g, i) => { if (KEEP[g] < KEEP[v.hand[give]]) give = i; });
       let take = 0; c.top.forEach((g, i) => { if (KEEP[g] > KEEP[c.top[take]]) take = i; });
@@ -77,7 +79,7 @@
           case 'hera': return 1.8 * Math.min(3, foes.filter(i => v.players[i].obols).length);
           case 'aphrodite': return 2.4 * Math.min(2, rich);
           case 'artemis': return rich >= 2 ? 1 + Math.min(3, rich) * .8 : .5;
-          case 'poseidon': return rich >= 3 ? 1 + rich * .8 : .5;
+          case 'poseidon': return 2.7 + .8 * (5.4 + .4 * foes.length - Math.min(...v.hand.map(g => KEEP[g])));   // worst god out, best of the whirlpool back
           case 'dionysus': return 3;
           case 'apollo': return 3.2;
           case 'hermes': return 2.8;
@@ -100,14 +102,14 @@
           if (id === 'wrath') sc += 6 * late;
           if (id === 'zeus' || id === 'ares') sc -= 3 * late;   // these get blocked, and the obols are needed
           if (me.obols < 5 && (id === 'sacrifice' || (id === 'demeter' && !lie))) sc += 3 * late;
-          if (id === 'hades') sc -= 4 * late; if (id === 'poseidon' || id === 'artemis') sc -= 3 * late;
+          if (id === 'hades') sc -= 4 * late; if (id === 'artemis' || id === 'poseidon') sc -= 3 * late;
         }
         sc += (rnd() - .5) * 3.4;
         if (sc > top) { top = sc; best = id; }
       });
       best = best || 'sacrifice';
       const t = c.play[best].targets, m = { play: best };
-      if (t.length) m.target = victim(v, t, rnd, ['poseidon', 'artemis', 'aphrodite'].includes(best) ? x => x.obols : x => strength(x));
+      if (t.length) m.target = victim(v, t, rnd, ['artemis', 'aphrodite'].includes(best) ? x => x.obols : x => strength(x));
       if (best === 'offering' || best === 'hekate') { m.give = 0; v.hand.forEach((g, i) => { if (KEEP[g] < KEEP[v.hand[m.give]]) m.give = i; }); }
       return m;
     }
@@ -126,7 +128,7 @@
       if (truth.length) return { a: 'block', god: truth.includes('athena') && deadly && a.god !== 'zeus' && truth.length > 1 ? truth.find(g => g !== 'athena') : truth[0] };
       if (w.lie) {
         const opts = c.block.map(g => ({ g, d: danger(g) })).filter(x => x.d < 1).sort((x, y) => x.d - y.d);
-        const loss = deadly ? .75 : a.god === 'poseidon' ? .09 * me.obols : a.god === 'artemis' ? .09 * Math.min(3, me.obols) : a.god === 'aphrodite' ? .28 : a.god === 'hermes' ? .12 : .14;
+        const loss = deadly ? .75 : a.god === 'artemis' ? .09 * Math.min(3, me.obols) : a.god === 'aphrodite' ? .28 : a.god === 'hermes' ? .12 : .14;
         if (opts.length && rnd() < loss * w.lie * (1 - opts[0].d * .6) * (last && !deadly ? .4 : 1)) return { a: 'block', god: opts[0].g };
       }
     }
