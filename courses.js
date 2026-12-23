@@ -84,17 +84,17 @@
       ],
       units: [
         // Roman Society is a folder unit (booklet pages + assessment Doc): see units/y11-rs/.
-        unit('y11-rs', 'Roman Society', 'Social Life', { terms: [1], folder: 'units/y11-rs/', v: 3 }),
+        unit('y11-rs', 'Roman Society', 'Social Life', { terms: [1], folder: 'units/y11-rs/', v: 4 }),
         // Spartan Society is a folder unit (booklet pages + assessment Doc): see units/y11-ss/.
-        unit('y11-ss', 'Spartan Society', 'Social Life', { terms: [1], folder: 'units/y11-ss/', v: 3 }),
+        unit('y11-ss', 'Spartan Society', 'Social Life', { terms: [1], folder: 'units/y11-ss/', v: 4 }),
         // Roman Religion is a folder unit: its unit page and task list live in units/y11-rr/.
-        unit('y11-rr', 'Roman Religion', 'Beliefs', { terms: [2], folder: 'units/y11-rr/', v: 8 }),
+        unit('y11-rr', 'Roman Religion', 'Beliefs', { terms: [2], folder: 'units/y11-rr/', v: 9 }),
         // Creation Myths is a folder unit (booklet pages + assessment Doc): see units/y11-cm/.
-        unit('y11-cm', 'Creation Myth', 'Beliefs', { terms: [2], folder: 'units/y11-cm/', v: 3 }),
+        unit('y11-cm', 'Creation Myth', 'Beliefs', { terms: [2], folder: 'units/y11-cm/', v: 4 }),
         // Argonautika is a folder unit (booklet pages; exam unit, so no assessment Doc): see units/y11-ar/.
         unit('y11-ar', 'Argonautika', 'Myth', { terms: [3], assess: null, exam: true, folder: 'units/y11-ar/', v: 3 }),
         // Gender and Myth is a folder unit (booklet pages + assessment Doc): see units/y11-gm/.
-        unit('y11-gm', 'Gender and Myth', 'Myth', { terms: [3], folder: 'units/y11-gm/', v: 3 })
+        unit('y11-gm', 'Gender and Myth', 'Myth', { terms: [3], folder: 'units/y11-gm/', v: 4 })
       ]
     },
     y12: {
