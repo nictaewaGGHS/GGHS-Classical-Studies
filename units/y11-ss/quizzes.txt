@@ -1,0 +1,20 @@
+# Topic quizzes: the way up this unit's badge ladder (units/topic-quiz.js). One line for each quiz, in order:
+# @topic name | first section to last section     @final name = the last quiz, drawn from the whole unit
+# There must be exactly one quiz for each step up the ladder. Then extra questions, only used here, under === section:
+# quiz question | right answer | wrong ;; wrong ;; wrong | why it is right (for the teacher) | part of the page to read again
+# A topic also uses the practice quiz questions of its sections (practice.txt). Keep at least 13 in a topic, so a second try is different.
+
+@topic Spartan classes | 1.1 to 1.3
+@topic Boys and the agoge | 2.1 to 2.2
+@topic Dining and bravery | 2.3 to 2.4
+@topic Training, image and deceit | 2.5 to 2.7
+@topic Spartan women and girls | 3.1 to 3.2
+@topic Spartan mothers | 3.3 to 3.4
+@final All of Spartan society
+
+=== 3.3
+quiz How many jumps did the girl in the bibasis inscription do? | A thousand | Ten ;; A hundred ;; Five hundred | It was “the most ever done”. | Lampito and the bibasis
+quiz What did the bibasis dancers have to touch with their feet? | Their buttocks | The ceiling ;; Their partner’s hands ;; Their own heads | The jumps were counted and prizes were given. | Lampito and the bibasis
+
+=== 3.4
+quiz What did Gyrtias say when she heard that Acrotatus had died? | It was better than living as a coward | She would never forgive Sparta ;; She wished he had run away ;; She wanted another son | She was pleased that he died in a manner worthy of his country. | Good Spartan Mothers

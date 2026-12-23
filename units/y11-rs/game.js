@@ -1,11 +1,9 @@
 /* Roman Society (Year 11): "Dignitas" game. SAMPLE, Dec 2026.
-   Students earn dignitas for their work on the booklet pages and climb from slave (servus) through freedperson,
-   plebeian, equestrian and patrician, then up the cursus honorum. Each rank shows a weekly food bill in sesterces and its
-   meals, and joke marriage prospects turn up as they rise.
-   Everything is worked out on the page from the student's own work (one SP.portal() call, the same one the checklist uses):
-     each booklet page sent 10 · each page with its self-check ticks saved 5 (never the teacher's marking: Nic, 22 Dec)
-     assessment Doc opened 20 · assessment Doc handed in 100 · plus a small bonus for each marriage choice.
-   No server change: marriage choices are saved on this device only (localStorage, per signed-in student).
+   Students pass topic quizzes (units/topic-quiz.js, quizzes.txt: 8 out of 10) and climb one rank each time, from slave (servus) through
+   freedperson, plebeian, equestrian and patrician, then up the cursus honorum. That is the only way up (Nic, 23 Dec 2026): nine quizzes,
+   nine steps. Each rank shows a weekly food bill in sesterces and its meals, and joke marriage prospects turn up as they rise.
+   Dignitas = 50 for each quiz passed + the bonus of each husband. The husbands never change the rank.
+   Marriage choices are saved on this device only (localStorage, per signed-in student).
    Loaded on every Roman Society page by tools/unit-pages/build.py (because this file exists), and by dignitas/index.html. */
 (() => {
   const UNIT = 'y11-rs', $ = id => document.getElementById(id);
@@ -16,25 +14,25 @@
   // week: a rough weekly food bill in sesterces (HS). foods: what you would get. Prices are a rough guide from Pompeii around AD 79
   // (1 sesterce = 4 asses; wheat about 3 sesterces a modius) and from Cato, Plutarch and Suetonius (src).
   const RANKS = [
-    { id: 'servus', name: 'Serva', en: 'slave', at: 0, sym: '⛓', about: 'You belong to a master and have no rights of your own. Save your peculium (your own money) and serve well: freedom may be the reward (3.1–3.3).',
+    { id: 'servus', name: 'Serva', en: 'slave', sym: '⛓', about: 'You belong to a master and have no rights of your own. Save your peculium (your own money) and serve well: freedom may be the reward (3.1–3.3).',
       week: 'about 3 sesterces a week', foods: ['Wheat ration (about 4 modii a month)', 'Puls (wheat porridge)', 'Windfall olives', 'Fish-pickle dregs', 'Salt', 'Sour wine (lora)'], src: 'Cato, On Agriculture 56–58' },
-    { id: 'libertus', name: 'Liberta', en: 'freedwoman', at: 45, sym: '✦', about: 'Manumitted! Freedpersons could not stand for office or join the equestrian or senatorial orders, and your old master is now your patron: you owe him obsequium and operae (4.1).',
+    { id: 'libertus', name: 'Liberta', en: 'freedwoman', sym: '✦', about: 'Manumitted! Freedpersons could not stand for office or join the equestrian or senatorial orders, and your old master is now your patron: you owe him obsequium and operae (4.1).',
       week: 'about 8 sesterces a week', foods: ['Bakery loaf (2 asses)', 'Lentils', 'Chickpeas', 'Onions', 'Cheap wine from the bar (1 as a cup)'], src: 'Pompeii bar notice' },
-    { id: 'plebeius', name: 'Plebeia', en: 'free-born citizen', at: 90, sym: 'P', about: 'The stain of slavery lasted only one generation. Your family’s next generation is born free: citizens who owe the patron nothing and can run for office (4.1).',
+    { id: 'plebeius', name: 'Plebeia', en: 'free-born citizen', sym: 'P', about: 'The stain of slavery lasted only one generation. Your family’s next generation is born free: citizens who owe the patron nothing and can run for office (4.1).',
       week: 'about 10 sesterces a week', foods: ['Free grain from the state dole (it goes to the men of the family)', 'Puls (wheat porridge)', 'Cabbage', 'Garlic and onions', 'Cheese', 'Pork sausage (festivals only)'] },
-    { id: 'eques', name: 'Eques', en: 'equestrian', at: 135, sym: '♘', about: 'Your family has land or income worth 400,000 sesterces. You wear the narrow purple stripe and can grow rich in business (2.3).',
+    { id: 'eques', name: 'Eques', en: 'equestrian', sym: '♘', about: 'Your family has land or income worth 400,000 sesterces. You wear the narrow purple stripe and can grow rich in business (2.3).',
       week: 'about 100 sesterces a week', foods: ['Fresh fish', 'Roast pork', 'White bread', 'Figs and honey', 'Garum (fish sauce)', 'Falernian wine (4 asses a cup)'], src: 'Pompeii bar notice' },
-    { id: 'patricius', name: 'Patricia', en: 'patrician', at: 180, sym: '❦', about: 'Patricians were born, not made. But emperors such as Augustus and Claudius could raise a family to patrician rank, so the emperor has done you a favour (2.1).',
+    { id: 'patricius', name: 'Patricia', en: 'patrician', sym: '❦', about: 'Patricians were born, not made. But emperors such as Augustus and Claudius could raise a family to patrician rank, so the emperor has done you a favour (2.1).',
       week: 'about 300 sesterces a week', foods: ['Eggs to start', 'Honeyed dormice', 'Sow’s udder', 'Roast hare', 'Stuffed dates', 'Apples to finish'], src: '“From the egg to the apples” (Horace)' },
-    { id: 'quaestor', name: 'Quaestor', en: 'first office', at: 225, sym: 'Q', about: 'First step on the cursus honorum: one of 20 quaestors who look after Rome’s money, with automatic entry to the Senate (2.2).',
+    { id: 'quaestor', name: 'Quaestor', en: 'first office', sym: 'Q', about: 'First step on the cursus honorum: one of 20 quaestors who look after Rome’s money, with automatic entry to the Senate (2.2).',
       week: 'about 500 sesterces a week', foods: ['Roast boar', 'Stuffed thrushes', 'Sea bream', 'Honey cakes', 'Plenty extra for your clients (2.4)'] },
-    { id: 'aedile', name: 'Aedile', en: 'second office', at: 270, sym: 'A', about: 'One of 4 aediles: law and order in the city, the markets and the games. Good games win votes (2.2).',
+    { id: 'aedile', name: 'Aedile', en: 'second office', sym: 'A', about: 'One of 4 aediles: law and order in the city, the markets and the games. Good games win votes (2.2).',
       week: 'about 1,000 sesterces a week', foods: ['A public feast for your games', 'Roast ox for the crowd', 'Free wine for voters', 'The bakers’ best loaves (you inspect their scales)'] },
-    { id: 'praetor', name: 'Praetor', en: 'third office', at: 315, sym: '⚖', about: 'One of 8 praetors: you run the courts and can command a small army (2.2).',
+    { id: 'praetor', name: 'Praetor', en: 'third office', sym: '⚖', about: 'One of 8 praetors: you run the courts and can command a small army (2.2).',
       week: 'about 2,000 sesterces a week', foods: ['Oysters from the Lucrine lake', 'Sea urchins', 'Roast peacock', 'Snow-chilled wine', 'Falernian older than your slaves'] },
-    { id: 'consul', name: 'Consul', en: 'highest office', at: 350, sym: 'C', about: 'One of the 2 consuls of the year: you command Rome’s armies. A novus homo who gets here is rare indeed (2.2).',
+    { id: 'consul', name: 'Consul', en: 'highest office', sym: 'C', about: 'One of the 2 consuls of the year: you command Rome’s armies. A novus homo who gets here is rare indeed (2.2).',
       week: 'about 5,000 sesterces a week', foods: ['Pike livers', 'Pheasant brains', 'Peacock brains', 'Flamingo tongues', 'Lamprey milt'], src: 'the emperor Vitellius’ favourite dish (Suetonius, Vitellius 13)' },
-    { id: 'proconsul', name: 'Proconsul', en: 'governor', at: 450, sym: '♛', about: 'Sent out to govern a province, sometimes with a large army. The top of the ladder, and your family’s dignitas is secure (2.2).',
+    { id: 'proconsul', name: 'Proconsul', en: 'governor', sym: '♛', about: 'Sent out to govern a province, sometimes with a large army. The top of the ladder, and your family’s dignitas is secure (2.2).',
       week: 'about 200,000 sesterces a dinner', foods: ['Whatever you like', 'Fish from your own fish ponds', 'Exotic birds', 'A dinner in your “Apollo room”'], src: 'Lucullus’ Apollo-room dinner cost 50,000 drachmas, about 200,000 sesterces (Plutarch, Lucullus 41)' }
   ];
   // Marriage prospects: a joke detail (the players are girls, so every prospect is a man). Each set opens at a rank.
@@ -124,8 +122,9 @@
   const husBtn = (pk, href, small) => { const h = husband(pk);
     return h ? `<a class="dg-hus${small ? ' sm' : ''}" href="${href}#dg-${h.m.id}" title="See your husband"><span class="bz">${bust(h.o.bust, small ? 34 : 54)}</span><span>💍 ${small ? '' : 'Current husband: '}<b>${esc(h.o.name)}</b>${small ? '' : `<br><small>${esc(h.o.label)}</small>`}</span></a>`
       : `<a class="dg-hus none${small ? ' sm' : ''}" href="${href}#dg-marry"><span>💍 No husband yet</span></a>`; };
-  const rankAt = d => RANKS.reduce((r, x) => d >= x.at ? x : r, RANKS[0]);
-  let preview = null;  // "Try it" slider on the dignitas page: a pretend total, so anyone (the teacher too) can see every rank
+  const TQ = window.TQ, TOP = RANKS.length - 1, EACH = 50;   // dignitas for each topic quiz passed
+  const rankAt = n => RANKS[Math.min(n, TOP)];
+  let preview = null;  // "Try it" slider on the dignitas page: a pretend number of quizzes passed, so anyone (the teacher too) can see every rank
   const KEY = () => 'dg_' + UNIT + '_' + (preview != null ? 'try' : ((window.SP && SP.who && SP.who()) || 'guest'));
   // Try it choices are kept in memory only, so every visit (and "Back to my real dignitas") starts with a fresh deal.
   let tryPicks = {};
@@ -135,20 +134,13 @@
 
   // ---- dignitas from the student's work in this unit
   function score(j) {
-    const subs = (j.subs || []).filter(x => x.task === 'Page answers' && String(x.page).indexOf(UNIT + '-') === 0);
-    const pages = {};
-    subs.forEach(x => { const p = pages[x.page] || (pages[x.page] = {}); p.sent = 1; if (x.mark || x.comment) p.marked = 1; if (x.self) p.self = 1; });
-    const ps = Object.values(pages), D = Object.keys(j.docs || {}).filter(k => /^y11-rs\d*$/.test(k)).map(k => j.docs[k]),   // the Doc's id gains a number when its template changes (y11-rs2)
-      doc = { id: D.some(d => d.id), submitted: D.some(d => d.submitted) };
-    const parts = [
-      { what: 'Booklet pages sent', n: ps.length, each: 10 },
-      { what: 'Self-checks ticked', n: ps.filter(p => p.self).length, each: 5 },
-      { what: 'Assessment Doc opened', n: doc.id ? 1 : 0, each: 20 },
-      { what: 'Assessment Doc handed in', n: doc.submitted ? 1 : 0, each: 100 }
-    ];
-    const pk = picks();
+    const res = TQ.results(UNIT, j), n = Math.min(TOP, TQ.passed(res));
+    return Object.assign(sums(n, 'Topic quizzes passed'), { res });
+  }
+  function sums(n, what) {
+    const parts = [{ what, n, each: EACH }], pk = picks();
     MARRY.forEach(m => { const o = m.opts.find(o => o.id === pk[m.id]); if (o) parts.push({ what: 'Marriage: ' + o.label, n: 1, each: o.bonus }); });
-    return { parts, total: parts.reduce((a, p) => a + p.n * p.each, 0), sent: ps.length };
+    return { parts, passed: n, res: [], total: parts.reduce((a, p) => a + p.n * p.each, 0) };
   }
 
   // ---- look
@@ -203,19 +195,19 @@
     el.innerHTML = `<span class="dg-s" aria-hidden="true">⛓</span><span><b>Dignitas</b> · a game for this unit<br><span style="font-size:14px;opacity:.85">${esc(t)}</span></span><span class="dg-bar" aria-hidden="true"><i style="width:0"></i></span><a class="dg-hus none sm" href="${root}dignitas/#dg-marry"><span>💍 No husband yet</span></a><a href="${root}dignitas/">See the game →</a>`; }
   function strip(s) {
     const el = stripEl(); if (!el) return;
-    const r = rankAt(s.total), nx = RANKS[RANKS.indexOf(r) + 1];
-    const pct = nx ? Math.round(100 * (s.total - r.at) / (nx.at - r.at)) : 100;
+    const r = rankAt(s.passed), nx = RANKS[RANKS.indexOf(r) + 1];
+    const pct = Math.round(100 * s.passed / TOP);
     const open = MARRY.filter(m => RANKS.findIndex(x => x.id === m.at) <= RANKS.indexOf(r) && !picks()[m.id]).length;
     el.innerHTML = `<span class="dg-s" aria-hidden="true">${esc(r.sym)}</span><span>Dignitas <b>${s.total}</b> · you are ${/^[AEIOU]/.test(r.name) ? 'an' : 'a'} <b>${esc(r.name)}</b> (${esc(r.en)})`
-      + `<br><span style="font-size:14px;opacity:.85">Food costs ${esc(r.week)}` + (nx ? ` · ${nx.at - s.total} more dignitas to ${esc(nx.name)}` : '') + `</span></span>`
+      + `<br><span style="font-size:14px;opacity:.85">Food costs ${esc(r.week)}` + (nx ? ` · next: topic quiz ${s.passed + 1}${window.UP && UP.topics ? ', ' + esc(UP.topics[s.passed]) : ''}` : '') + `</span></span>`
       + `<span class="dg-bar" aria-hidden="true"><i style="width:${pct}%"></i></span>`
       + (RANKS.indexOf(r) > 0 ? husBtn(picks(), root + 'dignitas/', true) : `<a class="dg-hus none sm" href="${root}dignitas/#dg-marry"><span>💍 No husband: a slave cannot marry</span></a>`)
-      + `<a href="${root}dignitas/">${open ? 'A marriage prospect is waiting →' : 'My path →'}</a>`;
+      + `<a href="${root}dignitas/">${open ? 'A marriage prospect is waiting →' : nx ? 'Take the quiz →' : 'My path →'}</a>`;
   }
 
   // ---- the full page (dignitas/index.html)
   const foodBox = r => `<div class="dg-food"><b>🍞 What you eat this week</b> <span class="dg-msg">(food costs ${esc(r.week)})</span><ul>${r.foods.map(f => `<li>${esc(f)}</li>`).join('')}</ul>${r.src ? `<small>From ${esc(r.src)}.</small>` : ''}</div>`;
-  let real = 0, justPicked = null, hashDone = false;
+  let real = null, justPicked = null, hashDone = false;
   // ---- marriage as a card game: an open set shows its husbands face down, in a shuffled order. Click one and he is yours.
   // "Stay with your husband" (set m5) is a separate choice made before you turn a card. Then every card turns over.
   const decks = {};
@@ -228,7 +220,7 @@
     const need = RANKS.find(x => x.id === m.at), ok = RANKS.indexOf(need) <= ri, got = m.opts.find(o => o.id === pk[m.id]), just = justPicked === m.id;
     const pretendNote = preview != null ? ' (pretend)' : '';
     let h = `<div class="dg-m${ok ? '' : ' locked'}" id="dg-${m.id}"><h3>${esc(m.title)}${ok ? '' : ' <span class="lk">🔒 Locked</span>'}</h3>`
-      + (ok ? `<p class="why">${esc(m.why)}</p>` : `<p class="why lkw">These husbands open when you reach <b>${esc(need.name)}</b> (${need.at} dignitas). Want a look now? Use <a href="#dg-try">Try it</a>.</p>`);
+      + (ok ? `<p class="why">${esc(m.why)}</p>` : `<p class="why lkw">These husbands open when you reach <b>${esc(need.name)}</b> (topic quiz ${RANKS.indexOf(need)}). Want a look now? Use <a href="#dg-try">Try it</a>.</p>`);
     if (!ok && !got) return h + `<div class="dg-opts" aria-label="${m.opts.length} husbands, hidden until this opens">` + m.opts.map(() => `<div class="dg-hid" aria-hidden="true"><span class="bz">${mystery()}</span><i style="width:55%"></i><i></i><i style="width:80%"></i><i style="width:40%"></i></div>`).join('') + `</div></div>`;
     if (got) {  // turned over: your husband first, then the ones you missed
       const others = m.opts.filter(o => o !== got && o.id !== 'stay');
@@ -244,30 +236,34 @@
   }
   function full(s) {
     const box = $('dg-full'); if (!box) return;
-    const r = rankAt(s.total), ri = RANKS.indexOf(r), nx = RANKS[ri + 1], pk = picks();
-    const pct = nx ? Math.round(100 * (s.total - r.at) / (nx.at - r.at)) : 100;
+    const r = rankAt(s.passed), ri = RANKS.indexOf(r), nx = RANKS[ri + 1], pk = picks();
+    const pct = Math.round(100 * s.passed / TOP);
     box.innerHTML =
       `<section class="dg-card"><div class="dg-now"><div class="dg-big" aria-hidden="true">${esc(r.sym)}</div><div style="flex:1;min-width:240px">`
-      + `<h2>You are ${/^[AEIOU]/.test(r.name) ? 'an' : 'a'} ${esc(r.name)} <span class="dg-msg">(${esc(r.en)})</span></h2><div><b>${s.total}</b> dignitas` + (nx ? ` · ${nx.at - s.total} more to <b>${esc(nx.name)}</b>` : ' · the top of the ladder!') + `</div>`
-      + `<div class="dg-pbar"><i style="width:${pct}%"></i></div><p style="margin:6px 0 0">${esc(r.about)}</p>`
+      + `<h2>You are ${/^[AEIOU]/.test(r.name) ? 'an' : 'a'} ${esc(r.name)} <span class="dg-msg">(${esc(r.en)})</span></h2><div><b>${s.total}</b> dignitas` + (nx ? ` · pass topic quiz ${s.passed + 1} to become ${/^[AEIOU]/.test(nx.name) ? 'an' : 'a'} <b>${esc(nx.name)}</b>` : ' · the top of the ladder!') + `</div>`
+      + `<div class="dg-pbar"><i style="width:${pct}%"></i></div><p style="margin:6px 0 0">${esc(r.about)}</p>${ri && window.SP && SP.user ? `<p style="margin:10px 0 0"><button type="button" class="tq-b g" data-cert="${ri}">Print my rank certificate</button> <a href="${root}../../certificates/">My Hall of Certificates</a></p>` : ''}`
       + foodBox(r) + `<div style="margin-top:10px">${ri > 0 ? husBtn(pk, '', false) : '<span class="dg-hus none"><span>💍 No husband: a slave cannot marry</span></span>'}</div></div></div></section>`
       + `<section class="dg-card" id="dg-marry"><h2>Marriage prospects</h2><p class="dg-msg">Just for fun: new prospects turn up as your family rises. The husbands are face-down cards: pick one and he is yours. The worse the husband, the more dignitas he brings, so it is a gamble. Once you turn a card, it stays turned.</p>`
       + (ri === 0 ? `<div class="dg-m"><h3>No prospects</h3><p class="why" style="margin:0">A slave cannot marry under Roman law: the best you can hope for is contubernium, an unofficial union that your master can break up by selling one of you (3.1–3.3). Earn your freedom first.</p></div>` : '')
       + MARRY.map(m => setHtml(m, ri, pk)).join('')
       + `</section>`
-      + `<section class="dg-card"><h2>The ladder</h2><p class="dg-msg">From slave to proconsul. Your work on the Roman Society booklet pages moves you up.</p><ol class="dg-lad">`
-      + RANKS.map((x, i) => `<li class="${i <= ri ? 'done' : ''}${i === ri ? ' now' : ''}"><span class="s" aria-hidden="true">${esc(x.sym)}</span><div><b>${esc(x.name)}</b> <span class="dg-msg">${esc(x.en)}</span><p>${esc(x.about)}</p><p class="fd">🍞 ${esc(x.week)}: ${esc(x.foods.join(' · '))}</p></div><span class="at">${x.at} dignitas</span></li>`).join('')
+      + `<section class="dg-card"><h2>The ladder</h2><p class="dg-msg">From slave to proconsul. Each topic quiz you pass moves you up one.</p><ol class="dg-lad">`
+      + RANKS.map((x, i) => `<li class="${i <= ri ? 'done' : ''}${i === ri ? ' now' : ''}"><span class="s" aria-hidden="true">${esc(x.sym)}</span><div><b>${esc(x.name)}</b> <span class="dg-msg">${esc(x.en)}</span><p>${esc(x.about)}</p><p class="fd">🍞 ${esc(x.week)}: ${esc(x.foods.join(' · '))}</p></div><span class="at">${i && i <= ri ? `<button type="button" class="tq-b g" data-cert="${i}">Certificate</button>` : i ? 'Quiz ' + i : ''}</span></li>`).join('')
       + `</ol></section>`
       + `<section class="dg-card"><h2>Where your dignitas comes from</h2><table class="dg-tbl">`
       + s.parts.map(p => `<tr><td>${esc(p.what)}${p.each && p.n > 1 ? ` <span class="dg-msg">(${p.n} × ${p.each})</span>` : ''}</td><td>${p.n * p.each}</td></tr>`).join('')
       + `<tr><td><b>Total</b></td><td>${s.total}</td></tr></table>`
-      + `<div class="dg-note">Only you and your teacher can see this. There is no leaderboard, and you never lose dignitas. Roman women could not hold these offices: this game bends history so that you can climb the whole ladder. Food prices are a rough guide. Sample: your marriage choices are saved on this device only.</div></section>`;
-    box.firstElementChild.insertAdjacentHTML('afterend', `<section class="dg-card" id="dg-try"><h2>Try it</h2><p class="dg-msg">Drag to pretend you have more dignitas, then try the marriage prospects below. This is pretend: it doesn’t change your real dignitas or your real marriage choices.</p>`
-      + `<input type="range" id="dg-range" min="0" max="500" step="10" value="${preview != null ? preview : real}" style="width:100%" aria-label="Pretend dignitas">`
-      + `<div class="row" style="margin-top:8px"><span id="dg-rv" class="dg-msg">${preview != null ? 'Pretend dignitas: ' + preview : 'Showing your real dignitas'}</span>`
-      + (preview != null ? ` <button type="button" class="btn ghost" id="dg-real" style="padding:6px 14px;font-size:15px">Back to my real dignitas</button>` : '') + `</div></section>`);
+      + `<div class="dg-note">Topic quizzes are the only way up a rank. This is not an assessment: you can have as many tries as you like, and you never lose a rank or any dignitas. Husbands bring dignitas, but they don’t change your rank. Your teacher can see your quiz scores. There is no leaderboard. Roman women could not hold these offices: this game bends history so that you can climb the whole ladder. Food prices are a rough guide. Sample: your marriage choices are saved on this device only.</div></section>`;
+    if (window.SP && SP.user) box.insertAdjacentHTML('afterbegin', nextCard(s));
+    $('dg-marry').insertAdjacentHTML('beforebegin', badgeCard(s) + `<section class="dg-card" id="dg-try"><h2>Try it</h2><p class="dg-msg">Drag to pretend you have passed more quizzes, then try the marriage prospects below. This is pretend: it doesn’t change your real rank or your real marriage choices.</p>`
+      + `<input type="range" id="dg-range" min="0" max="${TOP}" step="1" value="${preview != null ? preview : real || 0}" style="width:100%" aria-label="Pretend topic quizzes passed">`
+      + `<div class="row" style="margin-top:8px"><span id="dg-rv" class="dg-msg">${preview != null ? 'Pretend quizzes passed: ' + preview : 'Showing your real rank'}</span>`
+      + (preview != null ? ` <button type="button" class="btn ghost" id="dg-real" style="padding:6px 14px;font-size:15px">Back to my real rank</button>` : '') + `</div></section>`);
+    box.querySelectorAll('[data-tq]').forEach(b => b.addEventListener('click', () => takeQuiz(+b.dataset.tq)));
+    box.querySelectorAll('[data-cert]').forEach(b => b.addEventListener('click', () => TQ.certificate(certs(s)[+b.dataset.cert - 1])));
+    const every = $('dg-all'); if (every) every.addEventListener('click', () => { box.innerHTML = '<section class="dg-card"><h2>Every quiz question</h2><p>The right answer comes first here (✓). Students see the answers in a different order each time. Questions marked “new” were written for these quizzes; the rest are also in the practice quizzes on the booklet pages. The final quiz draws from all of them.</p><button type="button" class="tq-b g" id="dg-back">Back</button></section>' + TQ.all(topics).replace(/bg-card/g, 'dg-card'); $('dg-back').addEventListener('click', () => run(true)); box.scrollIntoView({ block: 'start' }); });
     const rg = $('dg-range');
-    rg.addEventListener('input', () => { $('dg-rv').textContent = 'Pretend dignitas: ' + rg.value; });
+    rg.addEventListener('input', () => { $('dg-rv').textContent = 'Pretend quizzes passed: ' + rg.value; });
     rg.addEventListener('change', () => { if (preview == null) { tryPicks = {}; for (const k in decks) delete decks[k]; } preview = +rg.value; run(true); });
     const back = $('dg-real'); if (back) back.addEventListener('click', () => { preview = null; tryPicks = {}; for (const k in decks) delete decks[k]; run(true); });
     // Face-down cards: the page only knows the card's place (data-c); which husband is behind it lives in deck() in this script.
@@ -286,21 +282,42 @@
   }
 
   let last = null, autoTry = false;
-  const pretend = () => { const parts = [{ what: 'Pretend dignitas (Try it)', n: 1, each: preview }], pk = picks();
-    MARRY.forEach(m => { const o = m.opts.find(o => o.id === pk[m.id]); if (o) parts.push({ what: 'Marriage: ' + o.label, n: 1, each: o.bonus }); });
-    return { parts, total: parts.reduce((a, p) => a + p.n * p.each, 0) }; };
+  const pretend = () => sums(preview, 'Pretend quizzes passed (Try it)');
+  // The next quiz, and every quiz with its badge. The teacher can open any of them, and nothing is saved.
+  let topics = null, topicErr = '', quiz = -1, teach = false, account = '';
+  const nextCard = s => !topics ? `<section class="dg-card"><p>${esc(topicErr || 'Loading the quizzes…')}</p></section>` : preview != null || s.passed >= TOP ? ''
+    : `<section class="dg-card" style="border:3px solid #cf7a3c">${TQ.next(topics, s.passed, 'become <b>' + esc(RANKS[s.passed + 1].name) + '</b>')}</section>`;
+  const badgeCard = s => !topics || !(window.SP && SP.user) ? '' : `<section class="dg-card" id="dg-quizzes"><h2>My badges</h2><p class="dg-msg">${teach ? 'You are signed in as the teacher, so you can open any quiz, and nothing is saved.' : 'One for every topic quiz you pass. Get 10 out of 10 and it turns gold.'}</p>${TQ.list(topics, s.res, preview != null ? 0 : s.passed, { trial: teach })}${teach ? '<p style="margin:12px 0 0"><button type="button" class="tq-b g" id="dg-all">See every quiz question</button></p>' : ''}</section>`;
+  function takeQuiz(k) {
+    quiz = k; const box = $('dg-full'), was = real;
+    box.innerHTML = '<section class="dg-card" style="border:3px solid #cf7a3c" id="dg-quiz"></section>';
+    TQ.run($('dg-quiz'), { unit: UNIT, k, topic: topics[k], trial: teach,
+      win: n => n >= TQ.PASS && !teach && k === was ? `You are now ${/^[AEIOU]/.test(RANKS[k + 1].name) ? 'an' : 'a'} <b>${esc(RANKS[k + 1].name)}</b> (${esc(RANKS[k + 1].en)}).${MARRY.some(m => m.at === RANKS[k + 1].id) ? ' A marriage prospect is waiting.' : ''}` : '',
+      done: async () => { quiz = -1; if (!teach) { box.innerHTML = '<section class="dg-card"><p>Loading…</p></section>'; await TQ.flush(); preview = null; } await run(teach); box.scrollIntoView({ block: 'start' }); } });
+    box.scrollIntoView({ block: 'start' });
+  }
+  function certs(s) {
+    return RANKS.slice(1, s.passed + 1).map((x, i) => ({ name: TQ.name(), year: 'Year 11', unit: 'Roman Society', game: 'Dignitas', rank: x.name + ' (' + x.en + ')', about: x.about.replace(/ \([\d.–]+\)/g, ''), n: i + 1, of: TOP, at: (s.res[i] || {}).at,
+      pic: `<svg viewBox="0 0 120 120" width="120" height="120"><circle cx="60" cy="60" r="54" fill="#cf7a3c" stroke="#140e0b" stroke-width="4"/><circle cx="60" cy="60" r="45" fill="none" stroke="#fffaf2" stroke-width="2"/><text x="60" y="78" text-anchor="middle" font-family="Georgia,serif" font-size="52" fill="#140e0b">${esc(x.sym)}</text></svg>` }));
+  }
   async function run(cached) {
-    const box = $('dg-full');
-    if (!window.SP || !SP.user) {
+    const box = $('dg-full'), me = window.SP && SP.user ? SP.user.email : '';
+    if (quiz >= 0 && me && me === account) return;   // signing in again in the middle of a quiz must not lose it
+    quiz = -1; if (box) TQ.style();
+    if (!me) {
+      account = '';
       stripNote('Sign in with your school Google account to see your rank.');
       if (box) { if (preview == null) { preview = 0; autoTry = true; } full(pretend());
-        box.insertAdjacentHTML('afterbegin', '<section class="dg-card"><p style="margin:0"><b>Sign in</b> with your school Google account (top right) to see your own dignitas. Until then, use Try it at the bottom to look around.</p></section>'); }
+        box.insertAdjacentHTML('afterbegin', '<section class="dg-card"><p style="margin:0"><b>Sign in</b> with your school Google account (top right) to see your own dignitas. Until then, use Try it below to look around.</p></section>'); }
       return;
     }
     if (autoTry) { preview = null; autoTry = false; }
     try {
-      if (!cached || !last) last = await SP.portal();
-      const s = score(last); real = s.total;
+      if (box && account !== me) { teach = false; account = me;
+        await Promise.all([topics || TQ.load(UNIT).then(t => { topics = t; }, e => { topicErr = e.message; }), SP.call('hello', {}).then(j => { teach = !!j.teacher; }, () => {})]); }
+      if (!cached || !last) { if (TQ.waiting()) await TQ.flush(); last = await SP.portal(); }
+      if (quiz >= 0) return;
+      const s = score(last); real = s.passed;
       if (preview == null) strip(s);
       full(preview != null ? pretend() : s);
     } catch (e) {
@@ -310,12 +327,10 @@
   }
   // Live standing for the Games Overview on the year page (year.js calls GAMES[id].live(portal) and shows the lines).
   // On that page this file is loaded with data-live, so it only registers this and draws nothing itself.
-  (window.GAMES = window.GAMES || {})[UNIT] = { live: j => { const s = score(j), r = rankAt(s.total), h = husband(picks());
-    return [{ k: 'Rank', v: r.name + ' (' + r.en + ')' }, { k: 'Dignitas', v: String(s.total) },
-      { k: 'Married to', v: RANKS.indexOf(r) === 0 && !h ? 'nobody: a slave cannot marry' : h ? h.o.name : 'nobody yet' }]; } };
+  (window.GAMES = window.GAMES || {})[UNIT] = { live: j => { const s = score(j), r = rankAt(s.passed), h = husband(picks());
+    return [{ k: 'Rank', v: r.name + ' (' + r.en + ')' }, { k: 'Topic quizzes', v: s.passed + ' of ' + TOP }, { k: 'Dignitas', v: String(s.total) },
+      { k: 'Married to', v: RANKS.indexOf(r) === 0 && !h ? 'nobody: a slave cannot marry' : h ? h.o.name : 'nobody yet' }]; }, certs: j => certs(score(j)) };
   if (ME_LIVE) return;
   if (window.SP) SP.ready.push(() => run());  // every sign-in and sign-out
   run();
-  // After "Send my answers" works, count the new page.
-  const g = $('gmsg'); if (g) new MutationObserver(() => { if (/^Sent /.test(g.textContent)) run(); }).observe(g, { childList: true, characterData: true, subtree: true });
 })();

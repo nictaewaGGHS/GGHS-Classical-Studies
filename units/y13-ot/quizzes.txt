@@ -1,0 +1,14 @@
+# Topic quizzes: the way up this unit's badge ladder (units/topic-quiz.js). One line for each quiz, in order:
+# @topic name | first section to last section     @final name = the last quiz, drawn from the whole unit
+# There must be exactly one quiz for each step up the ladder. Then extra questions, only used here, under === section:
+# quiz question | right answer | wrong ;; wrong ;; wrong | why it is right (for the teacher) | part of the page to read again
+# A topic also uses the practice quiz questions of its sections (practice.txt). Keep at least 13 in a topic, so a second try is different.
+
+@topic Troy and the later works | 0.1 to 0.6
+@topic The Proem and Athena’s visit | 1.1 to 1.2i
+@topic Telemachus | 1.3 to 1.P
+@topic Kalypso and Phaeacia | 2.1 to 2.P
+@topic The Cyclops to Circe | 3.1 to 3.2i
+@topic The Underworld to the Sacred Cattle | 3.3 to 3.P
+@topic Return and justice | 4.1 to 4.P
+@final The Odyssey through time

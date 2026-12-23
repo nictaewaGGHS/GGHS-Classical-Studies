@@ -1,4 +1,4 @@
-// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page, card pictures, End of unit and the Year 11, 12 and 13 assessments. ../Code.gs also has the class lists and gradebook, which
+// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page, card pictures, End of unit and the Year 11, 12 and 13 assessments, announcements, feedback bank and topic quizzes. ../Code.gs also has the class lists and gradebook, which
 // are waiting for Nic. When ../Code.gs is deployed, delete this copy.
 // Stupid Pots: answers server (Google Apps Script; writes to the "Stupid Pots answers" Sheet)
 // Deploy > New deployment > Web app > Execute as: Me > Who has access: Anyone
@@ -67,7 +67,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank, Topic quizzes.');
 }
 
 function doPost(e) {
@@ -240,7 +240,7 @@ function doPost(e) {
       const subs = [];
       W.getDataRange().getValues().forEach((x, i) => { if (i && pages.indexOf(pg_(x[3])) >= 0) subs.push({ row: i + 1, time: x[0], email: x[1], name: x[2], page: pg_(x[3]), title: x[4], task: x[5], answer: x[6], mark: x[7], comment: x[8], marked: x[9], self: x[10] || '' }); });
       const R = sheet_('Retrieval', ['Time', 'Email', 'Name', 'Page', 'Set', 'Score', 'Total', 'Answers']);
-      const mcq = R.getDataRange().getValues().slice(1).filter(x => pages.indexOf(String(x[3])) >= 0).map(x => ({ time: x[0], email: x[1], name: x[2], page: String(x[3]), set: x[4], score: x[5], total: x[6] }));
+      const mcq = R.getDataRange().getValues().slice(1).filter(x => pages.indexOf(String(x[3])) >= 0).map(x => ({ time: x[0], email: x[1], name: x[2], page: String(x[3]), set: x[4], score: x[5], total: x[6], answers: x[7] }));
       const D = docsSheet_(), docs = [], given = {};
       D.getDataRange().getValues().forEach((x, i) => {
         if (!i || pages.indexOf(x[2]) < 0) return;

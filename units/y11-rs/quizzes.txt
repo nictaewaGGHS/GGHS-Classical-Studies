@@ -1,0 +1,47 @@
+# Topic quizzes: the way up this unit's badge ladder (units/topic-quiz.js). One line for each quiz, in order:
+# @topic name | first section to last section     @final name = the last quiz, drawn from the whole unit
+# There must be exactly one quiz for each step up the ladder. Then extra questions, only used here, under === section:
+# quiz question | right answer | wrong ;; wrong ;; wrong | why it is right (for the teacher) | part of the page to read again
+# A topic also uses the practice quiz questions of its sections (practice.txt). Keep at least 13 in a topic, so a second try is different.
+
+@topic What stratification is | 1.1 to 1.2
+@topic Roman classes and senators | 2.1 to 2.2
+@topic Equestrians, patrons and clients | 2.3 to 2.4
+@topic Slavery | 3.1 to 3.3
+@topic Freedpersons | 4.1 to 4.2
+@topic Thinking about gender | G1.1 to G1.4
+@topic The Roman family | G2.1 to G2.3
+@topic Marriage | G3.1 to G3.4
+@final All of Roman society
+
+=== 1.1
+quiz What is an open system? | One where you can move up or down | One where nobody works ;; One where everyone is equal ;; One where birth decides everything | In an open system, position depends on your achievements. | (ii) Sociology & Stratification
+quiz What is an ideology? | A set of beliefs that justifies a system | A list of the richest families ;; A way of counting people ;; A law about marriage | The reasons for a system are often linked to ideology. | (ii) Sociology & Stratification
+
+=== 1.2
+quiz What did serfs give in return for the use of land? | Labour and loyalty | Gold and jewels ;; Votes ;; Nothing at all | The landed gentry owned the land. | The estate system
+quiz Can a person change caste by working hard? | No, caste is fixed at birth | Yes, after ten years ;; Yes, if a patron helps ;; Only by joining the army | A caste system ranks people rigidly for life. | The caste system
+
+=== 2.1
+quiz What did the Equites wear? | A tunic with a narrow purple stripe | A tunic with a broad purple stripe ;; A plain black toga ;; A gold crown | The broad stripe was for senators. | The classes
+quiz Which group was at the bottom of Roman society? | Slaves | Plebeians ;; Freed persons ;; Equites | Freed persons were just above them. | Roman class structure
+
+=== 2.2
+quiz What did the Aediles look after? | The markets and the games | The army’s horses ;; The Vestal Virgins ;; The law courts of Greece | They were also in charge of law and order in the city. | The cursus honorum
+quiz Why was a new rule made about theatre seats? | Nobody offered a senator a seat | The front row collapsed ;; Women asked for better seats ;; The games were too long | It happened at Puteoli, and it offended the senator. | Primary sources
+
+=== 2.3
+quiz Where did the Equites sit in the theatre? | In the front fourteen rows | At the very back ;; On the stage ;; With the slaves | It was part of the Julian theatre law. | Primary sources
+quiz Why were the poorer Equites afraid to watch the games? | They might break the seating law | They might be sold as slaves ;; They could not find the theatre ;; They disliked the emperor | The civil war had cut their wealth, so they no longer met the limit. | Primary sources
+
+=== 2.4
+quiz Which of these did a patron do for a client? | Speak for him in court | Follow him round the city ;; Vote the way he voted ;; Fight for him in a scuffle | The other three are things a client did. | Client-Patron Relationship
+quiz Why does Pliny feel nervous about his friend’s election? | His own reputation depends on it | He has bet money on it ;; He is standing against him ;; He has forgotten to vote | He had already persuaded the Emperor to promote Sextus. | Primary sources
+
+=== 4.1
+quiz Which slaves were most likely to be freed? | Those the master knew well at home | Those who worked in a mine ;; Those who made a profit on a farm ;; Those who had just been bought | Household slaves had the best chance. | Manumission
+quiz What was a freedman not allowed to do? | Run for public office | Vote ;; Marry ;; Keep his old job | He could vote but not stand for office. | Rights
+quiz How else could a master free a slave, apart from in front of a magistrate? | In his will | By letter to the emperor ;; By giving him a ring ;; By shouting it in the forum | The slave was then free after the master’s death. | Manumission
+
+=== 4.2
+quiz What job did Tiro do for Cicero? | Personal secretary | Cook ;; Bodyguard ;; Farm manager | Cicero freed him in 53 BCE because he was so talented. | Primary sources

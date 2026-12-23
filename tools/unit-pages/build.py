@@ -8,6 +8,7 @@ section). The look and the behaviour (answer boxes, activities, sending answers,
 units/unit-pages.css and units/unit-pages.js, shared by every unit. See units/y11-rr/pages.txt for the format.
 A unit with a practice.txt (see units/y11-rr/practice.txt) also gets a practice quiz on each page, and a model answer and
 tick-list for its short questions: both go into <unit>/<n>/practice.json, which unit-pages.js reads.
+A unit with a quizzes.txt (see units/y11-rr/quizzes.txt) gets topic quizzes, the way up its badge ladder: <unit>/quizzes.json.
 """
 import hashlib, html, json, random, re, sys, unicodedata
 from pathlib import Path
@@ -15,8 +16,9 @@ from pathlib import Path
 V = 16  # bump to refresh unit-pages.css / unit-pages.js in browsers
 EV = 3   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
 MINIGAMES = False  # the @minigame buttons on section pages. Off since 23 Dec 2026, when the games moved to the Games page (games/); True and a rebuild brings them back
-GV = 18  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
-BV = 1   # bump to refresh units/badge-game.js, the shared part of the badge systems (also in y11/, y12/ and y13/index.html)
+GV = 19  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
+BV = 2   # bump to refresh units/badge-game.js, the shared part of the badge systems (also in y11/, y12/, y13/ and certificates/index.html)
+QV = 1   # bump to refresh units/topic-quiz.js (also in y11/, y12/, y13/ and certificates/index.html, y11-rs/dignitas and y11-ss/mother)
 
 
 def esc(s):
@@ -122,6 +124,85 @@ def parse(text):
     return unit, sections
 
 
+def part_ids(section):
+    """Part title -> its anchor on the page. A second part with the same title is 'Title #2', a third 'Title #3'."""
+    ids, seen = {}, {}
+    for i, it in enumerate(it for part in section['parts'] for k, it in part['items'] if k == 'sub'):
+        t = plain(it['title'])
+        seen[t] = seen.get(t, 0) + 1
+        ids[t if seen[t] == 1 else f'{t} #{seen[t]}'] = f's{i + 1}'
+    return ids
+
+
+def quiz_item(rest, ids, where):
+    """question | right | wrong ;; wrong | why | part title"""
+    f = [x.strip() for x in rest.split(' | ')]
+    if len(f) != 5 or plain(f[4]) not in ids or not split2(f[2]):
+        raise SystemExit(f'{where}: quiz line needs question | right | wrong ;; wrong | why | part title: ' + rest)
+    return {'q': inline(f[0]), 'a': [inline(x) for x in [f[1]] + split2(f[2])], 'w': inline(f[3]), 's': ids[plain(f[4])], 't': re.sub(r' #\d+$', '', plain(f[4]))}
+
+
+def quizzes(folder, sections, extra):
+    """quizzes.txt -> the topic quizzes, in order: [{name, secs, qs}]. A topic's questions are its sections' practice quiz questions plus the
+    extra ones written here (x: 1). A question's id comes from its words, so results already saved still match after others are added.
+    Stops unless the topics cover every section once, in order, with at least 10 questions each."""
+    path = folder / 'quizzes.txt'
+    if not path.exists():
+        return []
+    ns, topics, at, more, cur, final = [s['n'] for s in sections], [], 0, {}, None, None
+    for line in path.read_text(encoding='utf-8').splitlines():
+        kw, _, rest = line.partition(' ')
+        rest = rest.strip()
+        if not line.strip() or line.startswith('#'):
+            continue
+        if kw == '@topic':
+            name, span = [x.strip() for x in rest.split('|')]
+            a, _, b = span.partition(' to ')
+            lo, hi = ns.index(a), ns.index(b or a)
+            if lo != at or hi < lo:
+                raise SystemExit(f'quizzes.txt: {name}: the topics must cover every section once, in order')
+            at = hi + 1
+            topics.append((name, sections[lo:hi + 1]))
+        elif kw == '@final':
+            final = rest
+        elif kw == '===':
+            cur, ids = more.setdefault(rest, []), part_ids(sections[ns.index(rest)])
+        elif kw == 'quiz':
+            cur.append(dict(quiz_item(rest, ids, 'quizzes.txt'), x=1))
+        else:
+            raise SystemExit('quizzes.txt: unknown line ' + line)
+    if at != len(sections):
+        raise SystemExit('quizzes.txt: the last sections are in no topic')
+    out, seen = [], set()
+    for name, ss in topics:
+        qs = []
+        for s in ss:
+            for q in extra.get(s['n'], {}).get('quiz', []) + more.get(s['n'], []):
+                i = hashlib.md5((q['q'] + '|' + q['a'][0]).encode()).hexdigest()[:8]
+                if i in seen:  # two sections may ask the same thing: once is enough
+                    continue
+                seen.add(i)
+                qs.append(dict({k: v for k, v in q.items() if k not in ('n', 'w')}, id=i, p=s['slug']))
+        if len(qs) < 10:
+            raise SystemExit(f'quizzes.txt: {name} has only {len(qs)} questions')
+        out.append({'name': name, 'secs': [{'n': s['n'], 'slug': s['slug']} for s in ss], 'qs': qs})
+    if final:
+        out.append({'name': final, 'secs': [], 'qs': [], 'final': True})
+    return out
+
+
+def topic_box(unit, s):
+    """At the foot of the last section of a topic: the way to its quiz."""
+    T = unit.get('topics') or []
+    k = next((i for i, t in enumerate(T) if t['secs'] and t['secs'][-1]['slug'] == s['slug']), None)
+    if k is None:
+        return ''
+    more = f' Then there is one more, the final quiz: {esc(T[-1]["name"])}.' if T[-1].get('final') and k == len(T) - 2 else ''
+    return (f'<section class="focus" id="topicquiz"><p class="ak">Topic quiz {k + 1} of {len(T)}</p><h3>{esc(T[k]["name"])}</h3>'
+            f'<p>You have reached the end of this topic. Pass its quiz with 8 out of 10 to go up a rank.{more}</p>'
+            f'<p><a class="btn alt" href="../{unit["gamepage"]}/">Go to the quiz</a></p></section>')
+
+
 def practice(folder, sections):
     """practice.txt -> {section number: {'quiz': [...], 'models': [...]}}. Items are numbered through the unit (M1, M2... and
     Q1, Q2...) so a teacher can say which one to change. A '?+' item was added later: it is numbered after all the '?' ones, so
@@ -150,11 +231,7 @@ def practice(folder, sections):
                         t = plain(r)
                         times[t] = times.get(t, 0) + 1
                         asked[t if times[t] == 1 else f'{t} #{times[t]}'] = page.saved_as(t)
-            ids, seen = {}, {}
-            for i, it in enumerate(subs):  # a second part with the same title is 'Title #2', a third 'Title #3'
-                t = plain(it['title'])
-                seen[t] = seen.get(t, 0) + 1
-                ids[t if seen[t] == 1 else f'{t} #{seen[t]}'] = f's{i + 1}'
+            ids = part_ids(secs[rest])
         elif kw in ('?', '?+'):
             if plain(rest) not in asked:
                 raise SystemExit('practice.txt: not a short question on this page (or answered twice): ' + rest)
@@ -169,11 +246,8 @@ def practice(folder, sections):
         elif kw == '+':
             item['c'] = [inline(x) for x in split2(rest)]
         elif kw == 'quiz':
-            f = [x.strip() for x in rest.split(' | ')]
-            if len(f) != 5 or plain(f[4]) not in ids:
-                raise SystemExit('practice.txt: quiz line needs question | right | wrong ;; wrong | why | part title: ' + rest)
             q += 1
-            cur['quiz'].append({'n': q, 'q': inline(f[0]), 'a': [inline(x) for x in [f[1]] + split2(f[2])], 'w': inline(f[3]), 's': ids[plain(f[4])], 't': re.sub(r' #\d+$', '', plain(f[4]))})
+            cur['quiz'].append(dict({'n': q}, **quiz_item(rest, ids, 'practice.txt')))
         else:
             raise SystemExit('practice.txt: unknown line ' + line)
     for n, x in out.items():
@@ -544,22 +618,22 @@ def tail(unit, depth, page_id, data):
             f'if(window.parent===window)window.SP_MYWORK=new URL("{up}my-work/#{unit["id"]}",location.href).href;</script>\n'
             f'<script src="{up}stupid-pots/lms.js?v=10" data-prefix="{unit["id"]}-"></script>\n'
             f'<script src="{up}units/unit-pages.js?v={V}"></script>\n'
+            + (f'<script src="{up}units/topic-quiz.js?v={QV}"></script>\n' if unit.get('topics') else '')
             + (f'<script src="{up}units/badge-game.js?v={BV}"></script>\n' if unit.get('badges') else '')
             + (f'<script src="{up}units/{unit["game"]}/game.js?v={GV}"></script>\n' if unit.get('game') else '')
             + '</body></html>\n')
 
 
-def rank_page(folder, unit, sections, depth):
+def rank_page(folder, unit, depth):
     """<unit>/rank/: the page for a unit's badge system (a game.js that starts with 'badge-game'; see units/badge-game.js)."""
     up = '../' * depth
-    pages = json.dumps([{'slug': s['slug'], 'n': s['n'], 'title': plain(s['title'])} for s in sections], ensure_ascii=False)
     out = folder / 'rank' / 'index.html'
     out.parent.mkdir(exist_ok=True)
     out.write_text(head(f'My rank · {unit["name"]}', depth, unit) + '<body class="up home">' + top(unit, depth, '../') + '</header>'
                    + f'<main class="bg-wrap"><p class="eyebrow" style="margin-top:18px">{esc(unit["name"])} · a game for this unit</p><h1 id="bg-title">My rank</h1><p class="lead" id="bg-lead"></p>'
                    + f'<div id="bg-full"><section class="bg-card"><p>Loading…</p></section></div><p><a href="../">← Back to {esc(unit["name"])}</a></p></main>\n'
-                   + f'<script>window.BG_PAGES={pages};</script>\n<script src="{up}stupid-pots/lms.js?v=10" data-prefix="{unit["id"]}-"></script>\n'
-                   + f'<script src="{up}units/badge-game.js?v={BV}"></script>\n<script src="../game.js?v={GV}"></script>\n</body></html>\n', encoding='utf-8')
+                   + f'<script src="{up}stupid-pots/lms.js?v=10" data-prefix="{unit["id"]}-"></script>\n'
+                   + f'<script src="{up}units/topic-quiz.js?v={QV}"></script>\n<script src="{up}units/badge-game.js?v={BV}"></script>\n<script src="../game.js?v={GV}"></script>\n</body></html>\n', encoding='utf-8')
 
 
 def minigame(unit, n):
@@ -646,12 +720,17 @@ def build(folder):
         unit['game'] = folder.name
         unit['badges'] = 'badge-game ·' in (folder / 'game.js').read_text(encoding='utf-8')[:200]
         if unit['badges']:
-            rank_page(folder, unit, sections, len(folder.parts) + 1)
+            rank_page(folder, unit, len(folder.parts) + 1)
+        unit['gamepage'] = next(d for d in ('rank', 'dignitas', 'mother') if (folder / d).exists())
     depth_unit = len(folder.parts)  # units/y11-rr -> 2
     meta = {'unit': unit['id'], 'name': unit['name'], 'year': unit['id'].split('-')[0], 'back': unit['back'],
             'nodes': [{'n': s['n'], 'title': s['title']} for s in sections]}
     keys = Keys(*key_words(unit))
     extra = practice(folder, sections)
+    unit['topics'] = quizzes(folder, sections, extra)
+    if unit['topics']:
+        (folder / 'quizzes.json').write_text(json.dumps(unit['topics'], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        meta['topics'] = [t['name'] for t in unit['topics']]
     # ---- one page per section
     for i, s in enumerate(sections):
         P = Page(s, keys)
@@ -700,6 +779,7 @@ def build(folder):
                 + '<nav class="subnav" aria-label="Parts of this section">' + ''.join(f'<a href="#{sid}">{inline(t)}</a>' for sid, t in subs) + ('<a href="#quiz">Practice quiz</a>' if X and X['quiz'] else '') + ('<a href="#minigame">🎲 Mini-game</a>' if s['n'] in unit.get('minigames', {}) else '') + '<a href="#send">Send my answers</a></nav></section>'
                 + ''.join(body)
                 + minigame(unit, s['n'])
+                + topic_box(unit, s)
                 + '<section class="send" id="send"><h3>Send my answers to my teacher</h3>'
                   f'<p>This sends every answer on this page in one go. You can come back, change them and send again. Feedback shows here and on My work.</p>'
                   '<div class="arow"><button type="button" class="btn go" id="go">Send my answers</button><span class="amsg" id="gmsg" role="status"></span></div><div id="fb"></div></section>'

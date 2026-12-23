@@ -1,0 +1,14 @@
+# Topic quizzes: the way up this unit's badge ladder (units/topic-quiz.js). One line for each quiz, in order:
+# @topic name | first section to last section     @final name = the last quiz, drawn from the whole unit
+# There must be exactly one quiz for each step up the ladder. Then extra questions, only used here, under === section:
+# quiz question | right answer | wrong ;; wrong ;; wrong | why it is right (for the teacher) | part of the page to read again
+# A topic also uses the practice quiz questions of its sections (practice.txt). Keep at least 13 in a topic, so a second try is different.
+
+@topic Ovid, Augustus and ideology | 0.1 to 0.5
+@topic Chaos to the Flood | 1.1 to 1.4
+@topic Apollo, Jupiter and Pan | 1.5 to 1.8
+@topic Phaethon to Cadmus | 2.1 to 2.4
+@topic Actaeon to Pentheus | 2.5 to 2.7
+@topic Salmacis to Erysichthon | 3.1 to 3.6
+@topic The ideologies | I.1 to I.10
+@final All of the Metamorphoses

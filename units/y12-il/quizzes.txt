@@ -1,0 +1,15 @@
+# Topic quizzes: the way up this unit's badge ladder (units/topic-quiz.js). One line for each quiz, in order:
+# @topic name | first section to last section     @final name = the last quiz, drawn from the whole unit
+# There must be exactly one quiz for each step up the ladder. Then extra questions, only used here, under === section:
+# quiz question | right answer | wrong ;; wrong ;; wrong | why it is right (for the teacher) | part of the page to read again
+# A topic also uses the practice quiz questions of its sections (practice.txt). Keep at least 13 in a topic, so a second try is different.
+
+@topic Homer’s world and its values | 0.1 to 0.3
+@topic Wrath, honour and authority | 1.0 to 2.1
+@topic Xenia and justice | 3.1 to 3.3
+@topic Heroes: Hector, Sarpedon, Diomedes and Patroclus | 4.1 to 5.2
+@topic The embassy, the gods and atē | 6.1 to 7.3
+@topic Revenge, pity and women | 8.1 to S.1
+@topic Troy: gods, Achilles and the war | T0.1 to T4.1
+@topic Troy: Hector to the end | T5.1 to TS.1
+@final The Iliad and Troy

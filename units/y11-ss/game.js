@@ -1,8 +1,8 @@
 /* Spartan Society (Year 11): "With It or On It", the Spartan mother game. Dec 2026.
-   The student is a Spartan mother with one son. Fourteen stages, from birth to battle, one for each booklet page. At each stage:
+   The student is a Spartan mother with one son. Fourteen stages, from birth to battle, two for each topic quiz. At each stage:
    two bare choices (with no hint of which is Spartan) > a teasing comment > the coin of fate, 50/50, glory or shame > one of that
    side's fates at random, with its points and the true story behind it. Two separate bars, Glory and Shame, each with its own levels.
-   Each booklet page sent opens one stage (counted from SP.portal(), like the checklist). No marking is involved.
+   Each topic quiz passed (8 out of 10: units/topic-quiz.js, quizzes.txt) opens two stages. That is the only way on (Nic, 23 Dec 2026).
    Material and sources: /mnt/project-files/spartan-mother/plutarch-list.md in the Claude project (52 things from Plutarch and others).
    Saved: on this device, and on the server ('sparta' and 'spartasave' in server/Code.gs) once it has them. The first result saved is final.
    Pages: mother/ (the game), sparta/ (the class page: most glory on top, most shame below). The teacher page also loads this file, for
@@ -382,7 +382,7 @@
   const pct = n => Math.min(100, Math.round(100 * n / TOP));
 
   // ---- what is saved: { mother, son, picks }. Try it is kept in memory only, so each visit starts fresh.
-  let real = null, trial = null, sent = 0, account = '', serverHas = null, saveNote = '', portalErr = '', fresh = '';   // fresh: the stage whose fate has just been shown
+  let real = null, trial = null, sent = 0 /* choices open */, account = '', serverHas = null, saveNote = '', portalErr = '', fresh = '';   // fresh: the stage whose fate has just been shown
   let isTeacher = '';   // the teacher's email, once the server has said so
   let flipping = '';  // the stage whose coin is in the air: its fate is already decided and saved
   const order = {};   // which choice is shown first at each stage: shuffled, so the place gives nothing away
@@ -419,8 +419,8 @@
       else saveNote = 'Saved on this computer. It will go on the class page next time you open the game.';
     }
   }
-  async function pagesSent() {
-    try { const j = await SP.portal(), got = {}; (j.subs || []).forEach(x => { if (x.task === 'Page answers' && String(x.page).indexOf(UNIT + '-') === 0) got[x.page] = 1; }); sent = Object.keys(got).length; portalErr = ''; }
+  async function quizzesPassed() {
+    try { if (TQ.waiting()) await TQ.flush(); res = TQ.results(UNIT, await SP.portal()); passed = Math.min(QUIZZES, TQ.passed(res)); sent = passed * STAGES.length / QUIZZES; portalErr = ''; }
     catch (e) { portalErr = e.message; }
   }
 
@@ -432,11 +432,11 @@
     const small = (c, n, v) => `<span class="sg-bar ${c}"><span>${n}</span><span class="tr"><i style="width:${pct(v)}%"></i></span><span>${v}</span></span>`;
     let say, link = 'Play →';
     if (!on) say = 'Sign in with your school Google account to raise your son.';
-    else if (portalErr) say = 'Couldn’t load your pages just now: ' + portalErr;
-    else if (!t) say = sent ? 'Your son has arrived. Come and name him.' : 'Send your first page of answers and your son will be born.';
+    else if (portalErr) say = 'Couldn’t load your quizzes just now: ' + portalErr;
+    else if (!t) say = sent ? 'Your son has arrived. Come and name him.' : 'Pass the first topic quiz and your son will be born.';
     else if (t.end) { say = ENDS[t.end].name; link = 'See how it ended →'; }
     else if (sent > t.n) { say = 'You have a choice to make.'; link = 'Choose →'; }
-    else { say = 'Send one more page of answers and he gets older.'; link = 'My son →'; }
+    else { say = `Pass topic quiz ${passed + 1}${window.UP && UP.topics ? ', ' + UP.topics[passed] : ''}, and he gets older.`; link = 'Take the quiz →'; }
     el.innerHTML = `<span class="pic">${pic(t ? picOf(t) : 'baby', 46)}</span><span><b>${t ? esc(real.son) + ', son of ' + esc(real.mother) : 'With It or On It'}</b><br><span style="font-size:15px">${esc(say)}</span></span>`
       + `<span class="bars">${small('gl', KLEOS, t ? t.g : 0)}${small('dn', ATIMIA, t ? t.s : 0)}</span><a href="${root}mother/">${link}</a>`;
   }
@@ -468,39 +468,55 @@
       + STAGES.map((S, i) => `<section class="sg-card"><p class="eyebrow">${i + 1} · ${esc(S.age)}</p><h2>${esc(S.title)}</h2><p>${f(S.ask)}</p>${['a', 'b'].map(k => `<div class="sg-res" style="border-color:#d9c9b0;margin-top:12px"><h3>${esc(S[k].t)} <span class="sg-msg">${k === 'a' ? '(the Spartan choice)' : ''}</span></h3><p style="margin:0"><i>${f(S[k].tease)}</i></p>${fates(S[k].g, 'gl')}${fates(S[k].s, 'dn')}</div>`).join('')}<div class="sg-nb"><span>${pic('nosy', 52)}</span><span>${f(S.next)}</span></div><div class="sg-why"><b>What the Spartans really did:</b> ${f(S.why)} <small>(${esc(S.src)})</small></div></section>`).join('')
       + Object.values(ENDS).map(E => `<section class="sg-card"><p class="eyebrow">Ending</p><h2>${esc(E.name)}</h2><p>${f(E.text)}</p><p class="sg-msg">${f(E.next)}</p><div class="sg-why"><b>What the Spartans really did:</b> ${f(E.why)} <small>(${esc(E.src)})</small></div></section>`).join('');
   }
+  // ---- topic quizzes: seven, and each one passed opens two choices
+  const TQ = window.TQ, QUIZZES = 7;
+  let topics = null, topicErr = '', res = [], passed = 0, quiz = -1;
+  const nextCard = () => passed >= QUIZZES ? '' : `<section class="sg-card" style="border:3px solid #cf7a3c">${topics ? TQ.next(topics, passed, passed ? 'open two more choices' : 'have a son') : esc(topicErr || 'Loading the quizzes…')}</section>`;
+  function takeQuiz(k) {
+    quiz = k; fresh = ''; const box = $('sg-game'), was = passed, t = !!trial;
+    box.innerHTML = '<section class="sg-card" style="border:3px solid #cf7a3c" id="sg-quiz"></section>';
+    TQ.run($('sg-quiz'), { unit: UNIT, k, topic: topics[k], trial: t, win: n => n >= TQ.PASS && !t && k === was ? (k ? 'Two more choices are open.' : 'It’s a boy!') : '',
+      done: async () => { quiz = -1; if (!t) { box.innerHTML = '<section class="sg-card"><p>Loading…</p></section>'; await TQ.flush(); await quizzesPassed(); } game(); strip(); window.scrollTo(0, 0); } });
+    window.scrollTo(0, 0);
+  }
+  // One certificate for each quiz passed once he has a name: a Spartan mother's rank is her son.
+  const RANK = ['Mother of a Sturdy Baby', 'Mother of a Barefoot Boy', 'Mother of a Thief (a Good One)', 'Mother of a Young Warrior', 'Mother of a Dinner Guest', 'Mother of a Shield in the Line', 'Mother of Sparta'];
+  const certs = (n, R, o) => !o || !o.son ? [] : RANK.slice(0, n).map((x, i) => { const p = {}; for (let k = 1; k <= 2 * i + 2; k++) if (/^[ab][01]/.test(o.picks['s' + k] || '')) p['s' + k] = o.picks['s' + k]; const t = tally(p);
+    return { name: TQ.name(), year: 'Year 11', unit: 'Spartan Society', game: 'With It or On It', rank: x, about: `${o.mother}, mother of ${o.son}. ${KLEOS}: ${t.g}, ${t.gl}. ${ATIMIA}: ${t.s}, ${t.sl}.`, n: i + 1, of: QUIZZES, at: (R[i] || {}).at, pic: pic(picOf(t), 130) }; });
   function game() {
-    const box = $('sg-game'); if (!box) return;
+    const box = $('sg-game'); if (!box || quiz >= 0) return;
     if (showAll && trial && teacher()) { box.innerHTML = allFates(); $('sg-hide').addEventListener('click', () => { showAll = false; game(); window.scrollTo(0, 0); }); return; }
     const on = window.SP && SP.user, me = cur(), pages = trial ? 99 : sent;
     let h = '';
     if (trial) h += `<section class="sg-card sg-try"><div class="sg-row"><b>Try it</b><span class="sg-msg" style="flex:1;min-width:220px">Only you, the teacher, get this. Every choice is open and nothing is saved.</span>${me.son && Object.keys(me.picks).length ? '<button type="button" class="btn ghost" id="sg-undo">Undo last choice</button>' : ''}<button type="button" class="btn alt" id="sg-all">See every fate</button><button type="button" class="btn ghost" id="sg-again">Start again</button>${on && real ? '<button type="button" class="btn ghost" id="sg-real">Back to my real son</button>' : ''}</div></section>`;
     if (!trial && !on) h += '<section class="sg-card"><p style="margin:0"><b>Sign in</b> with your school Google account (top right) to raise your own son.</p></section>';
-    else if (!trial && portalErr) h += `<section class="sg-card"><p style="margin:0">Couldn’t load your pages just now: ${esc(portalErr)}</p></section>`;
-    else if (!me || !me.son) h += !trial && !sent ? '<section class="sg-card"><h2>Not born yet</h2><p style="margin:0">Send your first page of Spartan Society answers and your son will arrive.</p></section>' : namesForm();
+    else if (!trial && portalErr) h += `<section class="sg-card"><p style="margin:0">Couldn’t load your quizzes just now: ${esc(portalErr)}</p></section>`;
+    else if (!me || !me.son) h += !trial && !sent ? `<section class="sg-card"><h2>Not born yet</h2><p style="margin:0">Pass the first topic quiz and your son will arrive.</p></section>${nextCard()}` : namesForm();
     else {
       // While the coin is in the air its result is saved but not counted on the page yet.
       const shown = Object.assign({}, me.picks); if (flipping) shown[flipping] = shown[flipping][0];
       const v = tally(shown), i = v.n, S = STAGES[i], chosen = S && shown['s' + (i + 1)];
-      const now = `<section class="sg-card"><div class="sg-now"><span class="pic">${pic(picOf(v), 130)}</span><div><h2>${esc(me.son)}, son of ${esc(me.mother)}</h2>${bigBar('gl', KLEOS, v.g, GL)}${bigBar('dn', ATIMIA, v.s, SL)}</div></div>${saveNote ? `<p class="sg-msg" role="status">${esc(saveNote)}</p>` : ''}</section>`;
+      const now = `<section class="sg-card"><div class="sg-now"><span class="pic">${pic(picOf(v), 130)}</span><div><h2>${esc(me.son)}, son of ${esc(me.mother)}</h2>${bigBar('gl', KLEOS, v.g, GL)}${bigBar('dn', ATIMIA, v.s, SL)}</div></div>${trial || passed ? `<p style="margin:12px 0 0"><button type="button" class="tq-b g" id="sg-cert">Print my certificate</button> <a href="${root}../../certificates/">My Hall of Certificates</a></p>` : ''}${saveNote ? `<p class="sg-msg" role="status">${esc(saveNote)}</p>` : ''}</section>`;
       // One thing at a time, always at the top: the fate with a button to go on, the ending, the coin, the wait for the next page, or the choice.
       const next = 'choice ' + (i + 1) + ' of ' + STAGES.length, open = pages > i;
-      const wait = `<p style="margin:0">Each page of booklet answers you send opens one choice. You have sent <b>${pages}</b> and used <b>${i}</b>. Send <b>one more page</b> to open ${next}.</p><p style="margin:14px 0 0"><a class="btn" href="${root}">Go to the booklet pages →</a></p>`;
+      const wait = `<p style="margin:0">Each topic quiz you pass opens two choices, and you have used both. Pass <b>topic quiz ${passed + 1}</b> to open ${next}.</p>`;
       if (fresh) { const f = +fresh.slice(1) - 1;
         h += `<section class="sg-card"><p class="eyebrow">${esc(STAGES[f].age)}</p><h2>${esc(STAGES[f].title)}</h2>${result(f, me.picks[fresh])}
-          ${v.end || open ? `<button type="button" class="btn sg-next" id="sg-next">${v.end ? 'See how it ended →' : `Next: ${next} →`}</button>` : `<div class="sg-wait"><h3>What next?</h3>${wait}</div>`}</section>`; }
+          ${v.end || open ? `<button type="button" class="btn sg-next" id="sg-next">${v.end ? 'See how it ended →' : `Next: ${next} →`}</button>` : `<div class="sg-wait"><h3>What next?</h3>${wait}</div>`}</section>${v.end || open ? '' : nextCard()}`; }
       else if (v.end) { const E = ENDS[v.end];
         h += `<section class="sg-card sg-end"><p class="eyebrow">How it ended</p><h2 style="font-size:36px">${esc(E.name)}</h2><span class="pic">${pic(E.pic, 170)}</span><p style="font:400 21px/1.5 Georgia,serif;text-align:left">${fill(E.text)}</p>
           <p><b>${[E.g ? KLEOS + ' +' + E.g : '', E.s ? ATIMIA + ' +' + E.s : ''].filter(Boolean).join(' · ')}</b></p>${nosy(E.next)}${whyBox(E)}</section>`; }
       else if (chosen) h += `<section class="sg-card sg-flipcard" id="sg-flip"><p class="eyebrow">${esc(S.age)} · ${esc(S.title)}</p><p class="sg-msg" style="margin:0">You chose: <b>${esc(S[chosen[0]].t)}</b></p><p class="sg-tease">${fill(S[chosen[0]].tease)}</p>
           <button type="button" class="sg-coin" id="sg-coin" aria-label="Flip the coin of fate"><span class="in">${COIN}</span></button><p class="sg-land" id="sg-land" role="status">Flip the coin of fate</p>
           <p class="sg-msg" style="margin:6px 0 0">Real Spartan money was iron, and so heavy that you needed oxen to move it. This is the travel size.</p></section>`;
-      else if (!open) h += `<section class="sg-card"><p class="eyebrow">Next: ${esc(S.age)} · ${next}</p><h2>${esc(me.son)} is still growing</h2>${wait}</section>`;
+      else if (!open) h += `<section class="sg-card"><p class="eyebrow">Next: ${esc(S.age)} · ${next}</p><h2>${esc(me.son)} is still growing</h2>${wait}</section>${nextCard()}`;
       else { const ks = order[i] || (order[i] = Math.random() < 0.5 ? ['a', 'b'] : ['b', 'a']);
         h += `<section class="sg-card" id="sg-stage"><p class="eyebrow">${esc(S.age)} · ${next}</p><h2>${esc(S.title)}</h2><p class="sg-ask">${fill(S.ask)}</p><div class="sg-two">${ks.map(k => `<button type="button" data-k="${k}">${esc(S[k].t)}</button>`).join('')}</div>
           ${trial ? '' : '<p class="sg-msg" style="margin:14px 0 0">Once you choose, it is final.</p>'}</section>`; }
       h += now;
       if (v.n) h += `<section class="sg-card"><h2>His life so far</h2><ul class="sg-life">${STAGES.slice(0, v.n).map((x, n) => { const p = me.picks['s' + (n + 1)], c = p[1] === '1', o = fateOf(n, p); return `<li><b>${esc(x.age)}</b><span>${esc(x[p[0]].t)}. ${fill(o[1])}</span><b class="${c ? 'gl' : 'dn'}">${c ? KLEOS : ATIMIA} +${o[0]}</b></li>`; }).join('')}</ul></section>`;
     }
+    if (on && topics) h += `<section class="sg-card" id="sg-quizzes"><h2>My badges</h2><p class="sg-msg">${trial ? 'You can open any quiz, and nothing is saved.' : 'One for every topic quiz you pass. Get 10 out of 10 and it turns gold.'}</p>${TQ.list(topics, trial ? [] : res, trial ? 0 : passed, { trial: !!trial })}${trial ? '<p style="margin:12px 0 0"><button type="button" class="tq-b g" id="sg-allq">See every quiz question</button></p>' : ''}<p class="sg-msg" style="margin:12px 0 0">This is not an assessment: you can have as many tries as you like, and you never lose a badge. Your teacher can see your scores.</p></section>`;
     h += `<p class="sg-row"><a class="btn alt" href="${root}sparta/">See the class page: Sparta ${season()}</a>${trial || !teacher() ? '' : '<button type="button" class="btn ghost" id="sg-try">Try it without saving</button>'}</p>`;
     h += '<p class="sg-msg">These stories come from Plutarch, who wrote about 500 years after Sparta’s great days and loved a good story. Agido, Polydoros, the goat and most of the fates are made up.</p>';
     box.innerHTML = h; drawn = performance.now(); wire(box);
@@ -511,6 +527,9 @@
     const on = (id, f) => { const b = $(id); if (b) b.addEventListener('click', f); };
     const blank = () => ({ mother: 'Gorgo', son: 'Demaratos', picks: {} });
     const startTry = () => { trial = blank(); flipping = fresh = ''; game(); };
+    box.querySelectorAll('[data-tq]').forEach(b => b.addEventListener('click', () => { if (!tooSoon()) takeQuiz(+b.dataset.tq); }));
+    on('sg-cert', () => TQ.certificate(certs(trial ? QUIZZES : passed, trial ? [] : res, cur()).pop()));
+    on('sg-allq', () => { box.innerHTML = '<section class="sg-card"><h2>Every quiz question</h2><p>The right answer comes first here (✓). Students see the answers in a different order each time. Questions marked “new” were written for these quizzes; the rest are also in the practice quizzes on the booklet pages. The final quiz draws from all of them.</p><button type="button" class="tq-b g" id="sg-back">Back to Try it</button></section>' + TQ.all(topics).replace(/bg-card/g, 'sg-card'); $('sg-back').addEventListener('click', () => { game(); window.scrollTo(0, 0); }); window.scrollTo(0, 0); });
     on('sg-all', () => { showAll = true; game(); window.scrollTo(0, 0); });
     on('sg-try', startTry); on('sg-again', () => { trial = { picks: {} }; flipping = fresh = ''; game(); });
     on('sg-real', () => { trial = null; flipping = fresh = ''; game(); });
@@ -582,10 +601,10 @@
   // There this file is loaded with data-live, so it only registers this and draws nothing itself.
   let asked = '';
   const standing = j => {
-    real = read();
-    if (!real) return [{ k: 'My Spartan baby', v: (j.subs || []).some(x => x.task === 'Page answers' && String(x.page).indexOf(UNIT + '-') === 0) ? 'waiting for you to name him' : 'not born yet: send your first page' }];
+    real = read(); const n = Math.min(QUIZZES, TQ.passed(TQ.results(UNIT, j))), q = { k: 'Topic quizzes', v: n + ' of ' + QUIZZES };
+    if (!real) return [{ k: 'My Spartan baby', v: n ? 'waiting for you to name him' : 'not born yet: pass the first topic quiz' }, q];
     const t = tally(real.picks);
-    return [{ k: 'My Spartan baby', v: real.son + ', son of ' + real.mother }, { k: KLEOS, v: t.g + ', ' + t.gl }, { k: ATIMIA, v: t.s + ', ' + t.sl }];
+    return [{ k: 'My Spartan baby', v: real.son + ', son of ' + real.mother }, q, { k: KLEOS, v: t.g + ', ' + t.gl }, { k: ATIMIA, v: t.s + ', ' + t.sl }];
   };
   (window.GAMES = window.GAMES || {})[UNIT] = { live: j => {
     if (asked !== KEY()) {   // once per sign-in: he may have been raised on another computer
@@ -593,7 +612,7 @@
       sync().then(() => { const el = document.querySelector('#games a[href*="' + UNIT + '/mother"] .gl'); if (el) el.innerHTML = standing(j).map(x => esc(x.k) + ': <b>' + esc(x.v) + '</b>').join('<br>'); });
     }
     return standing(j);
-  } };
+  }, certs: async (j, example) => { await sync(); const R = TQ.results(UNIT, j); return certs(Math.min(QUIZZES, TQ.passed(R)), R, example ? { mother: 'Gyrtias', son: 'Akrotatos', picks: {} } : real); } };
   if (ME_LIVE) return;
   if (!isGame && !isWall && !document.querySelector('main section.hero')) return;   // teacher page: only the sums above are needed
   const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
@@ -604,17 +623,16 @@
   async function start(again) {
     if (isWall) return loadWall();
     const who = (window.SP && SP.user && SP.user.email) || '';
-    if (who && who === account && !again) return;   // SP.ready can fire twice for one sign-in
+    if (who && who === account && !again) return;   // SP.ready can fire twice for one sign-in, and must not lose a quiz half way through
+    quiz = -1; if (isGame) TQ.style();
     const r = ++run; account = who;
     if (!who) { real = null; trial = null; if (isGame) game(); strip(); return; }
     if (isGame && !again) { trial = null; loaded = false; flipping = fresh = ''; }
-    real = read(); await pagesSent(); if (r !== run) return;
+    real = read(); await Promise.all([quizzesPassed(), !isGame || topics || TQ.load(UNIT).then(t => { topics = t; }, e => { topicErr = e.message; })]); if (r !== run) return;
     if (isGame || !real) await sync();
     if (r !== run) return;
     if (isGame) { loaded = true; game(); offerTry(); } strip();
   }
   if (window.SP) SP.ready.push(() => start());
   start();
-  // After "Send my answers" works, count the new page.
-  const g = $('gmsg'); if (g) new MutationObserver(() => { if (/^Sent /.test(g.textContent)) start(true); }).observe(g, { childList: true, characterData: true, subtree: true });
 })();

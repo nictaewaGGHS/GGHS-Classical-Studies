@@ -1,0 +1,52 @@
+# Topic quizzes: the way up this unit's badge ladder (units/topic-quiz.js). One line for each quiz, in order:
+# @topic name | first section to last section     @final name = the last quiz, drawn from the whole unit
+# There must be exactly one quiz for each step up the ladder. Then extra questions, only used here, under === section:
+# quiz question | right answer | wrong ;; wrong ;; wrong | why it is right (for the teacher) | part of the page to read again
+# A topic also uses the practice quiz questions of its sections (practice.txt). Keep at least 13 in a topic, so a second try is different.
+
+@topic What gender is | 1.1 to 1.2
+@topic Theories of gender | 1.3 to 1.5
+@topic Semonides | 2.1
+@topic Hesiod | 2.2 to 2.3
+@topic Agamemnon | 3.1 to 3.3
+@topic Monstrous Medea | 3.4 to 3.5
+@topic Medea and Jason | 3.6 to 3.7
+@topic The Bacchae | 3.8 to 3.9
+@final All of Gender and Myth
+
+=== 1.1
+quiz What is gender in sociology? | The behaviour expected of men and women | The parts of the body we are born with ;; The number of men and women ;; The language a family speaks | Sex is about the body. Gender is social and cultural. | (i) A Sociological View of Gender
+quiz What is socialisation? | Learning your culture and who you are | Making new friends at school ;; Working for a wage ;; Moving to another country | People learn their culture and gain a sense of identity. | (ii) Socialisation and Gender
+
+=== 1.2
+quiz Which of these is a social construct in this section? | A nation | A mountain ;; The rain ;; A river | A nation is a group of people who happen to share a language and history. | (i) What is Social Construction?
+quiz Which event challenged the dominant ideas about women? | Women getting the vote | The invention of money ;; Children going to school ;; The printing of books | It is the example given of social action. | (ii) Four Key Elements
+
+=== 2.1
+quiz Which woman does Semonides call “pure evil, and aware of everything”? | The fox | The pig ;; The bee ;; The horse | She says that good is bad and bad is good. | Semonides: the types of women (lines 1–41)
+quiz What does Semonides complain about in the dog woman? | She never stops barking | She never washes ;; She never eats ;; She never leaves her chair | A man cannot stop her with threats, stones or sweet talk. | Semonides: the types of women (lines 1–41)
+quiz What is the one useful thing the earth woman can do? | Eat | Weave ;; Cook ;; Sing | She has no sense of good or bad and drags her chair up to the fire. | Semonides: the types of women (lines 1–41)
+quiz Which woman works only when she is forced, and eats all day? | The ass | The fox ;; The sea ;; The bee | She does her work once she is threatened. | Semonides (lines 42–83)
+quiz What does the weasel woman do to her neighbours? | Steals from them | Bites them ;; Cooks for them ;; Lies about them | She steals from neighbours and from sacrificial feasts. | Semonides (lines 42–83)
+quiz Who praises the sea woman on her calm days? | A guest in the house | Her own mother ;; The goddess Hera ;; Her children | The guest says she is the best in all the world. The next day she is wild. | Semonides: the types of women (lines 1–41)
+
+=== 2.2
+quiz Who taught Pandora needlework and weaving? | Athene | Aphrodite ;; Hephaestus ;; Hermes | Aphrodite gave her grace and cruel longing. | Works and Days
+quiz Who accepted Pandora as a gift? | Epimetheus | Prometheus ;; Hermes ;; Zeus | He forgot what Prometheus had told him. | Works and Days
+quiz What does the name Pandora mean in this poem? | All Endowed | Bringer of fire ;; First mother ;; Clay child | Each of the gods on Olympus gave her a gift. | Works and Days
+
+=== 3.4
+quiz Whom does Jason decide to marry? | The king of Corinth’s daughter | The queen of Athens ;; A maenad from Lydia ;; The nurse’s sister | He says she will raise his political status. | The Story
+quiz What does Medea ask Aigeus for in return for her help? | A safe home in his city | A ship full of gold ;; An army ;; A new husband | She promises to use her magical drugs to help him have children. | The Story
+
+=== 3.6
+quiz Why does Medea say she killed her children? | It would hurt Jason the most | The gods ordered her to ;; She had no food for them ;; Creon forced her to | “Because it is this that will sting my man most.” | The chorus denounces her
+quiz Who does Medea win over by talking about how hard marriage is for women? | The chorus | Creon ;; Aigeus ;; Jason | She speaks to the women of Corinth. | Performing Femininity
+
+=== 3.7
+quiz What does Medea attack in her first speech to Jason? | His manliness | His clothes ;; His singing ;; His father | She strips him of his masculinity and calls him a coward. | Commentary
+quiz What does Medea do to Jason’s ego in their second meeting? | Flatters it | Laughs at it ;; Ignores it ;; Crushes it | She puts herself down and says he showed sound sense. | Interaction #2
+
+=== 3.8
+quiz Why has Dionysus come back to Thebes? | To punish the people | To marry Agave ;; To hide from Zeus ;; To become a farmer | Pentheus refuses to accept him as a god. | Context
+quiz What does Agave think she is carrying at the end? | A lion’s head | A wine jar ;; A deer ;; A baby | It is the head of her own son, Pentheus. | Context

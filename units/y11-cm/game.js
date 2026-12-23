@@ -1,13 +1,13 @@
 /* badge-game · Creation Myths (Year 11): "Something Is Eating the Universe". The shared part is units/badge-game.js (read its notes first).
    You are a speck in the gap, and you are hungry. Every meal makes you bigger, but b = how much trouble it is inside you. When the
-   trouble in your belly goes over LIMIT, everything comes back up, last in first out, like Kronos (1.8). A page's self-check lets you
+   trouble in your belly goes over LIMIT, everything comes back up, last in first out, like Kronos (1.8). Full marks in a topic quiz lets you
    chew a meal, which takes 2 off its trouble. pick.m = this meal was the one that brought it all up (fixed when you choose). */
 (() => {
 const LIMIT = 9;
 const trouble = st => st.belly.reduce((a, d) => a + (d.chewed ? Math.max(0, d.b - 2) : d.b), 0);
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
-  unit: 'y11-cm', n: 25, points: 'crumbs', name: 'Something Is Eating the Universe', unitName: 'Creation Myths', yearName: 'Year 11 · Beliefs',
-  lead: 'In the beginning there was a gap, and in the gap there was a speck. The speck was you, and you were starving. Every page you send makes you bigger. Mind what you swallow: some of it kicks.',
+  unit: 'y11-cm', n: 25, name: 'Something Is Eating the Universe', unitName: 'Creation Myths', yearName: 'Year 11 · Beliefs',
+  lead: 'In the beginning there was a gap, and in the gap there was a speck. The speck was you, and you were starving. Every topic quiz you pass makes you bigger. Mind what you swallow: some of it kicks.',
   ranks: [
     ['A Speck', 'You are the smallest thing there is. To be fair, there isn’t much else yet.'],
     ['A Crumb', 'You could now be seen, if anybody had eyes.'],
@@ -26,7 +26,7 @@ const trouble = st => st.belly.reduce((a, d) => a + (d.chewed ? Math.max(0, d.b 
     const d = { n: r.n, b: r.b, chewed: p.x != null }; st.last = [];
     if (p.m) { st.last = [d].concat(st.belly.slice().reverse()); st.belly = []; st.up++; } else st.belly.push(d);
   },
-  extra: { name: 'You chewed', locked: 'You swallowed that whole. Tick the self-check on your pages and you can go back and chew.',
+  extra: { name: 'You chewed', locked: 'You swallowed that whole. Get 10 out of 10 in this part’s topic quiz and you can go back and chew.',
     can: (S, p) => !p.m, label: (S, p) => `Chew it properly: ${S.o[p.c].r[0].n}`,
     text: (S, p) => ['Forty times, like your grandmother told you. It stops wriggling.', 'It says “ow”, and then something rude, and then nothing.', 'Much better. It settles down next to the others and they start a card game.', 'You find a bone. You find a sandal. You decide to stop looking.'][p.x % 4] },
   said: (S, p, o, r, st) => p.m ? 'Oh dear. It all comes back up, last thing first: ' + st.last.map(d => d.n).join(', ') + '. You are still just as big, but your belly is empty and everyone is staring.'
@@ -84,7 +84,7 @@ const trouble = st => st.belly.reduce((a, d) => a + (d.chewed ? Math.max(0, d.b 
       o: [{ t: 'A tiny silver hammer', r: [{ n: 'a hammer necklace', b: 3, s: 'It is meant to protect people from giants. You are now a giant. It is doing its best.' }] },
         { t: 'Snorri’s book', r: [{ n: 'the whole story so far', b: 2, s: 'You swallow the story of everything you have ever swallowed. For a moment you are inside yourself, waving.' }] }],
       why: 'More than a thousand hammer pendants have been found across the Viking world. The Prose Edda was put together around 1220 by Snorri Sturluson, a Christian, about two centuries after Iceland converted.', src: 'Section 2.13' },
-    { t: 'One thing left', at: 'doc', look: '2.11', q: 'You have eaten the universe. It is very quiet. There is only one thing left, and it is a small voice in your tummy that says, “Hello? Can we come out now?”',
+    { t: 'One thing left', look: '2.11', q: 'You have eaten the universe. It is very quiet. There is only one thing left, and it is a small voice in your tummy that says, “Hello? Can we come out now?”',
       o: [{ t: 'Open your mouth', r: [{ n: 'your pride', b: 0, s: 'Out comes light, then sea, then green grass, then a very annoyed cow. Two people climb out of a wood and ask what day it is. You have made a world. It’s a bit damp.' }] },
         { t: 'Keep your mouth shut', r: [{ n: 'the last word', b: 9, s: 'You hold it in. You hold it in some more. Somewhere in the dark there is a gap, and in the gap a very small speck wakes up. It’s hungry.' }] }],
       why: 'There are two versions of the end of Ragnarok. In the older one there is nothing left but the void. In the later one, probably shaped by Christianity, a green new world rises from the sea.', src: 'Section 2.11' }

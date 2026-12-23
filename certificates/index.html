@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=2"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hall of Certificates · GGHS Classics</title>
+<link rel="stylesheet" href="../common.css?v=18">
+<style>
+main{max-width:1240px;padding-top:28px}
+.lead{margin:0 0 20px;font:21px/1.5 Georgia,serif}
+.wall{margin:0 0 30px;border:3px solid #140e0b;border-radius:14px;overflow:hidden;background:#7d3a24;background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.07) 0 2px,transparent 2px 46px)}
+.wall header{all:unset;display:flex;gap:4px 16px;align-items:baseline;flex-wrap:wrap;background:#140e0b;color:#f3ecdc;padding:12px 22px;border-bottom:8px solid #cf7a3c}
+.wall h2{margin:0;font:400 27px/1.2 Georgia,serif;color:#f3ecdc}.wall header span{font-size:16px;flex:1;min-width:200px}.wall header a{color:#f0b184;font-weight:700;font-size:16px}
+.hang{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:34px 28px;padding:44px 26px 34px;margin:0;list-style:none}
+.hang li{position:relative}
+.hang li::before{content:'';position:absolute;left:50%;top:-23px;width:64px;height:64px;margin-left:-32px;border:2px solid #e8c9a0;border-width:2px 0 0 2px;transform:rotate(45deg) scale(.72);z-index:0}
+.hang li::after{content:'';position:absolute;left:50%;top:-24px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#f3ecdc;box-shadow:0 2px 3px rgba(0,0,0,.5)}
+.fr{position:relative;z-index:1;display:block;width:100%;box-sizing:border-box;padding:12px;border:0;border-radius:3px;background:linear-gradient(135deg,#5b3517,#2d1a0b);box-shadow:0 10px 18px rgba(0,0,0,.45),inset 0 0 0 3px #a86f35;cursor:pointer;color:inherit;transition:transform .15s}
+.fr:hover{transform:translateY(-4px)}.fr:focus-visible{outline:4px solid #f3ecdc;outline-offset:3px}
+.fr .tq-cert{border-width:1px;outline-width:3px;outline-offset:-7px}.fr .tq-cert .who,.fr .tq-cert .rk{font-size:6.6cqw}.fr .tq-cert p{font-size:3cqw}.fr .tq-cert .ab{display:none}.fr .tq-cert .ft{font-size:2.8cqw}.fr .tq-cert .pc{height:19cqw}
+.fr.top{background:linear-gradient(135deg,#f2d27a,#a87a12);box-shadow:0 10px 18px rgba(0,0,0,.45),inset 0 0 0 3px #fff0bd}
+.nxt{position:relative;z-index:1;display:grid;place-content:center;box-sizing:border-box;width:100%;aspect-ratio:297/213;padding:16px;border:3px dashed #e8c9a0;border-radius:3px;background:#5f2a19;color:#fff;text-align:center;text-decoration:none;font:19px/1.4 Georgia,serif}.nxt b{color:#ffd3ad}.nxt:hover,.nxt:focus-visible{background:#4a1f12;outline:3px solid #f3ecdc}
+.todo{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:12px 0 0}.todo a{display:block;padding:12px 16px;border:2px solid #d9c9b0;border-radius:12px;background:#fff;color:#140e0b;text-decoration:none;font-weight:700}.todo a:hover{border-color:#cf7a3c}.todo span{display:block;font-weight:400;font-size:16px;color:#5a4636}
+@media(prefers-reduced-motion:reduce){.fr{transition:none}}
+</style>
+</head><body>
+<header class="top"><div><h1><a href="../" style="color:inherit;text-decoration:none">GGHS <b>Classics</b></a> · Hall of Certificates</h1><div class="sub"><a href="../">← Home</a> · <a href="../y11/">Year 11</a> · <a href="../y12/">Year 12</a> · <a href="../y13/">Year 13</a> · <a href="../my-work/">My work</a></div></div><div id="spauth"></div></header>
+<main>
+<p class="lead">Every rank you reach hangs here. Click a certificate to see it full size and print it.</p>
+<div id="hall"><p class="empty">Loading…</p></div>
+</main>
+<script>window.SP_MYWORK = '../my-work/';</script>
+<script src="../courses.js?v=74"></script>
+<script src="../stupid-pots/lms.js?v=10"></script>
+<script src="../units/topic-quiz.js?v=1"></script>
+<script src="../units/badge-game.js?v=2" data-live></script>
+<script>
+/* Hall of Certificates (Nic, 23 Dec 2026): one wall for each unit's badge game, with a certificate for every rank reached.
+   The certificates come from the games themselves: GAMES[id].certs(portal) in units/badge-game.js, y11-rs/game.js and y11-ss/game.js.
+   The list of games is courses.js games. Nothing is saved here. The teacher can fill the hall with an example. */
+(() => {
+  const hall = document.getElementById('hall');
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const games = [].concat(...Object.values(COURSES).map(c => (c.games || []).filter(g => g.live).map(g => Object.assign({ year: c.year, unitId: g.url.split('/')[1] }, g))));
+  let scripts = null, run = 0, example = false, teacher = false, portal = null;
+  const load = () => scripts = scripts || Promise.all(games.map(g => new Promise(done => { const s = document.createElement('script'); s.src = '../' + g.live; s.setAttribute('data-live', ''); s.onload = s.onerror = done; document.head.appendChild(s); })));
+  // Every quiz passed, one a week, for the teacher to see what a full hall looks like.
+  const full = () => ({ mcq: [].concat(...games.map(g => Array.from({ length: 12 }, (_, k) => ({ page: g.unitId + '-rankquiz', set: 'q' + (k + 1), score: 9, total: 10, time: new Date(Date.now() - (12 - k) * 6048e5) })))), subs: [], docs: {}, choices: {} });
+  async function show() {
+    const mine = ++run;
+    if (!window.SP || !SP.user) { portal = null; example = false; hall.innerHTML = '<p class="empty">Sign in with your school Google account (top right) to see your certificates.</p>'; return; }
+    TQ.style();
+    if (!portal) {
+      hall.innerHTML = '<p class="empty">Loading…</p>';
+      try { await load(); if (TQ.waiting()) await TQ.flush(); const [p, h] = await Promise.all([SP.portal(), SP.call('hello', {}).catch(() => ({}))]); if (mine !== run) return; portal = p; teacher = !!h.teacher; }
+      catch (e) { if (mine === run) hall.innerHTML = '<p class="empty">Couldn’t load your certificates just now: ' + esc(e.message) + '</p>'; return; }
+    }
+    const from = example ? full() : portal;
+    const walls = await Promise.all(games.map(async g => { let certs = []; const G = (window.GAMES || {})[g.id]; try { certs = G && G.certs ? await G.certs(from, example) : []; } catch (e) {} return { g, certs, passed: TQ.passed(TQ.results(g.unitId, from)) }; }));
+    if (mine !== run) return;
+    const on = walls.filter(w => w.certs.length || w.passed), off = walls.filter(w => !w.certs.length && !w.passed), n = on.reduce((a, w) => a + w.certs.length, 0);
+    hall.innerHTML = (teacher ? `<section class="card"><p style="margin:0 0 10px">${example ? 'This is an example with every rank reached. Nothing here is saved.' : 'You are signed in as the teacher, so you have no certificates of your own.'}</p><button type="button" class="btn ghost" id="ex">${example ? 'Back to my own hall' : 'Show me a full hall'}</button></section>` : '')
+      + (on.length ? `<p class="lead"><b>${n}</b> certificate${n === 1 ? '' : 's'} so far.</p>` : teacher ? '' : '<section class="card"><h2>The walls are bare</h2><p style="margin:0">Pass your first topic quiz and your first certificate goes up. Pick a unit below to start.</p></section>')
+      + on.map((w, k) => { const of = w.certs.length ? w.certs[0].of : 0, last = w.certs.length && w.certs[w.certs.length - 1].n >= of;
+        return `<section class="wall"><header><h2>${esc(w.g.unit)}</h2><span>${esc(w.g.year)} · ${esc(w.g.name)}</span><a href="../${esc(w.g.url)}">My rank</a></header><ul class="hang">${w.certs.map((c, i) => `<li><button type="button" class="fr${c.n === of ? ' top' : ''}" data-c="${k} ${i}" aria-label="${esc(c.rank)}, ${esc(c.unit)}. See it full size">${TQ.certHtml(c)}</button></li>`).join('')}${last ? '' : `<li><a class="nxt" href="../${esc(w.g.url)}">${w.certs.length ? 'The next one goes here.<br><b>Take the quiz →</b>' : 'You have passed a quiz, but your son needs a name first.<br><b>Name him →</b>'}</a></li>`}</ul></section>`; }).join('')
+      + (off.length ? `<section class="card"><h2>${on.length ? 'Still to start' : 'Units'}</h2><div class="todo">${off.map(w => `<a href="../${esc(w.g.url)}">${esc(w.g.unit)}<span>${esc(w.g.year)} · ${esc(w.g.name)}</span></a>`).join('')}</div></section>` : '');
+    hall.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { const [k, i] = b.dataset.c.split(' '); TQ.certificate(on[k].certs[i]); });
+    const x = document.getElementById('ex'); if (x) x.onclick = () => { example = !example; show(); };
+  }
+  if (window.SP) SP.ready.push(() => { portal = null; show(); });
+  show();
+})();
+</script>
+</body></html>

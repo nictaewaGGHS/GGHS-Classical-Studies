@@ -89,7 +89,7 @@
   }
   // Games Overview: the units' badge systems (courses.js games: [...]), if the year has any, and the way to the Games page.
   function games() {
-    const all = (h) => `<div class="row"><a class="btn alt" href="${window.SITE_ROOT}games/">🎲 Open the Games page</a><span class="msg">${h}</span></div>`;
+    const all = (h) => `<div class="row"><a class="btn alt" href="${window.SITE_ROOT}games/">🎲 Open the Games page</a>${(C.games || []).length ? `<a class="btn ghost" href="${window.SITE_ROOT}certificates/">🏛 My Hall of Certificates</a>` : ''}<span class="msg">${h}</span></div>`;
     if (!(C.games || []).length) return `<section class="card" id="games"><h2>Games</h2>${all('Every game, for every year.')}</section>`;
     return `<style>.ulist a.game{display:block;font:700 18px Arial,sans-serif;padding:14px 16px;border-radius:12px;border:2px solid #cf7a3c;background:#fff;color:#140e0b;text-decoration:none}.ulist a.game:hover{background:#f3ecdc}.ulist .game span,.ulist .game em{display:block;font-weight:400;font-size:15px;color:#5a4636;font-style:normal}.ulist .game em{color:#8a4a1c;font-weight:700}.ulist .game .gl{margin-top:8px;padding-top:8px;border-top:1px solid #e6dccb;font-size:16px;color:#140e0b}.ulist .game .gl b{color:#8a4a1c}.ulist div.game{font:700 18px Arial,sans-serif;padding:14px 16px;border-radius:12px;border:2px dashed #d9c9b0;background:#faf6ee;color:#5a4636}</style>
       <section class="card" id="games"><h2>Games Overview</h2>

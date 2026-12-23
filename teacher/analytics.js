@@ -1,10 +1,11 @@
-/* Teacher page: the Analytics tab. Four views:
+/* Teacher page: the Analytics tab. Five views:
      Who needs a hand     who is behind where the class is up to (the Booklet tracker), and who has gone quiet
      Section by section   how many students sent each section, questions left blank, tick-list points not ticked
+     Topic quizzes        how each badge quiz is going, the questions most often missed, and who is stuck (units/topic-quiz.js)
      To mark              work with no mark or comment yet, and students who have had no feedback
      End of unit          the class's End of unit answers (units/end-of-unit.js)
-   The first three use only what the teacher page has already loaded, so they need nothing new from the server.
-   Quiz scores are never sent to the server (students are told so), so they can't be here.
+   All but the last use only what the teacher page has already loaded, so they need nothing new from the server.
+   Topic quizzes are the only quiz scores here. The practice quiz on each booklet page is never sent (students are told so).
    Students' answers live only on the server ('Reflections' and 'Unit reviews' in the Sheet). When a student hides their name on the
    unit review, the server sends no name and no email. The made-up class is written here and is never saved. */
 window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, sampleClass, open }) => {
@@ -22,7 +23,7 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
     .an-sec{display:grid;grid-template-columns:300px 1fr 90px;gap:12px;align-items:center;margin:7px 0;font-size:16px}.an-line{border-top:3px solid #140e0b;margin:12px 0;padding-top:4px;font:700 15px Arial}
     .an-t td:last-child{text-align:right}.an-t td{vertical-align:middle}
     @media(max-width:700px){.an-r,.an-sec{grid-template-columns:1fr;gap:3px}.an-s summary{grid-template-columns:20px 1fr}.an-s summary>*{grid-column:2}.an-s summary::before{grid-column:1;grid-row:1}}`;
-  const VIEWS = { help: 'Who needs a hand', sections: 'Section by section', mark: 'To mark', end: 'End of unit' };
+  const VIEWS = { help: 'Who needs a hand', sections: 'Section by section', quiz: 'Topic quizzes', mark: 'To mark', end: 'End of unit' };
   let view = 'help';
   const nav = () => `<div class="tabs sm" id="an-views">${Object.keys(VIEWS).map(k => `<button data-av="${k}" aria-selected="${k === view}">${VIEWS[k]}</button>`).join('')}</div>`;
   let unitId = '', got = {}, err = {}, sample = null, seq = 0;   // sample: null = until real answers arrive, then true or false once chosen
@@ -116,6 +117,10 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
     const o = T[g.key], done = o && o.unit ? g.opt.booklet.slice(0, Number(o.step) || 0) : [];
     return g.pages.filter(p => done.some(b => b === p.path || b.startsWith(p.path + ':')));
   }
+  // Units with a badge ladder: their topic quizzes are saved under '<unit>-rankquiz' (see units/topic-quiz.js).
+  const isQuiz = x => /-rankquiz$/.test(x.page);
+  const ladders = C => (C.games || []).filter(g => /^units\//.test(g.url || '')).map(g => ({ id: g.url.split('/')[1], name: g.unit, game: g.name }));
+  const quizPages = C => ladders(C).map(l => l.id + '-rankquiz');
   let madeUp = {};
   function sampleData(C) {
     if (madeUp[C.id]) return madeUp[C.id];
@@ -126,13 +131,14 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
   function build() {
     const C = course(), me = low(SP.user && SP.user.email), real = data(), ids = {}, gs = groups(C);
     const roster = (list || []).filter(x => x.cls === C.id), found = {};
-    [...real.subs, ...real.docs].forEach(x => { if (low(x.email) !== me) found[low(x.email)] = x.name || x.email; });
+    [...real.subs, ...real.docs, ...(real.mcq || []).filter(isQuiz)].forEach(x => { if (low(x.email) !== me) found[low(x.email)] = x.name || x.email; });
     const any = roster.length || Object.keys(found).length, demo = sample === null ? !any : sample, src = demo ? sampleData(C) : { D: real, T: track() || {} };
     const ps = demo ? src.list.filter(x => x.cls === C.id) : roster.length ? roster.map(x => ({ email: low(x.email), name: x.name || found[low(x.email)] || x.email })) : Object.keys(found).map(e => ({ email: e, name: found[e] }));
     ps.forEach(p => ids[p.email] = 1);
     const last = {}, act = {}, docs = {}, pick = {}, seen = (e, t) => { t = +new Date(t); if (t && !(act[e] > t)) act[e] = t; };
     src.D.subs.forEach(x => { const e = low(x.email); if (!ids[e]) return; const k = e + '|' + x.page, was = last[k]; last[k] = Object.assign({}, x, { email: e, before: !!was && (was.before || !!has(was)) }); seen(e, x.time); });
     src.D.docs.forEach(x => { const e = low(x.email); if (!ids[e]) return; docs[e + '|' + x.aid] = x; seen(e, x.submitted || x.edited || x.created); });
+    (src.D.mcq || []).filter(isQuiz).forEach(x => { if (ids[low(x.email)]) seen(low(x.email), x.time); });
     (src.D.choices || []).forEach(c => { pick[low(c.email) + '|' + c.unit] = c.option; });
     const sent = (e, pg) => last[e + '|' + pg.id];
     const takes = (e, g) => { const p = pickOf(C, g.u), c = p && pick[e + '|' + p.id], o = g.opt && pick[e + '|' + g.u.id];
@@ -142,7 +148,7 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
   }
   const banner = B => B.demo ? `<div class="card sample" style="margin-bottom:0"><b>Made-up class.</b> These are the pretend students, Student 1 to Student 20. Nothing here is saved.${B.any ? '' : '<br>No real student has sent anything yet.'}</div>` : '';
   const swap = B => `<div class="row"><button class="btn ghost s" id="an-sw">${B.demo ? 'Show my real class' : 'Show the made-up class'}</button></div>`;
-  const head = (B, h, about) => `<style>${CSS}</style>${nav()}<section class="card"><h2>${esc(B.C.year)}: ${h}</h2><p>${about}</p>${!B.demo && !B.roster ? '<p class="msg">Until your class list is set up, this can only show students who have sent something or started an assessment. Someone who has done nothing at all won’t be here.</p>' : ''}${banner(B)}${swap(B)}</section>`;
+  const head = (B, h, about) => `<style>${CSS}</style>${nav()}<section class="card"><h2>${esc(B.C.year)}: ${h}</h2><p>${about}</p>${!B.demo && !B.roster ? '<p class="msg">Until your class list is set up, this can only show students who have sent something, taken a topic quiz or started an assessment. Someone who has done nothing at all won’t be here.</p>' : ''}${banner(B)}${swap(B)}</section>`;
   const meter = (n, of) => `<span class="an-m" aria-hidden="true"><i style="width:${of ? n / of * 100 : 0}%"></i></span>`;
   const wire = B => { out.querySelector('#an-sw').onclick = () => { sample = !B.demo; draw(); }; };
 
@@ -221,6 +227,49 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
       <section class="card"><h2>What students say they missed</h2><p class="msg">After sending an answer, students can tick what it covered. These are the points most often left unticked, by the students who used the tick-list.</p>${table(top(missed), 'Point left unticked', x => `${x.c}<br><span class="sm" style="color:#5a4636">${esc(x.m.q)}</span>`)}</section>`;
   }
 
+  // ---- Topic quizzes ----
+  let quizId = '', quizSeq = 0;
+  const quizSets = {};
+  const quizSet = id => quizSets[id] = quizSets[id] || fetch('../units/' + id + '/quizzes.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('Couldn’t load this unit’s quizzes. Refresh the page to try again.'); return r.json(); }).catch(e => { delete quizSets[id]; throw e; });
+  const PASS = 8;
+  // Tries for the made-up class. Some questions are harder for everyone, so the lists have a shape.
+  function madeTries(id, T, who) {
+    const out = [], every = [].concat(...T.map(t => t.qs)), by = (f, a) => a.slice().sort((x, y) => f(x) - f(y));
+    who.forEach(p => { const reach = Math.floor(hash(p.email + id) * T.length * .8), last = hash(id + p.email), extra = last < .25 ? 3 : last < .5 ? 1 : 0;
+      for (let k = 0; k <= reach; k++) { const h = hash(p.email + id + k), fails = k === reach ? extra : h < .12 ? 2 : h < .4 ? 1 : 0;
+        for (let n = 0; n < fails + (k < reach ? 1 : 0); n++) { const key = p.email + k + n, bad = n < fails ? 3 + Math.floor(hash(key) * 3) : Math.floor(hash(key) * 3);
+          const ask = by(q => hash(key + q.id), T[k].final ? every : T[k].qs).slice(0, 10), wrong = by(q => hash(q.id) + hash(key + q.q) * .5, ask).slice(0, bad);
+          out.push({ email: p.email, page: id + '-rankquiz', set: 'q' + (k + 1), score: 10 - bad, total: 10, answers: JSON.stringify(ask.map(q => [q.id, wrong.indexOf(q) < 0 ? 0 : 1 + Math.floor(hash(key + q.id) ** 2 * (q.a.length - 1))])) }); } } });
+    return out;
+  }
+  async function drawQuiz() {
+    const n = ++quizSeq, B = build(), L = ladders(B.C), t = B.T[B.C.id] || {}, l = L.find(x => x.id === quizId) || L.find(x => x.id === t.unit) || L[0];
+    const h = head(B, 'topic quizzes', 'The quizzes students pass to go up a rank. They need 8 out of 10, and can try as often as they like. This is practice, not assessment, so nothing here is a mark.');
+    const pickUnit = `<div class="row" style="margin:0 0 12px"><label for="an-u"><b>Unit</b></label><select id="an-u" style="font:17px Arial;padding:8px;max-width:100%">${L.map(x => `<option value="${esc(x.id)}"${x === l ? ' selected' : ''}>${esc(x.name)}</option>`).join('')}</select>`;
+    const put = body => { out.innerHTML = h + body; wire(B); out.querySelectorAll('[data-av]').forEach(goView); out.querySelector('#an-u').onchange = e => { quizId = e.target.value; draw(); }; };
+    put(`<section class="card"><h2>${esc(l.name)}</h2>${pickUnit}</div><p class="msg">Loading the quizzes…</p></section>`);
+    let T; try { T = await quizSet(l.id); } catch (e) { if (n === quizSeq && here() && view === 'quiz') put(`<section class="card"><h2>${esc(l.name)}</h2>${pickUnit}</div><p class="msg">${esc(e.message)}</p></section>`); return; }
+    if (n !== quizSeq || !here() || view !== 'quiz') return;
+    const g = B.gs.find(x => x.id === l.id || (x.site || '').split('/')[1] === l.id), page = l.id + '-rankquiz';
+    const tries = B.demo ? madeTries(l.id, T, g ? g.who : B.ps) : (data().mcq || []).filter(x => x.page === page), mine = {};
+    tries.forEach(x => { const m = /^q(\d+)$/.exec(x.set), e = low(x.email), k = m && m[1] - 1; if (!m || k >= T.length) return; const r = (mine[e] = mine[e] || [])[k] = (mine[e] || [])[k] || { best: 0, n: 0 }; r.n++; r.best = Math.max(r.best, Number(x.score) || 0); });
+    const S = B.ps.filter(p => mine[p.email] || g && g.who.indexOf(p) >= 0).map(p => { const R = mine[p.email] || []; let up = 0; while (R[up] && R[up].best >= PASS) up++; return { p, R, up, now: up < T.length && R[up] || { best: 0, n: 0 } }; });
+    const stuck = S.filter(x => x.now.n >= 2).sort((a, b) => b.now.n - a.now.n), name = k => (T[k].final ? 'Final quiz: ' : 'Quiz ' + (k + 1) + ': ') + T[k].name;
+    // Every question that has been asked: how often it was wrong, and the wrong answer picked most.
+    const sec = Object.fromEntries([].concat(...T.map(q => q.secs)).map(s => [s.slug, s.n + ', '])), ids = {}, seen = {}, me = low(SP.user && SP.user.email); T.forEach(q => q.qs.forEach(x => ids[x.id] = Object.assign({ from: q.name }, x)));
+    let told = !tries.length;
+    tries.forEach(x => { if (low(x.email) === me) return; let a = x.answers; if (a != null) told = true; try { a = typeof a === 'string' ? JSON.parse(a.replace(/^'/, '')) : a; } catch (e) { a = null; }
+      (Array.isArray(a) ? a : []).forEach(([id, pick]) => { if (!ids[id]) return; const r = seen[id] = seen[id] || { q: ids[id], of: 0, no: 0, picks: {} }; r.of++; if (pick) { r.no++; r.picks[pick] = (r.picks[pick] || 0) + 1; } }); });
+    const hard = Object.values(seen).filter(r => r.of >= 3 && r.no > 1).sort((a, b) => b.no / b.of - a.no / a.of || b.no - a.no).slice(0, 12);
+    const most = r => { const [k, c] = Object.entries(r.picks).sort((a, b) => b[1] - a[1])[0]; return `${r.q.a[k] || ''} <span class="sm">(${c === 1 ? 'once' : c === 2 ? 'twice' : c + ' times'})</span>`; };
+    put(`<section class="card"><h2>${esc(l.name)}</h2>${pickUnit}<span class="msg">${plural(S.length, 'student')} · badge game: ${esc(l.game)}</span></div><p class="msg">How many students have passed each quiz.</p>
+        ${T.map((q, k) => { const ok = S.filter(x => x.R[k] && x.R[k].best >= PASS), av = ok.length ? ok.reduce((a, x) => a + x.R[k].n, 0) / ok.length : 0;
+          return `<div class="an-sec"><span>${esc(name(k))}</span>${meter(ok.length, S.length)}<b>${ok.length} of ${S.length}</b></div>${av >= 1.5 ? `<p class="msg" style="margin:0 0 8px">Took ${av.toFixed(1).replace('.0', '')} tries each on average.</p>` : ''}`; }).join('')}</section>
+      <section class="card"><h2>Stuck</h2><p class="msg">Two or more tries at their next quiz without passing it yet.</p>${stuck.length ? `<div style="overflow-x:auto"><table class="an-t"><tr><th>Student</th><th>Quiz</th><th>Best so far</th><th style="text-align:right">Tries</th></tr>${stuck.map(x => `<tr><td><b>${esc(x.p.name)}</b></td><td>${esc(name(x.up))}</td><td>${x.now.best} out of 10</td><td>${x.now.n}</td></tr>`).join('')}</table></div>` : '<p class="empty">Nobody.</p>'}</section>
+      <section class="card"><h2>Questions most often wrong</h2><p class="msg">Out of the times each question was asked. A question counts once it has been asked 3 times.</p>${!told ? '<p>The server needs its update before the answers to each question can show.</p>' : hard.length ? `<div style="overflow-x:auto"><table class="an-t"><tr><th>Question</th><th>Wrong answer picked most</th><th style="text-align:right">Wrong</th></tr>${hard.map(r => `<tr><td><b>${r.q.q}</b><br><span class="sm">Right answer: ${r.q.a[0]} · <a href="../units/${esc(l.id)}/${esc(r.q.p)}/#${esc(r.q.s)}" target="_blank">${esc((sec[r.q.p] || "") + r.q.t)}</a></span></td><td>${most(r)}</td><td style="white-space:nowrap"><b>${r.no} of ${r.of}</b></td></tr>`).join('')}</table></div>` : '<p class="empty">Nothing to show yet.</p>'}</section>
+      <section class="card"><h2>Each student</h2><p class="msg">Click a name to see their quizzes.</p>${S.slice().sort((a, b) => b.up - a.up).map(x => `<details class="an-st an-s"><summary><b>${esc(x.p.name)}</b>${meter(x.up, T.length)}<span>${x.up} of ${T.length} passed</span><span class="why">${x.up === T.length ? 'Top rank' : x.R.length ? '' : 'Hasn’t taken one yet'}</span></summary><ul>${x.R.map((r, k) => r ? `<li>${esc(name(k))}: best ${r.best} out of 10, ${r.n === 1 ? '1 try' : r.n + ' tries'}</li>` : '').join('') || '<li>No quizzes yet</li>'}</ul></details>`).join('') || '<p class="empty">Nobody yet.</p>'}</section>`);
+  }
+
   // ---- To mark ----
   function drawMark() {
     const B = build(), now = Date.now(), days = t => Math.max(0, Math.floor((now - new Date(t)) / 864e5)), ago = t => { const d = days(t); return d ? plural(d, 'day') : 'Today'; };
@@ -240,14 +289,15 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
     out.querySelectorAll('[data-go]').forEach(b => b.onclick = () => open(b.dataset.go, b.dataset.v));
   }
 
+  const goView = b => { b.onclick = () => { view = b.dataset.av; show(); const x = out.querySelector(`[data-av=${view}]`); if (x) x.focus({ preventScroll: true }); }; };
   function draw() {
-    ({ help: drawHelp, sections: drawSections, mark: drawMark, end: drawEnd })[view]();
-    out.querySelectorAll('[data-av]').forEach(b => b.onclick = () => { view = b.dataset.av; show(); const x = out.querySelector(`[data-av=${view}]`); if (x) x.focus({ preventScroll: true }); });
+    ({ help: drawHelp, sections: drawSections, quiz: drawQuiz, mark: drawMark, end: drawEnd })[view]();
+    out.querySelectorAll('[data-av]').forEach(goView);
   }
   function show() {
     draw(); if (!SP.user) return;
     if (view !== 'end') { fetchList(); return; }
     const us = units(), u = us.find(x => x.id === unitId) || us[0]; if (u) fetchIt(u);
   }
-  return { show };
+  return { show, quizPages };
 };

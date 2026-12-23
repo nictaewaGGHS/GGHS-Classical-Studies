@@ -47,15 +47,15 @@ main{max-width:1200px}
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=73"></script>
+<script src="../courses.js?v=74"></script>
 <script src="../olympian-wars/rules.js?v=11"></script><script src="../olympian-wars/art.js?v=1"></script><script src="../olympian-wars/settings.js?v=9"></script>
 <script src="resources.js?v=3"></script>
 <script src="classes.js?v=3"></script>
-<script src="analytics.js?v=5"></script>
+<script src="analytics.js?v=6"></script>
 <script src="announcements.js?v=1"></script>
 <script src="feedback.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=10"></script>
-<script src="../units/y11-ss/game.js?v=18"></script>
+<script src="../units/y11-ss/game.js?v=19"></script>
 <script>
 (() => {
   const ALL = window.COURSES, $ = id => document.getElementById(id), out = $('out');
@@ -98,7 +98,7 @@ main{max-width:1200px}
     if (!mine()) out.innerHTML = '<p class="empty">Loading…</p>';
     const y = C.id;
     try {
-      const [d, t] = await Promise.all([SP.call('course', { pages: yearPages() }), SP.call('track')]);
+      const [d, t] = await Promise.all([SP.call('course', { pages: yearPages().concat(analytics.quizPages(C)) }), SP.call('track')]);
       if (y !== C.id) return;
       D = d; T = t.track || {}; if (!mine()) draw();
     } catch (e) { if (!mine()) out.innerHTML = '<p class="empty">' + esc(e.message) + '</p>'; }

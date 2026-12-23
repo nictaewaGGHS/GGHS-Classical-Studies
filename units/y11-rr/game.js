@@ -1,8 +1,8 @@
 /* badge-game · Roman Religion (Year 11): "Dead Men's Sandals". The shared part is units/badge-game.js (read its notes first).
    You are promoted only when the person above you dies, and every choice finishes them off. Each one leaves a ghost: g = how cross
-   (1 to 3). A page's self-check earns nine black beans, which settle that ghost for good (the Lemuria, section 7). */
+   (1 to 3). Full marks in a topic quiz earns nine black beans, which settle that ghost for good (the Lemuria, section 7). */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
-  unit: 'y11-rr', n: 8, points: 'favour', name: 'Dead Men’s Sandals', unitName: 'Roman Religion', yearName: 'Year 11 · Beliefs',
+  unit: 'y11-rr', n: 8, name: 'Dead Men’s Sandals', unitName: 'Roman Religion', yearName: 'Year 11 · Beliefs',
   lead: 'You sweep the temple. Everyone above you has a better job and better sandals. You can only move up when one of them dies, and they do keep dying. The trouble is, they don’t leave.',
   ranks: [
     ['Temple Sweeper', 'You have a broom. Nobody knows your name. One of the pigeons does.'],
@@ -16,10 +16,9 @@
     ['Pontifex', 'You decide which signs count, and you know the secret name of Rome (4). Don’t tell the pigeon.'],
     ['Pontifex Maximus', 'Chief priest of Rome. There is nobody left above you. There are quite a few people behind you.']
   ],
-  rank: st => st.n,
   start: () => ({ ghosts: [] }),
   step(st, S, p, o, r) { st.ghosts.push({ who: S.who, g: r.g, quiet: p.x != null }); },
-  extra: { name: 'Nine black beans', locked: 'The ghost is still here. Tick the self-check on your pages and you will get some beans.',
+  extra: { name: 'Nine black beans', locked: 'The ghost is still here. Get 10 out of 10 in this part’s topic quiz and you will get some beans.',
     label: S => `Throw nine beans at ${S.who}’s ghost`,
     text: S => S.x },
   said: (S, p, o, r) => `${S.who} is dead, and you are ${S.now}. The ghost is ${['', 'a bit huffy', 'cross', 'furious'][r.g]}.`,
@@ -72,7 +71,7 @@
         { t: 'Forget all about it', r: [{ g: 3, s: 'At midnight there is a knock at his door. There are forty of them, and they have brought plates.' }] }],
       x: 'He asks if there is any sauce. There is not. He leaves in a huff, but he does leave.',
       why: 'At the Parentalia in February, families took small gifts to the tombs. Ovid says that when Rome once forgot, the dead came out and howled through the streets. All they wanted was some corn, salt, violets and bread soaked in wine.', src: 'Ovid, Fasti; Section 7' },
-    { t: 'Ninety-four and very well, thank you', at: 'doc', who: 'Longus', now: 'Pontifex Maximus', look: '7', q: 'Longus has been Pontifex Maximus for longer than anyone can remember. He is ninety-four. He runs up the stairs. You are the only person who can take over, and he has just asked you what you would like for your birthday.',
+    { t: 'Ninety-four and very well, thank you', who: 'Longus', now: 'Pontifex Maximus', look: '7', q: 'Longus has been Pontifex Maximus for longer than anyone can remember. He is ninety-four. He runs up the stairs. You are the only person who can take over, and he has just asked you what you would like for your birthday.',
       o: [{ t: '“Your job, please”', r: [{ g: 1, s: '“About time,” he says. “I’ve been waiting for one of you to ask.” He hands you the hat, sits down, and is dead before the cake comes.' }] },
         { t: '“Nothing, thank you”', r: [{ g: 2, s: '“Such good manners,” he says, and pats your head. That is the hand he was holding the banister with.' }] },
         { t: '“A pony”', r: [{ g: 3, s: 'He gets you one. He insists on riding it first, to make sure that it is safe. It is not safe.' }] }],

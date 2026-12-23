@@ -1,0 +1,43 @@
+# Topic quizzes: the way up this unit's badge ladder (units/topic-quiz.js). One line for each quiz, in order:
+# @topic name | first section to last section     @final name = the last quiz, drawn from the whole unit
+# There must be exactly one quiz for each step up the ladder. Then extra questions, only used here, under === section:
+# quiz question | right answer | wrong ;; wrong ;; wrong | why it is right (for the teacher) | part of the page to read again
+# A topic also uses the practice quiz questions of its sections (practice.txt). Keep at least 13 in a topic, so a second try is different.
+
+@topic Medusa’s story | 1
+@topic Early Gorgons and Archaic art | 2 to 3
+@topic Classical and Hellenistic Medusa | 4 to 5
+@topic Roman Medusa | 6
+@topic Renaissance to Baroque | 7
+@topic Modern Medusa | 8
+@final Medusa through time
+
+=== 1
+quiz What did the Greek idea of kalokagathia join together? | Good looks and good character | Strength and wealth ;; Music and mathematics ;; Life and death | Physical beauty was associated with goodness of character. | 1.1 What is Dangerous Beauty?
+quiz How did the three Graiai manage to see? | They shared one eye | They used a mirror ;; They were led by snakes ;; They could see in the dark | They passed one eye and one tooth to each other in turn. | 1.5 Medusa's Story
+quiz How did Perseus make the Graiai help him? | He held on to their eye and tooth | He turned them to stone ;; He offered them gold ;; He sang them to sleep | He gave them back once they had shown him the way to the nymphs. | 1.5 Medusa's Story
+quiz Why could the other Gorgons not catch Perseus? | The cap of Hades hid him | He killed them both first ;; They could not fly ;; Athena turned them to stone | Wearing the cap, he could see others but was not seen. | 1.5 Medusa's Story
+
+=== 6
+quiz What were the pupils of the chariot finial’s eyes once set with? | Precious stones | Pearls ;; Painted wood ;; Gold coins | Their shine would have strengthened her transfixing gaze. | 6.1 Roman Medusa
+quiz Where do the tails of the two snakes meet on the chariot finial? | Below Medusa’s chin | Behind her ears ;; Across her eyes ;; On top of her head | They rear up from the hair at the forehead and are tied together below the chin. | 6.1 Roman Medusa
+quiz What was the second bronze finial probably made for? | A ship | A temple roof ;; A shield ;; A dining couch | On this one Medusa has lost her wings. | 6.1 Roman Medusa
+quiz Which room did the Medusa mosaic found outside Rome decorate? | The dining room | The bath house ;; The bedroom ;; The kitchen | It was in the triclinium of a second-century house. | 6.2 Roman Medusa
+quiz What are gorgoneia? | Images of the Gorgon’s head | Greek gem cutters ;; Roman coffins ;; Snakes made of bronze | They were a typical decorative motif in Roman art. | 6.2 Roman Medusa
+quiz Where on the lead sarcophagus does the Gorgon’s head sit? | In the pediment of a temple | On the lid’s handle ;; Under the feet ;; Inside the coffin | It is in the centre of the temple’s arched pediment. | 6.3 Roman Medusa
+quiz What does the temple design on a sarcophagus suggest about the coffin? | It is a house for the body | It belonged to a priest ;; It was made in Athens ;; It was meant to be buried at sea | The coffin is seen as a house or temple for the body. | 6.3 Roman Medusa
+
+=== 7
+quiz Where was Cellini’s Perseus put on show? | Outside, in a public square | In a private chapel ;; In a king’s bedroom ;; On a ship | It is in the Piazza della Signoria in Florence. | 7.1 Cellini
+quiz What does Rubens show around Medusa’s head? | Snakes, spiders and a lizard | Perseus and his army ;; Gods watching from the clouds ;; Flowers and fruit | There is also a scorpion. | 7.3 Rubens
+quiz What was Caravaggio’s Medusa given as? | A wedding present | A prize for winning a battle ;; A birthday gift ;; A payment for a debt | The grand duke of Tuscany was given it as a wedding present for his son. | 7.7 Caravaggio
+quiz Why did Leonardo not notice the smell of the dead animals? | He loved his art so much | He worked outside ;; He was ill ;; He wore a mask | Vasari says it was because of the great love he bore towards art. | 7.9 Leonardo Lost Medusa?
+quiz Which material did Bernini use for his Medusa? | Marble | Bronze ;; Terracotta ;; Glass | Cellini’s is the bronze one. | 7.5 Bernini
+
+=== 8
+quiz Which earlier work did Garbati answer with his statue? | Cellini’s Perseus | Bernini’s Medusa ;; Caravaggio’s shield ;; The Venus de Milo | Garbati turns Cellini’s scene around: Medusa holds the head of Perseus. | 8.1 Garbati
+quiz How does Garbati’s Medusa stand? | Not showing off her victory | Holding the head up high ;; Kneeling in defeat ;; Ready to strike again | Cellini’s Perseus lifts the head in triumph. She does not. | 8.1 Garbati
+quiz Whose version of Medusa does Hirst’s follow most closely? | Caravaggio’s | Raphael’s ;; Pistrucci’s ;; Garbati’s | He shows her in line with Caravaggio’s shield. | 8.3 Hirst
+quiz What does Hirst’s uneven cut suggest? | It took many swings to kill her | She was killed by accident ;; She was never alive ;; The statue was broken later | It was not a clean cut, and it shows how much she suffered. | 8.3 Hirst
+quiz What kind of art is PichiAvo’s Medusa? | Graffiti on a wall | An oil painting ;; A cameo brooch ;; A bronze statue | It is a mural in the middle of urban art and graffiti words. | 8.5 PichiAvo
+quiz What is caught in Medusa’s hair in To Die For? | A dollar bill and a mouse | A crown and a ring ;; A comb and a ribbon ;; A sword and a shield | The dead white mouse is like the ones used in lab experiments. | 8.7 Moore

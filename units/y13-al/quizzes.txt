@@ -1,0 +1,14 @@
+# Topic quizzes: the way up this unit's badge ladder (units/topic-quiz.js). One line for each quiz, in order:
+# @topic name | first section to last section     @final name = the last quiz, drawn from the whole unit
+# There must be exactly one quiz for each step up the ladder. Then extra questions, only used here, under === section:
+# quiz question | right answer | wrong ;; wrong ;; wrong | why it is right (for the teacher) | part of the page to read again
+# A topic also uses the practice quiz questions of its sections (practice.txt). Keep at least 13 in a topic, so a second try is different.
+
+@topic Sources, background and Philip | 0.1 to 0.5
+@topic Young Alexander and the murder of Philip | 0.6 to 1.1
+@topic Into Asia and the Granicus | 1.2 to 1.5
+@topic Asia Minor, Issos, the sieges and Siwah | 2.1 to 2.4
+@topic Gaugamela to the death of Darius | 2.5 to 3.1
+@topic Conspiracies, massacres and proskynesis | 3.2 to 3.5
+@topic India to Alexander’s death | 3.6 to 4.6
+@final All of Alexander

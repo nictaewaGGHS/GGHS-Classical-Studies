@@ -1,0 +1,71 @@
+# Topic quizzes: the way up this unit's badge ladder (units/topic-quiz.js). One line for each quiz, in order:
+# @topic name | first section to last section     @final name = the last quiz, drawn from the whole unit
+# There must be exactly one quiz for each step up the ladder. Then extra questions, only used here, under === section:
+# quiz question | right answer | wrong ;; wrong ;; wrong | why it is right (for the teacher) | part of the page to read again
+# A topic also uses the practice quiz questions of its sections (practice.txt). Keep at least 13 in a topic, so a second try is different.
+
+@topic What is religion? | 1
+@topic Early beliefs | 2
+@topic The Roman gods | 3
+@topic Prayer | 4
+@topic Sacrifice | 5
+@topic Divination | 6
+@topic Public religion | 7
+@topic Private religion | 8
+@final All of Roman religion
+
+=== 1
+quiz A family kneels to pray and feels close to God. Which type of religion is the feeling itself? | Religious experience | Religious belief ;; Religious ritual ;; Social control | It is the feeling of being connected to the divine, not an idea or a set practice. | (ii) Types of Religion
+quiz Which of these is a religious belief? | Reincarnation exists | A bar mitzvah ;; Lighting a candle ;; Feeling at peace in a temple | A belief is an idea that members of a faith hold to be true. | (ii) Types of Religion
+quiz What are norms? | Expectations of how to act | Stories about the gods ;; Feelings during prayer ;; Laws passed by a king | Functionalists say religion encourages norms, the expectations of how to act. | (iii) Sociology and Religion
+quiz Which theory looks at how people interact with the spiritual in everyday life? | Symbolic interactionism | Functionalism ;; Conflict theory ;; Monotheism | Symbolic interactionists are interested in one-on-one interactions with the spiritual. | (iii) Sociology and Religion
+quiz Who saw religion as a response to birth, death, illness and tragedy? | Max Weber | Karl Marx ;; Emile Durkheim ;; Polybius | Weber saw it as a human response to key parts of human life. | (iv) Key Theorists
+
+=== 2
+quiz What did the early Romans believe the spirits controlled? | Harvests, war and health | Only the weather ;; Only the dead ;; The laws of Rome | They believed harvests, success in trade and war, and health were controlled by spirits. | (i) Early Roman Religion
+quiz What did a farmer do for the spirits on special days? | Killed an animal and offered its body | Built them a new temple ;; Stopped eating for a week ;; Burned his own crops | On ordinary days he offered wine and food. On special days there was a sacrifice. | (i) Early Roman Religion
+quiz According to Horace, who finds refreshment at the spring? | Bulls and wandering sheep | Soldiers and their horses ;; Nymphs and satyrs ;; Priests and their slaves | The bulls are tired from the plough. | (ii) Document: The Spring of Bandusia
+quiz Why did a farmer make an offering to Mars Silvanus? | To keep his oxen healthy | To win a war ;; To bring rain ;; To protect his children | Cato gives the recipe for an offering to keep the oxen in good health. | (iii) Document: Making Offerings
+quiz What had to happen to the food after the offering to Mars Silvanus? | It was eaten at once, in the same place | It was buried in the field ;; It was taken home for the women ;; It was given to the oxen | Cato says to eat it at once and in the same place. | (iii) Document: Making Offerings
+quiz What did the Romans use the word religio to describe? | The bond between men and spirits | A building for the gods ;; A list of sacrifices ;; A person who does not believe | It means binding oneself to a spirit or god. | (iv) Meanings Behind the Offerings
+
+=== 3
+quiz What is monotheism? | Belief in one god | Belief in many gods ;; Belief in no gods ;; Belief in spirits only | Belief in many gods is polytheism. | (ii) The Many Roman Gods
+quiz A disease is spoiling your crops. Which god controls blight? | Robigus | Consus ;; Flora ;; Apollo | Robigus was the god of blight. | (ii) The Many Roman Gods
+quiz Why would a Roman farmer name so many small gods in one prayer? | Each one looked after a different job | He wanted the prayer to take all day ;; He did not know any major gods ;; Priests were paid for each name | There was a god for each step, from First Plougher to Distributor. | (ii) The Many Roman Gods
+quiz Which god did the man with the broom stand for? | Deverra | Itercidona ;; Pilumnus ;; Mercury | Deverra controlled sweeping, Itercidona cutting and Pilumnus crushing. | (iii) Gods in the Roman World
+quiz What is divine intervention? | Gods acting to help or hinder people | People asking a priest for advice ;; A god being born on earth ;; A temple being struck by lightning | The gods can act, should they choose, to help or hinder human effort. | (iv) Divine Intervention
+quiz Why did Aeneas need the golden bough? | To help his journey to the underworld | To win a battle in Italy ;; To heal his mother ;; To build a new ship | He could not find it, so he prayed to his mother Venus. | (iv) Divine Intervention
+
+=== 4
+quiz Who looked after the lists of deities? | The pontifices | The senators ;; The Vestal Virgins ;; The farmers | The pontifices looked after the Indigitamenta. | (i) Step 1: Invocation
+quiz Varro jokes about people who pray for water from Bacchus. What is his point? | You must call on the right god | Wine is better than water ;; Prayers should be funny ;; Bacchus never answers prayers | Bacchus is the god of wine, so he is the wrong god to ask for water. | (i) Step 1: Invocation
+quiz “You are called Juno Lucina… you are called nightly Trivia and Luna.” Which technique is this? | Listing | Adding a general comment ;; Naming every god ;; Keeping the name secret | Catullus lists the goddess’s names to be sure of the right one. | (ii) Getting the name right
+quiz Why were all the other gods named in prayers for the whole of Rome? | To be safe | To make the prayer rhyme ;; To please the audience ;; To save time | Leaving a god out of an important prayer was a risk. | (ii) Getting the name right
+quiz What animal helped Valerius in his fight? | A raven | An eagle ;; A dog ;; A snake | It landed on the Gaul’s helmet and put him off his attack. | (ii) Getting the name right
+quiz In the prayer to the Fates, who is meant to be kept safe? | The Roman people | One farmer’s family ;; A thief ;; The Gauls | It asks for safety, victory and health for the Roman people. | (iii) Prayer Types
+
+=== 5
+quiz What did it mean for a criminal to be declared holy? | Anyone could kill him | He became a priest ;; He was forgiven ;; He had to live in a temple | He was cut off from humanity and handed over to the gods. | (i) What is Sacrifice?
+quiz What was the difference between a sacrifice and an offering? | A sacrifice had something to do with life | A sacrifice was always made of gold ;; An offering was always an animal ;; Only women made offerings | Jewellery was an offering. A sacrifice was an animal or food. | (i) What is Sacrifice?
+quiz What did the word macte mean? | “Be you increased” | “Forgive us” ;; “Rest in peace” ;; “Send us rain” | The worshipper prays that the sacrifice will revitalise the god. | (ii) What is the role of sacrifice?
+quiz Which animals suited Juno and Jupiter? | White ones | Black ones ;; Red ones ;; Spotted ones | White was for the gods of the air. | (ii) What is the role of sacrifice?
+quiz The animal you bought tries to run away on the way to the temple. What must you do? | Sell it back and buy another | Carry it the rest of the way ;; Sacrifice it in the street ;; Pay the priest double | It was a bad sign, so you had to start again. | (iii) How to arrange a sacrifice
+
+=== 6
+quiz What does auspicia literally mean? | Bird-watching | Star-gazing ;; Fire-lighting ;; Dream-telling | Those who could read bird signs had the auspices. | (ii) Augury
+quiz How did Romulus win the right to found Rome? | He saw more vultures than Remus | He killed a sacred chicken ;; He was the older brother ;; He heard thunder first | Romulus saw 12 vultures and Remus saw 6. | (ii) Augury
+quiz What did Claudius Pulcher do when the sacred chickens would not eat? | Threw them into the sea | Fed them more cake ;; Called off the battle ;; Sent them back to Rome | He said “let them drink”, and his expedition was a disaster. | (iii) Consulting chickens and other signs
+quiz What happened to a place that was struck by lightning? | It became holy and was closed off | It was used for elections ;; It was sold to the highest bidder ;; It was turned into a farm | Lightning was a sign from Jupiter, and sacrifices were made there. | (iii) Consulting chickens and other signs
+
+=== 7
+quiz What was the shared purpose of Roman religion and politics? | The prosperity of Rome | The end of war ;; Freedom for slaves ;; The happiness of each person | Political and religious ideas had the same purpose. | (i) The role of religion in public life
+quiz How old was a girl when she was chosen as a Vestal Virgin? | Between 6 and 10 | Between 1 and 3 ;; Between 14 and 18 ;; Over 30 | The Pontifex Maximus appointed them. | (ii) Vestal Virgins
+quiz What happened to a Vestal who broke her vow? | She was buried alive | She was sent home ;; She was sold as a slave ;; She paid a fine | Smaller faults were punished with scourging. | (ii) Vestal Virgins
+quiz What did a Vestal do in her last ten years? | Taught the others | Learnt her duties ;; Travelled the empire ;; Looked for a husband | She had 10 years to learn, 10 to do and 10 to teach. | (ii) Vestal Virgins
+
+=== 8
+quiz What was Vesta’s place in the home? | The hearth | The front door ;; The garden ;; The bedroom | Families offered prayers to Vesta before the main meal. | (iii) Household gods: Penates
+quiz A piece of cake crackles as it burns in the fire. What does this mean? | It is a good sign | It is a bad sign ;; The Lares are angry ;; The meal is over | Devout households threw cake onto the fire as an offering to Vesta. | (iii) Household gods: Penates
+quiz What did the Lares sometimes receive as a daily gift? | Incense or wine | A live sheep ;; Gold coins ;; A new shrine | Members of the family prayed to them every day. | (ii) The Household Gods: Lares
+quiz Which goddess helped at childbirth? | Juno Lucina | Pomona ;; Flora ;; Diana | Childbirth was dangerous, so her help was essential. | (iv) Life Stages

@@ -1,0 +1,24 @@
+# Topic quizzes: the way up this unit's badge ladder (units/topic-quiz.js). One line for each quiz, in order:
+# @topic name | first section to last section     @final name = the last quiz, drawn from the whole unit
+# There must be exactly one quiz for each step up the ladder. Then extra questions, only used here, under === section:
+# quiz question | right answer | wrong ;; wrong ;; wrong | why it is right (for the teacher) | part of the page to read again
+# A topic also uses the practice quiz questions of its sections (practice.txt). Keep at least 13 in a topic, so a second try is different.
+
+@topic The Theogony and its gods | 1.1 to 1.2
+@topic Greek creation | 1.3 to 1.4
+@topic Prometheus and Pandora | 1.5 to 1.7
+@topic Greek cosmic conflict | 1.8 to 1.12
+@topic The Edda and Norse creation | 2.1 to 2.4
+@topic Loki and Baldur | 2.5 to 2.8
+@topic Ragnarok | 2.9 to 2.10
+@topic Rebirth and the Norse myths in practice | 2.11 to 2.13
+@final Greek and Norse creation myths
+
+=== 1.1
+quiz What did the Muses give Hesiod? | A staff of laurel | A golden sword ;; A flock of sheep ;; A stone from Olympus | They also breathed into his lungs so that he could sing. | How did Hesiod know?
+
+=== 1.2
+quiz What is anthropomorphism? | Giving human qualities to a god or thing | Tracing your family back in time ;; Turning a person into an animal ;; Explaining how something began | Forces like love and night are shown as acting beings. | Anthropomorphism
+
+=== 1.3
+quiz Who were the first husband and wife in the universe? | Erebos and Nyx | Zeus and Hera ;; Gaia and Khaos ;; Aether and Eros | Darkness and Night were brought together by Eros. | Erebos & Nyx

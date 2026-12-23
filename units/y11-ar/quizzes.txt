@@ -1,0 +1,27 @@
+# Topic quizzes: the way up this unit's badge ladder (units/topic-quiz.js). One line for each quiz, in order:
+# @topic name | first section to last section     @final name = the last quiz, drawn from the whole unit
+# There must be exactly one quiz for each step up the ladder. Then extra questions, only used here, under === section:
+# quiz question | right answer | wrong ;; wrong ;; wrong | why it is right (for the teacher) | part of the page to read again
+# A topic also uses the practice quiz questions of its sections (practice.txt). Keep at least 13 in a topic, so a second try is different.
+
+@topic Background and Proem | 0 to 1.1
+@topic Leaving Iolkos | 1.2 to 1.3
+@topic Lemnos, Kyzikos and Hylas | 1.4 to 1.6
+@topic The Bebrycians to the sons of Phrixus | 2.1 to 2.4
+@topic Hera, Medea and Aietes | 3.1 to 3.3
+@topic Jason and Medea meet | 3.4 to 3.6
+@topic Flight, murder and purification | 4.1 to 4.3
+@topic Alkinoos and the last adventures | 4.4 to 4.5
+@final The whole Argonautika
+
+=== 0
+quiz What does Mori say about good rulers in the poem? | They look like the Ptolemies | They are always Egyptian ;; They never sacrifice ;; They are all women | Just and god-fearing rulers match how the Ptolemies saw themselves. | Mori
+
+=== 1.1
+quiz Which god does the proem begin by calling on? | Apollo | Zeus ;; Poseidon ;; Hera | He is called Phoibus in the text. | Klea andron: the glorious deeds of men
+
+=== 4.4
+quiz Who arranged the rushed midnight wedding? | Queen Arete | Aietes ;; Heracles ;; Hera | She did it to meet the king’s ruling about Medea. | Marriage as a diplomatic mechanism for peace (Drepane, Macris' cave)
+
+=== 4.5
+quiz How long do the Argonauts carry their ship? | Twelve days and nights | One day ;; Three days and nights ;; A whole year | They carry it through the sandy deserts of Libya. | Stranded in Libya
