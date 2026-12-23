@@ -12,6 +12,7 @@
 @booklet Booklet | Dangerous Beauty, Monstrous Femininity: Medusa through Time | 1-8
 # An End of unit page (end/): the student looks back at their work and reviews the unit.
 @endpage
+@notes
 @button Open the Assessment tab
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,

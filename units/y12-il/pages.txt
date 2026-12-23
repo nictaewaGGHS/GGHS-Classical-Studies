@@ -14,6 +14,7 @@
 @booklet Iliad and Troy | Compare and contrast: Homer’s epic and Petersen’s film | T0.1-TS.1
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
+@notes
 @endpart Background and the value system | 0.1-0.3
 @endpart Mēnis, timē and authority | 1.0-2.1
 @endpart Xenia and dikē | 3.1-3.3

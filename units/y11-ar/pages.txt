@@ -13,6 +13,7 @@
 @booklet Booklet 2: Books 3 and 4 | Hera and Aphrodite, Medea, Aietes, the meeting; flight, murder, purification, Alkinoos and the last adventures | 3.1-4.5
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
+@notes
 @endpart Background | 0-0
 @endpart Proem and departure | 1.1-1.3
 @endpart Lemnos, Kyzikos and Hylas | 1.4-1.6

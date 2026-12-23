@@ -15,6 +15,7 @@
 @booklet Booklet 3 | Massacres, proskynesis, the pages, India, mutiny, the Mallians, Gedrosia, Susa, Opis, death and last plans | 3.3-4.6
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
+@notes
 @endpart Sources and background | 0.1-0.2
 @endpart Philip | 0.3-0.5
 @endpart Young Alexander and the murder of Philip | 0.6-1.1

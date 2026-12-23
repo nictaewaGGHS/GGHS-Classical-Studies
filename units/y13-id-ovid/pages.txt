@@ -16,6 +16,7 @@
 @booklet Ideologies | The ideologies across the set scenes | I.1-I.10
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
+@notes
 @endpart Getting started | 0.1-0.5
 @endpart Book 1 | 1.1-1.8
 @endpart Books 2 and 3 | 2.1-2.7

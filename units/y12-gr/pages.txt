@@ -13,6 +13,7 @@
 @booklet Booklet 2 | Athena Polias, Demeter Eleusinia, religion in the oikos, bringing the theories together | 7-10
 # An End of unit page (end/): the student looks back at their work and reviews the unit.
 @endpage
+@notes
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
 # and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;

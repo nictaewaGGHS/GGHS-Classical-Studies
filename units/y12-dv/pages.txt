@@ -13,6 +13,7 @@
 @booklet Booklet 2 | Witches, ghosts, necromancy, curses; bringing it together | 13-17
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
+@notes
 @endpart Getting started and demonology | 0-1
 @endpart The Avesta | 2-3
 @endpart The daevas | 4-7

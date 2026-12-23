@@ -14,6 +14,7 @@
 @booklet Booklet 3 | Wanderings and returns (Books 12–24); the whole story | 3.4-4.P
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
+@notes
 @endpart Background and the later works | 0.1-0.6
 @endpart Books 1 to 4: Telemachus | 1.1-1.P
 @endpart Books 5 to 8: Kalypso and Phaeacia | 2.1-2.P

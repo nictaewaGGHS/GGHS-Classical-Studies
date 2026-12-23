@@ -12,6 +12,7 @@
 @booklet Gender | Theories of gender, the Roman familia and marriage | G1.1-G3.4
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
+@notes
 @endpart What stratification is | 1.1-1.2
 @endpart Roman classes, patrons and clients | 2.1-2.4
 @endpart Slavery | 3.1-3.3

@@ -14,6 +14,7 @@
 @booklet Parts 6–8 and Synthesis | New ideas; utopia and citizenship; saving the city; what were Aristophanes’ politics? | 6.1-S.1
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
+@notes
 @endpart Approaching Aristophanes | 0.1-0.5
 @endpart Democracy at work | 1.1-1.4
 @endpart Demagogues and free speech | 2.1-2.4

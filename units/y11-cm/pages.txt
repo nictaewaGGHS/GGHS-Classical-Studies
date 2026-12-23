@@ -12,6 +12,7 @@
 @booklet Booklet 2: The Norse Tradition | The Edda: creation, Loki and Baldur, Ragnarok | 2.1-2.13
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
+@notes
 @endpart The Theogony and Greek creation | 1.1-1.4
 @endpart Prometheus and Pandora | 1.5-1.7
 @endpart Greek cosmic conflict and myths in practice | 1.8-1.12
