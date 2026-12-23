@@ -1,46 +1,64 @@
 /* My notes: a box at the side of a unit's pages (units with @notes in pages.txt). A student types a note and presses Add, and the
    server puts it in their own Google Doc for this unit, under the name of the section they are on ('addnote' in server/Code.gs).
    The Doc is made with their first note; its link comes back with the 'portal' call every page already makes.
-   Loads after stupid-pots/lms.js and unit-pages.js. */
+   Loads after stupid-pots/lms.js and unit-pages.js.
+   Stupid Pots and Crusty Old Buildings (Ideologies topics with their own sites and no course menu) get it from lms.js: there it is a tab at
+   the right edge that opens over the page, and the section names come from units/y13-id/tasks.js. */
 (() => {
-  const UP = window.UP || {}, SP = window.SP, menu = document.getElementById('cmenu'); if (!menu || !SP) return;
-  const row = menu.parentNode, inLms = window.parent !== window, narrow = () => window.innerWidth < 900;
-  const names = ['General notes', ...UP.nodes.map(n => (n.n + (n.n.includes('.') ? '' : '.') + ' ' + n.title).replace(/(^|[^\w])_([^_]+)_(?!\w)/g, '$1$2'))];
-  const at = UP.page ? UP.nodes.findIndex(n => n.n === UP.n) + 1 : 0, section = names[at];
+  const SP = window.SP, menu = document.getElementById('cmenu'), site = /\/(stupid-pots|crusty-old-buildings)\/([^/]+)\//.exec(location.pathname);
+  if (!SP || (!menu && !site) || document.getElementById('cnotes')) return;
+  const UP = menu ? window.UP : { unit: site[1] === 'stupid-pots' ? 'y13-id-pots' : 'y13-id-pompeii', nodes: [] };
+  if (!menu) UP.page = UP.unit + '-' + site[2];
+  const row = menu && menu.parentNode, inLms = window.parent !== window, narrow = () => window.innerWidth < 900;
+  let names = ['General notes', ...UP.nodes.map(n => (n.n + (n.n.includes('.') ? '' : '.') + ' ' + n.title).replace(/(^|[^\w])_([^_]+)_(?!\w)/g, '$1$2'))];
+  const at = UP.page ? UP.nodes.findIndex(n => n.n === UP.n) + 1 : 0;
+  let section = menu ? names[at] : document.title.split(' · ')[0];
   const DK = 'up_note_' + (UP.page || UP.unit), OPEN = 'up_notes_open';
 
-  const box = document.createElement('aside'); box.className = 'cnotes'; box.id = 'cnotes';
+  const box = document.createElement('aside'); box.className = menu ? 'cnotes' : 'cnotes float'; box.id = 'cnotes';
   box.innerHTML = `<button type="button" class="nt-toggle" aria-expanded="false" aria-controls="nt-body"><span>My notes</span><span class="x" aria-hidden="true">✕</span></button>
     <div class="nt-body" id="nt-body"><label for="nt-text">Add a note to <b></b></label><textarea id="nt-text" maxlength="5000"></textarea>
     <div class="nt-row"><button type="button" class="btn" id="nt-add">Add</button><a id="nt-open" target="_blank" rel="noopener" hidden>Open my notes</a></div>
     <p class="nt-msg" role="status"></p><div class="nt-in"></div>
     <p class="nt-tell">Your notes are kept in a Google Doc for this unit. Your teacher can open it too.</p></div>`;
-  menu.insertAdjacentElement('afterend', box);
+  if (menu) menu.insertAdjacentElement('afterend', box); else document.body.appendChild(box);
   const $ = s => box.querySelector(s), tog = $('.nt-toggle'), ta = $('textarea'), add = $('#nt-add'), link = $('#nt-open');
   $('label b').textContent = section;
+  const known = menu ? null : new Promise(done => {   // the site's pages, in order
+    const had = window.courseUnit, sc = document.createElement('script'), end = () => { window.courseUnit = had; done(); };
+    window.courseUnit = (id, f) => { const o = (f.options || []).find(x => 'y13-id-' + x.id === UP.unit), p = o && o.pages.find(x => x.url === site[2] + '/');
+      if (o) names = ['General notes', ...o.pages.map(x => x.name)]; if (p) { section = p.name; $('label b').textContent = section; } };
+    sc.onload = sc.onerror = end; sc.src = new URL('../../units/y13-id/tasks.js?v=' + new Date().toISOString().slice(0, 10), location.href).href; document.head.appendChild(sc);
+  });
   const msg = t => { $('.nt-msg').textContent = t; };
 
   // ---- open and close. When there isn't room for both, the course menu folds away while the notes are open, then comes back.
   let folded = false;
   const menuShow = on => { row.classList.toggle('menu-off', !on); menu.querySelector('.cm-toggle').setAttribute('aria-expanded', on); };
   function show(open) {
-    box.classList.toggle('open', open); row.classList.toggle('notes-on', open); tog.setAttribute('aria-expanded', open);
-    if (open && window.innerWidth < 1360 && !row.classList.contains('menu-off')) { menuShow(false); folded = !narrow(); }
-    else if (!open && folded) { menuShow(true); folded = false; }
+    box.classList.toggle('open', open); tog.setAttribute('aria-expanded', open);
+    if (menu) row.classList.toggle('notes-on', open);
+    if (menu && open && window.innerWidth < 1360 && !row.classList.contains('menu-off')) { menuShow(false); folded = !narrow(); }
+    else if (menu && !open && folded) { menuShow(true); folded = false; }
     try { sessionStorage.setItem(OPEN, open ? '1' : ''); } catch (e) {}
     window.dispatchEvent(new Event('resize'));   // the course menu fits itself to the page again
   }
   tog.addEventListener('click', () => { const open = !box.classList.contains('open'); show(open); if (open) ta.focus({ preventScroll: true }); });
   box.addEventListener('keydown', e => { if (e.key === 'Escape') { show(false); tog.focus({ preventScroll: true }); } });
   // The course menu was opened by hand: on a small screen the notes make room for it.
-  menu.querySelector('.cm-toggle').addEventListener('click', () => { folded = false; if (window.innerWidth < 1360 && !row.classList.contains('menu-off') && box.classList.contains('open')) show(false); });
+  if (menu) menu.querySelector('.cm-toggle').addEventListener('click', () => { folded = false; if (window.innerWidth < 1360 && !row.classList.contains('menu-off') && box.classList.contains('open')) show(false); });
 
   // ---- stay on screen inside the year page, where the frame is as tall as its page and the year page scrolls (as the course menu does)
-  if (inLms) {
-    const place = () => { let top = 0; try { if (!window.parent.document.fullscreenElement) top = Math.max(0, -window.frameElement.getBoundingClientRect().top); } catch (e) {}
+  if (inLms || !menu) {
+    const place = () => { let top = 0; if (inLms) try { if (!window.parent.document.fullscreenElement) top = Math.max(0, -window.frameElement.getBoundingClientRect().top); } catch (e) {}
+      if (!menu) {   // just under the site's header, then down the side with the reader
+        const nav = document.querySelector('.secnav') || document.querySelector('.top'), under = nav ? nav.getBoundingClientRect().bottom : 0;
+        box.style.position = inLms ? 'absolute' : 'fixed'; const y = Math.max(under, top) + 12;
+        box.style.top = (inLms ? Math.min(y + window.scrollY, document.documentElement.scrollHeight - box.offsetHeight - 12) : Math.max(12, Math.min(y, window.innerHeight - box.offsetHeight - 12))) + 'px'; return; }
       const r = row.getBoundingClientRect(), y = top ? Math.max(0, Math.min(top - r.top, r.height - box.offsetHeight)) : 0; box.style.transform = y ? 'translateY(' + y + 'px)' : ''; };
     let tick = 0; const later = () => { if (!tick) tick = requestAnimationFrame(() => { tick = 0; place(); }); };
-    try { const T = window.parent; T.addEventListener('scroll', later, { passive: true }); T.addEventListener('resize', later);
+    if (!menu) window.addEventListener('scroll', later, { passive: true });
+    if (inLms) try { const T = window.parent; T.addEventListener('scroll', later, { passive: true }); T.addEventListener('resize', later);
       window.addEventListener('pagehide', () => { T.removeEventListener('scroll', later); T.removeEventListener('resize', later); }); } catch (e) {}
     window.addEventListener('resize', later); later();
   }
@@ -54,6 +72,7 @@
     const note = ta.value.trim(); if (!note) { msg('Write a note first.'); ta.focus({ preventScroll: true }); return; }
     const me = SP.who(); add.disabled = ta.readOnly = true; msg(link.hidden ? 'Making your notes Doc. This takes a few seconds the first time…' : 'Adding…');
     try {
+      await known;
       const j = await SP.call('addnote', { unit: UP.unit, section, sections: names, note });
       if (SP.who() === me) { ta.value = ''; SP.draft(DK, ''); setLink(j.url); msg('Added to your notes ✓'); }
     } catch (e) { msg(e.message); if (e.signin) { const s = $('.nt-in'); s.innerHTML = '<div style="margin-top:10px"></div>'; SP.button(s.firstChild); } }

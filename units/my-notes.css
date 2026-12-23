@@ -25,3 +25,13 @@
 .cnotes.open .nt-toggle{border-radius:14px 14px 0 0}
 .nt-body{border-top:2px solid var(--ink);border-radius:14px 0 14px 14px;width:min(350px,calc(100vw - 24px));box-shadow:0 8px 24px rgba(20,14,11,.35)}
 }
+/* On Stupid Pots and Crusty Old Buildings: a tab at the right edge that opens over the page. They have their own colours, so it brings its own. */
+.cnotes [hidden]{display:none}
+.cnotes.float{--ink:#140e0b;--clay:#cf7a3c;--cream:#f3ecdc;--panel:#fffaf2;--line:#d9c9b0;--mute:#5d5247;color-scheme:light;color:var(--ink);font-family:Arial,Helvetica,sans-serif;position:fixed;right:0;top:12px;z-index:90;height:auto;width:auto;margin:0;padding:0}
+.cnotes.float:not(.open) .nt-toggle{writing-mode:vertical-rl;width:38px;min-height:120px;padding:12px 0;font-size:16px;border-right:0;border-radius:14px 0 0 14px}
+.cnotes.float.open{right:12px;width:min(340px,calc(100vw - 24px))}
+.cnotes.float.open .nt-toggle{width:100%}
+.cnotes.float .nt-body{width:auto;border-top:0;border-radius:0 0 14px 14px;box-shadow:0 8px 24px rgba(20,14,11,.35)}
+.cnotes.float a{color:#8a3d18}
+.cnotes.float .btn{background:var(--ink);color:var(--cream);border:2px solid var(--ink);border-radius:999px;font:700 17px Arial,sans-serif;cursor:pointer}
+.cnotes.float .btn:hover{background:#3a2e25}.cnotes.float .btn:disabled{opacity:.5}

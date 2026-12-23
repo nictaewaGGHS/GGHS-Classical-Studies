@@ -59,12 +59,12 @@ const YEARS = ['y11', 'y12', 'y13'];
 // Units where each student chooses a topic (option ids must match the unit's options in its tasks.js).
 // Course selector (Year 13 pilot): pick groups work the same way, with unit ids as the options.
 // Students can change a choice until the teacher closes it (a row with Email '*' and Topic 'closed').
-const OPTIONS = { 'y13-id': ['pots', 'pompeii', 'ovid', 'aristophanes', 'plato', 'greece'], 'y13-t1': ['y13-me', 'y13-ot'] };
+const OPTIONS = { 'y13-id': ['pots', 'pompeii', 'ovid', 'aristophanes', 'plato', 'greece'], 'y13-t1': ['y13-me', 'y13-ot', 'y13-uw'] };
 // Units that have My notes: each student gets one notes Doc per unit, made with their first note.
 const NOTE_UNITS = {
   'y11-rs': ['Year 11', 'Roman Society'], 'y11-ss': ['Year 11', 'Spartan Society'], 'y11-rr': ['Year 11', 'Roman Religion'], 'y11-cm': ['Year 11', 'Creation Myths'], 'y11-ar': ['Year 11', 'Argonautika'], 'y11-gm': ['Year 11', 'Gender and Myth'],
   'y12-gr': ['Year 12', 'Greek Religion'], 'y12-dv': ['Year 12', 'Deviance'], 'y12-il': ['Year 12', 'Iliad vs Troy'], 'y12-dr': ['Year 12', 'Death of the Roman Republic'],
-  'y13-me': ['Year 13', 'Medusa'], 'y13-ot': ['Year 13', 'Odyssey through Time'], 'y13-al': ['Year 13', 'Alexander the Great'],
+  'y13-me': ['Year 13', 'Medusa'], 'y13-ot': ['Year 13', 'Odyssey through Time'], 'y13-al': ['Year 13', 'Alexander the Great'], 'y13-uw': ['Year 13', 'The Underworld through Time'], 'y13-vi': ['Year 13', 'Virgil’s Aeneid'],
   'y13-id-pots': ['Year 13', 'Ideologies: Greek vase painting'], 'y13-id-pompeii': ['Year 13', 'Ideologies: Pompeii'], 'y13-id-ovid': ['Year 13', 'Ideologies: Ovid’s Metamorphoses'], 'y13-id-aristophanes': ['Year 13', 'Ideologies: Aristophanes'], 'y13-id-plato': ['Year 13', 'Ideologies: Plato'], 'y13-id-greece': ['Year 13', 'Ideologies: Ancient Greece']
 };
 const ROOT_FOLDER = 'GGHS Classics';
@@ -72,7 +72,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 12: class lists, gradebook, Sparta page 2, card pictures, End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank, My notes, Topic quizzes.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 12: class lists, gradebook, Sparta page 2, card pictures, End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank, My notes (every unit), Topic quizzes.');
 }
 
 function doPost(e) {
