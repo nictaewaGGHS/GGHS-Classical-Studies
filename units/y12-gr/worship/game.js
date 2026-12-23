@@ -273,10 +273,10 @@
 
   const root = $('wm-game'); let dragged = false, drag = null;
   root.addEventListener('mousemove', () => root.classList.add('wm-moved'));
-  root.addEventListener('submit', e => { e.preventDefault(); const n = e.target.querySelector('input').value.trim(); if (n) act(() => { S.f.name = cap(n); S.q.say = 'You made it up yourself. That’s how all the best gods got started.'; }); });
+  root.addEventListener('submit', e => { e.preventDefault(); const box = e.target.querySelector('input'), n = box.value.trim(); if (!n) box.focus(); else act(() => { S.f.name = cap(n); S.q.say = 'You made it up yourself. That’s how all the best gods got started.'; }); });
   root.addEventListener('click', e => {
     if (dragged) { dragged = false; return; }
-    const b = e.target.closest('button'); if (!b || b.disabled) return; const d = b.dataset, k = K[step().k];
+    const b = e.target.closest('button'); if (!b || b.disabled || b.closest('form')) return; const d = b.dataset, k = K[step().k];
     if (d.do === 'open') return act(() => { S.open = false; });
     if (d.do === 'restart') return act(() => { S = fresh(); S.open = false; });
     if (d.do === 'next') return act(go);
@@ -300,6 +300,7 @@
   function open() {
     owner = KEY(); saved = load(); S = saved.run && STEPS[saved.run.at] && saved.run.f ? saved.run : fresh();
     const r = +location.hash.slice(1); if (W.ROUNDS[r] && (S.open || step().r !== r)) { startAt(r); save(); }
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);   // used once: otherwise a reload would jump back and lose the game
     moveFocus = false; paint();
   }
   open(); window.addEventListener('hashchange', open);
