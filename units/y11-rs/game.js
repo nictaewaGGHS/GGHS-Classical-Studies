@@ -8,7 +8,7 @@
    No server change: marriage choices are saved on this device only (localStorage, per signed-in student).
    Loaded on every Roman Society page by tools/unit-pages/build.py (because this file exists), and by dignitas/index.html. */
 (() => {
-  const UNIT = 'y11-rs', AID = 'y11-rs', $ = id => document.getElementById(id);
+  const UNIT = 'y11-rs', $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const root = (document.currentScript && document.currentScript.src || '').replace(/game\.js.*$/, '');
   const ME_LIVE = !!(document.currentScript && document.currentScript.hasAttribute('data-live'));  // .../units/y11-rs/
@@ -138,7 +138,8 @@
     const subs = (j.subs || []).filter(x => x.task === 'Page answers' && String(x.page).indexOf(UNIT + '-') === 0);
     const pages = {};
     subs.forEach(x => { const p = pages[x.page] || (pages[x.page] = {}); p.sent = 1; if (x.mark || x.comment) p.marked = 1; if (x.self) p.self = 1; });
-    const ps = Object.values(pages), doc = (j.docs || {})[AID] || {};
+    const ps = Object.values(pages), D = Object.keys(j.docs || {}).filter(k => /^y11-rs\d*$/.test(k)).map(k => j.docs[k]),   // the Doc's id gains a number when its template changes (y11-rs2)
+      doc = { id: D.some(d => d.id), submitted: D.some(d => d.submitted) };
     const parts = [
       { what: 'Booklet pages sent', n: ps.length, each: 10 },
       { what: 'Self-checks ticked', n: ps.filter(p => p.self).length, each: 5 },

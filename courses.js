@@ -76,8 +76,13 @@
       // registers window.GAMES[id] = { live: portal => [{ k: 'Label', v: 'value' }, ...] } (portal = SP.call('portal') result).
       // See the end of units/y11-rs/game.js.
       games: [
-        { name: 'Dignitas', unit: 'Roman Society', about: 'Climb from slave to proconsul and pick your husbands from face-down cards.', url: 'units/y11-rs/dignitas/', id: 'y11-rs', live: 'units/y11-rs/game.js?v=16' },
-        { name: 'With It or On It', unit: 'Spartan Society', about: 'You are a Spartan mother. Raise a son, flip the coin of fate, and win glory or shame.', url: 'units/y11-ss/mother/', id: 'y11-ss', live: 'units/y11-ss/game.js?v=17' }
+        { name: 'Dignitas', unit: 'Roman Society', about: 'Climb from slave to proconsul and pick your husbands from face-down cards.', url: 'units/y11-rs/dignitas/', id: 'y11-rs', live: 'units/y11-rs/game.js?v=18' },
+        { name: 'With It or On It', unit: 'Spartan Society', about: 'You are a Spartan mother. Raise a son, flip the coin of fate, and win glory or shame.', url: 'units/y11-ss/mother/', id: 'y11-ss', live: 'units/y11-ss/game.js?v=18' },
+        // The four below share units/badge-game.js (loaded by y11/index.html); each unit's story is its own game.js.
+        { name: 'Dead Men’s Sandals', unit: 'Roman Religion', about: 'You sweep the temple, and you only move up when somebody dies. They keep dying. They don’t leave.', url: 'units/y11-rr/rank/', id: 'y11-rr-rank', live: 'units/y11-rr/game.js?v=18' },
+        { name: 'Something Is Eating the Universe', unit: 'Creation Myths', about: 'It’s you. You are a very hungry speck. Mind what you swallow, because some of it kicks.', url: 'units/y11-cm/rank/', id: 'y11-cm-rank', live: 'units/y11-cm/game.js?v=18' },
+        { name: 'I Was Definitely There', unit: 'Argonautika', about: 'You rowed next to the bucket. Now tell the story your way, and see if anybody believes you.', url: 'units/y11-ar/rank/', id: 'y11-ar-rank', live: 'units/y11-ar/game.js?v=18' },
+        { name: 'The Clay Answers Back', unit: 'Gender and Myth', about: 'You are being made into the first woman, and some men have come to tell you what you’re like.', url: 'units/y11-gm/rank/', id: 'y11-gm-rank', live: 'units/y11-gm/game.js?v=18' }
       ],
       units: [
         // Roman Society is a folder unit (booklet pages + assessment Doc): see units/y11-rs/.

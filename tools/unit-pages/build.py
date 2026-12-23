@@ -15,7 +15,8 @@ from pathlib import Path
 V = 16  # bump to refresh unit-pages.css / unit-pages.js in browsers
 EV = 3   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
 MINIGAMES = False  # the @minigame buttons on section pages. Off since 23 Dec 2026, when the games moved to the Games page (games/); True and a rebuild brings them back
-GV = 17  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
+GV = 18  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
+BV = 1   # bump to refresh units/badge-game.js, the shared part of the badge systems (also in y11/, y12/ and y13/index.html)
 
 
 def esc(s):
@@ -543,8 +544,22 @@ def tail(unit, depth, page_id, data):
             f'if(window.parent===window)window.SP_MYWORK=new URL("{up}my-work/#{unit["id"]}",location.href).href;</script>\n'
             f'<script src="{up}stupid-pots/lms.js?v=10" data-prefix="{unit["id"]}-"></script>\n'
             f'<script src="{up}units/unit-pages.js?v={V}"></script>\n'
+            + (f'<script src="{up}units/badge-game.js?v={BV}"></script>\n' if unit.get('badges') else '')
             + (f'<script src="{up}units/{unit["game"]}/game.js?v={GV}"></script>\n' if unit.get('game') else '')
             + '</body></html>\n')
+
+
+def rank_page(folder, unit, sections, depth):
+    """<unit>/rank/: the page for a unit's badge system (a game.js that starts with 'badge-game'; see units/badge-game.js)."""
+    up = '../' * depth
+    pages = json.dumps([{'slug': s['slug'], 'n': s['n'], 'title': plain(s['title'])} for s in sections], ensure_ascii=False)
+    out = folder / 'rank' / 'index.html'
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(head(f'My rank · {unit["name"]}', depth, unit) + '<body class="up home">' + top(unit, depth, '../') + '</header>'
+                   + f'<main class="bg-wrap"><p class="eyebrow" style="margin-top:18px">{esc(unit["name"])} · a game for this unit</p><h1 id="bg-title">My rank</h1><p class="lead" id="bg-lead"></p>'
+                   + f'<div id="bg-full"><section class="bg-card"><p>Loading…</p></section></div><p><a href="../">← Back to {esc(unit["name"])}</a></p></main>\n'
+                   + f'<script>window.BG_PAGES={pages};</script>\n<script src="{up}stupid-pots/lms.js?v=10" data-prefix="{unit["id"]}-"></script>\n'
+                   + f'<script src="{up}units/badge-game.js?v={BV}"></script>\n<script src="../game.js?v={GV}"></script>\n</body></html>\n', encoding='utf-8')
 
 
 def minigame(unit, n):
@@ -629,6 +644,9 @@ def build(folder):
     unit, sections = parse((folder / 'pages.txt').read_text(encoding='utf-8'))
     if (folder / 'game.js').exists():  # optional unit game (sample: y11-rs dignitas), loaded on every page of the unit
         unit['game'] = folder.name
+        unit['badges'] = 'badge-game ·' in (folder / 'game.js').read_text(encoding='utf-8')[:200]
+        if unit['badges']:
+            rank_page(folder, unit, sections, len(folder.parts) + 1)
     depth_unit = len(folder.parts)  # units/y11-rr -> 2
     meta = {'unit': unit['id'], 'name': unit['name'], 'year': unit['id'].split('-')[0], 'back': unit['back'],
             'nodes': [{'n': s['n'], 'title': s['title']} for s in sections]}
