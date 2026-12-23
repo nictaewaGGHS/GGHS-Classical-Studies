@@ -26,6 +26,14 @@
 @key Pandora = the first woman, given to men as a punishment
 @key Prometheus = the Titan who tried to trick Zeus over the first sacrifice
 
+# The unit's game (perfect/, hand-written, six rounds in booklet order; #1 to #6 opens one round): section | address | name | one line about it
+@minigame 1.5 | perfect/#1 | The Perfect Woman (by a Man) | Round 1. Order the perfect wife from the god of making things. You get exactly what you asked for.
+@minigame 2.1 | perfect/#2 | The Perfect Woman (by a Man) | Round 2. Semonides has a shop. Every wife in it is made from an animal, and there are no refunds.
+@minigame 2.3 | perfect/#3 | The Perfect Woman (by a Man) | Round 3. A present from Zeus! It comes with a jar. Do not open the jar.
+@minigame 3.3 | perfect/#4 | The Perfect Woman (by a Man) | Round 4. Clytemnestra has read your form, and she has run you a bath.
+@minigame 3.7 | perfect/#5 | The Perfect Woman (by a Man) | Round 5. Your friend Jason needs some advice about Medea. You have plenty.
+@minigame 3.9 | perfect/#6 | The Perfect Woman (by a Man) | Round 6. All the women have gone up the mountain without you. You decide to spy on them.
+
 @assessment From your assessment booklet
 p Unit Standard 8989, version 5: Explain a Sociological Theory (4 credits), NCEA Level 1 / Curriculum Level 6.
 p This assessment asks you to explain the social construction of gender in ancient Greek society. You explain the theory, then apply it to the texts we study to show the cultural norms about gender in Greek myth.

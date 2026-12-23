@@ -75,7 +75,8 @@
         { name: 'With It or On It', unit: 'Spartan Society', about: 'You are a Spartan mother. Raise a son, flip the coin of fate, and win glory or shame.', url: 'units/y11-ss/mother/', id: 'y11-ss', live: 'units/y11-ss/game.js?v=17' },
         { name: 'The Next Pontifex Maximus', unit: 'Roman Religion', about: 'One silly mini-game for each section, then an emergency. If you die, your brother takes over.', url: 'units/y11-rr/pontifex/', id: 'y11-rr', live: 'units/y11-rr/pontifex/game.js?v=4' },
         { name: 'In the Beginning, There Was Lasagne', unit: 'Creation Myths', about: 'You are the creator. Pick your path, eat your children if you must, and see how your universe ends.', url: 'units/y11-cm/lasagne/', id: 'y11-cm', live: 'units/y11-cm/lasagne/game.js?v=2' },
-        { name: 'The Argonaut Trail', unit: 'Argonautika', about: 'Sail the whole poem on Jason’s phone, rate your hosts, and then find out what it is like to be Medea.', url: 'units/y11-ar/trail/', id: 'y11-ar', live: 'units/y11-ar/trail/game.js?v=1' }
+        { name: 'The Argonaut Trail', unit: 'Argonautika', about: 'Sail the whole poem on Jason’s phone, rate your hosts, and then find out what it is like to be Medea.', url: 'units/y11-ar/trail/', id: 'y11-ar', live: 'units/y11-ar/trail/game.js?v=1' },
+        { name: 'The Perfect Woman (by a Man)', unit: 'Gender and Myth', about: 'You are a terrible ancient Greek man, and you are ordering the perfect wife. What could go wrong?', url: 'units/y11-gm/perfect/', id: 'y11-gm', live: 'units/y11-gm/perfect/game.js?v=1' }
       ],
       units: [
         // Roman Society is a folder unit (booklet pages + assessment Doc): see units/y11-rs/.
