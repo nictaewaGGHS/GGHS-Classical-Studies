@@ -43,8 +43,8 @@ main{max-width:1200px}
 <script src="../courses.js?v=64"></script>
 <script src="../olympian-wars/rules.js?v=9"></script><script src="../olympian-wars/art.js?v=1"></script><script src="../olympian-wars/settings.js?v=8"></script>
 <script src="resources.js?v=3"></script>
-<script src="classes.js?v=2"></script>
-<script src="analytics.js?v=2"></script>
+<script src="classes.js?v=3"></script>
+<script src="analytics.js?v=3"></script>
 <script src="../stupid-pots/lms.js?v=10"></script>
 <script src="../units/y11-ss/game.js?v=17"></script>
 <script>
@@ -76,7 +76,10 @@ main{max-width:1200px}
   // Class list and Gradebook tabs (classes.js). They load their own data, so they don't wait for the unit answers.
   const mine = () => !allRes && (tab === 'classlist' || tab === 'gradebook');
   const classTools = ClassTools({ out, esc, when, course: () => C, all: ALL, pages: () => yearPages(), tab: () => mine() ? tab : '', open: (id, v) => { tab = id; view = v; load(); draw(); } });
-  const analytics = AnalyticsTools({ out, esc, when, course: () => C, subs: () => (D || {}).subs || [], here: () => !allRes && tab === 'analytics' });
+  const analytics = AnalyticsTools({ out, esc, when, course: () => C, subs: () => (D || {}).subs || [], here: () => !allRes && tab === 'analytics',
+    data: () => D, track: () => T, sampleClass: () => classTools.sample(), open: (id, v) => { tab = id; view = v; draw(); } });
+  // Keep a mark just saved in the loaded data too, so Analytics is right without a refresh.
+  const noted = (list, c) => { const x = list.find(y => y.row === +c.dataset.row); if (x) { x.mark = c.querySelector('input').value; x.comment = c.querySelector('textarea').value; x.marked = new Date(); } };
   let openPg = {};  // booklet-pages grid: the answers open for marking
   const yearPages = () => [].concat(...C.units.map(u => [u.id].concat(unitAssess(u), (u.pages || []).map(p => p.id), ...(u.options || []).map(o => (o.pages || []).map(p => p.id)))));
   async function load() {
@@ -228,7 +231,7 @@ main{max-width:1200px}
       const html = (u.pages ? h('Booklet pages') + part('minis') : '') + h('Short answers') + part('sa') + (u.options ? h('Mini tasks') + part('minis') : '') + h('Multiple choice and drag and drop') + part('mcq');
       view = 'work'; out.innerHTML = html;
       $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === 'work'));
-      out.querySelectorAll('section[data-row]').forEach(c => { const st = c.querySelector('.st'); c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…'; try { await SP.call('mark', { row: +c.dataset.row, mark: c.querySelector('input').value, comment: c.querySelector('textarea').value }); st.textContent = 'Saved. The student sees this on My work.'; } catch (e) { st.textContent = e.message; } }; });
+      out.querySelectorAll('section[data-row]').forEach(c => { const st = c.querySelector('.st'); c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…'; try { await SP.call('mark', { row: +c.dataset.row, mark: c.querySelector('input').value, comment: c.querySelector('textarea').value }); st.textContent = 'Saved. The student sees this on My work.'; noted(D.subs, c); } catch (e) { st.textContent = e.message; } }; });
       return;
     }
     if (view === 'minis') {
@@ -240,7 +243,7 @@ main{max-width:1200px}
       out.innerHTML = list.length ? srcs.map(o => { const mine = list.filter(x => x.opt === o); if (!mine.length) return ''; return (u.pages ? '' : `<h2 style="font:400 26px Georgia,serif">${esc(o.name)} (${esc(o.siteName || '')})</h2>`) +
         o.pages.map(pg => { const it = mine.filter(x => x.page === pg.id); return it.length ? `<div class="grp">${esc(pg.name)}</div>` + it.map(x => `<section class="card" data-row="${x.row}"><div class="msg"><b>${esc(x.name)}</b> · ${esc(when(x.time))}</div><div class="ans">${esc(x.answer)}</div>
           <div class="mk"><input placeholder="Mark" value="${esc(x.mark)}"><textarea placeholder="Comment">${esc(x.comment)}</textarea><button class="btn sv">Save</button></div><div class="msg st"></div></section>`).join('') : ''; }).join(''); }).join('') : '<p class="empty">' + (u.pages ? 'No booklet page answers sent yet.' : 'No mini tasks submitted yet.') + '</p>';
-      out.querySelectorAll('section[data-row]').forEach(c => { const st = c.querySelector('.st'); c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…'; try { await SP.call('mark', { row: +c.dataset.row, mark: c.querySelector('input').value, comment: c.querySelector('textarea').value }); st.textContent = 'Saved. The student sees this on their Assessment tab and My work.'; } catch (e) { st.textContent = e.message; } }; });
+      out.querySelectorAll('section[data-row]').forEach(c => { const st = c.querySelector('.st'); c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…'; try { await SP.call('mark', { row: +c.dataset.row, mark: c.querySelector('input').value, comment: c.querySelector('textarea').value }); st.textContent = 'Saved. The student sees this on their Assessment tab and My work.'; noted(D.subs, c); } catch (e) { st.textContent = e.message; } }; });
       return;
     }
     if (view === 'topics') {
@@ -292,7 +295,7 @@ main{max-width:1200px}
         <div class="mk"><input placeholder="Mark / grade" value="${esc(d.mark)}"><textarea placeholder="Comment for the student">${esc(d.comment)}</textarea><button class="btn sv">Save</button></div></section>`).join('') : '<p class="empty">No assessment Docs created yet.</p>';
       out.querySelectorAll('section[data-row]').forEach(c => {
         const row = +c.dataset.row, st = c.querySelector('.st');
-        c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…'; try { await SP.call('markdoc', { row, mark: c.querySelector('input').value, comment: c.querySelector('textarea').value }); st.textContent = 'Saved. The student sees this on My work.'; } catch (e) { st.textContent = e.message; } };
+        c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…'; try { await SP.call('markdoc', { row, mark: c.querySelector('input').value, comment: c.querySelector('textarea').value }); st.textContent = 'Saved. The student sees this on My work.'; noted(D.docs, c); } catch (e) { st.textContent = e.message; } };
         const un = c.querySelector('.un'); if (un) un.onclick = async () => { st.textContent = 'Unlocking…'; try { await SP.call('unlock', { row }); await load(); } catch (e) { st.textContent = e.message; } };
       });
     } else if (view === 'sa') {
@@ -300,7 +303,7 @@ main{max-width:1200px}
       const list = Object.values(latest);
       out.innerHTML = list.length ? sas.map(s => `<h2 style="font:400 24px Georgia,serif">${esc(s.q)}</h2>` + list.filter(x => x.task === s.task).map(x => `<section class="card" data-row="${x.row}"><div class="msg"><b>${esc(x.name)}</b> · ${esc(when(x.time))}</div><div class="ans">${esc(x.answer)}</div>${x.self ? `<div class="selfx"><b>Student self-check:</b> ${esc(x.self)}</div>` : ''}
         <div class="mk"><input placeholder="Mark" value="${esc(x.mark)}"><textarea placeholder="Comment">${esc(x.comment)}</textarea><button class="btn sv">Save</button></div><div class="msg st"></div></section>`).join('')).join('') : '<p class="empty">No short answers yet.</p>';
-      out.querySelectorAll('section[data-row]').forEach(c => { const st = c.querySelector('.st'); c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…'; try { await SP.call('mark', { row: +c.dataset.row, mark: c.querySelector('input').value, comment: c.querySelector('textarea').value }); st.textContent = 'Saved. The student sees this on My work.'; } catch (e) { st.textContent = e.message; } }; });
+      out.querySelectorAll('section[data-row]').forEach(c => { const st = c.querySelector('.st'); c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…'; try { await SP.call('mark', { row: +c.dataset.row, mark: c.querySelector('input').value, comment: c.querySelector('textarea').value }); st.textContent = 'Saved. The student sees this on My work.'; noted(D.subs, c); } catch (e) { st.textContent = e.message; } }; });
     } else {
       const ps = people(), sets = [...new Set(all.map(x => x.set))];
       out.innerHTML = sets.length ? sets.map(set => { const r = all.filter(x => x.set === set); return `<section class="card"><h2>${esc(set)}</h2><table><tr><th>Student</th><th>Tries</th><th>First score</th><th>Best</th><th>Last done</th></tr>` +
