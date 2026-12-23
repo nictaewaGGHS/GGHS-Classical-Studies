@@ -54,6 +54,29 @@
 @key amatory = to do with love and desire
 @key gobbets = the short extracts of the text itself
 
+# The unit’s game (trail/, hand-written, one stop per section): section | address | name | one line about it
+@minigame 1.1 | trail/#1.1 | The Argonaut Trail: stop 1.1 | Jason has lost a sandal. The king would like a word.
+@minigame 1.2 | trail/#1.2 | The Argonaut Trail: stop 1.2 | Your mum won’t let go.
+@minigame 1.3 | trail/#1.3 | The Argonaut Trail: stop 1.3 | Pick a leader, thank Apollo, and keep Idas quiet.
+@minigame 1.4 | trail/#1.4 | The Argonaut Trail: stop 1.4 | Dinner with a lot of very nice women. Where are the husbands?
+@minigame 1.5 | trail/#1.5 | The Argonaut Trail: stop 1.5 | The perfect host, and a very dark night.
+@minigame 1.6 | trail/#1.6 | The Argonaut Trail: stop 1.6 | WHERE IS HYLAS
+@minigame 2.1 | trail/#2.1 | The Argonaut Trail: stop 2.1 | The king would like to box you.
+@minigame 2.2 | trail/#2.2 | The Argonaut Trail: stop 2.2 | Stolen dinners, clapping rocks and one brave dove.
+@minigame 2.3 | trail/#2.3 | The Argonaut Trail: stop 2.3 | A lovely feast, and then a boar.
+@minigame 2.4 | trail/#2.4 | The Argonaut Trail: stop 2.4 | The birds are shooting at you. Then four wet strangers ask for help.
+@minigame 3.1 | trail/#3.1 | The Argonaut Trail: stop 3.1 | You have picked up Hera’s phone. She has a plan.
+@minigame 3.2 | trail/#3.2 | The Argonaut Trail: stop 3.2 | You are Medea now. Try not to look at the shiny one.
+@minigame 3.3 | trail/#3.3 | The Argonaut Trail: stop 3.3 | Dad has met Jason. It isn’t going well.
+@minigame 3.4 | trail/#3.4 | The Argonaut Trail: stop 3.4 | Medea makes a list. The Argonauts ask for help.
+@minigame 3.5 | trail/#3.5 | The Argonaut Trail: stop 3.5 | Medea has to choose between her family and Jason.
+@minigame 3.6 | trail/#3.6 | The Argonaut Trail: stop 3.6 | Meet Jason, and tell him not to look back.
+@minigame 4.1 | trail/#4.1 | The Argonaut Trail: stop 4.1 | Dad knows. Run.
+@minigame 4.2 | trail/#4.2 | The Argonaut Trail: stop 4.2 | The saddest stop on the trail.
+@minigame 4.3 | trail/#4.3 | The Argonaut Trail: stop 4.3 | The ship would like to say something.
+@minigame 4.4 | trail/#4.4 | The Argonaut Trail: stop 4.4 | The Sirens, an army and the fastest wedding in Greece.
+@minigame 4.5 | trail/#4.5 | The Argonaut Trail: stop 4.5 | A desert, a bronze giant, the dark, and home.
+
 @assessment The exam
 p The Argonautika is assessed in the external exam at the end of the year, so there is no assessment Doc. In the exam you choose ONE question and answer it about the ideas and values in the Argonautika.
 list The four themes: Leadership and/or heroism ;; Social and cultural traditions ;; Religious beliefs ;; Social relationships and/or the role of the individual
