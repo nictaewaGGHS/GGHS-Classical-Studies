@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=2"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Olympian Wars</title>
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 </head><body>
 <header><h1>Olympian Wars</h1><nav>
 <button id="b-rules">How to play</button>
 <button id="b-settings">Settings</button>
-<button id="b-new">New game</button></nav></header>
+<button id="b-new">New game</button>
+<button id="b-code" hidden>Leave the class game</button></nav></header>
+<section id="class" hidden></section>
 <main id="setup"></main>
 <main id="game" hidden>
  <section id="foes" aria-label="The other players"></section>
@@ -14,7 +16,8 @@
  <section id="mine" aria-label="Your gods"></section>
  <aside><h2>What happened</h2><ol id="log"></ol></aside>
 </main>
+<div id="hold" hidden role="status"></div>
 <dialog id="dlg"><div id="dlg-in"></div><button class="b" id="dlg-x">Close</button></dialog>
-<script src="rules.js?v=9"></script><script src="art.js?v=1"></script><script src="settings.js?v=8"></script><script src="players.js?v=5"></script><script src="screen.js?v=14"></script>
+<script src="rules.js?v=10"></script><script src="art.js?v=1"></script><script src="settings.js?v=8"></script><script src="players.js?v=5"></script><script src="dealer.js?v=1"></script><script src="screen.js?v=15"></script><script src="fire-config.js?v=1"></script><script src="class.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=10"></script>
 </body></html>

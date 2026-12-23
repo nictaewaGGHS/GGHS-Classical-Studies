@@ -366,6 +366,7 @@
         act: a && { by: a.by, god: a.god, targets: a.targets.slice(), dice: a.dice, common: !!a.common, proven: !!a.proven, answers: JSON.parse(JSON.stringify(a.answers || {})), block: a.block && { p: a.block.p, god: a.block.god, last: !!a.block.last }, redirect: a.redirect && Object.assign({}, a.redirect) },
         open: o && { round: o.round, claims: s.phase === 'open' ? {} : Object.assign({}, o.claims), lead: (o.lead || []).slice(), used: o.used[p] }, losing: s.losing
       };
+      v.q = [v.count, v.phase, a && v.act.proven, a && a.block && a.block.p + (a.block.last ? 'x' : ''), o && o.round + '-' + v.open.lead + Object.keys(v.open.claims), s.phase === 'lose' ? s.wait[0] + '-' + P[s.wait[0]].down.length : ''].join('|');   // names the question on the table, so a late answer to an old one can be told apart
       if (mine) {
         const y = v.can = {};
         if (s.phase === 'turn') { y.play = {}; s.gods.concat(Object.keys(COMMON)).forEach(id => { y.play[id] = { no: s.forced && s.forced !== id ? 'Not on this turn' : playable(p, id), targets: targets(p, id) }; }); }
