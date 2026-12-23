@@ -2,35 +2,41 @@
    Class lists and marks live only on the server (the 'Class list', 'Docs' and 'Submissions' tabs of the Sheet); nothing about real students is in this file.
    The sample class is made up here in the browser and is never saved. It shows until a real student is added, or until it is hidden. */
 window.ClassTools = ({ out, esc, when, course, all, pages, tab, open }) => {
-  const YEARS = Object.values(all), HIDE = 'gghs_sample_off', DOMAIN = 'gghs.school.nz';
+  const YEARS = Object.values(all), HIDE = 'gghs_sample_off2', DOMAIN = 'gghs.school.nz';
   let G = null, gYear = '', err = '', seq = 0;   // G: the server's answer for gYear
   let paste = {}, note = '', removing = '', confirmOnly = false, cell = null, S = null;
   const $ = s => out.querySelector(s), $$ = s => out.querySelectorAll(s);
   const plural = (n, w) => n + ' ' + w + (n === 1 ? '' : 's');
 
   // ---- Sample class ----
+  // 20 students in each year, Student 1 to Student 20. About half the year's units are finished and marked, the next is under way.
   function makeSample() {
-    const names = { y11: ['Ariadne', 'Atalanta', 'Cassandra', 'Daphne', 'Electra', 'Hermione', 'Ismene', 'Phaedra'], y12: ['Andromache', 'Briseis', 'Chryseis', 'Hecuba', 'Iphigenia', 'Lavinia', 'Thetis'], y13: ['Calypso', 'Circe', 'Eurycleia', 'Nausicaa', 'Penelope', 'Roxana'] };
-    const grades = ['Achieved', 'Merit', 'Excellence', 'Merit', 'Achieved', 'Not Achieved'];
+    const SIZE = 20, scale = ['Not Achieved', 'Achieved', 'Merit', 'Excellence'];
     const s = { list: [], subs: [], docs: [], choices: [], seen: [] }, now = Date.now(), ago = d => new Date(now - d * 864e5).toISOString();
-    YEARS.forEach(c => names[c.id].forEach((n, i) => {
-      const email = n.toLowerCase() + '@sample.example';
-      s.list.push({ email, name: n + ' Sample', cls: c.id });
-      if (i % 5 !== 4) s.seen.push({ email, name: n + ' Sample', last: ago(i + 1) });
+    const mix = (...n) => { let h = 7; n.forEach(x => { h = Math.imul(h ^ (x + 1), 2654435761); h ^= h >>> 15; }); return (h >>> 0) % 1000 / 1000; };   // the same made-up numbers every time
+    // Each student has a usual level, and now and then does a bit better or worse.
+    const grade = (y, i, a, b) => { const m = mix(y, i), usual = m < .1 ? 0 : m < .5 ? 1 : m < .82 ? 2 : 3, d = mix(y, i, a, b); return scale[Math.max(0, Math.min(3, usual + (d < .15 ? -1 : d > .82 ? 1 : 0)))]; };
+    YEARS.forEach((c, y) => { for (let i = 0; i < SIZE; i++) {
+      const name = 'Student ' + (i + 1), email = 'student' + (i + 1) + '.' + c.id + '@sample.example';
+      s.list.push({ email, name, cls: c.id });
+      if (i % 9 !== 8) s.seen.push({ email, name, last: ago(mix(y, i, 50) * 6) });
       const pick = {}; (c.picks || []).forEach(p => { pick[p.id] = p.units[i % p.units.length]; s.choices.push({ email, unit: p.id, option: pick[p.id] }); });
-      c.units.forEach((u, k) => {
-        if (u.options) s.choices.push({ email, unit: u.id, option: u.options[i % u.options.length].id });
-        const p = pickOf(c, u); if (p && pick[p.id] !== u.id) return;
-        const opt = u.options && u.options[i % u.options.length], depth = c.units.filter((x, j) => j < k && !(pickOf(c, x) && pick[pickOf(c, x).id] !== x.id)).length;
-        const pg = (opt ? opt.pages : u.pages) || [], n = depth === 0 ? pg.length - (i % 3) : depth === 1 ? Math.floor(pg.length * (3 + i % 5) / 8) : 0;
-        pg.slice(0, Math.max(0, n)).forEach((x, j) => s.subs.push({ email, page: x.id, time: ago(40 - j), mark: depth === 0 && j % 4 === 0 ? grades[(i + j) % 5] : '', comment: depth === 0 && j % 4 === 0 ? 'Sample comment.' : '', marked: depth === 0 && j % 4 === 0 ? ago(20) : '' }));
-        unitSetsAll(u, opt ? opt.id : '-').map(x => x.assess).filter(Boolean).forEach((aid, j) => {
-          if (opt && aid === u.id) return;
-          if (depth === 0) s.docs.push({ email, aid, submitted: ago(12), mark: i === 6 ? '' : grades[(i + j) % grades.length], comment: i === 6 ? '' : 'Sample comment.', marked: i === 6 ? '' : ago(5) });
-          else if (depth === 1 && i % 4 !== 3) s.docs.push({ email, aid, submitted: i % 4 === 0 ? ago(1) : '', mark: '', comment: '', marked: '' });
+      const units = c.units.filter(u => { const p = pickOf(c, u); return !p || pick[p.id] === u.id; }), done = Math.floor(units.length / 2);
+      units.forEach((u, k) => {
+        const opt = u.options && u.options[i % u.options.length];
+        if (opt) s.choices.push({ email, unit: u.id, option: opt.id });
+        if (k > done) return;
+        const over = k < done, pg = (opt ? opt.pages : u.pages) || [], r = mix(y, i, k, 60);
+        const n = over ? pg.length - (r < .6 ? 0 : Math.ceil(r * 4)) : Math.floor(pg.length * r);
+        const when = over ? 30 * (done - k) : 0;   // days since the unit finished
+        pg.slice(0, Math.max(0, n)).forEach((x, j) => { const m = over && j % 4 === 0; s.subs.push({ email, page: x.id, time: ago(when + 25 - j / 2), mark: m ? grade(y, i, k, j) : '', comment: m ? 'Sample comment.' : '', marked: m ? ago(when + 10) : '' }); });
+        unitSetsAll(u, opt ? opt.id : '-').filter(x => x.assess && (!opt || x.option)).forEach((x, j) => {
+          const late = over && k === done - 1 && i % 8 === 6;   // a few still to mark
+          if (over) s.docs.push({ email, aid: x.assess, submitted: ago(when + 8), mark: late ? '' : grade(y, i, k, 70 + j), comment: late ? '' : 'Sample comment.', marked: late ? '' : ago(when + 3) });
+          else if (r > .3) s.docs.push({ email, aid: x.assess, submitted: r > .85 ? ago(1) : '', mark: '', comment: '', marked: '' });
         });
       });
-    }));
+    } });
     return s;
   }
   const hidden = () => { try { return localStorage.getItem(HIDE) === '1'; } catch (e) { return false; } };
@@ -38,7 +44,7 @@ window.ClassTools = ({ out, esc, when, course, all, pages, tab, open }) => {
   // The sample shows only while no real student is on any list.
   const sampleOn = () => !hidden() && !(G && G.list.length);
   const data = () => sampleOn() ? (S = S || makeSample()) : G;
-  const banner = () => sampleOn() ? `<section class="card sample"><b>Sample class.</b> These students and marks are made up so you can try things out. Nothing you change on them is saved, and they disappear when you add your first real student.
+  const banner = () => sampleOn() ? `<section class="card sample"><b>Sample class of 20.</b> These students and marks are made up so you can try things out. Nothing you change on them is saved, and they disappear when you add your first real student.
     <div class="row"><button class="btn ghost s" id="smoff">Remove the sample</button></div></section>` : '';
 
   // ---- Reading a pasted list ----
@@ -81,7 +87,7 @@ window.ClassTools = ({ out, esc, when, course, all, pages, tab, open }) => {
     draw(); return !note.startsWith('Not saved');
   }
   const nameOf = (d, x) => x.name || ((d.seen || []).find(s => s.email === x.email) || {}).name || x.email;
-  const inClass = (d, y) => d.list.filter(x => x.cls === y).map(x => Object.assign({}, x, { name: nameOf(d, x) })).sort((a, b) => a.name.localeCompare(b.name));
+  const inClass = (d, y) => d.list.filter(x => x.cls === y).map(x => Object.assign({}, x, { name: nameOf(d, x) })).sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
 
   // ---- Class list tab ----
   function classList() {
