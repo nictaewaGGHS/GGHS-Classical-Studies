@@ -32,7 +32,7 @@
 @minigame 2.3 | perfect/#3 | The Perfect Woman (by a Man) | Round 3. A present from Zeus! It comes with a jar. Do not open the jar.
 @minigame 3.3 | perfect/#4 | The Perfect Woman (by a Man) | Round 4. Clytemnestra has read your form, and she has run you a bath.
 @minigame 3.7 | perfect/#5 | The Perfect Woman (by a Man) | Round 5. Your friend Jason needs some advice about Medea. You have plenty.
-@minigame 3.9 | perfect/#6 | The Perfect Woman (by a Man) | Round 6. All the women have gone up the mountain without you. You decide to spy on them.
+@minigame 3.9 | perfect/#6 | The Perfect Woman (by a Man) | Round 6. All the women have gone up the mountain without you. You go to spy on them, and you don’t come home in one piece.
 
 @assessment From your assessment booklet
 p Unit Standard 8989, version 5: Explain a Sociological Theory (4 credits), NCEA Level 1 / Curriculum Level 6.
