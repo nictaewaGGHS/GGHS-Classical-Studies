@@ -31,6 +31,11 @@
       if (a === false) { localStorage.setItem(BLOCK, JSON.stringify({ email: t.email })); localStorage.removeItem(PASS); localStorage.removeItem(LISTED); location.reload(); }
     });
   }
+  // "See it as a student" (student-view.js): lms.js puts the bar at the bottom; pages without lms.js get it from here.
+  let view = false; try { view = sessionStorage.getItem('gghs_student_view') === '1'; } catch (e) {}
+  const ROOT = document.currentScript.src.replace(/gate\.js.*$/, '');
+  if (view) document.addEventListener('DOMContentLoaded', () => { if (window.SP) return; const v = document.createElement('script'); v.src = ROOT + 'student-view.js?v=1'; document.head.appendChild(v); });
+
   if (ok()) { check(); return; }
 
   const root = document.documentElement;

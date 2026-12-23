@@ -672,7 +672,9 @@ def end_secs(unit, items):
 def end_write(folder, unit, secs, meta, depth, nav, cm='', nodes='', task='Page answers'):
     up, root = '../' * depth, Path(__file__).resolve().parents[2]
     year = unit['id'].split('-')[0]
-    last = json.loads((root / 'units' / 'menus.json').read_text(encoding='utf-8'))[year][-1]['id'] == unit['id']   # no next unit to carry a goal into
+    menu = json.loads((root / 'units' / 'menus.json').read_text(encoding='utf-8'))[year]
+    after = menu[[m['id'] for m in menu].index(unit['id']) + 1:] if any(m['id'] == unit['id'] for m in menu) else menu
+    last = all(m.get('optional') for m in after)   # no next unit to carry a goal into
     data = dict(meta, page=None, deep=True, secs=secs, task=task, last=last)
     t = tail(unit, depth, unit['id'], data)
     t = t.replace(f'unit-pages.js?v={V}"', f'unit-pages.js?v={V}&amp;e={EV}"') if cm else re.sub(r'<script src="[^"]*unit-pages\.js[^\n]*\n', '', t)

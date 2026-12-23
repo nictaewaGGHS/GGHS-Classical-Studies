@@ -166,7 +166,7 @@
   // ---- practice quiz: one question at a time, marked at once, with the reason and a link back to the part it came from.
   // The best score is kept on this device only.
   function quiz(all) {
-    const box = $('quizbox'), QK = 'up_quiz_' + UP.page + '_' + (() => { for (const k of ['sp_tok', 'gghs_pass']) try { const e = JSON.parse(localStorage.getItem(k)).email; if (e) return e; } catch (e) {} return ''; })(); if (!box || !all.length) return;
+    const box = $('quizbox'), QK = 'up_quiz_' + UP.page + '_' + (() => { if (window.SP && SP.view) return SP.who(); for (const k of ['sp_tok', 'gghs_pass']) try { const e = JSON.parse(localStorage.getItem(k)).email; if (e) return e; } catch (e) {} return ''; })(); if (!box || !all.length) return;
     const mix = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
     let best = -1; try { const v = localStorage.getItem(QK); if (v !== null) best = Number(v); } catch (e) {}
     const start = () => { box.innerHTML = `<div class="arow"><button type="button" class="btn alt" id="quizgo">${best < 0 ? 'Start the quiz' : 'Try the quiz again'}</button>${best < 0 ? '' : `<span class="amsg">Your best score: ${best} of ${all.length}</span>`}</div>`; $('quizgo').onclick = () => run(all); };
@@ -284,7 +284,7 @@
       if (a.dataset.u && inLms && !e.ctrlKey && !e.metaKey && !e.shiftKey) try {
         const T = window.parent; if (!T.COURSES) return;
         const u = (T.COURSES[UP.year].units || []).find(x => x.id === a.dataset.u);
-        e.preventDefault(); e.stopPropagation(); localStorage.setItem('emb:' + (a.dataset.k || a.dataset.u), a.href);
+        e.preventDefault(); e.stopPropagation(); localStorage.setItem((window.SP && SP.view ? 'sv_emb:' : 'emb:') + (a.dataset.k || a.dataset.u), a.href);
         T.location.hash = 't' + ((u && u.terms) || [1])[0] + '/' + a.dataset.u + '/coursework'; T.scrollTo(0, 0);
       } catch (x) { location.href = a.href; }
     });

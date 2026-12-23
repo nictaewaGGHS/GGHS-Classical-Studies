@@ -199,7 +199,8 @@
   const pages = {};
   // What a unit embeds: its topic's site (options units) or its own booklet pages (unit.site, e.g. units/y11-rr/).
   const siteOf = u => u.opt || (u.site ? { id: 'pages', site: u.site, siteName: u.siteName || u.name, name: u.name, own: true } : null);
-  const embKey = u => 'emb:' + (u.key || u.id);
+  const EMB = SP.view ? 'sv_emb:' : 'emb:';   // student view keeps its own places (student-view.js)
+  const embKey = u => EMB + (u.key || u.id);
   function cardPage(u) {
     const es = siteOf(u);
     if (es) { const home = SITE_ROOT + es.site, last = localStorage.getItem(embKey(u));
@@ -330,7 +331,7 @@
       <p class="msg" style="margin-top:12px">Your teacher’s comments are on <a href="${MW}#${v.id}">My work</a>.</p></section>`;
   }
   function wireMinis(v) {
-    $('unit').querySelectorAll('.mini').forEach(b => b.onclick = () => { localStorage.setItem('emb:' + v.key, SITE_ROOT + v.opt.site + b.dataset.url); part[v.id] = 'content'; draw(); window.scrollTo(0, 0); });
+    $('unit').querySelectorAll('.mini').forEach(b => b.onclick = () => { localStorage.setItem(EMB + v.key, SITE_ROOT + v.opt.site + b.dataset.url); part[v.id] = 'content'; draw(); window.scrollTo(0, 0); });
   }
   function chooseHtml(u) {
     let body;

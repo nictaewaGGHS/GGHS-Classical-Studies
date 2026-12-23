@@ -41,6 +41,7 @@ const ASSESS = {
   'y13-me2': { course: 'Year 13', unit: 'Medusa', part: 'assessment', title: 'Medusa assessment: lasting influences', due: '', tpl: '1ynGePQaLzCHKeaJtIoOIgJdg2omy4-gCMORj0ENmgDY' },
   'y13-ot': { course: 'Year 13', unit: 'Odyssey through Time', title: 'Odyssey through Time internal assessment', due: '' },
   'y13-ot2': { course: 'Year 13', unit: 'Odyssey through Time', part: 'assessment', title: 'Odyssey through Time assessment: lasting influences', due: '', tpl: '1x-vIBQdqemViGmPw678TGY2FoHLhNQ5CkqUDbTQtVHI' },
+  'y13-uw': { course: 'Year 13', unit: 'The Underworld through Time', part: 'assessment', title: 'Underworld assessment: lasting influences', due: '', tpl: '1bKGLMrNrKRWtAOBhkyFBYlyqQlNI3zcAuzGHhzJ1OmA' },
   'y13-id': { course: 'Year 13', unit: 'Ideologies', title: 'Ideologies internal assessment', due: '' },
   // Ideologies topic options (test): one Doc per topic.
   'y13-id-pots': { course: 'Year 13', unit: 'Ideologies', part: 'Greek vase painting', title: 'Ideologies: Greek vase painting', due: '' },
@@ -74,7 +75,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank, My notes (every unit), Topic quizzes.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank, My notes (every unit), Topic quizzes, Underworld assessment.');
 }
 
 function doPost(e) {
