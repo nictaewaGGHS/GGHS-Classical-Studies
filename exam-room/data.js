@@ -120,7 +120,7 @@ window.EXAM_ROOM = {
             ['It leads to murder, which brings down the anger of Zeus.', ['a24', 'a25'], 'Jason wants to get home. The murder of Apsyrtos sends the ship the long way round to be purified first.']],
           wide: 'The audience knew how this marriage ends in Euripides’ Medea, so every promise Jason makes sounds hollow.', watch: 'Pick whose goals you mean and say so. You can do both, but be clear which one each paragraph is about.' }
       ] },
-    { id: 'y12-il', year: 'Year 12', name: 'The Iliad', exam: '91200', unit: 'units/y12-il/', note: 'For Year 12s who didn’t sit this exam in Year 11. Your teacher will tell you if you are entered.',
+    { id: 'y12-il', year: 'Year 12, new to Classics', name: 'The Iliad', exam: '91200', unit: 'units/y12-il/', note: 'An option for Year 12s who are new to Classical Studies. If you sat AS 91200 in Year 11, choose the Iliad with AS 91394 instead.',
       quotes: [
         ['i1', '1-0', 'The proem: what Achilles’ wrath did', 'inflicted much {suffering} upon the Achaeans, and cast many bold souls down to {Hades}', 'Iliad 1.1–7', 'L'],
         ['i2', '1-0', 'Achilles’ oath to Agamemnon', 'you offered {insult} to the {best of the Achaeans}', 'Iliad 1.230–244', 'LS'],
@@ -174,6 +174,51 @@ window.EXAM_ROOM = {
             ['In battle the custom breaks down.', ['i22'], 'Hector asks for a fair deal over his body, and then begs. Achilles refuses, and leaves ordinary human rules behind.'],
             ['Priam’s supplication brings Achilles back.', ['i25', 'i26'], 'Priam kisses the hands that killed his sons. Pity ends the wrath that started the poem.']],
           wide: 'The poem starts with a father, Chryses, being turned away when he asks for his child. It ends with a father being heard.', watch: 'Significance is more than what happens. Say why it matters to the story and to the audience’s values.' }
+      ] },
+    // The Iliad again, for the Level 3 exam. Nic, 24 Dec 2026: "those who ahve done 91200 do 91394". Its quotes are the ones above, sorted by the 91394 themes (th), plus a few more.
+    { id: 'y12-il3', year: 'Year 12, after AS 91200', name: 'The Iliad', exam: '91394', unit: 'units/y12-il/', note: 'For Year 12s who sat AS 91200 in Year 11. This is a Level 3 exam.',
+      from: 'y12-il', th: { i1: 'V', i2: 'PI', i3: 'PI', i4: 'IV', i5: 'V', i6: 'LP', i7: 'LP', i8: 'L', i9: 'V', i10: 'V', i11: 'V', i12: 'V', i13: 'IV', i14: 'IV', i15: 'LV', i16: 'PV', i17: 'P', i18: 'IV', i19: 'IV', i20: 'LP', i21: 'I', i22: 'V', i23: 'IV', i24: 'PV', i25: 'V', i26: 'IP' },
+      quotes: [
+        ['j1', '1-1', 'Achilles asks why anyone should follow Agamemnon', 'why should any Achaean {leap to obey} your orders to march or wage war?', 'Iliad 1.148–171', 'LP'],
+        ['j2', '4-1', 'Hector tells Andromache what hurts him most about the future', 'not even {that sorrow} moves me as does the thought of {your grief}', 'Iliad 6.440–493', 'IV'],
+        ['j3', '5-2', 'The dying Patroclus tells Hector who really won', '{Zeus and Apollo} it was who gave you {victory}', 'Iliad 16.777–867', 'P'],
+        ['j4', '7-3', 'Achilles ends the quarrel', 'we must {quell the anger} in our hearts', 'Iliad 19.1–73', 'LI'],
+        ['j5', '8-1', 'The River to Achilles', 'you are {more than a man} in strength and in {dark deeds} too', 'Iliad 21.200–297', 'IP'],
+        ['j6', '8-1', 'Hector’s dying words to Achilles', 'The {heart} in your breast is {iron} indeed', 'Iliad 22.296–366', 'I'],
+        ['j7', '9-1', 'Apollo on what Achilles has turned into', 'as devoid of {pity}, and of the {shame} that benefits men', 'Iliad 24.1–76', 'IV'],
+        ['j8', '9-1', 'Priam asks Achilles for mercy', '{show mercy} towards me, remembering your own {father}', 'Iliad 24.468–551', 'V'],
+        ['j9', '9-1', 'Achilles tells Priam how life works', 'we {live in sorrow}, while they are {free from care}', 'Iliad 24.468–551', 'IV'],
+        ['j10', '1-0', 'Toohey on what the warrior world runs on', 'The maintenance of {timē} is {central}.', 'Peter Toohey, Reading Epic, ch. 2', 'V', 's'],
+        ['j11', '3-2', 'Dodds on Zeus', 'no indication in the narrative of the Iliad that Zeus is concerned with {justice}', 'E. R. Dodds, The Greeks and the Irrational', 'PV', 's'],
+        ['j12', '4-2', 'Schein on why kleos matters', '{compensation or consolation} for death', 'Seth Schein, The Mortal Hero', 'IV', 's'],
+        ['j13', '8-1', 'Weil on what the poem is really about', 'the true hero, the true subject, the centre of the Iliad is {force}', 'Simone Weil, “The Iliad, or the Poem of Force”', 'P', 's'],
+        ['j14', '10-1', 'Farron on how the warriors treat women', 'a deeply feeling person is treated like a {lifeless object}', 'Steven Farron, “The Portrayal of Women in the Iliad”', 'PV', 's']
+      ],
+      plans: [
+        { y: 2026, n: 2, line: 'The quarrel between Achilles and Agamemnon reveals the flaws of both men to a great extent: Agamemnon needs to look powerful, and Achilles puts his honour above his friends. But Homer blames their values as well as the men.',
+          paras: [
+            ['Agamemnon confuses holding power with deserving it.', ['i3', 'j1'], 'He takes the prize because he can. After that he has the title, but not the loyalty of his best fighter.'],
+            ['Achilles is right about the insult, and wrong about when to stop.', ['i18', 'i19'], 'Ajax isn’t defending Agamemnon. He is asking about the friends who are dying while Achilles sits in his hut.'],
+            ['Making up shows the flaws again.', ['j4', 'i20'], 'Achilles lets go of his anger, but only because Patroclus is dead. Agamemnon blames Zeus in front of the whole army.']],
+          wide: 'Toohey says that the maintenance of timē is central to this world. If honour is public, neither man can back down without losing some of it.', watch: 'The question is about what the relationship reveals. Don’t write two character studies. Keep bringing it back to what each man does to the other.' },
+        { y: 2026, n: 3, line: 'Achilles first deals with his grief by making other people suffer. When he finally sees his own grief in Priam, he becomes human again.',
+          paras: [
+            ['He turns grief for Patroclus into revenge.', ['i21', 'j5'], 'He accepts his own death to get to Hector. The River’s words tell us that he is now both more and less than a man.'],
+            ['He refuses to see Hector’s suffering.', ['i22', 'j6', 'j7'], 'Lions and wolves don’t feel pity, and he has chosen to be one of them. Even a god is disgusted.'],
+            ['Priam makes him look.', ['j8', 'i25', 'j9'], 'He weeps for his own father and for Patroclus, next to the father of the man he killed. Now he says we.']],
+          wide: 'Weil says that force is the real subject of the poem, and that it crushes the winner as well as the loser. Book 24 is the moment when force stops.', watch: 'There are two parts here: how he dealt with suffering, and what it tells us about his identity. Answer both of them in every paragraph.' },
+        { y: 2024, n: 3, line: 'Hector fails his family and his city in the end, but only because his responsibilities pull in opposite directions. Agamemnon’s failure is worse, because he chose it.',
+          paras: [
+            ['Hector knows exactly what he owes, and to whom.', ['i13', 'j2'], 'He loves Andromache and can see what will happen to her. Aidos still sends him back to the front.'],
+            ['He puts his name ahead of their safety.', ['i14', 'i23'], 'Troy needs him alive. Outside the walls he thinks about glory, and when he dies the city has lost its defender.'],
+            ['Agamemnon fails his men without that excuse.', ['i7', 'i8'], 'His job was to share out honour and hold the army together. He wants to run away, and Odysseus has to tell him so.']],
+          wide: 'Redfield reads Hector as the real tragic hero of the poem: he fights to protect his home, and it is fighting that takes him away from it.', watch: 'Say what each responsibility is before you judge it. A Greek audience might say that Hector did his duty by going back.' },
+        { y: 2023, n: 3, line: 'The heroes of the Iliad are never solely responsible, because the gods are in everything they do. But Homer still makes them pay for their choices, so having help from a god doesn’t remove the blame.',
+          paras: [
+            ['Agamemnon says that a god did it, and still pays.', ['i20'], 'He blames atē, but he offers gifts to make up for it. If it had nothing to do with him, he would owe nothing.'],
+            ['Patroclus is killed by a god, a man and his own choice.', ['j3', 'i16'], 'Apollo strikes him, but only at the fourth charge. Diomedes got the same kind of warning in Book 5, and he stepped back.'],
+            ['Achilles’ decisions are the most his own.', ['i21', 'i26'], 'He knows that going back means his death, and he chooses it. Zeus orders him to return the body, but the pity he shows Priam is his.']],
+          wide: 'Scholars call this double motivation: the act belongs to the god and to the human. Dodds saw no sign that Zeus cares about justice, and Lloyd-Jones disagreed.', watch: 'Solely is the key word. Don’t try to prove that it was all the gods, or all the humans.' }
       ] },
     { id: 'y12-dr', year: 'Year 12', name: 'Death of the Republic', exam: '91203', unit: 'units/y12-dr/',
       quotes: [
@@ -361,3 +406,5 @@ window.EXAM_ROOM = {
       ] }
   ]
 };
+// from + th: use another text's quotes as well, with this exam's theme letters. So a quote is only ever corrected in one place.
+window.EXAM_ROOM.texts.forEach(t => { if (t.from) t.quotes = window.EXAM_ROOM.texts.find(x => x.id === t.from).quotes.filter(q => t.th[q[0]]).map(q => Object.assign([...q], { 5: t.th[q[0]] })).concat(t.quotes); });

@@ -194,9 +194,10 @@
       ${examPapers(x)}
     </section>`;
   }
-  // examRoom: 'y11-ar' = this unit's text in the exam room (exam-room/). External exams only.
+  // examRoom: this unit's text in the exam room (exam-room/), or a list when students sit different exams on it (who = the button's words). External exams only.
   function cardExamRoom(u) {
-    return u.examRoom ? `<section class="card" id="c-examroom"><h2>Exam room</h2><p>Practise for the external exam (${esc(u.examRoom.std)}): past papers with a timer, essay plans, and quotes to learn.</p><div class="row"><a class="btn alt" href="${window.SITE_ROOT}exam-room/#${esc(u.examRoom.id)}">Open the exam room</a></div></section>` : '';
+    const a = [].concat(u.examRoom || []); if (!a.length) return '';
+    return `<section class="card" id="c-examroom"><h2>Exam room</h2><p>Practise for the external exam (${esc(a.map(x => x.std).join(' or '))}): past papers with a timer, essay plans, and quotes to learn.</p><div class="row">${a.map(x => `<a class="btn alt" href="${window.SITE_ROOT}exam-room/#${esc(x.id)}">${x.who ? `${esc(x.who)}: ${esc(x.std)}` : 'Open the exam room'}</a>`).join('')}</div></section>`;
   }
   function cardMcq(u) {
     const m = curSet(u, 'mcq').mcq;

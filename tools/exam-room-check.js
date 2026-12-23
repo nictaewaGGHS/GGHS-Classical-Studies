@@ -5,11 +5,12 @@ const R = window.EXAM_ROOM, norm = s => s.replace(/[‘’]/g, "'").replace(/[�
 const say = m => { bad++; console.log('PROBLEM ' + m); };
 for (const t of R.texts) {
   const x = R.exams[t.exam], src = fs.readFileSync(t.unit + 'pages.txt', 'utf8'), ids = new Set();
-  const page = {}; src.split(/^=== /m).slice(1).forEach(s => { page[s.split(' | ')[0].trim().replace('.', '-')] = norm(s.split('\n').filter(l => l.startsWith('> ')).join('\n')); });
-  for (const [id, pg, about, text, from, th] of t.quotes) {
+  const page = {}, all = {};   // page: the quoted sources; all: every line, for a scholar quoted in the commentary
+   src.split(/^=== /m).slice(1).forEach(s => { page[s.split(' | ')[0].trim().toLowerCase().replace('.', '-')] = norm(s.split('\n').filter(l => l.startsWith('> ')).join('\n')); all[s.split(' | ')[0].trim().toLowerCase().replace('.', '-')] = norm(s); });
+  for (const [id, pg, about, text, from, th, kind] of t.quotes) {
     n++; if (ids.has(id)) say(id + ' used twice'); ids.add(id);
     if (!/\{.+\}/.test(text)) say(id + ' has no {words}');
-    if (!page[pg]) say(id + ' has no page ' + pg); else if (!page[pg].includes(norm(text.replace(/[{}]/g, '')).replace(/\.$/, ''))) say(`${t.id} ${id} is not on page ${pg}: ${text}`);
+    if (!page[pg]) say(id + ' has no page ' + pg); else if (!(kind ? all : page)[pg].includes(norm(text.replace(/[{}]/g, '')).replace(/\.$/, ''))) say(`${t.id} ${id} is not on page ${pg}: ${text}`);
     if (!fs.existsSync(t.unit + pg + '/index.html')) say(id + ' links to a missing page');
     if (![...th].every(k => x.themes[k])) say(id + ' has an unknown theme');
   }
