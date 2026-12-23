@@ -149,3 +149,7 @@
     if (u.folder) document.write('<script src="' + window.unitPath(u, 'tasks.js') + '?v=' + (u.v || 1) + '"><\/script>');
   }));
 })();
+// An announcement as typed (year pages and the teacher page): safe to show, line breaks kept, web addresses made into links.
+window.noticeText = t => '<div class="ntext">' + String(t == null ? '' : t).split(/(https?:\/\/[^\s<>"']*[^\s<>"'.,;:!?)\]])/).map((x, i) => {
+  const e = x.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  return i % 2 ? `<a href="${e}" target="_blank" rel="noopener">${e}</a>` : e; }).join('') + '</div>';

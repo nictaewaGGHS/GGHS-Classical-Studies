@@ -59,7 +59,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11 and Year 12 assessments with tabs.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11 and Year 12 assessments with tabs, Announcements.');
 }
 
 function doPost(e) {
@@ -168,7 +168,7 @@ function doPost(e) {
         .map(x => ({ time: x[0], page: String(x[3]), set: x[4], score: x[5], total: x[6] }));
       const docs = {};
       D.getDataRange().getValues().slice(1).forEach(x => { if (String(x[0]).toLowerCase() === u.email) docs[x[2]] = docRow_(x); });
-      return out_({ ok: true, subs, mcq, docs, assess: ASSESS, choices: myChoices_(u.email), closed: closed_(), goals: endGoals_(u.email) });
+      return out_({ ok: true, subs, mcq, docs, assess: ASSESS, choices: myChoices_(u.email), closed: closed_(), goals: endGoals_(u.email), announcements: announcements_() });
     }
 
     // Choices (topics and unit picks): students can choose and change until the teacher closes that choice.
@@ -281,6 +281,30 @@ function doPost(e) {
         T.appendRow([y, unit, step, new Date()]);
       });
       return out_({ ok: true, track: track_() });
+    }
+
+    // Announcements: the teacher writes one for a year's class, and students see it at the top of that year's page (it comes with 'portal').
+    if (['announcements', 'announce', 'unannounce'].indexOf(q.action) >= 0) {
+      if (!teacher) throw new Error('Teachers only.');
+      if (q.action === 'announce') {   // a new one, or a change to the one with this id
+        const y = String(q.year), id = String(q.id || ''), text = String(q.text || '').trim().slice(0, 2000);
+        if (YEARS.indexOf(y) < 0) throw new Error('Unknown year.');
+        if (!text) throw new Error('Write something first.');
+        withLock_(() => {
+          const A = announceSheet_();
+          if (!id) { A.appendRow([Utilities.getUuid(), y, safe_(text), new Date(), '']); return; }
+          const i = A.getDataRange().getValues().findIndex((x, k) => k && String(x[0]) === id);
+          if (i < 0) throw new Error('That announcement has already been taken down.');
+          A.getRange(i + 1, 3).setValue(safe_(text)); A.getRange(i + 1, 5).setValue(new Date());
+        });
+      }
+      if (q.action === 'unannounce') {
+        withLock_(() => {
+          const A = announceSheet_(), i = A.getDataRange().getValues().findIndex((x, k) => k && String(x[0]) === String(q.id));
+          if (i > 0) A.deleteRow(i + 1);
+        });
+      }
+      return out_({ ok: true, announcements: announcements_() });
     }
 
     // Spartan mother game (Year 11 Spartan Society, units/y11-ss/game.js): each student's family and results, one row per student per year.
@@ -437,6 +461,10 @@ function endGoals_(email) { const r = {}; sheet_('Reflections', ['Unit', 'Email'
 
 function trackSheet_() { return sheet_('Tracker', ['Year', 'Unit', 'Step', 'Updated']); }
 function track_() { const r = {}; trackSheet_().getDataRange().getValues().slice(1).forEach(x => { r[String(x[0])] = { unit: String(x[1]), step: Number(x[2]) || 0, updated: x[3] }; }); return r; }
+function announceSheet_() { return sheet_('Announcements', ['Id', 'Year', 'Announcement', 'Posted', 'Changed']); }
+function announcements_() {   // newest first
+  return announceSheet_().getDataRange().getValues().slice(1).filter(x => x[0] && x[2] !== '').map(x => ({ id: String(x[0]), year: String(x[1]), text: String(x[2]), posted: x[3], changed: x[4] })).reverse();
+}
 function choicesSheet_() { return sheet_('Choices', ['Email', 'Name', 'Unit', 'Topic', 'Updated', 'Set by']); }
 function allChoices_() { return choicesSheet_().getDataRange().getValues().slice(1).map(x => ({ email: String(x[0]).toLowerCase(), name: x[1], unit: String(x[2]), option: String(x[3]), updated: x[4], by: x[5] })); }
 function closed_() { return allChoices_().filter(c => c.email === '*' && c.option === 'closed').map(c => c.unit); }

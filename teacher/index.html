@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=2"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Teacher · GGHS Classics</title>
-<link rel="stylesheet" href="../common.css?v=17"><script src="../tabs.js?v=1" defer></script>
+<link rel="stylesheet" href="../common.css?v=18"><script src="../tabs.js?v=1" defer></script>
 <style>
 main{max-width:1200px}
 .pgrid td.pg{text-align:center;padding:4px}.pgrid td.no{color:#c0392b;font-weight:700;font-size:20px}
@@ -40,11 +40,12 @@ main{max-width:1200px}
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=71"></script>
+<script src="../courses.js?v=72"></script>
 <script src="../olympian-wars/rules.js?v=11"></script><script src="../olympian-wars/art.js?v=1"></script><script src="../olympian-wars/settings.js?v=9"></script>
 <script src="resources.js?v=3"></script>
 <script src="classes.js?v=3"></script>
 <script src="analytics.js?v=5"></script>
+<script src="announcements.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=10"></script>
 <script src="../units/y11-ss/game.js?v=18"></script>
 <script>
@@ -71,13 +72,14 @@ main{max-width:1200px}
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.id; draw(); } };
   $('views').onclick = e => { const b = e.target.closest('button'); if (b) { view = b.dataset.v; draw(); } };
   function drawTabs() {
-    $('tabs').innerHTML = `<button class="trk" data-id="tracker">Booklet tracker</button><button class="trk" data-id="classlist">Class list</button><button class="trk" data-id="gradebook">Gradebook</button><button class="trk" data-id="analytics">Analytics</button>` + (C.picks ? `<button class="trk" data-id="choices">Choices</button>` : '') + C.units.map(u => `<button data-id="${u.id}" title="${esc(termLabel(u))}">${esc(u.name)} <span class="tt">${esc(termLabel(u).replace(/^Terms? /, 'T').replace(' to ', '–'))}</span></button>`).join('');
+    $('tabs').innerHTML = `<button class="trk" data-id="tracker">Booklet tracker</button><button class="trk" data-id="announce">Announcements</button><button class="trk" data-id="classlist">Class list</button><button class="trk" data-id="gradebook">Gradebook</button><button class="trk" data-id="analytics">Analytics</button>` + (C.picks ? `<button class="trk" data-id="choices">Choices</button>` : '') + C.units.map(u => `<button data-id="${u.id}" title="${esc(termLabel(u))}">${esc(u.name)} <span class="tt">${esc(termLabel(u).replace(/^Terms? /, 'T').replace(' to ', '–'))}</span></button>`).join('');
   }
   // Class list and Gradebook tabs (classes.js). They load their own data, so they don't wait for the unit answers.
-  const mine = () => !allRes && (tab === 'classlist' || tab === 'gradebook');
-  const classTools = ClassTools({ out, esc, when, course: () => C, all: ALL, pages: () => yearPages(), tab: () => mine() ? tab : '', open: (id, v) => { tab = id; view = v; load(); draw(); } });
+  const mine = () => !allRes && (tab === 'classlist' || tab === 'gradebook' || tab === 'announce');
+  const classTools = ClassTools({ out, esc, when, course: () => C, all: ALL, pages: () => yearPages(), tab: () => mine() && tab !== 'announce' ? tab : '', open: (id, v) => { tab = id; view = v; load(); draw(); } });
   const analytics = AnalyticsTools({ out, esc, when, course: () => C, subs: () => (D || {}).subs || [], here: () => !allRes && tab === 'analytics',
     data: () => D, track: () => T, sampleClass: () => classTools.sample(), open: (id, v) => { tab = id; view = v; draw(); } });
+  const announce = AnnouncementTools({ out, esc, when, course: () => C, here: () => !allRes && tab === 'announce' });
   // Keep a mark just saved in the loaded data too, so Analytics is right without a refresh.
   const noted = (list, c) => { const x = list.find(y => y.row === +c.dataset.row); if (x) { x.mark = c.querySelector('input').value; x.comment = c.querySelector('textarea').value; x.marked = new Date(); } };
   let openPg = {};  // booklet-pages grid: the answers open for marking
@@ -185,6 +187,7 @@ main{max-width:1200px}
     $('views').hidden = tab === 'tracker' || tab === 'choices' || tab === 'analytics' || mine();
     if (['grid', 'work', 'assess', 'sa', 'minis', 'mcq', 'models', 'sparta'].indexOf(view) < 0) view = 'grid';
     $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === view));
+    if (mine() && tab === 'announce') return announce.show();
     if (mine()) return classTools.show();
     if (!D) { if (SP.user) out.innerHTML = '<p class="empty">Loading…</p>'; return; }
     if (tab === 'tracker') return tracker();
@@ -311,7 +314,7 @@ main{max-width:1200px}
     }
   }
   let loaded = false;
-  SP.ready.push(() => { if (!SP.user) { loaded = false; D = null; classTools.reset(); out.innerHTML = '<p class="empty">Sign in with your teacher account.</p>'; return; } if (!loaded) { loaded = true; load(); } });
+  SP.ready.push(() => { if (!SP.user) { loaded = false; D = null; classTools.reset(); announce.reset(); out.innerHTML = '<p class="empty">Sign in with your teacher account.</p>'; return; } if (!loaded) { loaded = true; load(); } });
   drawTabs(); draw();
   if (SP.user) { loaded = true; load(); }
 })();

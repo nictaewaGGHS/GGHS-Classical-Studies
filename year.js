@@ -514,6 +514,16 @@
     $('dagain').onclick = () => switchSet(u, 'dnd', setIx[(u.key || u.id) + ':dnd'] || 0);
   }
 
+  // Announcements from the teacher page for this year, at the top of every tab. The newest three show; older ones fold away.
+  function drawNotices() {
+    let el = $('notices'); if (!el) { el = document.createElement('div'); el.id = 'notices'; $('tabs').before(el); }
+    if (!SP.user) { el.innerHTML = '<p class="msg">Sign in to see your class announcements.</p>'; return; }
+    if (portal && portal.error) { el.innerHTML = '<p class="msg">Couldn’t load your class announcements. Refresh the page to try again.</p>'; return; }
+    const all = ((portal && portal.announcements) || []).filter(x => x.year === C.id);
+    const one = x => `<div class="notice">${noticeText(x.text)}<p class="msg">Posted ${esc(when(x.posted))}${x.changed ? ' · changed ' + esc(when(x.changed)) : ''}</p></div>`;
+    el.innerHTML = all.length ? `<section class="card" aria-label="Announcements"><h2>Announcements</h2>${all.slice(0, 3).map(one).join('')}${all.length > 3 ? `<details><summary>Older announcements (${all.length - 3})</summary>${all.slice(3).map(one).join('')}</details>` : ''}</section>` : '';
+  }
+
   function draw() {
     topTabs();
     $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === cur && !(cur === 'hub' && b.textContent.indexOf('+') === 0)));
@@ -579,6 +589,7 @@
   }
   async function loadPortal() {
     try { portal = await SP.call('portal'); } catch (e) { portal = { error: e.message }; }
+    drawNotices();
     { const el = $('games'); if (el) el.outerHTML = games(); }
     { const el = document.querySelector('.goalbox'); if (el && cur in ui) el.innerHTML = goalLine(C.units[ui[cur]]); }
     if (C.picks && (cur === 'hub' || cur === 'overview' || cur === 'term' || (cur in ui && vis().indexOf(C.units[ui[cur]]) < 0))) { if (cur in ui && vis().indexOf(C.units[ui[cur]]) < 0) ({ term, cur } = parse('t' + term)); draw(); return; }
@@ -589,10 +600,10 @@
   }
   let loaded = '';   // the student whose work is on the page
   SP.ready.push(() => {
-    if (!SP.user) { portal = null; loaded = ''; draw(); return; }
+    if (!SP.user) { portal = null; loaded = ''; drawNotices(); draw(); return; }
     if (loaded === SP.user.email) return; loaded = SP.user.email; portal = null;
-    draw(); loadPortal();
+    drawNotices(); draw(); loadPortal();
   });
-  draw(); loadTrack();
+  drawNotices(); draw(); loadTrack();
   if (SP.user) { loaded = SP.user.email; loadPortal(); }
 })();
