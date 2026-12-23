@@ -52,6 +52,20 @@
 @key-check initiates = people who have been through the ceremony to join a secret cult
 @key-skip legion
 
+# Mini-game: section | address | name | one line. The game is in shop/ (story.js = all the words).
+@minigame 1 | shop/#1 | Curses & Co. | Your great-aunt has vanished. She has left you her occult shop, and a small demon called Kevin.
+@minigame 5 | shop/#1 | Curses & Co. | Your first customer is a cow, and she’d like to complain.
+@minigame 7 | shop/#2 | Curses & Co. | A dragon with three heads has three sore throats.
+@minigame 8 | shop/#2 | Curses & Co. | Somebody put barley all round your great-aunt’s chair. Why?
+@minigame 10 | shop/#2 | Curses & Co. | The inspector has dropped a toenail down a crack. Something has moved in.
+@minigame 11 | shop/#3 | Curses & Co. | Pythagoras has had a fight with Pythagoras.
+@minigame 12 | shop/#3 | Curses & Co. | It’s raining pestles, and everybody blames the foreigner.
+@minigame 13 | shop/#4 | Curses & Co. | Circe’s lunch guest would like to stop being a pig. Then Canidia comes in.
+@minigame 14 | shop/#5 | Curses & Co. | The ghost on your stairs has been waiting for ninety-nine years.
+@minigame 15 | shop/#5 | Curses & Co. | Dig a pit and call up the dead. Is your great-aunt with them?
+@minigame 16 | shop/#6 | Curses & Co. | There’s something made of lead under your front step.
+@minigame 17 | shop/#1 | Curses & Co. | You know the theory now. Play the whole mystery, and find out who did it.
+
 @assessment The Assessment
 p Unit Standard 28120: Examine a social process. The social process is the social construction of deviance: the way a society marks some people, beings or practices as deviant.
 p Section 17 brings it together for your assessment.
