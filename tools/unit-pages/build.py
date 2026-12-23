@@ -16,6 +16,7 @@ V = 16  # bump to refresh unit-pages.css / unit-pages.js in browsers
 EV = 3   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
 MINIGAMES = False  # the @minigame buttons on section pages. Off since 23 Dec 2026, when the games moved to the Games page (games/); True and a rebuild brings them back
 GV = 18  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
+NV = 1   # bump to refresh units/my-notes.js and .css (the My notes box)
 BV = 1   # bump to refresh units/badge-game.js, the shared part of the badge systems (also in y11/, y12/ and y13/index.html)
 
 
@@ -73,6 +74,8 @@ def parse(text):
             continue
         if line.strip() == '@endpage':  # an End of unit page (reflection + unit review) in the folder end/
             unit['endpage'] = True; continue
+        if line.strip() == '@notes':  # the My notes box at the side of every page (units/my-notes.js)
+            unit['notes'] = True; continue
         if line.startswith('@endpart '):  # name | first-last section: rate parts instead of sections (units with many sections)
             f = [x.strip() for x in line[9:].split('|')]
             unit.setdefault('endparts', []).append((f[0], f[1])); continue
@@ -528,7 +531,7 @@ def head(title, depth, unit, extra=''):
     up = '../' * depth
     return (f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><script src="{up}gate.js?v=2"></script>'
             '<meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
-            f'<title>{esc(title)}</title>\n<link rel="stylesheet" href="{up}units/unit-pages.css?v={V}">{extra}\n</head>')
+            f'<title>{esc(title)}</title>\n<link rel="stylesheet" href="{up}units/unit-pages.css?v={V}">' + (f'<link rel="stylesheet" href="{up}units/my-notes.css?v={NV}">' if unit.get('notes') else '') + f'{extra}\n</head>')
 
 
 def top(unit, depth, home):
@@ -544,6 +547,7 @@ def tail(unit, depth, page_id, data):
             f'if(window.parent===window)window.SP_MYWORK=new URL("{up}my-work/#{unit["id"]}",location.href).href;</script>\n'
             f'<script src="{up}stupid-pots/lms.js?v=10" data-prefix="{unit["id"]}-"></script>\n'
             f'<script src="{up}units/unit-pages.js?v={V}"></script>\n'
+            + (f'<script src="{up}units/my-notes.js?v={NV}"></script>\n' if unit.get('notes') else '')
             + (f'<script src="{up}units/badge-game.js?v={BV}"></script>\n' if unit.get('badges') else '')
             + (f'<script src="{up}units/{unit["game"]}/game.js?v={GV}"></script>\n' if unit.get('game') else '')
             + '</body></html>\n')

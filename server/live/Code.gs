@@ -1,4 +1,4 @@
-// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page, card pictures, End of unit and the Year 11, 12 and 13 assessments. ../Code.gs also has the class lists and gradebook, which
+// WHAT IS LIVE NOW in Apps Script (22 Dec 2026): Version 11 plus the Sparta page, card pictures, End of unit and the Year 11, 12 and 13 assessments, Announcements, Feedback bank and My notes. ../Code.gs also has the class lists and gradebook, which
 // are waiting for Nic. When ../Code.gs is deployed, delete this copy.
 // Stupid Pots: answers server (Google Apps Script; writes to the "Stupid Pots answers" Sheet)
 // Deploy > New deployment > Web app > Execute as: Me > Who has access: Anyone
@@ -62,12 +62,19 @@ const YEARS = ['y11', 'y12', 'y13'];
 // Course selector (Year 13 pilot): pick groups work the same way, with unit ids as the options.
 // Students can change a choice until the teacher closes it (a row with Email '*' and Topic 'closed').
 const OPTIONS = { 'y13-id': ['pots', 'pompeii', 'ovid', 'aristophanes', 'plato', 'greece'], 'y13-t1': ['y13-me', 'y13-ot'] };
+// Units that have My notes: each student gets one notes Doc per unit, made with their first note.
+const NOTE_UNITS = {
+  'y11-rs': ['Year 11', 'Roman Society'], 'y11-ss': ['Year 11', 'Spartan Society'], 'y11-rr': ['Year 11', 'Roman Religion'], 'y11-cm': ['Year 11', 'Creation Myths'], 'y11-ar': ['Year 11', 'Argonautika'], 'y11-gm': ['Year 11', 'Gender and Myth'],
+  'y12-gr': ['Year 12', 'Greek Religion'], 'y12-dv': ['Year 12', 'Deviance'], 'y12-il': ['Year 12', 'Iliad vs Troy'], 'y12-dr': ['Year 12', 'Death of the Roman Republic'],
+  'y13-me': ['Year 13', 'Medusa'], 'y13-ot': ['Year 13', 'Odyssey through Time'], 'y13-al': ['Year 13', 'Alexander the Great'],
+  'y13-id-pots': ['Year 13', 'Ideologies: Greek vase painting'], 'y13-id-pompeii': ['Year 13', 'Ideologies: Pompeii'], 'y13-id-ovid': ['Year 13', 'Ideologies: Ovid’s Metamorphoses'], 'y13-id-aristophanes': ['Year 13', 'Ideologies: Aristophanes'], 'y13-id-plato': ['Year 13', 'Ideologies: Plato'], 'y13-id-greece': ['Year 13', 'Ideologies: Ancient Greece']
+};
 const ROOT_FOLDER = 'GGHS Classics';
 
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank, My notes.');
 }
 
 function doPost(e) {
@@ -176,7 +183,20 @@ function doPost(e) {
         .map(x => ({ time: x[0], page: String(x[3]), set: x[4], score: x[5], total: x[6] }));
       const docs = {};
       D.getDataRange().getValues().slice(1).forEach(x => { if (String(x[0]).toLowerCase() === u.email) docs[x[2]] = docRow_(x); });
-      return out_({ ok: true, subs, mcq, docs, assess: ASSESS, choices: myChoices_(u.email), closed: closed_(), goals: endGoals_(u.email), announcements: announcements_() });
+      return out_({ ok: true, subs, mcq, docs, assess: ASSESS, choices: myChoices_(u.email), closed: closed_(), goals: endGoals_(u.email), announcements: announcements_(), notes: noteLinks_(u.email) });
+    }
+
+    // My notes: puts a note in the student's own notes Doc for this unit, under the name of the section they were on.
+    // sections = the unit's section names in booklet order, so that a new heading goes in the right place.
+    if (q.action === 'addnote') {
+      const unit = String(q.unit), note = String(q.note || '').trim();
+      if (!Object.prototype.hasOwnProperty.call(NOTE_UNITS, unit)) throw new Error('Unknown unit.');
+      if (!note) throw new Error('Write something first.');
+      if (note.length > 5000) throw new Error('That note is too long to add in one go. Add it in two parts.');
+      const list = (Array.isArray(q.sections) ? q.sections : []).slice(0, 80).map(x => String(x).trim().slice(0, 200)).filter(Boolean);
+      const id = noteDoc_(u, unit);
+      noteAdd_(id, note, String(q.section || '').trim().slice(0, 200) || 'General notes', list);
+      return out_({ ok: true, url: docUrl_(id) });
     }
 
     // Choices (topics and unit picks): students can choose and change until the teacher closes that choice.
@@ -506,6 +526,53 @@ function closed_() { return allChoices_().filter(c => c.email === '*' && c.optio
 function myChoices_(email) { const r = {}; allChoices_().forEach(c => { if (c.email === email) r[c.unit] = c.option; }); return r; }
 function docsSheet_() { return sheet_('Docs', ['Email', 'Name', 'Assessment', 'Doc ID', 'Created', 'Submitted', 'Mark', 'Comment', 'Marked']); }
 function docRow_(x) { return { aid: x[2], url: 'https://docs.google.com/document/d/' + x[3] + '/edit', id: x[3], created: x[4], submitted: x[5], mark: x[6], comment: x[7], marked: x[8] }; }
+
+// ---- My notes
+function notesSheet_() { return sheet_('Notes', ['Email', 'Name', 'Unit', 'Doc ID', 'Created']); }
+function docUrl_(id) { return 'https://docs.google.com/document/d/' + id + '/edit'; }
+function noteLinks_(email) { const r = {}; notesSheet_().getDataRange().getValues().slice(1).forEach(x => { if (String(x[0]).toLowerCase() === email && x[3]) r[String(x[2])] = docUrl_(x[3]); }); return r; }
+// The student's notes Doc for a unit, made the first time. Making a Doc takes a few seconds and a whole class may start at once, so
+// only the row in the Sheet is held under the lock (with no Doc ID yet), not the making.
+function noteDoc_(u, unit) {
+  const find = v => v.findIndex((x, i) => i && String(x[0]).toLowerCase() === u.email && String(x[2]) === unit);
+  const have = withLock_(() => {
+    const N = notesSheet_(), v = N.getDataRange().getValues(), i = find(v);
+    if (i < 0) { N.appendRow([u.email, safe_(u.name), unit, '', new Date()]); return ''; }
+    if (v[i][3]) return String(v[i][3]);
+    if (Date.now() - new Date(v[i][4]).getTime() < 60000) throw new Error('Your notes Doc is still being made. Try again in a minute.');
+    N.getRange(i + 1, 5).setValue(new Date());   // the last try didn't finish
+    return '';
+  });
+  if (have) return have;
+  const n = NOTE_UNITS[unit], d = DocumentApp.create(n[1] + ' · My notes · ' + u.name), id = d.getId();
+  d.getBody().getChild(0).asParagraph().setText(n[1] + ': my notes').setHeading(DocumentApp.ParagraphHeading.TITLE);
+  d.saveAndClose();
+  const f = DriveApp.getFileById(id);
+  f.moveTo(withLock_(() => folder_([n[0], n[1], 'My notes'])));
+  f.addEditor(u.email);
+  withLock_(() => { const N = notesSheet_(), i = find(N.getDataRange().getValues()); N.getRange(i + 1, 4).setValue(id); SpreadsheetApp.flush(); });
+  return id;
+}
+function noteAdd_(id, note, section, list) {
+  let d;
+  try { d = DocumentApp.openById(id); } catch (e) { throw new Error('Couldn’t open your notes Doc. Try again, and tell your teacher if it keeps happening.'); }
+  const b = d.getTabs()[0].asDocumentTab().getBody(), H = DocumentApp.ParagraphHeading, P = DocumentApp.ElementType.PARAGRAPH;
+  const at = list.indexOf(section), heads = [];   // where the section headings are now (the student may have moved or added others)
+  for (let i = 0; i < b.getNumChildren(); i++) {
+    const c = b.getChild(i); if (c.getType() !== P) continue;
+    const p = c.asParagraph(), t = p.getText().trim(), h = p.getHeading();
+    if (h !== H.NORMAL && h !== H.TITLE && (t === section || list.indexOf(t) >= 0)) heads.push({ i, t });
+  }
+  const mine = heads.findIndex(x => x.t === section);
+  const next = mine >= 0 ? heads[mine + 1] : at < 0 ? null : heads.find(x => list.indexOf(x.t) > at);
+  let i = next ? next.i : b.getNumChildren();
+  while (i > 1 && b.getChild(i - 1).getType() === P && !b.getChild(i - 1).asParagraph().getText().trim() && !b.getChild(i - 1).asParagraph().getNumChildren()) i--;   // skip back over empty lines
+  const put = (t, h) => { const p = i < b.getNumChildren() ? b.insertParagraph(i, t) : b.appendParagraph(t); p.setHeading(h); i++; return p; };
+  if (mine < 0) put(section, H.HEADING2);
+  const lines = note.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+  lines.forEach((t, k) => put(t, H.NORMAL).setSpacingAfter(k === lines.length - 1 ? 10 : 0));
+  d.saveAndClose();
+}
 
 function folder_(names) {
   let f;
