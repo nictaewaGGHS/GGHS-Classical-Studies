@@ -10,7 +10,7 @@
   const box = $('class');
   function form(msg) {
     box.hidden = false;
-    box.innerHTML = `<h2>Playing with your class?</h2><form><label>Your teacher’s code <input id="cj-code" maxlength="7" autocomplete="off" autocapitalize="characters" spellcheck="false"></label><label>Your nickname <input id="cj-name" maxlength="14" autocomplete="off" spellcheck="false"></label><button class="b" id="cj-go">Join</button></form><p id="cj-msg" role="status"></p><p class="note">Use a nickname, not your full name. The game keeps your nickname and your moves until your teacher closes it. It runs on Google Firebase, so Google also sees your computer’s internet address and keeps it for a few days.</p>`;
+    box.innerHTML = `<h2>Join your class</h2><form><label>Your teacher’s code <input id="cj-code" maxlength="7" autocomplete="off" autocapitalize="characters" spellcheck="false"></label><label>Your nickname <input id="cj-name" maxlength="14" autocomplete="off" spellcheck="false"></label><button class="b" id="cj-go">Join</button></form><p id="cj-msg" role="status"></p><p class="note">Use a nickname, not your full name. The game keeps your nickname and your moves until your teacher closes it. It runs on Google Firebase, so Google also sees your computer’s internet address and keeps it for a few days.</p>`;
     $('cj-code').value = code; $('cj-name').value = name; $('cj-msg').textContent = msg || '';
     box.querySelector('form').addEventListener('submit', e => { e.preventDefault(); join($('cj-code').value, $('cj-name').value); });
   }

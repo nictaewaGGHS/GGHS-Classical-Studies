@@ -24,7 +24,8 @@
     let seen = v.hand.filter(g => g === god).length, known = v.hand.length;
     v.players.forEach((x, i) => { seen += x.down.filter(g => g === god).length; known += x.down.filter(g => v.gods.includes(g)).length; if (i !== v.me && i !== q) { seen += x.shown.filter(g => g === god).length; known += x.shown.length; } });
     const left = (god in v.left ? v.left[god] : v.copies) - seen; if (left <= 0) return 1;
-    const h = them.cards - them.shown.length; if (h <= 0) return 1;
+    let h = them.cards - them.shown.length; if (h <= 0) return 1;
+    if (them.used[god]) h = Math.min(h, them.uses - them.used[god] + 1);   // they used this god already, so a real one went back into the deck: only a card drawn since then could be it
     const pool = v.gods.length * v.copies - OW.ONCE.reduce((n, g) => n + (v.gods.includes(g) ? v.copies - v.left[g] : 0), 0) - known - them.shown.length;
     const has = 1 - choose(pool - left, h) / choose(pool, h);
     let b = (v.phase === 'blockCall' ? .2 : .12) * (TEMPT[god] || 1) * (1 + .35 * w.sharp * Math.min(3, them.caught)) / (1 + .7 * w.sharp * Math.min(4, them.proved));   // liars get a name for it, and so do honest players
@@ -47,7 +48,7 @@
     const late = Math.min(3, Math.max(0, v.count / v.players.length - 12) / 8);   // a game that drags on makes everyone bolder
     const holds = g => v.hand.includes(g);
     // the chance of being called out on a lie about this god, as far as this player can tell
-    const danger = g => { const out = v.players.reduce((n, x, i) => n + x.down.filter(y => y === g).length + (i !== v.me ? x.shown.filter(y => y === g).length : 0), 0); if (out >= (g in v.left ? v.left[g] : v.copies)) return 1; const many = Math.max(0, new Set(me.claims.concat(g)).size - me.cards); return Math.min(.95, .12 + .16 * out + .12 * many + .05 * me.caught); };
+    const danger = g => { const out = v.players.reduce((n, x, i) => n + x.down.filter(y => y === g).length + (i !== v.me ? x.shown.filter(y => y === g).length : 0), 0); if (out >= (g in v.left ? v.left[g] : v.copies)) return 1; const many = Math.max(0, new Set(me.claims.concat(g)).size - me.cards); return Math.min(.95, .12 + .16 * out + .12 * many + .05 * me.caught + (me.used[g] ? .4 / (me.uses - me.used[g] + 1) : 0)); };   // the same god twice in a row looks like a lie
 
     if (v.phase === 'open') {
       const ok = v.gods.filter(g => g !== v.open.used), mine = v.hand.filter(g => ok.includes(g)).sort((a, b) => GODS[a].n - GODS[b].n);
@@ -82,7 +83,7 @@
           case 'poseidon': return 2.7 + .8 * (5.4 + .4 * foes.length - Math.min(...v.hand.map(g => KEEP[g])));   // worst god out, best of the whirlpool back
           case 'dionysus': return 3;
           case 'apollo': return 3.2;
-          case 'hermes': return 2.8;
+          case 'hermes': return 7;
           case 'sacrifice': return 2.4;
           case 'offering': return 1.2 + (6 - Math.min(...v.hand.map(g => KEEP[g]))) * .4;
         }
@@ -104,6 +105,7 @@
           if (me.obols < 5 && (id === 'sacrifice' || (id === 'demeter' && !lie))) sc += 3 * late;
           if (id === 'hades') sc -= 4 * late; if (id === 'artemis' || id === 'poseidon') sc -= 3 * late;
         }
+        if (GODS[id] && !lie) sc -= .25 * (KEEP[id] - 5.2);   // using a god really gives the card away
         sc += (rnd() - .5) * 3.4;
         if (sc > top) { top = sc; best = id; }
       });
@@ -128,7 +130,7 @@
       if (truth.length) return { a: 'block', god: truth.includes('athena') && deadly && a.god !== 'zeus' && truth.length > 1 ? truth.find(g => g !== 'athena') : truth[0] };
       if (w.lie) {
         const opts = c.block.map(g => ({ g, d: danger(g) })).filter(x => x.d < 1).sort((x, y) => x.d - y.d);
-        const loss = deadly ? .75 : a.god === 'artemis' ? .09 * Math.min(3, me.obols) : a.god === 'aphrodite' ? .28 : a.god === 'hermes' ? .12 : .14;
+        const loss = deadly ? .75 : a.god === 'artemis' ? .09 * Math.min(3, me.obols) : a.god === 'aphrodite' ? .28 : a.god === 'hermes' ? .26 : .14;
         if (opts.length && rnd() < loss * w.lie * (1 - opts[0].d * .6) * (last && !deadly ? .4 : 1)) return { a: 'block', god: opts[0].g };
       }
     }

@@ -7,7 +7,7 @@ const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c) bad++; };
   const br = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
   const open = async (w, h) => { const c = await br.newContext({ viewport: { width: w, height: h } }), p = await c.newPage(); p.errs = [];
     await c.addInitScript(() => localStorage.setItem('gghs_pass', JSON.stringify({ email: 'x@gghs.school.nz', until: Date.now() + 1e9 })));
-    p.on('pageerror', e => p.errs.push(e.message)); p.on('response', r => { if (r.status() >= 400 && r.url().startsWith(URL)) p.errs.push(r.status() + r.url()); }); await p.goto(URL); return p; };
+    p.on('pageerror', e => p.errs.push(e.message)); p.on('response', r => { if (r.status() >= 400 && r.url().startsWith(URL)) p.errs.push(r.status() + r.url()); }); await p.goto(URL + '#solo'); return p; };
   // Plays by clicking what is on the screen, the way a person would.
   const play = async (label, w, h, players, shots, hand = 3) => {
     const p = await open(w, h); await p.evaluate(n => OWSettings.save(Object.assign(OWSettings.read(), { hand: n })), hand); await p.reload(); const seen = {}, over = {}; await p.evaluate(() => { window.OW_TEST_SPEED = .03; });

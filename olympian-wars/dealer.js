@@ -10,7 +10,7 @@
 (root => {
   const OW = root.OW || require('./rules.js'), AI = root.OWPlayers || require('./players.js');
   // The longest each event stays on a player's screen, at "2 seconds between moves" (screen.js: tell). Nobody's time to answer starts before they have seen it.
-  const SHOW = { claims: 1.8, tie: 1.8, tieBroken: 1.8, openAgain: 1.8, starts: 1.6, missed: 1.3, common: 1.7, faceoff: 3.6, gain: 1.2, paid: 1.2, destroyed: 1.6, skip: 1.4, swapped: 1.5, swapGot: 2.6, hadesLeft: 2.8, bargain: 2.8, gaveUp: 1.8, box: 4.2, drew: 2.2, risen: 1.7, stirs: 1.4, whirl: 1.9, whirled: 1.6, whirlGot: 3, looks: 1.2, looked: 1.1, redirect: 2, blocked: 1.3, lost: 1.9, out: 1.8 };
+  const SHOW = { claims: 1.8, tie: 1.8, tieBroken: 1.8, openAgain: 1.8, starts: 1.6, missed: 1.3, common: 1.7, faceoff: 3.6, gain: 1.2, paid: 1.2, destroyed: 1.6, skip: 1.4, swapped: 1.5, swapGot: 2.6, hadesLeft: 2.8, bargain: 2.8, gaveUp: 1.8, box: 4.2, drew: 2.2, risen: 1.7, stirs: 1.4, whirl: 1.9, whirled: 1.6, whirlGot: 3, looks: 1.2, looked: 1.1, redirect: 2, blocked: 1.3, lost: 1.9, out: 1.8, renewed: 2.4, kept: 2.4 };
   const AWAY = 15000, GRACE = 5000, KEEP = 60;   // away: how long a dropped player keeps their seat before the computer plays for them
   const ANSWERS = ['respond', 'blockCall', 'openCall', 'redirect'];
   // Nicknames may only hold letters, numbers, spaces and a few marks, so they are always safe to put on a screen.
@@ -34,18 +34,18 @@
     // What one player is sent: their own view of the game and nothing else.
     function packet(t, i) {
       const L = live[t.id], v = L.g.view(i), o = options(), w = st.who[t.seats[i].uid];
-      return { game: t.game, table: t.id, me: i, names: t.seats.map(nameOf), ai: t.seats.map(s => !human(s)), ack: w.ack || 0, last: t.last, again: t.again.length, v, set: { timer: o.timer, turn: o.turn, answer: o.answer, pause: o.pause, obols: (t.opt || {}).obols, hand: (t.opt || {}).hand, copies: L.g.s.copies } };
+      return { game: t.game, table: t.id, me: i, names: t.seats.map(nameOf), ai: t.seats.map(s => !human(s)), ack: w.ack || 0, last: t.nums[i], again: t.again.length, v, set: { timer: o.timer, turn: o.turn, answer: o.answer, pause: o.pause, obols: (t.opt || {}).obols, hand: (t.opt || {}).hand, copies: L.g.s.copies } };
     }
     function tell(t, i, events, fresh) { const u = t.seats[i].uid; if (u && st.who[u] && !st.who[u].gone) out.send(u, packet(t, i), events, fresh); }
     function wait(uid) { const w = st.who[uid]; if (w) out.send(uid, { wait: true, name: w.name, ack: w.ack || 0 }, [], true); }
 
     // Collects what just happened at a table and sends it to everyone there.
     function spread(t) {
-      const L = live[t.id], ev = L.g.take(), from = t.last; t.last += ev.length; t.s = L.g.save();
+      const L = live[t.id], ev = L.g.take(); t.s = L.g.save();
       ev.forEach(e => note(t, e));
       t.seats.forEach((s, i) => {
-        const mine = [], hand = L.g.view(i).hand; let sec = 0;
-        ev.forEach((e, k) => { if (e.to === undefined || e.to === i || e.e === 'redirect') { mine.push([from + k + 1, Object.assign({}, e, { h: hand })]); sec += SHOW[e.e] || 0; } });
+        const mine = []; const hand = L.g.view(i).hand; let sec = 0;
+        ev.forEach(e => { if (e.to === undefined || e.to === i || e.e === 'redirect') { mine.push([++t.nums[i], Object.assign({}, e, { h: hand })]); sec += SHOW[e.e] || 0; } });
         L.ready[i] = Math.max(L.ready[i], now) + sec * 1000 * speed();
         tell(t, i, mine, false);
       });
@@ -76,7 +76,8 @@
     }
     function start(t, opt) {
       const o = opt || options(); t.opt = { obols: o.obols, hand: o.hand, out: o.out };
-      t.game = st.next++; t.last = 0; t.done = false; t.won = ''; t.again = []; t.note = 'Claiming a god to see who leads';
+      t.game = st.next++; t.nums = t.seats.map(() => 0);   // each seat counts its own events, so a gap can't give away that somebody else was told something in private
+      t.done = false; t.won = ''; t.again = []; t.note = 'Claiming a god to see who leads';
       const g = OW.create(t.seats.map(nameOf), undefined, t.opt); t.s = g.save(); boot(t); live[t.id].ready.fill(now + 800);
       clocks(t); t.seats.forEach((s, i) => tell(t, i, [], true)); out.changed();
     }
@@ -173,7 +174,7 @@
       finish(t) {
         const L = live[t.id]; let n = 0;
         while (L.g.s.phase !== 'over' && n++ < 20000) { const p = L.g.waiting()[0], s = t.seats[p]; if (!L.g.act(p, AI.decide(L.g.view(p), s.ai))) L.g.act(p, L.g.auto(p)); }
-        L.g.take().forEach(e => note(t, e)); t.last += KEEP * 2; spread(t);   // the jump in numbers tells every screen to go straight to the end
+        L.g.take().forEach(e => note(t, e)); t.nums = t.nums.map(n => n + KEEP * 2); spread(t);   // the jump in numbers tells every screen to go straight to the end
       },
       save: () => JSON.stringify(st)
     };

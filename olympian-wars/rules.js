@@ -17,14 +17,14 @@
     hades: { n: 4, name: 'Hades', title: 'God of the underworld', power: 'Katabasis', cost: 2, text: 'Pay 2 obols to swap a fallen god for a new one. This Hades then leaves the game.' },
     apollo: { n: 5, name: 'Apollo', title: 'God of prophecy', power: 'Consult the oracle', text: 'Look at the top two cards of the deck. You may swap one.' },
     athena: { n: 6, name: 'Athena', title: 'Goddess of wisdom', power: 'Strategic planning', cost: 2, text: 'Block only: pay 2 obols to send Zeus or Ares on to a random other player.', guard: 1 },
-    hermes: { n: 7, name: 'Hermes', title: 'Messenger god', power: 'Divine courier', text: 'Name a player to miss their next turn.', aim: 1 },
+    hermes: { n: 7, name: 'Hermes', title: 'God of thieves', power: 'Divine courier', text: 'Steal 1 obol from a player. They also miss their next turn.', aim: 1, coins: 1 },
     dionysus: { n: 8, name: 'Dionysus', title: 'God of wine', power: 'Bacchanalia', text: 'Swap one random card with another player and take 1 obol from them.', aim: 1, coins: 1 },
     ares: { n: 9, name: 'Ares', title: 'God of war', power: 'To battle!', cost: 1, text: 'Pay 1 obol. Roll the dice, count from your right, assassinate a god.', kill: 1 },
     demeter: { n: 10, name: 'Demeter', title: 'Goddess of agriculture', power: 'Harvest festival', text: 'Take 3 obols.' },
     hephaestus: { n: 11, name: 'Hephaestus', title: 'God of the forge', power: 'Achilles’ shield', text: 'Block only: defend yourself from any action that loses you obols.', guard: 1 },
     artemis: { n: 12, name: 'Artemis', title: 'Goddess of the hunt', power: 'The hunt', text: 'Destroy 3 obols belonging to one player.', aim: 1, coins: 1 },
     aphrodite: { n: 13, name: 'Aphrodite', title: 'Goddess of love', power: 'Cupid’s arrow', text: 'Take 2 obols from one player.', aim: 1, coins: 1 },
-    hekate: { n: 14, name: 'Hekate', title: 'Goddess of magic', power: 'Dark Bargain', text: 'Sacrifice Hekate. Two random players each lose a random god.' },
+    hekate: { n: 14, name: 'Hekate', title: 'Goddess of magic', power: 'Dark Bargain', text: 'Sacrifice Hekate. Three random players each lose a random god.' },
     pandora: { n: 15, name: 'Pandora', title: 'The first woman', power: 'Pandora’s Box', text: 'All hands go into the box and are dealt out again. Then Pandora leaves.' }
   };
   const COMMON = {
@@ -33,6 +33,7 @@
     wrath: { name: 'Divine Wrath', cost: 5, text: 'Pay 5 obols and destroy a god. This cannot be blocked.', aim: 1 }
   };
   const IDS = Object.keys(GODS), START = 4, HAND = 3, LEAST = 7;   // LEAST: fewest gods a game can be played with
+  const LEAVE = ['hades', 'pandora', 'hekate'];
   const ONCE = ['hades', 'pandora'];   // each of these cards works once and then leaves the game
   const card = id => GODS[id] || COMMON[id];
   // Which gods can answer this one: the same god, plus the two defenders.
@@ -67,11 +68,20 @@
       const h = P[who].hand; const got = draw(); h[h.indexOf(god)] = got; P[who].shown = P[who].shown.filter(g => g !== god); swaps.push({ to: who, got, mine: who === by });
     }
     // every event carries the table as everyone could see it at that moment, so the screen can show things in order
-    const table = () => P.map(x => ({ name: x.name, cards: x.hand.length, down: x.down.slice(), obols: x.obols, skip: !!x.skip, out: !!x.out, shown: x.shown.slice(), claims: x.claims.slice(), caught: x.caught || 0, proved: x.proved || 0, place: x.place }));
+    const table = () => P.map(x => ({ name: x.name, cards: x.hand.length, down: x.down.slice(), obols: x.obols, skip: !!x.skip, out: !!x.out, shown: x.shown.slice(), claims: x.claims.slice(), uses: x.uses || 0, used: Object.assign({}, x.used), caught: x.caught || 0, proved: x.proved || 0, place: x.place }));
     const say = (e, d) => out.push(Object.assign({ e, table: table() }, d));
     const alive = () => P.map((_, i) => i).filter(i => !P[i].out);
     const others = p => alive().filter(i => i !== p);
-    const changed = p => { P[p].shown = []; P[p].claims = []; };   // the table can no longer be sure what p holds
+    const changed = p => { P[p].shown = []; P[p].claims = []; P[p].used = {}; };
+    /* A god really used, for a power or a block, goes back into the deck and is replaced. After a bluff that nobody called, nothing
+       changes. Only the player is told, either way, so the table can't tell. "used" and "uses" are what everybody saw, true or not.
+       Hades, Pandora and Hekate have their own ways of leaving. */
+    function renew(p, god) {
+      const me = P[p]; if (me.out || LEAVE.includes(god)) return;
+      me.uses = (me.uses || 0) + 1; me.used = me.used || {}; me.used[god] = me.uses; me.claims = me.claims.filter(g => g !== god); me.shown = me.shown.filter(g => g !== god);
+      const i = me.hand.indexOf(god); if (i < 0) return say('kept', { to: p, god });
+      const got = draw(); me.hand[i] = got; s.deck.push(god); shuffle(s.deck); say('renewed', { to: p, gave: god, got });
+    }   // the table can no longer be sure what p holds
     const claimed = (p, g) => { if (!P[p].hand.includes(g)) P[p].lies = (P[p].lies || 0) + 1; if (!P[p].claims.includes(g)) P[p].claims.push(g); };
     const wait = (phase, who) => { s.phase = phase; s.wait = who; };
 
@@ -171,6 +181,7 @@
       } else if (t.t === 'stands') {
         a.block = null;
         if (t.god === 'athena') { const n = Math.min(P[t.p].obols, GODS.athena.cost); P[t.p].obols -= n; say('pays', { p: t.p, n }); }   // a lie that is caught costs no obols
+        renew(t.p, t.god);
         if (t.god === 'athena' && !t.last) {
           const v = pick(others(t.p)); a.redirect = { from: t.p, to: v };
           say('redirect', { from: t.p, to: v, god: a.god });
@@ -180,7 +191,7 @@
         if (P[a.by].out) return;
         if (a.god === 'demeter') { P[a.by].obols += 3; say('gain', { p: a.by, n: 3 }); }
         if (a.god === 'hekate') {   // the god given up goes face down, so nobody learns whether it was really Hekate
-          const me = P[a.by], who = shuffle(others(a.by)).slice(0, 2);
+          const me = P[a.by], who = shuffle(others(a.by)).slice(0, 3);
           s.gone = (s.gone || []).concat(me.hand.splice(me.hand.indexOf(a.give), 1)); me.given = (me.given || 0) + 1; changed(a.by);
           say('bargain', { p: a.by, who }); say('gaveUp', { to: a.by, god: a.give });
           s.todo.unshift(...who.map(p => ({ t: 'random', p })));
@@ -204,6 +215,7 @@
     function resolve() {
       const a = s.act, c = GODS[a.god];
       if (c.cost) { P[a.by].obols -= c.cost; say('pays', { p: a.by, n: c.cost }); }
+      renew(a.by, a.god);
       s.todo = a.targets.length
         ? a.targets.map(i => a.answers[i] && a.answers[i].a === 'block' ? { t: 'block', p: i, god: a.answers[i].god } : { t: 'hit', p: i })
         : [{ t: 'self' }];
@@ -212,7 +224,7 @@
       const a = s.act, me = P[a.by], you = P[p];
       if (you.out) return;
       if (GODS[a.god].kill) return s.todo.unshift({ t: 'lose', p, why: 'killed', by: a.by });
-      if (a.god === 'hermes') { you.skip = true; return say('skip', { p, by: a.by }); }
+      if (a.god === 'hermes') { you.skip = true; const n = me.out ? 0 : Math.min(1, you.obols); you.obols -= n; me.obols += n; if (n) say('paid', { p, by: a.by, n }); return say('skip', { p, by: a.by }); }
       if (a.god === 'artemis') { const n = Math.min(3, you.obols); you.obols -= n; say('destroyed', { p, n, god: a.god }); return; }   // back to the bank, nobody gets them
       if (me.out) return;
       const n = Math.min(you.obols, a.god === 'aphrodite' ? 2 : 1);

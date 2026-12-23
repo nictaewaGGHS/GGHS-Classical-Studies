@@ -41,7 +41,7 @@ main{max-width:1200px}
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
 <script src="../courses.js?v=66"></script>
-<script src="../olympian-wars/rules.js?v=10"></script><script src="../olympian-wars/art.js?v=1"></script><script src="../olympian-wars/settings.js?v=8"></script>
+<script src="../olympian-wars/rules.js?v=11"></script><script src="../olympian-wars/art.js?v=1"></script><script src="../olympian-wars/settings.js?v=8"></script>
 <script src="resources.js?v=3"></script>
 <script src="classes.js?v=3"></script>
 <script src="analytics.js?v=4"></script>
@@ -65,7 +65,7 @@ main{max-width:1200px}
   }
   function gameSettings() {   // the settings themselves are in ../olympian-wars/settings.js
     if ($('ow-set')) return;   // already open: a late answer from the server must not redraw it
-    out.innerHTML = `<p class="row"><a class="btn" href="../olympian-wars/host.html" target="_blank">Set up a class game</a> <a class="btn ghost" href="../olympian-wars/" target="_blank">Play the computer</a></p><section class="card" id="ow-set"><h2>Olympian Wars settings</h2><p>These save on this computer. They apply when you play here, and to every table when you run a class game from this computer. Card pictures are seen by everyone.</p></section>`;
+    out.innerHTML = `<p class="row"><a class="btn" href="../olympian-wars/host.html" target="_blank">Set up a class game</a> <a class="btn ghost" href="../olympian-wars/#solo" target="_blank">Play the computer</a></p><section class="card" id="ow-set"><h2>Olympian Wars settings</h2><p>These save on this computer. They apply when you play here, and to every table when you run a class game from this computer. Card pictures are seen by everyone.</p></section>`;
     OWSettings.form($('ow-set'), 'btn ghost');
   }
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.id; draw(); } };
