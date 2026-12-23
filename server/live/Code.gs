@@ -545,7 +545,8 @@ function noteDoc_(u, unit) {
   });
   if (have) return have;
   const n = NOTE_UNITS[unit], d = DocumentApp.create(n[1] + ' · My notes · ' + u.name), id = d.getId();
-  d.getBody().getChild(0).asParagraph().setText(n[1] + ': my notes').setHeading(DocumentApp.ParagraphHeading.TITLE);
+  const top = d.getBody().getChild(0).asParagraph();
+  top.setText(n[1] + ': my notes'); top.setHeading(DocumentApp.ParagraphHeading.TITLE);
   d.saveAndClose();
   const f = DriveApp.getFileById(id);
   f.moveTo(withLock_(() => folder_([n[0], n[1], 'My notes'])));
