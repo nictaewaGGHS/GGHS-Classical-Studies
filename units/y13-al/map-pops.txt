@@ -1,0 +1,102 @@
+# What the pop-ups on this unit's map pictures say. After changing it run:  python3 tools/unit-pages/map-pops.py units/y13-al
+#   Place, as it is written on the map | section.part of the page about it (or -) | what happened there
+# The lines with - are not from the booklet: they are general knowledge, and say little on purpose.
+Abydos | 1-2.4 | The main army landed here after crossing the Hellespont from Sestus.
+Aegae | 0-7.4 | Philip was stabbed to death in the theatre here in 336 BCE, at his daughter’s wedding.
+Alexandria | 2-4.2 | Alexander planned this city himself. It became the most famous of all the cities he founded.
+Alexandria Eschate (Khujand) | - | “Alexandria the Farthest”: the city that Alexander founded at the north-east edge of his empire, on the River Jaxartes.
+Alexandria in Arachosia (Kandahar) | - | One of the cities that Alexander founded on his way to the Hindu Kush.
+Alexandria in Areia (Herat) | - | Alexander founded a city here on his way south to Phrada.
+Alexandria in the Caucasus (Begram) | - | Alexander founded this city below the Hindu Kush before he crossed the mountains into Bactria.
+Ambracia | 0-5.4 | Philip put a garrison here after Chaeronea. People called these garrisons the “fetters of Greece”.
+Amphipolis | 0-3.6 | Philip captured it in 357 BCE and broke his word to Athens.
+Ancyra (Ankara) | - | The army came through here on the way from Gordium to the south coast.
+Aornus | - | Alexander captured this huge rock fortress. People said that even Heracles had failed to take it.
+Arbela (Erbil) | 2-6.2 | Alexander chased Darius as far as here after Gaugamela, but missed him.
+Athens | 0-4.7 | Demosthenes spent years here telling people to stand up to Macedonia. After Granicus Alexander sent 300 suits of armour as a gift to Athena.
+Babylon | 2-6.2 | The city welcomed Alexander with a parade in 331 BCE. He came back in 323 BCE, and died here aged 32.
+Bactra (Balkh) | 3-3.4 | Bessus was sent here to be punished for betraying Darius. Alexander tried to bring in proskynesis in Bactria in 327 BCE.
+Battle of the Hydaspes | 3-6.4 | Alexander crossed the flooded river to fight King Porus and his elephants in 326 BCE.
+Battle, by the River Pinarus | 2-2.4 | Darius’ huge army had to fight on a narrow strip between the mountains and the sea, where numbers counted for much less.
+Branchidae town | 3-3.2 | A town of Greeks whose ancestors were priests of Apollo near Miletus. Alexander destroyed it.
+Bucephala | 3-6.6 | Alexander founded this city after the battle and named it after his horse, Bucephalas, who had died.
+Byblos | - | One of the cities on the coast that gave in to Alexander before he got to Tyre.
+Byzantium | 0-4.7 | Philip besieged it in 340 BCE, and failed.
+Caspian Gates | - | The mountain pass on the road east. Alexander came through here chasing Darius.
+Celaenae | - | Alexander stopped here on his way inland to Gordium.
+Chaeronea | 0-5.2 | Philip beat Athens and Thebes here in 338 BCE. Alexander was 18, and led the charge.
+Corinth | 0-5.6 | Philip gathered the Greek states here and made them his allies against Persia. In 336 BCE Alexander took over as their leader.
+Cossaeans | 4-6.2 | After Hephaestion died, Alexander attacked this mountain people.
+Crocus Field | 0-3.6 | Philip beat the Phocians here in 352 BCE, and Thessaly made him its leader.
+Cyropolis | - | A town named after Cyrus the Great. It rebelled, and Alexander stormed it.
+Damascus | - | The Persians had left their treasure here before Issos, and the Macedonians captured it.
+Danube crossing | 1-1.7 | Alexander crossed the river in 335 BCE to show the northern tribes who was in charge.
+Darius found dead | 3-1.2 | Darius was stabbed by his own men in 330 BCE, and died before Alexander reached him.
+Delphi | 0-4.2 | The Phocians seized the sanctuary in 356 BCE. The Sacred War gave Philip his way into Greece.
+Dium | 1-2.2 | Alexander held nine days of sacrifices and contests here, below Mount Olympus, before he left for Asia.
+Drapsaca (Kunduz) | - | The army reached this town after the hard climb over the Hindu Kush.
+Ecbatana (Hamadan) | 3-1.2 | Darius fled here after Gaugamela. Alexander’s best friend, Hephaestion, died here in 324 BCE.
+Elaeus | 1-2.4 | Alexander sacrificed at the tomb of Protesilaus, the first Greek killed at Troy, and hoped for better luck.
+Elatea | 0-4.7 | Philip seized it in 339 BCE, three days’ march from Athens. Panic gripped the city.
+Ephesus | 2-1.2 | Alexander threw out the pro-Persian rulers and set up a democracy.
+Gaugamela | 2-5.2 | Alexander beat Darius’ huge army here on 1 October 331 BCE.
+Gaza | 2-3.7 | The city held out for two months, and Alexander was wounded.
+Gordium | 2-1.12 | Whoever undid the famous knot would rule Asia. Alexander undid it, one way or another.
+Granicus | 1-4.2 | Alexander won his first battle against the Persians here in 334 BCE. Cleitus saved his life.
+Halicarnassus | 2-1.5 | Alexander stormed this strong city, then did something new: he made a woman, Ada, governor.
+Harmozia | - | Nearchus and the fleet landed near here, after their voyage along the desert coast.
+Hecatompylos | - | Alexander’s army rested here during the march east.
+Hydaspes (Jhelum) | 3-6.4 | Alexander crossed the river in flood to fight King Porus and his 85 elephants.
+Issos | 2-2.4 | Darius came down behind Alexander here in 333 BCE, but he gave up his wide plain to do it, and lost.
+Luxor | 2-4.2 | A carving on the temple shows Alexander as a pharaoh, making an offering to the god Amun.
+Mallian fortress (Multan?) | 4-2.4 | Alexander jumped down inside the wall almost alone. An arrow nearly killed him.
+Maracanda (Samarkand) | 3-3.7 | Alexander killed his friend Cleitus here in a drunken quarrel in 328 BCE.
+Memphis | 2-4.2 | Alexander sacrificed to the Apis bull, and Egypt welcomed him.
+Methone | 0-3.6 | An arrow destroyed Philip’s right eye during the siege in 354 BCE.
+Mieza | 0-6.6 | Aristotle taught Alexander and his friends here for about three years.
+Miletus | 2-1.2 | It resisted, so Alexander knocked down part of the wall. He spared the 300 Greek mercenaries he captured.
+Myriandrus | - | Alexander had come as far as here when he heard that Darius was behind him.
+Mytilene | - | The Persian fleet besieged this city in 333 BCE. Its commander, Memnon, died during the siege.
+Nicaea | 3-6.6 | “Victory”: the city that Alexander founded on the east bank, after he beat Porus.
+Nisibis | - | The army marched by this way to the River Tigris and Gaugamela.
+Nysa and Mt Merus | 3-6.2 | The people said that Dionysus had founded their town, so Alexander spared it. His officers had a party on the mountain.
+Olynthus | 0-4.4 | Philip attacked this city in 349 BCE, and Demosthenes begged Athens to help it.
+Onchestus | 1-1.10 | Alexander marched south so fast that the Thebans didn’t know he was coming until he was here.
+Opis | 4-5.2 | The soldiers mutinied here in 324 BCE, and told Alexander to go and fight by himself.
+Paraetonium | - | Alexander turned inland here, across the desert to Siwah.
+Pasargadae | 4-4.2 | Alexander found the tomb of Cyrus the Great robbed.
+Pattala | - | The Indus divides here, near the sea. The army and the fleet got ready for the journey home.
+Pelinna | 1-1.10 | Alexander got here from Illyria in seven days, on his way to deal with Thebes.
+Pelion | - | Alexander was fighting the Illyrians here when he heard that Thebes had rebelled.
+Pella | 0-4.5 | Philip’s capital. Demosthenes and Aeschines came here in 346 BCE to make peace.
+Pelusium | - | The gateway to Egypt. The Persians gave up the country without a fight.
+Perinthus | 0-4.7 | Philip besieged it in 340 BCE. Athens and the Persian king both sent help, and he failed.
+Persepolis | 2-6.7 | Alexander burned the palaces here in 330 BCE. Was it policy, or a party that got out of hand?
+Persian Gates | 2-6.4 | The governor Ariobarzanes blocked this pass, until Alexander led a group round the mountain behind him.
+Philippi (Crenides) | 0-3.6 | Philip took over the town, made it bigger and named it after himself.
+Phrada (Farah) | 3-2.2 | Philotas was accused here of hiding a plot to kill Alexander.
+Pura | 4-3.2 | The capital of Gedrosia. The army had to cross the Makran desert to reach it.
+Rhagae (Tehran) | - | Alexander rested his men here for a few days during the chase after Darius.
+Salmus | - | Nearchus came inland to tell Alexander that the fleet was safe.
+Sangala | 4-1.2 | 17,000 Indians were killed and 70,000 captured here.
+Sardis | 2-1.2 | The Persian commander surrendered without a fight.
+Sestus | 1-2.4 | The main army crossed the Hellespont from here to Asia in 334 BCE.
+Side | - | One of the towns on the south coast that Alexander took in the winter of 334 to 333 BCE.
+Sidon | 2-3.16 | It gave in to Alexander. It was one of the home ports of the Persian fleet, and that was why he wanted it.
+Siwah | 2-4.4 | Alexander crossed the desert to ask the oracle of Zeus Ammon a question.
+Sogdian Rock | 3-3.5 | The defenders asked if the Macedonians could fly. In the night 300 men climbed the cliff above them.
+Sparta | 0-5.4 | Sparta stayed out of the battle at Chaeronea, but Philip invaded its land anyway.
+Susa | 2-6.2 | Alexander found a fortune in gold and silver here. In 324 BCE he and about 90 of his men married Persian noblewomen in one huge wedding.
+Susia (Tus) | - | Alexander heard here that Bessus was calling himself the King of Asia.
+Tarsus | 2-2.2 | Alexander went for a swim in the icy river in 333 BCE and nearly died.
+Taxila | - | Its ruler was on Alexander’s side, and gave him men and elephants to fight Porus.
+Thapsacus | - | The army crossed the River Euphrates here in 331 BCE.
+Thebes | 1-1.8 | The city rebelled in 335 BCE. Alexander destroyed it, and about 30,000 people were sold as slaves.
+Thermopylae | 0-4.5 | The pass into southern Greece. Philip got through it in 346 BCE without a fight.
+Troy | 1-2.5 | Alexander laid a wreath on the tomb of Achilles, his hero.
+Turbat | 4-3.4 | The army probably got here half dead, and at last found some food.
+Turned back here | 4-1.4 | At the River Hyphasis the army refused to go any further. Alexander had to turn round.
+Tyre | 2-3.5 | Alexander built a causeway out to this island city, and took it after seven months.
+Xanthus | 1-5.5 | A spring near here was said to throw up a bronze tablet, foretelling that Greeks would destroy the Persian empire.
+Zadracarta | - | The capital of Hyrcania. Alexander gathered his army here after Darius died.
+Zelea | 2-1.2 | The Persians used this Greek city as their base before the Granicus. Alexander didn’t punish it.

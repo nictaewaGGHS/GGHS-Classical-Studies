@@ -20,6 +20,7 @@ MINIGAMES = False  # the @minigame buttons on section pages. Off since 23 Dec 20
 GV = 20  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
 NV = 4   # bump to refresh units/my-notes.js and .css (the My notes box; also in stupid-pots/lms.js)
 BV = 3   # bump to refresh units/badge-game.js, the shared part of the badge systems (also in y11/, y12/, y13/ and certificates/index.html)
+MV = 1   # bump to refresh units/map-pops.js and units/<id>/map-pops.js (the pop-ups on map pictures, see map-pops.py)
 QV = 2   # bump to refresh units/topic-quiz.js (also in y11/, y12/, y13/ and certificates/index.html, y11-rs/dignitas and y11-ss/mother)
 
 
@@ -879,6 +880,9 @@ def build(folder):
                 + '<nav class="pn">' + (f'<a href="../{prev["slug"]}/">← {num(prev["n"])} {inline(prev["title"])}</a>' if prev else f'<a href="../">← {esc(unit["name"])} home</a>')
                 + (f'<a href="../{nxt["slug"]}/">{num(nxt["n"])} {inline(nxt["title"])} →</a>' if nxt else '<a href="../end/">End of unit: look back →</a>' if unit.get('endpage') else f'<a href="../">{esc(unit["name"])} home →</a>') + '</nav>'
                 + '</main>' + menu_close + tail(unit, depth, pid, dict(meta, page=pid, n=s['n'], title=f'{num(s["n"])} {plain(s["title"])}', **({'practice': hashlib.md5(pj.encode()).hexdigest()[:8]} if X else {}))))
+        # a map picture with pop-ups (units/<id>/map-pops.js, made by map-pops.py)
+        if (folder / 'map-pops.js').exists() and any(f'img/{f}"' in page for f in json.loads((folder / 'map-spots.json').read_text(encoding='utf-8'))):
+            page = page.replace('</body>', f'<script src="../map-pops.js?v={MV}"></script>\n<script src="../../map-pops.js?v={MV}"></script>\n</body>')
         out = folder / s['slug'] / 'index.html'
         out.parent.mkdir(exist_ok=True)
         out.write_text(page, encoding='utf-8')

@@ -1,0 +1,445 @@
+# The maps for each unit on the map page: like journeys.txt, but the last word "places" means that no line is drawn between the stops.
+# After changing this file run:  python3 maps/build-map.py
+#
+#   @ id | Name on the button | the unit it belongs to | places
+#   : the few lines shown before the first stop
+#   + Stop | latitude, longitude | kind        (or  + Stop | at Troy  to use the position in places.txt)
+#   unit section.part | what happened here
+
+# ================= Year 11 =================
+@ roman-society | Roman Society | y11-rs | places
+: Rome was the centre, but the people in this unit lived, worked and were sold all over the empire.
++ Rome: the Senate | at Rome
+y11-rs 2-2.1 | You needed 800,000 sesterces to be a senator, and you weren’t allowed to do certain jobs.
+y11-rs 2-2.3 | Ambitious men climbed the cursus honorum, a ladder of yearly jobs.
++ Rome: the Subura | 41.895, 12.498 | town
+y11-rs 2-4.2 | A poor client trudges uphill through mud, mules and wet steps to visit his patron.
++ Puteoli | at Puteoli
+y11-rs 2-2.2 | A senator turned up to a packed theatre here and nobody gave him a seat. The Senate passed a law about it.
++ Formiae | 41.256, 13.604 | town
+y11-rs 3-3.2 | Larcius Macedo was attacked in his bath by his own slaves.
++ Oxyrhynchus | 28.543, 30.652 | town
+y11-rs 3-1.3 | A contract for the sale of a slave was found in this Egyptian town.
++ Carthage | at Carthage
+y11-rs 3-1.2 | A mosaic from here shows Lord Julius, his wife, and all the people who worked for them.
+
+@ spartan-society | Spartan Society | y11-ss | places
+: Sparta’s soldiers could train all day because somebody else grew the food. Look at where those people lived.
++ Sparta | at Sparta
+y11-ss 2-1.2 | Boys left home for the agoge.
+y11-ss 2-3.1 | If you didn’t eat with your dining group, you weren’t a citizen.
++ Messenia | at Messenia
+y11-ss 1-2.2 | The Messenians were made helots, and had to work their own land for the Spartans.
+y11-ss 1-3.1 | They had to give up half of everything they grew.
++ The altar of Artemis Orthia | 37.083, 22.435 | holy
+y11-ss 2-6.1 | Boys stole cheese from the altar while older boys beat them with sticks.
++ Plataea | at Plataea
+y11-ss 1-2.1 | 5,000 perioikoi fought here beside 5,000 Spartans in 479 BCE.
+y11-ss 1-2.2 | So did 35,000 helots.
++ Olympia | at Olympia
+y11-ss 3-1.2 | Kyniska, a king’s daughter, won the chariot race with her horses in 396 and 392 BCE.
++ Argos | at Argos
+y11-ss 2-7.4 | In 392 BCE a Spartan commander tricked the men of Argos by giving his soldiers shields from another city.
++ Leuctra | 38.265, 23.174 | battle
+y11-ss 2-4.2 | The young man that Arkhidamos loved was the first Spartan to die here.
++ Sybaris | 39.717, 16.494 | town
+y11-ss 2-2.2 | A man from this rich city tasted Spartan black soup, and said that now he knew why Spartans weren’t afraid to die.
+
+@ roman-religion | Roman Religion | y11-rr | places
+: The gods sent signs from all over Italy, and somebody in Rome had to work out what they meant.
++ Rome | at Rome
+y11-rr 6.2 | Romulus and Remus asked the gods to choose, and Romulus saw more vultures.
+y11-rr 7.2 | The Vestal Virgins looked after the sacred fire.
++ The River Tiber | 41.900, 12.470 | land
+y11-rr 7.6 | Couples had picnics on its banks on 15 March. You would live for as many years as the cups of wine you drank.
++ Veii | 42.021, 12.391 | town
+y11-rr 4.3 | Romans prayed that the gods would send their troubles here instead.
++ Cumae | at Cumae
+y11-rr 7.3 | The Sibyl passed on Apollo’s prophecies here.
+y11-rr 6.4 | In 169 BCE Apollo’s statue wept for three days.
++ Anagnia | 41.742, 13.159 | town
+y11-rr 6.4 | In the same year a cow talked here.
++ Minturnae | 41.242, 13.768 | town
+y11-rr 6.4 | And here it rained stones.
++ Drepanum | at Drepanum
+y11-rr 6.3 | Claudius Pulcher threw the sacred chickens into the sea because they wouldn’t eat. Then he lost the battle.
++ Bedriacum | 45.130, 10.442 | battle
+y11-rr 6.4 | A strange bird wouldn’t fly away during the battle here in 69 CE.
+
+@ creation-myths | Creation Myths | y11-cm | places
+: The Greek stories happen on real mountains. The Norse stories happen in other worlds, so for those the map shows where people told them, wrote them down and carved them in stone.
++ Mount Helicon | at Mount Helicon
+y11-cm 1-1.2 | The Muses gave Hesiod a staff of laurel and breathed a song into him.
++ Mount Othrys | at Mount Othrys
+y11-cm 1-9.1 | The Titans fought from here.
++ Mount Olympus | at Mount Olympus
+y11-cm 1-9.1 | The Olympians fought from here. The war took ten years, and Zeus won.
++ Athens | at Athens
+y11-cm 1-12.3 | Runners raced with torches for Prometheus, who stole fire.
+y11-cm 1-12.4 | Athena’s new robe was woven with the battle against the giants.
++ Uppsala | 59.898, 17.633 | holy
+y11-cm 2-13.1 | Adam of Bremen describes a temple here with statues of Thor, Odin and Freyr.
++ Iceland | 64.256, -21.130 | land
+y11-cm 2-13.5 | The Icelanders voted to become Christian at their assembly in 999 or 1000.
+y11-cm 2-1.1 | Snorri Sturluson wrote the Prose Edda on this island in about 1220.
++ The Gosforth Cross | 54.419, -3.431 | holy
+y11-cm 2-13.4 | A Christian cross in England, with Loki and Ragnarok carved on it.
+
+@ gender-myth | Gender and Myth | y11-gm | places
+: Three tragedies, and three women who don’t behave.
++ Troy | at Troy
+y11-gm 3-1.4 | Clytemnestra waits for a signal fire that will tell her that the city has fallen.
++ Argos | at Argos
+y11-gm 3-1.2 | Clytemnestra has ruled here for ten years. Now her husband is coming home.
++ Colchis | at Colchis
+y11-gm 3-4.1 | Jason would have failed here without Medea. He says that it was only Aphrodite.
++ Corinth | at Corinth
+y11-gm 3-4.1 | Jason is marrying the king’s daughter, and Medea has one day to do something about it.
++ Athens | at Athens
+y11-gm 3-4.1 | Medea flies here in the chariot of the Sun. King Aegeus has promised to take her in.
++ Lydia | 38.488, 28.040 | land
+y11-gm 3-8.1 | Dionysus comes from here with his followers, the maenads.
++ Thebes | at Thebes
+y11-gm 3-8.1 | King Pentheus bans the worship of Dionysus.
+y11-gm 3-9.1 | His own mother tears him apart, and thinks that she has killed a lion.
+
+# ================= Year 12 =================
+@ greek-religion | Greek Religion | y12-gr | places
+: Greeks worshipped the same gods in different places, and in each place the god was a little bit different.
++ Mount Olympus | at Mount Olympus
+y12-gr 1.1 | The twelve Olympians were said to live here.
++ Athens | at Athens
+y12-gr 6.2 | Athena and Poseidon both wanted this city.
+y12-gr 7.5 | Every four years the whole city came out for the Greater Panathenaea.
++ Eleusis | at Eleusis
+y12-gr 8.1 | You could be initiated into Demeter’s Mysteries here, but you could never say what you saw.
++ Brauron | at Brauron
+y12-gr 6.5 | Girls “played the bear” for Artemis.
++ Erchia | 37.967, 23.919 | town
+y12-gr 5.6 | This one small district worshipped 34 different gods and heroes in a year.
++ Sounion | at Sounion
+y12-gr 2.2 | Poseidon got the best view. Every ship to Piraeus passed his temple.
++ Marathon | at Marathon
+y12-gr 5.5 | The men who died in the battle were worshipped as heroes.
++ Isthmia | at Isthmia
+y12-gr 5.2 | Poseidon was the Saviour here too, just as he was at Sounion.
++ Epidaurus | at Epidaurus
+y12-gr 9.2 | Women who wanted a baby slept in Asclepius’ temple and waited for a dream.
++ Nemea | at Nemea
+y12-gr 2.2 | Zeus’ altar here was more than 41 metres long.
++ Olympia | at Olympia
+y12-gr 3.3 | Cities showed off with treasuries full of gifts for the gods.
++ Delphi | at Delphi
+y12-gr 3.3 | They did the same here, for Apollo.
+
+@ daevas | Deviance: the good lands | y12-dv | places
+: In the Vendidad, Ahura Mazda makes a list of good lands. Every time, Angra Mainyu makes something horrible to go with it.
+: The rings show where scholars usually put these lands. Nobody can be certain of the borders.
++ The plain of the Sughdhas | 39.656, 66.947 | land?
+y12-dv 9.1 | Angra Mainyu made the locust, which kills cattle and plants. This is Sogdiana, around Samarkand.
++ Mouru | 37.663, 62.192 | land?
+y12-dv 9.2 | Plunder and sin. This is Merv, in Turkmenistan.
++ Bakhdhi | 36.760, 66.900 | land?
+y12-dv 9.2 | Ants and ant-hills. This is Bactria, around Balkh in Afghanistan.
++ Haroyu | 34.350, 62.200 | land?
+y12-dv 9.2 | Tears and wailing. This is Herat, in Afghanistan.
++ Harahvaiti | 31.610, 65.710 | land?
+y12-dv 9.2 | Burying the dead, which was a sin with no way back. This is Arachosia, around Kandahar.
++ Haetumant | 31.000, 64.000 | land?
+y12-dv 9.2 | The evil work of witchcraft. This is the valley of the River Helmand.
+
+@ magic | Deviance: magic and ghosts | y12-dv | places
+: Greeks and Romans liked to say that magic came from somewhere else. Notice how far away most of these places are.
++ Persia | 29.935, 52.890 | land
+y12-dv 12.2 | Pliny the Elder said that magic was invented here by Zoroaster.
++ Babylon | at Babylon
+y12-dv 12.2 | In Lucian’s story, a Babylonian heals a snake bite and puts the man back on his feet.
++ Memphis | at Memphis
+y12-dv 12.5 | A sacred scribe from here was supposed to have learned all of Egypt’s magic.
++ Gaza | at Gaza
+y12-dv 16.8 | A young man went off to learn magic to use on a girl who had said no.
++ Colchis | at Colchis
+y12-dv 13.1 | Medea was brought up here, and Hecate taught her about drugs.
++ Troy | at Troy
+y12-dv 12.2 | Xerxes’ army panicked here in the night, perhaps because the mages had called up the heroes’ ghosts.
++ Thessaly | 39.380, 22.540 | land
+y12-dv 15.2 | Stories of witches who raise the dead are set here.
++ Corinth | at Corinth
+y12-dv 15.1 | The tyrant Periander stripped every woman in the city to please his wife’s ghost.
++ The oracle of the dead | 39.236, 20.479 | holy
+y12-dv 15.1 | His messengers came here, to the River Acheron, to ask her a question.
++ Temesa | 39.036, 16.160 | town
+y12-dv 14.8 | One of Odysseus’ sailors was stoned to death here, and his ghost took revenge.
++ Metapontum | 40.384, 16.824 | town
+y12-dv 11.4 | Pythagoras was seen talking here and at Tauromenium in Sicily on the same day.
++ The Appian Way, Rome | 41.850, 12.522 | town
+y12-dv 16.3 | Curse tablets against chariot drivers were nailed shut and hidden in the tombs.
++ Britain | 51.381, -2.359 | land?
+y12-dv 16.1 | Curse tablets turn up everywhere from Egypt to here.
+
+@ iliad | Iliad vs Troy | y12-il | places
+: The Iliad never leaves Troy for long, but everybody in it came from somewhere, and most of them are thinking about it.
++ Sparta | at Sparta
+y12-il 0-2.1 | Paris was a guest in Menelaus’ house, and he left with Menelaus’ wife.
++ Mycenae | at Mycenae
+y12-il 5-1.1 | It is famous for its Lion Gate, and Homer’s warriors fight like lions.
+y12-il t7-1.9 | In the film, Agamemnon tells Briseis that she will be his slave here. She has other ideas.
++ Phthia | 39.000, 22.500 | land?
+y12-il 1-1.6 | Achilles’ home. He says that the Trojans never raided his cattle or his crops, so why is he here?
++ Mount Olympus | at Mount Olympus
+y12-il 7-1.3 | Zeus tells the gods to stay out of it. They don’t.
++ Troy | at Troy
+y12-il 4-1.2 | Hector says goodbye to his wife and his baby son.
+y12-il 0-2.5 | Schliemann found a real city here, or several, one on top of another.
++ Mount Ida | 39.693, 26.819 | holy
+y12-il 3-1.3 | Both armies pray to “Father Zeus, who reigns on Ida” before the duel.
+y12-il t10-1.4 | At the end of the film, a small band of Trojans walks towards it.
++ Thebe | 39.597, 27.020 | town
+y12-il 10-1.6 | Achilles killed Andromache’s father and her seven brothers when he took this town.
+y12-il 1-1.7 | It was the plunder from here that started the quarrel.
++ Lycia | at Lycia
+y12-il 4-2.4 | Sarpedon gets the best meat and the best seat at home, so he has to earn it at the front.
+
+@ republic | Death of the Republic | y12-dr | places
+: The Republic was killed in a hundred years of fighting between Romans. Follow it from the first army that marched on Rome to the last battle.
++ Rome, 88 BCE | at Rome
+y12-dr 1-2.5 | Sulla marches his own army into the city.
++ Capua, 73 BCE | at Capua
+y12-dr 1-3.7 | Spartacus breaks out. Crassus crucifies 6,000 of his men along the road to Rome.
++ Luca, 56 BCE | at Luca
+y12-dr 1-7.3 | Caesar, Pompey and Crassus patch up their deal.
++ Carrhae, 53 BCE | at Carrhae
+y12-dr 1-9.1 | Crassus dies fighting the Parthians, and now there are only two.
++ Alesia, 52 BCE | at Alesia
+y12-dr 1-8.1 | Caesar walls Vercingetorix in, then walls himself in too.
++ The Rubicon, 49 BCE | at River Rubicon
+y12-dr 1-10.2 | Caesar crosses with his army, and it is civil war.
++ Pharsalus, 48 BCE | at Pharsalus
+y12-dr 2-1.4 | He beats Pompey, who had many more men.
++ Egypt, 48 BCE | at Pelusium
+y12-dr 2-1.5 | Pompey steps off his boat and is murdered.
++ Munda, 45 BCE | at Munda
+y12-dr 2-1.11 | Caesar wins his last battle.
++ Rome, 44 BCE | 41.890, 12.492 | town
+y12-dr 2-2.7 | The Ides of March.
++ Mutina, 43 BCE | at Mutina
+y12-dr 2-5.3 | Caesar’s teenage heir, Octavian, turns up with an army of his own.
++ Philippi, 42 BCE | at Philippi
+y12-dr 2-7.2 | Antony and Octavian beat Brutus and Cassius.
++ Perusia, 41 BCE | at Perusia
+y12-dr 2-8.1 | Octavian starves out Antony’s brother.
++ Actium, 31 BCE | at Actium
+y12-dr 2-9.5 | Octavian beats Antony and Cleopatra at sea.
++ Alexandria, 30 BCE | at Alexandria
+y12-dr 2-9.7 | They kill themselves, and Octavian has the whole Roman world.
+
+# ================= Year 13 =================
+@ medusa | Medusa | y13-me | places
+: Medusa lived at the edge of the world, in the Western Ocean, so she isn’t on a map. The people who told her story and made her face are.
++ Argos | at Argos
+y13-me 1.5 | An oracle told King Akrisios that his grandson would kill him, so he locked up his daughter.
++ Seriphos | at Seriphos
+y13-me 1.5 | Danaë and baby Perseus washed up here in a chest. Later the king sent him to fetch Medusa’s head.
++ Boeotia | 38.320, 23.318 | land
+y13-me 2.3 | An early pot from here shows Perseus cutting off Medusa’s head. She is half horse.
++ Southern Italy | 40.474, 17.233 | land
+y13-me 5.1 | Greeks who lived here put her face on their roof tiles.
++ Stabiae | at Stabiae
+y13-me 6.2 | A Roman had Perseus painted on his wall, holding up the head.
++ Phoenicia | 33.560, 35.370 | land
+y13-me 6.3 | Workshops here put her on lead coffins.
++ Florence | at Florence
+y13-me 7.1 | Cellini made his bronze Perseus, standing on her body, for Duke Cosimo de’ Medici.
+
+@ underworld | The Underworld | y13-uw | places
+: How do you get to the Underworld? It depends on who you ask.
++ The Cimmerians | 45.300, 36.500 | land?
+y13-uw 2-1.2 | Odysseus sails to the edge of the world, to people who never see the sun. Later writers put them up here, beyond the Black Sea.
++ Cape Taenarum | at Cape Taenarum
+y13-uw 2-3.4 | Herakles goes down through a cave to get Cerberus.
+y13-uw 3-1.5 | Orpheus uses the same door.
++ Eleusis | at Eleusis
+y13-uw 2-2.4 | Demeter sits here on strike until she gets her daughter back.
+y13-uw 2-2.9 | She teaches the people her secret rites. They will be better off when they die.
++ Athens | at Athens
+y13-uw 1-3.6 | Ghosts were allowed up for a few days in spring, and then told to get out.
+y13-uw 2-4.2 | Aristophanes sent Dionysus down to fetch a poet.
++ Lesbos | 39.210, 26.280 | land
+y13-uw 1-1.4 | Sappho told a woman that nobody would remember her down there.
+y13-uw 3-1.8 | Orpheus’ head washed up here and went on giving prophecies.
++ The River Hebrus | 40.934, 26.320 | land
+y13-uw 3-1.8 | His head floated down it, still calling for Eurydice.
++ Enna | 37.567, 14.280 | land
+y13-uw 3-4.9 | In Ovid, Dis takes Proserpina from a lake near here.
++ Lake Avernus | at Lake Avernus
+y13-uw 3-2.4 | Aeneas goes in here with the golden bough.
++ Florence | at Florence
+y13-uw 4-1.4 | Dante’s home town threw him out, so he put his enemies in Hell.
++ Ravenna | at Ravenna
+y13-uw 4-1.3 | He finished his poem in exile, and died here in 1321.
+
+@ aristophanes | Aristophanes | y13-id-aristophanes | places
+: Aristophanes wrote his jokes in the middle of a war. This is what his audience was worried about.
++ Athens: the Pnyx | 37.972, 23.719 | town
+y13-id-aristophanes 1-1.2 | The Assembly met here. In Akharnians, one man turns up on time.
++ Akharnai | 38.083, 23.734 | town
+y13-id-aristophanes 3-1.2 | From here you could probably see the Spartans burning your vines.
++ Megara | at Megara
+y13-id-aristophanes 3-1.9 | Athens banned everything Megarian, right down to the cucumbers.
++ Pylos | at Pylos
+y13-id-aristophanes 2-1.2 | Kleon promised to bring back the Spartans in twenty days, and to everyone’s surprise he did.
++ Mytilene | at Mytilene
+y13-id-aristophanes 4-2.1 | The Assembly voted to kill all the men here, and then thought again.
++ Delion | 38.346, 23.661 | battle
+y13-id-aristophanes 3-2.1 | Athens lost here in 424 BCE.
++ Amphipolis | at Amphipolis
+y13-id-aristophanes 3-2.1 | Kleon and the Spartan Brasidas were both killed in 422 BCE, and that made peace possible.
++ Sicily | 37.070, 15.283 | battle
+y13-id-aristophanes 3-3.1 | The great expedition ended in disaster in 413 BCE.
++ Dekeleia | 38.133, 23.792 | town
+y13-id-aristophanes 3-3.1 | The Spartans moved in for good, right on Athens’ doorstep.
++ Arginousai | 39.000, 26.800 | battle?
+y13-id-aristophanes 7-2.4 | Slaves who rowed in this battle in 406 BCE were given their freedom.
+
+@ greece | Ancient Greece | y13-id-greece | places
+: From the palaces to the end of the war with Sparta, in date order.
++ Knossos | at Knossos
+y13-id-greece 1-1.5 | The Minoans’ biggest palace.
++ Mycenae | at Mycenae
+y13-id-greece 1-3.3 | The kings here were buried with their gold.
++ Pithecusae | at Pithecusae
+y13-id-greece 3-5.1 | Greeks start to move overseas. This is their first settlement in Italy.
++ Corinth | at Corinth
+y13-id-greece 4-3.2 | Cypselus throws out the ruling family and makes himself tyrant.
++ Messenia | at Messenia
+y13-id-greece 5-1.7 | The people Sparta conquered became helots.
++ Cyrene | at Cyrene
+y13-id-greece 3-5.8 | Settlers from Thera were told to go, or die.
++ Samos | at Samos
+y13-id-greece 4-6.5 | The tyrant Polycrates, part pirate and part builder.
++ Sardis | at Sardis
+y13-id-greece 7-1.3 | Persia takes it from King Croesus, and is now next door to the Greeks.
++ Marathon | at Marathon
+y13-id-greece 7-4.2 | Athens and Plataea beat the Persians in 490 BCE.
++ Thermopylae | at Thermopylae
+y13-id-greece 7-6.3 | Leonidas holds the pass for two days in 480 BCE.
++ Plataea | at Plataea
+y13-id-greece 7-7.4 | The Persian army is beaten in 479 BCE.
++ Delos | at Delos
+y13-id-greece 8-1.7 | Athens and its allies keep their money here.
++ Pylos | at Pylos
+y13-id-greece 8-5.5 | Spartans surrender, which nobody thought was possible.
++ Syracuse | at Syracuse
+y13-id-greece 8-6.8 | Athens loses a whole fleet and army.
++ Aegospotami | at Aegospotami
+y13-id-greece 8-7.4 | Lysander destroys the last fleet in 405 BCE, and it is all over.
+
+@ ovid | Ovid | y13-id-ovid | places
+: Ovid’s own life, and then the places where people get turned into things.
++ Sulmo | at Sulmo
+y13-id-ovid 0-2.3 | Ovid is born here in 43 BCE.
++ Rome | at Rome
+y13-id-ovid 0-4.1 | Augustus has just won, and he wants everyone to behave.
++ Tomis | at Tomis
+y13-id-ovid 0-3.1 | Augustus sends Ovid here for the rest of his life.
++ Mount Parnassus | 38.535, 22.622 | holy
+y13-id-ovid 1-4.3 | Deucalion and Pyrrha’s little boat lands here after the flood.
++ Delphi | at Delphi
+y13-id-ovid 1-5.2 | Apollo kills the Python and starts the Pythian Games.
++ The River Peneus | 39.876, 22.567 | land
+y13-id-ovid 1-6.6 | Daphne’s father is this river. She turns into a laurel tree to get away from Apollo.
++ Lerna | 37.551, 22.718 | land
+y13-id-ovid 1-7.1 | Io runs from here, but Jupiter hides the world in fog. She ends up as a cow.
++ The River Ladon | 37.607, 21.822 | land
+y13-id-ovid 1-8.1 | Syrinx can’t get across, so she becomes reeds.
++ Arcadia | 37.550, 22.200 | land
+y13-id-ovid 2-2.3 | Diana finds out Callisto’s secret when they stop to swim.
++ Tyre | at Tyre
+y13-id-ovid 2-3.1 | Jupiter turns into a very handsome bull.
++ Thebes | at Thebes
+y13-id-ovid 2-4.1 | Cadmus follows a cow, and builds a city where she lies down.
+y13-id-ovid 2-7.3 | His grandson Pentheus won’t worship Bacchus.
++ Icaria | 37.632, 26.141 | land
+y13-id-ovid 3-4.1 | Icarus falls into the sea near here, and it is named after him.
++ Calydon | 38.373, 21.533 | town
+y13-id-ovid 3-5.2 | Lots of famous heroes hunt one boar, badly.
+
+@ plato | Plato | y13-id-plato | places
+: Socrates hardly ever left Athens, but the people he argued with came from everywhere.
++ Delphi | at Delphi
+y13-id-plato 0-2.9 | The oracle says that nobody is wiser than Socrates. He is baffled.
++ Athens | at Athens
+y13-id-plato 0-2.9 | So he goes around asking everyone, to prove it wrong.
+y13-id-plato 1-5.10 | The Areopagus court is here too, where Orestes was tried.
++ Naxos | at Naxos
+y13-id-plato 1-1.5 | A man died in a ditch on the family farm, and Euthyphro is taking his own father to court.
++ Larissa | 39.635, 22.421 | town
+y13-id-plato 2-5.4 | If you guess the right road to Larissa, you get there just the same. So why bother to know?
++ Piraeus | at Piraeus
+y13-id-plato 3-1.9 | The Republic starts here, with Socrates on his way to a festival.
++ Chalcedon | 40.998, 29.023 | town
+y13-id-plato 3-1.3 | Thrasymachus came from here. He charged for lessons, and he got angry.
++ Lydia | 38.488, 28.040 | land
+y13-id-plato 3-5.9 | A shepherd finds a ring that makes him invisible. What would you do with it?
++ Syracuse | at Syracuse
+y13-id-plato 0-4.2 | Plato tried to turn a king’s son into a philosopher.
+
+@ pompeii | Pompeii | y13-id-pompeii | places
+: Pompeii and its neighbours around the Bay of Naples, and the places that its people copied, traded with and worshipped.
++ Mount Vesuvius | at Mount Vesuvius
+pompeii 1-1/#overview | Vineyards on top, and nobody alive knew that it was a volcano.
++ Pompeii | at Pompeii
+pompeii 1-1/#eruption | Pumice fell on it all day, and the surges came the next morning.
++ Herculaneum | at Herculaneum
+pompeii 1-1/#eruption | The first surge reached this town after midnight.
++ Misenum | at Misenum
+pompeii 1-1/#pliny | Pliny watched from across the bay. He was 17.
++ Stabiae | at Stabiae
+pompeii 1-1/#pliny | His uncle sailed over to help, and died on the beach here.
++ Oplontis | at Oplontis
+pompeii 2-11/#overview | A villa so big that nobody has found its edges.
++ Boscoreale | at Boscoreale
+pompeii 3-7/#second | The best Second Style wall comes from Publius Fannius Synistor’s villa.
++ Nuceria | 40.743, 14.674 | town
+pompeii 1-3/#materials | Grey tufa from here was easy to carve.
++ Naples | 40.850, 14.255 | town
+pompeii 1-2/#lost | Some of the survivors settled here.
++ Cumae | at Cumae
+pompeii 1-7/triangular-forum/#temple | This Greek city had a lot of influence on early Pompeii, including its oldest temple.
++ Puteoli | at Puteoli
+pompeii 3-3/#egypt | Grain and linen from Egypt came in here.
++ Delos | at Delos
+pompeii 3-7/#first | First Style walls copy the marble in rich houses on this island.
++ Alexandria | at Alexandria
+pompeii 1-5/#isis | Trade with this city brought Isis to Italy.
+
+@ pots | Greek vases | y13-id-pots | places
+: Where the pots were made, and where they ended up. The dates get later as you go.
++ Sesklo and Dimini | 39.358, 22.868 | town
+pots 1-1/#lens91397 | Neolithic potters covered their jars in zig-zags and spirals.
++ Knossos and Phaistos | 35.298, 25.163 | town
+pots 1-3/#lens91397 | Kamares cups, thin as eggshell, were found in these palaces.
++ Mycenae | at Mycenae
+pots 1-4/#interpret | The Warrior Vase was found here.
++ Athens: the Kerameikos | 37.978, 23.718 | town
+pots 2-1/#s1a | Potters here brought back good black gloss after the bad years.
+pots 3-3/#workshops | Athens’ best workshops were still here centuries later.
++ Corinth | at Corinth
+pots 2-5/#s5a | It sold little perfume flasks by the thousand.
++ Veii | 42.021, 12.391 | town
+pots 2-6/#lens91397 | The Chigi Vase, made in Corinth, turned up in a grave here.
++ Chiusi | at Chiusi
+pots 3-2/#context | The François Vase was dug up in pieces.
++ Naucratis | at Naucratis
+pots 4-2/#shapes | The Amasis Painter’s vases travelled as far as Egypt.
++ Cerveteri | at Cerveteri
+pots 4-1/#niko | Nikosthenes worked out what people here liked, and made it for them.
+pots 5-2/#afterlife | Tomb robbers took the Sarpedon krater from here in 1971.
++ Vulci | at Vulci
+pots 5-3/#story | The Revellers Vase was found in a tomb here.
++ Orvieto | 42.719, 12.113 | town
+pots 6-3/#identity | The Niobid krater was found here.
++ Ruvo | 41.117, 16.485 | town
+pots path2-5/#west | The Pronomos Vase, with its cast of actors, was found here.
++ Paestum | 40.421, 15.005 | town
+pots path2-5/#west | Asteas and Python painted scenes from tragedies.
