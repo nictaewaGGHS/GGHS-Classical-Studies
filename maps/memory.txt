@@ -1,0 +1,146 @@
+# The map memory task (maps/memory/): students put the places back on an empty map, using only the pages they have reached.
+# After changing this file run:  python3 maps/build-map.py      Then bump data.js?v= in maps/memory/index.html.
+#
+#   @ id | Name on the button | unit | a journey from journeys.txt, if his route can be put back too (or leave out)
+#   : the line shown at the start
+#   + Place | latitude, longitude (or: at Troy)   add ? after the numbers if nobody knows the exact spot | off = not on his route
+#   unit section.part | what happened there (shown once the map is marked). The place joins the map when students reach this page.
+
+# ================= Alexander the Great =================
+@ al-philip | Philip’s Greece | y13-al
+: Put back the places where Philip took over Greece.
++ Amphipolis | at Amphipolis
+y13-al 0-3.6 | Philip captured it in 357 BCE and broke his word to Athens.
++ Philippi | at Philippi
+y13-al 0-3.6 | Philip took over the town, made it bigger and named it after himself.
++ Delphi | at Delphi
+y13-al 0-4.2 | The Phocians seized the sanctuary and started a Sacred War.
++ Pella | at Pella
+y13-al 0-4.5 | Philip’s capital. Demosthenes and Aeschines came here to make peace.
++ Thermopylae | at Thermopylae
+y13-al 0-4.5 | The pass into southern Greece. Philip got through it without a fight.
++ Athens | at Athens
+y13-al 0-4.7 | Demosthenes spent years here telling people to stand up to Macedonia.
++ Chaeronea | at Chaeronea
+y13-al 0-5.2 | Philip beat Athens and Thebes here in 338 BCE.
++ Corinth | at Corinth
+y13-al 0-5.6 | Philip gathered the Greek states here and made them his allies.
++ Aegae | at Aegae
+y13-al 0-7.4 | Philip was stabbed to death in the theatre here in 336 BCE.
+
+@ al-issus | Macedon to Issus | y13-al | alexander
+: Put back the places Alexander reached on the way to his first battle with Darius.
++ Pella | at Pella
+y13-al 1-1.2 | Alexander becomes king and deals with his rivals before he does anything else.
++ Thebes | at Thebes | off
+y13-al 1-1.8 | Alexander’s army destroyed Thebes, and about 30,000 people were sold as slaves.
++ Troy | at Troy
+y13-al 1-2.5 | Alexander visited Achilles’ tomb before he fought the Persians.
++ River Granicus | at River Granicus
+y13-al 1-4.2 | Alexander won his first battle against the Persians here in 334 BCE.
++ Sardis | at Sardis
+y13-al 2-1.2 | It surrendered to Alexander without a fight.
++ Ephesus | at Ephesus
+y13-al 2-1.2 | Alexander threw out its rulers and set up a democracy.
++ Halicarnassus | at Halicarnassus
+y13-al 2-1.5 | Alexander stormed it, and made a woman, Ada, governor.
++ Gordium | at Gordium
+y13-al 2-1.12 | Alexander undid the famous knot, one way or another.
++ Issus | at Issus
+y13-al 2-2.4 | Darius came down behind Alexander in 333 BCE, and gave up his wide plain to do it.
+
+@ al-persepolis | Tyre to Persepolis | y13-al | alexander
+: Put back the places from the siege of Tyre to the burning of Persepolis.
++ Tyre | at Tyre
+y13-al 2-3.5 | Alexander built a causeway out to this island city, and took it after seven months.
++ Gaza | at Gaza
+y13-al 2-3.7 | The city held out against Alexander for two months.
++ Memphis | at Memphis
+y13-al 2-4.2 | Alexander sacrificed to the Apis bull.
++ Alexandria | at Alexandria
+y13-al 2-4.2 | Alexander planned the city himself.
++ Siwah | at Siwah
+y13-al 2-4.4 | Alexander crossed the desert to ask the oracle of Zeus Ammon a question.
++ Gaugamela | at Gaugamela
+y13-al 2-5.2 | Alexander beat Darius’ huge army on 1 October 331 BCE.
++ Babylon | at Babylon
+y13-al 2-6.2 | The city welcomed Alexander with a parade.
++ Susa | at Susa
+y13-al 2-6.2 | Alexander found a fortune in gold and silver.
++ Persepolis | at Persepolis
+y13-al 2-6.7 | He burned the palaces. Was it policy, or a party that got out of hand?
+
+@ al-bactria | The hunt for Darius | y13-al | alexander
+: Put back the places from Persepolis to the edge of his empire.
++ Persepolis | at Persepolis
+y13-al 2-6.7 | He burned the palaces, and then went after Darius.
++ Ecbatana | at Ecbatana
+y13-al 3-1.2 | Darius fled here after Gaugamela.
++ Darius is found dead | 36.38, 54.75?
+y13-al 3-1.2 | His own men stabbed him, and he died before Alexander reached him.
++ Phrada | at Phrada
+y13-al 3-2.2 | Philotas was accused of hiding a plot to kill Alexander.
++ The town of the Branchidae | 38.05, 66.05?
+y13-al 3-3.2 | Alexander destroyed a town of Greeks because of what their ancestors had done.
++ Maracanda | at Maracanda
+y13-al 3-3.7 | Alexander killed his friend Cleitus in a drunken quarrel.
++ Bactra | at Bactra
+y13-al 3-4.4 | Alexander tried to bring in proskynesis.
+
+@ al-india | India and the way home | y13-al | alexander
+: Put back the places from the Hydaspes to his death in Babylon.
++ River Hydaspes | at River Hydaspes
+y13-al 3-6.4 | Alexander crossed the river in flood to fight King Porus and his elephants.
++ River Hyphasis | at River Hyphasis
+y13-al 4-1.4 | The army refused to go any further, and Alexander had to turn back.
++ The Mallian fortress | 30.2, 71.47?
+y13-al 4-2.4 | Alexander jumped down inside the wall, and an arrow nearly killed him.
++ The desert of Gedrosia | 26.25, 64.4?
+y13-al 4-3.4 | He led his army through the desert, and a great many people died.
++ Pasargadae | at Pasargadae
+y13-al 4-4.2 | Alexander found the tomb of Cyrus the Great robbed.
++ Susa | at Susa
+y13-al 4-4.4 | About 90 Macedonians married Persian noblewomen in one huge wedding.
++ Opis | 33.184, 44.702?
+y13-al 4-5.2 | The soldiers mutinied, and told Alexander to go and fight by himself.
++ Ecbatana | at Ecbatana
+y13-al 4-5.6 | Hephaestion died here, and Alexander went wild with grief.
++ Babylon | at Babylon
+y13-al 4-6.4 | Alexander died here in 323 BCE, aged 32.
+
+@ al-all | The whole campaign | y13-al | alexander
+: The big one. Put back the main places from the whole campaign.
++ Pella | at Pella
+y13-al 1-1.2 | Alexander becomes king and deals with his rivals before he does anything else.
++ River Granicus | at River Granicus
+y13-al 1-4.2 | Alexander won his first battle against the Persians here in 334 BCE.
++ Halicarnassus | at Halicarnassus
+y13-al 2-1.5 | Alexander stormed it, and made a woman, Ada, governor.
++ Gordium | at Gordium
+y13-al 2-1.12 | Alexander undid the famous knot, one way or another.
++ Issus | at Issus
+y13-al 2-2.4 | He beat Darius for the first time in 333 BCE.
++ Tyre | at Tyre
+y13-al 2-3.5 | Alexander built a causeway out to this island city, and took it after seven months.
++ Siwah | at Siwah
+y13-al 2-4.4 | Alexander crossed the desert to ask the oracle of Zeus Ammon a question.
++ Gaugamela | at Gaugamela
+y13-al 2-5.2 | Alexander beat Darius’ huge army on 1 October 331 BCE.
++ Babylon | at Babylon
+y13-al 2-6.2 | The city welcomed Alexander with a parade. He died here eight years later.
++ Susa | at Susa
+y13-al 2-6.2 | Alexander found a fortune in gold and silver.
++ Persepolis | at Persepolis
+y13-al 2-6.7 | He burned the palaces.
++ Phrada | at Phrada
+y13-al 3-2.2 | Philotas was accused of hiding a plot to kill Alexander.
++ Maracanda | at Maracanda
+y13-al 3-3.7 | Alexander killed his friend Cleitus in a drunken quarrel.
++ Bactra | at Bactra
+y13-al 3-4.4 | Alexander tried to bring in proskynesis.
++ River Hydaspes | at River Hydaspes
+y13-al 3-6.4 | Alexander crossed the river in flood to fight King Porus and his elephants.
++ River Hyphasis | at River Hyphasis
+y13-al 4-1.4 | The army refused to go any further, and Alexander had to turn back.
++ The desert of Gedrosia | 26.25, 64.4?
+y13-al 4-3.4 | He led his army through the desert, and a great many people died.

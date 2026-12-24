@@ -13,7 +13,7 @@
 .mp .mpop::after{content:"";position:absolute;left:var(--tip,50%);bottom:-11px;width:16px;height:16px;margin-left:-8px;background:#fffaf2;border:solid #140e0b;border-width:0 3px 3px 0;transform:rotate(45deg)}
 .mp .mpop.under::after{bottom:auto;top:-11px;border-width:3px 0 0 3px}
 .mp .mpop .x{position:absolute;right:4px;top:4px;width:34px;height:34px;border:0;border-radius:8px;background:none;font:700 24px/1 Arial,sans-serif;color:#140e0b;cursor:pointer}
-.mpask{display:block;font-weight:700}`;
+.mpask,.mpmem{display:block;font-weight:700}.mpmem{margin-top:4px;color:#8a4a1a;font-style:normal}`;
   document.head.append(css);
   const make = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
   let shut = null;
@@ -43,6 +43,9 @@
     });
     const fig = box.closest('figure'), cap = fig && fig.querySelector('figcaption');
     if (cap) cap.prepend(make('span', 'mpask', 'Click a place to see what happened there.'));
+    // units with a map memory task (maps/memory.txt): a link to it, with only the places up to this page
+    const at = location.pathname.match(/\/units\/([^/]+)\/([^/]+)\//);
+    if (M.memory && cap && at) { const a = make('a', 'mpmem', 'Put the places back from memory'); a.href = `../../../maps/memory/?unit=${at[1]}&to=${at[2]}`; a.target = '_top'; cap.append(a); }
   };
   document.querySelectorAll('figure img').forEach(i => { const f = (i.getAttribute('src') || '').split('/').pop().split('?')[0]; if (M.spots[f]) setUp(i, M.spots[f]); });
 })();

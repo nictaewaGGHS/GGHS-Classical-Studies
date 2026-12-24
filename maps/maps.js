@@ -199,7 +199,7 @@
   function panel() {
     const j = J(); let h;
     if (j && stop < 0) {
-      h = `<h2>${esc(j.n)}</h2>${j.about.map(t => `<p>${esc(t)}</p>`).join('')}<div class="row"><button class="btn alt" data-go="journey/${j.id}/1">${j.x ? 'Start' : 'Start the journey'}</button></div>
+      h = `<h2>${esc(j.n)}</h2>${j.about.map(t => `<p>${esc(t)}</p>`).join('')}<div class="row"><button class="btn alt" data-go="journey/${j.id}/1">${j.x ? 'Start' : 'Start the journey'}</button>${j.m ? ` <a class="btn ghost" href="memory/?unit=${j.unit}">Put the places back from memory</a>` : ''}</div>
         <ol class="az stops">${j.s.map((s, i) => `<li><button data-go="journey/${j.id}/${i + 1}"><span class="no">${i + 1}</span>${esc(s.n)}</button></li>`).join('')}</ol>`;
     } else if (j) {
       const s = j.s[stop], p = s.p && byId[s.p], end = stop === j.s.length - 1;

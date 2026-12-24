@@ -1,0 +1,28 @@
+/* The map memory task (maps/memory/). Uses maps.css too. */
+#which{flex-wrap:wrap;border-radius:26px}
+#which button:disabled{opacity:.55;cursor:default}#which small{display:block;font-size:13px;font-weight:400}
+#why{align-self:center;font-weight:400}
+.mapbox{overflow:auto hidden}
+#map{cursor:crosshair;touch-action:pan-x pan-y}
+.lvl{display:flex;gap:8px;margin:0 0 14px}
+.lvl button,.bank button{font:700 17px/1.25 Arial,sans-serif;padding:9px 15px;border:2px solid #140e0b;border-radius:999px;background:#fff;color:#140e0b;cursor:pointer}
+.lvl button[aria-pressed=true]{background:#140e0b;color:#fffaf2}
+.bank{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 0;padding:0;list-style:none}
+.bank button:hover{background:#f0e6d4}.bank button[aria-pressed=true]{background:#cf7a3c;box-shadow:0 0 0 3px #140e0b}
+.bank button.down{border-style:dashed;border-color:#7a6a5a;color:#5a4636;background:none}
+.side p{margin:10px 0 0}.side .btn{margin:0}.side .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.side .msg{font-weight:700;min-height:1.4em}
+.marks{list-style:none;margin:14px 0 0;padding:0}
+.marks li{border-top:1px solid #e3d6c2;padding:9px 0}
+.marks button{font:700 18px Arial,sans-serif;background:none;border:0;padding:0;color:#140e0b;text-decoration:underline;text-align:left;cursor:pointer}
+.marks span{display:block;font-size:16px;color:#5a4636}
+.slot circle{fill:#fffaf2;stroke:#140e0b;stroke-width:3}.slot,.put,.real{cursor:pointer}
+.slot:hover circle{fill:#cf7a3c}.slot:focus-visible{outline:none}.slot:focus-visible circle{stroke:#cf7a3c;stroke-width:6}
+#pins text{font:700 16px Arial,sans-serif;fill:#140e0b;paint-order:stroke;stroke:#fffaf2;stroke-width:4px;stroke-linejoin:round}
+.put circle{fill:#140e0b;stroke:#fffaf2;stroke-width:2}.put.on circle{fill:#cf7a3c;stroke:#140e0b}
+.real circle{fill:#4d7a2c;stroke:#fffaf2;stroke-width:2}.real.miss circle{fill:#b9532a}
+.real .tick{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.was{stroke:#b9532a;stroke-width:2.5;stroke-dasharray:3 6;stroke-linecap:round}.wasdot{fill:none;stroke:#b9532a;stroke-width:2.5}
+.ask circle{fill:#fffaf2;stroke:#140e0b;stroke-width:3}.ask.got circle{fill:#b9532a}.ask text.no{fill:#fff!important;stroke:none!important;font-size:14px!important;text-anchor:middle}.ask{cursor:pointer}.ask.shake circle{fill:#d9c9b0}
+#cross path{stroke:#140e0b;stroke-width:3}
+@media (max-width:900px){.mapbox{position:sticky;top:0;z-index:2;height:46vh;min-height:300px}.bank button{padding:8px 12px;font-size:16px}#why{width:100%}}

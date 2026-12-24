@@ -25,5 +25,5 @@ bad += [f'no words for {n}' for n in sorted(on - set(words))] + [f'{n} is on no 
 if bad: sys.exit('Not written:\n' + '\n'.join(bad))
 js = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
 (unit / 'map-pops.js').write_text('/* Made by tools/unit-pages/map-pops.py from map-pops.txt and map-spots.json. Do not edit. */\nwindow.MAP_POPS = {\nwords: '
-    + js(words) + ',\nspots: ' + js(spots) + '\n};\n', encoding='utf-8')
+    + js(words) + (',\nmemory: 1' if f'| {unit.name}' in (Path(__file__).resolve().parents[2] / 'maps/memory.txt').read_text(encoding='utf-8') else '') + ',\nspots: ' + js(spots) + '\n};\n', encoding='utf-8')
 print(len(words), 'places on', len(spots), 'pictures')
