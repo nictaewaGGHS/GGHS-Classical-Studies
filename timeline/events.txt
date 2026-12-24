@@ -1,0 +1,566 @@
+# Every event on the timeline (timeline/index.html).
+# After changing this file run:  python3 timeline/build-timeline.py     (it writes timeline/data.js, and stops if a page link is wrong)
+#
+#   = Date | Name | side | kind | size
+#        date: 490 BCE, c. 700 BCE, 431–404 BCE, 15 March 44 BCE, 79 CE, 508/7 BCE (it goes on the line at the first year)
+#        side: G = above the line (Greece and the East), R = below the line (Rome, Italy and the north)
+#        kind: event, battle, book (something written or performed), art (something made or built), story (a date from legend or tradition)
+#        size: 1 = named first, 2 = named when there is room, 3 = named last
+#   unit section.part | what happened, in one or two short sentences
+#        the unit is its folder in units/; section.part is in the page's address: units/y12-gr/8/#s1 is  y12-gr 8.1
+#        Stupid Pots and Crusty Old Buildings: the address after the site's folder, such as  pots 3-2/#story
+#   ~ also called: other words the search box should find
+#   % Name | from | to | side        a period, drawn as a band along the line
+#
+# The dates and sentences come from the unit pages. The build prints a list of the dates that are nowhere in the linked units.
+
+% Stone Age | 6500 BCE | 3500 BCE | G
+% Bronze Age | 3500 BCE | 1100 BCE | G
+% Dark Age | 1100 BCE | 750 BCE | G
+% Archaic Greece | 750 BCE | 480 BCE | G
+% Classical Greece | 480 BCE | 323 BCE | G
+% Hellenistic age | 323 BCE | 30 BCE | G
+% Kings of Rome | 753 BCE | 509 BCE | R
+% Roman Republic | 509 BCE | 27 BCE | R
+% Roman Empire | 27 BCE | 476 CE | R
+% Middle Ages | 476 CE | 1450 CE | R
+% Renaissance to today | 1450 CE | 2030 CE | R
+
+# ---------- Stone Age and Bronze Age ----------
+= c. 6500 BCE | The first Greek pots | G | art | 1
+pots 1-1/#s1a | Greek vase painting begins with handmade Neolithic pots.
+= c. 3000 BCE | People settle at Troy | G | event | 1
+y12-il 0-2.5 | The mound at Hisarlik was lived on from about 3000 to about 1100 BCE.
+= c. 2600 BCE | Minoan Crete begins | G | event | 2
+y13-id-greece 1-1.4 | The Minoans of Crete build Europe’s first civilisation.
+= c. 2000 BCE | The first palaces on Crete | G | art | 1
+y13-id-greece 1-1.4 | The Minoans build their first palaces.
+pots 1-3/#s3c | This is the time of the colourful Kamares pots.
+= c. 1628 BCE | Thera erupts | G | event | 1
+~ Santorini volcano
+y13-id-greece 1-1.4 | A huge volcano on the island of Thera erupts, a severe blow to the Minoans.
+= c. 1600 BCE | The Mycenaeans rise | G | event | 2
+~ Mycenae shaft graves
+y13-id-greece 1-1.4 | The Mycenaean Age begins on the mainland.
+y13-id-greece 2-5.7 | Daggers from the shaft graves at Mycenae show the big shields that Homer describes.
+= c. 1450 BCE | Mycenaeans take over Crete | G | event | 1
+y13-id-greece 1-1.4 | The Mycenaeans take over Crete, and Linear B, an early form of Greek, is written at Knossos.
+= c. 1250 BCE | The Trojan War (traditional date) | G | story | 1
+~ Troy, Achilles, Odysseus, Hector, Helen
+y12-il 0-2.2 | The Greeks thought the war really happened. One ancient date for the sack of Troy is 1184 BCE.
+y13-ot 0-2.1 | Read the whole story of the war, from the first quarrel to the Wooden Horse.
+y13-id-greece 2-1.5 | About 1250 BCE is the date often given for the war.
+y13-vi 0-1.5 | In legend, Aeneas escapes from the burning city and heads for Italy.
+y11-ar 0.3 | The voyage of the Argo is set in the generation before the Trojan War.
+= c. 1200 BCE | The palaces burn | G | event | 1
+~ fall of Mycenae Pylos Linear B
+y13-id-greece 1-6.2 | Around 1200 things go wrong all round the Mediterranean, and the Mycenaean palaces fall.
+pots 1-4/#interpret | The Warrior Vase from Mycenae shows a line of soldiers marching off.
+y12-il 0-2.5 | One of the cities at Troy, Troy VIIa, was destroyed by fire at about this time.
+= c. 1100 BCE | Writing is lost in Greece | G | event | 2
+y13-id-greece 1-7.2 | Nobody in Greece writes for about 350 years. That is why it is called the Dark Age.
+
+# ---------- Dark Age and Archaic Greece ----------
+= c. 1050 BCE | Protogeometric pots | G | art | 2
+pots 2-1/#s1a | Potters start again after the dark years, with neat circles.
+= c. 800 BCE | The Greek alphabet | G | event | 1
+y13-id-greece 2-1.5 | The Greeks make an alphabet out of the Phoenician script.
+= 776 BCE | The first Olympic Games | G | event | 1
+y13-id-greece 3-1.5 | The first Olympic Games are held.
+= c. 775 BCE | Greeks settle in Italy | G | event | 3
+~ Pithecusae colony colonisation
+y13-id-greece 3-5.1 | The first Greek colony is at Pithecusae, an island off Naples.
+= c. 750 BCE | The Dipylon Amphora | G | art | 2
+pots 2-2/#lens91397 | A Geometric vase about 1.6 metres tall is made to mark a grave in Athens.
+= c. 750–700 BCE | Homer’s Iliad and Odyssey | G | book | 1
+~ Homer epic
+y12-il 0-2.2 | The poems are set about 400 years before they were written down.
+y13-id-greece 2-1.5 | This is the most likely date for writing the poems down.
+y13-ot 0-1.1 | The Odyssey tells how Odysseus gets home from Troy.
+y13-uw 2-1.2 | The Odyssey gives us the earliest detailed picture of the land of the dead.
+y13-me 2.1 | In the Iliad the Gorgon’s head already frightens people.
+= c. 735 BCE | Sparta attacks Messenia | G | battle | 2
+~ First Messenian War helots
+y13-id-greece 5-1.4 | The Spartans cross the mountains and conquer their neighbours.
+y11-ss 1-2.2 | The Messenians become helots, who have to farm their own land for the Spartans.
+= 733 BCE | Corinth founds Syracuse | G | event | 3
+y13-id-greece 3-5.1 | People from Corinth settle at Syracuse in Sicily.
+= c. 700 BCE | Hesiod’s Theogony | G | book | 1
+~ Works and Days Pandora Zeus creation
+y11-cm 1-1.1 | Hesiod tells how the gods were born, and how Zeus came to rule.
+y11-gm 2-3.1 | Hesiod blames the first woman for men’s troubles.
+y13-uw 1-1.3 | Cerberus gets his name.
+y13-me 2.1 | A key part of the Medusa story is told for the first time.
+= c. 700 BCE | Black-figure is invented | G | art | 2
+pots path2-1/#firing | Potters in Corinth paint black figures and scratch in the details.
+= c. 675 BCE | The first gorgon faces | G | art | 2
+~ Medusa gorgoneia gorgoneion
+y13-me 2.2 | Artists start making gorgon faces that look like lion masks.
+= c. 657 BCE | Cypselus takes over Corinth | G | event | 2
+~ tyrant tyranny
+y13-id-greece 4-3.2 | Cypselus, an outsider born on the inside, becomes the tyrant of Corinth.
+= c. 650 BCE | The helots revolt | G | battle | 2
+~ Second Messenian War Tyrtaeus
+y13-id-greece 5-1.3 | The helots rise up against Sparta, and Tyrtaeus writes war songs for the Spartans.
+= c. 640 BCE | The Chigi Vase | G | art | 2
+pots 2-6/#story | A small jug from Corinth shows hoplites marching into battle.
+= 632 BCE | Cylon tries to rule Athens | G | event | 3
+y13-id-greece 4-5.2 | Cylon seizes the Acropolis, but the people of Athens don’t support him.
+= c. 621 BCE | Draco’s laws | G | event | 2
+y13-id-greece 4-5.16 | Draco writes down laws for Athens. People said that he wrote them in blood.
+y12-gr 5.1 | Draco made it a rule for Athenians to worship the gods and heroes.
+= c. 600 BCE | Sappho’s poems | G | book | 3
+y13-uw 1-1.3 | Sappho writes about being forgotten after death.
+= c. 600 BCE | Hymn to Demeter | G | book | 2
+~ Persephone Hades Eleusis Mysteries
+y12-gr 8.1 | The hymn tells the story behind the Mysteries at Eleusis.
+y13-uw 1-1.3 | Hades takes Persephone down to the underworld.
+= 594 BCE | Solon’s reforms | G | event | 1
+y13-id-greece 6-3.5 | Solon frees the people of Athens who were trapped by debt.
+pots 4-2/#story | Solon ranks citizens by their wealth instead of their birth.
+= c. 570 BCE | The François Vase | G | art | 1
+~ Kleitias Ergotimos
+pots 3-2/#story | A giant wine-mixing bowl from Athens has about 270 figures on it.
+= c. 571 BCE | Pythagoras is born | G | event | 3
+y12-dv 11.2 | Stories said that Pythagoras could be in two cities at the same time.
+= 566 BCE | The Great Panathenaea | G | event | 1
+~ festival Athena
+y13-id-greece 3-1.5 | Athens starts a bigger festival for Athena every four years.
+y12-gr 7.5 | See what happened at the festival.
+y11-cm 1-12.4 | The robe made for Athena showed the gods fighting the giants.
+= 546 BCE | Peisistratus rules Athens | G | event | 1
+~ tyrant tyranny Peisistratos
+y13-id-greece 6-5.4 | On his third try Peisistratus becomes tyrant for good. He rules by the law.
+pots 3-4/#story | Lydos paints vases in Athens while Peisistratos is in power.
+= c. 546 BCE | Cyrus conquers Lydia | G | battle | 2
+~ Persia Croesus
+y13-id-greece 7-1.7 | Cyrus of Persia beats Croesus, the rich king of Lydia, and the Greeks of Ionia get a new ruler.
+y12-dv 1.1 | From about this time, the religion of Zoroaster was the religion of the great Persian empires.
+= 500s BCE | The Vendidad | G | book | 2
+~ Zoroastrian daevas demons Avesta
+y12-dv 8.1 | The Zoroastrians put together a book about demons and how to fight them. Parts of it are much older.
+= c. 535 BCE | Exekias paints Ajax and Achilles | G | art | 1
+pots 4-3/#game | Two heroes play a board game in the middle of the Trojan War.
+= c. 530 BCE | Red-figure is invented | G | art | 1
+pots 5-1/#story | Painters in Athens swap the colours round, so that the figures are red.
+= c. 515 BCE | The Sarpedon Krater | G | art | 2
+~ Euphronios
+pots 5-2/#story | Euphronios shows Sleep and Death carrying Sarpedon’s body.
+= 514 BCE | Hipparchus is killed | G | event | 3
+~ Harmodius Aristogiton tyrannicides
+y13-id-greece 6-6.2 | Harmodius and Aristogiton kill the tyrant’s brother.
+= 510 BCE | The tyrants are thrown out | G | event | 2
+~ Hippias Cleomenes
+y13-id-greece 6-6.4 | The Spartans drive Hippias out of Athens.
+pots 5-3/#story | Euthymides is painting in Athens at the time.
+= 508/7 BCE | Democracy begins in Athens | G | event | 1
+~ Cleisthenes Kleisthenes
+y13-id-greece 6-7.2 | Cleisthenes brings the people in on his side and gives them more power.
+pots 5-2/#lens91397 | Euphronios was painting while it happened.
+
+# ---------- Persian Wars and Classical Greece ----------
+= 499 BCE | Ionia revolts against Persia | G | battle | 2
+y13-id-greece 7-3.2 | The Greeks of Ionia rise up, and Athens sends ships to help.
+= 490 BCE | Marathon | G | battle | 1
+~ battle of Marathon Persian Wars Darius
+y13-id-greece 7-4.4 | The Athenians beat the army of King Darius of Persia.
+y12-gr 5.5 | The 192 Athenians who died were worshipped as heroes.
+y13-id-aristophanes 5-1.4 | The old men in Wasps are proud to be “the Marathon men”.
+= 480 BCE | Thermopylae | G | battle | 1
+~ Leonidas Persian Wars 300
+y13-id-greece 7-6.3 | Leonidas and his Spartans hold the pass against Xerxes, and die there.
+= 480 BCE | Xerxes burns Athens | G | event | 2
+y13-id-greece 7-6.5 | The Athenians leave their city, and the Persians burn the temples.
+y13-al 0-2.2 | The Greeks remembered this, and Alexander used it 150 years later.
+pots 5-4/#lens91397 | The Kleophrades Painter lived through it. Perhaps he had it in mind when he painted the sack of Troy.
+= 480 BCE | Salamis | G | battle | 1
+~ Themistocles Persian Wars navy
+y13-id-greece 7-6.7 | The Greek ships beat Xerxes’ navy in the narrow water.
+= 479 BCE | Plataea and Mycale | G | battle | 2
+~ Persian Wars
+y13-id-greece 7-7.4 | The Greeks win on land and at Mycale, and the invasion is over.
+= 478/7 BCE | The Delian League | G | event | 2
+~ Athenian empire
+y13-id-greece 8-1.6 | Athens leads a new alliance against Persia. It slowly turns into an empire.
+= c. 464 BCE | Earthquake and revolt at Sparta | G | event | 2
+~ helots
+y13-id-greece 8-1.3 | An earthquake hits Sparta, and the helots revolt.
+y11-ss 1-3.3 | Fear of the helots shaped how Sparta worked.
+= c. 460 BCE | The Niobid Krater | G | art | 2
+pots 6-1/#niobid | Figures stand at different heights, as if they are on a hillside.
+= 447–432 BCE | The Parthenon is built | G | art | 1
+~ Acropolis Athena Pericles
+y13-id-greece 8-1.3 | The Parthenon goes up on the Acropolis.
+y12-gr 6.2 | See what you would have passed as you walked onto the Acropolis.
+pots 6-4/#story | The Achilles Painter does his best work in the same years.
+= 431–404 BCE | The Peloponnesian War | G | battle | 1
+~ Athens Sparta Thucydides
+y13-id-greece 8-3.8 | Athens and Sparta go to war, and it lasts for 27 years.
+y13-id-aristophanes 0-5.1 | Most of the plays of Aristophanes were written during this war.
+y13-id-plato 3-1.13 | Plato’s Republic is set around the start of it.
+= 431 BCE | Euripides’ Medea | G | book | 1
+~ Jason Argonauts tragedy
+y11-gm 3-4.1 | The play is put on in Athens in the year that the war begins.
+= 430 BCE | Plague in Athens | G | event | 1
+~ Pericles
+y13-id-greece 8-5.2 | Pericles brings everybody inside the walls, and then a plague breaks out. It kills him too.
+= 425 BCE | Sparta’s soldiers surrender | G | battle | 2
+~ Pylos Sphacteria Cleon Kleon
+y13-id-greece 8-5.5 | Cleon says that he will take the island of Sphacteria, and he does.
+y11-ss 2-7.3 | A Spartan prisoner was told that only the brave men had died there. Read his answer.
+= 425 BCE | Akharnians | G | book | 2
+~ Aristophanes comedy
+y13-id-aristophanes 1-1.4 | In the comedy, an ordinary Athenian makes his own private peace. It wins first prize.
+= 424 BCE | Horsemen | G | book | 3
+~ Knights Aristophanes Kleon comedy
+y13-id-aristophanes 1-2.1 | Aristophanes makes fun of Kleon, the most powerful man in Athens.
+= 423 BCE | Clouds | G | book | 2
+~ Aristophanes Socrates comedy
+y13-id-aristophanes 6-1.3 | Aristophanes makes fun of Socrates and his “Thinkery”. It comes third.
+y13-id-plato 0-2.5 | At his trial, Socrates says that people still believe the joke.
+= 421 BCE | A short peace | G | event | 3
+~ Peace of Nicias Aristophanes
+y13-id-greece 8-5.7 | Cleon and Brasidas are both dead, and the two sides make the Peace of Nicias.
+y13-id-aristophanes 3-2.2 | Aristophanes puts on his play Peace in the same year.
+= 416 BCE | Athens destroys Melos | G | event | 2
+~ Melian Dialogue
+y13-id-greece 8-6.3 | Athens tells a small island to join its empire or be destroyed.
+= 415–413 BCE | Disaster in Sicily | G | battle | 1
+~ Sicilian Expedition Alcibiades Syracuse
+y13-id-greece 8-6.7 | Athens sends a huge fleet to Sicily and loses it.
+= 414 BCE | Birds | G | book | 3
+~ Aristophanes comedy Cloudcuckooland
+y13-id-aristophanes 4-1.9 | Two Athenians are fed up with the city, so they go and live with the birds.
+= 411 BCE | Lysistrata | G | book | 2
+~ Aristophanes comedy women
+y13-id-aristophanes 3-3.3 | The women of Greece take over the Akropolis to stop the war.
+y12-gr 9.4 | The old women in the play list the jobs they did for the gods as girls.
+= 405 BCE | Frogs | G | book | 1
+~ Aristophanes comedy Dionysus underworld
+y13-id-aristophanes 8-1.4 | Dionysus goes down to the underworld to bring back a poet who can save Athens.
+y13-uw 2-4.2 | A god goes to the underworld dressed up as Herakles.
+= c. 405 BCE | Euripides’ Bacchae | G | book | 2
+~ Dionysus Pentheus tragedy
+y11-gm 3-8.1 | Dionysus comes to Thebes, and the women leave the city for the mountains.
+= 404 BCE | Athens surrenders | G | event | 1
+~ Lysander Thirty Tyrants
+y13-id-greece 8-7.4 | Sparta destroys the Athenian fleet, and soon Athens gives up.
+y13-id-plato 3-1.13 | Sparta puts the Thirty Tyrants in charge. One of them was related to Plato.
+= 399 BCE | Socrates is put to death | G | event | 1
+y13-id-plato 0-2.4 | Athens puts Socrates on trial and finds him guilty.
+y13-id-plato 1-1.5 | Euthyphro is set just before the trial, on the steps of the court.
+= 396 BCE | Kyniska wins at Olympia | G | event | 2
+~ Spartan women chariot race
+y11-ss 3-1.2 | Kyniska, the daughter of a Spartan king, wins the chariot race with her horses.
+= c. 375 BCE | Plato’s Republic | G | book | 1
+~ cave justice
+y13-id-plato 0-4.5 | Plato asks what justice is, and tells the story of the prisoners in the cave.
+y13-uw 1-1.3 | In Plato’s dialogues the souls of the dead are judged.
+
+# ---------- Philip and Alexander ----------
+= 359 BCE | Philip becomes king of Macedon | G | event | 1
+~ Philip II Macedonia
+y13-al 0-3.2 | The last king has just been killed, along with 4,000 of his men. Philip is about 24.
+= 356 BCE | Alexander is born | G | event | 1
+~ Olympias
+y13-al 0-6.2 | Olympias, a princess of Epirus, has a son.
+= 348 BCE | Philip destroys Olynthus | G | battle | 3
+~ Demosthenes
+y13-al 0-4.4 | Athens sends help to Olynthus, but too little and too late.
+= August 338 BCE | Chaeronea | G | battle | 2
+~ Philip Thebes Sacred Band
+y13-al 0-5.2 | Philip beats Athens and Thebes, and Macedon now leads Greece.
+= October 336 BCE | Philip is murdered | G | event | 1
+~ Pausanias Aegae Alexander becomes king
+y13-al 0-7.4 | Philip is stabbed as he walks into the theatre at Aegae. Alexander becomes king.
+= 335 BCE | Alexander destroys Thebes | G | battle | 2
+y13-al 1-1.8 | The Thebans hear that Alexander is dead. He isn’t.
+= May 334 BCE | The Granicus | G | battle | 2
+~ Alexander Persia Cleitus
+y13-al 1-4.2 | Alexander wins his first battle against the Persians. Cleitus saves his life.
+= 333 BCE | The Gordian Knot | G | story | 3
+~ Alexander Gordium
+y13-al 2-1.12 | Legend said that whoever undid the knot would rule Asia.
+= 333 BCE | Issos | G | battle | 1
+~ Alexander Darius Issus
+y13-al 2-2.5 | Alexander beats Darius, who gets away and leaves his family behind.
+pompeii 3-4/#battle | The Alexander Mosaic at Pompeii most likely shows this battle.
+= 332 BCE | The siege of Tyre | G | battle | 2
+~ Alexander Gaza
+y13-al 2-3.5 | It takes Alexander seven months to capture the island city.
+= 331 BCE | Alexander visits Siwah | G | event | 2
+~ Egypt Ammon Zeus oracle
+y13-al 2-4.4 | Alexander crosses the desert to ask the oracle a question.
+= 1 October 331 BCE | Gaugamela | G | battle | 1
+~ Alexander Darius
+y13-al 2-5.7 | Alexander beats Darius for the last time.
+= April 330 BCE | Persepolis burns | G | event | 1
+~ Alexander Xerxes
+y13-al 2-6.7 | Alexander burns the palace of the Persian kings. Was it a plan, or was he drunk?
+= 330 BCE | Darius is killed | G | event | 2
+~ Bessus Persia
+y13-al 3-1.2 | The king of Persia is arrested by his own men while Alexander is chasing him.
+= October 330 BCE | Philotas and Parmenio die | G | event | 3
+~ Alexander conspiracy
+y13-al 3-2.4 | One of Alexander’s top officers is put on trial for a plot to kill him.
+= autumn 328 BCE | Alexander kills Cleitus | G | event | 2
+y13-al 3-3.7 | Alexander kills the man who saved his life, at a drunken party.
+= 326 BCE | The Hydaspes | G | battle | 2
+~ Alexander Porus India elephants
+y13-al 3-6.4 | Alexander crosses a flooded river in India to fight King Porus.
+= 326 BCE | The army says no | G | event | 2
+~ Alexander Hyphasis mutiny
+y13-al 4-1.4 | At the Hyphasis, Alexander’s soldiers won’t go any farther.
+= 325 BCE | The Gedrosian desert | G | event | 3
+~ Alexander Makran
+y13-al 4-3.4 | Alexander leads his army home through a desert, and it goes very badly.
+= March 324 BCE | The weddings at Susa | G | event | 2
+~ Alexander Stateira
+y13-al 4-4.4 | Alexander and his officers marry Persian women.
+= June 323 BCE | Alexander dies in Babylon | G | event | 1
+y13-al 4-6.4 | Alexander is 32. Nobody knows for sure if it was fever or poison.
+= c. 260 BCE | The Argonautika is written | G | book | 1
+~ Apollonius Jason Medea Alexandria Argonauts
+y11-ar 0.3 | Apollonius writes in Alexandria, in an Egypt ruled by Greek kings. His story is set about a thousand years earlier.
+= 200s BCE | Scholars tidy up Homer | G | book | 3
+~ Alexandria Homer
+y13-id-greece 2-2.2 | Scholars at Alexandria work out a standard text of Homer.
+= c. 300 BCE | Medusa turns beautiful | G | art | 2
+~ Hellenistic
+y13-me 5.5 | Artists stop making her a monster. From about now she is usually beautiful.
+
+# ---------- Rome: the kings and the Republic ----------
+= 753 BCE | Rome is founded (tradition) | R | story | 1
+~ Romulus Remus
+y13-vi 0-1.4 | This is the traditional date.
+y11-rr 6.2 | Romulus and Remus watch the birds to see who the gods want as founder.
+= 509 BCE | The Roman Republic begins | R | event | 1
+~ kings Tarquin
+y13-vi 0-2.2 | The last king is thrown out, and two consuls are elected each year instead.
+= c. 550 BCE | Pompeii’s oldest temple | R | art | 2
+~ Doric temple
+pompeii 1-7/triangular-forum/#temple | A Greek-style temple is built on the edge of a cliff.
+= c. 290 BCE | Pompeii becomes Rome’s ally | R | event | 3
+pompeii 1-1/#story | Pompeii has to fight in Rome’s wars, but its people can’t vote in Rome.
+= 264–146 BCE | The Punic Wars | R | battle | 1
+~ Carthage Hannibal Dido
+y13-vi 0-2.5 | Rome fights Carthage three times, and destroys the city in 146.
+y11-rs 3-1.1 | Victories in foreign wars brought huge numbers of slaves to Rome.
+= 186 BCE | Rome cracks down on Bacchus | R | event | 2
+~ Bacchanalia Dionysus Senate mysteries
+pompeii 3-11/#dionysus | The Senate is worried about the secret rites of Bacchus.
+= c. 180 BCE | The House of the Faun | R | art | 2
+pompeii 2-3/#growth | One of the biggest houses in Pompeii doubles in size.
+= 133 BCE | Tiberius Gracchus is killed | R | event | 1
+~ tribune land lex agraria
+y12-dr 1-1.1 | A tribune tries to share out land. It ends in murder.
+= 123 BCE | Gaius Gracchus is tribune | R | event | 2
+y12-dr 1-1.2 | Tiberius’ younger brother goes even further.
+= 107 BCE | Marius is consul | R | event | 2
+y12-dr 1-2.1 | Marius, a new man, is elected consul and given the war in Numidia.
+= c. 100 BCE | The Alexander Mosaic | R | art | 2
+~ House of the Faun Issus
+pompeii 3-4/#overview | A family in Pompeii puts Alexander’s battle on the floor, more than 200 years after he fought it.
+= 100 BCE | Julius Caesar is born | R | event | 2
+y12-dr 1-4.1 | He is born into an old family that has lost its influence.
+= 91 BCE | The Social War | R | battle | 2
+~ Italian allies citizenship
+y12-dr 1-2.4 | Rome’s Italian allies revolt.
+pompeii 1-1/#story | Pompeii joins them, and Sulla besieges the town in 89 BCE.
+= 88 BCE | Sulla marches on Rome | R | event | 1
+~ Marius
+y12-dr 1-2.5 | A Roman general leads his own army into the city.
+= 82 BCE | Sulla takes over Rome | R | event | 2
+~ dictator proscriptions
+y12-dr 1-2.7 | Sulla becomes dictator, and has his enemies killed.
+= 80 BCE | Pompeii becomes a Roman colony | R | event | 2
+~ Sulla veterans
+pompeii 1-1/#story | Sulla’s old soldiers are given land in Pompeii.
+pompeii 1-7/#amphi | They soon get an amphitheatre, the oldest of its kind.
+= 73–71 BCE | Spartacus leads a slave revolt | R | battle | 1
+~ gladiator Crassus slavery
+y12-dr 1-3.7 | A gladiator beats army after army, until Crassus is sent to stop him.
+pompeii 1-1/#overview | Spartacus and his rebels camped in the crater of Vesuvius.
+= 70 BCE | Pompey and Crassus are consuls | R | event | 2
+y12-dr 1-3.11 | Two rivals share the top job.
+= 70 BCE | Virgil is born | R | event | 2
+y13-vi 0-2.4 | He lives through all the civil wars that end the Republic.
+= 63 BCE | Caesar becomes chief priest | R | event | 2
+~ pontifex maximus Catiline
+y12-dr 1-4.6 | Caesar is still young, but he beats a much grander man and becomes pontifex maximus.
+= c. 60 BCE | The Villa of the Mysteries frieze | R | art | 2
+~ Dionysus Pompeii
+pompeii 3-11/#room | Life-size figures take part in the rites of Dionysus.
+= 60 BCE | The First Triumvirate | R | event | 1
+~ Pompey Crassus Caesar
+y12-dr 1-5.6 | Pompey, Crassus and Caesar agree to help each other.
+= 59 BCE | Caesar is consul | R | event | 2
+~ Bibulus
+y12-dr 1-6.5 | Caesar gets his laws passed by bullying.
+= 58–50 BCE | Caesar conquers Gaul | R | battle | 1
+~ Gallic Wars
+y12-dr 1-7.1 | Caesar leaves Rome to fight in Gaul. He writes his own book about it.
+= 53 BCE | Cicero frees Tiro | R | event | 2
+~ manumission slave freedman
+y11-rs 4-2.1 | Cicero gives his slave Tiro his freedom.
+= 52 BCE | Alesia | R | battle | 2
+~ Vercingetorix Gaul Caesar
+y12-dr 1-8.1 | Caesar traps the Gauls inside a town, and builds two walls round it.
+= January 49 BCE | Caesar crosses the Rubicon | R | event | 1
+~ civil war Pompey
+y12-dr 1-10.2 | “The die is cast.” Caesar brings his army into Italy, and civil war begins.
+= August 48 BCE | Pharsalus | R | battle | 1
+~ Caesar Pompey civil war
+y12-dr 2-1.4 | Caesar beats Pompey. Pompey flees to Egypt and is murdered.
+= 47 BCE | Caesar and Cleopatra | R | event | 2
+~ Egypt Alexandria
+y12-dr 2-1.7 | Caesar leaves Egypt. Cleopatra is pregnant with his son.
+= 46 BCE | Cato kills himself | R | event | 3
+y12-dr 2-1.10 | Cato won’t accept mercy from Caesar.
+= March 45 BCE | Munda | R | battle | 3
+~ civil war Spain
+y12-dr 2-1.11 | The last battle of the civil war is fought in Spain.
+= 15 March 44 BCE | The Ides of March | R | event | 1
+~ Caesar is killed Brutus Cassius assassination
+y12-dr 2-2.7 | A group of senators stab Julius Caesar to death.
+y13-vi 0-2.2 | Rome falls into civil war again.
+= 43 BCE | The Second Triumvirate | R | event | 2
+~ Antony Octavian Lepidus proscriptions Cicero
+y12-dr 2-6.1 | Antony, Octavian and Lepidus share the power, and make lists of people to kill.
+= 43 BCE | Ovid is born | R | event | 3
+y13-id-ovid 0-2.3 | He is born at Sulmo, about 90 miles from Rome.
+= October 42 BCE | Philippi | R | battle | 2
+~ Brutus Cassius Antony Octavian
+y12-dr 2-7.2 | Brutus and Cassius lose to Antony and Octavian.
+= 36 BCE | Naulochus | R | battle | 3
+~ Sextus Pompeius Lepidus
+y12-dr 2-8.7 | Octavian’s side wins at sea, and he has to calm an army that wants its reward.
+= 34 BCE | The Donations of Alexandria | R | event | 3
+~ Antony Cleopatra
+y12-dr 2-9.3 | Antony gives lands in the East to Cleopatra and her children.
+= 31 BCE | Actium | R | battle | 1
+~ Antony Cleopatra Octavian
+y12-dr 2-9.5 | Octavian’s fleet beats Antony and Cleopatra.
+y13-vi 0-2.5 | Octavian now has no rivals left.
+y13-id-ovid 0-4.1 | Octavian claims that he has brought back order and peace.
+= August 30 BCE | Antony and Cleopatra die | R | event | 2
+~ Egypt Alexandria asp
+y12-dr 2-9.7 | Octavian captures Alexandria. Both of them kill themselves.
+
+# ---------- The Roman Empire ----------
+= 27 BCE | Octavian becomes Augustus | R | event | 1
+~ First Settlement principate emperor
+y12-dr 2-10.6 | He gives his powers back to the Senate, and somehow ends up in charge.
+y13-id-ovid 0-4.1 | He says that the Republic is back. In fact he rules alone.
+y11-rr 6.6 | When lightning struck his house, he built a temple there.
+= 29–19 BCE | Virgil writes the Aeneid | R | book | 1
+~ Aeneas epic
+y13-vi 0-2.4 | Virgil dies before he has finished, and asks for the poem to be burned.
+y13-ot 0-6.3 | Virgil borrows from the Odyssey for a Roman hero, about 700 years after Homer.
+y13-uw 3-1.3 | In Book 6, Aeneas goes down to the underworld.
+= 23 BCE | The Second Settlement | R | event | 2
+~ Augustus tribunician power
+y12-dr 2-10.10 | Augustus stops being consul every year, but he keeps the power.
+= 18 BCE | Augustus’ marriage laws | R | event | 2
+~ lex Iulia adultery
+y13-id-ovid 0-4.2 | Adultery becomes a crime, and marriage is rewarded.
+y13-vi 0-2.3 | Augustus wants to bring back the old ways.
+= 8 CE | Ovid is sent into exile | R | event | 1
+~ Metamorphoses Tomis
+y13-id-ovid 0-3.1 | Augustus sends Ovid to the Black Sea.
+y13-uw 3-1.3 | He has just finished the Metamorphoses.
+y13-me 1.8 | In that poem, Ovid tells how Medusa got her snakes.
+= 14 CE | Augustus dies | R | event | 2
+~ Tiberius
+y13-vi 0-2.3 | He had ruled Rome for more than 40 years.
+y11-rr 6.8 | The next emperor, Tiberius, trusts the stars more than the gods.
+= 41 CE | Caligula is assassinated | R | event | 2
+~ emperor sacrifice liver
+y11-rr 5.7 | When he made a sacrifice that year, the animal had no liver.
+= 59 CE | Riot in the amphitheatre | R | event | 2
+~ Pompeii Nuceria gladiators
+pompeii 1-7/#riot | Fans from Pompeii and Nuceria fight at a gladiator show, and people die.
+= 62 CE | Earthquake at Pompeii | R | event | 2
+pompeii 1-1/#eruption | Much of the town is wrecked. It is still being fixed 17 years later.
+= 79 CE | Vesuvius erupts | R | event | 1
+~ Pompeii Herculaneum volcano Pliny
+pompeii 1-1/#eruption | Pompeii and Herculaneum are buried.
+pompeii 1-1/#pliny | Pliny the Younger watches it from across the bay. He is 17.
+y13-me 6.2 | Paintings of Perseus and Medusa are buried in the villas.
+= c. 100 CE | Pliny the Younger writes his letters | R | book | 2
+~ patron client marriage Calpurnia slaves
+y11-rs 2-4.2 | He writes about how to treat your clients.
+y11-rs g3-4.2 | He writes to his young wife, Calpurnia.
+= c. 100 CE | Plutarch writes his Lives | G | book | 2
+~ Alexander Caesar sources
+y13-al 0-1.4 | He writes about Alexander more than 400 years after Alexander died.
+y12-dr 0-1.1 | He is one of our main sources for the end of the Republic.
+= c. 150 CE | Arrian writes about Alexander | G | book | 2
+~ sources Ptolemy Anabasis
+y13-al 0-1.4 | He uses two lost books by men who were there.
+
+= 200s CE | Love curses | G | book | 2
+~ magic erotic curse tablets Egypt spells
+y12-dv 16.7 | Most of the love spells that we have were written in the 200s and 300s.
+
+# ---------- The Middle Ages ----------
+= 925 CE | The oldest whole Iliad | G | book | 2
+~ Venetus A manuscript Homer
+y13-id-greece 2-2.2 | The oldest complete copy that we have was made about 1,600 years after Homer.
+= c. 950 CE | The Gosforth Cross | R | art | 3
+~ Loki Ragnarok Viking
+y11-cm 2-13.4 | A stone cross in England shows Loki tied up, with Sigyn beside him.
+= 1000 CE | Iceland becomes Christian | R | event | 2
+~ Althing Norse
+y11-cm 2-13.5 | The Icelanders decide it at their assembly, the Althing, in 999 or 1000.
+= c. 1075 CE | The temple at Uppsala | R | book | 3
+~ Adam of Bremen Thor Odin Sweden
+y11-cm 2-13.1 | Adam of Bremen describes a temple with a statue of Thor in the middle.
+= c. 1220 CE | The Prose Edda | R | book | 1
+~ Snorri Sturluson Norse Ymir Odin Thor Loki
+y11-cm 2-1.1 | Snorri Sturluson writes down the Norse myths in Iceland.
+y11-cm 2-13.5 | Snorri was a Christian, writing two centuries after Iceland changed its religion.
+= 1300 CE | Dante’s journey | R | story | 1
+~ Inferno Divine Comedy hell
+y13-uw 4-1.3 | Dante’s Comedy is set at Easter in this year. He writes it later, in exile.
+y13-uw 4-1.7 | Dante picks Virgil as his guide, over 1,300 years after Virgil died.
+
+# ---------- Renaissance to today ----------
+= 1545 CE | Cellini’s Perseus | R | art | 1
+~ Medusa Florence Medici
+y13-me 7.1 | The Duke of Florence orders a bronze statue of Perseus holding Medusa’s head.
+= 1617 CE | Rubens paints Medusa | R | art | 2
+y13-me 7.3 | Rubens shows her head just after it has been cut off.
+= 1748 CE | Digging starts at Pompeii | R | event | 1
+~ Alcubierre excavation
+pompeii 1-2/#treasure | The diggers want treasure, and they think that the town is Stabiae.
+= 1844 CE | The François Vase is found | G | event | 2
+pots 3-2/#context | It is in pieces in an Etruscan tomb. In 1900 a museum guard smashes it again.
+= 1863 CE | The first plaster casts | R | event | 2
+~ Pompeii Fiorelli victims
+pompeii 1-2/#science | Fiorelli pours plaster into the hollows that the bodies left.
+= 1870s CE | Schliemann digs up Troy | G | event | 1
+~ Hisarlik Mycenae
+y12-il 0-2.5 | Archaeologists find a city that had been lived in for nearly 2,000 years.
+= 1933 CE | Milman Parry records singers | G | event | 2
+~ oral poetry Albert Lord Homer
+y13-id-greece 2-4.3 | Singers in Yugoslavia show him how a poet can make up a long poem without writing.
+y12-il 0-2.3 | His idea changes how people read Homer.
+= 1952 CE | Linear B is cracked | G | event | 2
+~ Michael Ventris Mycenaean
+y13-id-greece 1-2.3 | Michael Ventris, an architect, works out that it is Greek.
+= 1992 CE | Versace’s Medusa | R | art | 3
+~ fashion
+y13-me 8.9 | The fashion designer uses her in a famous collection, and as his logo.
+= 2004 CE | The film Troy | G | book | 1
+~ Brad Pitt Wolfgang Petersen Benioff
+y12-il t0-1.1 | Hollywood tells the story again, without the gods.
+= 2007–11 CE | The Infinite Horizon | G | book | 1
+~ comic Duggan Noto Iraq war Odyssey
+y13-ot 0-6.2 | A comic turns Odysseus into an American soldier coming home from the war in Iraq.
+= 2008 CE | Garbati’s Medusa | R | art | 2
+~ statue
+y13-me 8.1 | A sculptor turns the story round: Medusa holds the head of Perseus.
+= 2026 CE | Nolan’s film The Odyssey | G | book | 1
+~ Christopher Nolan
+y13-ot 0-6.2 | A Hollywood epic, about 2,700 years after Homer.

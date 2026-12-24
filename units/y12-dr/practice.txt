@@ -818,7 +818,7 @@ quiz Where did Caesar defeat Pompey in 48 BCE? | Pharsalus | Munda ;; Zela ;; Co
 quiz Where was Pompey killed? | Egypt | Spain ;; Greece ;; Africa | He was stabbed as he left a small boat. | Death of Pompey
 quiz What did Caesar’s hungry soldiers make bread from? | A root | Acorns ;; Fish ;; Grass seed | It frightened Pompey’s men. | Dyrrachium
 quiz Which battle did Caesar describe with ‘Veni, vidi, vici’? | Zela | Pharsalus ;; Munda ;; Alesia | He won it quickly against Pharnaces. | “Veni, vidi, vici”, June 47–June 46
-quiz Who took Cleopatra’s side in Egypt? | Caesar | Pompey ;; Cato ;; Antony | She had a son with him called Caesarion. | Caesar in Egypt
+quiz Who took Cleopatra’s side in Egypt? | Caesar | Pompey ;; Cato ;; Cicero | She had a son with him called Caesarion. | Caesar in Egypt
 quiz What was the final battle of the war? | Munda | Dyrrachium ;; Zela ;; Utica | It was fought in Spain in 45 BCE. | Final Battle
 quiz Who killed himself rather than accept Caesar’s mercy? | Cato | Cicero ;; Ahenobarbus ;; Brutus | He was in command of Utica. | Death of Cato
 

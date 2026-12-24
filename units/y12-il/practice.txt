@@ -349,7 +349,7 @@ quiz What does Diomedes say about Paris’ offer? | No one should accept it | It
 ? Lloyd-Jones says Zeus upholds a moral order; Farron and Pratt say morality is left to humans. Which view do Book 4.1–67 and Book 13.620–627 support? Explain.
 = _If you chose Farron and Pratt:_ in Book 4 Zeus lets the war go on to please Hera, although he likes Troy, so the gods seem to act from grudges. In Book 13 it is a man, Menelaus, who speaks about justice. But he believes that Zeus will punish Troy, and Troy does fall, which gives Lloyd-Jones some support.
 + I used Book 4 ;; I used Book 13 ;; I said which view is better supported, and why
-quiz What does _xenia_ mean? | Guest-friendship | Revenge ;; Battle-rage ;; Kingship | Zeus protected it. | Xenia
+quiz Which word means the bond between guest and host? | _Xenia_ | _Hybris_ ;; _Kleos_ ;; _Eleos_ | Zeus protected it. | Xenia
 quiz What does Glaucus compare generations of men to? | Leaves | Waves ;; Stars ;; Sheep | One generation grows as another ends. | The generations of leaves
 quiz What do Glaucus and Diomedes exchange? | Armour | Horses ;; Ransoms ;; Ships | Glaucus gives gold for bronze. | Glaucus meets Diomedes
 quiz Who made Glaucus lose his wits? | Zeus | Apollo ;; Athena ;; Diomedes | He gave away a hundred oxen’s worth for nine. | Glaucus meets Diomedes
@@ -505,7 +505,7 @@ quiz What is a paragon? | A model of excellence | A trusted squire ;; A shameful
 ? Using the lion simile (5.136–160), explain how Homer presents the warrior as both admirable and dangerous.
 = A lion is strong, brave and hard to stop, so the image makes Diomedes admirable. But it is also a wild animal that slaughters helpless sheep, so it shows how dangerous a warrior’s rage can be.
 + I said how the lion is admirable ;; I said how the lion is dangerous ;; I linked both to the warrior
-quiz What does _hybris_ mean? | Reckless pride | Deep grief ;; Loyal friendship ;; Fair judgement | It usually leads to ruin. | Book 15: hybris
+quiz Which word means pride that goes too far? | _Hybris_ | _Xenia_ ;; _Eleos_ ;; _Aidōs_ | It usually leads to ruin. | Book 15: hybris
 quiz Whose armour does Patroclus wear? | Achilles’ | Agamemnon’s ;; Hector’s ;; Ajax’s | Achilles warns him not to go too far. | Book 16: Patroclus
 quiz Who first strikes Patroclus from behind? | Apollo | Hector ;; Euphorbus ;; Ares | He is hidden in mist. | The death of Patroclus
 quiz Which paragon does Patroclus kill? | Sarpedon | Diomedes ;; Glaucus ;; Polydamas | He represents the virtues that the poem praises. | Book 16: Patroclus

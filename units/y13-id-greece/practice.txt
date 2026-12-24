@@ -1386,7 +1386,7 @@ quiz What did the Bacchiads choose instead of a king? | A yearly president | Two
 quiz What does Buckley warn about in Herodotus? | A fairy-tale style | Too many dates ;; Love of Persia ;; Poor spelling | It affects his stories of the early tyrants. | What do historians say about our sources?
 quiz What are the poets useful for, says Buckley? | Showing tensions in their cities | Giving exact dates ;; Explaining the law ;; Counting soldiers | They don’t analyse as historians do. | What do historians say about our sources?
 quiz Which source comes from a farmer’s own life? | Hesiod | Tyrtaeus ;; Thucydides ;; Aristotle | He wrote about his quarrel with his brother. | How reliable are the sources?
-quiz When did writing come back to Greece? | About 750 | About 1450 ;; About 1100 ;; About 480 | It ended the Dark Age. | Context, nature and difference
+quiz What ended when writing came back in about 750? | The Dark Age | The Bronze Age ;; The Trojan War ;; The Persian Wars | It had begun in about 1100. | Context, nature and difference
 
 === 4.1
 ?+ Why might tyranny follow the same pressures as colonisation?
@@ -2108,7 +2108,7 @@ quiz Who were the Heracleidae? | Hercules’ descendants | The first men born fr
 ? Where do you stand, from “Real, and made it all” to “A myth: Sparta grew slowly”? Give your reasons.
 = _For example:_ I am near “Sparta grew slowly”. Plutarch admits that everything about Lycurgus is disputed, and Buckley says that every later change was called “Lycurgan”.
 + I said where I stand ;; I gave evidence ;; I used a source or a historian
-quiz What does _eunomia_ mean? | Good order | A strong army ;; Rule by kings ;; Hatred of strangers | Herodotus calls it “good government”. | Herodotus on Lycurgus
+quiz Who gave the Spartans good government, says Herodotus? | Lycurgus | Solon ;; Croesus ;; Draco | The Greek word is _eunomia_, which means good order. | Herodotus on Lycurgus
 quiz Where did the Spartans say Lycurgus found his laws? | In Crete | In Egypt ;; In Athens ;; In Troy | Others said that he got them from Delphi. | Worked example: the lawgiver and the oracle
 quiz What did the priestess think Lycurgus might be? | A god | A liar ;; A foreigner ;; A slave | The Spartans built him a temple. | Worked example: the lawgiver and the oracle
 quiz What was the Great Rhetra? | An oracle about government | A battle poem ;; A Spartan ship ;; A royal tomb | It came from Delphi. | Your turn: the Great Rhetra and its problems

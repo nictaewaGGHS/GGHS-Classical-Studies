@@ -83,6 +83,7 @@
 @key furor = passion, rage
 @key fatum = fate
 @key liminal = in-between
+@key-check imperium = the power to command; in Virgil, also the empire that Rome is meant to rule
 
 @assessment The Assessment
 p Achievement Standard 91398: Demonstrate understanding of the lasting influences of the classical world on other cultures across time.
