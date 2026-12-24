@@ -661,7 +661,7 @@ quiz What does Antinous throw at the beggar? | A stool | A cup ;; A spear ;; A b
 quiz How does Eurycleia recognise Odysseus? | By a scar | By his voice ;; By his ring ;; By his bow | She was his nurse. | The scar
 quiz In Penelope’s dream, what do the geese stand for? | The suitors | The gods ;; Her sons ;; The slaves | The eagle is her husband. | The dream
 quiz To what is Odysseus’ angry heart compared? | A mother dog | A burning ship ;; A wild boar ;; A stormy sea | He has to calm it down. | Be strong, my heart
-quiz What does Odysseus need in order to keep his disguise? | Self-control | A sharp sword ;; More money ;; A new cloak | The Greek word is _aidos_. | Commentary 2
+quiz What does Odysseus need in order to keep his disguise? | Self-control | A sharp sword ;; More money ;; A new cloak | Your booklet calls this _aidos_: he holds back, and does not kill Irus with one blow. | Commentary 2
 quiz What does Ctesippus throw? | An ox hoof | A stool ;; A loaf ;; A burning log | He tries to injure the beggar. | Commentary 3
 quiz How does Zeus answer Odysseus’ prayer? | With thunder | With rain ;; With an eagle ;; With a dream | The sky was clear. | The omen
 

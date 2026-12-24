@@ -862,7 +862,7 @@ quiz What does bathos mean? | A drop from serious to silly | Deep pity ;; Love o
 quiz What creates fear before Aeneas is even inside? | Grief, Fear and Hunger as living figures | A giant wave ;; Silent judges ;; A locked gate | These are personifications. | Mood
 quiz What does Elysium have in Virgil? | Its own sun and stars | A frozen lake ;; A thousand gates ;; Only darkness | There is sport, dancing and music too. | Mood
 quiz What is new in Virgil’s underworld? | The dead are sorted into areas | There is a river ;; There is a dog ;; There is a king | Everybody has a district. | Geography
-quiz Which of these did Virgil take from Homer? | The unburied friend | The golden bough ;; The gate of ivory for Aeneas ;; The parade of Romans | Elpenor becomes Palinurus. | Geography
+quiz Which of these did Virgil take from Homer? | The unburied friend | The golden bough ;; The Fields of Mourning ;; The parade of Romans | Elpenor becomes Palinurus. | Geography
 quiz What happens to Theseus in Virgil? | He sits there for ever | He is rescued ;; He becomes a judge ;; He marries Persephone | In the Greek story Herakles pulls him free. | Three lessons from Theseus
 quiz What happens when you pick the golden bough? | Another one grows | The tree dies ;; The doves attack ;; The cave closes | A second gold branch never fails to appear. | Katabasis
 quiz What is pietas? | Duty to gods, family and Rome | Pity for the dead ;; Fear of the gods ;; Skill in war | It is why Aeneas makes the journey. | Katabasis

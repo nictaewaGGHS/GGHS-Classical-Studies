@@ -65,6 +65,7 @@
 @key amor = love
 @key virtutem = strength
 @key-skip epiphany
+@key-skip Seneca
 
 @assessment The Assessment
 p Achievement Standard 91397: Demonstrate understanding of significant ideas and values in the classical world.

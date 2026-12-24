@@ -49,4 +49,4 @@ quiz What does Medea do to Jason’s ego in their second meeting? | Flatters it 
 
 === 3.8
 quiz Why has Dionysus come back to Thebes? | To punish the people | To marry Agave ;; To hide from Zeus ;; To become a farmer | Pentheus refuses to accept him as a god. | Context
-quiz What does Agave think she is carrying at the end? | A lion’s head | A wine jar ;; A deer ;; A baby | It is the head of her own son, Pentheus. | Context
+quiz What does Pentheus wear to spy on the women? | Women’s clothes | A lion skin ;; Bronze armour ;; A shepherd’s cloak | Dionysus, in disguise, talked him into spying on them first. | Context
