@@ -1,0 +1,767 @@
+# The family trees (trees/index.html). After changing this file run:  python3 trees/build-trees.py
+# (it writes trees/data.js, and stops if a page link or a name is wrong). Then bump data.js?v= in trees/index.html.
+#
+#   @ id | name on the tab | one line about the tree
+#   = id | Name | column row width | a few words under the name | kind
+#        kind: god, mortal, hero (a mortal with a god for a parent) or group. Width is in columns; leave it out for one box.
+#        The same id in two trees = the same person: the pop-up links them. id*2 = the same person drawn twice in one tree.
+#   : who they are, in one or two short sentences
+#   ! another version of the story (shown under "Another version")
+#   ~ also called: other names the search box finds
+#   unit section.part = a page about them: units/y12-gr/8/#s1 is  y12-gr 8.1   Stupid Pots:  pots 5-6/#helen
+#   + a & b > c, d | words    the children (c, d) of a couple, or of one parent:  + a > c
+#   + a & b | words           a couple with no children on the tree
+#        words after the last |, any of:  dash (not certain: a dashed line)   note=... (why, shown in the pop-up)
+#        blue / green (another colour, so that crossing lines are easy to tell apart)   quiet (no line drawn, only in the pop-up)   low / high (which line runs underneath)   via 5.4 (go down at this column first)
+
+@ first-gods | How the gods began | From Khaos to Zeus and his brothers and sisters, as Hesiod tells it in the Theogony (about 700 BCE).
+= khaos | Khaos | 0.5 0 | The gap at the start | god
+: The first thing to exist: a gap or chasm with nothing in it. Erebos and Nyx came out of it.
+~ Chaos, Chasm
+y11-cm 1-3.1
+y11-cm 1-2.2
+= gaia | Gaia | 3 0 4.92 | Earth | god
+: The earth itself, and mother of nearly everyone on this tree. She had Ouranos and Pontus on her own. When Ouranos trapped her children inside her, she made the sickle that Khronos used on him.
+~ Ge, Gaea, Earth
+y11-cm 1-3.6
+y11-cm 1-8.1
+= tartaros | Tartaros | 8 0 | The deepest pit | god
+: The pit far under the earth, and one of the first gods too. Zeus locked the beaten Titans in there.
+~ Tartarus
+y11-cm 1-3.2
+y13-uw 3-2.10
+= eros | Eros | 9.08 0 | Love | god
+: The urge to create. He had to be there at the start, or nothing would ever have come together to make anything else.
+! In the Argonautika he is Aphrodite’s spoilt little boy, who shoots Medea with an arrow of love.
+~ Cupid, Love
+y11-cm 1-3.1
+y11-ar 3-1.5
+= erebos | Erebos | 0 1 | Darkness | god
+: Darkness, which Hesiod thought of as a real black mist. He is the first baby in the universe.
+~ Erebus
+y11-cm 1-3.3
+= nyx | Nyx | 1 1 | Night | god
+: Night. She wore her husband Darkness like a big cloak, and rode in a chariot.
+~ Night
+y11-cm 1-3.3
+= aether | Aether | 0 2 | Brightness | god
+: A bright, glowing mist, and the opposite of his father Erebos.
+y11-cm 1-3.4
+= hemera | Hemera | 1 2 | Day | god
+: Day, the daughter of Night.
+y11-cm 1-3.4
+= pontus | Pontus | 3 1 | The sea | god
+: The deep sea. Gaia had him without a father.
+y11-cm 1-3.6
+= ouranos | Ouranos | 4.5 1 | Sky | god
+: The starry sky, both Gaia’s son and her husband. He would not let his children be born, so his son Khronos castrated him with a sickle.
+~ Uranus, Sky
+y11-cm 1-3.6
+y11-cm 1-8.1
+y11-cm 1-8.2
+= aphrodite | Aphrodite | 6 1 | Love and beauty | god
+: She grew from the sea foam around the parts that Khronos cut off Ouranos. That makes her older than Zeus.
+! In the Iliad she is the daughter of Zeus and a goddess called Dione.
+~ Venus, Kypris
+y12-gr 1.1
+y12-il 7-2.2
+y11-ar 3-1.2
+= typhon | Typhon | 7.5 1 | Monster | god
+: Gaia’s last child, with a hundred snake heads. Beating him alone proved that Zeus deserved to be king.
+~ Typhoeus
+y11-cm 1-10.1
+y11-cm 1-10.2
+= oceanus | Oceanus | 2.5 3 | Titan | god
+: The great river that runs around the edge of the world. He married his sister Tethys, and the rivers and sea nymphs are their children.
+~ Okeanos, Ocean
+y11-cm 1-3.6
+= tethys | Tethys | 3.5 3 | Titan | god
+: Wife of Oceanus. Thetis, the mother of Achilles, is a different goddess with a very similar name.
+y11-cm 1-3.6
+= hyperion | Hyperion | 4.5 3 | Titan | god
+: Father of Helios (the Sun), Selene (the Moon) and Eos (Dawn). In the Odyssey, Odysseus’ men eat the cattle of Helios.
+~ Helios, Selene
+y11-cm 1-3.6
+y13-ot 3-4.7
+= theia | Theia | 5.5 3 | Titan | god
+: Wife of Hyperion, and mother of the Sun, the Moon and Dawn.
+y11-cm 1-3.6
+= crius | Crius | 6.5 3 | Titan | god
+: The Titan with the least to do. He is mostly remembered as a grandfather of the goddess Hekate.
+y11-cm 1-3.6
+= themis | Themis | 7.5 3 | Titan | god
+: What is right and lawful. In Ovid she gives Deucalion and Pyrrha a riddle that tells them how to make new people after the flood.
+y11-cm 1-3.6
+y13-id-ovid 1-4.5
+= mnemosyne | Mnemosyne | 8.5 3 | Titan | god
+: Memory. She and Zeus are the parents of the nine Muses, who taught Hesiod his song.
+~ Muses
+y11-cm 1-3.6
+= iapetus | Iapetus | 1 4 | Titan | god
+: The father of Prometheus. Zeus calls Prometheus “son of Iapetus” when he has been tricked.
+~ Iapetos
+y11-cm 1-3.6
+y12-gr 6.7
+= coeus | Coeus | 3 4 | Titan | god
+: Husband of Phoebe, and grandfather of Apollo and Artemis through his daughter Leto.
+y11-cm 1-3.6
+= phoebe | Phoebe | 4 4 | Titan | god
+: Wife of Coeus, and grandmother of Apollo and Artemis.
+y11-cm 1-3.6
+= khronos | Khronos | 6 4 | King of the Titans | god
+: The youngest Titan. He overthrew his father, then swallowed his own children so that none of them could overthrow him.
+~ Kronos, Cronus, Cronos, Saturn
+y11-cm 1-8.1
+y11-cm 1-8.3
+y11-cm 1-12.5
+= rhea | Rhea | 7 4 | Titan | god
+: Sister and wife of Khronos. She gave him a stone wrapped in baby clothes to swallow, and so saved Zeus.
+y11-cm 1-8.1
+= cyclopes | Cyclopes | 8 4 | One-eyed giants | group
+: Brontes (Thunder), Steropes (Lightning) and Arges (Bright). They made Zeus his thunderbolt.
+! The Cyclops in the Odyssey is quite different: Polyphemus is a shepherd, and his father is Poseidon.
+~ Cyclops, Brontes, Steropes, Arges
+y11-cm 1-3.6
+y11-cm 1-9.1
+y13-ot 3-1.5
+= hands | Hundred- Handers | 9.08 4 | Giants | group
+: Cottus, Briareus and Gyges, with a hundred arms each. Zeus let them out of the earth, and with their help he won the war against the Titans.
+~ Cottus, Briareus, Obriareus, Gyges, Hecatoncheires
+y11-cm 1-3.6
+y11-cm 1-9.2
+= prometheus | Prometheus | 0 5 | Stole fire for us | god
+: He tricked Zeus over the first sacrifice, then stole fire back for humans. Zeus chained him up, and an eagle ate his liver every day.
+y11-cm 1-5.1
+y11-gm 2-3.3
+y12-gr 6.7
+= epimetheus | Epimetheus | 1 5 | Took the gift | god
+: Prometheus’ brother. He had been told never to take a present from Zeus, and he took Pandora.
+y11-cm 1-5.2
+y11-gm 2-2.1
+= atlas | Atlas | 2 5 | Holds up the sky | god
+: He holds up the sky as a punishment. In the Odyssey he is the father of Calypso.
+y13-ot 1-2.3
+= pandora | Pandora | 1 6 | The first woman | mortal
+: Hephaestus made her from earth, because Zeus wanted to punish men for having fire. She opened the jar, and every evil got out except Hope.
+y11-cm 1-6.1
+y11-cm 1-6.3
+y11-gm 2-3.3
+= leto | Leto | 3 5 | Mother of twins | god
+: The mother of Apollo and Artemis, whose father is Zeus.
+~ Latona
+y12-il 1-1.2
+pots 6-3/#gods
+= hestia | Hestia | 4 5 | The hearth | god
+: Goddess of the hearth, the fire at the centre of every home. In Hesiod she is the oldest child, so she was swallowed first.
+~ Vesta
+y12-gr 9.1
+y11-rr 7.2
+= demeter | Demeter | 5 5 | Crops | god
+: Goddess of the harvest.
+~ Ceres
+y12-gr 8.2
+= hera | Hera | 6 5 | Marriage | god
+: Goddess of marriage, who later married her brother Zeus.
+~ Juno
+y12-gr 1.1
+= hades | Hades | 7 5 | The underworld | god
+: He drew the underworld when the three brothers drew lots for the world.
+~ Pluto, Dis
+y13-uw 1-1.7
+y12-il 7-1.5
+= poseidon | Poseidon | 8 5 | The sea | god
+: He drew the sea when the three brothers drew lots for the world.
+~ Neptune
+y12-il 7-1.5
+y13-uw 1-1.8
+= zeus | Zeus | 9.08 5 | The sky | god
+: The youngest, and the only one Khronos did not swallow. He made his father bring the others back up, and led them in a ten-year war against the Titans.
+! In the Iliad Zeus is the oldest brother, not the youngest.
+~ Jupiter, Jove
+y11-cm 1-8.1
+y11-cm 1-9.1
++ khaos > erebos, nyx
++ erebos & nyx > aether, hemera
++ gaia > pontus, ouranos
++ gaia & ouranos > oceanus, tethys, hyperion, theia, crius, themis, mnemosyne, iapetus, coeus, phoebe, khronos, rhea, cyclopes, hands
++ ouranos > aphrodite
++ gaia & tartaros > typhon
++ khronos & rhea > hestia, demeter, hera, hades, poseidon, zeus
++ coeus & phoebe > leto
++ iapetus > prometheus, epimetheus, atlas
++ epimetheus & pandora
++ oceanus & tethys | quiet
++ hyperion & theia | quiet
+
+@ olympians | Zeus and the Olympians | The family on Mount Olympus. Most of the younger gods are children of Zeus, by many different mothers.
+= khronos | Khronos | 4 0 | King of the Titans | god
+: The Titan who swallowed his children. Zeus made him bring them back up.
+~ Kronos, Cronus, Cronos, Saturn
+y11-cm 1-8.1
+= rhea | Rhea | 5 0 | Titan | god
+: She hid the baby Zeus and gave Khronos a stone to swallow.
+y11-cm 1-8.1
+= poseidon | Poseidon | 0 1 | Sea and horses | god
+: God of the sea, earthquakes and horses. He hates Odysseus for blinding his son, the Cyclops Polyphemus.
+~ Neptune, Polyphemus
+y12-gr 5.2
+y12-il 7-1.5
+y13-ot 3-1.12
+= hades | Hades | 1 1 | King of the dead | god
+: King of the underworld. He is not counted as an Olympian, because he lives below and not on Mount Olympus.
+~ Pluto, Dis
+y13-uw 1-1.7
+y12-gr 1.1
+= demeter | Demeter | 2 1 | Crops | god
+: Goddess of the harvest. When Hades took her daughter she stopped everything growing until she got her back.
+~ Ceres
+y12-gr 8.2
+y13-uw 2-2.4
+= zeus | Zeus | 3 1 4.92 | King of the gods | god
+: King of the gods, and god of the sky and of justice. He also had many children with mortal women. Helen, Herakles, Perseus and Dionysus are four of them.
+~ Jupiter, Jove
+y12-gr 1.3
+y11-cm 1-8.1
+y12-il 7-1.1
+= hera | Hera | 8 1 | Marriage | god
+: Queen of the gods, and both sister and wife of Zeus. She hates Troy because Paris did not choose her, and she looks after Jason because Pelias left her out.
+~ Juno
+y12-il 7-1.1
+y11-ar 3-1.3
+y13-vi 1-1.4
+= hestia | Hestia | 9.08 1 | The hearth | god
+: Goddess of the hearth. She never married, and there are hardly any stories about her. In Rome she is Vesta.
+~ Vesta
+y12-gr 9.1
+y11-rr 7.2
+= medusa | Medusa | 0 2 | Gorgon | mortal
+: The only one of the three Gorgon sisters who could die. Perseus cut off her head, and her children by Poseidon jumped out of her neck.
+~ Gorgon
+y13-me 1.5
+y13-id-ovid 3-2.5
+= pegasus | Pegasus | 0 3 | Winged horse | hero
+: The flying horse who came out of Medusa’s neck. His brother is Chrysaor.
+~ Chrysaor
+y13-me 1.5
+= persephone | Persephone | 1.5 2 | Queen of the dead | god
+: Hades carried her off while she was picking flowers. She spends a third of each year with him, and the rest with her mother.
+~ Kore, Proserpina
+y12-gr 8.2
+y13-uw 2-2.6
+= metis | Metis | 3 2 | Cunning | god
+: Goddess of clever thinking, and Zeus’ first wife. He swallowed her so that she could never have a son stronger than him.
+y11-cm 1-8.1
+= leto | Leto | 4.5 2 | Mother of twins | god
+: Niobe boasted that she had more children than Leto, so Leto’s twins shot all of Niobe’s children.
+~ Latona
+pots 6-3/#gods
+y12-il 1-1.2
+= maia | Maia | 6 2 | Mountain nymph | god
+: A daughter of Atlas, who lived in a cave and had Hermes there.
+= semele | Semele | 7 2 | Princess of Thebes | mortal
+: A mortal woman. Hera tricked her into asking to see Zeus as he really is, and she burned up. Zeus sewed her baby into his thigh until he was ready to be born.
+y13-id-ovid 2-5.8
+y13-uw 3-3.2
+= athena | Athena | 3 3 | Wisdom and war | god
+: Goddess of wisdom, crafts and clever fighting, who came out of Zeus’ head. She looks after Athens and Odysseus.
+~ Minerva, Pallas
+y11-cm 1-8.1
+y12-gr 6.2
+y13-ot 1-2.3
+= artemis | Artemis | 4 3 | Hunting | god
+: Goddess of hunting, wild animals and girls growing up. Agamemnon killed her deer, and she made him pay for it with his daughter.
+~ Diana
+y12-gr 6.5
+y11-gm 3-1.1
+= apollo | Apollo | 5 3 | Prophecy and music | god
+: Artemis’ twin. God of music, archery, plague and prophecy. He fights for Troy in the Iliad.
+~ Phoebus
+y12-il 1-1.2
+y12-gr 5.6
+y11-ar 2-2.4
+= hermes | Hermes | 6 3 | Messenger | god
+: The gods’ messenger, and god of travellers, merchants and thieves. He also leads the dead to the underworld.
+~ Mercury
+y13-ot 2-1.3
+y12-gr 5.4
+= dionysus | Dionysus | 7 3 | Wine and theatre | god
+: God of wine and theatre, and the only Olympian with a mortal mother. In the Bacchae he destroys his own cousin, Pentheus.
+~ Dionysos, Bacchus
+y11-gm 3-8.1
+y12-gr 6.4
+y13-id-ovid 2-5.8
+= hephaestus | Hephaestus | 8 3 | Fire and metal | god
+: The blacksmith god, born lame and thrown out of Olympus. He made Pandora and the shield of Achilles.
+! In Hesiod, Hera has him on her own, to get back at Zeus for having Athena without her.
+~ Hephaistos, Vulcan
+pots 3-4/#myth
+y12-il 8-1.1
+y11-cm 1-6.2
+= ares | Ares | 9.08 3 | War | god
+: God of war at its bloodiest. In the Iliad he is wounded by a mortal, Diomedes, and runs to Zeus to complain.
+~ Mars
+y12-il 5-1.6
+= aphrodite | Aphrodite | 8.54 4 | Love and beauty | god
+: Goddess of love. She is married to Hephaestus and in love with Ares. She was born from the foam around the parts cut off Ouranos: see her on the first tree.
+! In the Iliad she is the daughter of Zeus and Dione, and Hephaestus has a different wife, Charis.
+~ Venus, Kypris
+y12-gr 1.1
+y12-il 5-1.4
+y11-ar 3-1.4
+= eros | Eros | 8.54 5 | Love | god
+: In the Argonautika he is a cheeky boy who cheats at knucklebones, and his mother has to bribe him to shoot Medea.
+! In Hesiod he is much older than Aphrodite: he is there at the very start of the world.
+~ Cupid
+y11-ar 3-1.5
+y11-ar 3-2.2
+y11-cm 1-3.1
++ khronos & rhea > poseidon, hades, demeter, zeus, hera, hestia
++ demeter & zeus > persephone
++ hades & persephone
++ poseidon & medusa > pegasus
++ zeus & metis > athena
++ zeus & leto > artemis, apollo
++ zeus & maia > hermes
++ zeus & semele > dionysus
++ zeus & hera > hephaestus, ares
++ hephaestus & aphrodite
++ ares & aphrodite | dash note=lovers
++ aphrodite > eros | dash note=in the Argonautika
+
+@ atreus | The house of Atreus | The most cursed family in Greek myth. Every generation kills someone in the family, until Orestes is put on trial.
+= zeus | Zeus | 2.5 0 | King of the gods | god
+: Father of Tantalus, and so the great-great-grandfather of Agamemnon.
+~ Jupiter
+y12-gr 1.3
+= tantalus | Tantalus | 2.5 1 | Cooked his son | hero
+: He cooked his son Pelops and served him to the gods, to see if they would notice. In the underworld he is always hungry and thirsty, with food and water just out of reach.
+! Homer describes the punishment but never says what the crime was.
+~ Tantalos
+y13-uw 2-1.9
+y13-id-greece 2-6.5
+= niobe | Niobe | 1 2 | Boasted too much | mortal
+: She said she was better than the goddess Leto because she had more children. Apollo and Artemis shot every one of them.
+pots 6-3/#gods
+y12-il 9-1.7
+= pelops | Pelops | 2.5 2 | Brought back to life | mortal
+: The gods put him back together, with a shoulder made of ivory. He won Hippodamia in a chariot race by cheating, and then killed the man who had helped him. The Peloponnese is named after him.
+y13-uw 2-1.9
+= hippodamia | Hippodamia | 3.5 2 | Won in a race | mortal
+: Her father raced every man who wanted to marry her, and killed the ones who lost.
+= thyestes | Thyestes | 1 3 | Atreus’ brother | mortal
+: He slept with his brother’s wife. Atreus took revenge by feeding him his own sons at a feast, and Thyestes cursed the family.
+! In the Iliad there is no feud at all. Atreus leaves his royal sceptre to Thyestes, who leaves it to Agamemnon.
+= atreus | Atreus | 2.5 3 | King of Mycenae | mortal
+: The king the family is named after. Homer calls Agamemnon and Menelaus “the sons of Atreus” again and again.
+! Some writers put a man called Pleisthenes in between, as the brothers’ real father.
+y12-il 1-0.1
+y11-gm 3-1.4
+y13-id-greece 1-3.4
+= aerope | Aerope | 3.5 3 | Atreus’ wife | mortal
+: A princess from Crete. She had an affair with her husband’s brother, Thyestes.
+= tyndareus | Tyndareus | 6 3 | King of Sparta | mortal
+: Helen’s father on earth. He made all the men who wanted Helen swear to protect whoever she married, and that is how all of Greece ended up at Troy.
+~ Tyndareos
+y13-id-greece 5-2.3
+y13-ot 0-2.3
+= leda | Leda | 7 3 | Queen of Sparta | mortal
+: Zeus came to her as a swan. Helen is his daughter, and Clytemnestra is her husband’s.
+y13-ot 0-2.3
+y13-me 1.3
+pots 4-3/#oikos
+= zeus*2 | Zeus | 8 3 | King of the gods | god
+: Father of Helen, whose mother is Leda.
+y13-me 1.3
+= aegisthus | Aegisthus | 1 4 | Took the throne | mortal
+: Clytemnestra’s lover, and Agamemnon’s cousin. He was the son Thyestes needed for his revenge. He helped to kill Agamemnon, and ruled until Orestes came home.
+! In the Odyssey, Aegisthus is the main killer. In Aeschylus it is Clytemnestra.
+~ Aigisthos
+y11-gm 3-1.2
+y13-ot 1-2.2
+y13-ot 3-3.5
+= clytemnestra | Clytemnestra | 2 4 | Queen of Mycenae | mortal
+: She ruled for ten years while Agamemnon was at Troy. She killed him when he came home, because he had sacrificed their daughter Iphigenia.
+! In one version Agamemnon had killed her first husband, another Tantalus, and their baby, and taken her as a prize.
+~ Klytaimestra, Klytemnestra
+y11-gm 3-1.2
+y11-gm 3-2.1
+y11-gm 3-3.6
+y13-ot 0-2.3
+= agamemnon | Agamemnon | 3 4 | Led the Greeks | mortal
+: Leader of the Greek army at Troy. He sacrificed his daughter to get a wind for his ships, and his wife killed him when he came home.
+y11-gm 3-1.1
+y12-il 1-0.4
+y13-ot 3-3.5
+y13-id-greece 4-5.14
+= cassandra | Cassandra | 4 4 | Trojan princess | mortal
+: Agamemnon’s prize from Troy. She could see the future, but nobody ever believed her. Clytemnestra killed her along with him.
+y11-gm 3-2.4
+y13-ot 3-3.5
+= menelaus | Menelaus | 5 4 | King of Sparta | mortal
+: Agamemnon’s brother and Helen’s husband. The war was fought to get his wife back.
+~ Menelaos
+y12-il 3-1.2
+y13-ot 1-4.1
+= helen | Helen | 6 4 | Face of the war | hero
+: The most beautiful woman in the world. She left Menelaus, or was taken, and Paris brought her to Troy. By the Odyssey she is home again in Sparta.
+y12-il 10-1.2
+y13-ot 1-4.7
+pots 5-6/#helen
+y13-me 1.3
+= castor | Castor | 7 4 | Horse tamer | mortal
+: One of the famous twins, the Dioscuri. Castor was the one who could die.
+! In the Odyssey both twins are sons of Tyndareus, and the Ancient Greece pages say the same.
+~ Kastor, Dioscuri
+y13-id-greece 5-2.3
+pots 4-3/#oikos
+= pollux | Pollux | 8 4 | Boxer | hero
+: The other twin, and the best boxer on the Argo. When Castor died he shared his own immortality with him.
+! In the Odyssey both twins are sons of Tyndareus.
+~ Polydeukes, Polydeuces, Dioscuri
+y11-ar 2-1.3
+y13-id-greece 5-2.3
+= iphigenia | Iphigenia | 0.5 5 | Sacrificed | mortal
+: Agamemnon told her she was going to be married to Achilles. Instead she was sacrificed to Artemis so that the ships could sail.
+! In some versions Artemis swaps her for a deer at the last moment and saves her.
+~ Iphigeneia
+y11-gm 3-1.1
+y13-id-greece 4-5.14
+= electra | Electra | 1.5 5 | Waited for revenge | mortal
+: She hated her mother for killing her father, and helped Orestes to take revenge.
+y12-gr 9.4
+= chrysothemis | Chryso- themis | 2.5 5 | The quiet sister | mortal
+: In Sophocles’ play she tells Electra to give in and stay safe.
+~ Chrysothemis
+! Homer names Agamemnon’s daughters as Chrysothemis, Laodice and Iphianassa. He never mentions the sacrifice.
+= orestes | Orestes | 3.5 5 | Killed his mother | mortal
+: He killed his mother to avenge his father. The Furies hunted him until Athena’s jury in Athens let him go. That ended the curse.
+y13-id-plato 1-5.2
+y13-id-plato 1-5.4
+y13-id-greece 4-5.14
+y13-ot 1-2.8
+= hermione | Hermione | 5 5 | Helen’s daughter | mortal
+: Helen left her behind when she went to Troy. She was first given to Achilles’ son Neoptolemus, and later married her cousin Orestes.
+y13-ot 0-2.21
+y12-il 10-1.4
+= tisamenus | Tisamenus | 4.25 6 | Last king | mortal
+: Their son ruled Sparta and Argos, until the descendants of Herakles came back and took the kingdom.
+y13-id-greece 5-2.3
++ zeus > tantalus
++ tantalus > niobe, pelops
++ pelops & hippodamia > thyestes, atreus
++ atreus & aerope > agamemnon, menelaus
++ thyestes > aegisthus
++ tyndareus & leda > clytemnestra, castor | blue high
++ leda & zeus*2 > helen, pollux | green
++ aegisthus & clytemnestra | dash note=lovers
++ clytemnestra & agamemnon > iphigenia, electra, chrysothemis, orestes
++ agamemnon & cassandra | dash note=his captive
++ menelaus & helen > hermione
++ orestes & hermione > tisamenus
+
+@ troy | The royal family of Troy | From Zeus to Priam’s children, and on through Aeneas to the first Romans.
+= zeus | Zeus | 0.5 0 | King of the gods | god
+: Father of Dardanus, so all of Troy’s kings come from him. Juno hates the Trojans partly because of this.
+~ Jupiter
+y13-vi 1-1.4
+= dardanus | Dardanus | 2 0 | First of the family | hero
+: He settled near Mount Ida. Troy’s people are often called Dardanians after him.
+y13-vi 1-1.4
+= erichthonius | Erichthonius | 3.5 0 | Rich in horses | mortal
+: Homer says he was the richest man alive, with three thousand horses.
+= tros | Tros | 5 0 | Named the Trojans | mortal
+: The Trojans are named after him. His three sons are where the family splits.
+= ilus | Ilus | 3 1 | Built Troy | mortal
+: He built the city, and its other name comes from him: Ilion. That is why Homer’s poem is called the Iliad.
+= ganymede | Ganymede | 5 1 | Zeus’ cup-bearer | mortal
+: So good-looking that Zeus took him to Olympus to pour the wine. It is another reason that Juno hates Troy.
+pots 5-5/#gods
+y13-vi 1-1.4
+y11-ar 3-1.5
+= assaracus | Assaracus | 7 1 | Aeneas’ side | mortal
+: His side of the family did not get the throne, but it is the one that survived.
+= laomedon | Laomedon | 3 2 | Broke his word | mortal
+: Apollo and Poseidon worked for him, and Poseidon built the city wall. He refused to pay them.
+= capys | Capys | 7 2 | Aeneas’ grandfather | mortal
+: Not much more than a name in Homer, but he links Aeneas to the kings of Troy.
+= eos | Eos | 0 3 | Dawn | god
+: Goddess of dawn. She asked Zeus to make Tithonus live for ever, and forgot to ask that he would stay young.
+~ Aurora, Dawn
+pots 5-5/#gods
+y13-ot 0-2.19
+= tithonus | Tithonus | 1 3 | Never died | mortal
+: Priam’s brother. He got older and older, and could not die.
+y13-ot 0-2.19
+= priam | Priam | 3 3 | King of Troy | mortal
+: The old king with fifty sons. He goes alone to Achilles to ask for Hector’s body. Achilles’ son Neoptolemus kills him at an altar when Troy falls.
+y12-il 9-1.7
+y13-vi 4-1.3
+y13-al 1-2.5
+= hecuba | Hecuba | 4 3 | Queen of Troy | mortal
+: Priam’s wife. She loses nearly all of her children, and is given to Odysseus as a slave.
+~ Hekabe, Hecabe
+pots 5-3/#hector
+y13-vi 4-1.5
+y13-ot 0-2.25
+= anchises | Anchises | 7 3 | Carried from Troy | mortal
+: Aeneas’ lame old father. Aeneas carries him out of the burning city, and meets his ghost in the underworld.
+y13-vi 1-2.9
+y13-vi 2-2.11
+y13-ot 3-3i.1
+= aphrodite | Aphrodite | 8 3 | Venus in Rome | god
+: She promised Helen to Paris, so she started the war. She protects her son Aeneas all the way to Italy.
+~ Venus
+y13-vi 1-1.8
+y12-il 7-2.2
+= memnon | Memnon | 0 4 | King of Ethiopia | hero
+: He brought an army to help his uncle Priam. Achilles killed him. He is not the Memnon of Rhodes who fought Alexander.
+y13-ot 0-2.19
+pots 5-5/#gods
+= andromache | Andromache | 1 4 | Hector’s wife | mortal
+: Achilles killed her father and brothers, and then her husband. After the war she is a slave in Greece, and she ends up with Hector’s brother Helenus.
+y12-il 10-1.6
+y12-il 4-1.2
+y13-vi 1-3.5
+= hector | Hector | 2 4 | Troy’s defender | mortal
+: Priam’s eldest son and the best of the Trojans. Achilles kills him to avenge Patroclus.
+~ Hektor
+y12-il 4-1.1
+y12-il 8-1.10
+pots 5-3/#hector
+y13-vi 1-2.6
+= paris | Paris | 3 4 | Took Helen | mortal
+: He chose Aphrodite as the most beautiful goddess, and Helen was his prize. He is also called Alexander.
+~ Alexandros
+y12-il 3-1.1
+y13-ot 0-2.2
+pots 5-6/#helen
+= helen | Helen | 4 4 | From Sparta | hero
+: Menelaus’ wife, who came to Troy with Paris. After Paris died she was married to his brother Deiphobus.
+y12-il 10-1.2
+y13-ot 0-2.3
+= creusa | Creusa | 6 4 | Lost in the fire | mortal
+: She disappears on the night Troy falls. Her ghost tells Aeneas to go on without her.
+y13-vi 1-2.9
+y13-vi 1-2.10
+= aeneas | Aeneas | 7 4 | Founder of Rome | hero
+: He escapes from Troy and leads the survivors to Italy. The Romans traced their history back to him.
+y13-vi 1-1.11
+y13-vi 1-2.9
+y12-il 5-1.5
+y13-uw 3-2.12
+= lavinia | Lavinia | 8 4 | Italian princess | mortal
+: Daughter of King Latinus. She was going to marry Turnus, and Aeneas fights him for her.
+y13-vi 2-3.4
+y13-vi 3-4.2
+= astyanax | Astyanax | 1 5 | Hector’s baby | mortal
+: He cried when he saw his father’s helmet. The Greeks threw him from the walls so that he could never take revenge.
+~ Scamandrius
+y12-il 4-1.2
+y12-il 10-1.7
+y13-ot 0-2.25
+= deiphobus | Deiphobus | 2 5 | Married Helen last | mortal
+: Athena pretends to be him, to trick Hector into facing Achilles. Aeneas meets his mutilated ghost in the underworld.
+y12-il 8-1.10
+y13-ot 3-3i.4
+= helenus | Helenus | 3 5 | Prophet | mortal
+: He can see the future. He survives, marries Andromache, and tells Aeneas the way to Italy.
+y13-vi 1-3.5
+y13-ot 3-4i.2
+= cassandra | Cassandra | 4 5 | Never believed | mortal
+: She warned the Trojans about the horse. Apollo had made sure that nobody would believe her. Agamemnon took her home with him.
+y11-gm 3-2.4
+y13-ot 0-2.25
+= polyxena | Polyxena | 5 5 | Sacrificed | mortal
+: The ghost of Achilles asked for a share of the prisoners, so the Greeks killed her at his tomb.
+y13-uw 1-3.4
+pots path2-3/#compare
+= polydorus | Polydorus | 6 5 | Killed for gold | mortal
+: The youngest son, sent away to Thrace to be safe. The king there killed him for his gold, and his ghost speaks to Aeneas from a bush.
+! In the Iliad he has a different mother, Laothoe, and Achilles kills him in the battle.
+y13-vi 1-3.2
+y13-uw 4-3.10
+= ascanius | Ascanius | 7 5 | Also called Iulus | mortal
+: Aeneas’ son. The family of Julius Caesar took their name, the Julii, from his other name, Iulus.
+~ Iulus, Ilus
+y13-vi 1-2.9
+y13-vi 1-1.9
+y13-vi 3-1.10
+= silvius | Silvius | 8 5 | Kings of Alba | mortal
+: The son of Aeneas’ old age. After him came three hundred years of kings at Alba Longa.
+! The historian Livy makes him the son of Ascanius.
+y13-vi 2-2.11
+y13-vi 4-2.2
+= caesar | Julius Caesar | 6.4 6 | Dictator | mortal
+: He put Venus and Aeneas on his coins, to remind everyone that he came from a goddess.
+~ Caesar
+y13-vi 0-1.6
+y12-dr 1-4.1
+= rhea-silvia | Rhea Silvia | 8 6 | Priestess | mortal
+: A princess of Alba Longa and a priestess who was not allowed to have children. Mars had other ideas.
+~ Ilia
+y13-vi 0-1.5
+= mars | Mars | 9.08 6 | God of war | god
+: The Roman god of war, and father of the twins.
+~ Ares
+y13-vi 0-1.5
+y11-rr 5.9
+= augustus | Augustus | 6.4 7 | First emperor | mortal
+: Caesar’s great-nephew, adopted as his son in his will. Virgil’s poem makes him the man that all of this history was leading to.
+~ Octavian
+y13-vi 0-2.3
+y12-dr 2-4.1
+y13-vi 1-1.9
+= romulus | Romulus | 8 7 | Founded Rome | hero
+: He and his twin were left to drown in the Tiber, and a she-wolf fed them. He killed Remus and named the city after himself.
+y13-vi 0-1.5
+y11-rr 6.2
+= remus | Remus | 9.08 7 | Romulus’ twin | hero
+: He lost the contest to choose where the city would be, and his brother killed him.
+y13-vi 0-1.5
+y11-rr 6.2
++ zeus > dardanus
++ dardanus > erichthonius
++ erichthonius > tros
++ tros > ilus, ganymede, assaracus
++ ilus > laomedon
++ assaracus > capys
++ capys > anchises
++ laomedon > tithonus, priam
++ eos & tithonus > memnon
++ priam & hecuba > hector, paris, creusa
++ priam & hecuba > deiphobus, helenus, cassandra, polyxena, polydorus | via 5.46
++ anchises & aphrodite > aeneas | blue
++ andromache & hector > astyanax
++ paris & helen
++ creusa & aeneas > ascanius | blue
++ aeneas & lavinia > silvius | blue
++ ascanius > caesar | blue dash note=many generations later, so the family said
++ silvius > rhea-silvia | blue dash note=many generations later
++ rhea-silvia & mars > romulus, remus | blue
++ caesar > augustus | blue dash note=adopted
+
+@ alexander | Alexander’s family | The royal house of Macedon. Philip had seven wives; the five with children are here.
+= herakles | Herakles | 1.5 0 | Claimed ancestor | hero
+: The kings of Macedon said they came from Herakles, a son of Zeus. Alexander put him on his coins.
+~ Heracles, Hercules
+y13-al 0-6.2
+y13-al 0-6.3
+= achilles | Achilles | 7.5 0 | Claimed ancestor | hero
+: The royal family of Epirus said they came from Achilles, through his son Neoptolemus. Alexander kept the Iliad with him, and wanted to be another Achilles.
+y13-al 0-6.11
+y13-al 1-2.3
+y13-al 1-2.11
+= amyntas | Amyntas III | 1 1 | King of Macedon | mortal
+: Philip’s father. His kingdom was weak, and his neighbours kept invading it.
+= eurydice | Eurydice | 2 1 | Philip’s mother | mortal
+: Alexander’s grandmother. All three of her sons became king.
+= neoptolemus | Neoptolemus | 7.5 1 | King of Epirus | mortal
+: Olympias’ father. He was named after the son of Achilles, whom his family claimed as an ancestor.
+= alexander-ii | Alexander II | 0 2 | King for two years | mortal
+: Philip’s eldest brother. He was murdered in about 368 BCE.
+= perdiccas | Perdiccas III | 1 2 | King of Macedon | mortal
+: Philip’s other brother. He was killed fighting the Illyrians in 359 BCE, with more than 4,000 of his men. Alexander’s general Perdiccas is a different man.
+y13-al 0-3.2
+= amyntas-iv | Amyntas IV | 0.5 3 | The baby king | mortal
+: He was a small child when his father died, so his uncle Philip ruled for him and then took the throne. Alexander had him killed soon after becoming king.
+y13-al 0-3.2
+= philip | Philip II | 2 2 4.6 | King of Macedon, 359–336 BCE | mortal
+: He turned a weak kingdom into the strongest in Greece, and was murdered at his daughter’s wedding. He married seven times, mostly to make alliances. Phila and Meda had no children that we know of.
+~ Phila, Meda
+y13-al 0-3.2
+y13-al 0-7.4
+y13-al 0-7.10
+= audata | Audata | 2 3 | From Illyria | mortal
+: An Illyrian princess, probably Philip’s first wife.
+= philinna | Philinna | 3 3 | From Thessaly | mortal
+: From Larissa in Thessaly. Some ancient writers called her a dancing girl, but she was more likely from an important family.
+= nicesipolis | Nicesipolis | 4 3 | From Thessaly | mortal
+: From Pherae in Thessaly. She died soon after her daughter was born.
+= cleopatra-w | Cleopatra | 5 3 | From Macedon | mortal
+: The last wife, and a Macedonian. At the wedding her uncle Attalus prayed for a “legitimate” heir, and Alexander threw a cup at him. Our sources blame Olympias for her death.
+~ Attalus, Cleopatra Eurydice
+y13-al 0-7.7
+y13-al 1-1.2
+= olympias | Olympias | 6.2 3 1.1 | Princess of Epirus | mortal
+: Alexander’s mother. Some ancient writers thought that she was behind Philip’s murder. She was killed in 316 BCE, in the wars after Alexander died.
+y13-al 0-6.2
+y13-al 0-7.13
+y13-al 0-7.15
+= cynane | Cynane | 2 4 | Trained to fight | mortal
+: Alexander’s half-sister, who fought in battles like her mother’s people. She was married to Amyntas IV.
+= arrhidaeus | Philip Arrhidaeus | 3 4 | King later | mortal
+: Alexander’s half-brother. He had a disability, so he was never seen as a rival, and other people ruled for him when he became Philip III. Olympias had him killed in 317 BCE.
+~ Philip III
+y13-al 0-7.8
+= thessalonike | Thessa- lonike | 4 4 | Named a city | mortal
+: She married Cassander, who made himself king of Macedon after Alexander. He named the city of Thessaloniki after her.
+~ Thessalonike, Thessalonica, Cassander
+= europa | Europa | 5 4 | Killed as a baby | mortal
+: She was only a few weeks or months old when Philip died. She and her mother were killed soon after.
+! Justin says there was also a son called Caranus. He is the only writer who does, so Caranus may never have existed.
+~ Caranus
+y13-al 1-1.2
+y13-al 1-1.4
+= cleopatra | Cleopatra | 7.5 4 | Alexander’s sister | mortal
+: Alexander’s only full sister. Her wedding to her own uncle is where Philip was killed.
+y13-al 0-7.13
+y13-al 0-7.4
+= alexander-e | Alexander of Epirus | 8.5 4 | King of Epirus | mortal
+: Olympias’ brother. He married his niece Cleopatra, which meant that Philip no longer needed Olympias.
+y13-al 0-7.13
+= alexander | Alexander the Great | 2.5 5 4.4 | King of Macedon, 336–323 BCE | mortal
+: He became king at twenty and conquered the Persian Empire. He died in Babylon at thirty-two, and left no heir who was old enough to rule.
+~ Alexander III
+y13-al 0-6.2
+y13-al 1-1.2
+y13-al 4-6.5
+= darius | Darius III | 8 5 | King of Persia | mortal
+: The last of his family to rule Persia. Alexander beat him at Issus and Gaugamela, and then married his daughter.
+~ Dareius
+y13-al 2-2.7
+y13-al 3-1.2
+= barsine | Barsine | 2.5 6 | Not his wife | mortal
+: The daughter of a Persian noble, Artabazus, and the widow of Memnon of Rhodes. She had a relationship with Alexander, but they never married. Do not mix her up with Stateira, who was also called Barsine.
+= roxane | Roxane | 3.8 6 | From Bactria | mortal
+: His first wife, whom he married in 327 BCE. When he died she was pregnant. Plutarch says that she had Stateira killed.
+~ Roxana, Rhoxane
+y13-al 4-6.5
+= parysatis | Parysatis | 5.1 6 | Persian princess | mortal
+: Daughter of an earlier king, Artaxerxes III. Alexander married her and Stateira at Susa in 324 BCE.
+~ Artaxerxes
+y13-al 4-4.4
+y13-al 4-4.5
+= stateira | Stateira | 6.55 6 | Persian princess | mortal
+: Darius’ eldest daughter. She was captured after Issus, and Alexander married her at Susa in 324 BCE. Some writers call her Barsine.
+~ Barsine
+y13-al 4-4.4
+y13-al 4-4.9
+= drypetis | Drypetis | 7.55 6 | Persian princess | mortal
+: Stateira’s sister. She was married to Hephaestion, so that his children and Alexander’s would be cousins.
+y13-al 4-4.4
+= hephaestion | Hephaestion | 8.55 6 | Closest friend | mortal
+: Alexander’s closest friend. He died a few months after the weddings, and Alexander was wild with grief.
+y13-al 4-5.6
+y13-al 1-2.5
+= heracles-b | Heracles | 2.5 7 | Another son? | mortal
+: He was put forward as a king when he was about seventeen, and then murdered. Not everyone believes that he really was Alexander’s son.
+= alexander-iv | Alexander IV | 3.8 7 | Born a king | mortal
+: Born after his father’s death, and made king as a baby. Cassander had him and Roxane killed in about 310 BCE. That was the end of the family.
+~ Cassander
++ herakles > amyntas | dash note=claimed
++ achilles > neoptolemus | dash note=claimed
++ amyntas & eurydice > alexander-ii, perdiccas, philip
++ perdiccas > amyntas-iv
++ neoptolemus > olympias, alexander-e | blue
++ philip & audata > cynane
++ philip & philinna > arrhidaeus
++ philip & nicesipolis > thessalonike
++ philip & cleopatra-w > europa
++ philip & olympias > alexander, cleopatra
++ cleopatra & alexander-e
++ alexander & barsine > heracles-b | dash note=not certain
++ alexander & roxane > alexander-iv
++ alexander & parysatis
++ alexander & stateira
++ darius > stateira, drypetis | blue
++ drypetis & hephaestion

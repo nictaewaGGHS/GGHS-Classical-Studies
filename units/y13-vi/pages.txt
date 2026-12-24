@@ -16,6 +16,8 @@
 @endpage
 @notes
 @jar Is the Aeneid propaganda for Augustus? ;; Why does Aeneas leave Dido? ;; Why is Juno angry with the Trojans? ;; What happens to Laocoön? ;; Why does Aeneas go down to the underworld? ;; Who is Camilla?
+@tree 1.1 | troy/aeneas | How Aeneas fits into the royal family of Troy, and how the Romans fit in after him.
+@tree 2.2 | troy/anchises | See the family that Anchises is showing his son.
 @same duty / pietas / piety / pious
 @same Vergil / Virgil
 @same Trojan horse / wooden horse

@@ -15,6 +15,7 @@
 @endpage
 @notes
 @jar What did the Greeks bury with the dead? ;; What happens to Achilles in the underworld? ;; What was life like in Elysium? ;; Who is Charon? ;; How did Orpheus lose Eurydice? ;; What is Tartarus like?
+@tree 1.1 | olympians/hades | How Hades is related to Zeus, Poseidon and Persephone.
 @same ferryman / Charon / boatman
 @same Hades / underworld / the house of Hades
 @same Persephone / Kore / Proserpina

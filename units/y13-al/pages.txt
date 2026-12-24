@@ -17,6 +17,9 @@
 @endpage
 @notes
 @jar Who was behind the murder of Philip? ;; Why did Alexander destroy Thebes? ;; Why did Alexander burn Persepolis? ;; What happened at the Siwah oasis? ;; What was proskynesis? ;; Why did Alexander’s men mutiny?
+@tree 0.6 | alexander/alexander | Alexander’s family, from the heroes he claimed as ancestors to the son he never met.
+@tree 0.7 | alexander/philip | Philip’s wives and children. Click them to see who gained when he died.
+@tree 4.4 | alexander/stateira | See how the weddings at Susa joined Alexander to the Persian royal family.
 @same bowing / proskynesis / prostration
 @same mutiny / mutinied / refused to go on / Hyphasis / Opis
 @same Clitus / Cleitus / Cleitus the Black

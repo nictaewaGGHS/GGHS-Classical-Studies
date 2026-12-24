@@ -1,0 +1,47 @@
+/* The family trees (trees/index.html) */
+main{max-width:1330px;padding-top:14px}
+.tools{display:flex;justify-content:space-between;align-items:flex-end;gap:10px 40px;flex-wrap:wrap;margin:0 0 14px}
+.tools>div:first-child{flex:1 1 560px}.tools h2{margin:0;font:400 32px/1.2 Georgia,serif}.tools p{margin:4px 0 0}
+.find{position:relative}.find label{font-weight:700;margin-right:8px}
+.find input{font:18px Arial,sans-serif;padding:9px 12px;width:260px;max-width:100%;border:2px solid #7a6a5a;border-radius:10px;background:#fff;color:#140e0b;box-sizing:border-box}
+#found{position:absolute;right:0;top:calc(100% + 4px);z-index:6;width:330px;max-width:90vw;max-height:340px;overflow:auto;background:#fffaf2;border:3px solid #140e0b;border-radius:12px;padding:6px 14px;box-sizing:border-box}
+#found button{display:block;width:100%;text-align:left;font:18px/1.35 Arial,sans-serif;padding:8px 4px;border:0;border-top:1px solid #e3d6c2;background:none;color:#140e0b;cursor:pointer}#found button:first-child{border-top:0}
+#found button:hover{background:#f0e6d4}#found small{display:block;font-size:15px;color:#5a4636}#found p{margin:8px 4px}
+.wood{position:relative}
+.scroll{overflow-x:auto;background:#fffaf2;border:3px solid #140e0b;border-radius:14px}
+.stage{position:relative;margin:0 auto}
+.stage svg{position:absolute;left:0;top:0}
+.kid,.wed{fill:none;stroke-linejoin:round;stroke:#5a4636;stroke-width:2.5}
+.kid.blue{stroke:#24617e}.kid.green{stroke:#4f7a2c}
+.wed{stroke:#cf7a3c;stroke-width:7}.wed2{fill:none;stroke:#fffaf2;stroke-width:2.4}
+.kid.dash{stroke-dasharray:7 6}.wed.dash{stroke-width:5;stroke-dasharray:4 3}
+.per{position:absolute;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:4px 5px;border:2.5px solid #140e0b;border-radius:10px;background:#fff;color:#140e0b;font:700 17px/1.12 Arial,sans-serif;text-align:center;cursor:pointer}
+.per small{font:400 14px/1.15 Arial,sans-serif}
+.per.god{background:#140e0b;color:#fffaf2}.per.hero{background:linear-gradient(#140e0b 0 9px,#fff 9px);padding-top:11px}.per.group{background:#f0d9b5}
+.per.big{font:400 25px/1.1 Georgia,serif}.per.big small{font-size:15px}
+.per:hover{border-color:#cf7a3c;box-shadow:0 0 0 3px #cf7a3c}
+.per:focus-visible{outline:4px solid #cf7a3c;outline-offset:2px}
+.picked .per:not(.on):not(.near){opacity:.38}.picked .per:not(.on):hover{opacity:1}
+.per.on{border-color:#cf7a3c;box-shadow:0 0 0 4px #cf7a3c}
+.picked .kid,.picked .wed{opacity:.22}.picked .kid.lit,.picked .wed.lit{opacity:1}.picked .kid.lit{stroke-width:4}
+.pop{position:absolute;z-index:5;width:440px;max-width:calc(100% - 12px);overflow:auto;box-sizing:border-box;padding:14px 18px 16px;background:#fffaf2;border:3px solid #140e0b;border-radius:14px;box-shadow:0 6px 20px rgba(20,14,11,.35);font-size:18px;line-height:1.42}
+.pop:focus{outline:none}
+.pop h3{margin:0 34px 0 0;font:400 28px/1.15 Georgia,serif}.pop p{margin:7px 0 0}
+.pop .cap{margin:2px 0 0;font-size:16px;color:#5a4636}
+.pop .alt{margin-top:10px;padding:8px 12px;border:2px dashed #7a6a5a;border-radius:10px;font-size:17px}.pop .alt b{display:block}
+.pop dl{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:12px 0 0;padding-top:10px;border-top:1px solid #d9c9b0;font-size:17px}
+.pop dt{font-weight:700}.pop dd{margin:0}
+.pop dd button{font:17px/1.3 Arial,sans-serif;padding:0;border:0;background:none;color:#8a4a1a;text-decoration:underline;cursor:pointer}.pop dd button:hover{color:#140e0b}
+.pop .read{margin-top:12px;padding-top:10px;border-top:1px solid #d9c9b0;font-size:17px}
+.pop .read a{display:block;margin-top:5px;color:#8a4a1a}
+.pop .x{position:absolute;right:6px;top:6px;width:38px;height:38px;border:0;border-radius:8px;background:none;font:700 26px/1 Arial,sans-serif;color:#140e0b;cursor:pointer}.pop .x:hover{background:#f0e6d4}
+.pop button:focus-visible,.pop a:focus-visible,#found button:focus-visible{outline:3px solid #cf7a3c;outline-offset:1px}
+.key{display:flex;flex-wrap:wrap;gap:8px 26px;margin:14px 2px 0;font-size:16px}
+.key span{display:inline-flex;align-items:center;gap:8px}
+.key i{width:30px;height:20px;box-sizing:border-box;border:2.5px solid #140e0b;border-radius:5px;background:#fff}.key i.god{background:#140e0b}.key i.hero{background:linear-gradient(#140e0b 0 6px,#fff 6px)}.key i.group{background:#f0d9b5}
+.key svg{flex:none}
+@media (max-width:760px){
+  .find,.find input{width:100%}#found{left:0;right:auto;width:100%;max-width:none}
+  .pop{position:fixed;left:0!important;right:0;top:auto!important;bottom:0;width:auto;max-width:none;max-height:58vh!important;border-radius:16px 16px 0 0;z-index:20}
+}
+@media print{.tabs,.find,.pop,header.top{display:none!important}}

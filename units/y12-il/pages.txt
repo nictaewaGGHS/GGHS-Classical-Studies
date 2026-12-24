@@ -16,6 +16,8 @@
 @endpage
 @notes
 @jar Why is Achilles so angry? ;; What is the difference between timē and kleos? ;; Why does Hector go out to fight Achilles? ;; What does Sarpedon say about why heroes fight? ;; How does Priam get Hector’s body back? ;; Is Helen to blame for the war?
+@tree 1.0 | atreus/agamemnon | See who Agamemnon and Menelaus are, and why everyone calls them the sons of Atreus.
+@tree 4.1 | troy/hector | Hector, his brothers and sisters, and the rest of Priam’s family.
 @same honour / time / timê / respect
 @same glory / fame / kleos
 @same anger / wrath / rage / menis / angry

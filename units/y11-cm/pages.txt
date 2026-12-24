@@ -14,6 +14,8 @@
 @endpage
 @notes
 @jar Why did Khronos swallow his children? ;; How did Prometheus trick Zeus? ;; What was inside Pandora’s jar? ;; How was the world made from Ymir? ;; How did Baldur die? ;; What happens at Ragnarok?
+@tree 1.3 | first-gods | Everyone Gaia and Khaos gave birth to, on one page. Click a god to see who they are.
+@tree 1.8 | first-gods/khronos | See Khronos, his brothers and sisters, and the children he swallowed.
 @same swallow / swallowed / swallows / ate / eaten / devoured
 @same Pandora's box / Pandora's jar / Pandora / jar
 @same Chaos / Khaos / Chasm

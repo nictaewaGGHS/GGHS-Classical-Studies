@@ -15,6 +15,7 @@
 @endpage
 @notes
 @jar What does Judith Butler say about gender? ;; What did Semonides think of women? ;; Why did Clytemnestra kill Agamemnon? ;; Why did Medea kill her sons? ;; How did Pentheus die? ;; What does it mean to label women as deviant?
+@tree 3.1 | atreus/clytemnestra | Clytemnestra’s family is a complicated one. Click anyone on the tree to see who they are and who they killed.
 @same Clytemnestra / Klytemnestra / Clytaemnestra
 @same sons / children / boys
 @same sexist / sexism / misogyny / misogynistic / misogynist

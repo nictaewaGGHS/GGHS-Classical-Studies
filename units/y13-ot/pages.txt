@@ -16,6 +16,8 @@
 @endpage
 @notes
 @jar What happens in the Cyclops’ cave? ;; What was Penelope’s trick with the shroud? ;; Why does Odysseus leave Calypso? ;; How is Odysseus recognised when he gets home? ;; What happens when Odysseus meets Nausicaa? ;; What is a catabasis?
+@tree 0.2 | troy/paris | Everyone on Priam’s side of the war. The Greek kings are on the house of Atreus tree.
+@tree 1.2 | atreus/aegisthus | Zeus is complaining about this family. See what Aegisthus did, and to whom.
 @same Cyclops / Polyphemus / Polyphemos / Cyclopes
 @same Calypso / Kalypso
 @same Circe / Kirke

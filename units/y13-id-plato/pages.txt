@@ -18,6 +18,7 @@
 @endpage
 @notes
 @jar What was Socrates charged with? ;; What happens to the prisoners in the Cave? ;; What is Euthyphro’s dilemma? ;; What did Protagoras mean by ‘man is the measure’? ;; Can virtue be taught? ;; What does the ring of Gyges story show?
+@tree 1.5 | atreus/orestes | See Orestes’ family, and how the killing got as far as him.
 @same holiness / piety / holy / pious / hosion
 @same virtue / arete / goodness
 @same knowledge / know / episteme

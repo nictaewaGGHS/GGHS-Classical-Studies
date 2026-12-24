@@ -82,6 +82,9 @@ def parse(text):
             unit['notes'] = True; continue
         if line.startswith('@jar'):  # Ask the Thing in the Jar (jar/): questions to suggest, split by ;;
             unit['jar'] = split2(line[4:]); continue
+        if line.startswith('@tree '):  # section | tree/person in trees/trees.txt | one line about it: a way to the family trees, at the top of that section
+            f = [x.strip() for x in line[6:].split('|')]
+            unit.setdefault('trees', {})[f[0]] = f[1:]; continue
         if line.startswith('@same '):  # words that mean the same thing, for the jar (shared ones: units/same-words.txt)
             unit.setdefault('same', []).append(line[6:]); continue
         if line.startswith('@endpart '):  # name | first-last section: rate parts instead of sections (units with many sections)
@@ -783,6 +786,17 @@ def minigame(unit, n):
             f'<p><a class="btn alt" href="../{esc(url)}" target="_blank">Play</a></p></section>')
 
 
+def tree_link(unit, n):
+    """@tree lines: a link to a family tree (trees/), above the reading. It opens in a new tab, so nobody loses their place."""
+    if n not in unit.get('trees', {}):
+        return ''
+    at, about = unit['trees'][n]
+    t, _, who = at.partition('/')
+    if not re.search(r'^@ ' + re.escape(t) + r' \|(?:(?!^@ ).*\n)*?= ' + re.escape(who or ''), (Path(__file__).resolve().parents[2] / 'trees' / 'trees.txt').read_text(encoding='utf-8'), re.M):
+        raise SystemExit(f'@tree {n}: no {at} in trees/trees.txt')
+    return f'<div class="how" id="tree"><b>Family tree</b> {inline(about)} <a href="../../../trees/#{esc(at)}" target="_blank" class="btn alt" style="align-self:flex-start">Open the tree</a></div>'
+
+
 def end_item(x):
     return dict({'id': x['id'], 'name': x['name'], 'quiz': x['quiz']}, **({'read': 1} if x.get('read') else {}))
 
@@ -925,6 +939,7 @@ def build(folder):
                 + 'The practice activities are just for you.' + (' The thinking maps stay in your paper booklet.' if P.maps else '') + (' Once you have sent an answer, you can check it against a model answer.' if X and X['models'] else '') + (' When you are done, send your answers to your teacher at the bottom of the page.' if P.qn else '')
                 + ('' if not P.qn else f'<button type="button" class="prog" id="prog" title="Go to the next question you haven’t answered">0 of {P.qn} answered · next question ↓</button>') + '</div>'
                 + '<nav class="subnav" aria-label="Parts of this section">' + ''.join(f'<a href="#{sid}">{inline(t)}</a>' for sid, t in subs) + ('<a href="#quiz">Practice quiz</a>' if X and X['quiz'] else '') + ('<a href="#minigame">🎲 Mini-game</a>' if s['n'] in unit.get('minigames', {}) else '') + ('<a href="#topicquiz">★ Rank quiz</a>' if topic_end(unit, s) is not None else '') + ('<a href="#send">Send my answers</a>' if P.qn else '') + '</nav></section>'
+                + tree_link(unit, s['n'])
                 + ''.join(body)
                 + minigame(unit, s['n'])
                 + topic_box(unit, s)

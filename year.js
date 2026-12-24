@@ -145,6 +145,10 @@
         <p>Click a place to see what happened there and which pages it is on, or follow a journey stop by stop.</p>
         <div class="row"><a class="btn alt" href="${window.SITE_ROOT}maps/#year/${C.units[0].id.slice(0, 3)}">Open the maps</a> <a class="btn ghost" href="${window.SITE_ROOT}maps/memory/?year=${C.units[0].id.slice(0, 3)}">Maps from memory</a></div>
       </section>
+      <section class="card" id="trees"><h2>Family trees</h2>
+        <p>The gods, the house of Atreus, the royal family of Troy and Alexander’s family. Click a person to see who they are and which pages they are on.</p>
+        <div class="row"><a class="btn alt" href="${window.SITE_ROOT}trees/#${{ y11: 'first-gods', y12: 'olympians', y13: 'alexander' }[C.units[0].id.slice(0, 3)]}">Open the family trees</a></div>
+      </section>
       <section class="card"><h2>Units</h2>
         <div class="ulist">${TERMS.map(t => openPick(t).map(p => `<button data-go="hub" class="pickme">${esc(p.name)}: choose yours<span>${esc(p.about || '')}</span></button>`).join('') + tUnits(t).filter(u => (u.terms || [])[0] === t).map(u => `<button data-go="${u.id}">${esc(u.name)}<span>${esc(termLabel(u))} · ${unitInfo(u)}</span><span class="uabout">${esc(O.units[u.id] || '')}</span></button>`).join('')).join('')}</div>
       </section>

@@ -15,6 +15,7 @@
 @endpage
 @notes
 @jar What was a Greek sanctuary like? ;; Why did the Greeks sacrifice to the gods? ;; What happened at the Panathenaea? ;; What happened at the Mysteries of Eleusis? ;; Who were the bears of Artemis Brauronia? ;; What is a hero cult?
+@tree 1 | olympians | Draw your own tree of the Olympians first, then check it against this one.
 @same sacrifice / thysia / thusia / offering / offerings
 @same Mysteries / Eleusinian Mysteries / Mysteries of Eleusis / Eleusis
 @same Panathenaea / Greater Panathenaea / Panathenaic festival
