@@ -1,6 +1,6 @@
 /* The exam room: a timed past paper, essay plans and a quote bank for each externally assessed text. The words are in data.js.
    Everything a student does here stays on their own computer, kept under their name (SP.draft). Nothing is sent to the teacher or the server.
-   Address: #<text id>/<papers | plans | quotes>, e.g. #y11-ar/quotes */
+   Address: #<text id>/<papers | plans | quotes>, e.g. #y11-ar/quotes. #schol opens the Scholarship part (schol.js). */
 (() => {
   const R = window.EXAM_ROOM, room = document.getElementById('room');
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -9,30 +9,36 @@
   const save = (k, v) => SP.draft('exam_' + k, JSON.stringify(v));
   const words = s => (String(s).match(/[^\s–—]+/g) || []).filter(w => /[\p{L}\p{N}]/u.test(w)).length;
   const TABS = [['papers', 'Timed past papers'], ['plans', 'Essay plans'], ['quotes', 'Quote bank']];
-  let T, X, tab, tick = 0;
+  let T, X, tab, tick = 0, S = null;   // S: [tab, set, theme or topic] while the Scholarship part (schol.js) is open
   const bare = q => q.replace(/[{}]/g, ''), quote = id => T.quotes.find(q => q[0] === id);
   const pageLink = pg => `<a href="../${T.unit}${pg}/">page ${pg.replace(/^(\d+)-/, '$1.')}</a>`;
+  const SCHOL = window.SCHOL_ROOM({ room, esc, $, $$, load, save, words, copy, redraw: () => draw() });
   const src = q => `${esc(q[4])} · ${pageLink(q[1])}`;
   const years = () => Object.keys(X.papers).sort((a, b) => b - a);
   const nz = y => `https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/${y}/${T.exam}-exm-${y}.pdf`;
 
   function route() {
-    const [t, k] = location.hash.slice(1).split('/');
+    const [t, k, sub] = location.hash.slice(1).split('/');
+    if (t === 'schol' || (!t && load('last', '') === 'schol')) { S = [SCHOL.TABS.some(x => x[0] === k) ? k : 'sources', sub]; T = null; save('last', 'schol'); return draw(); }
+    S = null;
     T = R.texts.find(x => x.id === t) || R.texts.find(x => x.id === load('last', '')) || null;
     tab = TABS.some(x => x[0] === k) ? k : 'papers';
     if (T) { X = R.exams[T.exam]; save('last', T.id); }
     draw();
   }
   function draw() {
-    clearInterval(tick);
+    clearInterval(tick); SCHOL.stop();
     const run = T && load('run_' + T.id, null);
     if (T && tab === 'papers' && run && !run.done) return sit(run);
-    room.innerHTML = `<p class="lead">${T ? 'Practise for the exam at the end of the year. ' + (SP.who() ? 'Your work here is kept on the computer you are using. It isn’t sent to your teacher.' : 'Sign in first (top right) if you want your work here to be kept.') : 'Which exam are you getting ready for?'}</p>
-      <div class="texts">${R.texts.map(x => `<button data-t="${x.id}" aria-pressed="${x === T}"><small>${esc(x.year)} · AS ${x.exam}</small>${esc(x.name)}</button>`).join('')}</div>
+    room.innerHTML = `<p class="lead">${T || S ? 'Practise for the exam at the end of the year. ' + (SP.who() ? 'Your work here is kept on the computer you are using. It isn’t sent to your teacher.' : 'Sign in first (top right) if you want your work here to be kept.') : 'Which exam are you getting ready for?'}</p>
+      <div class="texts">${R.texts.map(x => `<button data-t="${x.id}" aria-pressed="${x === T}"><small>${esc(x.year)} · AS ${x.exam}</small>${esc(x.name)}</button>`).join('')}<button data-t="schol" aria-pressed="${!!S}"><small>Year 13 · 93404</small>Scholarship</button></div>
+      ${S ? `<p class="std msg">NZQA Scholarship Classical Studies (external exam)</p>
+      <div class="tabs" role="tablist">${SCHOL.TABS.map(([k, n]) => `<button role="tab" data-k="${k}" aria-selected="${k === S[0]}">${n}</button>`).join('')}</div><div id="in"></div>` : ''}
       ${T ? `<p class="std msg">${esc(X.name)} (external exam, ${esc(X.level)})${T.note ? '<br>' + esc(T.note) : ''}</p>
       <div class="tabs" role="tablist">${TABS.map(([k, n]) => `<button role="tab" data-k="${k}" aria-selected="${k === tab}">${n}</button>`).join('')}</div><div id="in"></div>` : ''}`;
-    $$('.texts button').forEach(b => b.onclick = () => { location.hash = b.dataset.t + '/' + tab; });
-    $$('.tabs button').forEach(b => b.onclick = () => { location.hash = T.id + '/' + b.dataset.k; });
+    $$('.texts button').forEach(b => b.onclick = () => { location.hash = b.dataset.t + (b.dataset.t === 'schol' ? '' : '/' + (tab || 'papers')); });
+    $$('.tabs button').forEach(b => b.onclick = () => { location.hash = (S ? 'schol' : T.id) + '/' + b.dataset.k; });
+    if (S) SCHOL.show(...S);
     if (T) ({ papers, plans, quotes })[tab]();
   }
 

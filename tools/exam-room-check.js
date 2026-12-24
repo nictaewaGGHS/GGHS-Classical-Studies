@@ -17,4 +17,10 @@ for (const t of R.texts) {
   for (const p of t.plans) { if (!(x.papers[p.y] || [])[p.n - 1]) say(`${t.id} plan ${p.y} ${p.n} has no question`); p.paras.forEach(a => a[1].forEach(i => ids.has(i) || say(`${t.id} plan ${p.y}.${p.n} uses missing quote ${i}`))); }
 }
 for (const [k, x] of Object.entries(R.exams)) for (const [y, qs] of Object.entries(x.papers)) if (qs.length !== 4) say(`${k} ${y} has ${qs.length} questions`);
-console.log(bad ? bad + ' problems' : `ok: ${n} quotes, all on their pages`); process.exit(bad ? 1 : 0);
+// Scholarship (schol-data.js): every set points at real sources, every source has something to show and a credit, every theme and topic exists.
+require(process.cwd() + '/exam-room/schol-data.js'); const D = window.SCHOL, used = new Set(), src = new Set(D.sources.map(s => s.id));
+if (src.size !== D.sources.length) say('two Scholarship sources share an id');
+for (const s of D.sets) { if (!s.q) say(s.id + ' has no question'); s.l.forEach(i => { used.add(i); if (!src.has(i)) say(`${s.id} uses missing source ${i}`); }); }
+for (const s of D.sources) { if (!used.has(s.id)) say(s.id + ' is in no set'); if (!s.x && !s.p && !s.po) say(s.id + ' shows nothing'); if (!s.t || !s.a || !s.c || !s.n) say(s.id + ' is missing its words'); s.th.forEach(t => D.themes[t] || say(s.id + ' has an unknown theme')); }
+for (const e of D.essays) if (!D.topics[e.t] || !e.q || !/^20\d\d$/.test(e.y)) say('bad essay question: ' + e.q);
+console.log(bad ? bad + ' problems' : `ok: ${n} quotes, all on their pages; ${D.sources.length} Scholarship sources, ${D.essays.length} essay questions`); process.exit(bad ? 1 : 0);
