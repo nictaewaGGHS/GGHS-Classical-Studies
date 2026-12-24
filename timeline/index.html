@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=2"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Timeline · GGHS Classics</title>
+<link rel="stylesheet" href="../common.css?v=19">
+<link rel="stylesheet" href="timeline.css?v=1">
+</head><body>
+<header class="top"><div><h1><a href="../" style="color:inherit;text-decoration:none">GGHS <b>Classics</b></a> · Timeline</h1><div class="sub"><a href="../">← Home</a></div></div><div id="spauth"></div></header>
+<main>
+<div class="tools">
+  <label>Find an event <input type="search" id="find" placeholder="Marathon, Caesar, Homer…" autocomplete="off"></label>
+  <label>Show events from <select id="pick"></select></label>
+</div>
+<div class="bar"><div class="jumps" id="jumps" role="group" aria-label="Jump to a time"></div><div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button></div></div>
+<div class="wrap">
+  <div>
+    <div class="box" id="box">
+      <div class="scroll" id="scroll" tabindex="0" role="group" aria-label="The timeline. Left and right arrow keys move it, plus and minus zoom. Every event is also in the list beside it."><div class="inner" id="inner"></div></div>
+      <div class="side-g">Greece and the East</div><div class="side-r">Rome, Italy and the north</div>
+    </div>
+    <div class="mini" id="mini" aria-hidden="true"><div class="ticks" id="ticks"></div><div class="win" id="win"></div></div>
+    <div class="key" id="key"></div>
+  </div>
+  <section class="side" id="side" aria-live="polite" tabindex="-1"></section>
+</div>
+<section class="units" id="units"></section>
+</main>
+<script>window.SP_MYWORK = '../my-work/';</script>
+<script src="../stupid-pots/lms.js?v=15"></script>
+<script src="data.js?v=1"></script>
+<script src="timeline.js?v=1"></script>
+</body></html>
