@@ -61,6 +61,48 @@ window.GadgetRun = S => {
         P.forEach(p => { if (real(p.by)) Object.assign(row(p.by), { t: p.t, c: p.c, by: p.rev && p.c ? S.who[p.rev].name : '', back: !!p.back }); if (p.c && real(p.rev)) row(p.rev); });
         return { setup: r.setup, rows: out }; }
     },
+    /* ---------- Build a paragraph. groups: [{ who: [uid], parts: [{ u: who writes it, t }], out }] ---------- */
+    para: {
+      make: () => ({ phase: 'wait', groups: [] }), end: r => r.phase === 'show',
+      of: (r, u) => r.groups.findIndex(g => g.who.indexOf(u) >= 0),
+      said(r, u, v) { const g = r.groups[this.of(r, u)]; if (r.phase !== 'write' || !g || !v.s || typeof v.s !== 'object') return; g.parts.forEach((p, i) => { const t = p.u === u && text(v.s[i], 600); if (t) p.t = t; }); },
+      bot(r, u) { const g = r.phase === 'write' && r.groups[this.of(r, u)], i = g ? g.parts.findIndex(p => p.u === u && !p.t) : -1; if (i >= 0) return { s: { [i]: ['Achilles cares more about honour than about winning the war.', 'When Agamemnon takes Briseis, Achilles stays in his tent and lets the Greeks lose.', 'This shows that losing a prize in public hurts him more than losing friends.', 'So his honour drives his choices, and other people pay for it.'][i % 4] } }; },
+      // Someone who comes in late joins the smallest group, and takes a sentence from anyone who still has two to write.
+      tick(r) { if (r.phase !== 'write') return false; const late = here().filter(u => this.of(r, u) < 0); late.forEach(u => { const g = r.groups.slice().sort((a, b) => a.who.length - b.who.length)[0], p = g.parts.slice().reverse().find(x => !x.t && g.parts.filter(y => y.u === x.u).length > 1); g.who.push(u); if (p) p.u = u; }); return late.length > 0; },
+      act(r, a, x) {
+        if (a === 'group') { const L = G.mix(here()), n = r.setup.parts.length, k = Math.ceil(L.length / n); if (L.length < 2) return 'You need at least two people to make groups.';
+          r.groups = Array.from({ length: k }, () => ({ who: [], parts: [] })); L.forEach((u, i) => r.groups[i % k].who.push(u)); r.groups.forEach(g => { g.parts = r.setup.parts.map((_, i) => ({ u: g.who[i % g.who.length], t: '' })); }); r.phase = 'write'; }
+        if (a === 'show') { if (!r.groups.some(g => g.parts.some(p => p.t))) return 'Nobody has sent a sentence yet.'; r.phase = 'show'; } if (a === 'write') r.phase = 'write';
+        const [g, i] = String(x).split('.').map(Number), q = r.groups[g]; if (a === 'out' && q) q.out = !q.out;
+        if (a === 'give' && q && q.parts[i] && !q.parts[i].t) { const p = q.parts[i], n = q.who.length, at = q.who.indexOf(p.u), to = q.who.map((_, k) => q.who[(at + 1 + k) % n]).find(u => u !== p.u && S.who[u].on); if (!to) return 'Nobody else in that group is here.'; p.u = to; }
+      },
+      pub: r => ({ phase: r.phase, q: r.setup.q, parts: r.setup.parts, groups: r.phase === 'show' ? r.groups.map((g, n) => ({ n, t: g.parts.map(p => p.t), out: g.out })).filter(g => !g.out && g.t.some(Boolean)).map(({ n, t }) => ({ n, t })) : null }),
+      seat(r, u) { const n = this.of(r, u), g = r.groups[n]; return g ? { n, names: g.who.filter(x => x !== u).map(short), parts: g.parts.map(p => ({ t: p.t, me: p.u === u, by: short(p.u) })) } : null; },
+      buttons: r => r.phase === 'wait' ? btn('group', 'Make the groups', 'alt') : r.phase === 'write' ? btn('show', 'Show the class', 'alt') + btn('open', r.open ? 'Hide sentences' : 'Read the sentences first', 'ghost') : btn('write', 'Go back to writing', 'ghost') + btn('names', r.names ? 'Hide names' : 'Show who wrote what', 'ghost'),
+      body(r) {
+        const top = h => `<section class="card"><p class="gbig">${esc(r.setup.q)}</p>${h}</section>`, all = [].concat(...r.groups.map(g => g.parts));
+        if (r.phase === 'wait') return top(`<p>${r.setup.parts.map(p => `<b>${esc(p.n)}</b>`).join(' · ')}</p><p><span class="gcount">${here().length}</span> ready</p>${status(here(), () => false)}<p class="msg">Make the groups when everyone is in. Anyone who comes late is put in a group.</p>`);
+        const leave = (g, n) => btn('out:' + n, g.out ? 'Put it back in' : 'Leave this one out', 'ghost s');
+        if (r.phase === 'show') return top('') + `<div class="gside">${r.groups.map((g, n) => g.out || !g.parts.some(p => p.t) ? '' : `<section class="card"><h2>Group ${n + 1}</h2>${G.para(r.setup.parts, g.parts.map(p => p.t), r.names && g.parts.map(p => p.t && short(p.u)))}${leave(g, n)}</section>`).join('')}</div>${r.groups.some(g => g.out) ? `<section class="card"><p class="msg">Left out: ${r.groups.map((g, n) => g.out ? `group ${n + 1} ${leave(g, n)}` : '').join(' ')}</p></section>` : ''}`;
+        return top(`<p><span class="gcount">${all.filter(p => p.t).length} of ${all.length}</span> sentences are in</p>${r.open ? '' : `<p class="msg">The sentences: ${BOARD.toLowerCase()}</p>`}`) + `<div class="gside">${r.groups.map((g, n) => `<section class="card${g.out ? ' leave' : ''}"><h2>Group ${n + 1}</h2><ul class="gwho">${g.parts.map((p, i) => `<li class="${p.t ? 'done' : ''}">${p.t ? '✓ ' : ''}<b>${esc(r.setup.parts[i].n)}</b> ${esc(short(p.u))}${S.who[p.u].on ? '' : ' (not here)'}${!p.t && g.who.length > 1 ? ' ' + btn(`give:${n}.${i}`, 'Give to someone else', 'ghost s') : ''}${r.open && p.t ? `<div class="gp">${esc(p.t)}</div>` : ''}</li>`).join('')}</ul>${g.who.filter(u => !g.parts.some(p => p.u === u)).map(u => esc(short(u))).join(', ').replace(/(.+)/, '<p class="msg">Helping: $1</p>')}${r.open ? leave(g, n) : ''}</section>`).join('')}</div>`;
+      },
+      record(r) { const out = {}; r.groups.forEach((g, n) => g.who.forEach(u => { const s = {}; g.parts.forEach((p, i) => { if (p.u === u && p.t) s[i] = p.t; }); out[u] = { g: n, s }; })); return { setup: r.setup, rows: r.groups.some(g => g.parts.some(p => p.t)) ? out : {} }; }
+    },
+    /* ---------- Recall activity: cards into boxes. said: { uid: [box for each card, -1 = not placed] }. A sort's boxes hold any number of cards, the others hold one. ---------- */
+    recall: {
+      make: () => ({ phase: 'go', said: {} }), end: r => r.phase === 'show',
+      said(r, u, v) { const s = r.setup, used = {}; if (r.phase !== 'go' || !Array.isArray(v.v)) return; const p = s.items.map((_, i) => { const x = v.v[i]; if (!Number.isInteger(x) || x < 0 || x >= s.slots.length || (s.k !== 'sort' && used[x])) return -1; used[x] = 1; return x; }); if (r.said[u] || p.some(x => x >= 0)) r.said[u] = p; },
+      bot(r, u) { if (r.phase !== 'go') return; const s = r.setup, p = (r.said[u] || s.items.map(() => -1)).slice(), i = p.indexOf(-1); if (i < 0) return; const free = s.slots.map((_, k) => k).filter(k => s.k === 'sort' || p.indexOf(k) < 0); p[i] = Math.random() < .75 && free.indexOf(s.r[i]) >= 0 ? s.r[i] : rnd(free); return { v: p }; },
+      act(r, a) { if (a === 'show') r.phase = 'show'; },
+      pub: r => ({ phase: r.phase, t: r.title, k: r.setup.k, how: r.setup.how, slots: r.setup.slots, items: r.setup.items, r: r.phase === 'show' ? r.setup.r : null }), seat: () => null,
+      buttons: r => K.quick.buttons(r), full: (r, u) => (r.said[u] || [-1]).every(x => x >= 0),
+      body(r) {
+        const s = r.setup, ps = Object.keys(r.said).filter(u => r.said[u].some(x => x >= 0)).map(u => ({ name: S.who[u].name, v: r.said[u] })), list = here(), qs = G.asQs(s);
+        if (r.phase === 'go') return `<section class="card"><p class="gbig">${esc(r.title)}</p><p>${rich(s.how)}</p><p><span class="gcount">${list.filter(u => this.full(r, u)).length} of ${list.length}</span> have placed every card</p>${status(list, u => this.full(r, u))}<p class="msg">The cards are on their screens. The answers stay hidden until you press Show results.</p></section>`;
+        return `<section class="card"><h2>${esc(r.title)}</h2>${ps.length ? `<p><span class="gcount">${(ps.reduce((a, p) => a + G.score(qs, p.v), 0) / ps.length).toFixed(1)}</span> out of ${s.items.length} is the class average</p>` : '<p class="empty">Nobody answered this one.</p>'}${r.names ? G.quizTable(qs, ps.sort((a, b) => a.name.localeCompare(b.name))) : ''}<p><b>How many put each card in the right place</b></p>${G.recallBars(s, ps)}</section>`;
+      },
+      record: r => ({ setup: r.setup, rows: Object.fromEntries(Object.keys(r.said).filter(u => r.said[u].some(x => x >= 0)).map(u => [u, { v: r.said[u] }])) })
+    },
     /* ---------- Five quick questions. said: { uid: [picks] } ---------- */
     quick: {
       make: () => ({ phase: 'go', said: {} }), end: r => r.phase === 'show',

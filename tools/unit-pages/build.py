@@ -10,7 +10,7 @@ A unit with a practice.txt (see units/y11-rr/practice.txt) also gets a practice 
 tick-list for its short questions: both go into <unit>/<n>/practice.json, which unit-pages.js reads.
 A unit with a quizzes.txt (see units/y11-rr/quizzes.txt) gets topic quizzes, the way up its badge ladder: <unit>/quizzes.json.
 """
-import hashlib, html, json, random, re, sys, unicodedata
+import hashlib, html, json, random, re, subprocess, sys, unicodedata
 from pathlib import Path
 
 V = 16  # bump to refresh unit-pages.css / unit-pages.js in browsers
@@ -851,3 +851,4 @@ def build(folder):
 if __name__ == '__main__':
     where = sys.argv[1] if len(sys.argv) > 1 else 'units/y11-rr'
     (end_only if (Path(where) / 'end.txt').exists() else build)(where)
+    subprocess.run([sys.executable, str(Path(__file__).resolve().parents[2] / 'gadgets' / 'build-activities.py')], check=True)  # the booklets' activities are also in the Recall gadget

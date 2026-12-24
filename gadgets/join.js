@@ -36,7 +36,7 @@
       offs.push(db.on(me + '/on', v => { if (v === false && linked && inside) db.set(me + '/on', true).catch(() => { }); }));   // the same student closed another tab
       offs.push(db.on(base + '/on', v => { hostOn = v !== false; bar(); }));
       offs.push(db.on(base + '/seat/' + uid, v => { if (v) { seat = JSON.parse(v); draw(); } }));
-      offs.push(db.on(base + '/pub', v => { if (!v) return over(); const was = P; P = JSON.parse(v); if (was && was.g !== P.g) window.scrollTo(0, 0); if (mine.g !== P.g) mine = { g: P.g, v: {} }; draw(); }));
+      offs.push(db.on(base + '/pub', v => { if (!v) return over(); const was = P; P = JSON.parse(v); if (was && was.g !== P.g) { held = null; window.scrollTo(0, 0); } if (mine.g !== P.g) mine = { g: P.g, v: {} }; draw(); }));
       clearInterval(tick); tick = setInterval(count, 250);
     } catch (e) { offs.forEach(f => f()); offs = []; tell('That didn’t work. Check the internet and try again. If it keeps happening, tell your teacher.'); }
     busy = false;
@@ -62,6 +62,24 @@
       else if (!(s && s.back)) h += wait('Your paragraph is in. Keep this page open.');
       return h;
     },
+    para(s, v) {
+      if (P.phase === 'wait') return wait('Your teacher is about to make the groups. Each of you writes one sentence of a paragraph.');
+      if (!s) return wait('Your teacher is putting you in a group.');
+      const q = `<p class="gbig">${esc(P.q)}</p>`;
+      if (P.phase === 'show') { const mine = P.groups.find(g => g.n === s.n), rest = P.groups.filter(g => g !== mine); if (mine) kept = `<h2>Your group’s paragraph</h2><p><b>${esc(P.q)}</b></p>${G.para(P.parts, mine.t)}`;
+        return card(q + (mine ? `<h2>Your group</h2>${G.para(P.parts, mine.t)}<div class="gbtns"><button class="btn ghost" data-go="cpara">Copy it</button><span class="msg" id="m2"></span></div>` : '')) + `<div class="gside">${rest.map(g => card(`<h2>Group ${g.n + 1}</h2>${G.para(P.parts, g.t)}`)).join('')}</div>`; }
+      return card(`${q}<p>You are in <b>group ${s.n + 1}</b>${s.names.length ? ' with ' + s.names.map(esc).join(', ') : ''}. Your sentences join up into one paragraph.${s.parts.some(p => p.me) ? '' : ' Every sentence has a writer, so help your group: read theirs and tell them what would make it better.'}</p>`
+        + s.parts.map((p, i) => { const L = `${esc(P.parts[i].n)}${P.parts[i].h ? `: <span style="font-weight:400">${esc(P.parts[i].h)}</span>` : ''}`; return p.me ? `<div class="gmine">${box('s' + i, L)}<div class="gbtns"><button class="btn alt" data-go="par:${i}">${p.t ? 'Send it again' : 'Send'}</button><span class="msg" id="m${i}">${p.t ? 'Sent. You can still change it.' : ''}</span></div></div>` : `<div class="gtheirs"><b>${L}</b>${p.t ? `<div class="gp">${esc(p.t)}</div>` : `<p class="msg">${esc(p.by)} is writing this one.</p>`}</div>`; }).join(''));
+    },
+    // Cards into boxes, by dragging, or by clicking a card and then a box. held = the card that has been clicked.
+    recall(s, v) {
+      const a = P.items.map((_, i) => (v.v || [])[i] >= 0 ? v.v[i] : -1), show = P.phase === 'show', order = P.k === 'order', left = a.filter(x => x < 0).length;
+      if (show) held = null;
+      const chip = i => `<button class="gchip" draggable="true" data-go="r:${i}" aria-pressed="${held === i}">${rich(P.items[i])}</button>`, name = k => (order ? 'number ' : '') + rich(P.slots[k]);
+      const done = i => `<span class="gchip ${a[i] === P.r[i] ? 'right' : 'wrong'}">${a[i] === P.r[i] ? '✓' : '✗'} ${rich(P.items[i])}${a[i] === P.r[i] ? '' : `<small>${a[i] < 0 ? 'You didn’t place this one' : 'You put it ' + (order ? 'at ' : P.k === 'sort' ? 'in ' : 'with ') + name(a[i])}</small>`}</span>`;
+      const slots = P.slots.map((t, k) => { const own = (show ? P.r : a).map((x, i) => x === k ? i : -1).filter(i => i >= 0); return `<div class="gslot"${show ? '' : ` data-go="s:${k}"`}><b>${rich(t)}</b><div class="gin">${own.map(show ? done : chip).join('')}${!show && held != null && (P.k === 'sort' ? a[held] !== k : !own.length) ? `<button class="gput" data-go="s:${k}">Put it here</button>` : ''}</div></div>`; }).join('');
+      return card(`<h2>${show ? `You got ${a.filter((x, i) => x === P.r[i]).length} out of ${a.length}` : esc(P.t)}</h2><p>${rich(P.how)}</p>${show ? '' : `<p class="msg">${left ? 'Drag each card into place, or click a card and then click where it goes.' : 'All done. You can still move cards until your teacher shows the results.'}</p><div class="gbank" data-go="s:-1">${a.map((x, i) => x < 0 ? chip(i) : '').join('') || '<span class="msg">Every card is placed.</span>'}</div>`}<div class="gslots ${P.k}">${slots}</div>`);
+    },
     quick(s, v) {
       const a = v.v || [], show = P.phase === 'show', n = P.qs.filter((q, i) => a[i] >= 0).length, right = P.qs.filter((q, i) => a[i] === q.r).length;
       return card((show ? `<h2>You got ${right} out of ${P.qs.length}</h2>` : `<h2>${G.kind('quick').name}</h2><p>${n === P.qs.length ? 'All done. You can change an answer until your teacher shows the results.' : `Work at your own pace. ${n} of ${P.qs.length} answered.`}</p>`)
@@ -81,20 +99,34 @@
       return card(`<p class="gbig">${esc(P.q)}</p>${P.round ? `<p>Vote again.${b != null ? ` Last time you said <b>${esc(P.opts[b])}</b>.` : ''}</p>` : ''}<div class="gans">${P.opts.map((t, k) => `<button data-go="v:${k}" aria-pressed="${a === k}" ${P.phase === 'open' ? '' : 'disabled'}>${esc(t)}</button>`).join('')}</div><p class="msg">${P.phase !== 'open' ? 'The vote is closed.' : a == null ? '' : 'You’ve voted. You can change your mind until the vote closes.'}</p>`); },
     picker: s => P.phase === 'pick' && s && 'you' in s ? card(s.you ? '<p class="gpickd">It’s you!</p>' : '<h2>Not you this time</h2>') : P.phase === 'groups' && s && s.group ? card(`<p class="gpickd">Group ${s.group}</p><p style="font-size:26px;text-align:center">${s.names.length ? 'with ' + s.names.map(esc).join(', ') : ''}</p>`) : wait('Your teacher is about to pick a name or make groups. Look at the board.')
   };
+  let held = null;
+  // Put card i in box k (-1 = take it out). A box that holds one card swaps with the card that was there.
+  function place(i, k) { const v = P.items.map((_, n) => ((mine.v || {}).v || [])[n] >= 0 ? mine.v.v[n] : -1), was = k >= 0 && P.k !== 'sort' ? v.indexOf(k) : -1; held = null; if (v[i] === k) return draw(); if (was >= 0) v[was] = v[i]; v[i] = k; send({ v }); }
+  const recallOn = () => inside && P && P.kind === 'recall' && P.phase === 'go';
+  document.addEventListener('dragstart', e => { const c = recallOn() && e.target.closest && e.target.closest('.gchip'); if (c) { e.dataTransfer.setData('text/plain', c.dataset.go); e.dataTransfer.effectAllowed = 'move'; } });
+  const over1 = e => recallOn() && e.target.closest && e.target.closest('[data-go^="s:"]');
+  document.addEventListener('dragover', e => { const b = over1(e); document.querySelectorAll('.gover').forEach(x => x !== b && x.classList.remove('gover')); if (b) { e.preventDefault(); b.classList.add('gover'); } });
+  document.addEventListener('drop', e => { const b = over1(e), c = b && /^r:(\d+)$/.exec(e.dataTransfer.getData('text/plain')); if (b) e.preventDefault(); if (c && +c[1] < P.items.length) place(+c[1], +b.dataset.go.slice(2)); });
+  document.addEventListener('dragend', () => document.querySelectorAll('.gover').forEach(x => x.classList.remove('gover')));
   const ord = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
 
   function draw() {
     if (!inside || !P) return; const s = seat && seat.g === P.g ? seat : null;
     const h = !P.g ? wait('Waiting for your teacher to start something. Keep this page open.') + (kept ? card(kept) : '') : V[P.kind](s, mine.v || {}); if (h === last) return; last = h;
-    const f = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.d : '', at = f ? document.activeElement.selectionStart : 0;
+    const f = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.d : '', at = f ? document.activeElement.selectionStart : 0, g = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.go : '';
     $('body').innerHTML = h;
-    document.querySelectorAll('[data-d]').forEach(t => { const k = t.dataset.d, was = draft(k); t.value = was != null ? was : k === 'p' || k === 't' ? (mine.v || {})[k] || '' : ''; t.oninput = () => draft(k, t.value); if (k === f) { t.focus({ preventScroll: true }); t.setSelectionRange(at, at); } });   // what they are typing stays when the page changes around it
+    document.querySelectorAll('[data-d]').forEach(t => { const k = t.dataset.d, was = draft(k); t.value = was != null ? was : k === 'p' || k === 't' ? (mine.v || {})[k] || '' : /^s\d$/.test(k) && P.kind === 'para' ? ((mine.v || {}).s || {})[k[1]] || '' : ''; t.oninput = () => draft(k, t.value); if (k === f) { t.focus({ preventScroll: true }); t.setSelectionRange(at, at); } });   // what they are typing stays when the page changes around it
+    const b = g && document.querySelector(`button[data-go="${g}"]`); if (b) b.focus({ preventScroll: true });   // for anyone using the keyboard
     count();
   }
   function count() { if (!P || P.kind !== 'battle' || P.phase !== 'ask') return; const k = P.i + (now() < P.from ? 's' : now() < P.to ? 'o' : 'x'); if (k !== shown) { shown = k; draw(); } const c = $('left'); if (c) c.textContent = Math.max(0, Math.ceil((P.to - now()) / 1000)); }
   document.addEventListener('click', e => {
     const b = e.target.closest && e.target.closest('[data-go]'); if (!b || !P) return; const [a, x, y] = b.dataset.go.split(':'), v = mine.v || {}, val = k => { const t = document.querySelector(`[data-d="${k}"]`); return t ? t.value.trim() : ''; }, m = t => { const el = $('m'); if (el) el.textContent = t; };
     if (a === 'para') { if (!val('p')) return m('Write something first.'); send({ p: val('p') }); m('Sent.'); }
+    if (a === 'par') { const t = val('s' + x); if (!t) { $('m' + x).textContent = 'Write something first.'; return; } send({ s: Object.assign({}, v.s, { [x]: t }) }); $('m' + x).textContent = 'Sent. You can still change it.'; }
+    if (a === 'r' && recallOn()) { const in_ = ((v.v || [])[+x]); if (held === +x) held = null; else if (held != null && in_ >= 0) return place(held, in_); else held = +x; draw(); }
+    if (a === 's' && recallOn() && held != null) place(held, +x);
+    if (a === 'cpara') { const g = P.groups.find(z => z.n === seat.n); navigator.clipboard.writeText(P.q + '\n\n' + g.t.filter(Boolean).join(' ')).then(() => { $('m2').textContent = 'Copied. Paste it into your notes.'; }, () => { $('m2').textContent = 'Couldn’t copy. Select the words and copy them yourself.'; }); }
     if (a === 'exit') { if (!val('t')) return m('Write something first.'); send({ t: val('t') }); m('Sent. Thank you.'); }
     if (a === 'com') { const c = [0, 1, 2].map(i => val(x + i)); if (!c.every(Boolean)) return m('Write two strengths and one next step first.'); [0, 1, 2].forEach(i => draft(x + i, '')); send({ c: Object.assign({}, v.c, { [x]: c }) }); window.scrollTo(0, 0); }
     if (a === 'q') { const l = P.qs.map((q, i) => (v.v || [])[i] >= 0 ? v.v[i] : -1); l[+x] = +y; send({ v: l }); }

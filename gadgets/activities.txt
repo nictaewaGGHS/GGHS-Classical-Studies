@@ -1,0 +1,67 @@
+# Extra recall activities for the Gadgets page (Recall activity), for units whose booklet has few or none of its own.
+# Written by Claude from each unit's pages.txt, for Nic to check (24 Dec 2026). The list Nic picks from marks these (new).
+# The booklets' own sort, order and match activities are in units/<id>/pages.txt: they join the list by themselves.
+# Same format as in pages.txt:
+#   sort  title | what to do | First box: item; item | Second box: item; item
+#   order title | what to do | first ;; second ;; third
+#   match title | what to do | word = meaning ;; word = meaning
+# After any change run:  python3 gadgets/build-activities.py
+
+@unit y12-dr
+sort Tiberius or Gaius Gracchus? | Sort each detail into the brother it belongs to. | Tiberius: Became tribune in 133 BCE; Had the tribune Octavius removed; Murdered by Scipio Nasica and a group of senators | Gaius: Gave the people cheap grain; Wanted citizenship for the Italian allies; Faced the senatus consultum ultimum; Killed himself to avoid capture
+order The civil war, 49–45 BCE | Put the events in order. | Caesar crosses the Rubicon ;; Caesar beats Pompey at Pharsalus ;; Pompey is murdered in Egypt ;; Caesar beats Pharnaces at Zela ;; Cato kills himself at Utica ;; The last battle is fought at Munda
+order From the Ides to Actium | Put the events in order. | Caesar is murdered ;; The battle of Mutina ;; The Second Triumvirate is made at Bononia ;; Brutus and Cassius are beaten at Philippi ;; Perusia is besieged ;; Sextus Pompey is beaten at Naulochus ;; Antony and Cleopatra lose at Actium
+
+@unit y12-dv
+match The restless dead | Match each kind of ghost to what it means. | Aôroi = Those dead before their time ;; Biaiothanatoi = Those dead by violence ;; Agamoi = Those dead before marriage ;; Ataphoi = Those deprived of burial
+sort Ahura Mazda or Angra Mainyu? | Sort each one into the side it belongs to. | Ahura Mazda’s side: Asha (truth and right order); Mithra, who judges the soul; Spenta Armaiti, who looks after the earth; Vohu Manah, lord of the cow | Angra Mainyu’s side: Druj (the lie); Aeshma, the daeva of wrath; The karpans; Turning the water to salt
+order What happens after death | Put the soul’s journey in order. This is the soul of someone good. | The soul leaves the getig world ;; It meets the tribunal of Mithra, Sraosha and Rashnu ;; Its thoughts are weighed on the scales ;; The good side is heavier ;; It is led across the bridge
+match Who came up with it? | Match each theorist to the idea. | Becker = Labelling and moral entrepreneurs ;; Goffman = Stigma ;; Douglas = Pollution and danger ;; Cohen = Folk devils ;; Merton = Strain and innovation
+
+@unit y12-gr
+order Sacrificing a cow | Put the steps of the ritual in order. | It is cleansed and decorated ;; It is led to the altar ;; It is stunned ;; It is killed ;; It is bled ;; It is butchered ;; The gods’ portion is burned on the altar
+sort Ouranic or chthonic? | Sort each detail into the kind of god it was for. | Ouranic (of the sky): Offered in daylight; Directed upwards; White animals; Often ended in a feast | Chthonic (in the earth): Usually offered at night; Poured into pits; Black animals; The whole animal was burned
+order The Mysteries of Eleusis | Put the stages in order. | The initiates gather in the agora in Athens ;; People are mocked at the bridge over the Kephisos ;; The procession reaches the Kallichoron Well ;; The initiates are frightened in the dark ;; An ear of wheat is shown in silence
+sort Functionalism or symbolic interactionism? | Sort each idea into the theory it belongs to. | Functionalism: Looks at the whole society; What does this do for society?; Durkheim and Merton; Religion is the glue of the polis | Symbolic interactionism: Looks at individuals and small groups; What does this mean to the people doing it?; Mead, Blumer, Weber and Turner; Religion is a set of shared symbols
+
+@unit y12-il
+order The story of the Iliad | Put the events in the order Homer tells them. | Apollo sends a plague ;; Paris and Menelaus fight a duel ;; Hector says goodbye to Andromache ;; The embassy goes to Achilles ;; Hera tricks Zeus ;; Patroclus is killed ;; Achilles kills Hector ;; Priam asks for his son’s body
+sort Homer or Hollywood? | Sort each detail into the Iliad or the film Troy. | The Iliad: Apollo strikes Patroclus from behind; It covers 51 days; It ends with Hector’s funeral; Hermes guides Priam through the camp | Troy: Patroclus is Achilles’ cousin; Briseis kills Agamemnon; Hector kills Menelaus; We see the wooden horse
+
+@unit y13-al
+order Philip’s rise | Put the events in order. | Perdiccas is killed and Philip takes over ;; Philip destroys Olynthus ;; The Peace of Philocrates is made ;; Philip wins at Chaeronea ;; The League of Corinth is set up ;; Philip is murdered
+order Alexander’s campaign, part 1 | Put the events in order. | The Granicus ;; Gordium ;; Issos ;; The siege of Tyre ;; The oracle at Siwah ;; Gaugamela ;; The burning of Persepolis
+order Alexander’s campaign, part 2 | Put the events in order. | Philotas is put to death ;; Alexander kills Cleitus ;; Porus is beaten at the Hydaspes ;; The army refuses to cross the Hyphasis ;; The march through Gedrosia ;; The weddings at Susa ;; The mutiny at Opis ;; Hephaestion dies
+
+@unit y13-id-aristophanes
+order The plays by date | Put the plays in order, from the earliest to the latest. | Akharnians ;; Horsemen ;; Clouds ;; Wasps ;; Peace ;; Birds ;; Lysistrata ;; Frogs
+match Which play? | Match each story to its play. | Akharnians = Dikaiopolis makes his own private peace ;; Horsemen = A Sausage-seller beats Kleon ;; Wasps = An old man is mad about juries ;; Clouds = Strepsiades wants to escape his debts ;; Birds = Two Athenians help build a city in the sky ;; Lysistrata = The women seize the Akropolis ;; Frogs = Dionysos goes to Hades to fetch a poet
+
+@unit y13-id-greece
+order Athens from Cylon to Marathon | Put the events in order. | Cylon tries to seize power ;; Draco’s laws ;; Solon is archon ;; Peisistratus returns for good after Pallene ;; Hipparchus is killed ;; Hippias is driven out ;; Cleisthenes’ reforms ;; The battle of Marathon
+sort Solon or Cleisthenes? | Sort each reform into the man who made it. | Solon: Shaking off the burdens (seisachtheia); Four property classes; Council of Four Hundred | Cleisthenes: Ten new tribes; Council of Five Hundred; Tribes named after heroes
+match Who ran Sparta? | Match each group to who was in it. | Kings = Two men from two royal families ;; Gerousia = Twenty-eight men over sixty, and the kings ;; Ephors = Five men chosen each year ;; Apella = All the Spartiates
+
+@unit y13-id-ovid
+match Who became what? | Match each person to what they were changed into. | Lycaon = A wolf ;; Daphne = A laurel tree ;; Io = A white heifer ;; Callisto = A bear, then stars ;; Actaeon = A stag ;; Echo = Only a voice ;; Arachne = A spider
+order The Metamorphoses | Put the stories in the order Ovid tells them. | Chaos ;; The Golden Age ;; Lycaon ;; Apollo and Daphne ;; Phaethon ;; Actaeon ;; Pentheus ;; Arachne
+
+@unit y13-id-plato
+sort Which dialogue? | Sort each detail into the dialogue it comes from. | Euthyphro: Is it good because the gods love it?; A son takes his father to court; What is holiness? | Meno: Can virtue be taught?; A slave boy does geometry; The road to Larissa | Republic Book 1: Cephalus talks about old age; The festival of Bendis; What is justice?
+
+@unit y13-me
+order Medusa through time | Put the works in order, from the oldest to the newest. | The Boeotian pithos ;; The vase by Polygnotos ;; Cellini’s Perseus ;; Caravaggio’s Medusa ;; Rubens’ Medusa ;; Bernini’s Medusa ;; Garbati’s Medusa
+match Who made it? | Match each artist to their Medusa. | Cellini = A bronze Perseus holding up her head ;; Caravaggio = Her face painted on a round shield ;; Bernini = Marble: she is changing into a monster ;; Rubens = Her cut-off head, with snakes, spiders and a lizard ;; Garbati = She holds the head of Perseus ;; PichiAvo = Graffiti on a wall ;; Versace = The logo of a fashion house
+
+@unit y13-ot
+order The wanderings of Odysseus | Put the stops in the order he reaches them. | The Cicones ;; The Lotus-Eaters ;; The Cyclops ;; Aeolus ;; The Laestrygonians ;; Circe ;; The Underworld ;; The Sirens ;; Thrinacia ;; Kalypso
+sort Good xenia or bad? | Sort each one by how they treat their guests, or behave as guests. | Good xenia: Nestor at Pylos; Menelaus at Sparta; Alcinous of Phaeacia; Eumaeus the swineherd | Bad xenia: Polyphemus; The Laestrygonians; The suitors
+
+@unit y13-uw
+sort Homer, Virgil or Dante? | Sort each detail into the writer it belongs to. | Homer: Blood is poured for the ghosts; Achilles would rather be a poor man’s servant; Minos settles quarrels | Virgil: The golden bough; Cerberus gets a honey cake; Dido says nothing | Dante: Hell has nine circles; Cerberus gets dirt; The bottom is a frozen lake
+order Aeneas in the underworld | Put the events in order. | He finds the golden bough ;; Charon takes him over the river ;; Cerberus is put to sleep ;; He meets Dido ;; He reaches the gate of Tartarus ;; He talks to Anchises ;; He leaves by the gate of ivory
+
+@unit y13-vi
+order The Aeneid, Books 1 to 6 | Put the events in the order Virgil tells them. | A storm drives the Trojans to Carthage ;; Aeneas tells how Troy fell ;; Aeneas leaves Dido ;; Dido kills herself ;; Funeral games are held for Anchises ;; The Sibyl leads Aeneas to the Underworld
+order The Aeneid, Books 7 to 12 | Put the events in order. | Lavinia is promised to Aeneas ;; Vulcan makes the shield ;; Nisus and Euryalus are killed ;; Turnus kills Pallas ;; Camilla is killed ;; Aeneas kills Turnus
+match Who’s who in Italy | Match each person to who they are. | Latinus = King of Latium ;; Lavinia = The king’s daughter ;; Amata = The queen ;; Turnus = Prince of the Rutulians ;; Evander = Greek king of Pallanteum ;; Pallas = Evander’s son ;; Juturna = Turnus’ sister, a nymph
