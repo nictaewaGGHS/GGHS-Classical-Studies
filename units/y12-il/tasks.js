@@ -64,7 +64,7 @@ courseUnit('y12-il', {
       'You sit Achievement Standard 91394: Analyse ideas and values of the classical world (Level 3, 4 credits).',
       'In the exam you choose ONE question and answer it on the Iliad. It is a Level 3 standard, so the questions ask you to discuss: say how far you agree, and argue it with evidence from across the poem.'
     ], examInfo: {
-      themes: ['Leadership', 'Identity', 'Power', 'Ideology and values'],
+      themesName: 'NZQA’s four themes for the 2027 exam', themes: ['Responsibilities', 'Leadership', 'Relationships', 'Ideology'],
       papersNote: 'practise planning an answer to one from each year',
       papers: [
         { name: '2026', qs: ['Discuss the extent to which one or more characters demonstrated leadership through speech rather than their actions.', 'Discuss the extent to which a relationship(s) reveals the flaws of one or more characters.', 'Discuss the ways in which one or more characters dealt with their own and/or another character’s suffering, and what this tells us about their identity.', 'Discuss the extent to which one or more characters was motivated by ethical duty. (Ethical duty: a responsibility that is based on ethics or principles of what is right.)'] },

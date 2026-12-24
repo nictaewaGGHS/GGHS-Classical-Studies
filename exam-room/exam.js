@@ -103,7 +103,7 @@
     room.innerHTML = `<section class="card"><h2>Pens down</h2><p>You wrote <b>${w} ${w === 1 ? 'word' : 'words'}</b> in <b>${used} ${used === 1 ? 'minute' : 'minutes'}</b>.</p>
         <p class="theq">${esc(X.papers[r.y][r.n - 1])}</p>
         <h3>Now mark it like an examiner</h3><p class="msg">These come from what NZQA’s examiners say about good and weak answers.</p>
-        ${X.checks.map(c => `<label class="ck"><input type="checkbox"> ${esc(c)}</label>`).join('')}
+        ${(T.checks || X.checks).map(c => `<label class="ck"><input type="checkbox"> ${esc(c)}</label>`).join('')}
         <p>Anything you couldn’t tick is what to work on next time.</p>
         <div class="row noprint"><button class="btn" id="cp">Copy my essay</button><button class="btn ghost" id="pr">Print it</button><button class="btn ghost" id="bk">Back to the exam room</button><span class="msg"></span></div>
         ${plan ? `<p class="noprint"><a href="#${T.id}/plans">There is an essay plan for this question. Compare it with yours.</a></p>` : ''}</section>
@@ -142,7 +142,7 @@
   function quotes() {
     const known = load('known_' + T.id, {}), all = T.quotes.filter(q => !theme || q[5].includes(theme));
     if (theme && !X.themes[theme]) { theme = ''; return quotes(); }
-    $('#in').innerHTML = `<section class="card"><h2>Quote bank</h2><p>Learn short quotes. You only need a few words of each one in an essay.</p>
+    $('#in').innerHTML = `<section class="card"><h2>Quote bank</h2><p>Learn short quotes. You only need a few words of each one in an essay. The themes are the ones NZQA has set for the 2027 exams.</p>
         <div class="tabs sm" id="md">${[['read', 'Read them'], ['hide', 'Hide the key words'], ['type', 'Type the key words']].map(([k, n]) => `<button data-m="${k}" aria-selected="${k === mode}">${n}</button>`).join('')}</div>
         <div class="qbar"><span><label class="f" for="th">Theme</label> <select id="th"><option value="">All themes</option>${Object.entries(X.themes).map(([k, n]) => `<option value="${k}"${k === theme ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select></span>
         <label><input type="checkbox" id="td"${todo ? ' checked' : ''}> Only the ones I don’t know yet</label><button class="btn ghost" id="mix">Mix them up</button></div>
