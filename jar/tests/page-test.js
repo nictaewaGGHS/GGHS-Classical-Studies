@@ -1,0 +1,51 @@
+// The Thing in the Jar in a browser: the Gadgets tab, and the small jar on Roman Religion's pages. A pretend server; nothing real is touched.
+// Run from the repo root with: python3 -m http.server 8766   then: node jar/tests/page-test.js [folder for pictures]
+const { chromium } = require(process.env.PLAYWRIGHT || '/opt/node-tools/node_modules/playwright'), B = 'http://localhost:8766/', U = 'units/y11-rr/', OUT = process.argv[2];
+let bad = 0; const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c) bad++; };
+(async () => {
+  const br = await chromium.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome' }), sent = [];
+  const go = async (who, path, w = 1440, h = 900) => { const c = await br.newContext({ viewport: { width: w, height: h } });
+    await c.addInitScript(e => { localStorage.setItem('gghs_pass', JSON.stringify({ email: e + '@gghs.school.nz', until: Date.now() + 1e9 })); if (!localStorage.getItem('sp_tok')) localStorage.setItem('sp_tok', JSON.stringify({ tok: e, exp: Date.now() + 3e6, email: e + '@gghs.school.nz', name: e })); }, who);
+    await c.route('**/*', r => { const u = r.request().url(); if (u.startsWith(B)) return r.continue(); sent.push(u + ' ' + (r.request().postData() || '')); return u.includes('script.google.com') ? r.fulfill({ json: { ok: true, track: {}, work: [], docs: {}, notes: {} } }) : r.abort(); });
+    const p = await c.newPage(); p.setDefaultTimeout(8000); p.on('pageerror', e => ok(false, 'page error ' + e.message)); await p.goto(B + path); return p; };
+  const pic = (p, n) => OUT && p.screenshot({ path: `${OUT}/${n}.png` });
+  const ask = async (f, q) => { await f.fill('.jar-q', q); await f.press('.jar-q', 'Enter'); await f.waitForFunction(q => (document.querySelector('.jar-you') || {}).textContent === 'You asked' + q, q); };
+  const part = p => p.frames().find(f => /units\/y11-rr/.test(f.url()));
+
+  let p = await go('ana', 'y11/#gadgets'); await p.waitForSelector('.jar-try button'); await p.waitForTimeout(500); await pic(p, 'gadgets-tab');
+  ok(await p.isVisible('.gcode'), 'the code box is still there'); ok(!await p.$('.jar-unit select'), 'one unit: no drop-down');
+  await ask(p, 'What does a haruspex do?'); await pic(p, 'gadgets-answer');
+  ok(/haruspices/.test(await p.innerText('.jar-key')) && /liver/.test(await p.innerText('.jar-hit')), 'the meaning first, then the paragraph'); ok(!await p.isVisible('.jar-try'), 'the suggestions go away');
+  await ask(p, 'Why did Medea kill her sons?'); ok(!await p.$('.jar-turn:first-child .jar-hit'), 'nothing made up'); await pic(p, 'gadgets-none');
+  await ask(p, '<img src=x onerror=alert(1)>'); ok(!await p.$('.jar-log img'), 'typed code is only text');
+  await ask(p, 'i want to die'); ok(/1737/.test(await p.innerText('.jar-turn')) && !await p.$('.jar-turn:first-child .jar-says'), 'a worrying message gets a straight answer');
+  await p.click('.jar-turn:last-of-type .jar-hit a'); await p.waitForSelector('#eframe'); await p.waitForTimeout(3000); let f = part(p);
+  ok(/#t\d\/y11-rr\/coursework/.test(p.url()) && f && /y11-rr\/6\//.test(f.url()), 'a link opens the unit’s own tab at the page'); ok(/liver/.test(await f.innerText('.jar-lit')), 'the paragraph is lit up');
+  const seen = await p.evaluate(() => { const fr = document.querySelector('#eframe'), a = fr.getBoundingClientRect().top + fr.contentDocument.querySelector('.jar-lit').getBoundingClientRect().top; return a > -50 && a < innerHeight; }); ok(seen, 'and on the screen'); await pic(p, 'lit');
+  // the small jar inside the year page
+  await f.click('.jar-tab'); await f.waitForSelector('.jar-turn'); await p.waitForTimeout(500); await pic(p, 'side-in-year-page');
+  ok((await f.$$('.jar-turn')).length === 4, 'the questions came along');
+  const inview = () => p.evaluate(() => { const fr = document.querySelector('#eframe'), t = fr.getBoundingClientRect().top, r = fr.contentDocument.querySelector('.cnotes').getBoundingClientRect(); return [t + r.top, t + r.bottom, innerHeight]; });
+  let v = await inview(); ok(v[0] > -2 && v[1] <= v[2] + 2, 'the box fits the screen ' + v); await p.evaluate(() => scrollBy(0, 700)); await p.waitForTimeout(400); v = await inview(); ok(v[0] > -2 && v[1] <= v[2] + 2, 'and follows the scrolling ' + v);
+  await p.context().close();
+
+  for (const w of [1440, 1280, 1000]) {
+    p = await go('bo', U + '5/', w); ok(await p.isVisible('.jar-tab') && !await p.isVisible('.jar-body'), w + ': a small jar, closed'); await pic(p, 'unit-closed-' + w);
+    await p.click('.jar-tab'); await p.waitForSelector('.jar-try button'); await ask(p, 'Why did the Romans sacrifice animals?'); await p.waitForTimeout(300); await pic(p, 'unit-open-' + w);
+    const g = await p.evaluate(() => { const r = s => document.querySelector(s).getBoundingClientRect(); return [r('.cmenu').right, r('.wrap').left, r('.wrap').right, r('.cnotes').left, document.documentElement.scrollWidth, innerWidth, r('.cnotes').bottom, innerHeight]; });
+    ok(g[0] <= g[1] + 1 && g[2] <= g[3] + 1 && g[4] <= g[5] && g[6] <= g[7] + 1, 'nothing overlaps ' + g.map(Math.round));
+    ok(!await p.isVisible('#nt-text'), 'the notes are hidden'); await p.click('.nt-toggle'); ok(await p.isVisible('#nt-text') && !await p.isVisible('.jar-body'), 'My notes swaps to the notes'); await pic(p, 'unit-notes-' + w);
+    await p.click('.nt-toggle'); ok(!await p.isVisible('#nt-text'), 'and closes'); await p.click('.nt-toggle'); ok(await p.isVisible('#nt-text'), 'and opens on the notes'); await p.click('.jar-tab'); ok(await p.isVisible('.jar-body') && !await p.isVisible('#nt-text'), 'the jar swaps back');
+    const y = await p.evaluate(() => scrollY); await p.click('.jar-hit a'); await p.waitForTimeout(400); ok(await p.isVisible('.jar-lit') && await p.isVisible('.jar-body'), 'a paragraph on this page lights up and she stays open');
+    await p.goto(B + U + '6/'); await p.waitForSelector('.jar-turn'); ok(true, 'still open on the next page'); await p.click('.jar-tab'); ok(!await p.isVisible('.jar-body') && !await p.isVisible('#nt-text'), 'her tab closes her');
+    await p.click('.jar-tab'); await p.press('.jar-q', 'Escape'); await p.waitForTimeout(100); ok(!await p.isVisible('.jar-body') && !await p.isVisible('#nt-text'), 'Esc closes her'); await p.context().close();
+  }
+  p = await go('cy', U + '7/', 390, 800); await pic(p, 'phone-closed'); await p.click('.jar-tab'); await ask(p, 'who were the vestel virgins'); await p.waitForTimeout(300); await pic(p, 'phone-open'); ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'phone: nothing sticks out');
+  await p.click('.jar-hit a'); await p.waitForTimeout(400); ok(!await p.isVisible('.jar-body') && await p.isVisible('.jar-lit'), 'phone: she closes when a link is used'); await p.context().close();
+  // another student on the same computer
+  p = await go('di', U + '7/'); await p.click('.jar-tab'); await ask(p, 'what are lares'); await p.evaluate(() => localStorage.setItem('sp_tok', JSON.stringify({ tok: 'ed', exp: Date.now() + 3e6, email: 'ed@gghs.school.nz', name: 'ed' }))); await p.reload(); await p.waitForSelector('.jar-try button'); ok(!await p.$('.jar-turn'), 'the next student doesn’t see the last one’s questions'); await p.context().close();
+  p = await go('fi', 'y12/#gadgets'); await p.waitForTimeout(1200); ok(await p.isVisible('.gcode') && !await p.$('.jar'), 'Year 12: no jar yet'); await p.context().close();
+  p = await go('fi', 'units/y11-rs/1-1/'); if (await p.$('.nt-toggle')) ok(!await p.$('.jar-tab'), 'other units: no jar yet'); await p.context().close();
+  ok(!sent.some(s => /haruspex|Medea|want to die|sacrifice animals/i.test(s)), 'no question was sent anywhere');
+  console.log(bad ? bad + ' failed' : 'all good'); await br.close(); process.exit(bad ? 1 : 0);
+})();

@@ -15,6 +15,7 @@ from pathlib import Path
 
 V = 16  # bump to refresh unit-pages.css / unit-pages.js in browsers
 EV = 3   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
+JV = 1   # bump to refresh jar/jar.js and .css (Ask the Thing in the Jar; also in year.js)
 MINIGAMES = False  # the @minigame buttons on section pages. Off since 23 Dec 2026, when the games moved to the Games page (games/); True and a rebuild brings them back
 GV = 19  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
 NV = 3   # bump to refresh units/my-notes.js and .css (the My notes box; also in stupid-pots/lms.js)
@@ -78,6 +79,10 @@ def parse(text):
             unit['endpage'] = True; continue
         if line.strip() == '@notes':  # the My notes box at the side of every page (units/my-notes.js)
             unit['notes'] = True; continue
+        if line.startswith('@jar'):  # Ask the Thing in the Jar (jar/): questions to suggest, split by ;;
+            unit['jar'] = split2(line[4:]); continue
+        if line.startswith('@same '):  # words that mean the same thing, for the jar (shared ones: units/same-words.txt)
+            unit.setdefault('same', []).append(line[6:]); continue
         if line.startswith('@endpart '):  # name | first-last section: rate parts instead of sections (units with many sections)
             f = [x.strip() for x in line[9:].split('|')]
             unit.setdefault('endparts', []).append((f[0], f[1])); continue
@@ -373,6 +378,35 @@ def search_index(unit, sections, keys):
     return {'name': unit['name'], 'keys': [{'w': f, 'm': m} for f, m, _ in keys], 'parts': parts}
 
 
+def jar_index(unit, sections, keys):
+    """units/<id>/jar.json: what the Thing in the Jar looks through (jar/jar.js), paragraph by paragraph: the reading ('p'),
+    the sources ('s') and the tables ('t'). Questions, activities and model answers are left out, so nobody can skip the questions."""
+    root, parts = Path(__file__).resolve().parents[2] / 'units', []
+    for s in sections:
+        k = 0
+        for part in s['parts']:
+            for kw, it in part['items']:
+                if kw != 'sub':
+                    continue
+                k += 1
+                ps = []
+                for w, rest in it['items']:
+                    if w == 'p':
+                        ps.append(['p', plain(rest)])
+                    elif w == '>':
+                        f = [x.strip() for x in plain(rest).replace(' // ', ' ').split('|', 2)]
+                        ps.append(['s', f[2], f[0], f[1]] if len(f) == 3 else ['s', ' '.join(f)])
+                    elif w == 'table':
+                        ps += [['t', re.sub(r'\s*(;;|//|·)\s*', ' · ', plain(r)).strip(' ·')] for r in rest.split('||')[1:]]
+                parts.append({'u': f'{s["slug"]}/#s{k}', 'n': s['n'], 's': plain(s['title']), 't': re.sub(r'^\([ivx]+\)\s*', '', plain(it['title'])),
+                              'p': [[unicodedata.normalize('NFC', x) for x in p] for p in ps]})
+    split = lambda g: [x.strip() for x in g.split(' / ')]
+    same = lambda g: [split(x) for x in g.split(' > ')] if ' > ' in g else split(g)  # a > b / c: a also finds b and c, but not the other way round
+    shared = [ln for ln in (root / 'same-words.txt').read_text(encoding='utf-8').splitlines() if ln.strip() and not ln.startswith('#')]
+    return {'name': unit['name'], 'ask': unit['jar'], 'keys': [{'w': f, 'm': m} for f, m, _ in keys],
+            'same': [same(g) for g in shared + unit.get('same', [])], 'parts': parts}
+
+
 def pic(rest, prefix):
     """img <file in the unit's img/ folder> | caption  ->  the booklet's picture, where it sits in the booklet."""
     f = [x.strip() for x in rest.split('|', 1)]
@@ -605,7 +639,7 @@ def head(title, depth, unit, extra=''):
     up = '../' * depth
     return (f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><script src="{up}gate.js?v=2"></script>'
             '<meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
-            f'<title>{esc(title)}</title>\n<link rel="stylesheet" href="{up}units/unit-pages.css?v={V}">' + (f'<link rel="stylesheet" href="{up}units/my-notes.css?v={NV}">' if unit.get('notes') else '') + f'{extra}\n</head>')
+            f'<title>{esc(title)}</title>\n<link rel="stylesheet" href="{up}units/unit-pages.css?v={V}">' + (f'<link rel="stylesheet" href="{up}units/my-notes.css?v={NV}">' if unit.get('notes') else '') + (f'<link rel="stylesheet" href="{up}jar/jar.css?v={JV}">' if 'jar' in unit else '') + f'{extra}\n</head>')
 
 
 def top(unit, depth, home):
@@ -622,6 +656,7 @@ def tail(unit, depth, page_id, data):
             f'<script src="{up}stupid-pots/lms.js?v=10" data-prefix="{unit["id"]}-"></script>\n'
             f'<script src="{up}units/unit-pages.js?v={V}"></script>\n'
             + (f'<script src="{up}units/my-notes.js?v={NV}"></script>\n' if unit.get('notes') else '')
+            + (f'<script src="{up}jar/jar.js?v={JV}"></script>\n' if 'jar' in unit else '')
             + (f'<script src="{up}units/topic-quiz.js?v={QV}"></script>\n' if unit.get('topics') else '')
             + (f'<script src="{up}units/badge-game.js?v={BV}"></script>\n' if unit.get('badges') else '')
             + (f'<script src="{up}units/{unit["game"]}/game.js?v={GV}"></script>\n' if unit.get('game') else '')
@@ -841,6 +876,10 @@ def build(folder):
     rank = lambda i: next((k for k, o in enumerate(order) if i == o or i.startswith(o + '-')), 99)
     lst = sorted(({'id': h[0].strip(), 'name': h[1].strip(), 'year': h[2].strip()} for h in heads), key=lambda u: (rank(u['id']), u['id']))
     (root / 'search-units.json').write_text(json.dumps(lst, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    if 'jar' in unit:
+        (folder / 'jar.json').write_text(json.dumps(jar_index(unit, sections, used), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    jars = {h[0].strip() for p in root.glob('*/pages.txt') if re.search(r'^@jar\b', (t := p.read_text(encoding='utf-8')), re.M) for h in [re.search(r'^@unit (.*)$', t, re.M)[1].split('|')]}
+    (root / 'jar-units.json').write_text(json.dumps([u for u in lst if u['id'] in jars], ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     unread = [k[0][0] for i, k in enumerate(keys.keys) if i not in keys.used and any(fold(k[0][0]) == fold(re.split(r' / | = ', x.partition(' ')[2])[0].rstrip('$')) for x in unit.get('keylines', []))]
     print(f'{len(used)} key words' + (f'; listed but never in the reading: {", ".join(unread)}' if unread else ''))
     print(f'Built {len(sections)} pages + home in {folder}')

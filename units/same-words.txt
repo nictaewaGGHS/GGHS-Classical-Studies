@@ -1,0 +1,52 @@
+# Words that mean the same thing, for Ask the Thing in the Jar (jar/). A student who types one also finds the others.
+# One group a line, with / between. These are for every unit; a unit's own go in its pages.txt as "@same a / b / c".
+# a > b / c: a also finds b and c, but not the other way round.
+# Plurals and endings (-s, -ed, -ing) look after themselves, and so do the different forms of a key word.
+die / died / dead / death
+kill / slay / slaughter / murder / slaughtered
+animal > beast / cow / bull / ox / goat / sheep / pig / dog / horse
+baby / child / birth / childbirth / born / newborn / new-born
+children / boys / girls
+wedding / marriage / marry / married / bride / bridegroom / husband / wife
+funeral / burial / buried / bury / cremation / crematorium / pyre
+party / feast / banquet / dinner
+food / eat / meal / ate / eaten
+drink / drank / wine
+festival / festivals / holiday / celebration / games
+women / woman / female / wives
+men / man / male
+poor / humble
+rich / wealth / wealthy
+money / gold / fee / treasure
+slave / slaves / enslaved
+king / kings / emperor
+soldier / army / military / legion
+war / battle / fight / fought
+house / home / household
+farm / farmer / farming / crops / harvest / agriculture
+city / town
+sick / ill / illness / disease
+heal / healing / cure
+bad / unlucky
+good luck / lucky / good fortune
+future / predict / prediction / foretell / prophecy
+ghost / ghosts / spirits of the dead / haunt
+underworld / afterlife / hell
+punish / punished / punishment / punishable
+mistake / error / wrong / fault / failure
+clothes / clothing / dressed / wear / wore / uniform
+sky / heavens / stars
+start / began / begin / beginning
+end / ended / finish
+help / assist
+promise / vow / vows
+magic / spell / spells / charm / charms
+angry / anger / displeasure
+rule / law / laws
+job / role / duty / duties / responsible
+sex / sexual / fertility
+break / broke / broken
+world war / ww2 / ww1
+speak / spoke / spoken / talk / talked
+teach / taught
+choose / chosen / chose / appointed / elected

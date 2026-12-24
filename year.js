@@ -102,7 +102,11 @@
   // Gadgets tab: the code box. The teacher launches gadgets in class (gadgets/), and nothing shows here until there is a code to type.
   const gadgetTab = () => `<style>.gcode{display:flex;flex-wrap:wrap;gap:12px;align-items:end}.gcode label{display:grid;gap:4px;font-weight:700}.gcode input{font:700 34px Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;width:260px;padding:10px 14px;border:3px solid #140e0b;border-radius:12px;background:#fff;box-sizing:border-box}</style>
     <section class="card"><h2>Gadgets</h2><p>When your teacher puts a code on the board, type it here to join in: quick questions, votes, quiz battles and more.</p>
-      <form class="gcode" action="${window.SITE_ROOT}gadgets/"><label>The code<input name="code" maxlength="12" required autocomplete="off" autocapitalize="characters" spellcheck="false"></label><button class="btn alt">Join</button></form></section>`;
+      <form class="gcode" action="${window.SITE_ROOT}gadgets/"><label>The code<input name="code" maxlength="12" required autocomplete="off" autocapitalize="characters" spellcheck="false"></label><button class="btn alt">Join</button></form></section><div id="jar"></div>`;
+  // Ask the Thing in the Jar (jar/): shows only in a year with a unit she can look through (units/jar-units.json).
+  function jarCard() { const at = window.SITE_ROOT + 'jar/', V = '?v=1', put = () => { if (cur === 'gadgets' && $('jar')) Jar.mount($('jar'), { year: window.YEAR }); };
+    if (window.Jar) return put(); if (gameJs.jar) return; gameJs.jar = 1;
+    document.head.appendChild(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: at + 'jar.css' + V })); document.head.appendChild(Object.assign(document.createElement('script'), { src: at + 'jar.js' + V, onload: put, onerror: () => { gameJs.jar = 0; } })); }
   // Games tab: the year's badge systems, then every game on the Games page (games/list.js).
   function gamesTab() {
     if (!window.GAME_LIST && !gameJs.list) { gameJs.list = 1; const sc = document.createElement('script'); sc.src = window.SITE_ROOT + 'games/list.js?v=1'; sc.onload = () => { if (cur === 'games') draw(); }; document.head.appendChild(sc); }
@@ -576,7 +580,7 @@
       return;
     }
     if (cur === 'hub') { $('unit').innerHTML = hubHtml(); wireHub(); return; }
-    if (cur === 'gadgets') { if (!document.querySelector('.gcode')) $('unit').innerHTML = gadgetTab(); return; }   // a code half typed stays
+    if (cur === 'gadgets') { if (!document.querySelector('.gcode')) { $('unit').innerHTML = gadgetTab(); jarCard(); } return; }   // a code half typed stays
     if (cur === 'games') { $('unit').innerHTML = gamesTab(); return; }
     if (!(cur in ui)) {
       const op = openPick(term);

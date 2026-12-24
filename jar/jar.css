@@ -1,0 +1,53 @@
+/* Ask the Thing in the Jar (jar.js): her card in the Gadgets tab, and the small jar at the side of a unit's pages. */
+.jar-art{display:block;width:100%;height:auto;overflow:visible}
+.jar-eyes{transform-box:fill-box;transform-origin:center;animation:jar-blink 6s infinite}
+@keyframes jar-blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+.jar h2{margin:0 0 6px}
+.jar-top{display:flex;gap:24px;align-items:center}.jar-top .jar-art{flex:0 0 120px;width:120px}.jar-top p{margin:0 0 10px;max-width:46em}
+.jar-form{display:flex;gap:10px;align-items:flex-end;margin-top:14px}
+.jar-form label{flex:1;min-width:0;font-weight:700}
+.jar-form input{display:block;width:100%;box-sizing:border-box;min-height:48px;margin-top:4px;font:19px Arial,sans-serif;padding:8px 14px;border:2px solid #140e0b;border-radius:10px;background:#fff;color:#140e0b}
+.jar-form input:focus{outline:3px solid #cf7a3c;outline-offset:1px}
+.jar-form .btn{min-height:48px;flex:0 0 auto}
+.jar-unit label{display:inline-block;margin-top:10px}.jar-unit select{font:17px Arial,sans-serif;padding:6px 10px;border:2px solid #b8a68c;border-radius:8px;background:#fff;color:#140e0b;max-width:100%}
+.jar-try{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}.jar-try[hidden]{display:none}
+.jar-try button{font:16px/1.3 Arial,sans-serif;text-align:left;padding:8px 14px;border:2px solid #b8a68c;border-radius:18px;background:#fff;color:#140e0b;cursor:pointer}
+.jar-try button:hover{border-color:#cf7a3c;background:#f8efe0}
+.jar-turn{margin-top:18px}.jar-turn+.jar-turn{padding-top:16px;border-top:2px solid #d9c9b0}
+.jar .jar-you{margin:0 0 10px;font:700 19px/1.35 Arial,sans-serif}.jar-you span{display:block;font-weight:400;font-size:15px;color:#5d5247}
+.jar .jar-says{margin:0 0 10px;font:italic 20px/1.35 Georgia,serif;color:#8a3d18}
+.jar-key{margin:0 0 10px;padding:8px 14px;border-left:5px solid #cf7a3c;background:#f8efe0;border-radius:0 8px 8px 0}.jar-key b{display:block;font:20px/1.25 Georgia,serif}
+.jar-hit{margin:0 0 10px;padding:12px 16px;border:1px solid #d9c9b0;border-radius:10px;background:#fff}
+.jar-hit p{margin:0 0 8px;line-height:1.5}.jar-src{display:block;margin-bottom:4px;font-size:16px}
+.jar-hit mark{background:#f3c49c;color:inherit;border-radius:3px}
+.jar-hit a,.jar-note a{color:#8a3d18;font-weight:700}
+.jar .jar-note{margin:10px 0;font-size:16px;color:#5d5247}
+.jar-clear{font:16px Arial,sans-serif;padding:8px 0;border:0;background:none;color:#5d5247;text-decoration:underline;cursor:pointer}
+.jar-lit{background:#f6d9bf;color:#140e0b;border-radius:6px;box-shadow:0 0 0 8px #f6d9bf}
+@media(max-width:599px){.jar-top{display:block}.jar-top .jar-art{width:84px;margin-bottom:10px}}
+@media(prefers-reduced-motion:reduce){.jar-eyes{animation:none}}
+
+/* at the side of a unit's pages: in the My notes column */
+.jar-tab{display:block;width:48px;height:60px;margin-top:10px;padding:5px 7px;box-sizing:border-box;border:2px solid var(--ink);border-radius:14px;background:var(--panel);cursor:pointer}
+.jar-tab:hover{background:#f6d9bf}
+.jar-body{display:none;box-sizing:border-box;background:var(--panel);border:2px solid var(--ink);border-top:0;border-radius:0 0 14px 14px;padding:14px 16px 16px;overflow-y:auto;overscroll-behavior:contain}
+.jar-body h2{font:23px/1.2 Georgia,serif}.jar-body summary{cursor:pointer;color:#8a3d18;font-weight:700}.jar-body details p{margin:6px 0}.jar-body .jar-how{margin:8px 0 0}
+.jar-body .btn{padding:9px 18px}
+.cnotes.with-jar.open{display:flex;flex-wrap:wrap;align-items:stretch}
+.cnotes.with-jar.open .nt-toggle{flex:1;width:auto;border-radius:14px 0 0 0}
+.cnotes.with-jar.open .jar-tab{flex:0 0 58px;height:auto;min-height:48px;margin:0 0 0 -2px;padding:3px 0;border-radius:0 14px 0 0}
+.cnotes.with-jar.open .jar-tab .jar-art{height:38px;width:auto;margin:0 auto}
+.cnotes.with-jar.open .nt-body{flex:0 0 100%;box-sizing:border-box}
+.cnotes.with-jar.open.ask .nt-body{display:none}.cnotes.with-jar.open.ask .jar-body{display:block;flex:0 0 100%}
+.cnotes.with-jar.open.ask .nt-toggle{background:var(--panel)}.cnotes.with-jar.open.ask .nt-toggle .x{display:none}
+.cnotes.with-jar.open.ask .jar-tab{background:var(--clay);flex-basis:96px;display:flex;align-items:center;justify-content:center;gap:8px}
+.cnotes.with-jar.open.ask .jar-tab .jar-art{margin:0}
+.cnotes.with-jar.open.ask .jar-tab::after{content:"✕";font:700 17px Arial,sans-serif;color:var(--ink)}
+.withmenu.notes-on.jar-on{grid-template-columns:330px minmax(0,1fr) 400px}.withmenu.menu-off.notes-on.jar-on{grid-template-columns:76px minmax(0,1fr) 400px}
+@media(max-width:899px){
+.withmenu.notes-on.jar-on,.withmenu.menu-off.notes-on.jar-on{display:block}
+.cnotes.with-jar:not(.open){display:flex;gap:8px}.cnotes.with-jar:not(.open) .jar-tab{margin:0;height:48px;padding:3px 9px}
+.cnotes.with-jar.open{width:min(374px,100vw);box-sizing:border-box}
+.jar-body{border-top:2px solid var(--ink);border-radius:0 0 14px 14px;box-shadow:0 8px 24px rgba(20,14,11,.35)}
+}
+.jar-body:has(.jar-turn) .jar-how{display:none}

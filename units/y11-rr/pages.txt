@@ -123,6 +123,45 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit.
 @endpage
 @notes
+# Ask the Thing in the Jar (jar/): @jar puts her on these pages and in the Gadgets tab. After it, questions to suggest.
+# @same a / b = words that mean the same thing in this unit; a > b = a also finds b, but not the other way round (the everyday ones are in units/same-words.txt).
+@jar Who were the Vestal Virgins? ;; What does a haruspex do? ;; Why did the Romans sacrifice animals? ;; What happened at the Saturnalia? ;; How did the sacred chickens work? ;; What is a numen?
+@same sacrifice / offering / offerings / victim / victims / immolare
+@same steps / process / procedure
+@same pray / prayer / prayers / praying / invocation / beseech
+@same priest > pontifices / pontifex / priestess
+@same pontifices / pontifex > priest
+@same divination / augury / haruspicy / auspices / signs from the gods / will of the gods
+@same augury / augur / auspices / bird signs / birds / bird-watching
+@same bird > vulture / raven / owl / chicken
+@same liver / organs / entrails / guts / exta / internal organs
+@same sign / signs / omen / omens
+@same fortune teller / astrologer / soothsayer
+@same star signs / horoscope / zodiac / astrology
+@same god / gods / deity / deities / goddess / the divine
+@same spirit / spirits / numen / numina
+@same household gods / house gods / family gods > Lares / Penates
+@same shrine / lararium
+@same Karl Marx / Marx / conflict theory
+@same sociologist / theorist > Durkheim / Weber / Marx
+@same coming of age / toga virilis / puberty / manhood / growing up / bulla
+@same head of the family / paterfamilias / father of the family
+@same calendar / religious year
+@same naked / striptease / stripped
+@same curse / curse tablet / revenge
+@same many gods / polytheism / polytheistic
+@same one god / monotheism / monotheistic
+@same Sibylline books / Sibyl / prophetess
+@same chief priest / Pontifex Maximus / high priest / head priest
+@same lightning / thunder / storm
+@same dream / dreams / nightmare
+@same temple / temples / cella
+@same sacred fire / fire of Vesta
+@same buried alive / broken her vow
+@same Valentine's Day / Lupercalia
+@same word religion / religio / religare
+@same public festivals / state festivals / state ceremonies
+@same Christmas / Saturnalia
 @minigame 1 | pontifex/#rock | Sacred, Profane or Just a Rock? | One of them bites.
 @minigame 2 | pontifex/#gods | There’s a God for That | One real god, two made-up ones. Please be careful with the manure.
 @minigame 3 | pontifex/#which | Which God? | Help a queue of ridiculous Romans to find the right god.
