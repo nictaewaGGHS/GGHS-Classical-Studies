@@ -14,6 +14,21 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
 @notes
+@jar What is labelling theory? ;; What are daevas? ;; What did the Greeks think of Persian mages? ;; How did they write a curse tablet? ;; What is necromancy? ;; How did you make someone fall in love with magic?
+@same demon / demons / daeva / daevas
+@same mage / mages / magos / magi / magician
+@same witch / witches / sorceress / female sorcerers
+@same sorcerer / sorcerers / goes / wizard
+@same necromancy / evocation / raise the dead / raising the dead / reanimation
+@same curse / curses / curse tablet / curse tablets / binding spell / defixio
+@same love magic / love spell / erotic magic / love charm / love potion / fall in love
+@same werewolf / werewolves / wolf
+@same exorcism / exorcise / lay the ghost
+@same Zoroastrianism / Zoroastrian / Zarathustra
+@same labelling / labelling theory / label / labels
+@same deviance / deviant
+@same purity / purity laws / pollution / pure / clean
+@same corpse / dead body
 @endpart Getting started and demonology | 0-1
 @endpart The Avesta | 2-3
 @endpart The daevas | 4-7
@@ -62,6 +77,7 @@
 @key social construction of deviance = the way a society marks some people, beings or practices as deviant
 @key-check initiates = people who have been through the ceremony to join a secret cult
 @key-skip legion
+@key-skip Apollonius
 
 # Mini-game: section | address | name | one line. The game is in shop/ (story.js = all the words).
 @minigame 1 | shop/#1 | Curses & Co. | Your great-aunt has vanished. She has left you her occult shop, and a small demon called Kevin.

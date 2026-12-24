@@ -15,6 +15,21 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
 @notes
+@jar Why did Tiberius Gracchus die? ;; What did Sulla change when he was dictator? ;; What was the First Triumvirate? ;; Why did Caesar cross the Rubicon? ;; Why did they kill Caesar on the Ides of March? ;; What happened at Actium?
+@same Mark Antony / Marcus Antonius / Antony / Antonius
+@same Octavian / Augustus / Octavian Caesar
+@same first triumvirate / triumvirate / Pompey, Crassus and Caesar
+@same mercy / clementia / clemency
+@same murder / assassination / assassinated / Ides of March / conspirators
+@same tradition / traditions / mos maiorum
+@same ambition / ambitious
+@same land reform / land reforms / land bill / agrarian
+@same proscriptions / proscription / death lists / proscribed
+@same consul / consuls / consulship
+@same dictator / dictatorship
+@same propaganda / image
+@same Cleopatra / Egyptian queen
+@same slave revolt / Spartacus
 @endpart Sources and values | 0.1-0.1
 @endpart The Gracchi, Marius and Sulla | 1.1-1.2
 @endpart Pompey, Crassus, Caesar and the First Triumvirate | 1.3-1.5
@@ -55,6 +70,8 @@
 @key pediment = an architectural feature normally kept for temples
 @key-check dignitas = a man’s reputation and standing
 @key-check triumph$ = a victory procession through Rome for a general
+@key-check Cato the Younger / Cato = Roman senator and Stoic (95 to 46 BCE), who opposed Caesar and killed himself rather than live under him
+@key-skip Ptolemy
 
 @minigame 1.1 | tortoise/#1 | Tortoise of Vengeance | Scipio Nasica had soup for lunch. The soup was your mother.
 @minigame 1.2 | tortoise/#2 | Tortoise of Vengeance | Feed Marius until he’s big enough to break the rules. Then make Sulla.

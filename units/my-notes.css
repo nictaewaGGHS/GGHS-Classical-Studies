@@ -7,7 +7,9 @@
 .cnotes{grid-column:3;grid-row:1;position:sticky;top:0;z-index:21;padding:16px 16px 16px 0;font-size:16px;line-height:1.4}
 .nt-toggle{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--clay);color:var(--ink);border:2px solid var(--ink);border-radius:14px;font:700 17px Arial,sans-serif;cursor:pointer}
 .nt-toggle:hover{background:#e08a4c}
-.cnotes:not(.open) .nt-toggle{writing-mode:vertical-rl;width:48px;min-height:140px;padding:14px 0}
+.cnotes:not(.open) .nt-toggle{width:48px;height:60px;box-sizing:border-box;padding:5px 7px;background:var(--panel)}
+.cnotes:not(.open) .nt-toggle:hover{background:#f6d9bf}
+.nt-art{display:block;width:100%;height:auto}.cnotes:not(.open) .nt-name,.cnotes.open .nt-art{display:none}
 .cnotes.open .nt-toggle{width:100%;min-height:48px;justify-content:space-between;padding:10px 16px;border-radius:14px 14px 0 0}
 .nt-toggle .x{display:none}.cnotes.open .nt-toggle .x{display:inline}
 .nt-body{display:none;background:var(--panel);border:2px solid var(--ink);border-top:0;border-radius:0 0 14px 14px;padding:14px 16px 16px}
@@ -23,14 +25,15 @@
 .nt-tell{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
 @media(max-width:899px){
 .cnotes{height:64px;width:max-content;margin:-64px 0 0 auto;padding:8px 12px}
-.cnotes:not(.open) .nt-toggle,.cnotes.open .nt-toggle{writing-mode:horizontal-tb;width:auto;min-height:48px;padding:10px 16px;margin-left:auto}
+.cnotes:not(.open) .nt-toggle{width:48px;height:48px;padding:3px 9px;margin-left:auto}
+.cnotes.open .nt-toggle{width:auto;min-height:48px;padding:10px 16px;margin-left:auto}
 .cnotes.open .nt-toggle{border-radius:14px 14px 0 0}
 .nt-body{border-top:2px solid var(--ink);border-radius:14px 0 14px 14px;width:min(350px,calc(100vw - 24px));box-shadow:0 8px 24px rgba(20,14,11,.35)}
 }
 /* On Stupid Pots and Crusty Old Buildings: a tab at the right edge that opens over the page. They have their own colours, so it brings its own. */
 .cnotes [hidden]{display:none}
 .cnotes.float{--ink:#140e0b;--clay:#cf7a3c;--cream:#f3ecdc;--panel:#fffaf2;--line:#d9c9b0;--mute:#5d5247;color-scheme:light;color:var(--ink);font-family:Arial,Helvetica,sans-serif;position:fixed;right:0;top:12px;z-index:90;height:auto;width:auto;margin:0;padding:0}
-.cnotes.float:not(.open) .nt-toggle{writing-mode:vertical-rl;width:38px;min-height:120px;padding:12px 0;font-size:16px;border-right:0;border-radius:14px 0 0 14px}
+.cnotes.float:not(.open) .nt-toggle{width:46px;height:56px;padding:5px 7px;margin:0;border-right:0;border-radius:14px 0 0 14px}
 .cnotes.float.open{right:12px;width:min(340px,calc(100vw - 24px))}
 .cnotes.float.open .nt-toggle{width:100%}
 .cnotes.float .nt-body{width:auto;border-top:0;border-radius:0 0 14px 14px;box-shadow:0 8px 24px rgba(20,14,11,.35)}

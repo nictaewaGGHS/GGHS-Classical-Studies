@@ -14,6 +14,21 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit.
 @endpage
 @notes
+@jar What was the agoge? ;; Who were the helots? ;; What was the krypteia? ;; Why were Spartan boys told to steal food? ;; How were Spartan girls brought up? ;; What did Spartan mothers say to their sons?
+@same agoge / Spartan education / training / upbringing
+@same school / education > agoge
+@same helots / helot / slaves
+@same perioikoi / perioeci / free non-citizens
+@same Spartiates / Spartiate / Spartan citizens
+@same mess / messes / syssition / syssitia / dining group / dining groups
+@same homosexuality / homosexual / gay / lovers / lover
+@same whipped / whipping / flogged / flogging / beaten
+@same secret police / krypteia
+@same Lycurgus / Lykourgos
+@same exercise / athletics / gymnastics / wrestling
+@same weak / puny / ill-born / deformed
+@same babies / baby / infant / infants / offspring / newborn
+@same coward / cowards / tremblers
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
 # and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;

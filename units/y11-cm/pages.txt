@@ -13,6 +13,21 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
 @notes
+@jar Why did Khronos swallow his children? ;; How did Prometheus trick Zeus? ;; What was inside Pandora’s jar? ;; How was the world made from Ymir? ;; How did Baldur die? ;; What happens at Ragnarok?
+@same swallow / swallowed / swallows / ate / eaten / devoured
+@same Pandora's box / Pandora's jar / Pandora / jar
+@same Chaos / Khaos / Chasm
+@same Earth / Gaia / Ge
+@same Sky / Ouranos / Uranus
+@same Loki / Loke
+@same Baldur / Balder / Baldr
+@same Ymir / Ymer
+@same Odin / Othin
+@same end of the world / apocalypse / Ragnarok
+@same castrate / castration / castrated / cut off
+@same create / created / creation / made
+@same first woman / Pandora
+@same viking / vikings / norse
 @endpart The Theogony and Greek creation | 1.1-1.4
 @endpart Prometheus and Pandora | 1.5-1.7
 @endpart Greek cosmic conflict and myths in practice | 1.8-1.12

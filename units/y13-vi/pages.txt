@@ -15,6 +15,19 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit, part by part.
 @endpage
 @notes
+@jar Is the Aeneid propaganda for Augustus? ;; Why does Aeneas leave Dido? ;; Why is Juno angry with the Trojans? ;; What happens to Laocoön? ;; Why does Aeneas go down to the underworld? ;; Who is Camilla?
+@same duty / pietas / piety / pious
+@same Vergil / Virgil
+@same Trojan horse / wooden horse
+@same rage / furor / fury / anger / madness
+@same fate / fatum / destiny
+@same Juno / Hera
+@same Venus / Aeneas' mother
+@same Anchises / Aeneas' father
+@same Ascanius / Iulus
+@same propaganda / pro-Augustan / Augustan
+@same Dido / queen of Carthage / Carthage
+@same optimist / pessimist / two voices / Harvard school
 @endpart Virgil and his Rome | 0.1-0.2
 @endpart Books 1 and 2 | 1.1-1.2
 @endpart Books 3 and 4 | 1.3-1.5

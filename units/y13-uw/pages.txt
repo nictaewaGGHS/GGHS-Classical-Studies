@@ -14,12 +14,26 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit.
 @endpage
 @notes
+@jar What did the Greeks bury with the dead? ;; What happens to Achilles in the underworld? ;; What was life like in Elysium? ;; Who is Charon? ;; How did Orpheus lose Eurydice? ;; What is Tartarus like?
+@same ferryman / Charon / boatman
+@same Hades / underworld / the house of Hades
+@same Persephone / Kore / Proserpina
+@same soul / souls / psyche / shade / shades
+@same heaven / Elysium / Elysian Fields / Isles of the Blessed
+@same gold tablets / gold leaves / Orphic tablets / Orphic
+@same punished / punishment / Tartarus / Sisyphus / Tantalus
+@same Cerberus / Kerberos / dog
+@same grave / graves / tomb / tombs / burial
+@same Mysteries / Eleusis / Eleusinian Mysteries / initiates
+@same reborn / reincarnation / rebirth / transmigration
+@same Hermes / psychopompos / guide of souls
 @endpart Greek death, souls and ghosts | 1.1-1.3
 @endpart The Greek underworld | 2.1-2.5
 @endpart The Roman underworld | 3.1-3.6
 @endpart Dante’s underworld | 4.1-4.4
 @button Open the Assessment tab
 @glossary psyche = soul; also “breath” ;; eidolon = image or phantom of a dead person ;; katabasis = a journey down, usually to the underworld ;; nekyia = calling up the dead to question them ;; psychopompos = guide of souls: Hermes’ job ;; Erebus = darkness; the gloom of the underworld ;; Asphodel = the meadow where most souls wander ;; Tartarus = the deepest pit; prison of the Titans ;; Elysium = paradise for a lucky few ;; obol = small coin; the ferryman’s fee ;; Dis, Pluto = Hades, king of the underworld ;; Proserpina = Persephone, his queen ;; Ceres = Demeter, goddess of crops ;; Jupiter, Jove = Zeus, king of the gods ;; Juno = Hera, queen of the gods ;; Bacchus = Dionysos, god of wine ;; Venus = Aphrodite, goddess of love ;; Hercules = Herakles, who fetched Cerberus ;; terza rima = rhyme in threes: aba bcb cdc ;; contrapasso = a punishment that fits the sin ;; Limbo = the edge of hell; no pain, no hope ;; Purgatory = where saved souls are made clean ;; heretic = someone who rejects Church teaching ;; allegory = a story with a second meaning ;; Hades = the god, and his realm ;; epithet = descriptive title ;; shade = a soul in the underworld ;; agathos daimon = good spirit ;; Anthesteria = Athenian spring festival ;; libation = drink offering ;; Tiresias = blind prophet ;; Demeter = goddess of grain ;; Eleusis = town near Athens ;; mysteries = secret rites ;; patrilocal = the wife moves in ;; Cerberus = hound of Hades ;; Eurystheus = king who set the labours ;; Taenarum = cave to Hades ;; initiate = joins the rites ;; Dionysos = god of theatre ;; Xanthias = his slave ;; Charon = ferryman ;; mystai = initiates ;; Styx = river of oaths ;; Lethe = forgetfulness ;; Acheron = river of sorrow ;; Georgics = a poem on farming ;; lyre = stringed instrument ;; Bacchae = women who worship Bacchus ;; Sibyl = Apollo’s prophetess ;; Avernus = the lake at the way in ;; pietas = duty to gods, family, Rome ;; Metamorphoses = “changes of shape” ;; Tisiphone = one of the three Furies ;; Ino = foster mother of Bacchus ;; forum = main square of a Roman town ;; Cyane = a water nymph ;; pomegranate = fruit full of red seeds ;; pathos = writing that makes you feel pity ;; bathos = a drop from serious to silly ;; Hymen = god of weddings ;; Maenads = another name for the Bacchae ;; personification = an idea shown as a person ;; purge = to clean out ;; Inferno = Italian for hell ;; canto = a chapter of a poem ;; pagan = follower of the old gods ;; vestibule = entrance hall ;; Beatrice = the woman Dante loved ;; Minos = judge of the dead ;; Ulysses = Roman name for Odysseus ;; lasting influence = an effect that goes on through time
+@key-skip Gorgias
 
 @assessment The Assessment
 p Achievement Standard 91398: Demonstrate understanding of the lasting influences of the classical world on other cultures across time (6 credits).

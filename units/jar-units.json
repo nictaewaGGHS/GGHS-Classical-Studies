@@ -1,7 +1,275 @@
 [
  {
+  "id": "y11-rs",
+  "name": "Roman Society",
+  "year": "Year 11",
+  "ask": [
+   "What is stratification?",
+   "What did a client do for his patron?",
+   "How did slaves get their freedom?",
+   "What power did the paterfamilias have?",
+   "What jobs did slaves do?",
+   "What made a good Roman wife?"
+  ]
+ },
+ {
+  "id": "y11-ss",
+  "name": "Spartan Society",
+  "year": "Year 11",
+  "ask": [
+   "What was the agoge?",
+   "Who were the helots?",
+   "What was the krypteia?",
+   "Why were Spartan boys told to steal food?",
+   "How were Spartan girls brought up?",
+   "What did Spartan mothers say to their sons?"
+  ]
+ },
+ {
   "id": "y11-rr",
   "name": "Roman Religion",
-  "year": "Year 11"
+  "year": "Year 11",
+  "ask": [
+   "Who were the Vestal Virgins?",
+   "What does a haruspex do?",
+   "Why did the Romans sacrifice animals?",
+   "What happened at the Saturnalia?",
+   "How did the sacred chickens work?",
+   "What is a numen?"
+  ]
+ },
+ {
+  "id": "y11-cm",
+  "name": "Creation Myths",
+  "year": "Year 11",
+  "ask": [
+   "Why did Khronos swallow his children?",
+   "How did Prometheus trick Zeus?",
+   "What was inside Pandora’s jar?",
+   "How was the world made from Ymir?",
+   "How did Baldur die?",
+   "What happens at Ragnarok?"
+  ]
+ },
+ {
+  "id": "y11-ar",
+  "name": "Argonautika",
+  "year": "Year 11",
+  "ask": [
+   "Why did Hera hate Pelias?",
+   "What happened on Lemnos?",
+   "Why was Herakles left behind?",
+   "What are the steps of a thusia?",
+   "How was Apsyrtos murdered?",
+   "What are the rules of xenia?"
+  ]
+ },
+ {
+  "id": "y11-gm",
+  "name": "Gender and Myth",
+  "year": "Year 11",
+  "ask": [
+   "What does Judith Butler say about gender?",
+   "What did Semonides think of women?",
+   "Why did Clytemnestra kill Agamemnon?",
+   "Why did Medea kill her sons?",
+   "How did Pentheus die?",
+   "What does it mean to label women as deviant?"
+  ]
+ },
+ {
+  "id": "y12-gr",
+  "name": "Greek Religion",
+  "year": "Year 12",
+  "ask": [
+   "What was a Greek sanctuary like?",
+   "Why did the Greeks sacrifice to the gods?",
+   "What happened at the Panathenaea?",
+   "What happened at the Mysteries of Eleusis?",
+   "Who were the bears of Artemis Brauronia?",
+   "What is a hero cult?"
+  ]
+ },
+ {
+  "id": "y12-dv",
+  "name": "Deviance",
+  "year": "Year 12",
+  "ask": [
+   "What is labelling theory?",
+   "What are daevas?",
+   "What did the Greeks think of Persian mages?",
+   "How did they write a curse tablet?",
+   "What is necromancy?",
+   "How did you make someone fall in love with magic?"
+  ]
+ },
+ {
+  "id": "y12-il",
+  "name": "Iliad vs Troy",
+  "year": "Year 12",
+  "ask": [
+   "Why is Achilles so angry?",
+   "What is the difference between timē and kleos?",
+   "Why does Hector go out to fight Achilles?",
+   "What does Sarpedon say about why heroes fight?",
+   "How does Priam get Hector’s body back?",
+   "Is Helen to blame for the war?"
+  ]
+ },
+ {
+  "id": "y12-dr",
+  "name": "Death of the Roman Republic",
+  "year": "Year 12",
+  "ask": [
+   "Why did Tiberius Gracchus die?",
+   "What did Sulla change when he was dictator?",
+   "What was the First Triumvirate?",
+   "Why did Caesar cross the Rubicon?",
+   "Why did they kill Caesar on the Ides of March?",
+   "What happened at Actium?"
+  ]
+ },
+ {
+  "id": "y13-me",
+  "name": "Medusa",
+  "year": "Year 13",
+  "ask": [
+   "What is dangerous beauty?",
+   "What is a beautiful monster?",
+   "How did Perseus kill Medusa?",
+   "What did early Gorgons look like?",
+   "When did Medusa become beautiful?",
+   "What is a gorgoneion?"
+  ]
+ },
+ {
+  "id": "y13-ot",
+  "name": "Odyssey through Time",
+  "year": "Year 13",
+  "ask": [
+   "What happens in the Cyclops’ cave?",
+   "What was Penelope’s trick with the shroud?",
+   "Why does Odysseus leave Calypso?",
+   "How is Odysseus recognised when he gets home?",
+   "What happens when Odysseus meets Nausicaa?",
+   "What is a catabasis?"
+  ]
+ },
+ {
+  "id": "y13-uw",
+  "name": "The Underworld through Time",
+  "year": "Year 13",
+  "ask": [
+   "What did the Greeks bury with the dead?",
+   "What happens to Achilles in the underworld?",
+   "What was life like in Elysium?",
+   "Who is Charon?",
+   "How did Orpheus lose Eurydice?",
+   "What is Tartarus like?"
+  ]
+ },
+ {
+  "id": "y13-id-aristophanes",
+  "name": "Ideologies: Aristophanes",
+  "year": "Year 13",
+  "ask": [
+   "What is parrhēsia?",
+   "What does Aristophanes say about Kleon?",
+   "Why do the women take over the Akropolis?",
+   "Who is the Sausage-seller?",
+   "Why did Aristophanes attack Kleon?",
+   "What is Cloudcuckooland?"
+  ]
+ },
+ {
+  "id": "y13-id-greece",
+  "name": "Ideologies: Ancient Greece",
+  "year": "Year 13",
+  "ask": [
+   "Why did the Mycenaean palaces fall?",
+   "Who was Milman Parry?",
+   "How did Solon help people in debt?",
+   "How did Kleisthenes make Athens a democracy?",
+   "What happened at Marathon?",
+   "Why did Athens and Sparta go to war?"
+  ]
+ },
+ {
+  "id": "y13-id-ovid",
+  "name": "Ideologies: Ovid’s Metamorphoses",
+  "year": "Year 13",
+  "ask": [
+   "Why did Augustus exile Ovid?",
+   "Why did Daphne turn into a tree?",
+   "Why did Minerva punish Arachne?",
+   "What happened to Actaeon?",
+   "Is Ovid for or against Augustus?",
+   "What was the Golden Age?"
+  ]
+ },
+ {
+  "id": "y13-id-plato",
+  "name": "Ideologies: Plato",
+  "year": "Year 13",
+  "ask": [
+   "What was Socrates charged with?",
+   "What happens to the prisoners in the Cave?",
+   "What is Euthyphro’s dilemma?",
+   "What did Protagoras mean by ‘man is the measure’?",
+   "Can virtue be taught?",
+   "What does the ring of Gyges story show?"
+  ]
+ },
+ {
+  "id": "y13-id-pompeii",
+  "name": "Pompeii",
+  "year": "Year 13",
+  "ask": [
+   "What happened when Vesuvius erupted?",
+   "What was the Forum used for?",
+   "Who was Eumachia?",
+   "How did the baths work?",
+   "What was a thermopolium?",
+   "Who lived in the House of the Vettii?"
+  ]
+ },
+ {
+  "id": "y13-id-pots",
+  "name": "Greek vase painting",
+  "year": "Year 13",
+  "ask": [
+   "What is black-figure?",
+   "Who was Exekias?",
+   "What was a krater used for?",
+   "What is the difference between black-figure and red-figure?",
+   "What is white-ground?",
+   "Who was the Berlin Painter?"
+  ]
+ },
+ {
+  "id": "y13-al",
+  "name": "Alexander the Great",
+  "year": "Year 13",
+  "ask": [
+   "Who was behind the murder of Philip?",
+   "Why did Alexander destroy Thebes?",
+   "Why did Alexander burn Persepolis?",
+   "What happened at the Siwah oasis?",
+   "What was proskynesis?",
+   "Why did Alexander’s men mutiny?"
+  ]
+ },
+ {
+  "id": "y13-vi",
+  "name": "Virgil’s Aeneid",
+  "year": "Year 13",
+  "ask": [
+   "Is the Aeneid propaganda for Augustus?",
+   "Why does Aeneas leave Dido?",
+   "Why is Juno angry with the Trojans?",
+   "What happens to Laocoön?",
+   "Why does Aeneas go down to the underworld?",
+   "Who is Camilla?"
+  ]
  }
 ]

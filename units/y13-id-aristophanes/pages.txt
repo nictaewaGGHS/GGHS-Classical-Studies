@@ -15,6 +15,21 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
 @notes
+@jar What is parrhēsia? ;; What does Aristophanes say about Kleon? ;; Why do the women take over the Akropolis? ;; Who is the Sausage-seller? ;; Why did Aristophanes attack Kleon? ;; What is Cloudcuckooland?
+@same demagogue / demagogues / Kleon
+@same jury / juries / juror / jurors / court / courts
+@same Acharnians / Akharnians
+@same Knights / Horsemen
+@same Assembly / Ekklesia / Pnyx
+@same Council / Boule
+@same free speech / parrhesia
+@same people / demos / Demos
+@same peace / truce / peace treaty
+@same sex strike / Lysistrata
+@same sophist / sophists / new education
+@same Cloudcuckooland / city in the sky / Birds
+@same empire / tribute / allies
+@same old values / nostalgia / good old days
 @endpart Approaching Aristophanes | 0.1-0.5
 @endpart Democracy at work | 1.1-1.4
 @endpart Demagogues and free speech | 2.1-2.4
@@ -42,6 +57,8 @@
 @key Lenaia = a four-day winter festival of Dionysus
 @key City Dionysia = a six-day spring festival of Dionysus
 @key Pnyx = the hillside where the Assembly met
+@key-skip Phrynichus
+@key-check Demosthenes = Athenian general in the Peloponnesian War, who fought at Pylos (not the later speaker with the same name)
 
 @assessment The Assessment
 p Achievement Standard 91397: Demonstrate understanding of significant ideas and values in the classical world.

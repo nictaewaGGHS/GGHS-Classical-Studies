@@ -14,6 +14,22 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit.
 @endpage
 @notes
+@jar What was a Greek sanctuary like? ;; Why did the Greeks sacrifice to the gods? ;; What happened at the Panathenaea? ;; What happened at the Mysteries of Eleusis? ;; Who were the bears of Artemis Brauronia? ;; What is a hero cult?
+@same sacrifice / thysia / thusia / offering / offerings
+@same Mysteries / Eleusinian Mysteries / Mysteries of Eleusis / Eleusis
+@same Panathenaea / Greater Panathenaea / Panathenaic festival
+@same peplos / robe
+@same family / oikos / household
+@same giving and getting / reciprocity / reciprocal / charis
+@same god like humans / anthropomorphism / anthropomorphic
+@same underworld gods / chthonic / chthonian
+@same sky gods / ouranic / Olympian
+@same priestess / priestesses / priest / priests
+@same temenos / sanctuary / sacred area
+@same hero / heroes / heroine / heroines / hero cult
+@same Hades / Pluto / Plouton
+@same Persephone / Kore
+@same title / epithet / epithets
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,
 # and found by the search box. word / other forms = meaning. A form with a capital letter only matches with the capital;
@@ -75,6 +91,7 @@
 @key oikos = household and family
 @key-check initiates = people who have been through the ceremony to join a secret cult
 @key-skip equestrian
+@key-skip Apollodorus
 
 # The game: worship/ (hand-written). One button on each section page, opening that step.
 @minigame 2 | worship/#2 | Worship Me | You have decided that you are a goddess. Pick your spot and build your sanctuary.

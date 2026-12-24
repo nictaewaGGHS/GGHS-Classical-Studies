@@ -14,6 +14,18 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
 @notes
+@jar What does Judith Butler say about gender? ;; What did Semonides think of women? ;; Why did Clytemnestra kill Agamemnon? ;; Why did Medea kill her sons? ;; How did Pentheus die? ;; What does it mean to label women as deviant?
+@same Clytemnestra / Klytemnestra / Clytaemnestra
+@same sons / children / boys
+@same sexist / sexism / misogyny / misogynistic / misogynist
+@same performance / performativity / performing / performed
+@same deviant / deviance / abnormal
+@same exceptional / exceptionalism
+@same Bacchae / Bacchic women / maenads / Bacchantes
+@same Dionysus / Bacchus
+@same gender roles / gender norms / gender expectations
+@same types of women / kinds of women
+@same socialisation / socialization / socialised
 @endpart Theories of gender | 1.1-1.5
 @endpart Semonides and Hesiod | 2.1-2.3
 @endpart Agamemnon | 3.1-3.3

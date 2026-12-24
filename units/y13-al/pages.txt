@@ -16,6 +16,25 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
 @notes
+@jar Who was behind the murder of Philip? ;; Why did Alexander destroy Thebes? ;; Why did Alexander burn Persepolis? ;; What happened at the Siwah oasis? ;; What was proskynesis? ;; Why did Alexander’s men mutiny?
+@same bowing / proskynesis / prostration
+@same mutiny / mutinied / refused to go on / Hyphasis / Opis
+@same Clitus / Cleitus / Cleitus the Black
+@same divine / god / son of Zeus / Ammon / Siwah
+@same assassination / murder / murdered
+@same Roxane / Roxana
+@same Porus / Poros
+@same Hephaestion / Hephaistion
+@same Gaugamela / Arbela
+@same Issus / Issos
+@same Tyre / Tyrians
+@same phalanx / sarissa / infantry
+@same companions / Companion Cavalry / cavalry
+@same fusion / policy of fusion / brotherhood of mankind / Susa weddings
+@same horse / Bucephalas / Bucephalus
+@same Gordian knot / Gordium
+@same burning / burned / burnt / fire
+@same siege / besieged / besiege
 @endpart Sources and background | 0.1-0.2
 @endpart Philip | 0.3-0.5
 @endpart Young Alexander and the murder of Philip | 0.6-1.1
@@ -45,6 +64,9 @@
 @key Hyphasis = the river Beas, where the army refused to go on
 @key Hydaspes = the river Jhelum, where Alexander met Porus
 @key-skip dictator
+@key-skip Pausanias
+@key-skip Hecataeus
+@key-check Ptolemy = Alexander’s friend and general, who later ruled Egypt as king and wrote a history of the campaign, which Arrian used
 
 @assessment The Assessment
 p Alexander the Great is assessed in the external exam at the end of the year (AS 91396: Analyse the impact of a significant historical figure on the classical world), so there is no assessment Doc.

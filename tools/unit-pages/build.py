@@ -15,10 +15,10 @@ from pathlib import Path
 
 V = 17  # bump to refresh unit-pages.css / unit-pages.js in browsers
 EV = 3   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
-JV = 2   # bump to refresh jar/jar.js and .css (Ask the Thing in the Jar; also in year.js)
+JV = 4   # bump to refresh jar/jar.js and .css (Ask the Thing in the Jar; also in year.js)
 MINIGAMES = False  # the @minigame buttons on section pages. Off since 23 Dec 2026, when the games moved to the Games page (games/); True and a rebuild brings them back
 GV = 20  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
-NV = 3   # bump to refresh units/my-notes.js and .css (the My notes box; also in stupid-pots/lms.js)
+NV = 4   # bump to refresh units/my-notes.js and .css (the My notes box; also in stupid-pots/lms.js)
 BV = 3   # bump to refresh units/badge-game.js, the shared part of the badge systems (also in y11/, y12/, y13/ and certificates/index.html)
 QV = 2   # bump to refresh units/topic-quiz.js (also in y11/, y12/, y13/ and certificates/index.html, y11-rs/dignitas and y11-ss/mother)
 
@@ -304,12 +304,13 @@ ENGLISH = {'time', 'ate', 'goes', 'bie'}  # Greek words that look like English o
 
 
 def key_words(unit):
-    """The unit's key words: its own @key lines, then its @glossary, then the shared units/key-words.txt. The first meaning given for a word wins.
-    Returns [(forms, meaning, whether Claude wrote it)] and the forms that only count when no other word follows them."""
-    shared = (Path(__file__).resolve().parents[2] / 'units' / 'key-words.txt').read_text(encoding='utf-8').splitlines()
-    lines = unit.get('keylines', []) + ['@gloss ' + g for g in unit.get('glossary', [])] + [x for x in shared if x.startswith('@key')]
+    """The unit's key words: its own @key lines, then its @glossary, then the shared units/key-words.txt, then the writers in units/who-is-who.txt.
+    The first meaning given for a word wins. Returns [(forms, meaning, 'who' for a writer)] and the forms that only count when no other word follows them."""
+    read = lambda f: [x for x in (Path(__file__).resolve().parents[2] / 'units' / f).read_text(encoding='utf-8').splitlines() if x.startswith('@key')]
+    lines = unit.get('keylines', []) + ['@gloss ' + g for g in unit.get('glossary', [])] + read('key-words.txt')
+    who = read('who-is-who.txt')
     keys, alone, have = [], set(), set()
-    for line in lines:
+    for i, line in enumerate(lines + who):
         kw, _, rest = line.partition(' ')
         forms, _, meaning = rest.partition(' = ')
         forms = [x.strip() for x in re.split(r' / |, ' if kw == '@gloss' else ' / ', forms)]
@@ -319,16 +320,21 @@ def key_words(unit):
         if kw != '@key-skip' and len(own) < len(forms) and kw == '@key':
             raise SystemExit('Key word listed twice: ' + line)
         have |= {fold(f) for f in forms}
-        if kw != '@key-skip' and own == forms:
-            keys.append((forms, meaning.strip(), kw == '@key-check'))
+        if i >= len(lines):  # a writer keeps the names that nobody else in this unit has (Seneca the Younger, but not Seneca)
+            if own:
+                keys.append((own, meaning.strip(), 'who'))
+        elif kw != '@key-skip' and own == forms:
+            keys.append((forms, meaning.strip(), ''))
     return keys, alone
 
 
 class Keys:
-    """mark() highlights the first mention of each key word in a part of the page;
+    """mark() highlights the first mention of each key word in a part of the page (a writer: once a page, and never in the unit about them);
     the meaning floats up when the reader points at it (unit-pages.js)."""
-    def __init__(self, keys=(), alone=()):
+    def __init__(self, keys=(), alone=(), name=''):
         self.keys, self.alone = keys, {fold(x) for x in alone}
+        self.who = {i for i, k in enumerate(keys) if k[2] == 'who'}
+        self.about = {i for i in self.who if any(re.search(r'\b' + re.escape(fold(f)) + r'\b', fold(name)) for f in keys[i][0])}
         self.find, self.accent = {}, set()
         for i, (forms, _, _) in enumerate(keys):
             for f in forms:
@@ -341,10 +347,13 @@ class Keys:
         alts = sorted(self.find, key=len, reverse=True)
         self.rx = re.compile(r'(?<![\w-])(?:' + '|'.join(re.escape(f) for f in alts) + r')(?![\w-])') if alts else None
         self.used = set()  # every key word found somewhere in the unit
-        self.start()
+        self.page()
+
+    def page(self):
+        self.seen = set(self.about)
 
     def start(self):
-        self.seen = set()
+        self.seen &= self.who
 
     def mark(self, htm):
         if not self.rx:
@@ -410,21 +419,38 @@ def jar_index(unit, sections, keys):
                     continue
                 k += 1
                 ps = []
+                if re.match(r'(Retrieve\b|What this (booklet|section) builds|Response question|Pause and check|Check your|Use the |Think about|Ways of knowing|Spot the|Lesson questions|(Spray|Bridge|Flow|Sets|Double|Matrix|Tree|Input).* · )', plain(it['title'])):
+                    continue  # tasks, with nothing to read
                 for w, rest in it['items']:
                     if w == 'p':
+                        if re.fullmatch(r'([^.!?]*\?\s*)+', plain(rest)):
+                            continue  # only questions
+                        if re.match(r'In your book:|(Apply|Test each|Rank|Weigh|Draw|Label|Explain|Describe|Read|(\w+: )?[Rr]eread|Place|Choose|Write|Fill in|Use|Look (at|back)|Compare|List|Match|Number|Sort|Complete|Add|Think|Discuss|Find|Pick|Decide|Go back|Turn to|Now \w+ (it|your))\b', plain(rest)) and len(rest) < 260:
+                            continue  # something to do
                         ps.append(['p', plain(rest)])
                     elif w == '>':
                         f = [x.strip() for x in plain(rest).replace(' // ', ' ').split('|', 2)]
                         ps.append(['s', f[2], f[0], f[1]] if len(f) == 3 else ['s', ' '.join(f)])
                     elif w == 'table':
-                        ps += [['t', re.sub(r'\s*(;;|//|·)\s*', ' · ', plain(r)).strip(' ·')] for r in rest.split('||')[1:]]
+                        rows = [re.sub(r'(\s*(;;|//|·)\s*([–—?]\s*(?=;;|//|·|$))*)+', ' · ', plain(r)).strip(' ·') for r in rest.split('||')[1:]]
+                        ps += [['t', r] for r in rows if ' · ' in r and not r.endswith('1 2 3 4 5')]  # not the rows a student fills in
                 parts.append({'u': f'{s["slug"]}/#s{k}', 'n': s['n'], 's': plain(s['title']), 't': re.sub(r'^\([ivx]+\)\s*', '', plain(it['title'])),
                               'p': [[unicodedata.normalize('NFC', x) for x in p] for p in ps]})
     split = lambda g: [x.strip() for x in g.split(' / ')]
     same = lambda g: [split(x) for x in g.split(' > ')] if ' > ' in g else split(g)  # a > b / c: a also finds b and c, but not the other way round
     shared = [ln for ln in (root / 'same-words.txt').read_text(encoding='utf-8').splitlines() if ln.strip() and not ln.startswith('#')]
-    return {'name': unit['name'], 'ask': unit['jar'], 'keys': [{'w': f, 'm': m} for f, m, _ in keys],
+    return {'name': unit['name'], 'year': unit['year'], 'ask': unit['jar'], 'keys': [{'w': f, 'm': m, **({'who': 1} if w else {})} for f, m, w in keys],
             'same': [same(g) for g in shared + unit.get('same', [])], 'parts': parts}
+
+
+def jar_units():
+    """units/jar-units.json: every unit with a jar.json, in the order of the course menus, with the questions she suggests."""
+    root = Path(__file__).resolve().parents[2] / 'units'
+    order = [m['id'] for y, ms in json.loads((root / 'menus.json').read_text(encoding='utf-8')).items() if y != 'about' for m in ms]
+    rank = lambda i: next((k for k, o in enumerate(order) if i == o or i.startswith(o + '-')), 99)
+    jars = {p.parent.name: json.loads(p.read_text(encoding='utf-8')) for p in root.glob('*/jar.json')}
+    (root / 'jar-units.json').write_text(json.dumps([{'id': i, 'name': jars[i]['name'], 'year': jars[i]['year'], 'ask': jars[i]['ask']} for i in sorted(jars, key=lambda i: (rank(i), i))],
+                                                    ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 
 
 def pic(rest, prefix):
@@ -531,7 +557,7 @@ class Page:
                 out.append(self.q(rest))
             elif kw == '>':
                 t, c, body = [x.strip() for x in rest.split('|', 2)]
-                out.append(f'<figure class="src"><figcaption><b>{inline(t)}</b><span>{inline(c)}</span></figcaption><blockquote>{'<br>'.join(self.keys.mark(inline(x)) for x in body.split(' // '))}</blockquote></figure>')  # ' // ' = new line (poetry)
+                out.append(f'<figure class="src"><figcaption><b>{inline(t)}</b><span>{self.keys.mark(inline(c))}</span></figcaption><blockquote>{'<br>'.join(self.keys.mark(inline(x)) for x in body.split(' // '))}</blockquote></figure>')  # ' // ' = new line (poetry)
             elif kw in ('sort', 'order', 'match'):
                 out.append(self.act(kw, rest))
             elif kw == 'map':
@@ -788,7 +814,7 @@ def build(folder):
     depth_unit = len(folder.parts)  # units/y11-rr -> 2
     meta = {'unit': unit['id'], 'name': unit['name'], 'year': unit['id'].split('-')[0], 'back': unit['back'],
             'nodes': [{'n': s['n'], 'title': s['title']} for s in sections]}
-    keys = Keys(*key_words(unit))
+    keys = Keys(*key_words(unit), unit['name'])
     extra = practice(folder, sections)
     unit['topics'] = quizzes(folder, sections, extra)
     if unit['topics']:
@@ -799,6 +825,7 @@ def build(folder):
     # ---- one page per section
     for i, s in enumerate(sections):
         P = Page(s, keys)
+        keys.page()
         depth = depth_unit + 1
         body = []
         subs, k = [], 0
@@ -902,8 +929,7 @@ def build(folder):
     (root / 'search-units.json').write_text(json.dumps(lst, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     if 'jar' in unit:
         (folder / 'jar.json').write_text(json.dumps(jar_index(unit, sections, used), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    jars = {h[0].strip() for p in root.glob('*/pages.txt') if re.search(r'^@jar\b', (t := p.read_text(encoding='utf-8')), re.M) for h in [re.search(r'^@unit (.*)$', t, re.M)[1].split('|')]}
-    (root / 'jar-units.json').write_text(json.dumps([u for u in lst if u['id'] in jars], ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    jar_units()
     unread = [k[0][0] for i, k in enumerate(keys.keys) if i not in keys.used and any(fold(k[0][0]) == fold(re.split(r' / | = ', x.partition(' ')[2])[0].rstrip('$')) for x in unit.get('keylines', []))]
     print(f'{len(used)} key words' + (f'; listed but never in the reading: {", ".join(unread)}' if unread else ''))
     print(f'Built {len(sections)} pages + home in {folder}')

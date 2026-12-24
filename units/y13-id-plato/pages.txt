@@ -17,6 +17,19 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
 @notes
+@jar What was Socrates charged with? ;; What happens to the prisoners in the Cave? ;; What is Euthyphro’s dilemma? ;; What did Protagoras mean by ‘man is the measure’? ;; Can virtue be taught? ;; What does the ring of Gyges story show?
+@same holiness / piety / holy / pious / hosion
+@same virtue / arete / goodness
+@same knowledge / know / episteme
+@same belief / opinion / doxa
+@same sophist / sophists / Protagoras
+@same Socratic method / elenchus / method of questioning
+@same recollection / learning is remembering / anamnesis / slave boy
+@same Forms / theory of Forms / two worlds
+@same might is right / Thrasymachus / justice of the stronger
+@same trial / charge / charges / charged / accused
+@same invisible / ring of Gyges
+@same gadfly / horsefly / sting
 @endpart Ways of knowing | 0.1-0.5
 @endpart Euthyphro | 1.1-1.5
 @endpart Meno | 2.1-2.5

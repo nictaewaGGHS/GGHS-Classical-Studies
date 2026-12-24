@@ -15,6 +15,20 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
 @notes
+@jar What happens in the Cyclops’ cave? ;; What was Penelope’s trick with the shroud? ;; Why does Odysseus leave Calypso? ;; How is Odysseus recognised when he gets home? ;; What happens when Odysseus meets Nausicaa? ;; What is a catabasis?
+@same Cyclops / Polyphemus / Polyphemos / Cyclopes
+@same Calypso / Kalypso
+@same Circe / Kirke
+@same guest friendship / hospitality / xenia
+@same homecoming / nostos / return
+@same cunning / clever / trickery / metis / trick / tricks
+@same recognise / recognised / recognition / anagnorisis / scar
+@same suitor / suitors
+@same maids / slave women / maidservants
+@same Ulysses / Odysseus
+@same glory / fame / kleos
+@same bow / contest of the bow
+@same reception / retelling / adaptation / film
 @endpart Background and the later works | 0.1-0.6
 @endpart Books 1 to 4: Telemachus | 1.1-1.P
 @endpart Books 5 to 8: Kalypso and Phaeacia | 2.1-2.P

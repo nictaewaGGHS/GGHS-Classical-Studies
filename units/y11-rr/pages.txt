@@ -123,6 +123,8 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit.
 @endpage
 @notes
+@key-skip Servius
+@key-check Servius Tullius = the sixth king of Rome, in the 6th century BCE
 # Ask the Thing in the Jar (jar/): @jar puts her on these pages and in the Gadgets tab. After it, questions to suggest.
 # @same a / b = words that mean the same thing in this unit; a > b = a also finds b, but not the other way round (the everyday ones are in units/same-words.txt).
 @jar Who were the Vestal Virgins? ;; What does a haruspex do? ;; Why did the Romans sacrifice animals? ;; What happened at the Saturnalia? ;; How did the sacred chickens work? ;; What is a numen?

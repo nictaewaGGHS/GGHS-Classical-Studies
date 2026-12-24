@@ -24,11 +24,64 @@ const T = [
   ['who is livy', '6/#s4 5/#s6 4/#s2 6/#s7'], ['who was tacitus', '6/#s8 6/#s4'], ['who is horace', '2/#s2 8/#s3 6/#s4'], ['who was cato', '2/#s3 5/#s9 4/#s3 8/#s3'], ['who is ovid', 'any'], ['who was trimalchio', '7/#s4 8/#s2'], ['who is pan', 'none'], ['who was nero', '8/#s4'], ['whos janus', '3/#s2 7/#s5 4/#s2'], ['sacrifise', '5/#s1 5/#s2 5/#s3 5/#s4 5/#s6'], ['what is the pontifex maximus', '7/#s2 7/#s1'], ['romans and death', '8/#s4'], ['whats an omen', '6/#s6']
 ];
 // "Who was X?" when the notes name X but never say who X is
-const P = [['whi is pliny', 1], ['who is pliny', 1], ['who was cato', 1], ['who is horace', 0], ['who is livy', 0], ['who was tacitus', 0], ['who was max weber', 0], ['who was trimalchio', 0], ['who were the Salii', 0], ['who was Emile Durkheim', 0], ['who were the pullarii', 0]];
+const P = [['whi is pliny', 0], ['who was cato', 0], ['who is horace', 0], ['who is livy', 0], ['who was tacitus', 0], ['who was max weber', 0], ['who was trimalchio', 0], ['who were the Salii', 0], ['who was Emile Durkheim', 0], ['who were the pullarii', 0]];
 let bad = 0;
 T.forEach(([q, want]) => { const r = F.ask(q), got = r.found.map(f => f.d.p.u), good = want === 'any' || (want[0] === '~' && got.includes(want.slice(1))) || (want === 'none' ? !got.length : want.split(' ').includes(got[0]));
   if (!good) bad++;
   if (!good || V) console.log(good ? 'ok  ' : 'FAIL', q, '→', got.join(' ') || 'none', r.sure.toFixed(2), '| keys', r.keys.map(k => k.w[0]).join(', '), '| ideas', r.ideas.map(c => c.k + ':' + c.idf.toFixed(1)).join(' '), r.fixed.join(' '));
   if (V) r.found.forEach(f => console.log('       ', f.d.p.u, f.d.cite || '', f.x)); });
 P.forEach(([q, want]) => { const got = F.passing(q, F.ask(q)); if (!!got !== !!want) { bad++; console.log('FAIL passing', q, got); } });
-console.log(`${T.length + P.length - bad} of ${T.length + P.length} questions right`); process.exit(bad ? 1 : 0);
+// Whole years, as in the Gadgets tab: [year, question, 'unit section' of a right first answer (| = or); 'none'; 'key: …' = the meaning she must give]
+const Y = `y11|what is a client|y11-rs 2.4
+y11|what is the cursus honorum|y11-rs 2.2
+y11|what is the caste system|y11-rs 1.2
+y11|who was sulpicia|y11-rs G3.1
+y11|what is a trembler|y11-ss 2.4
+y11|why did spartans steal food|y11-ss 2.2
+y11|what did prometheus steal|y11-cm 1.5
+y11|what was in pandoras box|y11-cm 1.6
+y11|who wrote the norse myths down|y11-cm 2.13
+y11|what did phineus do wrong|y11-ar 2.2
+y11|what happened to hylas|y11-ar 1.6
+y11|what is social construction|y11-gm 1.2
+y11|what did semonides think of women|y11-gm 2.1
+y11|who were the vestel virgins|y11-rr 7
+y11|who is pliny|key: Pliny the Elder, Pliny the Younger
+y11|who was hesiod|key: Hesiod
+y12|who was spartacus|y12-dr 1.3
+y12|what happened at pharsalus|y12-dr 2.1
+y12|who was cato|key: Cato the Younger
+y12|who is cassius dio|key: Cassius Dio
+y12|why did patroclus die|y12-il 5.2
+y12|who is thersites|y12-il 2.1
+y12|what is the epopteia|y12-gr 8
+y12|what is the thesmophoria|y12-gr 9
+y12|what is the vendidad|y12-dv 8
+y12|what is a werewolf|y12-dv 14
+y12|what is photosynthesis|none
+y13|why did alexander burn persepolis|y13-al 2.6
+y13|what happened at gaugamela|y13-al 2.5
+y13|who was arrian|key: Arrian
+y13|who was milman parry|y13-id-greece 2.4
+y13|who was kleisthenes|y13-id-greece 6.7|y13-id-greece 6.8|y13-id-greece 7.1
+y13|what is elenchus|y13-id-plato 0.2
+y13|who is narcissus|y13-id-ovid 2.6
+y13|what is parrhesia|y13-id-aristophanes 2.4
+y13|what does the shroud mean|y13-ot 1.3
+y13|where is elysium|y13-uw 3.2
+y13|who is camilla|y13-vi 3.3
+y13|what is a gorgoneion|key: gorgoneion
+y13|who was exekias|y13-id-pots 4.3
+y13|who was the berlin painter|y13-id-pots 5.5
+y13|who was eumachia|y13-id-pompeii 1.4
+y13|what was a thermopolium|y13-id-pompeii 1.8
+y13|who is pliny|key: Pliny the Elder, Pliny the Younger
+y13|who was philomela|none`.split('\n').map(l => l.split('|'));
+const fs = require('fs'), L = JSON.parse(fs.readFileSync('units/jar-units.json', 'utf8')), byYear = {};
+['y11', 'y12', 'y13'].forEach(y => { byYear[y] = JarFind(L.filter(u => u.id.startsWith(y)).map(u => ({ ...JSON.parse(fs.readFileSync(`units/${u.id}/jar.json`, 'utf8')), id: u.id }))); });
+Y.forEach(([y, q, ...want]) => { const r = byYear[y].ask(q), d = r.found[0] && r.found[0].d, got = d ? d.u.id + ' ' + d.p.n : 'none', keys = r.keys.map(k => k.w[0]);
+  if (want[0].startsWith('key: ') ? !want[0].slice(5).split(', ').every(k => keys.includes(k)) : !want.includes(got)) { bad++; console.log('FAIL', y, q, '→', got, d ? d.p.t : '', keys.join(', ')); } });
+// Every question she suggests is answered, first of all from its own unit, when it is asked there
+const S = L.flatMap(u => u.ask.map(q => [u.id, q]));
+S.forEach(([u, q]) => { const r = byYear[u.slice(0, 3)].ask(q, '', u); if (!r.found.length || r.found[0].d.u.id !== u) { bad++; console.log('FAIL suggested', u, q, '→', r.found.length ? r.found[0].d.u.id + ' ' + r.found[0].d.p.t : 'none'); } });
+const all = T.length + P.length + Y.length + S.length; console.log(`${all - bad} of ${all} questions right`); process.exit(bad ? 1 : 0);

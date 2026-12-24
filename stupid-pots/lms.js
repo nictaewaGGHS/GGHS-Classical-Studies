@@ -5,8 +5,9 @@
   const K = 'sp_tok';
   const SP = window.SP = { user: null, ready: [] };
   // Other sites can use this file too: data-prefix keeps their page names apart in the Sheet (e.g. cob-2-4),
-  // data-intro replaces the vase wording above the answer box.
-  const ME = document.currentScript, PREFIX = (ME && ME.dataset.prefix) || '', INTRO = ME && ME.dataset.intro;
+  // data-intro replaces the vase wording above the answer box. data-only="notes" = only My notes and the jar, with no sign-in box and no
+  // answer box (the depth studies of Crusty Old Buildings).
+  const ME = document.currentScript, PREFIX = (ME && ME.dataset.prefix) || '', INTRO = ME && ME.dataset.intro, ONLY = ME && ME.dataset.only === 'notes';
   const page = PREFIX + location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '').split('/').pop();
   const title = (document.title || '').split(' · ')[0];
   const ROOT = (document.currentScript && document.currentScript.src || '').replace(/lms\.js.*$/, '');
@@ -116,7 +117,7 @@
 
   // where the sign-in sits: under the site title, or in a #spauth box on special pages
   let box = document.getElementById('spauth');
-  if (!box) {
+  if (!box && !ONLY) {
     const bt = document.querySelector('.brand .bt') || document.querySelector('.brand');
     if (bt) { box = document.createElement('div'); box.dataset.home = '1'; bt.insertAdjacentElement('afterend', box); }
   }
@@ -167,14 +168,14 @@
 
   // My notes, the box at the right edge of every Stupid Pots and Crusty Old Buildings page (units/my-notes.js; the booklet units load it themselves)
   if (/\/(stupid-pots|crusty-old-buildings)\/(?!my-work|mark|briefs)[^/]+\//.test(location.pathname)) {
-    const l = document.createElement('link'), n = document.createElement('script');
-    l.rel = 'stylesheet'; l.href = ROOT + '../units/my-notes.css?v=3'; n.src = ROOT + '../units/my-notes.js?v=3'; document.head.append(l, n);
+    // and, under it, the small jar (jar/jar.js), which needs the notes to be there first
+    for (const f of ['../units/my-notes', '../jar/jar']) document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: ROOT + f + '.css?v=4' }), Object.assign(document.createElement('script'), { src: ROOT + f + '.js?v=4', async: false }));
   }
 
   // thick description box after the page's writing options
   const opts = [...document.querySelectorAll('ol.opts')].pop();
   let anchor = opts && (opts.closest('.card') || opts), before = false, intro = 'Write your thick description here, then press Submit.';
-  if (!anchor && page !== 'mark' && document.querySelector('.brand')) {
+  if (!anchor && !ONLY && page !== 'mark' && document.querySelector('.brand')) {
     anchor = document.querySelector('.foot') || document.querySelector('main') ; before = !!document.querySelector('.foot');
     intro = INTRO || 'Choose one vase from this page and write a thick description of it. Then press Submit.';
   }

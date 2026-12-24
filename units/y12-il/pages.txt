@@ -15,6 +15,22 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
 @notes
+@jar Why is Achilles so angry? ;; What is the difference between timē and kleos? ;; Why does Hector go out to fight Achilles? ;; What does Sarpedon say about why heroes fight? ;; How does Priam get Hector’s body back? ;; Is Helen to blame for the war?
+@same honour / time / timê / respect
+@same glory / fame / kleos
+@same anger / wrath / rage / menis / angry
+@same shame / aidos
+@same guest friendship / hospitality / xenia
+@same justice / dike
+@same delusion / ate / blindness
+@same moderation / self-control / sophrosyne
+@same arrogance / pride / hybris / hubris
+@same fate / moira / destiny
+@same prize / geras / prizes
+@same Trojan War / war at Troy / war
+@same Zeus and Hera sleep together > Zeus deceived / beguilement
+@same Priam > ransom / Hector's body
+@same battle rampage / aristeia
 @endpart Background and the value system | 0.1-0.3
 @endpart Mēnis, timē and authority | 1.0-2.1
 @endpart Xenia and dikē | 3.1-3.3

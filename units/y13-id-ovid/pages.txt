@@ -17,6 +17,21 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
 @notes
+@jar Why did Augustus exile Ovid? ;; Why did Daphne turn into a tree? ;; Why did Minerva punish Arachne? ;; What happened to Actaeon? ;; Is Ovid for or against Augustus? ;; What was the Golden Age?
+@same exile / exiled / banished / relegated
+@same laurel / tree / bay
+@same transform / transformed / turned into / metamorphosis / changed into / changed
+@same rape / rapes / raped / sexual violence
+@same Jupiter / Jove / Zeus
+@same Apollo / Phoebus
+@same Minerva / Athena / Pallas
+@same Diana / Artemis
+@same piety / pietas / pious
+@same spider > Arachne
+@same stag / deer
+@same hubris / arrogance / pride
+@same weaving / tapestry / loom / weave
+@same dogs / hounds
 @endpart Getting started | 0.1-0.5
 @endpart Book 1 | 1.1-1.8
 @endpart Books 2 and 3 | 2.1-2.7

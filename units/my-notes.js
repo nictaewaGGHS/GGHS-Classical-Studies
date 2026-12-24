@@ -15,8 +15,11 @@
   let section = menu ? names[at] : document.title.split(' · ')[0];
   const DK = 'up_note_' + (UP.page || UP.unit), OPEN = 'up_notes_open', LK = 'up_notes_doc_' + UP.unit;
 
+  // Closed, the button is a small picture of a pencil and paper, the same size as the jar under it (jar/jar.js); open, it is the box's heading.
+  const PEN = '<svg class="nt-art" viewBox="0 0 64 76" aria-hidden="true"><path d="M8 8H40L52 20V70H8Z" fill="#fff" stroke="#140e0b" stroke-width="3" stroke-linejoin="round"/><path d="M40 8V20H52" fill="#f3ecdc" stroke="#140e0b" stroke-width="3" stroke-linejoin="round"/><path d="M16 30H40M16 40H34M16 50H27M16 60H24" stroke="#8a6f55" stroke-width="3" stroke-linecap="round"/><path d="M53 27L62 34L39 63L28 68L30 56Z" fill="#cf7a3c" stroke="#140e0b" stroke-width="3" stroke-linejoin="round"/><path d="M30 56L39 63L28 68Z" fill="#f7e2c0" stroke="#140e0b" stroke-width="2.5" stroke-linejoin="round"/><path d="M48.500 32.500L57.500 39.500" stroke="#140e0b" stroke-width="2.5"/></svg>';
+
   const box = document.createElement('aside'); box.className = menu ? 'cnotes' : 'cnotes float'; box.id = 'cnotes';
-  box.innerHTML = `<button type="button" class="nt-toggle" aria-expanded="false" aria-controls="nt-body"><span>My notes</span><span class="x" aria-hidden="true">✕</span></button>
+  box.innerHTML = `<button type="button" class="nt-toggle" aria-expanded="false" aria-controls="nt-body" aria-label="My notes" title="My notes">${PEN}<span class="nt-name">My notes</span><span class="x" aria-hidden="true">✕</span></button>
     <div class="nt-body" id="nt-body"><label for="nt-text">Add a note to <b></b></label><textarea id="nt-text" maxlength="5000"></textarea>
     <div class="nt-row"><button type="button" class="btn" id="nt-add">Add</button></div>
     <p class="nt-msg" role="status"></p><div class="nt-in"></div><a class="nt-open" id="nt-open" target="_blank" rel="noopener" hidden>Open my notes Doc</a>
@@ -28,7 +31,7 @@
     const had = window.courseUnit, sc = document.createElement('script'), end = () => { window.courseUnit = had; done(); };
     window.courseUnit = (id, f) => { const o = (f.options || []).find(x => 'y13-id-' + x.id === UP.unit), p = o && o.pages.find(x => x.url === site[2] + '/');
       if (o) names = ['General notes', ...o.pages.map(x => x.name)]; if (p) { section = p.name; $('label b').textContent = section; } };
-    sc.onload = sc.onerror = end; sc.src = new URL('../../units/y13-id/tasks.js?v=' + new Date().toISOString().slice(0, 10), location.href).href; document.head.appendChild(sc);
+    sc.onload = sc.onerror = end; sc.src = new URL('y13-id/tasks.js?v=' + new Date().toISOString().slice(0, 10), document.currentScript.src).href; document.head.appendChild(sc);
   });
   const msg = t => { $('.nt-msg').textContent = t; };
 

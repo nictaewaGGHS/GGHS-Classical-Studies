@@ -104,7 +104,7 @@
     <section class="card"><h2>Gadgets</h2><p>When your teacher puts a code on the board, type it here to join in: quick questions, votes, quiz battles and more.</p>
       <form class="gcode" action="${window.SITE_ROOT}gadgets/"><label>The code<input name="code" maxlength="12" required autocomplete="off" autocapitalize="characters" spellcheck="false"></label><button class="btn alt">Join</button></form></section><div id="jar"></div>`;
   // Ask the Thing in the Jar (jar/): shows only in a year with a unit she can look through (units/jar-units.json).
-  function jarCard() { const at = window.SITE_ROOT + 'jar/', V = '?v=2', put = () => { if (cur === 'gadgets' && $('jar')) Jar.mount($('jar'), { year: window.YEAR }); };
+  function jarCard() { const at = window.SITE_ROOT + 'jar/', V = '?v=4', put = () => { if (cur === 'gadgets' && $('jar')) Jar.mount($('jar'), { year: window.YEAR }); };
     if (window.Jar) return put(); if (gameJs.jar) return; gameJs.jar = 1;
     document.head.appendChild(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: at + 'jar.css' + V })); document.head.appendChild(Object.assign(document.createElement('script'), { src: at + 'jar.js' + V, onload: put, onerror: () => { gameJs.jar = 0; } })); }
   // Games tab: the year's badge systems, then every game on the Games page (games/list.js).

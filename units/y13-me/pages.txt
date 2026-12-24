@@ -13,6 +13,15 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit.
 @endpage
 @notes
+@jar What is dangerous beauty? ;; What is a beautiful monster? ;; How did Perseus kill Medusa? ;; What did early Gorgons look like? ;; When did Medusa become beautiful? ;; What is a gorgoneion?
+@same Gorgon / Gorgons / gorgoneion / Medusa
+@same beheaded / decapitated / decapitation / cut off her head
+@same protect / protection / ward off / apotropaic
+@same beautiful / beauty / attractive / kallos
+@same turned to stone / petrify / petrified / stone
+@same snakes / snake / serpents / snaky hair
+@same feminist / feminism / male gaze
+@same Pegasus / winged horse
 @button Open the Assessment tab
 
 # Key words: highlighted in the reading (first time in each part), with the meaning floating up when you point at the word,

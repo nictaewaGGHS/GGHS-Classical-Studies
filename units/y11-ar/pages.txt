@@ -14,6 +14,20 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
 @notes
+@jar Why did Hera hate Pelias? ;; What happened on Lemnos? ;; Why was Herakles left behind? ;; What are the steps of a thusia? ;; How was Apsyrtos murdered? ;; What are the rules of xenia?
+@same guest friendship / hospitality / guest-host relationship / xenia
+@same sacrifice / thusia / thysia / enagismos
+@same Golden Fleece / fleece
+@same Aphrodite / Kypris / Cyprian
+@same Eros > Aphrodite
+@same homecoming / nostos / return home
+@same purification / katharmos / purify / cleansing
+@same supplicate / supplication / suppliant / suppliants
+@same prophecy / prophet / seer / oracle
+@same glory / fame / kleos / klea andron
+@same crew / Argonauts / heroes
+@same Apsyrtos / Absyrtus / Medea's brother
+@same begging / beg > supplicate / suppliant
 @endpart Background | 0-0
 @endpart Proem and departure | 1.1-1.3
 @endpart Lemnos, Kyzikos and Hylas | 1.4-1.6

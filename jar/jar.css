@@ -51,3 +51,12 @@
 .jar-body{border-top:2px solid var(--ink);border-radius:0 0 14px 14px;box-shadow:0 8px 24px rgba(20,14,11,.35)}
 }
 .jar-body:has(.jar-turn) .jar-how{display:none}
+/* On Stupid Pots and Crusty Old Buildings: under the My notes tab at the right edge, and over the page when open. The sites have their own styles, so she brings hers. */
+.cnotes.float.with-jar:not(.open){display:block}
+.cnotes.float.with-jar:not(.open) .jar-tab{width:46px;height:56px;margin:8px 0 0;padding:4px 7px;border-right:0;border-radius:14px 0 0 14px}
+.cnotes.float.with-jar.open .nt-toggle{width:auto}
+.cnotes.float.with-jar.open.ask{width:min(420px,calc(100vw - 24px))}
+.cnotes.float .jar-body{color:var(--ink);font:17px/1.5 Arial,sans-serif;box-shadow:0 8px 24px rgba(20,14,11,.35)}
+.cnotes.float .jar-body h2{color:var(--ink);font:23px/1.2 Georgia,serif;margin:0 0 6px;letter-spacing:0;text-transform:none}
+.cnotes.float .jar-body p{font-size:17px;color:var(--ink)}.cnotes.float .jar-body .jar-says{font-size:20px;color:#8a3d18}.cnotes.float .jar-body .jar-note{font-size:16px;color:var(--mute)}
+.cnotes.float .jar-body:has(.jar-turn)>h2,.cnotes.float .jar-body:has(.jar-turn)>details{display:none}

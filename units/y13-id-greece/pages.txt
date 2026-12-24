@@ -18,6 +18,21 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
 @notes
+@jar Why did the Mycenaean palaces fall? ;; Who was Milman Parry? ;; How did Solon help people in debt? ;; How did Kleisthenes make Athens a democracy? ;; What happened at Marathon? ;; Why did Athens and Sparta go to war?
+@same king / wanax / basileus
+@same democracy / demokratia / democratic
+@same tyrant / tyrants / tyranny
+@same Peisistratos / Pisistratus / Peisistratus
+@same Cleisthenes / Kleisthenes
+@same Delian League / Athenian empire / empire
+@same Peloponnesian War / Archidamian War
+@same oligarchy / oligarchs / oligarchic
+@same colony / colonies / colonisation / colonise / settlers
+@same hoplite / hoplites / phalanx
+@same shaking off of burdens / seisachtheia
+@same ostracism / ostracised / ostracise
+@same Linear B / tablets
+@same city state / polis / poleis
 @endpart Mycenae | 1.1-1.7
 @endpart The world of Homer | 2.1-2.7
 @endpart The rise of the polis | 3.1-3.7
@@ -70,6 +85,8 @@
 @key cleruchy / cleruchies = an Athenian settlement on allied land
 @key ephor = one of the officials elected each year in Sparta
 @key aristocracy = rule by the best, meaning the noble families
+@key-check Demosthenes = two Athenians share this name: a general in the Peloponnesian War, who fought at Pylos and in Sicily, and a famous speaker of the 4th century BCE, who warned Athens about Philip
+@key-check Pausanias = two men share this name: the Spartan commander who beat the Persians at Plataea in 479 BCE, and a Greek travel writer of the 2nd century CE
 
 @assessment The Assessment
 p Achievement Standard 91397: Demonstrate understanding of significant ideas and values in the classical world.

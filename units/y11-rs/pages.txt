@@ -13,6 +13,21 @@
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.
 @endpage
 @notes
+@jar What is stratification? ;; What did a client do for his patron? ;; How did slaves get their freedom? ;; What power did the paterfamilias have? ;; What jobs did slaves do? ;; What made a good Roman wife?
+@same class / social class / classes
+@same upper class / senatorial class / senators / patricians
+@same senator / senators / senatorial
+@same knights / equestrians / equestrian / equites
+@same free a slave / manumission / manumit / freed / set free
+@same freedmen / freedman / freedpersons / freedperson / freedwoman / liberti
+@same patron / patronage / patronus
+@same father of the family / paterfamilias / head of the family
+@same family / familia
+@same career / cursus honorum / political career
+@same get divorced / divorce / divorced
+@same arranged marriage > marriage
+@same feminism / feminist > gender conflict theory
+@same Marx / Karl Marx > conflict theory
 @endpart What stratification is | 1.1-1.2
 @endpart Roman classes, patrons and clients | 2.1-2.4
 @endpart Slavery | 3.1-3.3
