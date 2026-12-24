@@ -141,7 +141,11 @@
         <div class="path">${vis().map(u => { const st = unitDone(u) ? 'done' : state(u); return `<button class="nd ${st}" data-go="${u.id}"><small>${st === 'now' ? 'We are here' : st === 'done' ? 'Done' : esc(termLabel(u))}</small><b>${esc(u.name)}</b></button>`; }).join('')}</div>
         ${hereLine()}
       </section>
-      ${games()}<section class="card"><h2>Units</h2>
+      ${games()}<section class="card" id="maps"><h2>Maps</h2>
+        <p>Click a place to see what happened there and which pages it is on, or follow a journey stop by stop.</p>
+        <div class="row"><a class="btn alt" href="${window.SITE_ROOT}maps/?show=${C.units[0].id.slice(0, 3)}">Open the map</a></div>
+      </section>
+      <section class="card"><h2>Units</h2>
         <div class="ulist">${TERMS.map(t => openPick(t).map(p => `<button data-go="hub" class="pickme">${esc(p.name)}: choose yours<span>${esc(p.about || '')}</span></button>`).join('') + tUnits(t).filter(u => (u.terms || [])[0] === t).map(u => `<button data-go="${u.id}">${esc(u.name)}<span>${esc(termLabel(u))} · ${unitInfo(u)}</span><span class="uabout">${esc(O.units[u.id] || '')}</span></button>`).join('')).join('')}</div>
       </section>
       ${assessTable()}

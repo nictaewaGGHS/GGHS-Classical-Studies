@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><script src="../gate.js?v=2"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maps · GGHS Classics</title>
+<link rel="stylesheet" href="../common.css?v=19">
+<link rel="stylesheet" href="maps.css?v=1">
+</head><body>
+<header class="top"><div><h1><a href="../" style="color:inherit;text-decoration:none">GGHS <b>Classics</b></a> · Maps</h1><div class="sub"><a href="../">← Home</a></div></div><div id="spauth"></div></header>
+<main>
+<div class="tabs" id="views" role="tablist" aria-label="Choose a map"></div>
+<div class="tools" id="tools">
+  <label>Find a place <input type="search" id="find" placeholder="Delphi, Troy, Pompeii…" autocomplete="off"></label>
+  <label>Show places from <select id="pick"></select></label>
+</div>
+<div class="atlas">
+  <div class="mapbox" id="mapbox">
+    <svg id="map" role="application" tabindex="0" aria-label="Map of the ancient world. Arrow keys move it, plus and minus zoom. Every place is also in the list beside the map.">
+      <g id="ground"><path class="land" id="land"/><path class="river" id="rivers"/><path class="lake" id="lakes"/></g>
+      <g id="names"></g><g id="route"></g><g id="pins"></g>
+    </svg>
+    <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zall">Whole map</button></div>
+  </div>
+  <section class="side" id="side" aria-live="polite" tabindex="-1"></section>
+</div>
+<div class="key" id="key"></div>
+<p class="credit">Coastlines and rivers are the modern ones, from Natural Earth. Places are from <a href="https://pleiades.stoa.org" target="_blank" rel="noopener">Pleiades</a> (CC BY 3.0). Some coasts have moved since ancient times.</p>
+</main>
+<script>window.SP_MYWORK = '../my-work/';</script>
+<script src="../stupid-pots/lms.js?v=14"></script>
+<script src="../tabs.js?v=1"></script>
+<script src="base.js?v=1"></script>
+<script src="data.js?v=1"></script>
+<script src="maps.js?v=1"></script>
+</body></html>

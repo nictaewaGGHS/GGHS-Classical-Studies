@@ -1,0 +1,70 @@
+/* The map page (maps/index.html) */
+main{max-width:1500px;padding-top:14px}
+.tools{display:flex;gap:12px 26px;flex-wrap:wrap;margin:0 0 14px;font-size:17px;font-weight:700}
+.tools label{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tools input,.tools select{font:18px Arial,sans-serif;padding:9px 12px;border:2px solid #7a6a5a;border-radius:10px;background:#fff;color:#140e0b;max-width:100%;box-sizing:border-box}
+.tools input{width:250px}
+.atlas{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:18px;height:calc(100vh - 315px);min-height:520px}
+.mapbox{position:relative;border:3px solid #140e0b;border-radius:14px;overflow:hidden;background:#c9dde4}
+#map{display:block;width:100%;height:100%;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+#map.drag{cursor:grabbing}
+#map:focus{outline:none}#map:focus-visible{outline:4px solid #cf7a3c;outline-offset:-4px}
+.land{fill:#f6efdf;stroke:#8fa9b2;stroke-width:1.1;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.river{fill:none;stroke:#8db4c2;stroke-width:1.1;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.lake{fill:#c9dde4;stroke:#8fa9b2;stroke-width:.8;vector-effect:non-scaling-stroke}
+#names text{text-anchor:middle;pointer-events:none;font-family:Georgia,serif}
+#names .sea{fill:#3f6b7c;font-style:italic;font-size:17px}
+#names .reg{fill:#7d6a50;font-size:15px;letter-spacing:3px}
+.pin{cursor:pointer}
+.pin .hit{fill:transparent}
+.pin .mark{fill:#140e0b;stroke:#fffaf2;stroke-width:1.5}
+.pin .cross{stroke:#140e0b;stroke-width:3.4;stroke-linecap:round}.pin .halo{stroke:#fffaf2;stroke-width:6.5;stroke-linecap:round}
+.pin .ring{fill:#fffaf2;fill-opacity:.75;stroke:#140e0b;stroke-width:2.4;stroke-dasharray:4 3}
+.pin text{font:700 16px Arial,sans-serif;fill:#140e0b;paint-order:stroke;stroke:#fffaf2;stroke-width:4px;stroke-linejoin:round}
+.pin.small .mark{stroke-width:1}
+.pin:hover .mark,.pin.on .mark{fill:#b9532a}.pin:hover .cross,.pin.on .cross{stroke:#b9532a}.pin:hover .ring,.pin.on .ring{stroke:#b9532a}
+.pin:hover text,.pin.on text{fill:#963f1c}
+.pin .glow{fill:none;stroke:#b9532a;stroke-width:3}
+.stop circle{fill:#fffaf2;stroke:#140e0b;stroke-width:2.6}.stop.guess circle{stroke-dasharray:4 3}.stop.on circle,.stop.done circle{stroke-dasharray:none}
+.stop.done circle{fill:#140e0b}.stop.done .num{fill:#fffaf2}
+.stop.on circle.disc{fill:#b9532a;stroke:#fffaf2}.stop.on .num{fill:#fff}
+.stop .num{font-size:14px;text-anchor:middle;stroke:none}
+.way{fill:none;stroke-linejoin:round;stroke-linecap:round;stroke:#b9532a;stroke-width:3.5}
+.way.later{opacity:.35}
+.way.dots{stroke-dasharray:.1 9;stroke-width:5}
+.zoom{position:absolute;right:12px;top:12px;display:flex;gap:8px}
+.zoom button{min-width:46px;height:46px;border:2px solid #140e0b;border-radius:12px;background:#fffaf2;color:#140e0b;font:700 26px/1 Arial,sans-serif;cursor:pointer}
+.zoom #zall{font-size:16px;padding:0 14px}
+.zoom button:hover{background:#cf7a3c}.zoom button:focus-visible{outline:3px solid #cf7a3c;outline-offset:2px}
+.side{overflow-y:auto;background:#fffaf2;border:3px solid #140e0b;border-radius:14px;padding:18px 20px;box-sizing:border-box}
+.side:focus{outline:none}
+.side h2{margin:0;font:400 31px/1.15 Georgia,serif}
+.side .at{margin:4px 0 0;font-size:17px;color:#5a4636}
+.side .unsure{margin:10px 0 0;padding:8px 12px;border:2px dashed #140e0b;border-radius:10px;font-size:17px}
+.side .it{margin:16px 0 0;padding:14px 0 0;border-top:1px solid #d9c9b0}
+.side .it p{margin:0 0 4px}
+.side .it a{font-size:16px;font-weight:700;color:#8a4a1a}
+.side .it.first{border-top:0;padding-top:0}
+.side h3{margin:22px 0 8px;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:700 16px Arial,sans-serif;padding:7px 13px;border:2px solid #d9c9b0;border-radius:999px;background:#fff;color:#140e0b;cursor:pointer}
+.chips button:hover{border-color:#cf7a3c}
+.back{font:700 16px Arial,sans-serif;background:none;border:0;padding:0;margin:0 0 12px;color:#8a4a1a;text-decoration:underline;cursor:pointer}
+.az{list-style:none;margin:14px 0 0;padding:0}
+.az button{display:block;width:100%;text-align:left;font:18px/1.35 Arial,sans-serif;padding:8px 6px;border:0;border-top:1px solid #e3d6c2;background:none;color:#140e0b;cursor:pointer}
+.az button:hover{background:#f0e6d4}
+.side button:focus-visible,.side a:focus-visible{outline:3px solid #cf7a3c;outline-offset:1px}
+.steps{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid #d9c9b0}
+.count{font-size:16px;font-weight:700;color:#8a4a1a;margin:0 0 6px}
+.stops{margin:16px 0 0;padding:0;list-style:none}
+.stops .no{display:inline-block;min-width:30px;font-weight:700;color:#8a4a1a}
+.key{display:flex;flex-wrap:wrap;gap:6px 24px;margin:12px 2px 0;font-size:16px}
+.key span{display:inline-flex;align-items:center;gap:8px}
+.credit{margin:10px 2px 0;font-size:15px;color:#5a4636}.credit a{color:#8a4a1a}
+@media (max-width:900px){
+  .atlas{display:block;height:auto;min-height:0}
+  .mapbox{height:58vh;min-height:340px}
+  .side{margin-top:14px;overflow:visible}
+  .tools label,.tools input,.tools select{width:100%}
+  .tools label{gap:4px}
+}

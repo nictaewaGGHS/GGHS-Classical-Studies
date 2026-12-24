@@ -1,0 +1,596 @@
+# Every place on the "All the places" map (maps/index.html).
+# After changing this file run:  python3 maps/build-map.py     (it writes maps/data.js, and stops if a page link is wrong)
+#
+#   = Name | latitude, longitude | where it is today | kind | size
+#        kind: town, battle, holy (a sanctuary or a sacred place), land (a mountain, river, island or region)
+#        a ? after the kind (battle?) = nobody knows the exact spot: drawn as a dashed ring
+#        size: 1 = named on the whole map, 2 = named when you zoom in a little, 3 = named when you zoom in close
+#   unit section.part | what happened there, in one or two short sentences
+#        the unit is its folder in units/; section.part is in the page's address: units/y12-gr/8/#s1 is  y12-gr 8.1
+#        Stupid Pots and Crusty Old Buildings: the address after the site's folder, such as  pots 3-2/#context
+#   ~ also called: other names the search box should find
+#
+# The sentences come from the unit pages. The positions come from Pleiades, the gazetteer of ancient places (pleiades.stoa.org, CC BY 3.0).
+
+# ---------- Italy ----------
+= Rome | 41.890, 12.492 | Rome, Italy | town | 1
+y11-rr 6.2 | Romulus and Remus let the gods decide who would found the city, by watching birds.
+y11-rr 7.2 | The six Vestal Virgins kept the sacred fire of Vesta burning.
+y11-rs 2-2.3 | A man with ambition climbed the cursus honorum, a ladder of yearly jobs with the two consuls at the top.
+y12-dr 1-2.5 | Sulla marched his own army on Rome, which broke every rule of the mos maiorum.
+y12-dr 2-2.7 | Julius Caesar was stabbed to death by a group of senators on the Ides of March, 44 BCE.
+y12-dr 2-3.4 | Caesar’s body was carried through the Forum, and Antony gave the funeral speech.
+y13-vi 2-4.4 | Evander shows Aeneas around the hills where Rome will be built one day.
+
+= Pompeii | 40.749, 14.485 | Pompei, near Naples, Italy | town | 1
+pompeii 1-1/#story | It began as an Oscan town, became Samnite, and was made a Roman colony in 80 BCE.
+pompeii 1-1/#eruption | Vesuvius buried the town under 4 to 6 metres of pumice and ash in 79 CE.
+pompeii 3-4/#battle | The Alexander Mosaic was found here, in the House of the Faun.
+
+= Herculaneum | 40.805, 14.347 | Ercolano, Italy | town | 3
+pompeii 1-1/#eruption | The same eruption buried this town under about 20 metres.
+pompeii 1-2/#treasure | A farmer digging a well hit marble in 1709. It was the theatre.
+
+= Mount Vesuvius | 40.821, 14.426 | near Naples, Italy | land | 2
+~ Vesuvius
+pompeii 1-1/#overview | People looked at it every day and saw vineyards. Spartacus and his rebels once camped in its crater.
+pompeii 1-1/#eruption | It erupted in 79 CE and buried Pompeii and Herculaneum.
+
+= Oplontis | 40.757, 14.453 | Torre Annunziata, Italy | town | 3
+pompeii 2-11/#overview | The Villa of Poppaea is here. It is so big that archaeologists still haven’t found its edges.
+
+= Boscoreale | 40.768, 14.473 | Boscoreale, Italy | town | 3
+pompeii 3-7/#second | The best-known Second Style wall painting comes from a villa here, painted around 50 to 40 BCE.
+
+= Stabiae | 40.703, 14.499 | Castellammare di Stabia, Italy | town | 3
+pompeii 3-9/#harbour | A tiny painting of a busy harbour was found in a villa here.
+y13-me 6.2 | Perseus holds up Medusa’s head on a wall of the Villa San Marco.
+
+= Misenum | 40.786, 14.085 | Miseno, Italy | town | 3
+pompeii 1-1/#pliny | Pliny the Younger was 17 and staying here when he saw Vesuvius erupt across the bay.
+y12-dr 2-8.4 | The Triumvirs met Sextus Pompeius on ships anchored off this headland in 39 BCE.
+
+= Puteoli | 40.826, 14.122 | Pozzuoli, Italy | town | 3
+pompeii 3-3/#egypt | Ships from Egypt landed their grain, linen, papyrus and spices at this port.
+pompeii 1-3/#materials | Volcanic ash from here went into Roman concrete, which sets hard even underwater.
+
+= Cumae | 40.848, 14.056 | Cuma, near Naples, Italy | holy | 2
+~ Sibyl
+y11-rr 7.3 | The Sibyl, Apollo’s prophetess, lived here. Rome turned to her books in a crisis.
+y13-vi 2-2.2 | Aeneas lands here to find the Sibyl, so that she can take him down to the Underworld.
+y13-uw 3-2.2 | The same journey, looked at as a trip to the Underworld.
+
+= Lake Avernus | 40.839, 14.076 | Lago d’Averno, near Naples, Italy | holy | 3
+y13-vi 2-2.5 | Virgil puts the way down to the Underworld here. It was a real lake his readers could go and see.
+y13-uw 3-2.4 | Aeneas needs the golden bough before he can go in. The name was said to mean “bird-less”.
+
+= Pithecusae | 40.758, 13.882 | Ischia, Italy | town | 3
+~ Ischia
+y13-id-greece 3-5.1 | The first Greek settlement in Italy, in about 775 BCE.
+y13-id-greece 2-2.6 | A drinking cup found here has one of the oldest long pieces of Greek writing.
+
+= Capua | 41.086, 14.250 | Santa Maria Capua Vetere, Italy | town | 2
+~ Spartacus
+y12-dr 1-3.7 | Spartacus broke out of a gladiator school here. After the revolt, 6,000 prisoners were crucified along the road from Capua to Rome.
+
+= Brundisium | 40.639, 17.943 | Brindisi, Italy | town | 2
+y12-dr 2-1.1 | Pompey escaped to the East from this port, just before Caesar could catch him.
+y12-dr 2-8.3 | The town shut its gates on Antony, so he blockaded it.
+
+= Tarentum | 40.474, 17.233 | Taranto, Italy | town | 2
+~ Taras
+y13-id-greece 5-1.4 | Founded from Sparta in 706 BCE, after the war in Messenia.
+y13-vi 0-1.4 | The city called in King Pyrrhus to fight Rome. His costly wins gave us the words “Pyrrhic victory”.
+y12-dr 2-8.5 | Octavia helped her husband Antony and her brother make a treaty here.
+
+= River Rubicon | 44.072, 12.361 | northern Italy | land? | 2
+y12-dr 1-10.2 | Caesar crossed it with his army in January 49 BCE and started a civil war. “The die is cast.”
+
+= Ravenna | 44.416, 12.197 | Ravenna, Italy | town | 2
+y12-dr 1-10.1 | Caesar’s camp was here when Antony and Cassius slipped out of Rome, dressed as slaves, to reach him.
+y13-uw 4-1.3 | Dante died here in 1321, still in exile.
+
+= Luca | 43.842, 10.507 | Lucca, Italy | town | 2
+y12-dr 1-7.3 | Caesar, Pompey and Crassus made a secret deal here in 56 BCE and kept their alliance going.
+
+= Mutina | 44.647, 10.925 | Modena, Italy | battle | 2
+y12-dr 2-5.3 | Antony besieged Decimus Brutus here in 43 BCE, until Hirtius and Octavian came to fight him.
+
+= Perusia | 43.111, 12.390 | Perugia, Italy | battle | 2
+y12-dr 2-8.1 | Octavian starved out Antony’s brother Lucius here, then took a harsh revenge.
+y13-vi 4-5.4 | Octavian was said to have killed 300 prisoners at an altar to Julius Caesar.
+
+= Florence | 43.770, 11.256 | Florence, Italy | town | 2
+y13-uw 4-1.4 | Dante was a poet and politician here, until his enemies threw him out in 1302.
+
+= Mantua | 45.161, 10.798 | Mantua, Italy | town | 2
+y13-vi 0-2.5 | Virgil was born near here in 70 BCE.
+
+= Sulmo | 42.047, 13.926 | Sulmona, Italy | town | 3
+y13-id-ovid 0-2.3 | Ovid was born here on 20 March, 43 BCE.
+
+= Lavinium | 41.664, 12.481 | Pratica di Mare, Italy | town | 3
+y13-vi 0-1.5 | In the myth Aeneas founds this town, and his family line leads to Romulus.
+
+= Alba Longa | 41.744, 12.650 | near Lake Albano, Italy | town? | 3
+y13-vi 0-1.5 | In the myth, Aeneas’ son founds this city. Many generations later, Romulus founds Rome.
+
+= Cerveteri | 42.002, 12.108 | Cerveteri, Italy | town | 3
+~ Caere Etruria Etruscan
+pots 5-2/#afterlife | The Sarpedon krater was looted from an Etruscan tomb here in 1971. It came home in 2008.
+pots 4-1/#niko | Nikosthenes made a special shape of vase to sell to this one city.
+
+= Tarquinia | 42.257, 11.791 | Tarquinia, Italy | town | 3
+~ Etruria Etruscan
+pots path2-7/#etruria | Etruscan tombs here, at Vulci and at Cerveteri have given us more Athenian vases than Athens itself.
+
+= Vulci | 42.419, 11.632 | Vulci, Italy | town | 2
+~ Etruria Etruscan
+pots path2-1/#story | Thousands of Greek vases were found here in 1828.
+
+= Chiusi | 43.017, 11.948 | Chiusi, Italy | town | 2
+~ Clusium Etruria Etruscan François Vase
+pots 3-2/#context | The François Vase was found here in 1844, in pieces, in an Etruscan tomb.
+
+# ---------- Sicily, Africa and the west ----------
+= Syracuse | 37.070, 15.283 | Siracusa, Sicily | town | 1
+y13-id-greece 3-6.3 | Settlers from Corinth founded it.
+y13-id-greece 8-6.8 | Athens lost its fleet and its army here. The prisoners were left to rot in the stone quarries.
+y13-id-plato 0-4.2 | Plato tried to advise the son of its king. It went badly.
+
+= Mount Etna | 37.757, 14.985 | Sicily | land | 2
+y13-uw 3-4.4 | In Ovid, the king of the dead comes up to check that Etna isn’t cracking his roof, and sees Proserpina.
+y13-ot 3-1i.1 | Virgil’s Trojans land below Etna and rescue a Greek left behind in the Cyclops’ country.
+
+= Drepanum | 38.017, 12.518 | Trapani, Sicily | town | 3
+y13-vi 1-3.6 | Aeneas’ father, Anchises, dies here.
+
+= Carthage | 36.853, 10.323 | near Tunis, Tunisia | town | 1
+~ Dido
+y13-vi 1-1.14 | Aeneas meets Queen Dido while she is building her new city.
+y13-vi 1-4.12 | Aeneas leaves, and Dido kills herself on the pyre.
+y13-ot 1-2i.3 | Virgil turns Homer’s guest scene into the start of a tragedy.
+y11-rs 3-1.2 | A mosaic found here shows Lord Julius and his household, with everyone bringing the master and mistress presents.
+
+= Thapsus | 35.621, 11.043 | near Mahdia, Tunisia | battle | 2
+y12-dr 2-1.9 | Caesar’s men beat Pompey’s old supporters in Africa in 46 BCE, and killed even those who surrendered.
+
+= Utica | 37.056, 10.060 | northern Tunisia | town | 3
+y12-dr 2-1.10 | Cato killed himself rather than accept Caesar’s mercy.
+
+= Cyrene | 32.820, 21.857 | Shahhat, Libya | town | 1
+y13-id-greece 3-5.8 | The people of Thera were ordered to go and found this city, or face death.
+y13-id-greece 3-5.11 | They moved more than once before they found these fertile plains.
+
+= Alesia | 47.537, 4.504 | Alise-Sainte-Reine, France | battle | 1
+~ Gaul Vercingetorix
+y12-dr 1-8.1 | Caesar trapped Vercingetorix here in 52 BCE, with about 25 miles of walls.
+
+= Munda | 37.420, -5.142 | southern Spain | battle? | 1
+y12-dr 2-1.11 | Caesar won the last battle of the civil war here in March 45 BCE.
+
+# ---------- Athens and around ----------
+= Athens | 37.972, 23.724 | Athens, Greece | town | 1
+~ Acropolis Parthenon Agora Pnyx
+y12-gr 6.2 | Athena and Poseidon raced to claim the city. Athena won, and planted an olive tree.
+y12-gr 7.5 | Every four years the Greater Panathenaea filled the city with races, contests and processions.
+y11-cm 1-12.4 | Athena’s new robe showed the gods fighting the giants.
+y13-id-greece 7-6.5 | The people left their city in 480 BCE, and Xerxes took it empty.
+y13-id-plato 0-2.9 | Socrates went around the city trying to find somebody wiser than himself.
+y13-id-aristophanes 1-1.2 | The Assembly met on the Pnyx hill. In one comedy, nobody turns up.
+pots path2-1/#story | Most Athenian pots were made in the Kerameikos, the potters’ quarter.
+
+= Piraeus | 37.937, 23.645 | Piraeus, Greece | town | 3
+y13-id-plato 3-1.9 | Plato’s Republic starts with Socrates walking down to this port to see a festival.
+y13-id-greece 7-5.4 | Themistocles began to fortify it, and talked Athens into building a fleet.
+
+= Eleusis | 38.041, 23.537 | Elefsina, Greece | holy | 2
+~ Demeter Mysteries
+y12-gr 8.1 | This was the home of Demeter’s secret rites, the Eleusinian Mysteries.
+y13-uw 2-2.4 | Demeter stopped every seed from growing while her daughter was in the Underworld.
+y13-uw 2-3.4 | Heracles was initiated here before he went down to fetch Cerberus.
+
+= Brauron | 37.926, 23.994 | Vravrona, Greece | holy | 3
+~ Artemis bears
+y12-gr 6.5 | Athenian girls “played the bear” for Artemis before they married.
+y12-gr 9.2 | Women left offerings to Artemis to thank her for a safe birth, or to hope for one.
+
+= Sounion | 37.650, 24.025 | Cape Sounio, Greece | holy | 2
+~ Sunium Poseidon
+y12-gr 2.2 | Poseidon’s temple stands on a cliff above a busy sea route.
+
+= Marathon | 38.147, 23.970 | Marathonas, Greece | battle | 2
+y13-id-greece 7-4.2 | Athens and Plataea beat the Persians here in 490 BCE.
+y12-gr 5.5 | The 192 Athenian dead were buried on the battlefield and honoured as heroes.
+y13-id-aristophanes 5-1.7 | Aristophanes’ old jurors still boast about it.
+
+= Salamis | 37.943, 23.484 | Salamina, Greece | battle | 2
+y13-id-greece 7-6.3 | The Greek fleet sailed here after Thermopylae fell.
+pots 5-5/#story | The Greeks won the sea battle here in 480 BCE, the same year that the Persians burned Athens.
+
+= Aegina | 37.735, 23.489 | Aegina, Greece | land | 3
+y13-id-greece 6-3.2 | It made some of the first Greek coins: little silver turtles.
+y13-id-greece 7-5.4 | Athens’ old enemy was a good excuse to build warships.
+
+= Megara | 37.985, 23.340 | Megara, Greece | town | 3
+y13-id-greece 4-4.8 | The tyrant Theagenes won over the poor by killing the cattle of the rich.
+y13-id-aristophanes 3-1.9 | In Aristophanes’ joke version, a quarrel with Megara starts the whole war.
+
+# ---------- The Peloponnese ----------
+= Sparta | 37.082, 22.425 | Sparti, Greece | town | 1
+~ Lacedaemon Laconia
+y11-ss 2-1.2 | Boys were trained for war in the agoge.
+y11-ss 2-3.1 | Every citizen had to eat with his dining group each night.
+y11-ss 2-6.1 | Boys were beaten as they tried to steal cheeses from the altar of Artemis Orthia.
+y12-il 0-2.1 | Paris took Helen from the house of Menelaus.
+y13-ot 1-4.5 | Telemachus comes to ask Menelaus and Helen for news of his father.
+
+= Messenia | 37.100, 21.950 | south-west Greece | land | 2
+~ helots
+y13-id-greece 5-1.4 | Sparta crossed Mount Taygetus and conquered this land.
+y13-id-greece 5-1.7 | Its people became helots, who had to farm for the Spartans.
+
+= Pylos | 36.952, 21.660 | Pylos, Greece | battle | 2
+~ Nestor Sphacteria
+y13-ot 1-4.2 | Telemachus arrives at Nestor’s home and is welcomed as a guest.
+y13-id-greece 8-5.5 | Athens trapped a force of Spartans on the island of Sphacteria in 425 BCE, and they surrendered.
+y13-id-aristophanes 2-1.2 | Kleon, a loud politician, brought the prisoners back to Athens and took the credit.
+
+= Olympia | 37.639, 21.631 | Olympia, Greece | holy | 1
+y12-gr 3.3 | Rich cities built treasuries here to show off their gifts to the gods.
+y12-gr 2.2 | The altar of Zeus was 6.7 metres high.
+y13-id-greece 4-4.2 | Myron of Sicyon built a treasury after his win at the Games.
+
+= Mycenae | 37.731, 22.756 | Mykines, Greece | town | 1
+~ Agamemnon Lion Gate
+y13-id-greece 1-3.3 | Schliemann found royal graves full of gold.
+y13-id-greece 1-3.4 | The travel writer Pausanias saw the Lion Gate in the ruins.
+pots 1-4/#interpret | The Warrior Vase was found here.
+
+= Tiryns | 37.599, 22.800 | Tiryntha, Greece | town | 3
+y13-id-greece 1-3.4 | People said that the Cyclopes built its walls.
+
+= Argos | 37.631, 22.720 | Argos, Greece | town | 2
+y11-gm 3-1.2 | Clytemnestra waits here to murder Agamemnon when he comes home from Troy.
+y13-id-greece 5-1.4 | Sparta and Argos fought each other every twenty or thirty years.
+
+= Epidaurus | 37.598, 23.074 | Epidavros, Greece | holy | 3
+~ Asclepius
+y12-gr 9.2 | People came to the sanctuary of Asclepius to be cured.
+
+= Corinth | 37.906, 22.879 | Ancient Corinth, Greece | town | 1
+y11-gm 3-4.1 | Jason leaves Medea here to marry the king’s daughter.
+y13-id-greece 4-3.2 | Cypselus made himself tyrant here in 657 BCE.
+y13-al 0-5.6 | Philip gathered the Greek states here in 338 BCE and made them his allies.
+pots 2-5/#s5a | Corinthian perfume flasks were sold all over the Mediterranean.
+y12-dv 15.1 | Periander sent to an oracle of the dead to question his wife’s ghost.
+
+= Isthmia | 37.916, 22.993 | Isthmia, Greece | holy | 3
+~ Poseidon
+y12-gr 5.2 | Greeks from everywhere came to Poseidon’s festival and games.
+
+= Nemea | 37.809, 22.711 | Nemea, Greece | holy | 3
+y12-gr 2.2 | The altar of Zeus was more than 41 metres long.
+
+= Sicyon | 37.984, 22.709 | Sikyona, Greece | town | 3
+y13-id-greece 4-4.4 | The tyrant Cleisthenes held a year-long contest to choose a husband for his daughter.
+
+= Cape Taenarum | 36.385, 22.483 | Cape Matapan, Greece | holy | 2
+~ Tainaron Matapan Heracles Cerberus
+y13-uw 2-3.4 | Heracles went down to the Underworld through a cave here.
+
+# ---------- Central and northern Greece ----------
+= Delphi | 38.482, 22.501 | Delphi, Greece | holy | 1
+~ oracle Apollo Pythia Parnassus
+y12-gr 3.3 | Cities built treasuries here to hold their gifts to Apollo.
+y12-il 5-1.9 | “Know yourself” was carved at Apollo’s temple.
+y13-id-plato 0-2.9 | The oracle said that nobody was wiser than Socrates.
+y13-id-greece 6-6.4 | The oracle kept telling the Spartans: “First free Athens.”
+y13-id-ovid 1-5.2 | Apollo killed the Python and founded the Pythian Games.
+y13-al 0-4.2 | The Phocians seized the sanctuary and started a Sacred War.
+
+= Thebes | 38.320, 23.318 | Thiva, Greece | town | 1
+y11-gm 3-8.1 | Dionysus drives the women of Thebes mad, because King Pentheus won’t worship him.
+y13-id-ovid 2-4.5 | Cadmus sows a dragon’s teeth and founds the city.
+y13-al 1-1.8 | Alexander’s army destroyed Thebes, and about 30,000 people were sold as slaves.
+
+= Chaeronea | 38.496, 22.844 | Chaironeia, Greece | battle | 2
+y13-al 0-5.2 | Philip beat Athens and Thebes here in August 338 BCE.
+y13-al 0-6.6 | Alexander led the charge that won it.
+
+= Plataea | 38.220, 23.274 | Plataies, Greece | battle | 3
+y13-id-greece 7-7.4 | The Greeks beat the Persian army here in 479 BCE.
+y11-ss 1-2.2 | 35,000 helots fought here in Sparta’s army.
+
+= Thermopylae | 38.797, 22.537 | Thermopyles, Greece | battle | 2
+~ Leonidas 300
+y13-id-greece 7-6.3 | Leonidas and about 7,000 Greeks held the pass for two days, until a local man showed Xerxes the way round.
+y13-al 0-4.5 | Philip marched through without a fight.
+
+= Artemisium | 39.014, 23.221 | northern Euboea, Greece | battle | 3
+y13-id-greece 7-6.3 | The Greek and Persian fleets fought here for three days while Leonidas held Thermopylae.
+
+= Chalcis | 38.463, 23.603 | Chalkida, Greece | town | 3
+y11-cm 1-12.2 | Hesiod won a tripod in a song contest here.
+
+= Aulis | 38.430, 23.594 | Avlida, Greece | town | 3
+y13-ot 0-2.4 | The Greek army gathered here before it sailed for Troy.
+
+= Mount Helicon | 38.354, 22.823 | Boeotia, Greece | holy | 3
+~ Muses Hesiod
+y11-cm 1-12.2 | Hesiod gave his prize to the Muses, who had set him on the path of song here.
+pots 6-4/#home | A Muse plays the lyre on Mount Helicon on a white vase.
+
+= Mount Olympus | 40.085, 22.359 | northern Greece | holy | 2
+~ Zeus gods
+y11-cm 1-9.1 | Zeus and the Olympians fought from here in the ten-year war against the Titans.
+y12-gr 1.1 | The Olympian gods were said to live here.
+y12-il 7-1.3 | Zeus calls the gods together and warns them to stay out of the war.
+y13-al 1-2.2 | Alexander sacrificed at Dium, below the mountain, before he left for Asia.
+
+= Mount Othrys | 39.017, 22.710 | central Greece | land | 3
+~ Titans
+y11-cm 1-9.1 | The Titans fought from here against Zeus and the Olympians.
+
+= Pharsalus | 39.293, 22.384 | Farsala, Greece | battle | 2
+y12-dr 2-1.4 | Caesar beat Pompey here in 48 BCE, although Pompey had many more men.
+
+= Pella | 40.754, 22.518 | Pella, Greece | town | 2
+~ Macedon Macedonia
+y13-al 0-4.5 | Demosthenes and Aeschines came to King Philip here to make peace.
+
+= Aegae | 40.480, 22.320 | Vergina, Greece | town | 2
+~ Vergina Macedon Macedonia
+y13-al 0-7.4 | King Philip was stabbed to death in the theatre in 336 BCE, at his daughter’s wedding.
+
+= Amphipolis | 40.826, 23.842 | Amfipoli, Greece | battle | 2
+y13-id-greece 8-5.7 | The Spartan Brasidas took it from under the nose of Thucydides, the historian.
+y13-al 0-3.6 | Philip captured it in 357 BCE and broke his word to Athens.
+
+= Philippi | 41.013, 24.287 | near Kavala, Greece | battle | 1
+y12-dr 2-7.2 | Antony and Octavian fought Brutus and Cassius here, with the two largest Roman armies that had ever met.
+y13-al 0-3.6 | Philip took over the town, made it bigger and named it after himself.
+
+= Dyrrachium | 41.316, 19.447 | Durrës, Albania | battle | 2
+~ Epidamnus
+y12-dr 2-1.3 | Pompey held Caesar off at this port, just before Pharsalus.
+y13-id-greece 8-3.4 | A quarrel over this town, then called Epidamnus, helped to start the Peloponnesian War.
+
+= Buthrotum | 39.746, 20.021 | Butrint, Albania | town | 2
+y13-vi 1-3.5 | Aeneas finds Hector’s widow living in a little copy of Troy.
+
+= Actium | 38.954, 20.766 | near Preveza, Greece | battle | 2
+y12-dr 2-9.5 | Octavian beat Antony and Cleopatra in a sea battle here in 31 BCE.
+y13-vi 2-4.9 | Virgil puts the battle in the middle of Aeneas’ shield.
+y13-vi 1-3.5 | Aeneas stops here and holds games.
+
+= Dodona | 39.546, 20.788 | near Ioannina, Greece | holy | 3
+y11-ar 4-2.7 | A talking beam in the Argo was cut from an oak tree here.
+
+= River Acheron | 39.236, 20.479 | north-west Greece | holy | 3
+~ oracle of the dead
+y12-dv 15.1 | Periander’s messengers asked his dead wife a question at the oracle of the dead.
+y13-id-greece 4-3.13 | The same ghost story, in the life of a tyrant.
+
+= Ithaca | 38.442, 20.638 | Ithaki, Greece | land | 1
+~ Odysseus
+y13-ot 4-1.1 | Odysseus comes home, disguised as a beggar.
+y13-ot 4-3.2 | He strings the great bow.
+y13-id-greece 2-7.4 | Tripods were found in a cave on the island, like the ones that Odysseus brings home.
+
+= Iolkos | 39.366, 22.969 | Volos, Greece | town | 2
+~ Pagasae Jason Argo
+y11-ar 1-1.4 | King Pelias sends Jason on a voyage that he hopes will kill him.
+y11-ar 1-3.8 | The Argonauts sacrifice to Apollo on the beach at Pagasae before they leave.
+
+# ---------- The Aegean, Crete and Cyprus ----------
+= Knossos | 35.298, 25.163 | near Heraklion, Crete | town | 1
+~ Minoan Minos Crete
+y13-id-greece 1-1.5 | Most of what we know about the Minoans comes from this palace.
+pots 1-3/#lens91397 | Thin “eggshell” cups of Kamares ware were found here.
+
+= Thera | 36.417, 25.433 | Santorini, Greece | land | 2
+~ Santorini Calliste
+y13-id-greece 3-5.8 | Its people drew up a decree to send settlers to Cyrene.
+y11-ar 4-5.4 | Euphemus throws a clod of earth into the sea, and the island of Calliste grows from it.
+
+= Delos | 37.396, 25.268 | Delos, Greece | holy | 2
+~ Apollo
+y13-id-greece 8-1.7 | The Delian League kept its treasury and held its meetings here.
+y13-vi 1-3.2 | Apollo’s oracle tells the Trojans to look for their “ancient mother”.
+y13-id-greece 2-2.4 | A blind singer from Chios performed at Apollo’s festival.
+
+= Naxos | 37.104, 25.378 | Naxos, Greece | land | 2
+y13-id-greece 8-2.2 | It was the first ally that Athens forced to stay in its league.
+y13-id-plato 1-1.5 | Euthyphro’s father let a man die on the family farm here.
+pompeii 3-11/#centre | Theseus left Ariadne behind on this island.
+
+= Seriphos | 37.156, 24.506 | Serifos, Greece | land | 3
+~ Perseus Danae Medusa
+y13-me 1.5 | Perseus and his mother washed up here in a chest.
+
+= Samos | 37.688, 26.944 | Samos, Greece | land | 2
+y13-id-greece 4-6.5 | The tyrant Polycrates was a pirate and a great builder.
+
+= Lemnos | 39.905, 25.229 | Lemnos, Greece | land | 2
+y11-ar 1-4.1 | The women had killed all their men, because Aphrodite was angry with them.
+y11-ar 1-4.2 | Heracles tells off the crew for staying too long.
+
+= Mytilene | 39.110, 26.547 | Lesbos, Greece | town | 2
+~ Lesbos Sappho
+y13-id-aristophanes 4-2.1 | Athens voted to kill all its men in 428 BCE, then changed its mind the next day.
+y13-id-greece 4-5.18 | Pittacus overthrew the tyrant here.
+y13-uw 1-1.4 | The poet Sappho came from this island.
+
+= Rhodes | 36.443, 28.228 | Rhodes, Greece | land | 1
+y12-dr 1-4.2 | Pirates caught Julius Caesar when he was on his way here to study.
+
+= Skyros | 38.903, 24.565 | Skyros, Greece | land | 3
+~ Scyros Theseus
+y12-gr 5.5 | Cimon found the bones of a very tall man here, and took them home to Athens as the bones of Theseus.
+
+# ---------- Asia Minor and the Black Sea ----------
+= Troy | 39.957, 26.239 | Hisarlik, Turkey | town | 1
+~ Ilium Hector Achilles Schliemann
+y12-il 4-1.2 | Hector says goodbye to Andromache and their baby son.
+y12-il 0-2.5 | Schliemann dug at Hisarlik. A burnt layer from about 1190 BCE may be Priam’s city.
+y13-vi 1-2.9 | Aeneas carries his father out of the burning city.
+y13-ot 0-2.23 | The Greeks get in with the wooden horse.
+y13-al 1-2.5 | Alexander visited Achilles’ tomb before he fought the Persians.
+y12-dv 12.1 | Xerxes stopped to see the citadel, and his army panicked in the night.
+
+= The Hellespont | 40.213, 26.389 | the Dardanelles, Turkey | land | 2
+~ Dardanelles Sestos Abydos
+y13-id-greece 7-5.2 | Xerxes built a bridge across it to march his army into Europe.
+y13-al 1-2.4 | Alexander crossed it the other way.
+
+= Aegospotami | 40.330, 26.600 | Gallipoli peninsula, Turkey | battle? | 3
+y13-id-greece 8-7.4 | Lysander destroyed the last Athenian fleet here in 405 BCE.
+
+= Cyzicus | 40.386, 27.883 | near Erdek, Turkey | town | 2
+~ Kyzikos
+y11-ar 1-5.3 | King Cyzicus welcomes the Argonauts as a perfect host.
+y11-ar 1-5.5 | Jason kills him by mistake in the dark.
+
+= River Granicus | 40.293, 27.237 | Biga River, Turkey | battle | 2
+y13-al 1-4.2 | Alexander won his first battle against the Persians here in 334 BCE.
+y13-al 1-4.4 | Cleitus saved his life.
+
+= Pergamon | 39.132, 27.184 | Bergama, Turkey | town | 2
+~ Pergamum
+pompeii 3-1/#greece | Sosus made a famous floor here that looked as if dinner scraps had been left on it.
+y12-dr 1-4.2 | Caesar locked up the pirates in the prison here.
+
+= Sardis | 38.488, 28.040 | Sart, Turkey | town | 2
+~ Lydia Croesus
+y13-id-greece 7-1.3 | Cyrus took it from King Croesus, and the Greeks burnt it in the Ionian Revolt.
+y13-al 2-1.2 | It surrendered to Alexander without a fight.
+
+= Ephesus | 37.940, 27.342 | Selçuk, Turkey | town | 1
+y13-al 2-1.2 | Alexander threw out its rulers and set up a democracy.
+y12-dr 2-8.3 | Antony had Cleopatra’s sister killed, supposedly on the steps of the temple of Artemis.
+
+= Mycale | 37.667, 27.083 | Dilek peninsula, Turkey | battle? | 3
+y13-id-greece 7-7.4 | The Greek fleet beat the Persians here, people said, on the same day as Plataea.
+
+= Miletus | 37.530, 27.279 | near Didim, Turkey | town | 1
+y13-id-greece 7-3.2 | A secret message came here tattooed on a slave’s head, just before the Ionian Revolt.
+y13-id-greece 4-6.2 | The tyrant Thrasybulus fooled the king of Lydia.
+
+= Halicarnassus | 37.040, 27.422 | Bodrum, Turkey | town | 2
+~ Herodotus
+y13-id-greece 7-1.5 | Herodotus, the historian, came from here.
+y13-al 2-1.5 | Alexander stormed it, and made a woman, Ada, governor.
+
+= Lycia | 36.634, 29.575 | south-west Turkey | land | 2
+~ Sarpedon Glaucus
+y12-il 4-2.4 | Sarpedon tells Glaucus why a lord of Lycia has to fight in the front line.
+
+= Gordium | 39.650, 31.978 | Yassıhöyük, Turkey | town | 1
+~ Gordian knot
+y13-al 2-1.12 | Alexander undid the famous knot, one way or another.
+
+= Zela | 40.304, 35.890 | Zile, Turkey | battle | 2
+y12-dr 2-1.8 | “Veni, vidi, vici”: Caesar beat Pharnaces here in 47 BCE.
+
+= The Clashing Rocks | 41.260, 29.164 | mouth of the Bosphorus, Turkey | land? | 2
+~ Symplegades Bosphorus Bosporus
+y11-ar 2-2.4 | The Argonauts get through with help from Phineus.
+
+= Colchis | 42.182, 42.090 | Georgia | land? | 1
+~ Medea Golden Fleece Aietes Aia
+y11-ar 3-2.2 | Eros shoots Medea, and she falls in love with Jason.
+y11-ar 3-3.3 | Aietes makes Jason yoke bulls that breathe fire.
+y11-ar 4-1.4 | Medea puts the dragon to sleep, and they take the fleece.
+
+= Tomis | 44.173, 28.650 | Constanța, Romania | town | 1
+y13-id-ovid 0-3.1 | Augustus sent Ovid away to this town on the Black Sea in 8 CE.
+
+# ---------- The Near East and Egypt ----------
+= Issus | 36.854, 36.157 | near İskenderun, Turkey | battle | 1
+~ Issos Darius
+y13-al 2-2.4 | Darius came down behind Alexander, and gave up his wide plain to do it.
+y13-al 2-2.7 | Darius fled. Was he a coward?
+pompeii 3-4/#battle | The Alexander Mosaic probably shows this battle.
+
+= Tyre | 33.269, 35.202 | Sour, Lebanon | battle | 1
+~ Phoenicia
+y13-al 2-3.5 | Alexander built a causeway out to this island city, and took it after seven months.
+y13-id-ovid 2-3.1 | Jupiter turned himself into a bull and took Europa from the shore.
+
+= Gaza | 31.520, 34.452 | Gaza | battle | 2
+y13-al 2-3.7 | The city held out against Alexander for two months.
+
+= Carrhae | 36.864, 39.031 | Harran, Turkey | battle | 1
+~ Crassus Parthia Parthians
+y12-dr 1-9.1 | Crassus lost his army and his life fighting the Parthians.
+
+= Alexandria | 31.201, 29.910 | Alexandria, Egypt | town | 1
+~ Cleopatra
+y11-ar 0.3 | Apollonius wrote the Argonautika here.
+y12-dr 2-9.3 | Antony gave kingdoms to Cleopatra and her children in a grand ceremony.
+y12-dr 2-9.7 | Antony and Cleopatra killed themselves when Octavian’s army took the city.
+y13-al 2-4.2 | Alexander planned the city himself.
+y13-id-greece 2-2.2 | Scholars in its library worked on Homer’s text.
+pompeii 3-3/#egypt | It was the greatest city of its age, and its craftsmen may have made mosaics for Pompeii.
+
+= Pelusium | 31.043, 32.547 | Port Said area, Egypt | town | 2
+~ Pompey
+y12-dr 2-1.5 | Pompey was murdered as he got off his boat in Egypt.
+
+= Naucratis | 30.901, 30.592 | Nile Delta, Egypt | town | 2
+pots 4-2/#identity | A Greek trading town in Egypt. Some scholars thought that the potter Amasis came from here.
+
+= Memphis | 29.849, 31.255 | near Cairo, Egypt | town | 1
+y13-al 2-4.2 | Alexander sacrificed to the Apis bull.
+y13-id-greece 8-2.3 | Athens sent a fleet up the Nile to help a revolt against Persia. It ended in disaster.
+y12-dv 16.8 | A young man came here to learn magic, to win a girl who didn’t want him.
+
+= Siwah | 29.205, 25.544 | Siwa Oasis, Egypt | holy | 1
+~ Ammon oracle
+y13-al 2-4.4 | Alexander crossed the desert to ask the oracle of Zeus Ammon a question.
+
+= Gaugamela | 36.573, 43.494 | near Mosul, Iraq | battle? | 1
+y13-al 2-5.2 | Alexander beat Darius’ huge army on 1 October 331 BCE.
+
+= Babylon | 32.537, 44.425 | near Hillah, Iraq | town | 1
+y13-al 2-6.2 | The city welcomed Alexander with a parade.
+y13-al 4-6.4 | Alexander died here in 323 BCE, aged 32.
+y13-id-greece 7-1.6 | Cyrus the Great captured it in 539 BCE.
+
+= Susa | 32.190, 48.254 | Shush, Iran | town | 1
+y13-al 2-6.2 | Alexander found a fortune in gold and silver.
+y13-al 4-4.4 | About 90 Macedonians married Persian noblewomen in one huge wedding.
+
+= Persepolis | 29.935, 52.890 | near Shiraz, Iran | town | 1
+y13-al 2-6.5 | Alexander let his men plunder the city.
+y13-al 2-6.7 | He burned the palaces. Was it policy, or a party that got out of hand?
+
+= Pasargadae | 30.200, 53.180 | near Shiraz, Iran | town | 2
+~ Cyrus tomb
+y13-al 4-4.2 | Alexander found the tomb of Cyrus the Great robbed.
+
+= Ecbatana | 34.806, 48.516 | Hamadan, Iran | town | 1
+~ Hephaestion Parmenio
+y13-al 4-5.6 | Hephaestion died here, and Alexander went wild with grief.
+y13-al 3-2.5 | Parmenio was killed on Alexander’s orders.
+
+= Phrada | 32.382, 62.112 | Farah, Afghanistan | town | 2
+~ Philotas
+y13-al 3-2.2 | Philotas was accused of hiding a plot to kill Alexander.
+
+= Bactra | 36.760, 66.900 | Balkh, Afghanistan | town | 1
+~ Bactria proskynesis
+y13-al 3-3.4 | Bessus was sent here to be punished for killing Darius.
+
+= Maracanda | 39.656, 66.947 | Samarkand, Uzbekistan | town | 1
+~ Samarkand Cleitus
+y13-al 3-3.7 | Alexander killed his friend Cleitus in a drunken quarrel.
+
+= River Hydaspes | 32.680, 73.760 | Jhelum River, Pakistan | battle? | 1
+~ Porus elephants Jhelum
+y13-al 3-6.4 | Alexander crossed the river in flood to fight King Porus and his 85 elephants.
+
+= River Hyphasis | 31.750, 75.300 | Beas River, India | land? | 1
+~ Beas
+y13-al 4-1.4 | The army refused to go any further, and Alexander had to turn back.

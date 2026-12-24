@@ -1,0 +1,276 @@
+# The journeys on the map page. After changing this file run:  python3 maps/build-map.py
+#
+#   @ id | Name | the unit it belongs to
+#   : the few lines shown before the first stop
+#   + Stop | latitude, longitude | kind        (as in places.txt; "at Troy" takes the position and kind from places.txt)
+#   unit section.part | what happens here
+#   > latitude, longitude ; latitude, longitude ...    the way from the stop above to the next one (sea and land bends)
+#   >? the same, drawn as dots: a way that can't really be sailed, or that nobody knows
+
+@ argonauts | The Argonauts | y11-ar
+: Jason and his crew sail from Greece to the far end of the Black Sea to fetch the Golden Fleece, and then have to get home again.
+: Dotted lines are the parts that no real ship could sail. Apollonius sends the Argo along rivers that don’t really join up.
++ Pagasae | 39.311, 22.944 | town
+y11-ar 1-3.8 | The crew choose a leader and sacrifice to Apollo on the beach. Then the Argo sets off.
+> 39.18, 23.02 ; 39.08, 23.05 ; 39.03, 23.35 ; 39.35, 23.62 ; 39.75, 24.4
++ Lemnos | at Lemnos
+y11-ar 1-4.1 | The women here killed all their men. Now they invite the Argonauts to stay.
+y11-ar 1-4.2 | Nobody wants to leave, until Heracles tells them off.
+> 40.05, 25.05 ; 40.12, 25.5 ; 40.0, 26.1 ; 40.12, 26.33 ; 40.22, 26.42 ; 40.42, 26.75 ; 40.52, 27.3
++ Cyzicus | at Cyzicus
+y11-ar 1-5.3 | King Cyzicus is the perfect host.
+y11-ar 1-5.5 | They come back by accident in the night, and Jason kills him in the dark.
+> 40.56, 27.7 ; 40.56, 28.2 ; 40.44, 28.7
++ Mysia: Hylas | 40.430, 29.130 | land?
+y11-ar 1-6.2 | A water nymph pulls Hylas into her spring.
+y11-ar 1-6.4 | Heracles goes to look for him, and the Argo sails without them.
+> 40.42, 28.85 ; 40.6, 28.65 ; 40.75, 28.95
++ The Bebrycians: Amycus | 40.780, 29.330 | land?
+y11-ar 2-1.2 | King Amycus makes every stranger box with him. He usually kills them.
+y11-ar 2-1.4 | Polydeuces takes him on.
+> 40.85, 29.12 ; 40.98, 28.98 ; 41.08, 29.05
++ Phineus and the Harpies | 41.160, 29.040 | land?
+y11-ar 2-2.1 | Phineus told people too much of the future. Zeus blinded him, and Harpies steal his food.
+y11-ar 2-2.2 | Two of the crew chase the Harpies away.
+> 41.2, 29.12
++ The Clashing Rocks | at The Clashing Rocks
+y11-ar 2-2.4 | They get through because Phineus has told them how.
+> 41.3, 29.5 ; 41.28, 29.95
++ Thynias | 41.215, 30.259 | holy
+y11-ar 2-2.4 | Apollo himself walks past at dawn, and nobody dares to look at him.
+> 41.24, 30.6 ; 41.26, 31.1
++ King Lycus | 41.280, 31.415 | town
+y11-ar 2-3.1 | Lycus thanks them for killing his enemy, Amycus.
+y11-ar 2-3.2 | Then a boar kills Idmon the prophet, and Tiphys the helmsman dies too.
+> 41.7, 31.8 ; 42.08, 33.3 ; 42.12, 35.1 ; 41.8, 36.1 ; 41.45, 37.0
++ Aretias | 40.929, 38.437 | land
+y11-ar 2-4.1 | They chase off birds that shoot their feathers like arrows, and meet the shipwrecked sons of Phrixus.
+> 41.08, 38.7 ; 41.2, 39.8 ; 41.6, 41.0 ; 42.05, 41.5
++ Colchis | at Colchis
+y11-ar 3-2.2 | Eros shoots Medea, and she falls in love with Jason.
+y11-ar 3-3.3 | King Aietes sets Jason an impossible test.
+y11-ar 4-1.4 | Medea puts the dragon to sleep. They take the fleece and run.
+> 42.1, 41.4 ; 42.45, 37.0 ; 42.9, 33.0 ; 44.2, 30.6
+>? 45.2, 29.6 ; 45.3, 28.2 ; 44.2, 27.3 ; 43.7, 25.5 ; 44.0, 23.2 ; 44.7, 21.5 ; 45.0, 20.0 ; 45.2, 18.0 ; 45.3, 16.0 ; 45.2, 14.8
++ The islands of Artemis | 44.636, 14.358 | holy?
+y11-ar 4-2.3 | The Colchians have blocked the way, so the crew agree to leave Medea behind.
+y11-ar 4-2.10 | Medea and Jason trick her brother Apsyrtus and murder him.
+y11-ar 4-3.1 | The ship itself speaks. Zeus is angry, and Circe must clean them of the murder.
+> 44.4, 13.6 ; 44.95, 12.7
+>? 45.05, 11.5 ; 45.15, 9.2 ; 45.1, 7.6 ; 45.4, 5.6 ; 44.0, 4.75 ; 43.35, 4.8
+> 42.95, 6.0 ; 43.1, 9.0 ; 42.4, 10.6 ; 41.5, 12.3
++ Circe | 41.236, 13.060 | land?
+y11-ar 4-3.2 | Medea and Jason sit at Circe’s hearth without a word. She works out what they have done.
+> 40.9, 13.2 ; 39.8, 14.6 ; 38.5, 15.45 ; 38.15, 15.62 ; 37.85, 15.75 ; 37.75, 16.4 ; 38.4, 18.0 ; 39.3, 19.4
++ Drepane | 39.620, 19.867 | land?
+y11-ar 4-4.2 | King Alcinous won’t hand Medea over, and won’t start a war either.
+y11-ar 4-4.4 | Medea and Jason marry in a hurry, in a cave.
+> 39.35, 19.65 ; 38.4, 20.1 ; 36.5, 20.9 ; 33.5, 20.0 ; 31.3, 19.3
++ Libya | 30.700, 19.300 | land?
+y11-ar 4-5.1 | A storm leaves them in the desert. They carry the Argo on their shoulders for twelve days.
+> 31.1, 19.6 ; 32.4, 19.7 ; 33.4, 21.5 ; 34.5, 25.0 ; 34.85, 26.5
++ Crete: Talos | 35.190, 26.300 | land?
+y11-ar 4-5.3 | A bronze giant throws rocks at the ship, until Medea’s magic finds his weak spot.
+> 35.4, 26.4 ; 35.9, 26.1
++ Anaphe | 36.359, 25.790 | holy
+y11-ar 4-5.4 | They are lost in total darkness. Apollo lights the way with his golden bow.
+y11-ar 1-3.14 | They thank him with an offering, although all they have is water.
+> 36.55, 25.95 ; 37.2, 25.7 ; 37.8, 25.1 ; 38.15, 24.75 ; 38.7, 24.4 ; 39.15, 23.65 ; 39.02, 23.35 ; 39.08, 23.05
++ Home to Pagasae | 39.311, 22.944 | town
+y11-ar 4-5.5 | The poem stops as they step ashore. Nobody mentions what happens next.
+
+@ odysseus | Odysseus | y13-ot
+: It takes Odysseus ten years to get home from Troy to Ithaca.
+: Homer never says where these islands are, and they may not be anywhere. The dashed rings are guesses that people made in ancient times, long after Homer. Do you believe them?
++ Troy | at Troy
+y13-ot 0-2.23 | Odysseus’ wooden horse gets the Greeks into the city. He leaves for home with twelve ships.
+> 39.95, 26.1 ; 40.2, 25.95 ; 40.55, 25.75
++ The Cicones | 40.900, 25.520 | battle?
+y13-ot 3-1.3 | They raid Ismarus. His men stay to eat and drink, and the Cicones come back with help.
+> 40.6, 25.3 ; 39.5, 25.05 ; 38.2, 24.75 ; 37.2, 24.2 ; 36.3, 23.3
+>? 35.6, 21.5 ; 34.2, 16.0 ; 33.9, 12.0
++ The Lotus-Eaters | 33.783, 10.886 | land?
+y13-ot 3-1.4 | Anyone who eats the lotus forgets about going home.
+>? 34.2, 11.8 ; 36.0, 14.9 ; 37.2, 15.6
++ The Cyclops | 37.560, 15.120 | land?
+y13-ot 3-1.8 | “My name is Noman,” says Odysseus, and that saves his life.
+y13-ot 3-1.12 | Then he shouts out his real name, and Polyphemus curses him.
+>? 37.9, 15.55 ; 38.25, 15.67 ; 38.5, 15.4
++ Aeolus, keeper of the winds | 38.467, 14.950 | land?
+y13-ot 3-2.2 | He gives Odysseus a bag of winds. They can see Ithaca when the crew open it, and it blows them all the way back.
+>? 38.8, 14.2 ; 40.2, 13.4
++ The Laestrygonians | 41.230, 13.600 | land?
+y13-ot 3-2.3 | Giants smash the ships and spear the men like fish. Only one ship gets away.
+>? 41.0, 13.45
++ Circe | 41.236, 13.060 | land?
+y13-ot 3-2.5 | She turns his men into pigs.
+>? 40.95, 13.2 ; 40.78, 13.95
++ The land of the dead | 40.839, 14.076 | holy?
+y13-ot 3-3.2 | The dead prophet Tiresias tells him how to get home.
+y13-ot 3-3.4 | He meets his mother’s ghost, and can’t hold her.
+>? 40.72, 14.05 ; 40.5, 14.2
++ The Sirens | 40.560, 14.420 | land?
+y13-ot 3-4.3 | He wants to hear their song, so his men tie him to the mast.
+>? 40.2, 14.5 ; 39.0, 15.2 ; 38.4, 15.55
++ Scylla and Charybdis | 38.250, 15.650 | land?
+y13-ot 3-4.4 | Scylla snatches six of his best men.
+>? 38.05, 15.55
++ The cattle of the Sun | 37.900, 15.280 | land?
+y13-ot 3-4.6 | The starving crew eat the Sun God’s cattle. Zeus wrecks the last ship, and only Odysseus lives.
+>? 37.6, 15.6 ; 36.6, 15.2
++ Calypso’s island | 36.045, 14.256 | land?
+y13-ot 2-1.3 | Calypso has kept him for seven years when Hermes comes to say that he must go.
+y13-ot 2-1.7 | She offers to make him immortal. He chooses home.
+>? 36.2, 15.3 ; 36.9, 17.5 ; 38.6, 19.0
++ The Phaeacians | 39.620, 19.867 | land?
+y13-ot 2-2.2 | Princess Nausicaa finds him washed up on the shore.
+y13-ot 2-2.6 | They feed him and hear his story, and one of their ships takes him home.
+> 39.35, 19.7 ; 38.75, 20.25
++ Ithaca | at Ithaca
+y13-ot 4-1.1 | He wakes up on his own island. Athena disguises him as a beggar.
+y13-ot 4-3.2 | He strings the great bow.
+y13-ot 4-3.6 | Penelope tests him with the secret of their bed.
+
+@ aeneas | Aeneas | y13-vi
+: Troy has fallen. Aeneas has to find a new home for the people who will one day become the Romans, and nobody tells him clearly where it is.
++ Troy | at Troy
+y13-vi 1-2.9 | He carries his father out of the burning city. His wife is lost.
+> 39.75, 26.05 ; 40.2, 25.9 ; 40.6, 26.0
++ Thrace | 40.725, 26.086 | town?
+y13-vi 1-3.2 | He pulls up a bush, and it bleeds. A murdered Trojan prince is buried here.
+> 40.55, 25.95 ; 39.6, 25.5 ; 38.5, 25.4 ; 37.7, 25.1
++ Delos | at Delos
+y13-vi 1-3.2 | Apollo tells them to look for their “ancient mother”. Anchises thinks this means Crete.
+> 37.3, 25.15 ; 36.6, 25.05 ; 35.7, 24.4
++ Crete | 35.510, 24.020 | land?
+y13-vi 1-3.2 | They start to build a city, and a plague strikes. It is the wrong place. They should be going to Italy.
+> 35.7, 23.9 ; 35.75, 23.4 ; 36.2, 22.2 ; 36.6, 21.4
++ The Strophades | 37.253, 21.007 | land
+y13-vi 1-3.5 | Harpies foul their food. Celaeno warns that they will be so hungry that they will eat their tables.
+> 37.6, 20.6 ; 38.3, 20.2 ; 38.75, 20.45
++ Actium | at Actium
+y13-vi 1-3.5 | They hold games, at the same place where Octavian will win his great battle.
+> 38.95, 20.6 ; 39.3, 20.15 ; 39.6, 20.05
++ Buthrotum | at Buthrotum
+y13-vi 1-3.5 | Hector’s widow and a Trojan prophet have built a small, sad copy of Troy.
+> 39.75, 19.95 ; 40.1, 19.5 ; 39.9, 18.6 ; 39.2, 17.6 ; 38.0, 16.6 ; 37.6, 15.6
++ The land of the Cyclopes | 37.560, 15.120 | land?
+y13-vi 1-3.6 | They rescue a starving Greek that Ulysses left behind.
+> 37.4, 15.4 ; 36.9, 15.35 ; 36.6, 15.1 ; 36.9, 14.0 ; 37.4, 12.8 ; 37.8, 12.3
++ Drepanum | at Drepanum
+y13-vi 1-3.6 | His father, Anchises, dies.
+> 38.2, 12.3 ; 38.0, 11.5 ; 37.3, 10.9
++ Carthage | at Carthage
+y13-vi 1-1.15 | A storm throws him onto the coast of Africa, and Queen Dido takes him in.
+y13-vi 1-4.9 | Jupiter sends him on. Dido asks how he could try to leave without telling her.
+y13-vi 1-4.12 | She kills herself with his sword.
+> 37.1, 10.75 ; 37.8, 11.6
++ Sicily again | 38.017, 12.518 | town
+y13-vi 2-1.3 | He holds games for his father, a year after his death.
+y13-vi 2-1.4 | Juno tricks the Trojan women into burning their own ships.
+> 38.25, 12.6 ; 39.3, 13.2 ; 40.5, 13.85
++ Cumae | at Cumae
+y13-vi 2-2.5 | The Sibyl takes him down to the dead.
+y13-vi 2-2.7 | Dido’s ghost won’t speak to him.
+y13-vi 2-2.11 | His father shows him the Romans who are still to be born.
+> 40.95, 13.7 ; 41.1, 13.0 ; 41.5, 12.35
++ The mouth of the Tiber | 41.740, 12.280 | town
+y13-vi 2-3.4 | They eat the flat bread that they were using as plates. “Look, we are even eating our tables!” They are home.
+> 41.85, 12.42
++ Where Rome will be | 41.890, 12.492 | town
+y13-vi 2-4.4 | King Evander shows him the hills. There are cows where the Forum will stand.
+y13-vi 2-4.8 | Venus brings him a shield that shows Rome’s future.
+y13-vi 3-4.7 | The war in Latium ends when he kills Turnus.
+
+@ alexander | Alexander the Great | y13-al
+: Alexander left Macedon when he was 22 and never went back. In eleven years his army marched as far as India.
+: The line is a simple version of the route. The Alexander pages have closer maps.
++ Pella | at Pella
+y13-al 1-1.2 | Alexander becomes king and deals with his rivals before he does anything else.
+> 40.95, 23.7 ; 41.02, 24.4 ; 40.95, 25.9 ; 40.6, 26.75 ; 40.21, 26.39 ; 40.05, 26.2
++ Troy | at Troy
+y13-al 1-2.5 | He lays a wreath on the tomb of Achilles, his hero.
+> 40.25, 26.7
++ River Granicus | at River Granicus
+y13-al 1-4.2 | He charges across the river in 334 BCE and wins his first battle against the Persians.
+y13-al 1-4.4 | Cleitus saves his life.
+> 39.4, 27.75 ; 38.49, 28.04 ; 37.94, 27.34 ; 37.53, 27.28
++ Halicarnassus | at Halicarnassus
+y13-al 2-1.4 | He has just sent his own navy home. Was that smart?
+y13-al 2-1.5 | He storms the city, and puts Ada in charge.
+> 37.05, 28.4 ; 36.36, 29.32 ; 36.4, 30.2 ; 36.75, 30.6 ; 36.77, 31.39 ; 37.1, 30.75 ; 38.07, 30.17 ; 39.0, 30.75
++ Gordium | at Gordium
+y13-al 2-1.12 | The knot: whoever undoes it will rule Asia.
+> 39.93, 32.86 ; 38.6, 34.0 ; 37.4, 34.75 ; 36.92, 34.9 ; 36.95, 35.6
++ Issus | at Issus
+y13-al 2-2.4 | Darius gets behind him in 333 BCE, but has to fight on a narrow strip of coast.
+> 36.3, 36.25 ; 35.3, 36.0 ; 34.12, 35.65 ; 33.56, 35.37
++ Tyre | at Tyre
+y13-al 2-3.5 | It takes him seven months to capture the island city.
+> 32.4, 34.95
++ Gaza | at Gaza
+y13-al 2-3.7 | Two more months, and two wounds.
+> 31.12, 33.6 ; 31.04, 32.55 ; 30.3, 31.6
++ Memphis | at Memphis
+y13-al 2-4.2 | Egypt welcomes him without a fight.
+> 30.6, 30.5
++ Alexandria | at Alexandria
+y13-al 2-4.2 | He plans the city that will carry his name.
+> 30.95, 28.6 ; 31.35, 27.24 ; 30.1, 26.5
++ Siwah | at Siwah
+y13-al 2-4.4 | He crosses the desert to ask the god Ammon a question.
+> 29.5, 28.0 ; 29.85, 31.2 ; 31.04, 32.55 ; 31.12, 33.6 ; 31.5, 34.45 ; 33.27, 35.2 ; 33.51, 36.3 ; 34.9, 36.9 ; 35.9, 38.6 ; 36.7, 39.4 ; 37.07, 41.22 ; 36.95, 42.5
++ Gaugamela | at Gaugamela
+y13-al 2-5.2 | He beats Darius for the last time, on 1 October 331 BCE.
+> 36.19, 44.01 ; 35.2, 44.4 ; 34.0, 44.45 ; 33.18, 44.7
++ Babylon | at Babylon
+y13-al 2-6.2 | The city welcomes him with a parade.
+> 32.5, 46.3
++ Susa | at Susa
+y13-al 2-6.2 | He finds the Persian king’s treasure.
+> 31.3, 49.4 ; 30.71, 51.6
++ Persepolis | at Persepolis
+y13-al 2-6.7 | He burns the palaces in April 330 BCE.
+> 30.2, 53.18 ; 32.2, 52.0 ; 33.6, 50.3 ; 34.81, 48.52 ; 35.1, 50.0 ; 35.59, 51.44 ; 35.28, 52.4 ; 35.5, 53.3 ; 35.96, 54.04
++ Darius is found dead | 36.380, 54.750 | land?
+y13-al 3-1.2 | Darius’ own men have stabbed him. Alexander gives him a grand funeral.
+> 36.75, 54.3 ; 36.95, 54.5 ; 37.2, 55.8 ; 36.9, 57.6 ; 36.48, 59.52 ; 35.6, 60.5 ; 34.35, 62.2 ; 33.4, 62.35
++ Phrada | at Phrada
+y13-al 3-2.2 | Philotas is accused of hiding a plot.
+> 31.0, 61.9 ; 30.95, 63.4 ; 31.61, 65.71 ; 33.0, 67.7 ; 34.4, 69.0 ; 34.99, 69.3 ; 35.65, 69.85 ; 36.73, 68.87 ; 36.77, 66.9 ; 37.5, 66.3
++ The town of the Branchidae | 38.050, 66.050 | town?
+y13-al 3-3.2 | He destroys a town of Greeks for something their ancestors did.
+> 38.6, 66.3
++ Maracanda | at Maracanda
+y13-al 3-3.7 | He kills his friend Cleitus in a drunken quarrel in 328 BCE.
+> 38.55, 67.75 ; 37.4, 67.6
++ Bactra | at Bactra
+y13-al 3-4.4 | He tries to make the Macedonians bow to him.
+y13-al 3-5.4 | Some of his own pages plan to kill him.
+> 35.7, 67.7 ; 34.99, 69.3 ; 34.55, 70.3 ; 34.95, 71.9 ; 34.05, 72.45 ; 33.75, 72.82
++ River Hydaspes | at River Hydaspes
+y13-al 3-6.4 | He crosses the flooded river to fight King Porus in 326 BCE.
+> 32.45, 74.05 ; 31.75, 74.45
++ River Hyphasis | at River Hyphasis
+y13-al 4-1.4 | His army says no. He has to turn back.
+> 32.1, 74.3 ; 32.72, 73.45 ; 31.75, 72.35 ; 31.1, 72.1
++ The Mallian fortress | 30.200, 71.470 | battle?
+y13-al 4-2.4 | He jumps down inside the wall almost alone, and nearly dies.
+> 29.1, 70.7 ; 27.8, 68.9 ; 26.5, 67.95 ; 25.39, 68.37 ; 25.6, 66.6 ; 26.1, 65.8
++ The desert of Gedrosia | 26.250, 64.400 | land?
+y13-al 4-3.4 | The army marches through the desert at night. The plan falls apart, and many die.
+> 26.0, 63.05 ; 25.35, 63.45 ; 25.3, 62.4 ; 27.2, 60.68 ; 28.6, 57.7 ; 29.6, 55.4
++ Pasargadae | at Pasargadae
+y13-al 4-4.2 | He finds the tomb of Cyrus the Great robbed.
+> 29.93, 52.89 ; 30.6, 51.4 ; 31.2, 49.6
++ Susa: the weddings | 32.190, 48.254 | town
+y13-al 4-4.4 | He and about 90 of his men marry Persian noblewomen in 324 BCE.
+> 31.6, 47.0 ; 32.5, 45.7
++ Opis | 33.184, 44.702 | town?
+y13-al 4-5.2 | His soldiers shout at him to go on fighting by himself.
+> 34.4, 46.0
++ Ecbatana | at Ecbatana
+y13-al 4-5.6 | Hephaestion, his closest friend, dies.
+> 33.75, 47.75 ; 33.1, 46.1
++ Babylon: the end | 32.537, 44.425 | town
+y13-al 4-6.4 | He dies here in 323 BCE, aged 32.
