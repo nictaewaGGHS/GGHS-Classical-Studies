@@ -18,11 +18,17 @@ const T = [
   ['what did the priests say before the sacrifice', '5/#s6'], ['who was the cultrarius', '5/#s6'], ['why did they cover their heads', '5/#s6'], ['how much blood does an ox have', '5/#s6'], ['where were sacrifices held', '~5/#s4'], ['who were the pullarii', '6/#s3'], ['what did romans think of thunder', '6/#s3'], ['where were the sibylline books kept', '6/#s4'],
   ['how were vestal virgins punished', '7/#s2'], ['what age were vestals chosen', '7/#s2'], ['why did politicians want to be priests', '7/#s1'], ['what are the ides', '7/#s4'], ['what is the parentalia', '7/#s6'], ['what was the festival for shepherds', '7/#s6'], ['who were the Salii', '7/#s6'], ['what did slaves do at saturnalia', '7/#s6'],
   ['what did families do at the hearth', '8/#s3'], ['what is a bulla', '8/#s4'], ['how did romans get married', '8/#s4'], ['how did they bury the dead', '8/#s4'], ['what is instauratio', '5/#s7'], ['how did Romulus found Rome', '6/#s2'], ['what did sick romans do to get better', 'any'], ['who wrote the aeneid', '3/#s4 6/#s6 7/#s3'],
-  ['who was Zeus', 'none'], ['tell me about spartan mothers', 'none'], ['how do i cook pasta', 'none'], ['what is photosynthesis', 'none'], ['who is taylor swift', 'none'], ['when is the assessment due', 'none'], ['write my essay for me', 'none'], ['what was a chariot race like', 'any'], ['who built hadrians wall', 'none'], ['what is 7 times 8', 'none']
+  ['who was Zeus', 'none'], ['tell me about spartan mothers', 'none'], ['how do i cook pasta', 'none'], ['what is photosynthesis', 'none'], ['who is taylor swift', 'none'], ['when is the assessment due', 'none'], ['write my essay for me', 'none'], ['what was a chariot race like', 'any'], ['who built hadrians wall', 'none'], ['what is 7 times 8', 'none'],
+  // Nic's questions, and more messy ones
+  ['whi is pliny', '3/#s3 7/#s4 8/#s4'], ['who is pliny', '3/#s3 7/#s4 8/#s4'], ['who was pliny the elder', '3/#s3 7/#s4'], ['pliny', '3/#s3 7/#s4 8/#s4'], ['What is stratification', 'none'], ['waht is a popa', '5/#s6 5/#s3'], ['whta is augury', '6/#s2'], ['how dose a sacrifice work', '5/#s6 5/#s3 5/#s4 5/#s2'], ['wich god was for war', '3/#s2 7/#s6'], ['wehn was saturnalia', '7/#s6'],
+  ['who is livy', '6/#s4 5/#s6 4/#s2 6/#s7'], ['who was tacitus', '6/#s8 6/#s4'], ['who is horace', '2/#s2 8/#s3 6/#s4'], ['who was cato', '2/#s3 5/#s9 4/#s3 8/#s3'], ['who is ovid', 'any'], ['who was trimalchio', '7/#s4 8/#s2'], ['who is pan', 'none'], ['who was nero', '8/#s4'], ['whos janus', '3/#s2 7/#s5 4/#s2'], ['sacrifise', '5/#s1 5/#s2 5/#s3 5/#s4 5/#s6'], ['what is the pontifex maximus', '7/#s2 7/#s1'], ['romans and death', '8/#s4'], ['whats an omen', '6/#s6']
 ];
+// "Who was X?" when the notes name X but never say who X is
+const P = [['whi is pliny', 1], ['who is pliny', 1], ['who was cato', 1], ['who is horace', 0], ['who is livy', 0], ['who was tacitus', 0], ['who was max weber', 0], ['who was trimalchio', 0], ['who were the Salii', 0], ['who was Emile Durkheim', 0], ['who were the pullarii', 0]];
 let bad = 0;
 T.forEach(([q, want]) => { const r = F.ask(q), got = r.found.map(f => f.d.p.u), good = want === 'any' || (want[0] === '~' && got.includes(want.slice(1))) || (want === 'none' ? !got.length : want.split(' ').includes(got[0]));
   if (!good) bad++;
   if (!good || V) console.log(good ? 'ok  ' : 'FAIL', q, '→', got.join(' ') || 'none', r.sure.toFixed(2), '| keys', r.keys.map(k => k.w[0]).join(', '), '| ideas', r.ideas.map(c => c.k + ':' + c.idf.toFixed(1)).join(' '), r.fixed.join(' '));
   if (V) r.found.forEach(f => console.log('       ', f.d.p.u, f.d.cite || '', f.x)); });
-console.log(`${T.length - bad} of ${T.length} questions right`); process.exit(bad ? 1 : 0);
+P.forEach(([q, want]) => { const got = F.passing(q, F.ask(q)); if (!!got !== !!want) { bad++; console.log('FAIL passing', q, got); } });
+console.log(`${T.length + P.length - bad} of ${T.length + P.length} questions right`); process.exit(bad ? 1 : 0);

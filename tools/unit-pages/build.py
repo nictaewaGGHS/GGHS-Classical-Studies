@@ -15,7 +15,7 @@ from pathlib import Path
 
 V = 16  # bump to refresh unit-pages.css / unit-pages.js in browsers
 EV = 3   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
-JV = 1   # bump to refresh jar/jar.js and .css (Ask the Thing in the Jar; also in year.js)
+JV = 2   # bump to refresh jar/jar.js and .css (Ask the Thing in the Jar; also in year.js)
 MINIGAMES = False  # the @minigame buttons on section pages. Off since 23 Dec 2026, when the games moved to the Games page (games/); True and a rebuild brings them back
 GV = 19  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
 NV = 3   # bump to refresh units/my-notes.js and .css (the My notes box; also in stupid-pots/lms.js)

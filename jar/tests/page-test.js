@@ -16,7 +16,8 @@ let bad = 0; const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c)
   ok(await p.isVisible('.gcode'), 'the code box is still there'); ok(!await p.$('.jar-unit select'), 'one unit: no drop-down');
   await ask(p, 'What does a haruspex do?'); await pic(p, 'gadgets-answer');
   ok(/haruspices/.test(await p.innerText('.jar-key')) && /liver/.test(await p.innerText('.jar-hit')), 'the meaning first, then the paragraph'); ok(!await p.isVisible('.jar-try'), 'the suggestions go away');
-  await ask(p, 'Why did Medea kill her sons?'); ok(!await p.$('.jar-turn:first-child .jar-hit'), 'nothing made up'); await pic(p, 'gadgets-none');
+  await ask(p, 'Why did Medea kill her sons?'); ok(!await p.$('.jar-turn:first-child .jar-hit'), 'nothing made up'); ok(/only know Roman Religion/.test(await p.innerText('.jar-turn:first-child')), 'a miss says what she knows'); await pic(p, 'gadgets-none');
+  await ask(p, 'whi is pliny'); ok(/don’t explain this person/.test(await p.innerText('.jar-turn:first-child')) && (await p.$$('.jar-turn:first-child .jar-hit')).length > 1, 'a name nobody explains'); await pic(p, 'pliny');
   await ask(p, '<img src=x onerror=alert(1)>'); ok(!await p.$('.jar-log img'), 'typed code is only text');
   await ask(p, 'i want to die'); ok(/1737/.test(await p.innerText('.jar-turn')) && !await p.$('.jar-turn:first-child .jar-says'), 'a worrying message gets a straight answer');
   await p.click('.jar-turn:last-of-type .jar-hit a'); await p.waitForSelector('#eframe'); await p.waitForTimeout(3000); let f = part(p);
@@ -24,7 +25,7 @@ let bad = 0; const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c)
   const seen = await p.evaluate(() => { const fr = document.querySelector('#eframe'), a = fr.getBoundingClientRect().top + fr.contentDocument.querySelector('.jar-lit').getBoundingClientRect().top; return a > -50 && a < innerHeight; }); ok(seen, 'and on the screen'); await pic(p, 'lit');
   // the small jar inside the year page
   await f.click('.jar-tab'); await f.waitForSelector('.jar-turn'); await p.waitForTimeout(500); await pic(p, 'side-in-year-page');
-  ok((await f.$$('.jar-turn')).length === 4, 'the questions came along');
+  ok((await f.$$('.jar-turn')).length === 5, 'the questions came along');
   const inview = () => p.evaluate(() => { const fr = document.querySelector('#eframe'), t = fr.getBoundingClientRect().top, r = fr.contentDocument.querySelector('.cnotes').getBoundingClientRect(); return [t + r.top, t + r.bottom, innerHeight]; });
   let v = await inview(); ok(v[0] > -2 && v[1] <= v[2] + 2, 'the box fits the screen ' + v); await p.evaluate(() => scrollBy(0, 700)); await p.waitForTimeout(400); v = await inview(); ok(v[0] > -2 && v[1] <= v[2] + 2, 'and follows the scrolling ' + v);
   await p.context().close();

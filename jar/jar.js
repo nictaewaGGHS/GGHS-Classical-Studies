@@ -32,6 +32,8 @@ const JarFind = units => {
   const known = new Set(Object.keys(same).join(' ').split(' '));
   const longest = [...new Set([...Object.keys(same), ...keys.flatMap(k => k.f.map(f => f.join(' ')))])].filter(k => k.includes(' ')).sort((a, b) => b.split(' ').length - a.split(' ').length);
   const count = (t, s) => { let n = 0, i = -1; while ((i = t.indexOf(' ' + s + ' ', i + 1)) >= 0) n++; return n; };
+  const ASKING = 'who what why when where how which was were did does the and about with that'.split(' ');   // “whi”, “waht”, “dose”: a question word gone wrong, not something to look for
+  const slip = w => w.length > 2 && w.length < 7 && ASKING.some(a => a[0] === w[0] && a.length > 2 && apart(a, w) === 1);
   // How many letters apart two words are, for spelling mistakes.
   function apart(a, b) { let r = Array.from({ length: b.length + 1 }, (_, i) => i), was = null;
     for (let i = 1; i <= a.length; i++) { const x = [i]; for (let j = 1; j <= b.length; j++) { x[j] = Math.min(r[j] + 1, x[j - 1] + 1, r[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (was && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) x[j] = Math.min(x[j], was[j - 2] + 1); } was = r; r = x; }
@@ -46,7 +48,7 @@ const JarFind = units => {
       const here = longest.find(k => { const s = k.split(' '); return s.every((w, j) => st[i + j] === w); });
       if (here) { const n = here.split(' ').length; out.push(idea(here, 1)); i += n; continue; }
       if (!STOP.has(raw[i].replace(/'/g, '')) && (st[i].length > 1)) {
-        let w = st[i]; if (!vocab.has(w) && !known.has(w)) { const v = near(w); if (v) { fixed.push([raw[i], v]); w = v; } }
+        let w = st[i]; if (!vocab.has(w) && !known.has(w)) { const v = near(w); if (v) { fixed.push([raw[i], v]); w = v; } else if (slip(raw[i])) { i++; continue; } }
         if (!out.some(o => o.k === w)) out.push(idea(w, WEAK.has(w) ? .3 : 1));
       }
       i++;
@@ -80,7 +82,7 @@ const JarFind = units => {
       });
       const cover = got / all; if (!s) return null;
       // Words close together, in a sentence or two, beat the same words scattered about.
-      const S = sentences(d.x), tight = Math.max(...S.map((z, i) => z + (S[i + 1] || '')).map(z => { const t = ' ' + seq(z).join(' ') + ' '; return C.reduce((a, c) => a + c.idf * hit(t, c), 0) / all; }));
+      const S = sentences(d.x), tight = Math.max(...S.map((z, i) => z + (S[i + 1] || '')).concat(d.cite || []).map(z => { const t = ' ' + seq(z).join(' ') + ' '; return C.reduce((a, c) => a + c.idf * hit(t, c), 0) / all; }));
       const lead = ' ' + seq(S[0]).slice(0, 7).join(' ') + ' ', first = C.reduce((a, c) => a + c.idf * hit(lead, c), 0) / all;   // a paragraph that opens with it is probably about it
       return { d, cover, s: s * (.3 + .7 * cover) * (.7 + .6 * tight) * (1 + .25 * first) * (d.kind === 's' ? .8 : 1), tight };
     }).filter(Boolean).sort((a, b) => b.s - a.s);
@@ -89,6 +91,15 @@ const JarFind = units => {
     if (best.cover + best.tight < (lost ? 1.1 : .95)) { res.close = best.d; return res; }
     res.found = list.filter((x, i) => i < 8 && x.s >= best.s * .5 && x.cover >= Math.max(.4, best.cover * .6)).slice(0, 3).map((x, i) => ({ d: x.d, x: cut(x.d.x, C, i ? 260 : 480) }));
     return res;
+  }
+  // “Who was X?” when the notes only mention X in passing: true if nothing in them says who X is, such as “the poet X” or “X was a …”.
+  const WHAT = 'god|goddess|king|emperor|poet|writer|historian|author|sociologist|theorist|general|priest|priestess|hero|prophetess|character|consul|magistrate|philosopher|mother|father|son|successor'.split('|');
+  function passing(q, r, only) {
+    const m = /\b(?:is|was|were|are)\s+(.+?)\s*\??\s*$/i.exec(fold(q)), C = r.ideas.filter(c => !WEAK.has(c.k)); if (!m || !/^\s*w[a-z]{1,3}\b/.test(fold(q)) || /^\s*(what|when|where|why|wat)/.test(fold(q)) || r.keys.length || !r.found.length || !C.length || /\b(the|a|an|of|in)\b/.test(m[1])) return '';
+    const name = C.map(c => c.k).join(' '), last = C[C.length - 1].k;
+    const told = docs.some(d => (!only || d.u.id === only) && d.kind === 'p' && sentences(d.x).some(z => { const w = words(z), t = w.map(stem), i = t.indexOf(last); if (i < 0) return false;
+      const before = w.slice(Math.max(0, i - 3), i), after = w.slice(i + 1, i + 3); return before.some(b => WHAT.includes(b)) || (/^(is|was|were)$/.test(after[0]) && /^(a|an|the|one)$/.test(after[1])) || (i < C.length && !w.slice(i + 1, i + 6).some(a => /^(tells?|says?|describes?|supports?|mentions?|gives|shows)$/.test(a))); }));
+    return told ? '' : name && m[1].replace(/\b[a-z]/g, c => c.toUpperCase());
   }
   // The part of a long paragraph that answers best: whole sentences, in the booklet's words, with … where some are left out.
   function cut(x, C, max) {
@@ -109,7 +120,7 @@ const JarFind = units => {
     for (let i = 0; i < W.length; i++) { const s = forms.find(s => s.every((w, j) => W[i + j] && W[i + j].s === w)); if (s) { out.push([W[i].a, W[i + s.length - 1].b]); i += s.length - 1; } }
     return out;
   }
-  return { ask, marks };
+  return { ask, marks, passing };
 };
 if (typeof module !== 'undefined') module.exports = JarFind;
 
@@ -174,11 +185,13 @@ else window.Jar = (() => {
     function answer({ q, only }) {
       const say = (t, h) => `<div class="jar-a"><p class="jar-says">${esc(t)}</p>${h || ''}</div>`;
       if (WORRY.test(q.toLowerCase().replace(/’/g, "'"))) return `<div class="jar-a">${CARE}</div>`;
+      const know = `<p class="jar-note">${only ? 'I was only looking in ' + esc(J.units.find(u => u.id === only).name) : 'So far I only know ' + esc(J.units.map(u => u.name).join(', '))}.</p>`;
       const r = J.find.ask(q, only), C = r.ideas, keys = r.keys.map(k => `<div class="jar-key"><b>${esc(k.w[0])}</b>${esc(k.m)}</div>`).join('');
-      if (!C.length || (!keys && !r.found.length && !r.sure && !r.close && C.every(c => c.idf < 1.5))) return say(pick(LINES.vague, q));
+      if (!C.length || (!keys && !r.found.length && !r.sure && !r.close && C.every(c => c.idf < 1.5))) return say(pick(LINES.vague, q), know);
       const spelt = r.fixed.length ? `<p class="jar-note">Some of that wasn’t a word I know, so I guessed the spelling.</p>` : '';
-      if (!r.found.length) return say(keys ? pick(LINES.maybe, q) : pick(LINES.no, q), keys + (r.close ? `<p class="jar-note">The closest part is ${link(r.close, r.close.x, where(r.close))}.</p>` : ''));
-      return say(pick(r.sure < .7 ? LINES.maybe : LINES.yes, q), spelt + keys + r.found.map(({ d, x }) => `<div class="jar-hit">${d.kind === 's' && d.head ? `<b class="jar-src">Source: ${esc(d.head)}${d.cite ? ' (' + esc(d.cite) + ')' : ''}</b>` : ''}<p>${text(x, C)}</p>${link(d, x, 'Read it in ' + where(d))}</div>`).join(''));
+      if (!r.found.length) return say(keys ? pick(LINES.maybe, q) : pick(LINES.no, q), keys + (r.close ? `<p class="jar-note">The closest part is ${link(r.close, r.close.x, where(r.close))}.</p>` : '') + know);
+      const some = J.find.passing(q, r, only);   // named in the notes, but never explained
+      return say(some ? 'Somebody mentions that name, but nobody says who it is.' : pick(r.sure < .7 ? LINES.maybe : LINES.yes, q), (some ? '<p class="jar-note">Your notes don’t explain this person. Here is where the name comes up.</p>' : '') + spelt + keys + r.found.map(({ d, x }) => `<div class="jar-hit">${d.kind === 's' && d.head ? `<b class="jar-src">Source: ${esc(d.head)}${d.cite ? ' (' + esc(d.cite) + ')' : ''}</b>` : ''}<p>${text(x, C)}</p>${link(d, x, 'Read it in ' + where(d))}</div>`).join(''));
     }
     const draw = () => { $('.jar-log').innerHTML = list.map(x => `<div class="jar-turn"><p class="jar-you"><span>You asked</span>${esc(x.q)}</p>${answer(x)}</div>`).join('') + (list.length ? '<button type="button" class="jar-clear">Clear my questions</button>' : ''); $('.jar-try').hidden = !!list.length; };
     const ready = () => load(year).then(j => { if (J) return; J = j;
