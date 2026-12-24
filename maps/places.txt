@@ -21,6 +21,8 @@ y12-dr 1-2.5 | Sulla marched his own army on Rome, which broke every rule of the
 y12-dr 2-2.7 | Julius Caesar was stabbed to death by a group of senators on the Ides of March, 44 BCE.
 y12-dr 2-3.4 | Caesar’s body was carried through the Forum, and Antony gave the funeral speech.
 y13-vi 2-4.4 | Evander shows Aeneas around the hills where Rome will be built one day.
+y13-ra 2-1.3 | Augustus came home from Spain and Gaul in 13 BCE, and the Senate voted him an altar to Peace.
+y13-ra 3-2.2 | You walk into the Pantheon through an ordinary porch, and find the sky in the roof.
 
 = Pompeii | 40.749, 14.485 | Pompei, near Naples, Italy | town | 1
 pompeii 1-1/#story | It began as an Oscan town, became Samnite, and was made a Roman colony in 80 BCE.
@@ -594,3 +596,31 @@ y13-al 3-6.4 | Alexander crossed the river in flood to fight King Porus and his 
 = River Hyphasis | 31.750, 75.300 | Beas River, India | land? | 1
 ~ Beas
 y13-al 4-1.4 | The army refused to go any further, and Alexander had to turn back.
+
+# ---------- Roman art and architecture (these six positions were set by Claude from modern maps, not from Pleiades) ----------
+= Prima Porta | 42.004, 12.489 | Prima Porta, just north of Rome, Italy | town | 3
+y13-ra 1-5.3 | The statue of Augustus was found here in 1863, in the villa of his wife Livia.
+~ Augustus Livia villa
+
+= Hadrian’s Villa | 41.942, 12.775 | Tivoli, Italy | town | 2
+y13-ra 4-1.3 | Hadrian built himself a villa the size of a town, with roads underneath for the slaves.
+y13-ra 4-4.4 | The famous mosaic of doves drinking was found here in 1737.
+~ Tivoli Tibur Canopus Maritime Theatre
+
+= Nemausus | 43.838, 4.356 | Nîmes, France | town | 1
+y13-ra 3-1.4 | A local scholar read the lost inscription on the Maison Carrée from the holes left by its nails.
+y13-ra 3-1.5 | The town put up a temple to Augustus’ grandsons, without being asked.
+~ Nîmes Nimes Maison Carrée
+
+= Pont du Gard | 43.947, 4.535 | near Nîmes, France | land | 2
+y13-ra 1-4.3 | An aqueduct 50 km long crosses the river here, on three rows of arches.
+~ aqueduct Gardon
+
+= Baalbek | 34.007, 36.204 | Baalbek, Lebanon | holy | 1
+y13-ra 3-3.2 | The Romans built one of their biggest temples here, and a “small” one beside it that is as long as the Parthenon.
+~ Heliopolis Temple of Bacchus Jupiter
+
+= Lepcis Magna | 32.638, 14.291 | near Al Khums, Libya | town | 1
+y13-ra 3-4.2 | A rich man with a Carthaginian name, Annobal Rufus, gave his town a theatre.
+y13-ra 3-6.2 | The first really grand public baths in Roman Africa opened here in 126–127 CE.
+~ Leptis Magna Annobal Hannibal baths theatre

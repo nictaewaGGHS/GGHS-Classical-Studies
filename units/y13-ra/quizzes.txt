@@ -1,0 +1,102 @@
+# Topic quizzes: the way up this unit’s badge ladder. Format: see units/y11-rr/quizzes.txt. Extra questions written by Claude, for Nic to check.
+
+@topic How to look at Roman art | 1.1 to 1.3
+@topic A bridge and an emperor | 1.4 to 1.5
+@topic The Ara Pacis | 2.1 to 2.2
+@topic Two arches and a column | 2.3 to 2.5
+@topic Three temples | 3.1 to 3.3
+@topic Theatre, Colosseum and baths | 3.4 to 3.6
+@topic Hadrian’s Villa and Roman faces | 4.1 to 4.3
+@topic Mosaics and the essay | 4.4 to 4.6
+@final All of Roman art and architecture
+
+=== 1.1
+quiz Which two words should follow every description of a feature? | So what? | How big? ;; Who else? ;; What next? | They turn a description into a point about meaning. | So what?
+quiz What does the word significance mean here? | Why a work mattered to the people who made it | How much it would sell for ;; How big it is ;; How old it is | It is the word in the name of the standard. | Somebody paid for that
+
+=== 1.2
+quiz What had Polykleitos written a book about? | Perfect proportions | How to cast bronze ;; The life of Augustus ;; Roman portraits | The book was called the Canon. | The man with the spear
+quiz What do Hölscher and others compare Greek styles to? | A language | A disease ;; A map ;; A game | Each style was used for certain subjects. | What do modern scholars think?
+
+=== 1.3
+quiz What is a groin vault? | Two barrel vaults crossing | A dome with a hole ;; An arch on its side ;; A cellar | You find them in big baths. | From arch to dome
+quiz What is a podium? | The high platform under a Roman temple | The triangle on the roof ;; The god’s statue ;; A bronze door | Greek temples stand on low steps all round. | Greek temple, Roman temple
+
+=== 1.4
+quiz Where did the water run on the Pont du Gard? | Along the top row | Through the middle arches ;; Under the river ;; In pipes at the bottom | The channel is on the third tier. | Three rows of arches
+quiz Which writer compared aqueducts with the pyramids? | Frontinus | Pliny ;; Josephus ;; Seneca | He was in charge of Rome’s water. | Your turn: idle pyramids
+
+=== 1.5
+quiz Which people had taken the Roman standards? | The Parthians | The Dacians ;; The Gauls ;; The Greeks | It happened in 53 BCE. | Read the armour
+quiz Why does Cupid remind us of Augustus’ family? | He is the son of Venus | He was born in Rome ;; He carried a spear ;; He fought at Actium | Augustus’ family claimed Venus as an ancestor. | The statue
+
+=== 2.1
+quiz What could Augustus have had in 13 BCE instead of an altar? | A triumph | A new name ;; A temple to himself ;; A second wife | The Senate voted him an altar to Peace. | Peace on the field of war
+quiz What is unusual about the fruit in the garlands? | It comes from every season at once | It is made of gold ;; It is all poisonous ;; It only grows in Egypt | Under Augustus everything grows all the time. | Peace on the field of war
+quiz Where does Augustus mention the altar? | In the Res Gestae | In the Aeneid ;; In a letter to Livia ;; On his breastplate | It is his list of achievements. | Worked example: Augustus in his own words
+
+=== 2.2
+quiz What is one woman in the procession telling a couple to do? | Be quiet | Walk faster ;; Kneel down ;; Go home | She has a finger to her lips. | Everybody is here
+quiz Who is holding on to Agrippa’s toga? | A small boy | Livia ;; A priest ;; A lictor | Scholars disagree about who he is. | Everybody is here
+quiz Where does the altar stand today? | By the river, in a new place | On the Field of Mars where it was built ;; In the Vatican ;; In Nîmes | Mussolini had it moved. | Mussolini’s altar
+
+=== 2.3
+quiz What tells us that the parade is turning a corner? | An arch carved at an angle | A signpost ;; The sun ;; A map on the wall | It goes away from us into the stone. | The spoils
+quiz Why be careful with Josephus? | He depended on Vespasian’s family | He had never been to Jerusalem ;; He wrote 300 years later ;; He was a poet | He wrote his history in Rome with their help. | Worked example: the parade, by somebody who was there
+
+=== 2.4
+quiz Who designed Trajan’s Forum? | Apollodorus of Damascus | Vitruvius ;; Agrippa ;; Sosus | The column stood in it. | Gold, and what to do with it
+quiz Which emperor stood amazed in Trajan’s Forum in 357? | Constantius II | Constantine ;; Commodus ;; Philip | Ammianus tells the story. | Your turn: an emperor feels small
+
+=== 2.5
+quiz Which emperor do the big Dacian prisoners come from? | Trajan | Hadrian ;; Marcus Aurelius ;; Constantine | He was the one who fought the Dacians. | Second-hand emperors
+quiz Which event does the narrow frieze tell? | The war of 312 | The fall of Jerusalem ;; The Dacian wars ;; The birth of Rome | It ends with Constantine in Rome. | The new bits
+
+=== 3.1
+quiz Which order are the columns of the Maison Carrée? | Corinthian | Doric ;; Tuscan ;; Ionic | Romans liked it best for temples. | The square house that isn’t square
+quiz Who used it as a model in 1785? | Thomas Jefferson | Napoleon ;; Edward Gibbon ;; Mussolini | It was for the Virginia State Capitol. | Being Roman in Gaul
+
+=== 3.2
+quiz What would just fit inside the Pantheon? | A perfect ball | The Colosseum ;; Trajan’s Column ;; A square box | The dome is as wide as the floor is far from the oculus. | How it stays up
+quiz Why does the building feel like a surprise? | The front looks like an ordinary temple | It is underground ;; The door is hidden ;; It has no front | The round part was hidden behind a porch and colonnades. | The trick
+
+=== 3.3
+quiz Which emperor was probably ruling when it was built? | Antoninus Pius | Augustus ;; Titus ;; Philip | That is around the middle of the 2nd century CE. | The small temple
+quiz What have people called this very dramatic style? | Roman baroque | Verism ;; Illusionism ;; Sacro-idyllic | The word comes from churches of the 1600s. | Roman, or not?
+
+=== 3.4
+quiz Who gave the little temple at the top of the seats? | Suphunibal | Livia ;; Annobal ;; Ceres | She gave it in 35–36 CE. | Greek theatre, Roman theatre
+quiz What shape are the seats of a Roman theatre? | An exact half circle | A full oval ;; A square ;; A triangle | They join on to the stage building. | Greek theatre, Roman theatre
+
+=== 3.5
+quiz What probably paid for the Colosseum? | Spoils from the war in Judaea | Gold from Dacia ;; A tax on theatres ;; Nero’s treasure | A rebuilt inscription seems to say so. | On top of Nero’s lake
+quiz Who worked the awning? | Sailors | Gladiators ;; Senators ;; Priests | They knew about ropes and canvas. | The outside
+
+=== 3.6
+quiz Which baths were the model for the ones at Lepcis? | The baths of Trajan in Rome | The baths at Pompeii ;; The baths of Nero in Nîmes ;; Hadrian’s own bath | The Lepcis baths are smaller. | Water first
+quiz What held up the floors of the hot rooms? | Little brick piers | Marble statues ;; Wooden beams ;; Arches of lead | Hot air from the fires moved between them. | The same on both sides
+
+=== 4.1
+quiz Whose caryatids are copied at the Canopus? | The Erechtheion’s in Athens | The Pantheon’s ;; The Colosseum’s ;; The Maison Carrée’s | Hadrian loved Athens. | The Canopus and the rest
+quiz About how big was the villa? | At least 120 hectares | One hectare ;; The size of a tennis court ;; 5 hectares | It is about the size of a town. | The traveller comes home
+
+=== 4.2
+quiz Why did lined faces look good in the Republic? | They showed years of service | They looked Greek ;; They were cheaper to carve ;; They frightened children | You had to be old enough to hold high office. | Warts and all
+quiz Which families had the right to wax masks? | Those whose ancestors had held high office | All citizens ;; Only the emperor’s ;; Freedmen’s | Others used marble instead. | Copying the nobles
+
+=== 4.3
+quiz Who did Commodus fight in the arena? | People who were not allowed to win | The best gladiators ;; Senators ;; Philip | Dio had to sit and watch. | The emperor who thought he was Hercules
+quiz What does Philip wear in his portrait? | A toga | A lion skin ;; A breastplate ;; Nothing | It has a heavy flat band across the chest. | Philip has not slept
+
+=== 4.4
+quiz In which technique are the finest mosaic pictures made? | Opus vermiculatum | Opus tessellatum ;; Contrapposto ;; Fresco | The tiny stones follow the shapes. | Floors for rich people
+quiz What does sacro-idyllic mean? | A peaceful country scene with something holy in it | A battle between gods ;; A portrait of a priest ;; A floor with a pattern | The goats have a god’s statue beside them. | Goats
+quiz Who wrote about the doves of Sosus? | Pliny the Elder | Polybius ;; Vitruvius ;; Dio | He admired the shadow on the water. | Your turn: the drinking dove
+
+=== 4.5
+quiz What is your star work? | The one you write about in depth | The most famous one ;; The biggest one ;; The oldest one | The others come on for one sentence each. | One work, with company
+quiz Who paid for the buildings at Nîmes and Lepcis? | Local people | The emperor ;; The army ;; The Senate | They were saying what they thought the emperor would like. | Is it all propaganda?
+
+=== 4.6
+quiz How many credits is 91395 worth? | Four | Two ;; Six ;; Ten | It is an external standard. | What the exam looks like
+quiz Which words make a good thesis answer to “to what extent”? | “Very far, but” | “Yes” ;; “No” ;; “I don’t know” | Say how far, and why. | What the exam looks like

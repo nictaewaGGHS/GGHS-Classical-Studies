@@ -59,6 +59,21 @@ window.EXAM_ROOM = {
         2021: ['Discuss the extent to which a significant classical figure’s decisions and/or actions restricted the freedom of others.', 'Discuss the extent to which a significant classical figure took risks.', 'Discuss the extent to which a significant classical figure challenged established ideas and beliefs.', 'Discuss the extent to which the actions of a significant classical figure caused conflict.']
       },
       checks: ['I answered “to what extent”: I weighed both sides and came to a judgement.', 'I analysed. I didn’t just tell the story of the campaign.', 'Every paragraph has evidence from an ancient source, with its author named.', 'I judged my sources: when they wrote, who they used, and where they disagree.', 'I used a modern scholar or another point of view, and answered it.', 'I wove the wider context through the essay, not just into one paragraph.']
+    },
+    // Roman art. The papers' own words, checked on nzqa.govt.nz on 24 Dec 2026. NZQA sets no themes for this standard for 2027, so these four come from the standard itself (themeNote says so).
+    '91395': {
+      name: 'AS 91395: Analyse the significance of a work(s) of art in the classical world', level: 'Level 3, 4 credits', words: [800, 900], pages: '5 to 6', about: 'one or more classical works of art or buildings',
+      themes: { F: 'Form and function', T: 'Style and technique', P: 'Patrons and power', B: 'Beliefs and values' },
+      themeNote: 'NZQA hasn’t set themes for this exam, so these come from the standard itself.',
+      papers: {
+        2026: ['Discuss the depiction of a figure(s) in one or more classical art works. To what extent is the style of that depiction typical of the period in which it was created? (Figures can be human or mythological.)', 'Discuss the ways in which the form and/or function of one or more classical art works reflects the importance of an individual and/or group associated with it.', 'Discuss the extent to which the design and/or construction of one or more classical art works could be considered complex.', 'Discuss how military themes or accomplishments are characterised in one or more classical art works, and how this reflects the historical context of the work(s).'],
+        2025: ['Discuss the extent to which idealism could be used to describe the style of one or more classical art works.', 'Discuss the extent to which conflict was a focus of one or more classical art works.', 'Discuss the significance of narrative as a feature of one or more classical art works.', 'Discuss the extent to which political and/or religious beliefs influenced the form and function of one or more classical art works.'],
+        2024: ['Discuss how and why mythical and/or historical imagery features in one or more classical art works.', 'Discuss the extent to which naturalism was effectively conveyed in one or more classical art works.', 'In what ways was the form of one or more classical art works impacted by its location and/or the social activities that were associated with it?', 'Discuss the extent to which the decoration techniques and/or design used to create one or more classical art works were typical of their time.'],
+        2023: ['Discuss the extent to which one or more classical art works reflected behaviour typical of the society in which it was produced.', 'Discuss the extent to which mood was effectively conveyed in one or more classical art works.', 'Discuss the extent to which techniques enhanced the visual appeal of one or more classical art works. (Techniques means painting/decoration processes, materials, sculptural styles, and construction.)', 'Discuss the extent to which one or more classical art works had a social and / or political function.'],
+        2022: ['Discuss the extent to which peaceful or violent action was able to be conveyed in one or more classical art works.', 'Discuss the extent to which the form and function of one or more classical art works were connected.', 'Discuss the extent to which one or more classical art works reflected the value of piety. (Piety means religious respect or devotion.)', 'Discuss the extent to which an illusion of depth was able to be achieved in one or more classical art works.'],
+        2021: ['Discuss the extent to which a classical artist(s) successfully brought their art work(s) to life.', 'Discuss the extent to which one or more classical art works fulfilled more than one function.', 'Discuss the extent to which one or more classical art works celebrated peace and/or prosperity.', 'Discuss the extent to which a classical artist(s) was innovative with their use of space when creating an art work(s).']
+      },
+      checks: ['I wrote the number of my question, and I said how far I agree.', 'Every time I described a feature, I said “so what?”', 'I went deep on one work. Other works are there to prove a point about it.', 'I used evidence from outside the work, such as an ancient writer or an inscription.', 'I linked the work to its own time: who paid, who saw it, and what they were meant to think.', 'I looked at the other side, and answered it.']
     }
   },
   texts: [
@@ -340,6 +355,56 @@ window.EXAM_ROOM = {
             ['Challenges at court: trials and killings.', ['x14', 'x29', 'x19'], 'Philotas and Parmenion were gone within weeks. It worked, but it fed the hatred behind the pages’ plot.'],
             ['Challenges from the army: one loss, one win.', ['x23', 'x30', 'x27'], 'He had to turn back in India. By Opis he had 30,000 Persian replacements, so the men gave in first.']],
           wide: 'Macedonian kings ruled with the army’s consent. Follow how much Alexander still needed it by 324.', watch: 'Decide what successful means: did the challenge end, or did the reason for it go away?' }
+      ] },
+    // Roman art and architecture: an optional extra. Quotes are the ancient sources on its pages; the works themselves are the main evidence.
+    { id: 'y13-ra', year: 'Year 13 (optional)', name: 'Roman art and architecture', exam: '91395', unit: 'units/y13-ra/', note: 'In this exam the work of art is your main evidence. These short quotes are the ancient evidence that goes with it.',
+      quotes: [
+        ['x1', '1-2', 'Anchises tells Romans what their art is', 'with sovereign sway to {rule the nations}', 'Virgil, Aeneid 6.847–53', 'BP'],
+        ['x2', '1-3', 'Vitruvius’ three rules for a building', 'due reference to {durability, convenience, and beauty}', 'Vitruvius, On Architecture 1.3.2', 'FT'],
+        ['x3', '1-3', 'Vitruvius on the volcanic powder in concrete', 'even when piers of it are constructed in the sea, they {set hard under water}', 'Vitruvius, On Architecture 2.6.1', 'T'],
+        ['x4', '1-4', 'Frontinus on aqueducts and pyramids', 'the {idle pyramids}, or those other works of the Greeks, {useless but famous}', 'Frontinus, On Aqueducts 1.16', 'FP'],
+        ['x5', '2-1', 'Augustus says who voted for the Ara Pacis', 'the {Senate} decided that an {altar of the Peace of Augustus} should be dedicated', 'Augustus, Res Gestae 12', 'P'],
+        ['x6', '2-1', 'What the Ara Pacis was used for', 'it ordered the magistrates, the priests and the Vestal Virgins to make {a sacrifice there every year}', 'Augustus, Res Gestae 12', 'FB'],
+        ['x7', '2-3', 'Josephus on the treasure in the parade', 'the {golden table}, of the weight of many talents; the {candlestick} also, that was made of gold', 'Josephus, The Jewish War 7.148–149', 'P'],
+        ['x8', '2-4', 'An emperor sees Trajan’s Forum', 'a construction {unique under the heavens}', 'Ammianus Marcellinus 16.10.15', 'PT'],
+        ['x9', '2-5', 'The Senate on what guided Constantine', 'inspired by {the divine} and by the greatness of his mind', 'Inscription, Arch of Constantine', 'BP'],
+        ['x10', '2-5', 'What the arch calls Maxentius', 'avenged the state on {the tyrant} and all his followers at one stroke', 'Inscription, Arch of Constantine', 'P'],
+        ['x11', '3-4', 'Annobal describes himself', '{adorner of his country}, lover of peace among citizens', 'Inscription, theatre at Lepcis Magna (IRT 321)', 'P'],
+        ['x12', '3-4', 'Annobal says who paid', 'had this built with {his own money}, and he also dedicated it', 'Inscription, theatre at Lepcis Magna (IRT 321)', 'P'],
+        ['x13', '3-5', 'Martial on what the Colosseum replaced', 'what used to be a {master’s pleasure} is {the people’s}', 'Martial, On the Shows 2', 'PF'],
+        ['x14', '3-5', 'Martial praises the emperor', '{Rome is given back to herself}', 'Martial, On the Shows 2', 'P'],
+        ['x15', '4-1', 'A late writer on the names at Hadrian’s Villa', 'he could give its parts the names of the {most famous provinces and places}', 'Historia Augusta, Hadrian 26.5', 'P'],
+        ['x16', '4-1', 'Nothing left out at Hadrian’s Villa', 'he even made {an Underworld}', 'Historia Augusta, Hadrian 26.5', 'B'],
+        ['x17', '4-2', 'Polybius on the wax masks', 'represent the deceased with {extraordinary fidelity} both in shape and colour', 'Polybius, Histories 6.53', 'TB'],
+        ['x18', '4-2', 'Pliny on the good old days', '{portraits modelled in wax} were arranged, each in its separate niche', 'Pliny the Elder, Natural History 35.2', 'BT'],
+        ['x19', '4-2', 'Pliny on the art he doesn’t like', 'not statues made by {foreign artists}, or works in bronze or marble', 'Pliny the Elder, Natural History 35.2', 'TB'],
+        ['x20', '4-4', 'Pliny on the dove mosaic', 'throwing the {shadow of its head upon the water}', 'Pliny the Elder, Natural History 36.60', 'T']
+      ],
+      plans: [
+        { y: 2026, n: 2, line: 'The Ara Pacis looks like a gift from the Senate to the gods, but its form makes one man’s family the centre of Rome’s peace, so it reflects Augustus far more than the group that paid for it.',
+          paras: [
+            ['Its function belongs to a group.', ['x6'], 'The altar was for a yearly sacrifice by magistrates, priests and Vestals. The priests and senators have their own place in the procession.'],
+            ['Its form puts a family at the front.', ['x5'], 'Children had hardly been shown on a state monument before. They remind people of the marriage laws of 18 BCE, and they show the public the heirs. Augustus only says that the Senate decided on the altar.'],
+            ['Its myths belong to Augustus too.', [], 'The bearded man, Aeneas or Numa, is dressed like Augustus. Either way the emperor stands in line with the founders of Rome.']],
+          wide: 'The Parthenon frieze has a procession as well, but nobody on it can be named. Augustus took a form that Athens used for its people, and used it for his relatives.', watch: 'Don’t say that Augustus ordered it. The Senate voted for it, and that is part of your argument.' },
+        { y: 2025, n: 1, line: 'Idealism describes the Augustus of Prima Porta to a great extent, but it is idealism with a job to do, because every perfect feature makes a political claim.',
+          paras: [
+            ['The body is ideal, and it is borrowed.', ['x19'], 'The pose comes from the Doryphoros. It turns a man who was often ill into a calm athlete, and it links Rome with the great days of Athens.'],
+            ['The face never gets old.', ['x17'], 'He looked about 30 in his portraits all his life. Compare the lined faces of the Republic, where age was the proof that you could be trusted.'],
+            ['But the armour is about a real event.', ['x1'], 'The Parthians did hand back the standards in 20 BCE. The scene makes a deal look like a victory, so even the history has been tidied up.']],
+          wide: 'Later emperors chose again. Philip brings back the wrinkles in the 240s CE, when Rome wanted a soldier.', watch: 'Idealism isn’t the same as lying. Say what was made perfect, and why.' },
+        { y: 2022, n: 2, line: 'The form and function of the Colosseum were closely connected, because the same features that moved fifty thousand people safely also put them in their place.',
+          paras: [
+            ['The form solves a practical problem.', ['x2'], 'Eighty entrances, ring corridors and vaults let the crowd in and out. It fits all three of Vitruvius’ rules, though he wrote long before it was built.'],
+            ['The seating has a social function.', ['x13'], 'Senators sat at the front, and women, slaves and the poor at the top. Martial says that the building belongs to the people. The seats say that the people come in ranks.'],
+            ['The site has a political function.', ['x14'], 'It stands on Nero’s lake. Before anybody walks in, the Flavians have already said that they aren’t Nero.']],
+          wide: 'It was probably paid for with spoils from Judaea, so it belongs with the Arch of Titus as a monument of the same victory.', watch: 'The columns on the outside hold nothing up. Use them as your “but”: this is form that is there for show. And don’t forget that people died here.' },
+        { y: 2022, n: 4, line: 'The reliefs in the Arch of Titus create an illusion of depth to a great extent, and it works because the sculptor used the visitor’s own movement.',
+          paras: [
+            ['Different heights of relief make layers.', ['x7'], 'The front figures are almost statues, and the back ones are only scratched in. The treasures that Josephus describes are held up against empty space.'],
+            ['The arch at the edge turns the corner.', ['x7'], 'It is carved at an angle, going away into the stone, so the parade seems to pass you and leave.'],
+            ['There are limits.', ['x20'], 'On the other side Titus and his horses make a flatter pattern. Painters and mosaic makers could use colour and shadow as well, as the dove mosaic shows.']],
+          wide: 'Trajan’s Column, thirty years later, goes the other way. Its relief is very low, and people are bigger than buildings, because a clear story mattered more than depth.', watch: 'Don’t only describe the spoils. The question is about depth, so say how each feature makes space.' }
       ] },
     // Virgil: an optional extra beside Alexander. Nic said yes to adding it, 24 Dec 2026.
     { id: 'y13-vi', year: 'Year 13 (optional)', name: 'Virgil’s Aeneid', exam: '91394', unit: 'units/y13-vi/',

@@ -76,6 +76,12 @@ y13|who was the berlin painter|y13-id-pots 5.5
 y13|who was eumachia|y13-id-pompeii 1.4
 y13|what was a thermopolium|y13-id-pompeii 1.8
 y13|who is pliny|key: Pliny the Elder, Pliny the Younger
+y13|how does the pantheon stay up|y13-ra 3.2
+y13|who paid for the theatre at leptis magna|y13-ra 3.4
+y13|why does augustus have bare feet|y13-ra 1.5
+y13|who is the woman with the babies on the ara pacis|y13-ra 2.1
+y13|which emperor thought he was hercules|y13-ra 4.3
+y13|what did constantine do with old sculpture|y13-ra 2.5
 y13|who was philomela|none`.split('\n').map(l => l.split('|'));
 const fs = require('fs'), L = JSON.parse(fs.readFileSync('units/jar-units.json', 'utf8')), byYear = {};
 ['y11', 'y12', 'y13'].forEach(y => { byYear[y] = JarFind(L.filter(u => u.id.startsWith(y)).map(u => ({ ...JSON.parse(fs.readFileSync(`units/${u.id}/jar.json`, 'utf8')), id: u.id }))); });

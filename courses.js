@@ -159,7 +159,7 @@
       overview: {
         intro: [
           'This year is about ideas that last, and people who left a mark. In Term 1 you choose one story and follow it through time: Medusa, the Odyssey or the underworld. You will see how each later writer or artist took what they wanted from the ancient world and changed the rest. In Term 2 everyone studies ideologies, the political, religious and philosophical ideas people lived by, through a topic you choose. In Term 3 it is Alexander the Great, for the exam.',
-          'You have more choice this year, and more of the thinking is yours. You will build your own arguments, use modern scholars and disagree with them when the evidence lets you. Virgil’s Aeneid is there as well, as an optional extra: for Scholarship, and for the 91394 exam if you haven’t done that standard already.'
+          'You have more choice this year, and more of the thinking is yours. You will build your own arguments, use modern scholars and disagree with them when the evidence lets you. Virgil’s Aeneid is there as well, as an optional extra: for Scholarship, and for the 91394 exam if you haven’t done that standard already. So is Roman art and architecture, for the 91395 exam.'
         ],
         questions: ['Why do some ancient stories never go away, and what changes each time they are retold?', 'What ideas did people in the ancient world live by, and who did those ideas suit?', 'How much can one person change the world?', 'How far can we trust sources written long after the events?'],
         units: {
@@ -168,13 +168,15 @@
           'y13-uw': 'What happens when you die? The Greeks, the Romans and Dante each give an answer, and each one knew the answers before it.',
           'y13-id': 'The ideas people lived by, through one topic you choose: Greek vase painting, Pompeii, Ovid, Aristophanes, Plato or Ancient Greece.',
           'y13-al': 'From Philip’s Macedon to Alexander’s death in Babylon: the battles, the murders, the mutinies, and how far we can believe the people who wrote about them.',
-          'y13-vi': 'All twelve books of the Aeneid: Troy, Dido, the underworld and the war in Italy, with what scholars argue about them. Only if you want to do it.'
+          'y13-vi': 'All twelve books of the Aeneid: Troy, Dido, the underworld and the war in Italy, with what scholars argue about them. Only if you want to do it.',
+          'y13-ra': 'What Roman buildings, statues and floors were saying, and who was paying them to say it. From the Ara Pacis to the Pantheon. Only if you want to do it.'
         },
         exams: [
           { unit: 'y13-al', std: 'Achievement Standard 91396: Analyse the impact of a significant historical figure on the classical world', credits: 6 },
-          { unit: 'y13-vi', std: 'Achievement Standard 91394: Analyse ideas and values of the classical world', credits: 4, how: 'Exam: optional, if you haven’t done 91394 already' }
+          { unit: 'y13-vi', std: 'Achievement Standard 91394: Analyse ideas and values of the classical world', credits: 4, how: 'Exam: optional, if you haven’t done 91394 already' },
+          { unit: 'y13-ra', std: 'Achievement Standard 91395: Analyse the significance of a work(s) of art in the classical world', credits: 4, how: 'Exam: optional' }
         ],
-        note: 'You do one Term 1 unit and one Ideologies topic, so each of those counts once. Virgil is optional: it is for Scholarship, and for 91394 if you didn’t do that standard on the Iliad in Year 12.'
+        note: 'You do one Term 1 unit and one Ideologies topic, so each of those counts once. Virgil is optional: it is for Scholarship, and for 91394 if you didn’t do that standard on the Iliad in Year 12. Roman art and architecture is optional too: it is for 91395 and for Scholarship.'
       },
       // The units' badge systems (units/badge-game.js + each unit's own game.js). Separate games go in games/list.js.
       games: [
@@ -186,7 +188,8 @@
         { name: 'Back Row of the Chorus', unit: 'Ideologies: Aristophanes', about: 'Start as the back end of a frog. End up insulting the most powerful man in Athens.', url: 'units/y13-id-aristophanes/rank/', id: 'y13-id-aristophanes-rank', live: 'units/y13-id-aristophanes/game.js?v=21' },
         { name: 'Out of the Cave', unit: 'Ideologies: Plato', about: 'Climb up to the light, then go back down and tell the others. They won’t thank you.', url: 'units/y13-id-plato/rank/', id: 'y13-id-plato-rank', live: 'units/y13-id-plato/game.js?v=21' },
         { name: 'Application Refused', unit: 'Ideologies: Ancient Greece', about: 'You’ve been trying to become a citizen since the Bronze Age. There’s a problem with your form.', url: 'units/y13-id-greece/rank/', id: 'y13-id-greece-rank', live: 'units/y13-id-greece/game.js?v=21' },
-        { name: 'Hold This a Minute', unit: 'Virgil’s Aeneid (optional)', about: 'You’re in Virgil’s poem, and you’re there to carry things. Everybody hands you something. Nobody comes back for it.', url: 'units/y13-vi/rank/', id: 'y13-vi-rank', live: 'units/y13-vi/game.js?v=21' }
+        { name: 'Hold This a Minute', unit: 'Virgil’s Aeneid (optional)', about: 'You’re in Virgil’s poem, and you’re there to carry things. Everybody hands you something. Nobody comes back for it.', url: 'units/y13-vi/rank/', id: 'y13-vi-rank', live: 'units/y13-vi/game.js?v=21' },
+        { name: 'Whose Head Is It Today?', unit: 'Roman Art and Architecture (optional)', about: 'You’re a marble statue in Rome. People keep changing your head. There’s a pigeon, and he’s got views.', url: 'units/y13-ra/rank/', id: 'y13-ra-rank', live: 'units/y13-ra/game.js?v=21' }
       ],
       // Course selector hub (pilot): picks lists the choices students make on the "Choose my units" tab.
       // Units in a pick group appear on a student's page only if they picked them; every other unit is compulsory.
@@ -201,7 +204,9 @@
         unit('y13-al', 'Alexander the Great', 'Alexander the Great', { terms: [3], assess: null, exam: true, folder: 'units/y13-al/', v: 6, blurb: 'Compulsory. Assessed in the external exam.' }),
         // Virgil is an optional extra beside Alexander (Nic, 24 Dec 2026). optional: true keeps it out of “Compulsory”, out of the next unit on the home page,
         // and out of who needs a hand on the teacher page until a student sends something from it.
-        unit('y13-vi', 'Virgil’s Aeneid', 'Virgil’s Aeneid', { terms: [3], assess: null, exam: true, optional: true, folder: 'units/y13-vi/', v: 3, blurb: 'Optional extra beside Alexander the Great, for Scholarship, and for the external exam (91394) if you haven’t done that standard already.' })
+        unit('y13-vi', 'Virgil’s Aeneid', 'Virgil’s Aeneid', { terms: [3], assess: null, exam: true, optional: true, folder: 'units/y13-vi/', v: 3, blurb: 'Optional extra beside Alexander the Great, for Scholarship, and for the external exam (91394) if you haven’t done that standard already.' }),
+        // Roman art and architecture: asked for by Nic, 24 Dec 2026. The year, the standard and “optional” are Claude’s choice, for Nic to check.
+        unit('y13-ra', 'Roman Art and Architecture', 'Roman Art and Architecture', { terms: [3], assess: null, exam: true, optional: true, folder: 'units/y13-ra/', v: 1, blurb: 'Optional extra beside Alexander the Great, for the external exam on works of art (91395) and for Scholarship.' })
       ]
     }
   };

@@ -271,5 +271,18 @@
    "Why does Aeneas go down to the underworld?",
    "Who is Camilla?"
   ]
+ },
+ {
+  "id": "y13-ra",
+  "name": "Roman Art and Architecture",
+  "year": "Year 13",
+  "ask": [
+   "How does the Pantheon stay up?",
+   "Why does Augustus have bare feet?",
+   "Who is the woman with the babies on the Ara Pacis?",
+   "Why did Constantine use old sculpture?",
+   "Which emperor thought he was Hercules?",
+   "Who paid for the theatre at Lepcis Magna?"
+  ]
  }
 ]

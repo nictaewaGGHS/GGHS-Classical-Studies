@@ -11,6 +11,7 @@
   "y13": [
     { "id": "y13-me", "name": "Medusa", "pick": "y13-t1" }, { "id": "y13-ot", "name": "Odyssey through Time", "pick": "y13-t1" }, { "id": "y13-uw", "name": "The Underworld through Time", "pick": "y13-t1" },
     { "id": "y13-id", "name": "Ideologies" }, { "id": "y13-al", "name": "Alexander the Great" },
-    { "id": "y13-vi", "name": "Virgil’s Aeneid (optional)", "optional": true }
+    { "id": "y13-vi", "name": "Virgil’s Aeneid (optional)", "optional": true },
+    { "id": "y13-ra", "name": "Roman Art and Architecture (optional)", "optional": true }
   ]
 }

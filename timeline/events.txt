@@ -461,10 +461,23 @@ y13-uw 3-1.3 | In Book 6, Aeneas goes down to the underworld.
 = 23 BCE | The Second Settlement | R | event | 2
 ~ Augustus tribunician power
 y12-dr 2-10.10 | Augustus stops being consul every year, but he keeps the power.
+= 20 BCE | Parthia gives back the standards | R | event | 2
+~ Augustus Prima Porta breastplate
+y13-ra 1-5.4 | Augustus gets them back by talking. On his statue it looks like a great victory.
 = 18 BCE | Augustus’ marriage laws | R | event | 2
 ~ lex Iulia adultery
 y13-id-ovid 0-4.2 | Adultery becomes a crime, and marriage is rewarded.
 y13-vi 0-2.3 | Augustus wants to bring back the old ways.
+y13-ra 2-2.3 | The Ara Pacis shows his own family setting a good example.
+= 13–9 BCE | The Ara Pacis | R | art | 1
+~ Altar of Peace Augustus
+y13-ra 2-1.3 | The Senate votes Augustus an altar to Peace, on the field of the god of war.
+= 1–2 CE | The theatre at Lepcis Magna | R | art | 3
+~ Leptis Annobal Rufus
+y13-ra 3-4.2 | A rich man called Annobal gives his town a theatre.
+= c. 4–7 CE | The Maison Carrée | R | art | 2
+~ Nîmes temple
+y13-ra 3-1.4 | It is dedicated to Gaius and Lucius, the heirs who died young.
 = 8 CE | Ovid is sent into exile | R | event | 1
 ~ Metamorphoses Tomis
 y13-id-ovid 0-3.1 | Augustus sends Ovid to the Black Sea.
@@ -482,11 +495,23 @@ y11-rr 5.7 | When he made a sacrifice that year, the animal had no liver.
 pompeii 1-7/#riot | Fans from Pompeii and Nuceria fight at a gladiator show, and people die.
 = 62 CE | Earthquake at Pompeii | R | event | 2
 pompeii 1-1/#eruption | Much of the town is wrecked. It is still being fixed 17 years later.
+= 64 CE | The great fire of Rome | R | event | 1
+~ Nero Golden House
+y13-ra 3-5.2 | Afterwards Nero takes the middle of the city for his Golden House.
+= 70 CE | Titus takes Jerusalem | R | event | 1
+~ Judaea Temple menorah
+y13-ra 2-3.2 | The city and its Temple are destroyed. The Temple has never been rebuilt.
 = 79 CE | Vesuvius erupts | R | event | 1
 ~ Pompeii Herculaneum volcano Pliny
 pompeii 1-1/#eruption | Pompeii and Herculaneum are buried.
 pompeii 1-1/#pliny | Pliny the Younger watches it from across the bay. He is 17.
 y13-me 6.2 | Paintings of Perseus and Medusa are buried in the villas.
+= 80 CE | The Colosseum opens | R | art | 1
+~ Flavian amphitheatre Titus gladiators
+y13-ra 3-5.2 | Titus opens it with a hundred days of games.
+= 81 CE | The Arch of Titus | R | art | 2
+~ Domitian triumph
+y13-ra 2-3.3 | It goes up after Titus dies, when his brother is emperor.
 = c. 100 CE | Pliny the Younger writes his letters | R | book | 2
 ~ patron client marriage Calpurnia slaves
 y11-rs 2-4.2 | He writes about how to treat your clients.
@@ -495,9 +520,33 @@ y11-rs g3-4.2 | He writes to his young wife, Calpurnia.
 ~ Alexander Caesar sources
 y13-al 0-1.4 | He writes about Alexander more than 400 years after Alexander died.
 y12-dr 0-1.1 | He is one of our main sources for the end of the Republic.
+= May 113 CE | Trajan’s Column | R | art | 1
+~ Dacia Dacians
+y13-ra 2-4.2 | It stands in the biggest forum that Rome has ever seen.
+= c. 118 CE | Hadrian starts his villa | R | art | 2
+~ Tivoli Canopus
+y13-ra 4-1.3 | It ends up about the size of a town.
+= c. 125 CE | The Pantheon | R | art | 1
+~ Hadrian dome Agrippa
+y13-ra 3-2.3 | The bricks give the date away. Agrippa’s name is on the front, but it is Hadrian’s building.
+= 126–127 CE | The Hadrianic Baths at Lepcis Magna | R | art | 3
+~ Leptis
+y13-ra 3-6.2 | The first really grand public baths in Roman Africa.
 = c. 150 CE | Arrian writes about Alexander | G | book | 2
 ~ sources Ptolemy Anabasis
 y13-al 0-1.4 | He uses two lost books by men who were there.
+= 192 CE | Commodus is murdered | R | event | 2
+~ Hercules wrestler
+y13-ra 4-3.2 | He thinks he is Hercules. A wrestler strangles him on the last day of the year.
+= 248 CE | Rome’s thousandth birthday | R | event | 2
+~ Philip the Arab
+y13-ra 4-3.4 | Philip gives the party. The next year he is killed.
+= 312 CE | The Milvian Bridge | R | battle | 1
+~ Constantine Maxentius
+y13-ra 2-5.2 | Constantine beats Maxentius, who drowns in the Tiber.
+= 315 CE | The Arch of Constantine | R | art | 2
+~ spolia
+y13-ra 2-5.3 | Most of its best sculpture was made for other emperors.
 
 = 200s CE | Love curses | G | book | 2
 ~ magic erotic curse tablets Egypt spells

@@ -12,6 +12,7 @@ A unit with a quizzes.txt (see units/y11-rr/quizzes.txt) gets topic quizzes, the
 """
 import hashlib, html, json, random, re, subprocess, sys, unicodedata
 from pathlib import Path
+from urllib.parse import quote
 
 V = 18  # bump to refresh unit-pages.css / unit-pages.js in browsers
 EV = 4   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
@@ -489,9 +490,16 @@ def jar_units():
 
 
 def pic(rest, prefix):
-    """img <file in the unit's img/ folder> | caption  ->  the booklet's picture, where it sits in the booklet."""
+    """img <file in the unit's img/ folder> | caption  ->  the booklet's picture, where it sits in the booklet.
+    img commons:<file name> | caption  ->  the same, shown straight from Wikimedia Commons, with a link to the file's page there
+    (who took it, and the licence). If it can't load, the picture goes and the link stays."""
     f = [x.strip() for x in rest.split('|', 1)]
     cap = f[1] if len(f) > 1 else ''
+    if f[0].startswith('commons:'):
+        name = quote(f[0][8:].strip().replace(' ', '_'), safe="_-.,()'")
+        page = 'https://commons.wikimedia.org/wiki/File:' + name
+        return (f'<figure class="pic"><a href="{esc(page)}" target="_blank" rel="noopener"><img src="{esc(page.replace("File:", "Special:FilePath/"))}?width=960" alt="{esc(plain(cap))}" loading="lazy" onerror="this.remove()"></a>'
+                + f'<figcaption>{inline(cap)} <a href="{esc(page)}" target="_blank" rel="noopener">Photo: Wikimedia Commons (who took it, and the licence)</a></figcaption></figure>')
     return (f'<figure class="pic"><img src="{prefix}img/{esc(f[0])}" alt="{esc(plain(cap))}">'
             + (f'<figcaption>{inline(cap)}</figcaption>' if cap else '') + '</figure>')
 

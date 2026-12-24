@@ -278,6 +278,32 @@ y13-uw 4-1.4 | Dante’s home town threw him out, so he put his enemies in Hell.
 + Ravenna | at Ravenna
 y13-uw 4-1.3 | He finished his poem in exile, and died here in 1321.
 
+@ roman-art | Roman Art and Architecture | y13-ra | places
+: Rome paid for some of these works. Local people paid for the rest, because they wanted to look Roman.
++ Rome: the Field of Mars | 41.899, 12.476 | town
+y13-ra 2-1.3 | The altar of Augustan Peace was put up here, on the field of the god of war.
+y13-ra 3-2.2 | The Pantheon is here too, and it has a hole in its roof.
++ Rome: the Forum end | 41.890, 12.490 | town
+y13-ra 2-3.3 | The Arch of Titus stands at the top of the Sacred Way.
+y13-ra 3-5.2 | The Colosseum was built where Nero had his private lake.
+y13-ra 2-5.3 | The Arch of Constantine is made of other emperors’ sculpture.
++ Prima Porta | at Prima Porta
+y13-ra 1-5.3 | Augustus stood here in his bare feet, in his wife’s villa.
++ Hadrian’s Villa | at Hadrian’s Villa
+y13-ra 4-1.5 | Hadrian could cross to a small round island, move the bridges and be alone.
++ Nemausus | at Nemausus
+y13-ra 3-1.3 | The Maison Carrée has been a church, a stable, a town hall and a cinema.
++ Pont du Gard | at Pont du Gard
+y13-ra 1-4.3 | The lower arches have no mortar in them at all.
++ Dacia | 45.60, 22.80 | land?
+y13-ra 2-4.2 | Trajan fought two wars here, and spent the gold on a new forum in Rome.
++ Jerusalem | 31.778, 35.235 | holy
+y13-ra 2-3.2 | Titus destroyed the city and its Temple in 70 CE. The Temple has never been rebuilt.
++ Baalbek | at Baalbek
+y13-ra 3-3.3 | The carving round the great door has vines, corn, poppies and an eagle.
++ Lepcis Magna | at Lepcis Magna
+y13-ra 3-4.3 | The theatre’s inscription is in Latin, with the same message in Punic underneath.
+
 @ aristophanes | Aristophanes | y13-id-aristophanes | places
 : Aristophanes wrote his jokes in the middle of a war. This is what his audience was worried about.
 + Athens: the Pnyx | 37.972, 23.719 | town

@@ -67,7 +67,7 @@ const OPTIONS = { 'y13-id': ['pots', 'pompeii', 'ovid', 'aristophanes', 'plato',
 const NOTE_UNITS = {
   'y11-rs': ['Year 11', 'Roman Society'], 'y11-ss': ['Year 11', 'Spartan Society'], 'y11-rr': ['Year 11', 'Roman Religion'], 'y11-cm': ['Year 11', 'Creation Myths'], 'y11-ar': ['Year 11', 'Argonautika'], 'y11-gm': ['Year 11', 'Gender and Myth'],
   'y12-gr': ['Year 12', 'Greek Religion'], 'y12-dv': ['Year 12', 'Deviance'], 'y12-il': ['Year 12', 'Iliad vs Troy'], 'y12-dr': ['Year 12', 'Death of the Roman Republic'],
-  'y13-me': ['Year 13', 'Medusa'], 'y13-ot': ['Year 13', 'Odyssey through Time'], 'y13-al': ['Year 13', 'Alexander the Great'], 'y13-uw': ['Year 13', 'The Underworld through Time'], 'y13-vi': ['Year 13', 'Virgil’s Aeneid'],
+  'y13-me': ['Year 13', 'Medusa'], 'y13-ot': ['Year 13', 'Odyssey through Time'], 'y13-al': ['Year 13', 'Alexander the Great'], 'y13-uw': ['Year 13', 'The Underworld through Time'], 'y13-vi': ['Year 13', 'Virgil’s Aeneid'], 'y13-ra': ['Year 13', 'Roman Art and Architecture'],
   'y13-id-pots': ['Year 13', 'Ideologies: Greek vase painting'], 'y13-id-pompeii': ['Year 13', 'Ideologies: Pompeii'], 'y13-id-ovid': ['Year 13', 'Ideologies: Ovid’s Metamorphoses'], 'y13-id-aristophanes': ['Year 13', 'Ideologies: Aristophanes'], 'y13-id-plato': ['Year 13', 'Ideologies: Plato'], 'y13-id-greece': ['Year 13', 'Ideologies: Ancient Greece']
 };
 const ROOT_FOLDER = 'GGHS Classics';

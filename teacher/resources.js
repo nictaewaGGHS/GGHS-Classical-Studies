@@ -57,7 +57,12 @@ window.RES = {
     { k: 'Booklet 1', d: 'To and From Carthage (Books 1 to 4)', u: 'https://docs.google.com/presentation/d/1wekuucitSltzlTnkU5MQuqQnPegrv3EMsC9RaRCQARA/edit' },
     { k: 'Booklet 2', d: 'Journey to Latium (Books 5 to 8)', u: 'https://docs.google.com/presentation/d/1MYatueDXjg4bWZbj2F_t7SxuiGTjmkMmutGwQSn5HQc/edit' },
     { k: 'Booklet 3', d: 'To Victory (Books 9 to 12)', u: 'https://docs.google.com/presentation/d/1kxlTzJiQWOkmX1_-Pa1T9VPBjrMDl9YGg33gQVRdllY/edit' },
-    { k: 'Booklet 4', d: 'Analysis, exam and Scholarship', u: 'https://docs.google.com/presentation/d/1X8qCbgPgE5jMD3aVUOzqiysjSn4mMyCqpT-apTeWCSg/edit' }]
+    { k: 'Booklet 4', d: 'Analysis, exam and Scholarship', u: 'https://docs.google.com/presentation/d/1X8qCbgPgE5jMD3aVUOzqiysjSn4mMyCqpT-apTeWCSg/edit' }],
+  'y13-ra': [
+    { k: 'Booklet 1', d: 'Looking at Roman Art (1.1 to 1.5)', u: 'https://docs.google.com/presentation/d/1jm8RP4lZKQSDy860P33sAsa_gC0G_gc9XY2XEzxI-oM/edit' },
+    { k: 'Booklet 2', d: 'Stories in Stone (2.1 to 2.5)', u: 'https://docs.google.com/presentation/d/1EOzp-Nk6muhnTXHh5oN2r7vtnF6PgHjgGmze4ATWfNg/edit' },
+    { k: 'Booklet 3', d: 'Building an Empire (3.1 to 3.6)', u: 'https://docs.google.com/presentation/d/18-JNiHEJHNOJhR4PB_8ulNpKTGAk9dM00xeqtV81vgY/edit' },
+    { k: 'Booklet 4', d: 'Private Worlds and the Exam (4.1 to 4.6)', u: 'https://docs.google.com/presentation/d/1vKcUt68b8jMcBvHSEMzpCWF8T3CTfavYvVI6afxphlE/edit' }]
 };
 window.RES_EXTRA = {
   y12: [

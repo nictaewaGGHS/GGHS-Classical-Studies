@@ -142,7 +142,7 @@
   function quotes() {
     const known = load('known_' + T.id, {}), all = T.quotes.filter(q => !theme || q[5].includes(theme));
     if (theme && !X.themes[theme]) { theme = ''; return quotes(); }
-    $('#in').innerHTML = `<section class="card"><h2>Quote bank</h2><p>Learn short quotes. You only need a few words of each one in an essay. The themes are the ones NZQA has set for the 2027 exams.</p>
+    $('#in').innerHTML = `<section class="card"><h2>Quote bank</h2><p>Learn short quotes. You only need a few words of each one in an essay. ${X.themeNote || 'The themes are the ones NZQA has set for the 2027 exams.'}</p>
         <div class="tabs sm" id="md">${[['read', 'Read them'], ['hide', 'Hide the key words'], ['type', 'Type the key words']].map(([k, n]) => `<button data-m="${k}" aria-selected="${k === mode}">${n}</button>`).join('')}</div>
         <div class="qbar"><span><label class="f" for="th">Theme</label> <select id="th"><option value="">All themes</option>${Object.entries(X.themes).map(([k, n]) => `<option value="${k}"${k === theme ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select></span>
         <label><input type="checkbox" id="td"${todo ? ' checked' : ''}> Only the ones I don’t know yet</label><button class="btn ghost" id="mix">Mix them up</button></div>

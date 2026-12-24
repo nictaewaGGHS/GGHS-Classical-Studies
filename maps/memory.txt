@@ -202,6 +202,15 @@
 = Florence
 = Ravenna :: Dante finished his poem in exile, and died here in 1321.
 
+@ ra | Roman Art and Architecture | y13-ra
+: Put back the places where these works were built or found.
+= Rome: the Field of Mars | Rome
+= Dacia
+= Nemausus | Nemausus (Nîmes)
+= Jerusalem
+= Baalbek
+= Lepcis Magna
+
 @ vi-voyage | Troy to Italy | y13-vi | aeneas
 : Put back the places on Aeneas’ voyage.
 = Troy :: Aeneas carries his father out of the burning city. His wife is lost.
