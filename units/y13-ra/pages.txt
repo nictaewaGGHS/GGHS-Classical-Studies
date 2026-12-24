@@ -454,7 +454,7 @@ q Where does Constantine stand in the speech scene?
 ## The square house that isn’t square | 1
 p We are back in Nîmes, where the aqueduct went. Maison Carrée means “square house”. It is about 26 metres long and 13.5 wide, so it isn’t square (carré once meant anything with right angles). It is one of the best preserved Roman temples anywhere, mostly because people never stopped using it. It has been a church, a stable, a town hall, a museum & a cinema.
 p It stands on a podium nearly three metres high. There is a staircase at the front, a deep porch with ten free-standing Corinthian columns, and behind that the cella, which is as wide as the porch. The columns seem to carry on all the way round, but walk down the side and you will see that they are engaged, half stuck in the wall. The Greek look, for the price of ten real columns.
-img commons:Maison Carree in Nimes (16).jpg | Source A: The Maison Carrée, Nîmes, France, dedicated about 4–7 CE.
+img commons:Maison carree front.jpg | Source A: The Maison Carrée, Nîmes, France, dedicated about 4–7 CE.
 q Why has it survived so well?
 q Which parts are typically Roman?
 q Why might the builders use engaged columns?
@@ -603,7 +603,7 @@ q Why was the inscription in two languages?
 ## On top of Nero’s lake | 14
 p After the great fire of 64 CE Nero took a huge piece of the middle of Rome for his Golden House. It had vineyards, woods, a rotating dining room and a lake. In the middle of a city. People had lost their homes. In 68 Nero was dead, and in 69 there were four emperors one after another. Vespasian was the one left standing. He had no famous family, and he had to show that he wasn’t Nero.
 p So he drained the lake and gave the ground back to the people, with an amphitheatre on it. Work began in about 70–72 CE. An inscription that has been put back together from its nail holes seems to say that he paid for it from the spoils of war, which means Judaea. So this and the Arch of Titus tell you the same story: Jerusalem paid for both. Vespasian died in 79. Titus opened it in 80 with a hundred days of games, and Domitian finished it off.
-img commons:Colosseo 2020.jpg | Source A: The Colosseum, or Flavian Amphitheatre, Rome, opened in 80 CE.
+img commons:Colosseum-Rome-May-2009.jpg | Source A: The Colosseum, or Flavian Amphitheatre, Rome, opened in 80 CE.
 q What was on the site before?
 q Why was this site a clever choice?
 q Where did the money come from?
