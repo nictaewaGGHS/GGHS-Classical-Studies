@@ -27,10 +27,10 @@ main{max-width:1240px;padding-top:28px}
 <div id="hall"><p class="empty">Loading…</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=82"></script>
+<script src="../courses.js?v=83"></script>
 <script src="../stupid-pots/lms.js?v=14"></script>
-<script src="../units/topic-quiz.js?v=1"></script>
-<script src="../units/badge-game.js?v=2" data-live></script>
+<script src="../units/topic-quiz.js?v=2"></script>
+<script src="../units/badge-game.js?v=3" data-live></script>
 <script>
 /* Hall of Certificates (Nic, 23 Dec 2026): one wall for each unit's badge game, with a certificate for every rank reached.
    The certificates come from the games themselves: GAMES[id].certs(portal) in units/badge-game.js, y11-rs/game.js and y11-ss/game.js.
@@ -57,7 +57,7 @@ main{max-width:1240px;padding-top:28px}
     if (mine !== run) return;
     const on = walls.filter(w => w.certs.length || w.passed), off = walls.filter(w => !w.certs.length && !w.passed), n = on.reduce((a, w) => a + w.certs.length, 0);
     hall.innerHTML = (teacher ? `<section class="card"><p style="margin:0 0 10px">${example ? 'This is an example with every rank reached. Nothing here is saved.' : 'You are signed in as the teacher, so you have no certificates of your own.'}</p><button type="button" class="btn ghost" id="ex">${example ? 'Back to my own hall' : 'Show me a full hall'}</button></section>` : '')
-      + (on.length ? `<p class="lead"><b>${n}</b> certificate${n === 1 ? '' : 's'} so far.</p>` : teacher ? '' : '<section class="card"><h2>The walls are bare</h2><p style="margin:0">Pass your first topic quiz and your first certificate goes up. Pick a unit below to start.</p></section>')
+      + (on.length ? `<p class="lead"><b>${n}</b> certificate${n === 1 ? '' : 's'} so far.</p>` : teacher ? '' : '<section class="card"><h2>The walls are bare</h2><p style="margin:0">Pass your first rank quiz and your first certificate goes up. Pick a unit below to start.</p></section>')
       + on.map((w, k) => { const of = w.certs.length ? w.certs[0].of : 0, last = w.certs.length && w.certs[w.certs.length - 1].n >= of;
         return `<section class="wall"><header><h2>${esc(w.g.unit)}</h2><span>${esc(w.g.year)} · ${esc(w.g.name)}</span><a href="../${esc(w.g.url)}">My rank</a></header><ul class="hang">${w.certs.map((c, i) => `<li><button type="button" class="fr${c.n === of ? ' top' : ''}" data-c="${k} ${i}" aria-label="${esc(c.rank)}, ${esc(c.unit)}. See it full size">${TQ.certHtml(c)}</button></li>`).join('')}${last ? '' : `<li><a class="nxt" href="../${esc(w.g.url)}">${w.certs.length ? 'The next one goes here.<br><b>Take the quiz →</b>' : 'You have passed a quiz, but your son needs a name first.<br><b>Name him →</b>'}</a></li>`}</ul></section>`; }).join('')
       + (off.length ? `<section class="card"><h2>${on.length ? 'Still to start' : 'Units'}</h2><div class="todo">${off.map(w => `<a href="../${esc(w.g.url)}">${esc(w.g.unit)}<span>${esc(w.g.year)} · ${esc(w.g.name)}</span></a>`).join('')}</div></section>` : '');

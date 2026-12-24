@@ -93,13 +93,13 @@
       // registers window.GAMES[id] = { live: portal => [{ k: 'Label', v: 'value' }, ...] } (portal = SP.call('portal') result).
       // See the end of units/y11-rs/game.js.
       games: [
-        { name: 'Dignitas', unit: 'Roman Society', about: 'Climb from slave to proconsul and pick your husbands from face-down cards.', url: 'units/y11-rs/dignitas/', id: 'y11-rs', live: 'units/y11-rs/game.js?v=19' },
-        { name: 'With It or On It', unit: 'Spartan Society', about: 'You are a Spartan mother. Raise a son, flip the coin of fate, and win glory or shame.', url: 'units/y11-ss/mother/', id: 'y11-ss', live: 'units/y11-ss/game.js?v=19' },
+        { name: 'Dignitas', unit: 'Roman Society', about: 'Climb from slave to proconsul and pick your husbands from face-down cards.', url: 'units/y11-rs/dignitas/', id: 'y11-rs', live: 'units/y11-rs/game.js?v=20' },
+        { name: 'With It or On It', unit: 'Spartan Society', about: 'You are a Spartan mother. Raise a son, flip the coin of fate, and win glory or shame.', url: 'units/y11-ss/mother/', id: 'y11-ss', live: 'units/y11-ss/game.js?v=20' },
         // The four below share units/badge-game.js (loaded by y11/index.html); each unit's story is its own game.js.
-        { name: 'Dead Men’s Sandals', unit: 'Roman Religion', about: 'You sweep the temple, and you only move up when somebody dies. They keep dying. They don’t leave.', url: 'units/y11-rr/rank/', id: 'y11-rr-rank', live: 'units/y11-rr/game.js?v=19' },
-        { name: 'Something Is Eating the Universe', unit: 'Creation Myths', about: 'It’s you. You are a very hungry speck. Mind what you swallow, because some of it kicks.', url: 'units/y11-cm/rank/', id: 'y11-cm-rank', live: 'units/y11-cm/game.js?v=19' },
-        { name: 'I Was Definitely There', unit: 'Argonautika', about: 'You rowed next to the bucket. Now tell the story your way, and see if anybody believes you.', url: 'units/y11-ar/rank/', id: 'y11-ar-rank', live: 'units/y11-ar/game.js?v=19' },
-        { name: 'The Clay Answers Back', unit: 'Gender and Myth', about: 'You are being made into the first woman, and some men have come to tell you what you’re like.', url: 'units/y11-gm/rank/', id: 'y11-gm-rank', live: 'units/y11-gm/game.js?v=19' }
+        { name: 'Dead Men’s Sandals', unit: 'Roman Religion', about: 'You sweep the temple, and you only move up when somebody dies. They keep dying. They don’t leave.', url: 'units/y11-rr/rank/', id: 'y11-rr-rank', live: 'units/y11-rr/game.js?v=20' },
+        { name: 'Something Is Eating the Universe', unit: 'Creation Myths', about: 'It’s you. You are a very hungry speck. Mind what you swallow, because some of it kicks.', url: 'units/y11-cm/rank/', id: 'y11-cm-rank', live: 'units/y11-cm/game.js?v=20' },
+        { name: 'I Was Definitely There', unit: 'Argonautika', about: 'You rowed next to the bucket. Now tell the story your way, and see if anybody believes you.', url: 'units/y11-ar/rank/', id: 'y11-ar-rank', live: 'units/y11-ar/game.js?v=20' },
+        { name: 'The Clay Answers Back', unit: 'Gender and Myth', about: 'You are being made into the first woman, and some men have come to tell you what you’re like.', url: 'units/y11-gm/rank/', id: 'y11-gm-rank', live: 'units/y11-gm/game.js?v=20' }
       ],
       units: [
         // Roman Society is a folder unit (booklet pages + assessment Doc): see units/y11-rs/.
@@ -139,10 +139,10 @@
       },
       // The units' badge systems (units/badge-game.js + each unit's own game.js). Separate games go in games/list.js.
       games: [
-        { name: 'The Goat Who Lived', unit: 'Greek Religion', about: 'You are a goat in the queue for the altar. Get further from the knife with every quiz you pass.', url: 'units/y12-gr/rank/', id: 'y12-gr-rank', live: 'units/y12-gr/game.js?v=19' },
-        { name: 'The Witch’s Apprentice', unit: 'Deviance', about: 'Learn a spell every time. Some go wrong and stay wrong. A very rude weasel is judging you.', url: 'units/y12-dv/rank/', id: 'y12-dv-rank', live: 'units/y12-dv/game.js?v=19' },
-        { name: 'Glory or Home?', unit: 'Iliad vs Troy', about: 'You are nobody, at Troy, with your brother’s spear. Die famous or live long. You can’t have both.', url: 'units/y12-il/rank/', id: 'y12-il-rank', live: 'units/y12-il/game.js?v=19' },
-        { name: 'Who Do You Owe?', unit: 'Death of the Roman Republic', about: 'Go from cabbages to running Rome on loans and favours. One day they all want them back.', url: 'units/y12-dr/rank/', id: 'y12-dr-rank', live: 'units/y12-dr/game.js?v=19' }
+        { name: 'The Goat Who Lived', unit: 'Greek Religion', about: 'You are a goat in the queue for the altar. Get further from the knife with every quiz you pass.', url: 'units/y12-gr/rank/', id: 'y12-gr-rank', live: 'units/y12-gr/game.js?v=20' },
+        { name: 'The Witch’s Apprentice', unit: 'Deviance', about: 'Learn a spell every time. Some go wrong and stay wrong. A very rude weasel is judging you.', url: 'units/y12-dv/rank/', id: 'y12-dv-rank', live: 'units/y12-dv/game.js?v=20' },
+        { name: 'Glory or Home?', unit: 'Iliad vs Troy', about: 'You are nobody, at Troy, with your brother’s spear. Die famous or live long. You can’t have both.', url: 'units/y12-il/rank/', id: 'y12-il-rank', live: 'units/y12-il/game.js?v=20' },
+        { name: 'Who Do You Owe?', unit: 'Death of the Roman Republic', about: 'Go from cabbages to running Rome on loans and favours. One day they all want them back.', url: 'units/y12-dr/rank/', id: 'y12-dr-rank', live: 'units/y12-dr/game.js?v=20' }
       ],
       units: [
         // Every Year 12 unit is a folder unit (booklet pages + assessment Doc): see units/y12-gr/, y12-dv/, y12-il/, y12-dr/.
@@ -176,15 +176,15 @@
       },
       // The units' badge systems (units/badge-game.js + each unit's own game.js). Separate games go in games/list.js.
       games: [
-        { name: 'Mind the Crew', unit: 'Odyssey through Time', about: 'Twelve ships, six hundred men and one crew list. Get as many of them home as you can.', url: 'units/y13-ot/rank/', id: 'y13-ot-rank', live: 'units/y13-ot/game.js?v=19' },
-        { name: 'Bad Hair Day', unit: 'Medusa', about: 'You touched something in a museum. Every part grows a new snake in your hair, and they don’t get on.', url: 'units/y13-me/rank/', id: 'y13-me-rank', live: 'units/y13-me/game.js?v=19' },
-        { name: 'Lost Property', unit: 'The Underworld through Time', about: 'Run the lost property desk of the underworld for three thousand years. People will come back for things.', url: 'units/y13-uw/rank/', id: 'y13-uw-rank', live: 'units/y13-uw/game.js?v=19' },
-        { name: 'Too Close to the King', unit: 'Alexander the Great', about: 'Go from the stable to the seat next to Alexander. The people who sit there keep disappearing.', url: 'units/y13-al/rank/', id: 'y13-al-rank', live: 'units/y13-al/game.js?v=19' },
-        { name: 'What Are You Now?', unit: 'Ideologies: Ovid', about: 'The gods keep turning you into things. The only bit that never changes is your eyebrows.', url: 'units/y13-id-ovid/rank/', id: 'y13-id-ovid-rank', live: 'units/y13-id-ovid/game.js?v=19' },
-        { name: 'Back Row of the Chorus', unit: 'Ideologies: Aristophanes', about: 'Start as the back end of a frog. End up insulting the most powerful man in Athens.', url: 'units/y13-id-aristophanes/rank/', id: 'y13-id-aristophanes-rank', live: 'units/y13-id-aristophanes/game.js?v=19' },
-        { name: 'Out of the Cave', unit: 'Ideologies: Plato', about: 'Climb up to the light, then go back down and tell the others. They won’t thank you.', url: 'units/y13-id-plato/rank/', id: 'y13-id-plato-rank', live: 'units/y13-id-plato/game.js?v=19' },
-        { name: 'Application Refused', unit: 'Ideologies: Ancient Greece', about: 'You’ve been trying to become a citizen since the Bronze Age. There’s a problem with your form.', url: 'units/y13-id-greece/rank/', id: 'y13-id-greece-rank', live: 'units/y13-id-greece/game.js?v=19' },
-        { name: 'Hold This a Minute', unit: 'Virgil’s Aeneid (optional)', about: 'You’re in Virgil’s poem, and you’re there to carry things. Everybody hands you something. Nobody comes back for it.', url: 'units/y13-vi/rank/', id: 'y13-vi-rank', live: 'units/y13-vi/game.js?v=19' }
+        { name: 'Mind the Crew', unit: 'Odyssey through Time', about: 'Twelve ships, six hundred men and one crew list. Get as many of them home as you can.', url: 'units/y13-ot/rank/', id: 'y13-ot-rank', live: 'units/y13-ot/game.js?v=20' },
+        { name: 'Bad Hair Day', unit: 'Medusa', about: 'You touched something in a museum. Every part grows a new snake in your hair, and they don’t get on.', url: 'units/y13-me/rank/', id: 'y13-me-rank', live: 'units/y13-me/game.js?v=20' },
+        { name: 'Lost Property', unit: 'The Underworld through Time', about: 'Run the lost property desk of the underworld for three thousand years. People will come back for things.', url: 'units/y13-uw/rank/', id: 'y13-uw-rank', live: 'units/y13-uw/game.js?v=20' },
+        { name: 'Too Close to the King', unit: 'Alexander the Great', about: 'Go from the stable to the seat next to Alexander. The people who sit there keep disappearing.', url: 'units/y13-al/rank/', id: 'y13-al-rank', live: 'units/y13-al/game.js?v=20' },
+        { name: 'What Are You Now?', unit: 'Ideologies: Ovid', about: 'The gods keep turning you into things. The only bit that never changes is your eyebrows.', url: 'units/y13-id-ovid/rank/', id: 'y13-id-ovid-rank', live: 'units/y13-id-ovid/game.js?v=20' },
+        { name: 'Back Row of the Chorus', unit: 'Ideologies: Aristophanes', about: 'Start as the back end of a frog. End up insulting the most powerful man in Athens.', url: 'units/y13-id-aristophanes/rank/', id: 'y13-id-aristophanes-rank', live: 'units/y13-id-aristophanes/game.js?v=20' },
+        { name: 'Out of the Cave', unit: 'Ideologies: Plato', about: 'Climb up to the light, then go back down and tell the others. They won’t thank you.', url: 'units/y13-id-plato/rank/', id: 'y13-id-plato-rank', live: 'units/y13-id-plato/game.js?v=20' },
+        { name: 'Application Refused', unit: 'Ideologies: Ancient Greece', about: 'You’ve been trying to become a citizen since the Bronze Age. There’s a problem with your form.', url: 'units/y13-id-greece/rank/', id: 'y13-id-greece-rank', live: 'units/y13-id-greece/game.js?v=20' },
+        { name: 'Hold This a Minute', unit: 'Virgil’s Aeneid (optional)', about: 'You’re in Virgil’s poem, and you’re there to carry things. Everybody hands you something. Nobody comes back for it.', url: 'units/y13-vi/rank/', id: 'y13-vi-rank', live: 'units/y13-vi/game.js?v=20' }
       ],
       // Course selector hub (pilot): picks lists the choices students make on the "Choose my units" tab.
       // Units in a pick group appear on a student's page only if they picked them; every other unit is compulsory.

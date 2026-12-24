@@ -433,10 +433,10 @@
     let say, link = 'Play →';
     if (!on) say = 'Sign in with your school Google account to raise your son.';
     else if (portalErr) say = 'Couldn’t load your quizzes just now: ' + portalErr;
-    else if (!t) say = sent ? 'Your son has arrived. Come and name him.' : 'Pass the first topic quiz and your son will be born.';
+    else if (!t) say = sent ? 'Your son has arrived. Come and name him.' : 'Pass the first rank quiz and your son will be born.';
     else if (t.end) { say = ENDS[t.end].name; link = 'See how it ended →'; }
     else if (sent > t.n) { say = 'You have a choice to make.'; link = 'Choose →'; }
-    else { say = `Pass topic quiz ${passed + 1}${window.UP && UP.topics ? ', ' + UP.topics[passed] : ''}, and he gets older.`; link = 'Take the quiz →'; }
+    else { say = `Pass rank quiz ${passed + 1}${window.UP && UP.topics ? ', ' + UP.topics[passed] : ''}, and he gets older.`; link = 'Take the rank quiz →'; }
     el.innerHTML = `<span class="pic">${pic(t ? picOf(t) : 'baby', 46)}</span><span><b>${t ? esc(real.son) + ', son of ' + esc(real.mother) : 'With It or On It'}</b><br><span style="font-size:15px">${esc(say)}</span></span>`
       + `<span class="bars">${small('gl', KLEOS, t ? t.g : 0)}${small('dn', ATIMIA, t ? t.s : 0)}</span><a href="${root}mother/">${link}</a>`;
   }
@@ -491,7 +491,7 @@
     if (trial) h += `<section class="sg-card sg-try"><div class="sg-row"><b>Try it</b><span class="sg-msg" style="flex:1;min-width:220px">Only you, the teacher, get this. Every choice is open and nothing is saved.</span>${me.son && Object.keys(me.picks).length ? '<button type="button" class="btn ghost" id="sg-undo">Undo last choice</button>' : ''}<button type="button" class="btn alt" id="sg-all">See every fate</button><button type="button" class="btn ghost" id="sg-again">Start again</button>${on && real ? '<button type="button" class="btn ghost" id="sg-real">Back to my real son</button>' : ''}</div></section>`;
     if (!trial && !on) h += '<section class="sg-card"><p style="margin:0"><b>Sign in</b> with your school Google account (top right) to raise your own son.</p></section>';
     else if (!trial && portalErr) h += `<section class="sg-card"><p style="margin:0">Couldn’t load your quizzes just now: ${esc(portalErr)}</p></section>`;
-    else if (!me || !me.son) h += !trial && !sent ? `<section class="sg-card"><h2>Not born yet</h2><p style="margin:0">Pass the first topic quiz and your son will arrive.</p></section>${nextCard()}` : namesForm();
+    else if (!me || !me.son) h += !trial && !sent ? `<section class="sg-card"><h2>Not born yet</h2><p style="margin:0">Pass the first rank quiz and your son will arrive.</p></section>${nextCard()}` : namesForm();
     else {
       // While the coin is in the air its result is saved but not counted on the page yet.
       const shown = Object.assign({}, me.picks); if (flipping) shown[flipping] = shown[flipping][0];
@@ -499,7 +499,7 @@
       const now = `<section class="sg-card"><div class="sg-now"><span class="pic">${pic(picOf(v), 130)}</span><div><h2>${esc(me.son)}, son of ${esc(me.mother)}</h2>${bigBar('gl', KLEOS, v.g, GL)}${bigBar('dn', ATIMIA, v.s, SL)}</div></div>${trial || passed ? `<p style="margin:12px 0 0"><button type="button" class="tq-b g" id="sg-cert">Print my certificate</button> <a href="${root}../../certificates/">My Hall of Certificates</a></p>` : ''}${saveNote ? `<p class="sg-msg" role="status">${esc(saveNote)}</p>` : ''}</section>`;
       // One thing at a time, always at the top: the fate with a button to go on, the ending, the coin, the wait for the next page, or the choice.
       const next = 'choice ' + (i + 1) + ' of ' + STAGES.length, open = pages > i;
-      const wait = `<p style="margin:0">Each topic quiz you pass opens two choices, and you have used both. Pass <b>topic quiz ${passed + 1}</b> to open ${next}.</p>`;
+      const wait = `<p style="margin:0">Each rank quiz you pass opens two choices, and you have used both. Pass <b>rank quiz ${passed + 1}</b> to open ${next}.</p>`;
       if (fresh) { const f = +fresh.slice(1) - 1;
         h += `<section class="sg-card"><p class="eyebrow">${esc(STAGES[f].age)}</p><h2>${esc(STAGES[f].title)}</h2>${result(f, me.picks[fresh])}
           ${v.end || open ? `<button type="button" class="btn sg-next" id="sg-next">${v.end ? 'See how it ended →' : `Next: ${next} →`}</button>` : `<div class="sg-wait"><h3>What next?</h3>${wait}</div>`}</section>${v.end || open ? '' : nextCard()}`; }
@@ -516,7 +516,7 @@
       h += now;
       if (v.n) h += `<section class="sg-card"><h2>His life so far</h2><ul class="sg-life">${STAGES.slice(0, v.n).map((x, n) => { const p = me.picks['s' + (n + 1)], c = p[1] === '1', o = fateOf(n, p); return `<li><b>${esc(x.age)}</b><span>${esc(x[p[0]].t)}. ${fill(o[1])}</span><b class="${c ? 'gl' : 'dn'}">${c ? KLEOS : ATIMIA} +${o[0]}</b></li>`; }).join('')}</ul></section>`;
     }
-    if (on && topics) h += `<section class="sg-card" id="sg-quizzes"><h2>My badges</h2><p class="sg-msg">${trial ? 'You can open any quiz, and nothing is saved.' : 'One for every topic quiz you pass. Get 10 out of 10 and it turns gold.'}</p>${TQ.list(topics, trial ? [] : res, trial ? 0 : passed, { trial: !!trial })}${trial ? '<p style="margin:12px 0 0"><button type="button" class="tq-b g" id="sg-allq">See every quiz question</button></p>' : ''}<p class="sg-msg" style="margin:12px 0 0">This is not an assessment: you can have as many tries as you like, and you never lose a badge. Your teacher can see your scores.</p></section>`;
+    if (on && topics) h += `<section class="sg-card" id="sg-quizzes"><h2>My badges</h2><p class="sg-msg">${trial ? 'You can open any quiz, and nothing is saved.' : 'One for every rank quiz you pass. Practice quizzes on the booklet pages don’t count. Get 10 out of 10 and it turns gold.'}</p>${TQ.list(topics, trial ? [] : res, trial ? 0 : passed, { trial: !!trial })}${trial ? '<p style="margin:12px 0 0"><button type="button" class="tq-b g" id="sg-allq">See every quiz question</button></p>' : ''}<p class="sg-msg" style="margin:12px 0 0">This is not an assessment: you can have as many tries as you like, and you never lose a badge. Your teacher can see your scores.</p></section>`;
     h += `<p class="sg-row"><a class="btn alt" href="${root}sparta/">See the class page: Sparta ${season()}</a>${trial || !teacher() ? '' : '<button type="button" class="btn ghost" id="sg-try">Try it without saving</button>'}</p>`;
     h += '<p class="sg-msg">These stories come from Plutarch, who wrote about 500 years after Sparta’s great days and loved a good story. Agido, Polydoros, the goat and most of the fates are made up.</p>';
     box.innerHTML = h; drawn = performance.now(); wire(box);

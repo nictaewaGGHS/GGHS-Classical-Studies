@@ -67,7 +67,7 @@
     const rankOf = (st, c) => c.passed;
     const quizName = k => ((window.UP && UP.topics) || (topics || []).map(t => t.name))[k] || '';
     const nextLine = (c, picks) => { const i = picks.length; if (i < K && isOpen(i, c)) return 'You have a choice to make.';
-      if (c.passed < top) return 'Next: ' + (c.passed === top - 1 && !(topics && !topics[top - 1].final) ? 'the final quiz' : 'topic quiz ' + (c.passed + 1)) + (quizName(c.passed) ? ', ' + quizName(c.passed) : '') + '.';
+      if (c.passed < top) return 'Next: ' + (c.passed === top - 1 && !(topics && !topics[top - 1].final) ? 'the final rank quiz' : 'rank quiz ' + (c.passed + 1)) + (quizName(c.passed) ? ', ' + quizName(c.passed) : '') + '.';
       return 'You are at the very top.'; };
     const pct = r => Math.round(100 * r / top);
 
@@ -87,7 +87,7 @@
       const say = !on ? 'Sign in with your school Google account to see your rank.' : err ? 'Couldn’t load your rank just now: ' + err : !ok ? 'Loading your rank…' : nextLine(c, picks);
       const wait = ok && picks.length < K && isOpen(picks.length, c);
       el.innerHTML = `<span class="p" aria-hidden="true">${G.pic(st, 58)}</span><span class="w"><b>${esc(ok ? R[r][0] : G.name)}</b>${ok ? ` · ${c.passed} of ${top} topic quizzes passed` : ' · a game for this unit'}<br><span style="font-size:15px">${esc(say)}</span>`
-        + `<span class="bg-bar" style="display:block" aria-hidden="true"><i style="width:${ok ? pct(r) : 0}%"></i></span></span><a href="${root}rank/">${wait ? 'Choose →' : ok && c.passed < top ? 'Take the quiz →' : 'My rank →'}</a>`;
+        + `<span class="bg-bar" style="display:block" aria-hidden="true"><i style="width:${ok ? pct(r) : 0}%"></i></span></span><a href="${root}rank/">${wait ? 'Choose →' : ok && c.passed < top ? 'Take the rank quiz →' : 'My rank →'}</a>`;
     }
 
     const whyBox = S => `<div class="bg-why"><b>What’s real:</b> ${esc(S.why)}${S.src ? ` <small>(${esc(S.src)})</small>` : ''}${S.look ? ` <a href="${root}${S.look.toLowerCase().replace(/\./g, '-')}/">Section ${esc(S.look)}</a>` : ''}</div>`;
@@ -128,10 +128,10 @@
       box.innerHTML = (trial ? `<section class="bg-card"><h2>Try it</h2><p>You are signed in as the teacher, so everything is open and nothing is saved. Students pass one topic quiz at a time to go up a rank and move the story on.</p><p style="margin:0"><button type="button" class="bg-go g" id="bg-again">Start again</button> <button type="button" class="bg-go g" id="bg-all">See every choice</button> <button type="button" class="bg-go g" id="bg-allq">See every quiz question</button></p></section>` : '')
         + act
         + `<section class="bg-card"><div class="bg-now"><div class="bg-pic">${G.pic(st, 210)}</div><div><h2>${esc(R[r][0])}</h2><p>${esc(R[r][1])}</p><p style="margin:0"><b>${c.passed}</b> of ${top} topic quizzes passed</p><div class="bg-bar"><i style="width:${pct(r)}%"></i></div>${r ? `<p style="margin:12px 0 0"><button type="button" class="bg-go g" data-cert="${r}">Print my rank certificate</button> <a href="${UNITS}../certificates/">My Hall of Certificates</a></p>` : ''}</div></div>${G.panel ? G.panel(st) : ''}</section>`
-        + `<section class="bg-card" id="bg-quizzes"><h2>My badges</h2><p class="bg-msg">One for every topic quiz you pass. Get 10 out of 10 and it turns gold${X ? ', and something extra opens in the story' : ''}.</p>${TQ.list(topics, c.res, trial ? 0 : c.passed, { trial: !!trial })}</section>`
+        + `<section class="bg-card" id="bg-quizzes"><h2>My badges</h2><p class="bg-msg">One for every rank quiz you pass. Get 10 out of 10 and it turns gold${X ? ', and something extra opens in the story' : ''}.</p>${TQ.list(topics, c.res, trial ? 0 : c.passed, { trial: !!trial })}</section>`
         + (picks.length && fresh < 0 ? `<section class="bg-card"><h2>The story so far</h2>${picks.map((p, k) => `<details class="bg-log"${X && p.x == null && extraOpen(k, c) && (!X.can || X.can(G.stages[k], p)) ? ' open' : ''}><summary><b>${k + 1}. ${esc(G.stages[k].t)}</b></summary>${result(k, picks, c, false)}</details>`).reverse().join('')}</section>` : '')
-        + `<section class="bg-card"><h2>The ladder</h2><ol class="bg-lad">${R.map((x, k) => `<li class="${k <= r ? 'on' : ''}${k === r ? ' now' : ''}"><div><b>${esc(x[0])}</b><p>${esc(x[1])}</p></div>${k && k <= r ? `<span><button type="button" class="bg-go g" data-cert="${k}">Certificate</button></span>` : k ? `<span>Quiz ${k}</span>` : ''}</li>`).join('')}</ol></section>`
-        + `<section class="bg-card"><h2>How it works</h2><p style="margin:0">Pass a topic quiz with ${TQ.PASS} out of ${TQ.ASK} and you go up one rank. That is the only way up. This is not an assessment: you can have as many tries as you like, and you never lose a rank. Your teacher can see your scores. There is no leaderboard. Your story choices are saved on this computer only, so play on the same one each time.</p></section>`;
+        + `<section class="bg-card"><h2>The ladder</h2><ol class="bg-lad">${R.map((x, k) => `<li class="${k <= r ? 'on' : ''}${k === r ? ' now' : ''}"><div><b>${esc(x[0])}</b><p>${esc(x[1])}</p></div>${k && k <= r ? `<span><button type="button" class="bg-go g" data-cert="${k}">Certificate</button></span>` : k ? `<span>Rank quiz ${k}</span>` : ''}</li>`).join('')}</ol></section>`
+        + `<section class="bg-card"><h2>How it works</h2><p style="margin:0">Quizzes marked <b>★ Rank quiz</b> count: pass one with ${TQ.PASS} out of ${TQ.ASK} and you go up one rank. That is the only way up. The practice quizzes on the booklet pages are just for practice, and don’t count. This is not an assessment: you can have as many tries as you like, and you never lose a rank. Your teacher can see your scores. There is no leaderboard. Your story choices are saved on this computer only, so play on the same one each time.</p></section>`;
       wire();
       const f = $('bg-res') || (moved && $('bg-q')); if (f) { f.focus({ preventScroll: true }); const a = box.querySelector('.act'); if (a && moved) a.scrollIntoView({ block: 'start' }); } moved = false;
     }

@@ -1,5 +1,5 @@
 /* Roman Society (Year 11): "Dignitas" game. SAMPLE, Dec 2026.
-   Students pass topic quizzes (units/topic-quiz.js, quizzes.txt: 8 out of 10) and climb one rank each time, from slave (servus) through
+   Students pass rank quizzes (units/topic-quiz.js, quizzes.txt: 8 out of 10) and climb one rank each time, from slave (servus) through
    freedperson, plebeian, equestrian and patrician, then up the cursus honorum. That is the only way up (Nic, 23 Dec 2026): nine quizzes,
    nine steps. Each rank shows a weekly food bill in sesterces and its meals, and joke marriage prospects turn up as they rise.
    Dignitas = 50 for each quiz passed + the bonus of each husband. The husbands never change the rank.
@@ -199,10 +199,10 @@
     const pct = Math.round(100 * s.passed / TOP);
     const open = MARRY.filter(m => RANKS.findIndex(x => x.id === m.at) <= RANKS.indexOf(r) && !picks()[m.id]).length;
     el.innerHTML = `<span class="dg-s" aria-hidden="true">${esc(r.sym)}</span><span>Dignitas <b>${s.total}</b> · you are ${/^[AEIOU]/.test(r.name) ? 'an' : 'a'} <b>${esc(r.name)}</b> (${esc(r.en)})`
-      + `<br><span style="font-size:14px;opacity:.85">Food costs ${esc(r.week)}` + (nx ? ` · next: topic quiz ${s.passed + 1}${window.UP && UP.topics ? ', ' + esc(UP.topics[s.passed]) : ''}` : '') + `</span></span>`
+      + `<br><span style="font-size:14px;opacity:.85">Food costs ${esc(r.week)}` + (nx ? ` · next: rank quiz ${s.passed + 1}${window.UP && UP.topics ? ', ' + esc(UP.topics[s.passed]) : ''}` : '') + `</span></span>`
       + `<span class="dg-bar" aria-hidden="true"><i style="width:${pct}%"></i></span>`
       + (RANKS.indexOf(r) > 0 ? husBtn(picks(), root + 'dignitas/', true) : `<a class="dg-hus none sm" href="${root}dignitas/#dg-marry"><span>💍 No husband: a slave cannot marry</span></a>`)
-      + `<a href="${root}dignitas/">${open ? 'A marriage prospect is waiting →' : nx ? 'Take the quiz →' : 'My path →'}</a>`;
+      + `<a href="${root}dignitas/">${open ? 'A marriage prospect is waiting →' : nx ? 'Take the rank quiz →' : 'My path →'}</a>`;
   }
 
   // ---- the full page (dignitas/index.html)
@@ -240,15 +240,15 @@
     const pct = Math.round(100 * s.passed / TOP);
     box.innerHTML =
       `<section class="dg-card"><div class="dg-now"><div class="dg-big" aria-hidden="true">${esc(r.sym)}</div><div style="flex:1;min-width:240px">`
-      + `<h2>You are ${/^[AEIOU]/.test(r.name) ? 'an' : 'a'} ${esc(r.name)} <span class="dg-msg">(${esc(r.en)})</span></h2><div><b>${s.total}</b> dignitas` + (nx ? ` · pass topic quiz ${s.passed + 1} to become ${/^[AEIOU]/.test(nx.name) ? 'an' : 'a'} <b>${esc(nx.name)}</b>` : ' · the top of the ladder!') + `</div>`
+      + `<h2>You are ${/^[AEIOU]/.test(r.name) ? 'an' : 'a'} ${esc(r.name)} <span class="dg-msg">(${esc(r.en)})</span></h2><div><b>${s.total}</b> dignitas` + (nx ? ` · pass rank quiz ${s.passed + 1} to become ${/^[AEIOU]/.test(nx.name) ? 'an' : 'a'} <b>${esc(nx.name)}</b>` : ' · the top of the ladder!') + `</div>`
       + `<div class="dg-pbar"><i style="width:${pct}%"></i></div><p style="margin:6px 0 0">${esc(r.about)}</p>${ri && window.SP && SP.user ? `<p style="margin:10px 0 0"><button type="button" class="tq-b g" data-cert="${ri}">Print my rank certificate</button> <a href="${root}../../certificates/">My Hall of Certificates</a></p>` : ''}`
       + foodBox(r) + `<div style="margin-top:10px">${ri > 0 ? husBtn(pk, '', false) : '<span class="dg-hus none"><span>💍 No husband: a slave cannot marry</span></span>'}</div></div></div></section>`
       + `<section class="dg-card" id="dg-marry"><h2>Marriage prospects</h2><p class="dg-msg">Just for fun: new prospects turn up as your family rises. The husbands are face-down cards: pick one and he is yours. The worse the husband, the more dignitas he brings, so it is a gamble. Once you turn a card, it stays turned.</p>`
       + (ri === 0 ? `<div class="dg-m"><h3>No prospects</h3><p class="why" style="margin:0">A slave cannot marry under Roman law: the best you can hope for is contubernium, an unofficial union that your master can break up by selling one of you (3.1–3.3). Earn your freedom first.</p></div>` : '')
       + MARRY.map(m => setHtml(m, ri, pk)).join('')
       + `</section>`
-      + `<section class="dg-card"><h2>The ladder</h2><p class="dg-msg">From slave to proconsul. Each topic quiz you pass moves you up one.</p><ol class="dg-lad">`
-      + RANKS.map((x, i) => `<li class="${i <= ri ? 'done' : ''}${i === ri ? ' now' : ''}"><span class="s" aria-hidden="true">${esc(x.sym)}</span><div><b>${esc(x.name)}</b> <span class="dg-msg">${esc(x.en)}</span><p>${esc(x.about)}</p><p class="fd">🍞 ${esc(x.week)}: ${esc(x.foods.join(' · '))}</p></div><span class="at">${i && i <= ri ? `<button type="button" class="tq-b g" data-cert="${i}">Certificate</button>` : i ? 'Quiz ' + i : ''}</span></li>`).join('')
+      + `<section class="dg-card"><h2>The ladder</h2><p class="dg-msg">From slave to proconsul. Each rank quiz you pass moves you up one.</p><ol class="dg-lad">`
+      + RANKS.map((x, i) => `<li class="${i <= ri ? 'done' : ''}${i === ri ? ' now' : ''}"><span class="s" aria-hidden="true">${esc(x.sym)}</span><div><b>${esc(x.name)}</b> <span class="dg-msg">${esc(x.en)}</span><p>${esc(x.about)}</p><p class="fd">🍞 ${esc(x.week)}: ${esc(x.foods.join(' · '))}</p></div><span class="at">${i && i <= ri ? `<button type="button" class="tq-b g" data-cert="${i}">Certificate</button>` : i ? 'Rank quiz ' + i : ''}</span></li>`).join('')
       + `</ol></section>`
       + `<section class="dg-card"><h2>Where your dignitas comes from</h2><table class="dg-tbl">`
       + s.parts.map(p => `<tr><td>${esc(p.what)}${p.each && p.n > 1 ? ` <span class="dg-msg">(${p.n} × ${p.each})</span>` : ''}</td><td>${p.n * p.each}</td></tr>`).join('')
@@ -287,7 +287,7 @@
   let topics = null, topicErr = '', quiz = -1, teach = false, account = '';
   const nextCard = s => !topics ? `<section class="dg-card"><p>${esc(topicErr || 'Loading the quizzes…')}</p></section>` : preview != null || s.passed >= TOP ? ''
     : `<section class="dg-card" style="border:3px solid #cf7a3c">${TQ.next(topics, s.passed, 'become <b>' + esc(RANKS[s.passed + 1].name) + '</b>')}</section>`;
-  const badgeCard = s => !topics || !(window.SP && SP.user) ? '' : `<section class="dg-card" id="dg-quizzes"><h2>My badges</h2><p class="dg-msg">${teach ? 'You are signed in as the teacher, so you can open any quiz, and nothing is saved.' : 'One for every topic quiz you pass. Get 10 out of 10 and it turns gold.'}</p>${TQ.list(topics, s.res, preview != null ? 0 : s.passed, { trial: teach })}${teach ? '<p style="margin:12px 0 0"><button type="button" class="tq-b g" id="dg-all">See every quiz question</button></p>' : ''}</section>`;
+  const badgeCard = s => !topics || !(window.SP && SP.user) ? '' : `<section class="dg-card" id="dg-quizzes"><h2>My badges</h2><p class="dg-msg">${teach ? 'You are signed in as the teacher, so you can open any quiz, and nothing is saved.' : 'One for every rank quiz you pass. Practice quizzes on the booklet pages don’t count. Get 10 out of 10 and it turns gold.'}</p>${TQ.list(topics, s.res, preview != null ? 0 : s.passed, { trial: teach })}${teach ? '<p style="margin:12px 0 0"><button type="button" class="tq-b g" id="dg-all">See every quiz question</button></p>' : ''}</section>`;
   function takeQuiz(k) {
     quiz = k; const box = $('dg-full'), was = real;
     box.innerHTML = '<section class="dg-card" style="border:3px solid #cf7a3c" id="dg-quiz"></section>';

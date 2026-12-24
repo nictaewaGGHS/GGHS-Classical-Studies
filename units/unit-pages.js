@@ -318,7 +318,7 @@
     // Keep the menu on screen while the page scrolls. On its own the page uses position: sticky. Inside the year page the
     // frame is as tall as its page and the year page does the scrolling, so the menu is moved to match.
     const full = () => { try { return !!window.parent.document.fullscreenElement; } catch (e) { return false; } };
-    const parts = [...document.querySelectorAll('article.sec[id], .send[id]')];
+    const parts = [...document.querySelectorAll('article.sec[id], #topicquiz, .send[id]')];
     function place() {
       let top = 0, vh = window.innerHeight; const own = !inLms || full();
       if (!own) try { const r = window.frameElement.getBoundingClientRect(); top = Math.max(0, -r.top); vh = Math.min(window.parent.innerHeight, r.bottom) - Math.max(0, r.top); } catch (e) {}

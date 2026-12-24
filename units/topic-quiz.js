@@ -66,6 +66,7 @@
   }
 
   const css = `
+.tq-tag{display:inline-block;padding:2px 11px;border-radius:99px;border:2px solid #140e0b;background:#cf7a3c;color:#140e0b;font:700 14px/1.4 Arial,sans-serif;white-space:nowrap;margin-right:6px}
 .tq{font:18px/1.5 Arial,sans-serif;color:#140e0b}.tq h2{font:400 27px Georgia,serif;margin:0 0 6px}.tq h2:focus,.tq .q:focus{outline:none}.tq .n{font-size:16px;color:#5a4636;margin:0 0 6px}
 .tq .bar{height:10px;background:#e8dcc6;border-radius:99px;overflow:hidden;margin:0 0 14px}.tq .bar i{display:block;height:100%;background:#cf7a3c}
 .tq .q{font:400 24px/1.35 Georgia,serif;margin:0 0 14px}.tq .o{display:grid;gap:10px}
@@ -82,6 +83,9 @@
 @media print{@page{size:A4 landscape;margin:0}html,body{background:#fff!important}body.tq-print>*:not(.tq-over){display:none!important}.tq-over{position:static;background:#fff;padding:0;overflow:visible}.tq-over .r{display:none}.tq-cert{width:297mm;height:209mm;max-width:none;border:0}}`;
   function style() { if (document.getElementById('tq-css')) return; const s = document.createElement('style'); s.id = 'tq-css'; s.textContent = css; document.head.appendChild(s); }
 
+  // On every quiz that counts for a rank. The booklet pages say "Practice" on the ones that don't (build.py).
+  const TAG = '<span class="tq-tag">★ Rank quiz</span>';
+
   // ---- one try, drawn in box. o: { unit, k (quiz number from 0), topic, trial (teacher: nothing is saved), win(score, best) -> what passing gave them, done() }
   function run(box, o) {
     style();
@@ -89,7 +93,7 @@
     const title = (o.topic.final ? 'Final quiz: ' : 'Topic quiz ' + (o.k + 1) + ': ') + o.topic.name;
     const ask = () => {
       const x = list[at];
-      box.innerHTML = `<div class="tq"><p class="n">${esc(title)} · question ${at + 1} of ${list.length}</p><div class="bar" aria-hidden="true"><i style="width:${at / list.length * 100}%"></i></div><p class="q" tabindex="-1">${x.q}</p><div class="o">${mix(x.a.map((t, i) => i)).map(i => `<button type="button" data-i="${i}">${x.a[i]}</button>`).join('')}</div></div>`;
+      box.innerHTML = `<div class="tq"><p class="n">${TAG}${esc(title)} · question ${at + 1} of ${list.length}</p><div class="bar" aria-hidden="true"><i style="width:${at / list.length * 100}%"></i></div><p class="q" tabindex="-1">${x.q}</p><div class="o">${mix(x.a.map((t, i) => i)).map(i => `<button type="button" data-i="${i}">${x.a[i]}</button>`).join('')}</div></div>`;
       const shown = performance.now(); box.querySelector('.q').focus({ preventScroll: true });
       box.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => {
         if (performance.now() - shown < 250) return;   // a double click must not answer the next question too
@@ -100,7 +104,7 @@
       const score = picks.filter(p => p[1] === 0).length, ok = score >= PASS, wrong = list.filter((x, i) => picks[i][1] !== 0);
       if (!o.trial) { const k = 'tq_wait_' + who(); keep(k, read(k, []).concat({ page: pageOf(o.unit), set: 'q' + (o.k + 1), score, total: list.length, answers: picks, time: new Date().toISOString() })); }
       const won = o.win ? o.win(score) : '';
-      box.innerHTML = `<div class="tq"><p class="n">${esc(title)}</p><p class="s">${score} out of ${list.length}</p><h2 tabindex="-1">${score === list.length ? 'Every single one. Ka pai!' : ok ? 'You passed!' : 'Not this time. You need ' + PASS + '.'}</h2>${won ? `<p>${won}</p>` : ''}
+      box.innerHTML = `<div class="tq"><p class="n">${TAG}${esc(title)}</p><p class="s">${score} out of ${list.length}</p><h2 tabindex="-1">${score === list.length ? 'Every single one. Ka pai!' : ok ? 'You passed!' : 'Not this time. You need ' + PASS + '.'}</h2>${won ? `<p>${won}</p>` : ''}
         ${wrong.length ? `<p><b>${ok ? 'The ones you missed:' : 'Read these parts again, then have another go:'}</b></p><ul>${wrong.map(x => `<li>${x.q}<small>You said: ${x.a[picks[list.indexOf(x)][1]]} · <a href="${esc(UNITS + o.unit + '/' + x.p + '/#' + x.s)}" target="_blank">${esc(x.t)}</a></small></li>`).join('')}</ul>` : ''}
         <p class="n" role="status" id="tq-saved">${o.trial ? 'You are trying it out, so nothing is saved.' : 'Saving…'}</p><p style="margin:0"><button type="button" class="tq-b x" id="tq-go">${ok ? 'Carry on →' : 'Try again'}</button> ${ok ? '' : '<button type="button" class="tq-b g" id="tq-no">Not now</button>'}</p></div>`;
       box.querySelector('h2').focus({ preventScroll: true });
@@ -113,13 +117,13 @@
 
   const about = t => t.final ? 'Everything in the unit' : t.secs.length > 1 ? `Sections ${esc(t.secs[0].n)} to ${esc(t.secs[t.secs.length - 1].n)}` : `Section ${esc(t.secs[0].n)}`;
   // The card for the quiz that comes next. Buttons with data-tq start that quiz: the page wires them.
-  const next = (T, k, gives) => `<div class="tq"><p class="n">${T[k].final ? 'Final quiz' : 'Topic quiz ' + (k + 1) + ' of ' + T.length}</p><h2>${esc(T[k].name)}</h2><p>${about(T[k])}. ${ASK} questions, and you need ${PASS} right${gives ? ' to ' + gives : ''}. You can try as many times as you like, and the questions change.</p><button type="button" class="tq-b x" data-tq="${k}">Take the quiz →</button></div>`;
+  const next = (T, k, gives) => `<div class="tq"><p class="n">${TAG}${T[k].final ? 'Final quiz' : 'Topic quiz ' + (k + 1) + ' of ' + T.length}</p><h2>${esc(T[k].name)}</h2><p>${about(T[k])}. ${ASK} questions, and you need ${PASS} right${gives ? ' to ' + gives : ''}. You can try as many times as you like, and the questions change.</p><button type="button" class="tq-b x" data-tq="${k}">Take the rank quiz →</button></div>`;
   // Every quiz: passed ones can be taken again for 10 out of 10, later ones wait their turn (the teacher can open any).
   function list(T, R, n, o) {
     style();
     return `<ul class="tq-l">${T.map((t, k) => { const r = R[k], on = k < n, gold = on && r && r.best >= ASK;
       const say = on ? (r ? `Passed: ${r.best} out of ${ASK}` : 'Passed') : k === n ? (r ? `Best so far: ${r.best} out of ${ASK}` : 'Next') : 'Pass the one before it first';
-      return `<li class="${gold ? 'on gold' : on ? 'on' : ''}"><span class="d" aria-hidden="true">${gold ? '★' : k + 1}</span><span class="m"><b>${esc(t.name)}</b><small>${about(t)} · ${say}</small></span>${o.trial || k <= n && !gold ? `<button type="button" class="tq-b g" data-tq="${k}">${o.trial ? 'Try it' : on ? 'Go for 10' : 'Take the quiz'}</button>` : ''}</li>`; }).join('')}</ul>`;
+      return `<li class="${gold ? 'on gold' : on ? 'on' : ''}"><span class="d" aria-hidden="true">${gold ? '★' : k + 1}</span><span class="m"><b>${esc(t.name)}</b><small>${about(t)} · ${say}</small></span>${o.trial || k <= n && !gold ? `<button type="button" class="tq-b g" data-tq="${k}">${o.trial ? 'Try it' : on ? 'Go for 10' : 'Take the rank quiz'}</button>` : ''}</li>`; }).join('')}</ul>`;
   }
   // Teacher only: every question with its answers, the right one first.
   const all = T => T.filter(t => !t.final).map((t, k) => `<section class="bg-card tq"><p class="n">Topic quiz ${k + 1} · ${about(t)} · ${t.qs.length} questions</p><h2>${esc(t.name)}</h2><ol>${t.qs.map(q => `<li>${q.q}${q.x ? ' <b>(new)</b>' : ''}<small>✓ ${q.a[0]} · ✗ ${q.a.slice(1).join(' · ✗ ')}</small></li>`).join('')}</ol></section>`).join('');
