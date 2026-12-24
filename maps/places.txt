@@ -420,7 +420,7 @@ y11-ar 1-4.2 | Heracles tells off the crew for staying too long.
 
 = Mytilene | 39.110, 26.547 | Lesbos, Greece | town | 2
 ~ Lesbos Sappho
-y13-id-aristophanes 4-2.1 | Athens voted to kill all its men in 428 BCE, then changed its mind the next day.
+y13-id-aristophanes 4-2.1 | Athens voted to kill all its men in 427 BCE, then changed its mind the next day.
 y13-id-greece 4-5.18 | Pittacus overthrew the tyrant here.
 y13-uw 1-1.4 | The poet Sappho came from this island.
 
@@ -617,7 +617,7 @@ y13-ra 1-4.3 | An aqueduct 50 km long crosses the river here, on three rows of a
 ~ aqueduct Gardon
 
 = Baalbek | 34.007, 36.204 | Baalbek, Lebanon | holy | 1
-y13-ra 3-3.2 | The Romans built one of their biggest temples here, and a “small” one beside it that is as long as the Parthenon.
+y13-ra 3-3.2 | The Romans built one of their biggest temples here, and a “small” one beside it that is about as long as the Parthenon.
 ~ Heliopolis Temple of Bacchus Jupiter
 
 = Lepcis Magna | 32.638, 14.291 | near Al Khums, Libya | town | 1

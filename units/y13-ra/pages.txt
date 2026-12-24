@@ -325,7 +325,7 @@ q How does the sculptor make it look deep?
 q What did the signs do?
 ## Titus and his friends | 8
 p On the north side Titus stands in a chariot pulled by four horses, and Victory is holding a crown over his head. A goddess in a helmet leads the horses. Beside the chariot are a bare-chested young man and an older one in a toga, who probably stand for the Roman people and the Senate. The rods of the lictors make a pattern of slanting lines behind them.
-p Did a winged lady ride with Titus in 71 CE? No. So on one side of the passage we have a parade that somebody could have seen, and on the other we have gods in the same chariot as a man. In the Ara Pacis the gods had panels of their own. Eighty years later they have moved in with the emperor.
+p Did a winged lady ride with Titus in 71 CE? No. So on one side of the passage we have a parade that somebody could have seen, and on the other we have gods in the same chariot as a man. In the Ara Pacis the gods had panels of their own. Ninety years later they have moved in with the emperor.
 img commons:Arch Titus, relief triumph, Forum Romanum, Rome, Italy.jpg | Source C: Titus in his chariot, Arch of Titus.
 q Which figures in this panel are not real people?
 q What has changed since the Ara Pacis?
@@ -602,7 +602,7 @@ q What shape is the seating in a Roman theatre?
 q Why was the inscription in two languages?
 ## On top of Nero’s lake | 14
 p After the great fire of 64 CE Nero took a huge piece of the middle of Rome for his Golden House. It had vineyards, woods, a rotating dining room and a lake. In the middle of a city. People had lost their homes. In 68 Nero was dead, and in 69 there were four emperors one after another. Vespasian was the one left standing. He had no famous family, and he had to show that he wasn’t Nero.
-p So he drained the lake and gave the ground back to the people, with an amphitheatre on it. Work began in about 70–72 CE. An inscription that has been put back together from its nail holes seems to say that he paid for it from the spoils of war, which means Judaea. So this and the Arch of Titus tell you the same story: Jerusalem paid for both. Vespasian died in 79. Titus opened it in 80 with a hundred days of games, and Domitian finished it off.
+p So he drained the lake and gave the ground back to the people, with an amphitheatre on it. Work began in about 70–72 CE. An inscription that has been put back together from its nail holes seems to say that he paid for it from the spoils of war, which means Judaea. So this and the Arch of Titus both go back to the same war. Vespasian died in 79. Titus opened it in 80 with a hundred days of games, and Domitian finished it off.
 img commons:Colosseum-Rome-May-2009.jpg | Source A: The Colosseum, or Flavian Amphitheatre, Rome, opened in 80 CE.
 q What was on the site before?
 q Why was this site a clever choice?
@@ -623,7 +623,7 @@ q What do the columns on the outside do?
 q What was the velarium?
 ## Fifty thousand people, all leaving at once | 15
 p There were 80 entrances, 76 of them numbered, and your token told you which one to use. Behind them is a system of ring corridors & stairs that would get perhaps 50,000 people out quickly. If you have been to a rugby stadium, you have been in a Colosseum. The plan has hardly changed.
-p And you didn’t choose your seat. Senators were at the front, then the equestrians, then citizens, and at the very top the poor, slaves & women, a long way from the action. The emperor had his box on the short side where everybody could see him. So you looked at the show, and you also looked at the whole of Roman society, stacked in order.
+p And you didn’t choose your seat. Senators were at the front, then the equestrians, then citizens, and at the very top the poor, slaves & women, a long way from the action. The emperor had his box in the middle of one of the long sides, where everybody could see him. So you looked at the show, and you also looked at the whole of Roman society, stacked in order.
 img commons:Colosseum hypogeum.JPG | Source C: Inside the Colosseum. The arena floor has gone, so you can see the hypogeum underneath.
 q How did the building control crowds?
 q Who sat at the front, and who at the top?
@@ -787,7 +787,7 @@ q How does the sculptor show different textures?
 q What do the objects underneath mean?
 q Augustus also borrowed from the gods. What is different here?
 ## Philip has not slept | 9
-p Now jump fifty years. The 3rd century is a mess. In about fifty years there are more than twenty emperors, nearly all of them generals and nearly all of them murdered. Philip came from Arabia, which is now in Syria, and he ruled from 244 to 249. In 248 he gave a party for Rome’s thousandth birthday. The next year he was killed in battle against the next man.
+p Now jump fifty years. The 3rd century is a mess. In about fifty years there are more than twenty emperors, nearly all of them generals and nearly all of them murdered. Philip came from the Roman province of Arabia, from a town that is now in Syria, and he ruled from 244 to 249. In 248 he gave a party for Rome’s thousandth birthday. The next year he was killed in battle against the next man.
 p And here he is. His hair is cropped like a soldier’s and just scratched in, and he has stubble and a big nose & jaw. His forehead is folded into creases, his mouth is tight, and his eyes slide away to the side as if he has heard a noise. He wears a toga with a heavy flat band across the chest. There is no lion skin or Cupid, and nobody tells him that he is a god. The sculptor has caught an expression, something that would be gone in a second.
 img commons:Busto di filippo l'arabo, da castel porziano, inv. 2216, 01.JPG | Source B: Philip the Arab, 244–249 CE. Marble. Vatican Museums.
 q Describe three details of Philip’s face.

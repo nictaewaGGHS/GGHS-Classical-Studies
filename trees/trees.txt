@@ -746,7 +746,7 @@ y13-al 1-2.5
 = heracles-b | Heracles | 2.5 7 | Another son? | mortal
 : He was put forward as a king when he was about seventeen, and then murdered. Not everyone believes that he really was Alexander’s son.
 = alexander-iv | Alexander IV | 3.8 7 | Born a king | mortal
-: Born after his father’s death, and made king as a baby. Cassander had him and Roxane killed in about 310 BCE. That was the end of the family.
+: Born after his father’s death, and made king as a baby. Cassander had him and Roxane killed in about 310 BCE. After that, no son or brother of Alexander was ever king.
 ~ Cassander
 + herakles > amyntas | dash note=claimed
 + achilles > neoptolemus | dash note=claimed

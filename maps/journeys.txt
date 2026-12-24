@@ -183,7 +183,7 @@ y13-vi 2-4.8 | Venus brings him a shield that shows Rome’s future.
 y13-vi 3-4.7 | The war in Latium ends when he kills Turnus.
 
 @ alexander | Alexander the Great | y13-al
-: Alexander left Macedon when he was 22 and never went back. In eleven years his army marched as far as India.
+: Alexander left Macedon when he was 21 and never went back. In eleven years his army marched as far as India.
 : The line is a simple version of the route. The Alexander pages have closer maps.
 + Pella | at Pella
 y13-al 1-1.2 | Alexander becomes king and deals with his rivals before he does anything else.
