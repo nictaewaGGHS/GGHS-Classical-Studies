@@ -48,16 +48,16 @@ main{max-width:1200px}
 <div id="out"><p class="empty">Sign in with your teacher account.</p></div>
 </main>
 <script>window.SP_MYWORK = '../my-work/';</script>
-<script src="../courses.js?v=83"></script>
+<script src="../courses.js?v=84"></script>
 <script src="../olympian-wars/rules.js?v=12"></script><script src="../olympian-wars/art.js?v=1"></script><script src="../olympian-wars/settings.js?v=9"></script>
 <script src="resources.js?v=5"></script>
-<script src="classes.js?v=4"></script>
+<script src="classes.js?v=5"></script>
 <script src="../gadgets/kinds.js?v=2"></script>
-<script src="analytics.js?v=8"></script>
+<script src="analytics.js?v=9"></script>
 <script src="announcements.js?v=1"></script>
 <script src="feedback.js?v=1"></script>
 <script src="../stupid-pots/lms.js?v=15"></script>
-<script src="../units/y11-ss/game.js?v=20"></script>
+<script src="../units/y11-ss/game.js?v=21"></script>
 <script>
 (() => {
   const ALL = window.COURSES, $ = id => document.getElementById(id), out = $('out');
@@ -241,8 +241,8 @@ main{max-width:1200px}
           <div class="mk"><input placeholder="Mark" value="${esc(x.mark)}"><textarea placeholder="Comment">${esc(x.comment)}</textarea><button class="btn sv">Save</button></div><div class="msg st"></div></section>`; }
       out.innerHTML = `<section class="card"><h2>${esc(u.name)}: coursework</h2>
         <p class="msg">✓ = the student has sent that section’s answers (solid green once you’ve marked it); ✗ = not yet. Click a ✓ to read and mark the answers.</p>
-        ${ps.length ? `<div style="overflow-x:auto"><table class="grid pgrid"><tr><th>Student</th>${u.pages.map(pg => `<th title="${esc(pg.name)}">${esc(pg.name.split(' ')[0])}<br><span class="sm">${esc(pg.name.split(' ').slice(1).join(' '))}</span></th>`).join('')}<th>Sent</th></tr>
-          ${ps.map(e => `<tr><td>${esc(m[e])}</td>${u.pages.map(pg => cell(e, pg)).join('')}<td class="c"><b>${u.pages.filter(pg => got(e, pg).length).length} / ${u.pages.length}</b></td></tr>`).join('')}</table></div>` : '<p class="empty">No students yet.</p>'}
+        ${ps.length ? `<div style="overflow-x:auto"><table class="grid pgrid"><tr><th>Student</th>${askPages(u).map(pg => `<th title="${esc(pg.name)}">${esc(pg.name.split(' ')[0])}<br><span class="sm">${esc(pg.name.split(' ').slice(1).join(' '))}</span></th>`).join('')}<th>Sent</th></tr>
+          ${ps.map(e => `<tr><td>${esc(m[e])}</td>${askPages(u).map(pg => cell(e, pg)).join('')}<td class="c"><b>${askPages(u).filter(pg => got(e, pg).length).length} / ${askPages(u).length}</b></td></tr>`).join('')}</table></div>` : '<p class="empty">No students yet.</p>'}
       </section>${detail}`;
       out.querySelectorAll('.pgc').forEach(b => b.onclick = () => { openPg = { email: b.dataset.e, page: b.dataset.p }; draw(); const d = out.querySelector('section[data-row]'); if (d) d.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
       out.querySelectorAll('section[data-row]').forEach(c => { const st = c.querySelector('.st'); c.querySelector('.sv').onclick = async () => { st.textContent = 'Saving…';
@@ -298,13 +298,13 @@ main{max-width:1200px}
       if (!ps.length) { out.innerHTML = '<p class="empty">No student activity in ' + esc(C.year) + ' yet.</p>'; return; }
       // Columns grouped by set: Multiple choice, Drag and drop, each short answer, Doc.
       const cols = ss.map(S => (S.mcq ? [{ h: 'Multiple choice', f: p => best(all.filter(y => y.email === p.email && y.set === S.mcq.set)) }] : [])
-        .concat(S.option ? [{ h: 'Mini tasks', f: p => { const o = u.options.find(x => x.id === S.option), ids = (o.pages || []).map(x => x.id), n = new Set(D.subs.filter(x => x.email === p.email && ids.indexOf(x.page) >= 0).map(x => x.page)).size; return n ? n + ' / ' + ids.length : '–'; } }] : [])
+        .concat(S.option ? [{ h: 'Mini tasks', f: p => { const o = u.options.find(x => x.id === S.option), ids = askPages(o).map(x => x.id), n = new Set(D.subs.filter(x => x.email === p.email && ids.indexOf(x.page) >= 0).map(x => x.page)).size; return n ? n + ' / ' + ids.length : '–'; } }] : [])
         .concat(S.dnd ? [{ h: 'Drag and drop', f: p => best(all.filter(y => y.email === p.email && y.set === S.dnd.set)) }] : [])
         .concat(S.sa.map(q => ({ h: q.task, f: p => { const it = subs.filter(x => x.email === p.email && x.task === q.task); if (!it.length) return '–'; const l = it[it.length - 1]; return (l.marked ? '<span class="status s3">Marked</span>' : '<span class="status s2">Submitted</span>') + (l.self ? ` <span class="sm" title="${esc(l.self)}">self ${esc(String(l.self).split(':')[0])}</span>` : ''); } })))
         .concat(S.assess ? [{ h: 'Doc', f: p => docCell(docs.find(x => x.email === p.email && x.aid === S.assess)) }] : []));
       // Units with their own booklet pages: one column group for the pages sent.
       const heads = ss.map(S => S.name);
-      if (u.pages) { heads.unshift('Booklet pages'); cols.unshift([{ h: 'Pages sent', f: p => { const ids = u.pages.map(x => x.id), n = new Set(D.subs.filter(x => x.email === p.email && ids.indexOf(x.page) >= 0).map(x => x.page)).size; return n ? n + ' / ' + ids.length : '–'; } }]); }
+      if (u.pages) { heads.unshift('Booklet pages'); cols.unshift([{ h: 'Pages sent', f: p => { const ids = askPages(u).map(x => x.id), n = new Set(D.subs.filter(x => x.email === p.email && ids.indexOf(x.page) >= 0).map(x => x.page)).size; return n ? n + ' / ' + ids.length : '–'; } }]); }
       const multiH = multi || !!u.pages;
       out.innerHTML = `<section class="card"><h2>${esc(u.name)}: progress</h2><div style="overflow-x:auto"><table class="grid">` +
         (multiH ? `<tr><th></th>${heads.map((n, i) => `<th colspan="${cols[i].length}" style="text-align:center;border-left:3px solid #cf7a3c">${esc(n)}</th>`).join('')}</tr>` : '') +

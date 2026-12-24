@@ -133,6 +133,7 @@ button:focus-visible,a:focus-visible,.bin:focus-visible{outline:3px solid var(--
 .cklist li{display:flex;align-items:center;gap:10px;border:2px solid var(--line);border-radius:12px;padding:8px 12px;background:#fff;flex-wrap:wrap}
 .cklist li.here{border-color:var(--ink)}
 .cklist .ck{width:32px;height:32px;flex:0 0 32px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:#f8e4e1;color:var(--no)}
+.cklist .ck[aria-hidden]{background:none;color:var(--mute)}
 .cklist li.done .ck{background:var(--ok);color:#fff}
 .cklist a{font-weight:700;flex:1;color:var(--ink)}
 .cklist .cks{width:100%;padding-left:42px;font-size:14px;color:var(--mute)}

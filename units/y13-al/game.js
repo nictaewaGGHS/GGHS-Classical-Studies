@@ -1,7 +1,7 @@
 /* badge-game · Alexander the Great (Year 13, exam unit): "Too Close to the King". The shared part is units/badge-game.js (read its notes first).
    You start in the stable and get moved nearer to the king. seat = your place at his table (60 is by the door, 1 is next to him); r.d = seats
    nearer (+) or further away (-). gone = somebody who really was close to him and really did go at that point (they never come back), and
-   everybody moves up one. Full marks in a topic quiz lets you write the event up for your own history book (S.x), and it isn't quite what happened.
+   everybody moves up one. Full marks in a rank quiz lets you write the event up for your own history book (S.x), and it isn't quite what happened.
    Sacked cities, Gedrosia, Cleitus' killing and Hephaestion's death are never the joke. */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
   unit: 'y13-al', n: 30, name: 'Too Close to the King', unitName: 'Alexander the Great', yearName: 'Year 13 · Alexander the Great',
@@ -24,7 +24,7 @@
   },
   said: (S, p, o, r, st) => (st.went ? `There’s an empty chair where ${st.went} used to sit. Everybody moves up one. ` : '')
     + (st.seat < st.was ? `You’re now ${st.seat === 1 ? 'right next to the king' : `${st.seat} seats from the king`}.` : st.seat > st.was ? `You’ve got yourself moved back. You’re ${st.seat} seats from the king.` : `You’re still ${st.seat} seats from the king.`),
-  extra: { name: 'What you put in your book', locked: 'Everybody who meets Alexander writes a book about it. Get 10 out of 10 in this part’s topic quiz and you can write yours.', label: () => 'Write it in your book', text: S => S.x },
+  extra: { name: 'What you put in your book', locked: 'Everybody who meets Alexander writes a book about it. Get 10 out of 10 in this part’s rank quiz and you can write yours.', label: () => 'Write it in your book', text: S => S.x },
   stages: [
     { look: '0.1', t: 'Everybody’s writing a book', q: 'You’re shovelling. A man called Callisthenes is watching you. He’s the king’s official historian. He wants to know if anything heroic has happened in the stable today. The answer’s no. He’s got his pen out.',
       o: [{ t: 'Tell him the truth', r: [{ d: 0, s: '“Horse did a poo,” he writes. He looks at it for a while. He changes “horse” to “lion”.' }] },

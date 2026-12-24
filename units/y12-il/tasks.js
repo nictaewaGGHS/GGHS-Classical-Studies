@@ -17,7 +17,7 @@ courseUnit('y12-il', {
   pages: [
     { id: 'y12-il-0-1', url: '0-1/', name: "0.1 The Iliad in 52 Days" },
     { id: 'y12-il-0-2', url: '0-2/', name: "0.2 Context: Myth, History and the Homeric Question" },
-    { id: 'y12-il-0-3', url: '0-3/', name: "0.3 The Homeric Value System" },
+    { id: 'y12-il-0-3', url: '0-3/', name: "0.3 The Homeric Value System", read: 1 },
     { id: 'y12-il-1-0', url: '1-0/', name: "1.0 Mēnis: The Proem and the Wrath of Achilles" },
     { id: 'y12-il-1-1', url: '1-1/', name: "1.1 Timē: The Quarrel over Honour" },
     { id: 'y12-il-2-1', url: '2-1/', name: "2.1 Authority: Kings, Sceptres and Assemblies" },
@@ -35,7 +35,7 @@ courseUnit('y12-il', {
     { id: 'y12-il-8-1', url: '8-1/', name: "8.1 Wrath Unbound: Achilles beyond Humanity" },
     { id: 'y12-il-9-1', url: '9-1/', name: "9.1 Pity and Mortality: The Ransom of Hector" },
     { id: 'y12-il-10-1', url: '10-1/', name: "10.1 Women: Prizes, Weavers and Mourners" },
-    { id: 'y12-il-s-1', url: 's-1/', name: "S.1 Synthesis: The Values of the Iliad" },
+    { id: 'y12-il-s-1', url: 's-1/', name: "S.1 Synthesis: The Values of the Iliad", read: 1 },
     { id: 'y12-il-t0-1', url: 't0-1/', name: "T0.1 Two Works, Two Cultures" },
     { id: 'y12-il-t0-2', url: 't0-2/', name: "T0.2 How to Compare" },
     { id: 'y12-il-t0-3', url: 't0-3/', name: "T0.3 Two Story Maps" },

@@ -1,7 +1,7 @@
 /* badge-game · Virgil’s Aeneid (Year 13, optional extra): "Hold This a Minute". The shared part is units/badge-game.js (read its notes first).
    Virgil needs somebody in his poem to carry things, and it's you. Everybody hands you something and nobody comes back for it: the joke is
    pietas, which in this poem really is carrying. r.a = something new in your arms, r.o = something you get rid of (only if you've got it),
-   and the box of household gods is always there. Full marks in a topic quiz lets the gods in the box say something (S.x).
+   and the box of household gods is always there. Full marks in a rank quiz lets the gods in the box say something (S.x).
    Creusa, Dido's death, Palinurus, Marcellus, Pallas, Lausus, Camilla and Turnus' death are never the joke. */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
   unit: 'y13-vi', n: 25, name: 'Hold This a Minute', unitName: 'Virgil’s Aeneid', yearName: 'Year 13 · Virgil’s Aeneid',
@@ -27,7 +27,7 @@
   },
   said: (S, p, o, r, st) => (st.lost ? `You’ve got rid of ${st.lost}! ` : '') + (r.a ? `You’re now holding ${r.a}. ` : '')
     + `That’s ${st.things.length === 1 ? 'one thing' : st.things.length + ' things'} in your arms.`,
-  extra: { name: 'The gods in the box', locked: 'The small gods in the box have something to say about this. Get 10 out of 10 in this part’s topic quiz and you can lift the lid.', label: () => 'Lift the lid', text: S => S.x },
+  extra: { name: 'The gods in the box', locked: 'The small gods in the box have something to say about this. Get 10 out of 10 in this part’s rank quiz and you can lift the lid.', label: () => 'Lift the lid', text: S => S.x },
   stages: [
     { look: '0.1', t: 'He’s stuck on the first line', q: 'A thin man with ink on his nose is staring at you in the street. It’s Virgil. He’s writing a poem for the most powerful man in the world. He’s got a hero, a war and a goddess in a very bad mood. “You look strong,” he says. “Would you like to be in a poem?”',
       o: [{ t: 'Ask what you’d be doing', r: [{ s: '“Carrying,” he says. He writes it down. You feel a bit strange. There’s sand in your shoes, and you’re not in the street any more. You’re in Line 1. You should’ve asked what you’d be carrying.', a: 'Virgil’s spare pen' }] },

@@ -2,7 +2,7 @@
    Loads after courses.js and stupid-pots/lms.js.
    - Where they left off is the newest of: the last page opened on this device (SP.lastPage, kept by lms.js) and the last page
      they sent answers from (the 'portal' call, so it follows them to other computers).
-   - If that page's answers have been sent, the button goes to the next page not sent yet; at the end of a unit, to their next unit.
+   - If that page's answers have been sent, or it has no questions (read: 1), the button goes to the next page not sent yet; at the end of a unit, to their next unit.
    - Feedback is new until they have looked at it on this device (SP.isNew / SP.sawFeedback in lms.js), for up to 30 days. */
 (() => {
   const go = document.getElementById('lo-go'), fb = document.getElementById('lo-fb'), ROOT = window.SITE_ROOT, MW = 'my-work/', DAYS = 30;
@@ -29,9 +29,9 @@
     subs.forEach(x => { const r = all.find(a => a.p.id === String(x.page) && theirs(a, ch)); if (r) spots.push({ r, t: new Date(x.time).getTime() || 0 }); });
     if (!spots.length) return null;
     const { r, t } = spots.reduce((a, b) => b.t >= a.t ? b : a);
-    if (!sent.has(r.p.id)) return { url: r.url, big: r.p.name, small: name(r) + ' · ' + r.c.year, why: 'You had this page open on ' + day(t) + '.' };
+    if (!sent.has(r.p.id) && !r.p.read) return { url: r.url, big: r.p.name, small: name(r) + ' · ' + r.c.year, why: 'You had this page open on ' + day(t) + '.' };
     const next = all.find(a => a.u === r.u && a.o === r.o && a.i > r.i && !sent.has(a.p.id));
-    if (next) return { url: next.url, big: next.p.name, small: name(next) + ' · ' + next.c.year, why: 'This comes next. You’ve sent your answers for ' + r.p.name + '.' };
+    if (next) return { url: next.url, big: next.p.name, small: name(next) + ' · ' + next.c.year, why: r.p.read ? 'This comes next. Last time you were reading ' + r.p.name + '.' : 'This comes next. You’ve sent your answers for ' + r.p.name + '.' };
     // The end of this unit: on to the next one, with its End of unit page beside it.
     const done = 'You’ve reached the end of ' + name(r) + '.', e = endUrl(r.o || r.u), end = e && ROOT + e;
     const mine = myUnits(r.c, ch), after = mine.slice(mine.indexOf(r.u) + 1);

@@ -143,7 +143,7 @@ window.ClassTools = ({ out, esc, when, course, all, pages, tab, open }) => {
     const p = pickOf(C, u), opt = (u.options || []).find(o => o.id === ch[u.id]);
     const ids = unitAssess(u), docs = d.docs.filter(x => x.email === email && ids.indexOf(x.aid) >= 0);
     const sets = unitSetsAll(u), docName = aid => { const s = sets.find(x => x.assess === aid); return ids.length > 1 && s && s.name ? s.name : 'Assessment'; };
-    const pg = [].concat(u.pages || [], ...(u.options || []).filter(o => !opt || o === opt).map(o => o.pages || []));
+    const pg = [].concat(askPages(u), ...(u.options || []).filter(o => !opt || o === opt).map(askPages));
     const sent = pg.map(x => { const it = d.subs.filter(s => s.email === email && s.page === x.id), m = it.filter(s => s.mark || s.comment).pop(); return { pg: x, n: it.length, m }; }).filter(x => x.n);
     const extra = d.subs.filter(s => s.email === email && s.page === u.id && (s.mark || s.comment));
     // Which Docs this student should have: the topic they chose, or the unit's own.

@@ -1,6 +1,6 @@
 /* badge-game · Ovid (Year 13 Ideologies): "What Are You Now?". The shared part is units/badge-game.js (read its notes first).
    Every part changes you into something else, and it's usually your own fault. f = [shape for the picture, its colour, what you are].
-   Your eyebrows never change, like Lycaon's grey hairs, so somebody always knows it's you. Full marks in a topic quiz lets you try to say your name.
+   Your eyebrows never change, like Lycaon's grey hairs, so somebody always knows it's you. Full marks in a rank quiz lets you try to say your name.
    The women who are attacked in Ovid (Daphne, Io, Syrinx, Callisto, Europa, Medusa), Icarus, Pentheus and Erysichthon's daughter are never the joke. */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))((() => {
   const SAY = {
@@ -26,7 +26,7 @@
     step(st, S, p, o, r) { st.f = r.f; st.all.push(r.f[2]); if (p.x != null) st.said++; st.c = p.c; },
     said: (S, p, o, r) => `You are now ${r.f[2]}. You’ve still got your eyebrows.`,
     before: (S, c, st) => st.n ? `<p class="bg-msg">At the moment you are <b>${BG.esc(st.f[2])}</b>. That won’t help.</p>` : '',
-    extra: { name: 'You tried to say who you are', locked: 'You can’t get a word out yet. Get 10 out of 10 in this part’s topic quiz and you can try to tell somebody who you are.', label: () => 'Try to say your name', text: (S, p) => SAY[S.o[p.c].r[p.r].f[0]] + ' ' + S.x },
+    extra: { name: 'You tried to say who you are', locked: 'You can’t get a word out yet. Get 10 out of 10 in this part’s rank quiz and you can try to tell somebody who you are.', label: () => 'Try to say your name', text: (S, p) => SAY[S.o[p.c].r[p.r].f[0]] + ' ' + S.x },
     stages: [
       { look: '0.1', t: 'You said it out loud', q: 'You’re on a hill with your friends. Somebody’s talking about the gods. “Well, I’M not scared of them,” you say. It’s a clear blue day. There’s a very small rumble. Your friends all move over a bit.',
         o: [{ t: 'Say sorry to the sky', r: [{ f: ['frog', '#6f9a4a', 'a frog'], s: '“That’s all right,” says the sky. “It’s too late, though. We’d already pressed it.” You’re green. You jump, and you’re surprised by how good it is.' }] },

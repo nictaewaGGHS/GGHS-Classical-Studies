@@ -7,7 +7,7 @@
 # The v2 booklets have no photos or artworks; every visual in them is an organiser.
 
 @unit y11-cm | Creation Myths | Year 11 | AS 91917 Religious Studies 1.2 | y11/#t2/y11-cm/assessment
-@intro How the Greek and Norse narratives of creation, evil and cosmic conflict relate to their traditions: Hesiod’s Theogony, Prometheus and Pandora, and the Titans, then Snorri’s Edda, Loki and Baldur, and Ragnarok. These pages follow your two booklets section by section, with the same numbers. Read each part, answer the short questions as you go, and send your answers to your teacher. The organisers (thinking maps) are shown on each page, but you fill them in in your paper booklet. Your assessment writing stays in your Google Doc.
+@intro How the Greek and Norse narratives of creation, evil and cosmic conflict relate to their traditions: Hesiod’s Theogony, Prometheus and Pandora, and the Titans, then Snorri’s Edda, Loki and Baldur, and Ragnarok. These pages follow your two booklets section by section, with the same numbers. Read each part, answer the short questions as you go, and send your answers to your teacher. The organisers (thinking maps) are shown on each page, but you fill them in on paper, in your booklet. Your assessment writing stays in your Google Doc.
 @booklet Booklet 1: The Greek Tradition | Hesiod: creation, Prometheus and Pandora, cosmic conflict | 1.1-1.12
 @booklet Booklet 2: The Norse Tradition | The Edda: creation, Loki and Baldur, Ragnarok | 2.1-2.13
 # An End of unit page (end/): the student looks back at their work and reviews the unit. With this many sections, they say how sure they feel about each part below.

@@ -1,7 +1,7 @@
 /* badge-game · Argonautika (Year 11, exam unit): "I Was Definitely There". The shared part is units/badge-game.js (read its notes first).
    You rowed on the worst bench of the Argo, and now you tell the tale in the harbour bar. Three ways to tell each part: the truth, a
    stretch, or a whopper (k = the kleos it earns if they believe you). Results are [believed, caught]. A bigger lie is likelier to be
-   caught; full marks in the topic quiz give you a witness, who makes people likelier to believe you. "What's real" always gives the poem. */
+   caught; full marks in the rank quiz give you a witness, who makes people likelier to believe you. "What's real" always gives the poem. */
 (() => {
 const CHANCE = { 1: 1, 3: .65, 6: .4 }, WITNESS = .25;
 const witness = (S, c) => c.ten(S);
@@ -23,7 +23,7 @@ const witness = (S, c) => c.ten(S);
   start: () => ({ k: 0, caught: 0, nick: [], big: 0 }),
   roll: (S, i, c) => Math.random() < CHANCE[S.o[i].r[0].k] + (witness(S, c) ? WITNESS : 0) ? 0 : 1,
   step(st, S, p, o, r) { if (r.nick) { st.caught++; st.nick.push(r.nick); } else { st.k += r.k; if (r.k === 6) st.big++; } },
-  before: (S, c) => witness(S, c) ? '<div class="bg-why"><b>You have a witness.</b> You got 10 out of 10 in this part’s topic quiz. The person on the next stool says, “It’s true, I was there too,” whatever you say. People are more likely to believe you.</div>' : '<p class="bg-msg">Nobody here will back you up. Get 10 out of 10 in this part’s topic quiz before you choose, and you will have a witness.</p>',
+  before: (S, c) => witness(S, c) ? '<div class="bg-why"><b>You have a witness.</b> You got 10 out of 10 in this part’s rank quiz. The person on the next stool says, “It’s true, I was there too,” whatever you say. People are more likely to believe you.</div>' : '<p class="bg-msg">Nobody here will back you up. Get 10 out of 10 in this part’s rank quiz before you choose, and you will have a witness.</p>',
   said: (S, p, o, r) => r.nick ? `Caught! From now on they call you “${r.nick}”.` : `They believe you. +${r.k} kleos.`,
   stages: [
     { no: 1, t: 'The man with one shoe', look: '1.1', q: '“Start at the beginning,” says the barman. “How did this whole trip come about?” Everyone leans in.',

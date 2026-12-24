@@ -1,6 +1,6 @@
 /* badge-game · Deviance (Year 12): "The Witch's Apprentice". The shared part is units/badge-game.js (read its notes first).
    You learn a spell at every part. A spell goes right, or it goes wrong and leaves something odd on you for ever (fx; l = its name).
-   m = what your familiar, a rude weasel called Malcolm, has to say. Full marks in a topic quiz lets you practise the spell on Malcolm (S.x).
+   m = what your familiar, a rude weasel called Malcolm, has to say. Full marks in a rank quiz lets you practise the spell on Malcolm (S.x).
    Zoroastrians are never the joke, and nor is anybody who was harmed by a real curse or killing in the sources. */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
   unit: 'y12-dv', n: 18, name: 'The Witch’s Apprentice', unitName: 'Deviance', yearName: 'Year 12 · Belief Systems',
@@ -19,7 +19,7 @@
   start: () => ({ fx: [], ok: 0, mal: 0 }),
   step(st, S, p, o, r) { if (r.fx) st.fx.push([r.fx, r.l]); else st.ok++; if (p.x != null) st.mal++; st.c = p.c; },
   said: (S, p, o, r) => (r.l ? `You now have: ${r.l}. ` : `Spell learnt: ${S.sp}. `) + `Malcolm says: ${r.m}`,
-  extra: { name: 'You practised on Malcolm', locked: 'Malcolm won’t let you practise on him yet. Get 10 out of 10 in this part’s topic quiz.', label: () => 'Practise on Malcolm', text: S => S.x },
+  extra: { name: 'You practised on Malcolm', locked: 'Malcolm won’t let you practise on him yet. Get 10 out of 10 in this part’s rank quiz.', label: () => 'Practise on Malcolm', text: S => S.x },
   stages: [
     { sp: 'looking at people', look: '0', t: 'It’s official', q: 'The village has had a meeting. The baker, the priest and a man who shouts have decided what you are. They’ve got a word for it. They’d like you to sign something.',
       o: [{ t: 'Sign it', r: [{ s: 'You sign “A Witch”, with a little star over the i. The baker faints. You didn’t even do anything. This might be the easiest job you’ve ever had.', m: '“You’ve spelt it wrong.”' }] },

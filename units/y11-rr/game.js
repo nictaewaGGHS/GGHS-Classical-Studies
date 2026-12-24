@@ -1,6 +1,6 @@
 /* badge-game · Roman Religion (Year 11): "Dead Men's Sandals". The shared part is units/badge-game.js (read its notes first).
    You are promoted only when the person above you dies, and every choice finishes them off. Each one leaves a ghost: g = how cross
-   (1 to 3). Full marks in a topic quiz earns nine black beans, which settle that ghost for good (the Lemuria, section 7). */
+   (1 to 3). Full marks in a rank quiz earns nine black beans, which settle that ghost for good (the Lemuria, section 7). */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
   unit: 'y11-rr', n: 8, name: 'Dead Men’s Sandals', unitName: 'Roman Religion', yearName: 'Year 11 · Beliefs',
   lead: 'You sweep the temple. Everyone above you has a better job and better sandals. You can only move up when one of them dies, and they do keep dying. The trouble is, they don’t leave.',
@@ -18,7 +18,7 @@
   ],
   start: () => ({ ghosts: [] }),
   step(st, S, p, o, r) { st.ghosts.push({ who: S.who, g: r.g, quiet: p.x != null }); },
-  extra: { name: 'Nine black beans', locked: 'The ghost is still here. Get 10 out of 10 in this part’s topic quiz and you will get some beans.',
+  extra: { name: 'Nine black beans', locked: 'The ghost is still here. Get 10 out of 10 in this part’s rank quiz and you will get some beans.',
     label: S => `Throw nine beans at ${S.who}’s ghost`,
     text: S => S.x },
   said: (S, p, o, r) => `${S.who} is dead, and you are ${S.now}. The ghost is ${['', 'a bit huffy', 'cross', 'furious'][r.g]}.`,

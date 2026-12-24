@@ -1,6 +1,6 @@
 /* badge-game · Death of the Roman Republic (Year 12): "Who Do You Owe?". The shared part is units/badge-game.js (read its notes first).
    You climb by borrowing. Each choice adds somebody you owe (w, and a = sesterces), and the whole debt grows by INTEREST at every part.
-   Full marks in a topic quiz makes somebody owe YOU a favour (S.x), and each favour cancels one creditor when everyone collects at the end.
+   Full marks in a rank quiz makes somebody owe YOU a favour (S.x), and each favour cancels one creditor when everyone collects at the end.
    Women could not stand for office in Rome, so you run things from behind the people who can. */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
   unit: 'y12-dr', n: 21, name: 'Who Do You Owe?', unitName: 'Death of the Roman Republic', yearName: 'Year 12 · Death of the Roman Republic',
@@ -20,7 +20,7 @@
   start: () => ({ owe: [['Your aunt', 20]], debt: 20, fav: 0 }),
   step(st, S, p, o, r) { st.debt = Math.round(st.debt * 1.2 + r.a); st.owe.push([r.w, r.a]); if (p.x != null) st.fav++; st.c = p.c; },
   said: (S, p, o, r, st) => `You owe ${r.w} ${r.a ? r.a.toLocaleString('en-NZ') + ' sesterces' : 'a favour'}. With interest, your whole debt is ${st.debt.toLocaleString('en-NZ')}.`,
-  extra: { name: 'Somebody owes you', locked: 'You could get somebody to owe YOU one. Get 10 out of 10 in this part’s topic quiz.', label: () => 'Do somebody a favour', text: S => S.x },
+  extra: { name: 'Somebody owes you', locked: 'You could get somebody to owe YOU one. Get 10 out of 10 in this part’s rank quiz.', label: () => 'Do somebody a favour', text: S => S.x },
   stages: [
     { look: '1.1', t: 'A nice young man with ideas', q: 'Tiberius Gracchus wants to take the land that rich men have pinched and give it to the poor. The rich men have already built their tombs on it. Your stall’s right between the two sides. Who’s going to help you out this month?',
       o: [{ t: 'The nice young man', r: [{ w: 'the Gracchi', a: 50, s: 'He lends you the rent and makes you a speech. He’s very moving. A lot of men with broken-off chair legs come past later. You put the stall away early.' }] },

@@ -1,13 +1,13 @@
 /* badge-game · Creation Myths (Year 11): "Something Is Eating the Universe". The shared part is units/badge-game.js (read its notes first).
    You are a speck in the gap, and you are hungry. Every meal makes you bigger, but b = how much trouble it is inside you. When the
-   trouble in your belly goes over LIMIT, everything comes back up, last in first out, like Kronos (1.8). Full marks in a topic quiz lets you
+   trouble in your belly goes over LIMIT, everything comes back up, last in first out, like Kronos (1.8). Full marks in a rank quiz lets you
    chew a meal, which takes 2 off its trouble. pick.m = this meal was the one that brought it all up (fixed when you choose). */
 (() => {
 const LIMIT = 9;
 const trouble = st => st.belly.reduce((a, d) => a + (d.chewed ? Math.max(0, d.b - 2) : d.b), 0);
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
   unit: 'y11-cm', n: 25, name: 'Something Is Eating the Universe', unitName: 'Creation Myths', yearName: 'Year 11 · Beliefs',
-  lead: 'In the beginning there was a gap, and in the gap there was a speck. The speck was you, and you were starving. Every topic quiz you pass makes you bigger. Mind what you swallow: some of it kicks.',
+  lead: 'In the beginning there was a gap, and in the gap there was a speck. The speck was you, and you were starving. Every rank quiz you pass makes you bigger. Mind what you swallow: some of it kicks.',
   ranks: [
     ['A Speck', 'You are the smallest thing there is. To be fair, there isn’t much else yet.'],
     ['A Crumb', 'You could now be seen, if anybody had eyes.'],
@@ -26,7 +26,7 @@ const trouble = st => st.belly.reduce((a, d) => a + (d.chewed ? Math.max(0, d.b 
     const d = { n: r.n, b: r.b, chewed: p.x != null }; st.last = [];
     if (p.m) { st.last = [d].concat(st.belly.slice().reverse()); st.belly = []; st.up++; } else st.belly.push(d);
   },
-  extra: { name: 'You chewed', locked: 'You swallowed that whole. Get 10 out of 10 in this part’s topic quiz and you can go back and chew.',
+  extra: { name: 'You chewed', locked: 'You swallowed that whole. Get 10 out of 10 in this part’s rank quiz and you can go back and chew.',
     can: (S, p) => !p.m, label: (S, p) => `Chew it properly: ${S.o[p.c].r[0].n}`,
     text: (S, p) => ['Forty times, like your grandmother told you. It stops wriggling.', 'It says “ow”, and then something rude, and then nothing.', 'Much better. It settles down next to the others and they start a card game.', 'You find a bone. You find a sandal. You decide to stop looking.'][p.x % 4] },
   said: (S, p, o, r, st) => p.m ? 'Oh dear. It all comes back up, last thing first: ' + st.last.map(d => d.n).join(', ') + '. You are still just as big, but your belly is empty and everyone is staring.'

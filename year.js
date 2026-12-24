@@ -176,9 +176,9 @@
     const links = a => !a.length ? '' : `<p class="tklinks">${a.map(url => { const pg = u.pages.find(p => p.url === url); return `<button class="pglink" data-url="${esc(url)}">Read ${esc(pg.name)}</button>`; }).join('')}</p>`;
     const cols = a => `<div class="tkcols">${a.map((c, i) => `<section><h3>${G[i]}</h3>${c}</section>`).join('')}</div>`;
     const fold = (id, t, html) => `<details class="card tkfold" id="${id}"><summary>${t}</summary>${html}</details>`;
-    // draft: words Claude wrote that Nic has not checked yet; a note at the top says so until that line is taken out of tasks.js.
+    // draft: words Claude wrote that Nic has not checked yet; a note at the top says so until that line is taken out of tasks.js. Students only see that it hasn't been checked.
     return `<section class="card" id="c-task"><h2>The task${x.draft ? ' <span class="ph">Draft</span>' : ''}</h2>
-        ${x.draft ? `<div class="tkbox"><p><b>Draft for Nic to check.</b> ${esc(x.draft)}</p></div>` : ''}
+        ${!x.draft ? '' : SP.user && SP.user.teacher ? `<div class="tkbox"><p><b>Draft for Nic to check.</b> ${esc(x.draft)}</p></div>` : '<p class="msg">Your teacher hasn’t checked this yet.</p>'}
         <p class="msg">${esc(x.standard)} · ${esc(x.level)}</p>
         <p class="lede"><b>${esc(x.lead)}</b></p>${ps(x.task)}${x.exam ? `<p>${esc(x.exam)}</p>` : ''}
         ${x.ideas ? `<div class="tkbox"><h3>${esc(x.ideasName)}</h3>${ul(x.ideas)}</div>` : ''}${x.thinking ? `<div class="tkbox"><h3>${esc(x.thinkingName || 'Thinking sociologically')}</h3>${ps(x.thinking)}</div>` : ''}
@@ -302,7 +302,7 @@
   }
   const isClosed = id => !!(portal && (portal.closed || []).indexOf(id) >= 0);
   function hubHtml() {
-    const head = `<section class="card hub"><h2>Choose my units <span class="ph">Pilot</span></h2>
+    const head = `<section class="card hub"><h2>Choose my units</h2>
       <p>Some units are compulsory. An optional extra is there if you want it. For the others, pick the one you want: tap <b>Add</b>, or drag a card into <b>My year</b>. You can change your mind until your teacher closes the choice.</p>`;
     if (!SP.user) return head + '<p><b>Sign in to choose your units.</b></p><div class="gbtn"></div></section>';
     if (!portal) return head + '<p class="wait">Loading your choices…</p></section>';
@@ -344,7 +344,8 @@
   // Options units: which topic this student has (from the server), the part tabs, and the Choose your topic card.
   const chosen = u => portal && portal.choices && (u.options || []).find(o => o.id === portal.choices[u.id]);
   // part: 'content' (the topic site), 'assess' (mini task tracker + assignment Doc) or 'shared'.
-  const partOf = u => part[u.id] || 'content';
+  // The shared part shows only when the unit's tasks.js says sharedReady: true (it holds sample questions until then).
+  const partOf = u => { const o = chosen(u), p = part[u.id] || 'content'; return p === 'shared' && !u.sharedReady || p === 'assess' && !o ? 'content' : p; };
   const viewUnit = u => { if (!u.options || partOf(u) === 'shared') return u; const o = chosen(u); return o ? optionUnit(u, o) : null; };
   function pageTabs(u) {
     const p = part[u.id] === 'tasks' ? 'tasks' : 'content', b = (id, t) => `<button data-p="${id}" aria-selected="${p === id}">${t}</button>`;
@@ -357,7 +358,7 @@
   }
   function partTabs(u) {
     const o = chosen(u), p = partOf(u), b = (id, t) => `<button data-p="${id}" aria-selected="${p === id}">${t}</button>`;
-    return `<div class="tabs sm" id="ptabs">${o ? b('content', 'Content: ' + esc(o.name)) + b('assess', 'Assessment') : b('content', 'Choose your topic')}${b('shared', 'Shared part')}</div>`;
+    return `<div class="tabs sm" id="ptabs">${o ? b('content', 'Content: ' + esc(o.name)) + b('assess', 'Assessment') : b('content', 'Choose your topic')}${u.sharedReady ? b('shared', 'Shared part') : ''}</div>`;
   }
   // Assessment tab: every page of the topic site is a mini task (its thick description box).
   const miniSubs = p => ((portal && portal.subs) || []).filter(x => String(x.page) === p.id);
@@ -366,12 +367,12 @@
     if (!SP.user) return '<section class="card"><h2>Mini tasks</h2><p>Sign in to see your mini tasks.</p></section>';
     if (!portal) return '<section class="card"><h2>Mini tasks</h2><p class="wait">Loading your mini tasks…</p></section>';
     const st = p => { const it = miniSubs(p), l = it[it.length - 1], fb = it.filter(x => x.mark || x.comment).pop();
-      return fb ? { c: 'm3', t: fb.mark ? 'Mark: ' + fb.mark : 'Feedback' } : l ? { c: 'm2', t: 'Submitted ' + when(l.time) } : { c: 'm0', t: 'Not started' }; };
-    const done = ps.filter(p => miniSubs(p).length).length, marked = ps.filter(p => st(p).c === 'm3').length;
+      return p.read ? { c: 'm0', t: 'Just to read' } : fb ? { c: 'm3', t: fb.mark ? 'Mark: ' + fb.mark : 'Feedback' } : l ? { c: 'm2', t: 'Submitted ' + when(l.time) } : { c: 'm0', t: 'Not started' }; };
+    const ask = askPages(o), done = ask.filter(p => miniSubs(p).length).length, marked = ps.filter(p => st(p).c === 'm3').length;
     const groups = [...new Set(ps.map(p => p.path))];
     return `<section class="card" id="c-minis"><h2>Mini tasks: ${esc(o.siteName || o.name)}</h2>
-      <p>${o.miniNote ? esc(o.miniNote) : `Each page of ${esc(o.siteName || o.name)} has a thick description box at the bottom.`} You have submitted <b>${done} of ${ps.length}</b>${marked ? `, and <b>${marked}</b> have feedback` : ''}. Tap a page to open it in Content.</p>
-      <div class="mbar"><span style="width:${ps.length ? Math.round(100 * done / ps.length) : 0}%"></span></div>
+      <p>${o.miniNote ? esc(o.miniNote) : `Each page of ${esc(o.siteName || o.name)} has a thick description box at the bottom.`} You have submitted <b>${done} of ${ask.length}</b>${marked ? `, and <b>${marked}</b> have feedback` : ''}. Tap a page to open it in Content.</p>
+      <div class="mbar"><span style="width:${ask.length ? Math.round(100 * done / ask.length) : 0}%"></span></div>
       ${groups.map(g => `<div class="grp">${esc(g)}${o.paths && o.paths[g] ? ' · ' + esc(o.paths[g]) : ''}</div><div class="minis">${ps.filter(p => p.path === g).map(p => { const x = st(p); return `<button class="mini ${x.c}" data-url="${esc(p.url)}"><b>${esc(p.name)}</b><span>${esc(x.t)}</span></button>`; }).join('')}</div>`).join('')}
       <p class="msg" style="margin-top:12px">Your teacher’s comments are on <a href="${MW}#${v.id}">My work</a>.</p></section>`;
   }
@@ -388,7 +389,7 @@
           <div class="row"><button class="btn pick" data-o="${esc(o.id)}">Choose ${esc(o.name)}</button><a class="btn ghost" href="${esc(SITE_ROOT + o.site)}" target="_blank" rel="noopener">Look at ${esc(o.siteName || 'the site')}</a></div></div>`).join('')}</div>
         <div class="row"><span class="msg" id="cmsg"></span></div>`;
     return `<section class="card" id="c-choose"><h2>${esc(u.name)}: choose your topic <span class="ph">${esc(termLabel(u))}</span></h2>${body}
-      <p class="msg">Until you choose, you can still do the <b>Shared part</b> (the tab above).</p></section>`;
+      ${u.sharedReady ? '<p class="msg">Until you choose, you can still do the <b>Shared part</b> (the tab above).</p>' : ''}</section>`;
   }
   function wireChoose(u) {
     $('unit').querySelectorAll('.pick').forEach(b => b.onclick = async () => {

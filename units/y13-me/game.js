@@ -1,7 +1,7 @@
 /* badge-game · Medusa (Year 13): "Bad Hair Day". The shared part is units/badge-game.js (read its notes first).
    You touched something in a museum, and now every part of the story grows a new snake in your hair. Each result is one snake:
    sn = its name, sy = what it's like, w = what it says about a snake that's already there ({ name: line }, first match is used; ok lists the ones it gets on with).
-   Full marks in a topic quiz lets you look somebody in the eye, and they turn to stone. The picture changes with the style of the art.
+   Full marks in a rank quiz lets you look somebody in the eye, and they turn to stone. The picture changes with the style of the art.
    Medusa herself, what Poseidon and Athena did to her and her death are never the joke. */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
   unit: 'y13-me', n: 8, name: 'Bad Hair Day', unitName: 'Medusa', yearName: 'Year 13 · Medusa',
@@ -23,7 +23,7 @@
     st.sn.push([r.sn, r.sy]); if (p.x != null) st.stone.push(S.v); st.c = p.c;
   },
   said: (S, p, o, r, st) => `Your new snake is called ${r.sn}: ${r.sy}. ${st.say}`,
-  extra: { name: 'You looked somebody in the eye', locked: 'You’re keeping your eyes shut for now. Get 10 out of 10 in this part’s topic quiz if you want to look at somebody.', label: () => 'Look somebody in the eye', text: S => S.x },
+  extra: { name: 'You looked somebody in the eye', locked: 'You’re keeping your eyes shut for now. Get 10 out of 10 in this part’s rank quiz if you want to look at somebody.', label: () => 'Look somebody in the eye', text: S => S.x },
   stages: [
     { look: '1', v: 'the man from the council', t: 'There’s something in your hair', q: 'You’re looking in the mirror, and the mirror’s got a small crack in it. There’s one snake, right at the front. She’s looking at your bathroom as though she’s thinking of buying it. What do you do?',
       o: [{ t: 'Say good morning', r: [{ sn: 'Brenda', sy: 'she’d like to speak to the manager', s: '“Is it?” she says. She doesn’t like your curtains, your shampoo or your tone. She’ll be writing to somebody.' }] },

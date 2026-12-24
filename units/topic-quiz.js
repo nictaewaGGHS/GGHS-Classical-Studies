@@ -1,4 +1,4 @@
-/* Topic quizzes: the only way up a rank in every unit's badge system (Nic, 23 Dec 2026). Practice only, not a formal assessment.
+/* Rank quizzes: the only way up a rank in every unit's badge system (Nic, 23 Dec 2026). Practice only, not a formal assessment.
    A unit's sections are grouped into topics (units/<id>/quizzes.txt; build.py writes quizzes.json). One quiz for each step up the
    ladder, taken in order: 10 questions drawn from the topic, 8 right to pass, as many tries as they like. The last quiz is on the
    whole unit (@final). 10 out of 10 opens the story's extra (black beans, new armour...). Passed is passed: nothing is ever lost.
@@ -90,7 +90,7 @@
   function run(box, o) {
     style();
     const list = draw(o.unit, o.k, o.topic), picks = []; let at = 0;
-    const title = (o.topic.final ? 'Final quiz: ' : 'Topic quiz ' + (o.k + 1) + ': ') + o.topic.name;
+    const title = (o.topic.final ? 'Final quiz: ' : 'Rank quiz ' + (o.k + 1) + ': ') + o.topic.name;
     const ask = () => {
       const x = list[at];
       box.innerHTML = `<div class="tq"><p class="n">${TAG}${esc(title)} · question ${at + 1} of ${list.length}</p><div class="bar" aria-hidden="true"><i style="width:${at / list.length * 100}%"></i></div><p class="q" tabindex="-1">${x.q}</p><div class="o">${mix(x.a.map((t, i) => i)).map(i => `<button type="button" data-i="${i}">${x.a[i]}</button>`).join('')}</div></div>`;
@@ -117,7 +117,7 @@
 
   const about = t => t.final ? 'Everything in the unit' : t.secs.length > 1 ? `Sections ${esc(t.secs[0].n)} to ${esc(t.secs[t.secs.length - 1].n)}` : `Section ${esc(t.secs[0].n)}`;
   // The card for the quiz that comes next. Buttons with data-tq start that quiz: the page wires them.
-  const next = (T, k, gives) => `<div class="tq"><p class="n">${TAG}${T[k].final ? 'Final quiz' : 'Topic quiz ' + (k + 1) + ' of ' + T.length}</p><h2>${esc(T[k].name)}</h2><p>${about(T[k])}. ${ASK} questions, and you need ${PASS} right${gives ? ' to ' + gives : ''}. You can try as many times as you like, and the questions change.</p><button type="button" class="tq-b x" data-tq="${k}">Take the rank quiz →</button></div>`;
+  const next = (T, k, gives) => `<div class="tq"><p class="n">${TAG}${T[k].final ? 'The final one' : k + 1 + ' of ' + T.length}</p><h2>${esc(T[k].name)}</h2><p>${about(T[k])}. ${ASK} questions, and you need ${PASS} right${gives ? ' to ' + gives : ''}. You can try as many times as you like, and the questions change.</p><button type="button" class="tq-b x" data-tq="${k}">Take the rank quiz →</button></div>`;
   // Every quiz: passed ones can be taken again for 10 out of 10, later ones wait their turn (the teacher can open any).
   function list(T, R, n, o) {
     style();
@@ -126,11 +126,11 @@
       return `<li class="${gold ? 'on gold' : on ? 'on' : ''}"><span class="d" aria-hidden="true">${gold ? '★' : k + 1}</span><span class="m"><b>${esc(t.name)}</b><small>${about(t)} · ${say}</small></span>${o.trial || k <= n && !gold ? `<button type="button" class="tq-b g" data-tq="${k}">${o.trial ? 'Try it' : on ? 'Go for 10' : 'Take the rank quiz'}</button>` : ''}</li>`; }).join('')}</ul>`;
   }
   // Teacher only: every question with its answers, the right one first.
-  const all = T => T.filter(t => !t.final).map((t, k) => `<section class="bg-card tq"><p class="n">Topic quiz ${k + 1} · ${about(t)} · ${t.qs.length} questions</p><h2>${esc(t.name)}</h2><ol>${t.qs.map(q => `<li>${q.q}${q.x ? ' <b>(new)</b>' : ''}<small>✓ ${q.a[0]} · ✗ ${q.a.slice(1).join(' · ✗ ')}</small></li>`).join('')}</ol></section>`).join('');
+  const all = T => T.filter(t => !t.final).map((t, k) => `<section class="bg-card tq"><p class="n">Rank quiz ${k + 1} · ${about(t)} · ${t.qs.length} questions</p><h2>${esc(t.name)}</h2><ol>${t.qs.map(q => `<li>${q.q}${q.x ? ' <b>(new)</b>' : ''}<small>✓ ${q.a[0]} · ✗ ${q.a.slice(1).join(' · ✗ ')}</small></li>`).join('')}</ol></section>`).join('');
 
   // ---- certificates. c: { name, year, unit, game, rank, about, pic (svg), n, of, at }
   const day = t => { const d = t ? new Date(t) : new Date(); return isNaN(d) ? '' : d.toLocaleDateString('en-NZ', { day: 'numeric', month: 'long', year: 'numeric' }); };
-  const certHtml = c => `<div class="tq-cert"><p class="k">GGHS Classics · ${esc(c.year)}</p><p>This is to certify that</p><p class="who">${esc(c.name)}</p><p>has reached the rank of</p><p class="rk">${esc(c.rank)}</p><p class="ab">${esc(c.about)}</p><div class="pc" aria-hidden="true">${c.pic || ''}</div><p>${esc(c.unit)} · <i>${esc(c.game)}</i><br>${c.n === c.of ? `All ${c.of} topic quizzes passed` : `${c.n} of ${c.of} topic quizzes passed`}</p><div class="ft"><span>${esc(day(c.at))}</span><b></b><span>Teacher</span></div></div>`;
+  const certHtml = c => `<div class="tq-cert"><p class="k">GGHS Classics · ${esc(c.year)}</p><p>This is to certify that</p><p class="who">${esc(c.name)}</p><p>has reached the rank of</p><p class="rk">${esc(c.rank)}</p><p class="ab">${esc(c.about)}</p><div class="pc" aria-hidden="true">${c.pic || ''}</div><p>${esc(c.unit)} · <i>${esc(c.game)}</i><br>${c.n === c.of ? `All ${c.of} rank quizzes passed` : `${c.n} of ${c.of} rank quizzes passed`}</p><div class="ft"><span>${esc(day(c.at))}</span><b></b><span>Teacher</span></div></div>`;
   function certificate(c) {
     style(); const old = document.querySelector('.tq-over'); if (old) old.remove();
     const back = document.activeElement, d = document.createElement('div'); d.className = 'tq-over'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-label', 'Certificate');

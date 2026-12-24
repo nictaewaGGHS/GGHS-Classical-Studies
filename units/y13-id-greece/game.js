@@ -1,6 +1,6 @@
 /* badge-game · Ancient Greece (Year 13 Ideologies): "Application Refused". The shared part is units/badge-game.js (read its notes first).
    You've been trying to become a citizen since the Bronze Age, on the same form. Every part fills in one more box: S.box = the question on the
-   form, r.a = what ends up written there. S.no = why this age says no (a real reason, or a joke on a real one). Full marks in a topic quiz
+   form, r.a = what ends up written there. S.no = why this age says no (a real reason, or a joke on a real one). Full marks in a rank quiz
    lets you have a chat with the clerk (S.x), who can't go home until your form is finished. Helots, slaves and the women of Corinth are never the joke. */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
   unit: 'y13-id-greece', n: 56, name: 'Application Refused', unitName: 'Ancient Greece', yearName: 'Year 13 · Ideologies',
@@ -20,7 +20,7 @@
   step(st, S, p, o, r) { st.form.push([S.box, r.a]); st.no.push(S.no); if (p.x != null) st.chats++; st.c = p.c; },
   said: (S, p, o, r) => `“${S.box}” now says: ${r.a}. REFUSED: ${S.no}.`,
   before: (S, c, st) => `<p class="bg-msg">The box on the form says: <b>${BG.esc(S.box)}</b></p>`,
-  extra: { name: 'A chat with the clerk', locked: 'The clerk’s on her break. Get 10 out of 10 in this part’s topic quiz and she might have a minute.', label: () => 'Have a chat with the clerk', text: S => S.x },
+  extra: { name: 'A chat with the clerk', locked: 'The clerk’s on her break. Get 10 out of 10 in this part’s rank quiz and she might have a minute.', label: () => 'Have a chat with the clerk', text: S => S.x },
   stages: [
     { look: '1.1', box: 'Name', no: 'nobody can read this', t: 'One form', q: 'It’s Crete, about 1700 BCE. There’s a big palace with a bull painted on every wall, and there’s one small desk. “Fill this in,” says the clerk. It’s in a very nice script with a lot of little pictures. You’ve got no idea what any of it says.',
       o: [{ t: 'Copy the pictures', r: [{ a: 'Cup, Cup, Hand, Fish', s: 'You do your best. She looks at it. “It’s lovely to meet you, Cup Cup Hand Fish,” she says. You’ve been called that in the files ever since.' }] },

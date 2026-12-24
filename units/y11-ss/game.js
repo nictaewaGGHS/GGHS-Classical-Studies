@@ -1,8 +1,8 @@
 /* Spartan Society (Year 11): "With It or On It", the Spartan mother game. Dec 2026.
-   The student is a Spartan mother with one son. Fourteen stages, from birth to battle, two for each topic quiz. At each stage:
+   The student is a Spartan mother with one son. Fourteen stages, from birth to battle, two for each rank quiz. At each stage:
    two bare choices (with no hint of which is Spartan) > a teasing comment > the coin of fate, 50/50, glory or shame > one of that
    side's fates at random, with its points and the true story behind it. Two separate bars, Glory and Shame, each with its own levels.
-   Each topic quiz passed (8 out of 10: units/topic-quiz.js, quizzes.txt) opens two stages. That is the only way on (Nic, 23 Dec 2026).
+   Each rank quiz passed (8 out of 10: units/topic-quiz.js, quizzes.txt) opens two stages. That is the only way on (Nic, 23 Dec 2026).
    Material and sources: /mnt/project-files/spartan-mother/plutarch-list.md in the Claude project (52 things from Plutarch and others).
    Saved: on this device, and on the server ('sparta' and 'spartasave' in server/Code.gs) once it has them. The first result saved is final.
    Pages: mother/ (the game), sparta/ (the class page: most glory on top, most shame below). The teacher page also loads this file, for
@@ -468,7 +468,7 @@
       + STAGES.map((S, i) => `<section class="sg-card"><p class="eyebrow">${i + 1} · ${esc(S.age)}</p><h2>${esc(S.title)}</h2><p>${f(S.ask)}</p>${['a', 'b'].map(k => `<div class="sg-res" style="border-color:#d9c9b0;margin-top:12px"><h3>${esc(S[k].t)} <span class="sg-msg">${k === 'a' ? '(the Spartan choice)' : ''}</span></h3><p style="margin:0"><i>${f(S[k].tease)}</i></p>${fates(S[k].g, 'gl')}${fates(S[k].s, 'dn')}</div>`).join('')}<div class="sg-nb"><span>${pic('nosy', 52)}</span><span>${f(S.next)}</span></div><div class="sg-why"><b>What the Spartans really did:</b> ${f(S.why)} <small>(${esc(S.src)})</small></div></section>`).join('')
       + Object.values(ENDS).map(E => `<section class="sg-card"><p class="eyebrow">Ending</p><h2>${esc(E.name)}</h2><p>${f(E.text)}</p><p class="sg-msg">${f(E.next)}</p><div class="sg-why"><b>What the Spartans really did:</b> ${f(E.why)} <small>(${esc(E.src)})</small></div></section>`).join('');
   }
-  // ---- topic quizzes: seven, and each one passed opens two choices
+  // ---- rank quizzes: seven, and each one passed opens two choices
   const TQ = window.TQ, QUIZZES = 7;
   let topics = null, topicErr = '', res = [], passed = 0, quiz = -1;
   const nextCard = () => passed >= QUIZZES ? '' : `<section class="sg-card" style="border:3px solid #cf7a3c">${topics ? TQ.next(topics, passed, passed ? 'open two more choices' : 'have a son') : esc(topicErr || 'Loading the quizzes…')}</section>`;
@@ -601,8 +601,8 @@
   // There this file is loaded with data-live, so it only registers this and draws nothing itself.
   let asked = '';
   const standing = j => {
-    real = read(); const n = Math.min(QUIZZES, TQ.passed(TQ.results(UNIT, j))), q = { k: 'Topic quizzes', v: n + ' of ' + QUIZZES };
-    if (!real) return [{ k: 'My Spartan baby', v: n ? 'waiting for you to name him' : 'not born yet: pass the first topic quiz' }, q];
+    real = read(); const n = Math.min(QUIZZES, TQ.passed(TQ.results(UNIT, j))), q = { k: 'Rank quizzes', v: n + ' of ' + QUIZZES };
+    if (!real) return [{ k: 'My Spartan baby', v: n ? 'waiting for you to name him' : 'not born yet: pass the first rank quiz' }, q];
     const t = tally(real.picks);
     return [{ k: 'My Spartan baby', v: real.son + ', son of ' + real.mother }, q, { k: KLEOS, v: t.g + ', ' + t.gl }, { k: ATIMIA, v: t.s + ', ' + t.sl }];
   };

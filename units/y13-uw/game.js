@@ -1,7 +1,7 @@
 /* badge-game · The Underworld through Time (Year 13): "Lost Property". The shared part is units/badge-game.js (read its notes first).
    You run the lost property desk of the underworld, from Homer to now. k = a thing that ends up on your shelf (THINGS below).
    The twist: things kept in Greece get asked for in Rome, in Dante and today (ask on a stage; got / none = what happens). So what you kept decides what lasts,
-   which is the unit's question. Full marks in a topic quiz lets you look in the glove box.
+   which is the unit's question. Full marks in a rank quiz lets you look in the glove box.
    Eurydice, Proserpina, Ino and the wood of the suicides are never joked about, and are left out of the story. */
 (() => {
 const THINGS = { coin: 'a wet coin', cake: 'a honey cake', oar: 'an oar', chain: 'a very big dog chain', skin: 'a lion skin', bough: 'a golden bough', snake: 'a spare snake', sign: 'a sign about hope' };
@@ -26,7 +26,7 @@ const THINGS = { coin: 'a wet coin', cake: 'a honey cake', oar: 'an oar', chain:
     if (r.k && !st.shelf.includes(r.k)) st.shelf.push(r.k);
   },
   said: (S, p, o, r, st) => (S.ask ? (st.hit ? S.got : S.none) + ' ' : '') + (r.k ? `On the shelf: ${THINGS[r.k]}.` : S.ask ? '' : 'Nothing new goes on the shelf.'),
-  extra: { name: 'You looked in the glove box', locked: 'There’s a box under the counter marked GLOVES. Get 10 out of 10 in this part’s topic quiz and you can look in it.', label: () => 'Look in the glove box', text: S => S.x },
+  extra: { name: 'You looked in the glove box', locked: 'There’s a box under the counter marked GLOVES. Get 10 out of 10 in this part’s rank quiz and you can look in it.', label: () => 'Look in the glove box', text: S => S.x },
   stages: [
     { look: '1.1', t: 'Your first customer', q: 'It’s your first morning, or possibly your first night. A small man floats up to the desk. He says he’s lost something and he can’t remember what. He thinks it might have been his name. He’s dripping on your ledger.',
       o: [{ t: 'Ask him to describe it', r: [{ k: 'coin', s: '“It was short,” he says. “My mother used to shout it.” You go through all the names you know. It takes four hours. It’s Kevin. He’s so pleased that he spits out a coin and gives it to you.' }, { s: '“It was short,” he says. “My mother used to shout it.” Then he forgets what you’re both talking about, and tells you what a nice stool you’ve got. He’s back at the end of the queue by lunchtime.' }] },

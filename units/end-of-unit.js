@@ -19,8 +19,9 @@
   const mine = p => ((portal && portal.subs) || []).filter(x => String(x.page) === p && x.task === (UP.task || 'Page answers'));
   const said = x => (x.mark ? 'Mark: ' + x.mark : '') + (x.mark && x.comment ? '\n' : '') + (x.comment || '');
   function results(s) {
-    const n = s.pages.filter(p => mine(p.id).length).length, all = s.pages.length, done = s.pages.filter(p => p.quiz && best(p.id) !== null);
-    const out = [s.part ? s.short : '', !SP.user ? '' : !portal ? 'Checking…' : portal.error ? '' : all === 1 ? (n ? '✓ Answers sent' : 'Answers not sent') : (n === all ? '✓ ' : '') + n + ' of ' + all + ' pages sent'];
+    const ask = s.pages.filter(p => !p.read), n = ask.filter(p => mine(p.id).length).length, all = ask.length,   // read: a page with no questions
+      done = s.pages.filter(p => p.quiz && best(p.id) !== null);
+    const out = [s.part ? s.short : '', !SP.user || !all ? '' : !portal ? 'Checking…' : portal.error ? '' : all === 1 ? (n ? '✓ Answers sent' : 'Answers not sent') : (n === all ? '✓ ' : '') + n + ' of ' + all + ' pages sent'];
     if (done.length) out.push((done.length > 1 ? 'Best quiz scores: ' : 'Best quiz score: ') + done.reduce((a, p) => a + best(p.id), 0) + ' of ' + done.reduce((a, p) => a + p.quiz, 0));
     return out.filter(Boolean).join(' · ');
   }

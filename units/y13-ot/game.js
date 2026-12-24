@@ -1,6 +1,6 @@
 /* badge-game · Odyssey through Time (Year 13): "Mind the Crew". The shared part is units/badge-game.js (read its notes first).
    You look after the crew list on the way home from Troy. m = men lost (a minus number brings some back), w = where they went.
-   Full marks in a topic quiz lets you row back for one, and it's always the same man (Perimedes, a real crewman in Homer).
+   Full marks in a rank quiz lets you row back for one, and it's always the same man (Perimedes, a real crewman in Homer).
    Sad scenes (Odysseus' mother, Argos the dog, the slave girls) are never joked about. The Doc opens the last part. */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
   unit: 'y13-ot', n: 34, name: 'Mind the Crew', unitName: 'Odyssey through Time', yearName: 'Year 13 · Odyssey through Time',
@@ -23,7 +23,7 @@
     if (p.x != null) { st.back++; st.men = Math.min(600, st.men + 1); } st.c = p.c;
   },
   said: (S, p, o, r, st) => (st.lost > 0 ? `You cross ${st.lost} ${st.lost === 1 ? 'man' : 'men'} off the list.` : st.lost < 0 ? `${-st.lost} men go back on the list.` : 'You count them twice. Nobody’s missing.') + ` That leaves ${st.men}.`,
-  extra: { name: 'You rowed back for one', locked: 'You could row back for somebody. Get 10 out of 10 in this part’s topic quiz and there’ll be time.', label: () => 'Row back for one', text: S => S.x },
+  extra: { name: 'You rowed back for one', locked: 'You could row back for somebody. Get 10 out of 10 in this part’s rank quiz and there’ll be time.', label: () => 'Row back for one', text: S => S.x },
   stages: [
     { look: '0.2', t: 'Has everyone been to the toilet?', q: 'You’re leaving Troy. Six hundred men have each brought “one small thing” home from the war. The ships are very low in the water. One man has a door.',
       o: [{ t: 'Make them leave the big things', r: [{ m: 0, s: 'There’s a lot of sulking. The beach is covered in furniture. The man with the door has gone very quiet, and he walks like somebody with a door up his shirt.' }, { m: 12, w: 'stayed on the beach with their furniture', s: 'Twelve of them won’t leave it. They’ve put the chairs in a ring and lit a fire. They look very happy, actually.' }] },

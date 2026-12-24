@@ -1,6 +1,6 @@
 /* badge-game · Greek Religion (Year 12): "The Goat Who Lived". The shared part is units/badge-game.js (read its notes first).
    You are a goat in the queue for the altar. d = how many animals join (+) or leave (-) the queue in front of you. When nobody is left in
-   front you are at the knife, and something stupid saves you (ESCAPES, in order). Full marks in a topic quiz lets you give a god a present
+   front you are at the knife, and something stupid saves you (ESCAPES, in order). Full marks in a rank quiz lets you give a god a present
    (do ut des), and the god gives something back. Erigone and Persephone are never joked about. */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))((() => {
   const ESCAPES = [
@@ -12,7 +12,7 @@
   ];
   return {
     unit: 'y12-gr', n: 11, name: 'The Goat Who Lived', unitName: 'Greek Religion', yearName: 'Year 12 · Belief Systems',
-    lead: 'You’re a goat. You’re in a queue outside a temple. You thought the queue was for food, and in a way it is. Every topic quiz you pass gets you further from the knife. Usually.',
+    lead: 'You’re a goat. You’re in a queue outside a temple. You thought the queue was for food, and in a way it is. Every rank quiz you pass gets you further from the knife. Usually.',
     ranks: [
       ['Lunch', 'You’ve been given a lovely wreath. You haven’t asked why.'],
       ['Goat with Questions', 'Nobody ever comes back from the front of the queue.'],
@@ -30,7 +30,7 @@
       if (p.x != null) st.gifts++; st.c = p.c;
     },
     said: (S, p, o, r, st) => (st.last ? st.last + ' ' : '') + (st.q === 1 ? 'The queue shuffles forward. There’s one animal in front of you.' : `The queue shuffles forward. There are ${st.q} animals in front of you.`),
-    extra: { name: 'Do ut des', locked: 'Do ut des: I give so that you might give. Get 10 out of 10 in this part’s topic quiz and you can give a god something.', label: S => `Give ${S.god} a present`, text: S => S.x },
+    extra: { name: 'Do ut des', locked: 'Do ut des: I give so that you might give. Get 10 out of 10 in this part’s rank quiz and you can give a god something.', label: S => `Give ${S.god} a present`, text: S => S.x },
     stages: [
       { god: 'Zeus', look: '0', t: 'The queue', q: 'It’s a nice morning and you’re wearing flowers. A cow comes past, going the other way, very fast. What do you do?',
         o: [{ t: 'Ask her what’s at the front', r: [{ d: 1, s: '“A party!” she shouts over her shoulder. She doesn’t stop. A pig hears the word “party” and pushes in ahead of you.' }] },

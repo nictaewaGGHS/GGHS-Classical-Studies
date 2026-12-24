@@ -14,9 +14,9 @@ courseUnit('y13-ot', {
   practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
   endpage: true,   // the unit has an End of unit page (end/), shown on the teacher page under Analytics
   pages: [
-    { id: 'y13-ot-0-1', url: '0-1/', name: "0.1 Overview" },
+    { id: 'y13-ot-0-1', url: '0-1/', name: "0.1 Overview", read: 1 },
     { id: 'y13-ot-0-2', url: '0-2/', name: "0.2 The Story of Troy" },
-    { id: 'y13-ot-0-6', url: '0-6/', name: "0.6 Influence: Three Later Works" },
+    { id: 'y13-ot-0-6', url: '0-6/', name: "0.6 Influence: Three Later Works", read: 1 },
     { id: 'y13-ot-1-1', url: '1-1/', name: "1.1 The Proem" },
     { id: 'y13-ot-1-1i', url: '1-1i/', name: "1.1i Influences: The Proem" },
     { id: 'y13-ot-1-2', url: '1-2/', name: "1.2 Book 1: The Gods and Athena's Visit" },
@@ -25,12 +25,12 @@ courseUnit('y13-ot', {
     { id: 'y13-ot-1-3i', url: '1-3i/', name: "1.3i Influences: Telemachus Holds Assembly" },
     { id: 'y13-ot-1-4', url: '1-4/', name: "1.4 Books 3 & 4: Pylos and Sparta" },
     { id: 'y13-ot-1-4i', url: '1-4i/', name: "1.4i Influences: Pylos and Sparta" },
-    { id: 'y13-ot-1-p', url: '1-p/', name: "1.P Plot and Plan" },
+    { id: 'y13-ot-1-p', url: '1-p/', name: "1.P Plot and Plan", read: 1 },
     { id: 'y13-ot-2-1', url: '2-1/', name: "2.1 Book 5: Kalypso" },
     { id: 'y13-ot-2-1i', url: '2-1i/', name: "2.1i Influences: Kalypso" },
     { id: 'y13-ot-2-2', url: '2-2/', name: "2.2 Books 6–8: Phaeacia" },
     { id: 'y13-ot-2-2i', url: '2-2i/', name: "2.2i Influences: Phaeacia" },
-    { id: 'y13-ot-2-p', url: '2-p/', name: "2.P Plot and Plan" },
+    { id: 'y13-ot-2-p', url: '2-p/', name: "2.P Plot and Plan", read: 1 },
     { id: 'y13-ot-3-1', url: '3-1/', name: "3.1 Book 9: Cicones, Lotus-Eaters and the Cyclops" },
     { id: 'y13-ot-3-1i', url: '3-1i/', name: "3.1i Influences: Cicones, Lotus-Eaters and the Cyclops" },
     { id: 'y13-ot-3-2', url: '3-2/', name: "3.2 Book 10: Aeolus, Laestrygonians, Circe" },
@@ -39,15 +39,15 @@ courseUnit('y13-ot', {
     { id: 'y13-ot-3-3i', url: '3-3i/', name: "3.3i Influences: The Underworld" },
     { id: 'y13-ot-3-4', url: '3-4/', name: "3.4 Book 12: Sirens, Scylla and the Sacred Cattle" },
     { id: 'y13-ot-3-4i', url: '3-4i/', name: "3.4i Influences: Sirens, Scylla and the Sacred Cattle" },
-    { id: 'y13-ot-3-p', url: '3-p/', name: "3.P Plot and Plan" },
+    { id: 'y13-ot-3-p', url: '3-p/', name: "3.P Plot and Plan", read: 1 },
     { id: 'y13-ot-4-1', url: '4-1/', name: "4.1 Books 13–16: Nostos" },
     { id: 'y13-ot-4-1i', url: '4-1i/', name: "4.1i Influences: Nostos" },
     { id: 'y13-ot-4-2', url: '4-2/', name: "4.2 Books 17–20: Anticipation" },
     { id: 'y13-ot-4-2i', url: '4-2i/', name: "4.2i Influences: Anticipation" },
     { id: 'y13-ot-4-3', url: '4-3/', name: "4.3 Books 21–24: Justice" },
     { id: 'y13-ot-4-3i', url: '4-3i/', name: "4.3i Influences: Justice" },
-    { id: 'y13-ot-4-4', url: '4-4/', name: "4.4 The Whole Story: Three Later Works" },
-    { id: 'y13-ot-4-p', url: '4-p/', name: "4.P Plot and Plan" }
+    { id: 'y13-ot-4-4', url: '4-4/', name: "4.4 The Whole Story: Three Later Works", read: 1 },
+    { id: 'y13-ot-4-p', url: '4-p/', name: "4.P Plot and Plan", read: 1 }
   ],
   // Assessment: one Doc with tabs, the same way as Years 11 and 12. The new Doc id keeps any Doc made from the old placeholder template as it was.
   sets: [{ id: 's1', name: 'Assessment', about: '', assess: 'y13-ot2', mcq: null, sa: [], dnd: null }],

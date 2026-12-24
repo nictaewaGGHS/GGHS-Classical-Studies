@@ -1,7 +1,7 @@
-/* The badge system for a unit: ranks, a badge for every topic quiz, and a story that moves on as quizzes are passed. Dec 2026.
+/* The badge system for a unit: ranks, a badge for every rank quiz, and a story that moves on as quizzes are passed. Dec 2026.
    This file is the part every unit shares. Each unit's own story is units/<id>/game.js, which ends with a call to badgeGame({...}).
    tools/unit-pages/build.py loads both on every page of the unit (the strip above the title) and builds <unit>/rank/ (the full page).
-   One way up only (Nic, 23 Dec 2026): each rank after the first is a topic quiz passed with 8 out of 10 (units/topic-quiz.js, and the unit's
+   One way up only (Nic, 23 Dec 2026): each rank after the first is a rank quiz passed with 8 out of 10 (units/topic-quiz.js, and the unit's
    quizzes.txt, which must make exactly one quiz for each step). Sending pages, self-checks, assessment Docs and marks don't count here.
    Story choices are saved on this device only (localStorage, per student) and are final. Only the teacher gets Try it and the list of
    every choice, so students can't rehearse. The page never hints which choice is best.
@@ -67,7 +67,7 @@
     const rankOf = (st, c) => c.passed;
     const quizName = k => ((window.UP && UP.topics) || (topics || []).map(t => t.name))[k] || '';
     const nextLine = (c, picks) => { const i = picks.length; if (i < K && isOpen(i, c)) return 'You have a choice to make.';
-      if (c.passed < top) return 'Next: ' + (c.passed === top - 1 && !(topics && !topics[top - 1].final) ? 'the final rank quiz' : 'rank quiz ' + (c.passed + 1)) + (quizName(c.passed) ? ', ' + quizName(c.passed) : '') + '.';
+      if (c.passed < top) return ('Next: ' + (c.passed === top - 1 && !(topics && !topics[top - 1].final) ? 'the final rank quiz' : 'rank quiz ' + (c.passed + 1)) + (quizName(c.passed) ? ', ' + quizName(c.passed) : '')).replace(/([^?!.])$/, '$1.');
       return 'You are at the very top.'; };
     const pct = r => Math.round(100 * r / top);
 
@@ -76,7 +76,7 @@
       for (let k = 1; k <= now; k++) { const x = c.res[k - 1] || {}; out.push({ name: TQ.name(), year: G.yearName.split(' · ')[0], unit: G.unitName, game: G.name, rank: R[k][0], about: R[k][1], n: k, of: top, at: x.at, pic: G.pic(replay(picks.slice(0, need.filter(q => q <= k).length)), 210) }); }
       return out; };
     const GG = window.GAMES = window.GAMES || {};
-    GG[G.unit + '-rank'] = { live: j => { const c = score(j), st = replay(load()); return [{ k: 'Rank', v: R[rankOf(st, c)][0] }, { k: 'Topic quizzes', v: c.passed + ' of ' + top }].concat(G.live ? G.live(st) : []); }, certs: j => certs(score(j), load()) };
+    GG[G.unit + '-rank'] = { live: j => { const c = score(j), st = replay(load()); return [{ k: 'Rank', v: R[rankOf(st, c)][0] }, { k: 'Rank quizzes', v: c.passed + ' of ' + top }].concat(G.live ? G.live(st) : []); }, certs: j => certs(score(j), load()) };
     if (LIVE) return;
     if (!$('bg-css')) { const s = document.createElement('style'); s.id = 'bg-css'; s.textContent = css; document.head.appendChild(s); }
 
@@ -86,7 +86,7 @@
       const on = window.SP && SP.user, ok = on && portal, c = ok ? ctx() : null, picks = ok ? load() : [], st = replay(picks), r = ok ? rankOf(st, c) : 0;
       const say = !on ? 'Sign in with your school Google account to see your rank.' : err ? 'Couldn’t load your rank just now: ' + err : !ok ? 'Loading your rank…' : nextLine(c, picks);
       const wait = ok && picks.length < K && isOpen(picks.length, c);
-      el.innerHTML = `<span class="p" aria-hidden="true">${G.pic(st, 58)}</span><span class="w"><b>${esc(ok ? R[r][0] : G.name)}</b>${ok ? ` · ${c.passed} of ${top} topic quizzes passed` : ' · a game for this unit'}<br><span style="font-size:15px">${esc(say)}</span>`
+      el.innerHTML = `<span class="p" aria-hidden="true">${G.pic(st, 58)}</span><span class="w"><b>${esc(ok ? R[r][0] : G.name)}</b>${ok ? ` · ${c.passed} of ${top} rank quizzes passed` : ' · a game for this unit'}<br><span style="font-size:15px">${esc(say)}</span>`
         + `<span class="bg-bar" style="display:block" aria-hidden="true"><i style="width:${ok ? pct(r) : 0}%"></i></span></span><a href="${root}rank/">${wait ? 'Choose →' : ok && c.passed < top ? 'Take the rank quiz →' : 'My rank →'}</a>`;
     }
 
@@ -125,9 +125,9 @@
         act = `<section class="bg-card act bg-pop"><p class="eyebrow">Part ${i + 1} of ${K}</p><h2 id="bg-q" tabindex="-1">${esc(S.t)}</h2><p style="font-size:20px">${esc(S.q)}</p>${G.before ? G.before(S, c, st) : ''}<div class="bg-opts">${order(S).map(k => `<button type="button" data-o="${k}">${esc(S.o[k].t)}</button>`).join('')}</div><p class="bg-msg" style="margin-top:10px">Once you choose, you can’t take it back.</p></section>`; }
       else if (c.passed < top) act = `<section class="bg-card act">${TQ.next(topics, c.passed, 'become <b>' + esc(R[c.passed + 1][0]) + '</b>')}</section>`;
       else { const E = G.end(st, c); act = `<section class="bg-card act"><p class="eyebrow">The end</p><h2 id="bg-q" tabindex="-1">${esc(E.t)}</h2><p style="font-size:20px">${esc(E.s)}</p>${E.why ? `<div class="bg-why"><b>What’s real:</b> ${esc(E.why)}</div>` : ''}</section>`; }
-      box.innerHTML = (trial ? `<section class="bg-card"><h2>Try it</h2><p>You are signed in as the teacher, so everything is open and nothing is saved. Students pass one topic quiz at a time to go up a rank and move the story on.</p><p style="margin:0"><button type="button" class="bg-go g" id="bg-again">Start again</button> <button type="button" class="bg-go g" id="bg-all">See every choice</button> <button type="button" class="bg-go g" id="bg-allq">See every quiz question</button></p></section>` : '')
+      box.innerHTML = (trial ? `<section class="bg-card"><h2>Try it</h2><p>You are signed in as the teacher, so everything is open and nothing is saved. Students pass one rank quiz at a time to go up a rank and move the story on.</p><p style="margin:0"><button type="button" class="bg-go g" id="bg-again">Start again</button> <button type="button" class="bg-go g" id="bg-all">See every choice</button> <button type="button" class="bg-go g" id="bg-allq">See every quiz question</button></p></section>` : '')
         + act
-        + `<section class="bg-card"><div class="bg-now"><div class="bg-pic">${G.pic(st, 210)}</div><div><h2>${esc(R[r][0])}</h2><p>${esc(R[r][1])}</p><p style="margin:0"><b>${c.passed}</b> of ${top} topic quizzes passed</p><div class="bg-bar"><i style="width:${pct(r)}%"></i></div>${r ? `<p style="margin:12px 0 0"><button type="button" class="bg-go g" data-cert="${r}">Print my rank certificate</button> <a href="${UNITS}../certificates/">My Hall of Certificates</a></p>` : ''}</div></div>${G.panel ? G.panel(st) : ''}</section>`
+        + `<section class="bg-card"><div class="bg-now"><div class="bg-pic">${G.pic(st, 210)}</div><div><h2>${esc(R[r][0])}</h2><p>${esc(R[r][1])}</p><p style="margin:0"><b>${c.passed}</b> of ${top} rank quizzes passed</p><div class="bg-bar"><i style="width:${pct(r)}%"></i></div>${r ? `<p style="margin:12px 0 0"><button type="button" class="bg-go g" data-cert="${r}">Print my rank certificate</button> <a href="${UNITS}../certificates/">My Hall of Certificates</a></p>` : ''}</div></div>${G.panel ? G.panel(st) : ''}</section>`
         + `<section class="bg-card" id="bg-quizzes"><h2>My badges</h2><p class="bg-msg">One for every rank quiz you pass. Get 10 out of 10 and it turns gold${X ? ', and something extra opens in the story' : ''}.</p>${TQ.list(topics, c.res, trial ? 0 : c.passed, { trial: !!trial })}</section>`
         + (picks.length && fresh < 0 ? `<section class="bg-card"><h2>The story so far</h2>${picks.map((p, k) => `<details class="bg-log"${X && p.x == null && extraOpen(k, c) && (!X.can || X.can(G.stages[k], p)) ? ' open' : ''}><summary><b>${k + 1}. ${esc(G.stages[k].t)}</b></summary>${result(k, picks, c, false)}</details>`).reverse().join('')}</section>` : '')
         + `<section class="bg-card"><h2>The ladder</h2><ol class="bg-lad">${R.map((x, k) => `<li class="${k <= r ? 'on' : ''}${k === r ? ' now' : ''}"><div><b>${esc(x[0])}</b><p>${esc(x[1])}</p></div>${k && k <= r ? `<span><button type="button" class="bg-go g" data-cert="${k}">Certificate</button></span>` : k ? `<span>Rank quiz ${k}</span>` : ''}</li>`).join('')}</ol></section>`

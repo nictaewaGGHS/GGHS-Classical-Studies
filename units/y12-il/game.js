@@ -1,6 +1,6 @@
 /* badge-game · Iliad (Year 12): "Glory or Home?". The shared part is units/badge-game.js (read its notes first).
    You're nobody, at Troy. g = lines you get in the poem, y = years added to or taken off your life. You can't have both: that is Achilles'
-   choice (Iliad 9). Full marks in a topic quiz lets you pick up a bit of armour (loot; S.x says whose it was). Hector's family, Patroclus' death,
+   choice (Iliad 9). Full marks in a rank quiz lets you pick up a bit of armour (loot; S.x says whose it was). Hector's family, Patroclus' death,
    Priam and the captive women are never joked about. */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
   unit: 'y12-il', n: 35, name: 'Glory or Home?', unitName: 'Iliad vs Troy', yearName: 'Year 12 · Homeric Epic',
@@ -20,7 +20,7 @@
   start: () => ({ g: 0, y: 50, loot: [] }),
   step(st, S, p, o, r) { st.g += r.g || 0; st.y = Math.max(1, Math.min(90, st.y + r.y)); if (p.x != null) st.loot.push(S.loot); st.c = p.c; },
   said: (S, p, o, r) => [r.g ? `${r.g} line${r.g > 1 ? 's' : ''} in the poem.` : 'You’re not in the poem for this.', r.y > 0 ? `${r.y} more years to live.` : r.y < 0 ? `${-r.y} years off your life.` : ''].filter(Boolean).join(' '),
-  extra: { name: 'New armour', locked: 'There’s something shiny lying here. Get 10 out of 10 in this part’s topic quiz and you can have it.', label: S => `Pick it up: ${S.loot}`, text: S => S.x },
+  extra: { name: 'New armour', locked: 'There’s something shiny lying here. Get 10 out of 10 in this part’s rank quiz and you can have it.', label: S => `Pick it up: ${S.loot}`, text: S => S.x },
   stages: [
     { loot: 'one sandal', look: '0.2', t: 'You’ve arrived', q: 'There are a thousand ships on this beach and nobody’s expecting you. A man with a clipboard asks what you’re here for.',
       o: [{ t: '“Undying glory”', r: [{ g: 2, y: -4, s: 'He writes it down. “Dying glory,” he says. “Front row. Mind the arrows.”' }] },

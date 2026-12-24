@@ -68,7 +68,7 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
     const u = us.find(x => x.id === unitId) || us[0], real = got[u.id], any = !!real && real.reflections.length + real.reviews.length > 0;
     const demo = sample === null ? !any : sample, P = secs[u.id], d = !P ? null : demo ? made(u) : real;
     const R = d ? d.reflections.filter(x => !x.test) : [], V = d ? d.reviews.filter(x => !x.test) : [], tests = d ? d.reflections.concat(d.reviews).filter(x => x.test).length : 0;
-    const sentN = x => demo ? x.sent : u.pages.filter(p => subs().some(s => String(s.email).toLowerCase() === x.email && s.page === p.id)).length;
+    const sentN = x => demo ? x.sent : askPages(u).filter(p => subs().some(s => String(s.email).toLowerCase() === x.email && s.page === p.id)).length;
     let h = top + `<h3>End of unit: ${esc(u.name)}</h3>
       ${us.length > 1 ? `<div class="row">${us.map(x => `<button class="btn ${x === u ? 'alt' : 'ghost'} s" data-unit="${x.id}">${esc(x.name)}</button>`).join('')}</div>` : ''}
       <p>${d ? `<b>${R.length}</b> reflection${R.length === 1 ? '' : 's'} and <b>${V.length}</b> unit review${V.length === 1 ? '' : 's'} sent.` : esc(err[u.id] || 'Loading…')} <a href="../${esc(endUrl(u))}" target="_blank">Open the students’ page</a></p>
@@ -87,7 +87,7 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
         <h3>What dragged, or lost them</h3>${said('dragged')}<h3>One thing to change for next year</h3>${said('change')}</section>
       <section class="card"><h2>Each student’s reflection</h2><p class="msg">Click a name to read it. Students know you can see their name here.</p>
         ${d.reflections.slice().sort((a, b) => a.name.localeCompare(b.name)).map(x => { const low = P.filter(p => x.sure[p.id] && x.sure[p.id] < 3);
-          return `<details class="an-st"><summary><b>${esc(x.name)}</b>${x.test ? ' (you, test)' : ''} <span>· ${sentN(x)} of ${u.pages.length} sections sent${low.length ? ' · less sure about ' + low.map(p => esc(p.part ? p.name : p.short)).join(', ') : ''}</span></summary><dl>
+          return `<details class="an-st"><summary><b>${esc(x.name)}</b>${x.test ? ' (you, test)' : ''} <span>· ${sentN(x)} of ${askPages(u).length} sections sent${low.length ? ' · less sure about ' + low.map(p => esc(p.part ? p.name : p.short)).join(', ') : ''}</span></summary><dl>
             <dt>How sure they feel</dt><dd>${P.map(p => esc(p.name) + ': ' + (RATE[x.sure[p.id] - 1] || 'no answer')).join('\n')}</dd>
             ${[['Proudest of', x.proud], ['Feedback they got, and what they did with it', x.feedback], ['One thing they’ll do differently next', x.goal]].map(([t, v]) => `<dt>${t}</dt><dd>${v ? esc(v) : '<span class="msg">Left blank</span>'}</dd>`).join('')}
             ${x.updated ? `<dt>Sent</dt><dd>${esc(when(x.updated))}</dd>` : ''}</dl></details>`; }).join('') || '<p class="empty">No reflections yet.</p>'}</section>`;
@@ -199,7 +199,7 @@ window.AnalyticsTools = ({ out, esc, when, course, subs, here, data, track, samp
     let h = head(B, 'section by section', 'Where the whole class drops off, and which questions to go over again.');
     const count = pg => g.who.filter(p => B.sent(p.email, pg)).length, here1 = g.due.length && g.due.length < g.pages.length ? g.due.length : -1;
     h += `<section class="card"><h2>Sections sent</h2><div class="row" style="margin:0 0 12px"><label for="an-u"><b>Unit</b></label><select id="an-u" style="font:17px Arial;padding:8px;max-width:100%">${gs.map(x => `<option value="${esc(x.id)}"${x === g ? ' selected' : ''}>${esc(x.name)}</option>`).join('')}</select><span class="msg">${plural(g.who.length, 'student')}</span></div>
-      ${g.pages.map((pg, i) => (i === here1 ? '<div class="an-line">The class is up to here</div>' : '') + `<div class="an-sec"><span>${esc(pg.name)}</span>${meter(count(pg), g.who.length)}<b>${count(pg)} of ${g.who.length}</b></div>`).join('')}</section>
+      ${g.pages.map((pg, i) => pg.read ? '' : (i === here1 ? '<div class="an-line">The class is up to here</div>' : '') + `<div class="an-sec"><span>${esc(pg.name)}</span>${meter(count(pg), g.who.length)}<b>${count(pg)} of ${g.who.length}</b></div>`).join('')}</section>
       <div id="an-qs">${g.practice ? '<section class="card"><p class="msg">Loading the questions…</p></section>' : ''}</div>`;
     out.innerHTML = h; wire(B);
     out.querySelector('#an-u').onchange = e => { secId = e.target.value; draw(); };

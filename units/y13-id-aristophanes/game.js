@@ -1,6 +1,6 @@
 /* badge-game · Aristophanes (Year 13 Ideologies): "Back Row of the Chorus". The shared part is units/badge-game.js (read its notes first).
    You start as the back end of a frog. Every show, the crowd throws something at you (v = what, kept for ever), and you may upset somebody powerful:
-   e = [name, how cross out of 3]. l = laughs. Full marks in a topic quiz lets you write a joke of your own (S.x).
+   e = [name, how cross out of 3]. l = laughs. Full marks in a rank quiz lets you write a joke of your own (S.x).
    No sex jokes (Lysistrata here is the treasury, not the strike), and the starving Megarian and his daughters are never joked about. */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
   unit: 'y13-id-aristophanes', n: 25, name: 'Back Row of the Chorus', unitName: 'Aristophanes', yearName: 'Year 13 · Ideologies',
@@ -22,7 +22,7 @@
     if (p.x != null) { st.own++; st.laugh += 1; } st.c = p.c; st.last = r;
   },
   said: (S, p, o, r, st) => (r.v ? `Somebody throws ${r.v} at you. You keep it. ` : 'Nobody throws anything. You feel a bit left out. ') + (r.e ? `${r.e[0]} ${(st.cross[r.e[0]] || 0) >= 4 ? 'is so cross that he’s gone quiet.' : 'didn’t laugh.'}` : ''),
-  extra: { name: 'The joke you wrote', locked: 'You haven’t got time to write jokes yet. Get 10 out of 10 in this part’s topic quiz and you can put one in.', label: () => 'Put one of your own jokes in', text: S => S.x },
+  extra: { name: 'The joke you wrote', locked: 'You haven’t got time to write jokes yet. Get 10 out of 10 in this part’s rank quiz and you can put one in.', label: () => 'Put one of your own jokes in', text: S => S.x },
   stages: [
     { look: '0.1', t: 'You’ve got the part!', q: 'It’s your first day. There’s a frog suit that takes two people. A big man called Philon’s already in the front half. He says it’s all about trust. He says he’s had beans.',
       o: [{ t: 'Get in', r: [{ l: 2, v: 'an onion', s: 'You go left. Philon goes right. The frog gets longer and longer, and then it goes PING. You’re both upside down, and the back’s now the front. It’s the biggest laugh of the night.' }] },

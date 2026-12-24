@@ -11,7 +11,7 @@
 <div id="out"><p class="empty">Sign in with your school account to see your work.</p></div>
 </main>
 <script>window.SP_MYWORK = './';</script>
-<script src="../courses.js?v=83"></script>
+<script src="../courses.js?v=84"></script>
 <script src="../stupid-pots/lms.js?v=15"></script>
 <script>
 (() => {
@@ -87,10 +87,10 @@
     const best = set => { const m = mcq.filter(x => x.set === set); return m.length ? Math.max(...m.map(x => x.score)) + ' / ' + m[0].total : '<span class="wait">Not done yet</span>'; };
     const saSt = t => { const it = subs.filter(x => x.task === t); return !it.length ? '<span class="wait">Not done yet</span>' : it.some(x => x.mark || x.comment) ? '<span class="status s3">Marked</span>' : '<span class="status s2">Submitted</span>'; };
     const opt = (u.options || []).find(x => x.id === (data.choices || {})[u.id]);
-    const pagesRow = u.pages ? `<tr><td>${multi ? 'Booklet' : ''}</td><td>Booklet pages</td><td>${u.pages.filter(p => data.subs.some(x => String(x.page) === p.id)).length} of ${u.pages.length} sent</td></tr>` : '';
+    const pagesRow = u.pages ? `<tr><td>${multi ? 'Booklet' : ''}</td><td>Booklet pages</td><td>${askPages(u).filter(p => data.subs.some(x => String(x.page) === p.id)).length} of ${askPages(u).length} sent</td></tr>` : '';
     const progressHtml = `<section class="card"><h2>${esc(u.name)}: my progress</h2><table><tr><th>${multi ? 'Set' : ''}</th><th>Activity</th><th>Status</th></tr>` + pagesRow +
       ss.map(S => [].concat(S.mcq ? [['Multiple choice', best(S.mcq.set)]] : [], S.dnd ? [['Drag and drop', best(S.dnd.set)]] : [], S.sa.map(q => [q.task, saSt(q.task)]),
-        S.option && opt ? [['Mini tasks', (() => { const n = (opt.pages || []).filter(p => data.subs.some(x => String(x.page) === p.id)).length; return n + ' of ' + (opt.pages || []).length + ' submitted'; })()]] : [],
+        S.option && opt ? [['Mini tasks', (() => { const ps = askPages(opt), n = ps.filter(p => data.subs.some(x => String(x.page) === p.id)).length; return n + ' of ' + ps.length + ' submitted'; })()]] : [],
         S.assess ? [['Assessment Doc', status(data.docs[S.assess])]] : []).map((r, i) => `<tr><td>${i === 0 && multi ? esc(S.name) : ''}</td><td>${esc(r[0])}</td><td>${r[1]}</td></tr>`).join('')).join('') + '</table></section>';
     const V = { grid: 'Progress', work: 'Work', assess: 'Assessment' };
     out.innerHTML = `<div class="tabs sm" id="mviews">${Object.keys(V).map(k => `<button data-v="${k}" aria-selected="${k === mview}">${V[k]}</button>`).join('')}</div>` +

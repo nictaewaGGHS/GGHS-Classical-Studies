@@ -1,7 +1,7 @@
 /* badge-game · Plato (Year 13 Ideologies): "Out of the Cave". The shared part is units/badge-game.js (read its notes first).
    You climb out a bit at every part, and every time you go back down and tell the others. What they end up believing is b (it's always wrong, or nothing).
    k: 'r' = you gave them a reason, 'p' = you persuaded them; f = how many of the thirty believe you this time.
-   Full marks in a topic quiz brings up the small one at the end of the row, who only asks questions (S.x). Slavery and Socrates' death are never the joke. */
+   Full marks in a rank quiz brings up the small one at the end of the row, who only asks questions (S.x). Slavery and Socrates' death are never the joke. */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
   unit: 'y13-id-plato', n: 20, name: 'Out of the Cave', unitName: 'Plato', yearName: 'Year 13 · Ideologies',
   lead: 'You live in a cave. There are thirty of you in a row, tied to a bench, watching shadows on a wall. It’s quite good. You’ve never missed an episode. Then one day your rope snaps, and you make the mistake of turning round.',
@@ -19,7 +19,7 @@
   start: () => ({ up: 0, b: [], fans: 0, r: 0, p: 0, small: 0 }),
   step(st, S, p, o, r) { st.up++; st.fans = r.f; st[o.k]++; if (r.b) st.b.push(r.b); if (p.x != null) st.small++; st.c = p.c; },
   said: (S, p, o, r) => `Down in the cave, ${r.f ? `${r.f} out of thirty believe you.` : 'nobody believes you.'}${r.b ? ` What they believe is this: ${r.b}.` : ''}`,
-  extra: { name: 'The small one at the end', locked: 'There’s a small one at the end of the row, and she’s trying to catch your eye. Get 10 out of 10 in this part’s topic quiz to go and see her.', label: () => 'Go and see the small one at the end', text: S => S.x },
+  extra: { name: 'The small one at the end', locked: 'There’s a small one at the end of the row, and she’s trying to catch your eye. Get 10 out of 10 in this part’s rank quiz to go and see her.', label: () => 'Go and see the small one at the end', text: S => S.x },
   stages: [
     { look: '0.1', t: 'You turned round', q: 'Your rope’s snapped. You’ve looked behind you. There’s a fire back there, and people are holding things up in front of it. The shadows aren’t real! You’ve been in love with a jug! You’re dying to tell somebody. They’re all watching the horse.',
       o: [{ t: 'Tell them how it works', k: 'r', r: [{ f: 0, s: 'You explain about the fire, the wall and the jug. You use your hands. “Your hands are in front of the horse,” says somebody.' }, { f: 0, b: 'you’ve had a bang on the head', s: 'You explain it twice. They’re very kind about it. Somebody pats your arm, or they pat where they think your arm is. They’ve never looked.' }] },

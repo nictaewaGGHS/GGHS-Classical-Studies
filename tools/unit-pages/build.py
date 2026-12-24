@@ -13,15 +13,15 @@ A unit with a quizzes.txt (see units/y11-rr/quizzes.txt) gets topic quizzes, the
 import hashlib, html, json, random, re, subprocess, sys, unicodedata
 from pathlib import Path
 
-V = 17  # bump to refresh unit-pages.css / unit-pages.js in browsers
-EV = 3   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
+V = 18  # bump to refresh unit-pages.css / unit-pages.js in browsers
+EV = 4   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
 JV = 5   # bump to refresh jar/jar.js and .css (Ask the Thing in the Jar; also in year.js)
 MINIGAMES = False  # the @minigame buttons on section pages. Off since 23 Dec 2026, when the games moved to the Games page (games/); True and a rebuild brings them back
-GV = 20  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
+GV = 21  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
 NV = 4   # bump to refresh units/my-notes.js and .css (the My notes box; also in stupid-pots/lms.js)
-BV = 3   # bump to refresh units/badge-game.js, the shared part of the badge systems (also in y11/, y12/, y13/ and certificates/index.html)
+BV = 4   # bump to refresh units/badge-game.js, the shared part of the badge systems (also in y11/, y12/, y13/ and certificates/index.html)
 MV = 2   # bump to refresh units/map-pops.js and units/<id>/map-pops.js (the pop-ups on map pictures, see map-pops.py)
-QV = 2   # bump to refresh units/topic-quiz.js (also in y11/, y12/, y13/ and certificates/index.html, y11-rs/dignitas and y11-ss/mother)
+QV = 3   # bump to refresh units/topic-quiz.js (also in y11/, y12/, y13/ and certificates/index.html, y11-rs/dignitas and y11-ss/mother)
 
 
 def esc(s):
@@ -227,7 +227,7 @@ def topic_box(unit, s):
         return ''
     ranks = unit['ranks']
     more = f' Then there is one more rank quiz, the final one: {esc(T[-1]["name"])}. It makes you <b>{esc(ranks[-1])}</b>.' if T[-1].get('final') and k == len(T) - 2 else ''
-    return (f'<section class="focus" id="topicquiz"><p class="ak"><span class="qtag">★ Rank quiz</span> Topic quiz {k + 1} of {len(T)}</p><h3>{esc(T[k]["name"])}</h3>'
+    return (f'<section class="focus" id="topicquiz"><p class="ak"><span class="qtag">★ Rank quiz</span> {k + 1} of {len(T)}</p><h3>{esc(T[k]["name"])}</h3>'
             f'<p>You have reached the end of this topic. This quiz counts: get 8 out of 10 to pass and become <b>{esc(ranks[k])}</b>.{more}</p>'
             f'<p><a class="btn alt" href="../{unit["gamepage"]}/">Go to the rank quiz</a></p></section>')
 
@@ -520,8 +520,8 @@ class Page:
         body = (f'<img src="../img/{esc(img)}" alt="{esc(plain(name))}: {esc(plain(how))}">' if img else f'<p>{inline(how)}</p>')
         # 'Organise' = an organiser the booklet has already filled in (Argonautika): read it, nothing to fill in.
         label = ('Organiser · from your booklet' if kind.lower() == 'organise'
-                 else 'Organiser · fill it in in your booklet' if kind.lower() == 'organiser'
-                 else f'Thinking map · {esc(kind.title())} · fill it in in your booklet')
+                 else 'Organiser · fill it in on paper, in your booklet' if kind.lower() == 'organiser'
+                 else f'Thinking map · {esc(kind.title())} · fill it in on paper, in your booklet')
         if kind.lower() != 'organise':
             self.maps += 1
         return (f'<div class="tmap"><p class="ak">{label}</p>'
@@ -641,12 +641,30 @@ def node_bar(unit, sections, here):
         f'<span class="dot">{esc(s["n"])}</span><span class="nt">{inline(s["title"])}</span></a>' for i, s in enumerate(sections)) + '</div></nav>'
 
 
+def asks(s):
+    """Whether a section has any questions to send. The ones without are for reading, and nothing counts them as unsent
+    (their pages also have read: 1 in the unit's tasks.js: see read_flags)."""
+    return any(r for part in s['parts'] for kw, it in part['items']
+               for r in ([1 for k, _ in it['items'] if k == 'q'] if kw == 'sub' else split2(it) if kw == 'sum' else []))
+
+
+def read_flags(unit, sections, root):
+    """Stops the build if tasks.js and pages.txt disagree about which pages have no questions (read: 1)."""
+    f = root / unit['id'] / 'tasks.js'
+    text = (f if f.exists() else root / unit['id'].rsplit('-', 1)[0] / 'tasks.js').read_text(encoding='utf-8')
+    for s in sections:
+        pid = f'{unit["id"]}-{s["slug"]}'
+        m = re.search(r"\{ id: ['\"]" + re.escape(pid) + r"['\"][^}]*\}", text)
+        if m and ('read: 1' in m[0]) == asks(s):
+            raise SystemExit(f'tasks.js: {pid} ' + ('has questions, so take out read: 1' if asks(s) else 'has no questions, so it needs read: 1'))
+
+
 def checklist(unit, sections, here, prefix):
     """Every section with a tick or cross for whether this student has sent its answers (filled in by unit-pages.js)."""
     return (f'<section class="check" id="checklist"><p class="ak">My checklist</p><h3>{esc(unit["name"])}: sections sent to my teacher</h3>'
             '<p class="ah" id="ckmsg">Sign in to see which sections you have sent.</p><ol class="cklist">' + ''.join(
-                f'<li data-p="{esc(unit["id"])}-{esc(s["slug"])}"{" class=\"here\"" if s["n"] == here else ""}><span class="ck" aria-label="Not sent">✗</span>'
-                f'<a href="{prefix}{s["slug"]}/">{num(s["n"])} {inline(s["title"])}</a><span class="cks">Not sent yet</span></li>' for s in sections) + '</ol></section>')
+                ('<li' + (f' data-p="{esc(unit["id"])}-{esc(s["slug"])}"' if asks(s) else '') + (' class="here"' if s['n'] == here else '') + '><span class="ck" ' + ('aria-label="Not sent">✗' if asks(s) else 'aria-hidden="true">–') + '</span>'
+                f'<a href="{prefix}{s["slug"]}/">{num(s["n"])} {inline(s["title"])}</a><span class="cks">{"Not sent yet" if asks(s) else "Just to read: no questions to send"}</span></li>') for s in sections) + '</ol></section>')
 
 
 def course_menu(unit, sections, here, prefix):
@@ -677,7 +695,8 @@ def course_menu(unit, sections, here, prefix):
             links.append(f'<a href="{url}#quiz" data-s="quiz">Practice quiz</a>')
         if topic_end(unit, s) is not None:
             links.append(f'<a href="{url}#topicquiz" data-s="topicquiz">★ Rank quiz</a>')
-        links.append(f'<a href="{url}#send" data-s="send">Send my answers</a>')
+        if asks(s):
+            links.append(f'<a href="{url}#send" data-s="send">Send my answers</a>')
         return (f'<li class="cm-sec{" here" if on else ""}" data-i="{i}" data-p="{esc(unit["id"])}-{esc(s["slug"])}">'
                 f'<button type="button" class="cm-t" aria-expanded="{str(on).lower()}" aria-controls="cm-{s["slug"]}">'
                 f'<span class="cm-n">{esc(s["n"])}</span><span class="cm-nm">{inline(s["title"])}<em></em></span>{chev}</button>'
@@ -733,7 +752,7 @@ def tail(unit, depth, page_id, data):
     up = '../' * depth
     return (f'<script>window.UP={json.dumps(data, ensure_ascii=False)};'
             f'if(window.parent===window)window.SP_MYWORK=new URL("{up}my-work/#{unit["id"]}",location.href).href;</script>\n'
-            f'<script src="{up}stupid-pots/lms.js?v=10" data-prefix="{unit["id"]}-"></script>\n'
+            f'<script src="{up}stupid-pots/lms.js?v=15" data-prefix="{unit["id"]}-"></script>\n'
             f'<script src="{up}units/unit-pages.js?v={V}"></script>\n'
             + (f'<script src="{up}units/my-notes.js?v={NV}"></script>\n' if unit.get('notes') else '')
             + (f'<script src="{up}jar/jar.js?v={JV}"></script>\n' if 'jar' in unit else '')
@@ -751,7 +770,7 @@ def rank_page(folder, unit, depth):
     out.write_text(head(f'My rank · {unit["name"]}', depth, unit) + '<body class="up home">' + top(unit, depth, '../') + '</header>'
                    + f'<main class="bg-wrap"><p class="eyebrow" style="margin-top:18px">{esc(unit["name"])} · a game for this unit</p><h1 id="bg-title">My rank</h1><p class="lead" id="bg-lead"></p>'
                    + f'<div id="bg-full"><section class="bg-card"><p>Loading…</p></section></div><p><a href="../">← Back to {esc(unit["name"])}</a></p></main>\n'
-                   + f'<script src="{up}stupid-pots/lms.js?v=10" data-prefix="{unit["id"]}-"></script>\n'
+                   + f'<script src="{up}stupid-pots/lms.js?v=15" data-prefix="{unit["id"]}-"></script>\n'
                    + f'<script src="{up}units/topic-quiz.js?v={QV}"></script>\n<script src="{up}units/badge-game.js?v={BV}"></script>\n<script src="../game.js?v={GV}"></script>\n</body></html>\n', encoding='utf-8')
 
 
@@ -764,11 +783,15 @@ def minigame(unit, n):
             f'<p><a class="btn alt" href="../{esc(url)}" target="_blank">Play</a></p></section>')
 
 
+def end_item(x):
+    return dict({'id': x['id'], 'name': x['name'], 'quiz': x['quiz']}, **({'read': 1} if x.get('read') else {}))
+
+
 def end_secs(unit, items):
     """What a student rates on the End of unit page: every section, or the @endpart parts. items = [{n, id, url, name, quiz}], in order."""
     parts = unit.get('endparts')
     if not parts:
-        return [{'id': x['id'], 'url': x['url'], 'name': x['name'], 'short': x['n'], 'pages': [{'id': x['id'], 'name': x['name'], 'quiz': x['quiz']}]} for x in items]
+        return [{'id': x['id'], 'url': x['url'], 'name': x['name'], 'short': x['n'], 'pages': [end_item(x)]} for x in items]
     ns, out, at = [x['n'] for x in items], [], 0
     for name, span in parts:
         a, b = [x.strip() for x in re.split(r':|(?<=\w)-(?=\w)', span, maxsplit=1)] if ':' not in span else span.split(':')
@@ -778,7 +801,7 @@ def end_secs(unit, items):
         at = hi + 1
         lab = [re.sub(r'^\S*?(\d+)-(\d+)$', r'\1.\2', x) if ':' in span else x for x in (a, b)]
         out.append({'id': f'{unit["id"]}-part-{slug(a)}', 'url': items[lo]['url'], 'name': name, 'short': lab[0] if a == b else f'{lab[0]} to {lab[1]}', 'part': True,
-                    'pages': [{'id': x['id'], 'name': x['name'], 'quiz': x['quiz']} for x in items[lo:hi + 1]]})
+                    'pages': [end_item(x) for x in items[lo:hi + 1]]})
     if at != len(items):
         raise SystemExit('@endpart: the last sections are in no part')
     return out
@@ -809,7 +832,7 @@ def end_write(folder, unit, secs, meta, depth, nav, cm='', nodes='', task='Page 
 def end_page(folder, unit, sections, extra, meta, depth):
     """@endpage: <unit>/end/, where a student looks back at the unit. Drawn by units/end-of-unit.js; nothing a student writes is in here."""
     items = [{'n': s['n'], 'id': f'{unit["id"]}-{s["slug"]}', 'url': f'../{s["slug"]}/', 'name': f'{num(s["n"])} {plain(s["title"])}',
-              'quiz': len(extra.get(s['n'], {}).get('quiz', []))} for s in sections]
+              'quiz': len(extra.get(s['n'], {}).get('quiz', [])), 'read': not asks(s)} for s in sections]
     z = sections[-1]
     end_write(folder, unit, end_secs(unit, items), meta, depth, f'<a href="../{z["slug"]}/">← {num(z["n"])} {inline(z["title"])}</a><a href="../">{esc(unit["name"])} home →</a>',
               course_menu(unit, sections, 'end', '../'), node_bar(unit, sections, 'end'))
@@ -854,6 +877,7 @@ def build(folder):
     if unit['topics']:
         (folder / 'quizzes.json').write_text(json.dumps(unit['topics'], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         meta['topics'] = [t['name'] for t in unit['topics']]
+    read_flags(unit, sections, folder.parent)
     # ---- one page per section
     for i, s in enumerate(sections):
         P = Page(s, keys)
@@ -897,16 +921,17 @@ def build(folder):
                 + menu_open + '<main class="wrap">'
                 + f'<section class="hero"><p class="eyebrow">{esc(bk)} · Section {esc(s["n"])} · booklet pages {esc(s["pages"])}</p>'
                 + f'<h1>{num(s["n"])} {inline(s["title"])}</h1><p class="lead">{inline(s["tag"])}</p>'
-                + '<div class="how"><b>How this page works</b> Read each part and answer the short questions as you go (your answers save on this device). '
-                  'The practice activities are just for you.' + (' The thinking maps stay in your paper booklet.' if P.maps else '') + (' Once you have sent an answer, you can check it against a model answer.' if X and X['models'] else '') + ' When you are done, send your answers to your teacher at the bottom of the page.'
-                  f'<button type="button" class="prog" id="prog" title="Go to the next question you haven’t answered">0 of {P.qn} answered · next question ↓</button></div>'
-                + '<nav class="subnav" aria-label="Parts of this section">' + ''.join(f'<a href="#{sid}">{inline(t)}</a>' for sid, t in subs) + ('<a href="#quiz">Practice quiz</a>' if X and X['quiz'] else '') + ('<a href="#minigame">🎲 Mini-game</a>' if s['n'] in unit.get('minigames', {}) else '') + ('<a href="#topicquiz">★ Rank quiz</a>' if topic_end(unit, s) is not None else '') + '<a href="#send">Send my answers</a></nav></section>'
+                + '<div class="how"><b>How this page works</b> ' + ('Read each part and answer the short questions as you go (your answers save on this device). ' if P.qn else 'Read each part. There are no questions to send on this page. ')
+                + 'The practice activities are just for you.' + (' The thinking maps stay in your paper booklet.' if P.maps else '') + (' Once you have sent an answer, you can check it against a model answer.' if X and X['models'] else '') + (' When you are done, send your answers to your teacher at the bottom of the page.' if P.qn else '')
+                + ('' if not P.qn else f'<button type="button" class="prog" id="prog" title="Go to the next question you haven’t answered">0 of {P.qn} answered · next question ↓</button>') + '</div>'
+                + '<nav class="subnav" aria-label="Parts of this section">' + ''.join(f'<a href="#{sid}">{inline(t)}</a>' for sid, t in subs) + ('<a href="#quiz">Practice quiz</a>' if X and X['quiz'] else '') + ('<a href="#minigame">🎲 Mini-game</a>' if s['n'] in unit.get('minigames', {}) else '') + ('<a href="#topicquiz">★ Rank quiz</a>' if topic_end(unit, s) is not None else '') + ('<a href="#send">Send my answers</a>' if P.qn else '') + '</nav></section>'
                 + ''.join(body)
                 + minigame(unit, s['n'])
                 + topic_box(unit, s)
-                + '<section class="send" id="send"><h3>Send my answers to my teacher</h3>'
+                # A page with nothing to send keeps the parts unit-pages.js looks for, hidden.
+                + ('<div hidden><button type="button" id="go">Send my answers</button><span id="gmsg"></span><div id="fb"></div></div>' if not P.qn else '<section class="send" id="send"><h3>Send my answers to my teacher</h3>'
                   f'<p>This sends every answer on this page in one go. You can come back, change them and send again. Feedback shows here and on My work.</p>'
-                  '<div class="arow"><button type="button" class="btn go" id="go">Send my answers</button><span class="amsg" id="gmsg" role="status"></span></div><div id="fb"></div></section>'
+                  '<div class="arow"><button type="button" class="btn go" id="go">Send my answers</button><span class="amsg" id="gmsg" role="status"></span></div><div id="fb"></div></section>')
                 + checklist(unit, sections, s['n'], '../')
                 + '<nav class="pn">' + (f'<a href="../{prev["slug"]}/">← {num(prev["n"])} {inline(prev["title"])}</a>' if prev else f'<a href="../">← {esc(unit["name"])} home</a>')
                 + (f'<a href="../{nxt["slug"]}/">{num(nxt["n"])} {inline(nxt["title"])} →</a>' if nxt else '<a href="../end/">End of unit: look back →</a>' if unit.get('endpage') else f'<a href="../">{esc(unit["name"])} home →</a>') + '</nav>'

@@ -122,7 +122,7 @@
   const husBtn = (pk, href, small) => { const h = husband(pk);
     return h ? `<a class="dg-hus${small ? ' sm' : ''}" href="${href}#dg-${h.m.id}" title="See your husband"><span class="bz">${bust(h.o.bust, small ? 34 : 54)}</span><span>💍 ${small ? '' : 'Current husband: '}<b>${esc(h.o.name)}</b>${small ? '' : `<br><small>${esc(h.o.label)}</small>`}</span></a>`
       : `<a class="dg-hus none${small ? ' sm' : ''}" href="${href}#dg-marry"><span>💍 No husband yet</span></a>`; };
-  const TQ = window.TQ, TOP = RANKS.length - 1, EACH = 50;   // dignitas for each topic quiz passed
+  const TQ = window.TQ, TOP = RANKS.length - 1, EACH = 50;   // dignitas for each rank quiz passed
   const rankAt = n => RANKS[Math.min(n, TOP)];
   let preview = null;  // "Try it" slider on the dignitas page: a pretend number of quizzes passed, so anyone (the teacher too) can see every rank
   const KEY = () => 'dg_' + UNIT + '_' + (preview != null ? 'try' : ((window.SP && SP.who && SP.who()) || 'guest'));
@@ -135,7 +135,7 @@
   // ---- dignitas from the student's work in this unit
   function score(j) {
     const res = TQ.results(UNIT, j), n = Math.min(TOP, TQ.passed(res));
-    return Object.assign(sums(n, 'Topic quizzes passed'), { res });
+    return Object.assign(sums(n, 'Rank quizzes passed'), { res });
   }
   function sums(n, what) {
     const parts = [{ what, n, each: EACH }], pk = picks();
@@ -220,7 +220,7 @@
     const need = RANKS.find(x => x.id === m.at), ok = RANKS.indexOf(need) <= ri, got = m.opts.find(o => o.id === pk[m.id]), just = justPicked === m.id;
     const pretendNote = preview != null ? ' (pretend)' : '';
     let h = `<div class="dg-m${ok ? '' : ' locked'}" id="dg-${m.id}"><h3>${esc(m.title)}${ok ? '' : ' <span class="lk">🔒 Locked</span>'}</h3>`
-      + (ok ? `<p class="why">${esc(m.why)}</p>` : `<p class="why lkw">These husbands open when you reach <b>${esc(need.name)}</b> (topic quiz ${RANKS.indexOf(need)}). Want a look now? Use <a href="#dg-try">Try it</a>.</p>`);
+      + (ok ? `<p class="why">${esc(m.why)}</p>` : `<p class="why lkw">These husbands open when you reach <b>${esc(need.name)}</b> (rank quiz ${RANKS.indexOf(need)}). Want a look now? Use <a href="#dg-try">Try it</a>.</p>`);
     if (!ok && !got) return h + `<div class="dg-opts" aria-label="${m.opts.length} husbands, hidden until this opens">` + m.opts.map(() => `<div class="dg-hid" aria-hidden="true"><span class="bz">${mystery()}</span><i style="width:55%"></i><i></i><i style="width:80%"></i><i style="width:40%"></i></div>`).join('') + `</div></div>`;
     if (got) {  // turned over: your husband first, then the ones you missed
       const others = m.opts.filter(o => o !== got && o.id !== 'stay');
@@ -253,10 +253,10 @@
       + `<section class="dg-card"><h2>Where your dignitas comes from</h2><table class="dg-tbl">`
       + s.parts.map(p => `<tr><td>${esc(p.what)}${p.each && p.n > 1 ? ` <span class="dg-msg">(${p.n} × ${p.each})</span>` : ''}</td><td>${p.n * p.each}</td></tr>`).join('')
       + `<tr><td><b>Total</b></td><td>${s.total}</td></tr></table>`
-      + `<div class="dg-note">Topic quizzes are the only way up a rank. This is not an assessment: you can have as many tries as you like, and you never lose a rank or any dignitas. Husbands bring dignitas, but they don’t change your rank. Your teacher can see your quiz scores. There is no leaderboard. Roman women could not hold these offices: this game bends history so that you can climb the whole ladder. Food prices are a rough guide. Sample: your marriage choices are saved on this device only.</div></section>`;
+      + `<div class="dg-note">Rank quizzes are the only way up a rank. This is not an assessment: you can have as many tries as you like, and you never lose a rank or any dignitas. Husbands bring dignitas, but they don’t change your rank. Your teacher can see your quiz scores. There is no leaderboard. Roman women could not hold these offices: this game bends history so that you can climb the whole ladder. Food prices are a rough guide. Sample: your marriage choices are saved on this device only.</div></section>`;
     if (window.SP && SP.user) box.insertAdjacentHTML('afterbegin', nextCard(s));
     $('dg-marry').insertAdjacentHTML('beforebegin', badgeCard(s) + `<section class="dg-card" id="dg-try"><h2>Try it</h2><p class="dg-msg">Drag to pretend you have passed more quizzes, then try the marriage prospects below. This is pretend: it doesn’t change your real rank or your real marriage choices.</p>`
-      + `<input type="range" id="dg-range" min="0" max="${TOP}" step="1" value="${preview != null ? preview : real || 0}" style="width:100%" aria-label="Pretend topic quizzes passed">`
+      + `<input type="range" id="dg-range" min="0" max="${TOP}" step="1" value="${preview != null ? preview : real || 0}" style="width:100%" aria-label="Pretend rank quizzes passed">`
       + `<div class="row" style="margin-top:8px"><span id="dg-rv" class="dg-msg">${preview != null ? 'Pretend quizzes passed: ' + preview : 'Showing your real rank'}</span>`
       + (preview != null ? ` <button type="button" class="btn ghost" id="dg-real" style="padding:6px 14px;font-size:15px">Back to my real rank</button>` : '') + `</div></section>`);
     box.querySelectorAll('[data-tq]').forEach(b => b.addEventListener('click', () => takeQuiz(+b.dataset.tq)));
@@ -328,7 +328,7 @@
   // Live standing for the Games Overview on the year page (year.js calls GAMES[id].live(portal) and shows the lines).
   // On that page this file is loaded with data-live, so it only registers this and draws nothing itself.
   (window.GAMES = window.GAMES || {})[UNIT] = { live: j => { const s = score(j), r = rankAt(s.passed), h = husband(picks());
-    return [{ k: 'Rank', v: r.name + ' (' + r.en + ')' }, { k: 'Topic quizzes', v: s.passed + ' of ' + TOP }, { k: 'Dignitas', v: String(s.total) },
+    return [{ k: 'Rank', v: r.name + ' (' + r.en + ')' }, { k: 'Rank quizzes', v: s.passed + ' of ' + TOP }, { k: 'Dignitas', v: String(s.total) },
       { k: 'Married to', v: RANKS.indexOf(r) === 0 && !h ? 'nobody: a slave cannot marry' : h ? h.o.name : 'nobody yet' }]; }, certs: j => certs(score(j)) };
   if (ME_LIVE) return;
   if (window.SP) SP.ready.push(() => run());  // every sign-in and sign-out

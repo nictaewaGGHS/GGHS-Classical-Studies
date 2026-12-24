@@ -1,6 +1,6 @@
 /* badge-game · Gender and Myth (Year 11): "The Clay Answers Back". The shared part is units/badge-game.js (read its notes first).
    You are the lump of clay on Hephaistos' bench. At every part you can do one thing or its opposite, and you are given a bad label
-   either way (l = the label). That is the joke and the point: the labels are about the men (Schur, 1.5). Full marks in a topic quiz lets you
+   either way (l = the label). That is the joke and the point: the labels are about the men (Schur, 1.5). Full marks in a rank quiz lets you
    peel a label off and stick it on the man it came from. Iphigenia, Medea's children, Pentheus and Agave are never joked about. */
 (window.badgeGame || (s => (window.BADGE_STORIES = window.BADGE_STORIES || []).push(s)))({
   unit: 'y11-gm', n: 17, name: 'The Clay Answers Back', unitName: 'Gender and Myth', yearName: 'Year 11 · Myth',
@@ -19,7 +19,7 @@
   ],
   start: () => ({ labels: [] }),
   step(st, S, p, o, r) { st.labels.push({ l: r.l, who: S.who, off: p.x != null }); },
-  extra: { name: 'Label moved', locked: 'It’s stuck on tight. Get 10 out of 10 in this part’s topic quiz and you can peel it off.',
+  extra: { name: 'Label moved', locked: 'It’s stuck on tight. Get 10 out of 10 in this part’s rank quiz and you can peel it off.',
     label: S => `Peel it off and stick it on ${S.who}`, text: S => S.x },
   said: (S, p, o, r) => `New label: “${r.l}”.`,
   stages: [
