@@ -7,6 +7,8 @@
    Unit badge systems (Dignitas, With It or On It ...) are not games: they stay in their units and in courses.js. */
 window.GAME_LIST = [
   { name: 'Olympian Wars', about: 'The bluffing card game. Type a code to join your class or your friends, or play the computer.', with: null, url: 'olympian-wars/', img: 'olympian.webp' },
+  { name: 'A Day in Rome', about: 'Get up before dawn and live one day in the city, as a senator, his wife, his slave or the man in the queue at the door.', with: 'Roman Society and Roman Religion', url: 'day/rome/', img: 'day-rome.webp', id: 'day-rome', live: 'day/engine.js?city=rome&v=1' },
+  { name: 'A Day in Athens', about: 'It’s Athena’s birthday, and there’s free beef. Go through the city as one of four people, and see who gets what.', with: 'Greek Religion', url: 'day/athens/', img: 'day-athens.webp', id: 'day-athens', live: 'day/engine.js?city=athens&v=1' },
   { name: 'In the Beginning, There Was Lasagne', about: 'You are the creator. Pick your path, eat your children if you must, and see how your universe ends.', with: 'Creation Myths', url: 'units/y11-cm/lasagne/', img: 'lasagne.webp', id: 'y11-cm', live: 'units/y11-cm/lasagne/game.js?v=2' },
   { name: 'The Argonaut Trail', about: 'Sail the whole poem on Jason’s phone, rate your hosts, and then find out what it is like to be Medea.', with: 'Argonautika', url: 'units/y11-ar/trail/', img: 'trail.webp', id: 'y11-ar', live: 'units/y11-ar/trail/game.js?v=1' },
   { name: 'The Perfect Woman (by a Man)', about: 'You are a terrible ancient Greek man, and you are ordering the perfect wife. What could go wrong?', with: 'Gender and Myth', url: 'units/y11-gm/perfect/', img: 'perfect.webp', id: 'y11-gm', live: 'units/y11-gm/perfect/game.js?v=2' },
