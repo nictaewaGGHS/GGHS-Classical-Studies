@@ -1,10 +1,351 @@
 # The map memory task (maps/memory/): students put the places back on an empty map, using only the pages they have reached.
 # After changing this file run:  python3 maps/build-map.py      Then bump data.js?v= in maps/memory/index.html.
 #
-#   @ id | Name on the button | unit | a journey from journeys.txt, if his route can be put back too (or leave out)
+#   @ id | Name on the button | unit | a journey from journeys.txt, if the route can be put back too (or leave out)
 #   : the line shown at the start
-#   + Place | latitude, longitude (or: at Troy)   add ? after the numbers if nobody knows the exact spot | off = not on his route
-#   unit section.part | what happened there (shown once the map is marked). The place joins the map when students reach this page.
+#   = Place                    a stop on one of the unit's maps (journeys.txt, unit-maps.txt), or a place in places.txt with this unit
+#   = Place > 2-1              the same, but use what happened there in section 2-1
+#   = Place | New name         the same, with another name on this map
+#   = Place :: words           the same, with your own words for what happened there
+# or typed in full:
+#   + Place | latitude, longitude (or: at Troy)   add ? after the numbers if nobody knows the exact spot | off = not on the route
+#   unit section.part | what happened there (shown once the map is marked)
+# A place joins the map when students reach its page. A map opens at three places, and needs at least three.
+# An id that ends in -all is the big map: it is never the one that opens first.
+
+# ================= Year 11 =================
+@ rs | Roman Society | y11-rs
+: Put back the places in this unit.
+= Rome: the Senate | Rome
+= Puteoli
+= Carthage
+= Oxyrhynchus
+
+@ ss | Spartan Society | y11-ss
+: Put back the places in this unit.
+= Sparta
+= Messenia
+= Plataea
+= Leuctra
+= Olympia
+= Argos
+
+@ rr | Omens and prophecies | y11-rr
+: Put back the places where the gods gave Rome a sign.
+= Rome
+= Veii
+= Cumae > 6
+= Anagnia :: In 169 BCE a cow talked here.
+= Minturnae :: It rained stones here.
+
+@ cm-greek | Greek myths | y11-cm
+: Put back the places from the Greek creation myths.
+= Mount Helicon
+= Mount Othrys
+= Mount Olympus
+= Athens
+= Chalcis
+
+@ cm-norse | Norse myths | y11-cm
+: Put back the places where people told the Norse myths.
+= Iceland > 2-1
+= Uppsala
+= The Gosforth Cross
+
+@ ar-out | The way to Colchis | y11-ar | argonauts
+: Put back the places on the way to the Golden Fleece.
+= Pagasae
+= Lemnos
+= Cyzicus
+= Mysia: Hylas
+= The Bebrycians: Amycus
+= The Clashing Rocks
+= Thynias
+= King Lycus
+= Aretias
+= Colchis
+
+@ ar-home | The way home | y11-ar | argonauts
+: Put back the places on the long way home.
+= Colchis > 4-1
+= The islands of Artemis
+= Circe
+= Drepane
+= Libya
+= Crete: Talos
+= Anaphe > 4-5
+= Home to Pagasae | Pagasae
+
+@ gm | Gender and Myth | y11-gm
+: Put back the places from the myths in this unit.
+= Troy
+= Argos
+= Corinth
+= Athens
+= Colchis
+= Lydia
+= Thebes
+
+# ================= Year 12 =================
+@ gr | Greek Religion | y12-gr
+: Put back the places where Greeks went to worship.
+= Mount Olympus
+= Athens
+= Eleusis
+= Brauron
+= Sounion
+= Marathon
+= Isthmia :: Poseidon was the Saviour here, just as he was at Sounion.
+= Epidaurus
+= Nemea
+= Olympia
+= Delphi :: Cities showed off here too, with treasuries full of gifts for Apollo.
+
+@ dv-lands | The good lands | y12-dv
+: Put back the places on Ahura Mazda’s list of good lands.
+= The plain of the Sughdhas
+= Mouru
+= Bakhdhi
+= Haroyu
+= Harahvaiti
+= Haetumant
+
+@ dv-magic | Magic and ghosts | y12-dv
+: Put back the places where people used magic, or met the dead.
+= Persia
+= Babylon
+= Memphis
+= Troy
+= Colchis
+= Metapontum
+= Temesa
+= Thessaly
+= Corinth
+= The oracle of the dead :: The tyrant Periander’s messengers came here, to the River Acheron, to ask his wife’s ghost a question.
+= The Appian Way, Rome
+= Gaza
+= Britain
+
+@ il | Iliad vs Troy | y12-il
+: Put back the places the heroes and gods came from.
+= Sparta
+= Mycenae
+= Phthia
+= Mount Olympus
+= Troy > 0-2
+= Mount Ida
+= Thebe > 1-1
+= Lycia
+= Delphi
+
+@ dr-1 | To the Rubicon | y12-dr
+: Put back the places from Sulla to the start of the civil war.
+= Rome, 88 BCE
+= Capua, 73 BCE
+= Luca, 56 BCE
+= Carrhae, 53 BCE
+= Alesia, 52 BCE
+= The Rubicon, 49 BCE
+
+@ dr-2 | Caesar to Octavian | y12-dr
+: Put back the places from Caesar’s civil war to the end of Antony and Cleopatra.
+= Dyrrachium
+= Pharsalus, 48 BCE :: Caesar beats Pompey, who had many more men.
+= Egypt, 48 BCE
+= Zela
+= Thapsus
+= Munda, 45 BCE
+= Rome, 44 BCE
+= Mutina, 43 BCE
+= Philippi, 42 BCE
+= Perusia, 41 BCE
+= Actium, 31 BCE
+= Alexandria, 30 BCE :: Antony and Cleopatra kill themselves, and Octavian has the whole Roman world.
+
+# ================= Year 13 =================
+@ me | Medusa | y13-me
+: Put back the places where Medusa turns up.
+= Argos
+= Seriphos
+= Boeotia
+= Southern Italy
+= Stabiae
+= Phoenicia
+= Florence
+
+@ ot | Odysseus’ way home | y13-ot | odysseus
+: Put back the places on Odysseus’ way home. Most of them are only guesses.
+= Troy
+= The Cicones
+= The Lotus-Eaters
+= The Cyclops
+= Aeolus, keeper of the winds
+= The Laestrygonians
+= Circe
+= The land of the dead
+= The Sirens
+= Scylla and Charybdis
+= The cattle of the Sun
+= Calypso’s island
+= The Phaeacians
+= Ithaca
+
+@ uw | The Underworld | y13-uw
+: Put back the places where the living met the dead, or wrote about them.
+= The Cimmerians
+= Cape Taenarum
+= Eleusis
+= Lesbos
+= The River Hebrus :: Orpheus’ head floated down it, still calling for Eurydice.
+= Enna
+= Lake Avernus
+= Florence
+= Ravenna :: Dante finished his poem in exile, and died here in 1321.
+
+@ vi-voyage | Troy to Italy | y13-vi | aeneas
+: Put back the places on Aeneas’ voyage.
+= Troy :: Aeneas carries his father out of the burning city. His wife is lost.
+= Thrace :: Aeneas pulls up a bush, and it bleeds. A murdered Trojan prince is buried here.
+= Delos
+= Crete
+= The Strophades
+= Actium
+= Buthrotum
+= The land of the Cyclopes
+= Drepanum :: Aeneas’ father, Anchises, dies here.
+= Carthage > 1-4
+= Cumae :: The Sibyl takes Aeneas down to the dead.
+= The mouth of the Tiber
+
+@ vi-italy | Italy | y13-vi
+: Put back the places in Italy.
+= Tarentum
+= Lavinium
+= Mantua
+= Cumae :: The Sibyl takes Aeneas down to the dead.
+= Rome
+= Perusia
+
+@ af-near | Around Athens | y13-id-aristophanes
+: Put back the places close to Athens.
+= Athens: the Pnyx
+= Akharnai
+= Megara
+= Delion
+= Dekeleia
+= Marathon
+
+@ af-far | The war further away | y13-id-aristophanes
+: Put back the places the war reached.
+= Athens
+= Pylos
+= Amphipolis
+= Sicily
+= Mytilene
+= Arginousai
+
+@ gk-early | Palaces to tyrants | y13-id-greece
+: Put back the places from the palaces to the tyrants.
+= Knossos
+= Mycenae
+= Ithaca
+= Thera
+= Corinth
+= Megara
+= Olympia
+= Mytilene
+= Samos
+= Messenia
+= Delphi
+
+@ gk-west | Greeks overseas | y13-id-greece
+: Put back the places Greeks sailed off to live in, and one place they left.
+= Thera
+= Cyrene
+= Pithecusae
+= Tarentum
+
+@ gk-persia | The Persian Wars | y13-id-greece
+: Put back the places from the wars with Persia.
+= Sardis
+= Miletus > 7-3
+= Marathon
+= Thermopylae
+= Artemisium
+= Salamis
+= Plataea
+= Mycale
+= The Hellespont
+
+@ gk-sparta | Athens and Sparta | y13-id-greece
+: Put back the places from the empire of Athens to the end of the war with Sparta.
+= Delos
+= Naxos
+= Dyrrachium
+= Pylos
+= Amphipolis
+= Syracuse
+= Aegospotami
+
+@ ov-life | Ovid’s life | y13-id-ovid
+: Put back the places where Ovid lived.
+= Sulmo
+= Tomis
+= Rome
+
+@ ov-greece | Greece in the poem | y13-id-ovid
+: Put back the places where the stories happen.
+= Mount Parnassus
+= Delphi
+= The River Peneus
+= Lerna
+= The River Ladon
+= Arcadia
+= Thebes
+= Icaria
+= Calydon
+
+@ pl | Plato | y13-id-plato
+: Put back the places in this topic.
+= Delphi
+= Athens :: Socrates goes around asking everyone questions here, to prove the oracle wrong.
+= Syracuse
+= Naxos
+= Larissa
+= Chalcedon
+= Lydia
+
+@ po | The Bay of Naples | y13-id-pompeii
+: Put back the places around Vesuvius.
+= Mount Vesuvius
+= Pompeii
+= Herculaneum
+= Misenum
+= Stabiae :: Pliny’s uncle sailed over to help, and died on the beach here.
+= Naples
+= Nuceria
+= Cumae
+= Oplontis
+= Puteoli
+
+@ pt-greece | Potters in Greece | y13-id-pots
+: Put back the places where the pots were made.
+= Sesklo and Dimini
+= Knossos and Phaistos
+= Mycenae
+= Athens: the Kerameikos
+= Corinth
+
+@ pt-italy | Pots in Italy | y13-id-pots
+: Put back the places where the pots ended up.
+= Veii
+= Chiusi
+= Cerveteri
+= Vulci
+= Orvieto
+= Paestum
+= Ruvo
+= Tarquinia
 
 # ================= Alexander the Great =================
 @ al-philip | Philip’s Greece | y13-al

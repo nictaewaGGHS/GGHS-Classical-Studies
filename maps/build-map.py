@@ -78,6 +78,22 @@ for name, no, line in ((n, no, l) for n in ('journeys', 'unit-maps') for no, l i
         l = link(line, where)
         if l: J['s'][-1]['i'].append(l)
 # the memory task: memory.txt -> memory/data.js
+# The sections students work through (tasks.js), so that "up to 2.1" means the same as in the class tracker. [page, name, short name]
+secs = {}
+def sections(u):
+    if u in secs: return secs[u]
+    t = open(f'{ROOT}/units/{"y13-id" if u.startswith("y13-id-") else u}/tasks.js', encoding='utf-8').read()
+    if u in SITE:                                  # Stupid Pots and Crusty Old Buildings: their pages are in the topic's block, by path
+        t = t[t.index(f"{{ id: '{u[7:]}'"):]; t = t[:t.index('\n      ] }')]
+        rows = [(p, f'{path}: {n}', f'{path}, {n.split()[0]}') for p, n, path in re.findall(r'url: "([^"/]+)/", name: "([^"]*)", path: "([^"]*)"', t)]
+    else: rows = [(p, (a or b).replace("'", '’'), (a or b).split()[0]) for p, a, b in re.findall(r'''id: ['"]''' + u + r'''-[^'"/]+['"], url: ['"]([^'"/]+)/['"], name: (?:"([^"]*)"|'([^']*)')''', t)]
+    if not rows: bad.append(f'{u}: no sections found in tasks.js')
+    secs[u] = [list(x) for x in rows]; return secs[u]
+def section(u, l):
+    s = l[1].split('/')[-2]; L = [x[0] for x in sections(u)]
+    if s in L: return s
+    s = l[2].split()[0].replace('.', '-')          # a depth study belongs to the page with its number
+    return s if s in L else None
 memory, M = [], None
 for no, line in enumerate(open(f'{HERE}/memory.txt', encoding='utf-8'), 1):
     line, where = line.strip(), f'memory.txt line {no}'
@@ -88,6 +104,13 @@ for no, line in enumerate(open(f'{HERE}/memory.txt', encoding='utf-8'), 1):
         trip = next((j for j in journeys if f[3:] and j['id'] == f[3]), None); M['r'] = 1 if trip else 0; M['trip'] = trip
         if f[3:] and not trip: bad.append(f'{where}: no journey {f[3]}')
     elif line[0] == ':': M['about'] = line[1:].strip()
+    elif line[0] == '=':
+        line, _, own = line.partition(' :: ')
+        want = re.match(r'([^>|]+?)\s*(?:> *(\S+))?\s*(?:\| *(.+))?$', line[1:].strip()); u = M['unit']
+        stops = [t for j in journeys if j['unit'] == u for t in j['s'] if t['n'] == want[1]] + [p for p in places if p['n'] == want[1]]
+        got = next(((t, l, c) for t in stops for l in t['i'] if l[0] == u for c in [section(u, l)] if c and (not want[2] or c == want[2])), None)
+        if not got: bad.append(f'{where}: nothing in {u} for {line[1:].strip()}'); continue
+        M['s'].append(dict({k: got[0][k] for k in ('la', 'lo', 'q') if k in got[0]}, n=want[3] or want[1], i=got[1][1:3] + [own or got[1][3]], sec=got[2], **({} if M['trip'] else {'off': 1})))
     elif line[0] == '+':
         off = f[-1] == 'off'
         if f[1].startswith('at '):
@@ -99,9 +122,14 @@ for no, line in enumerate(open(f'{HERE}/memory.txt', encoding='utf-8'), 1):
         if off or not trip: s['off'] = 1
     else:
         l = link(line, where)
-        if l: s = M['s'][-1]; s['i'] = l[1:]; s['sec'] = l[1].split('/')[-2]
+        if l: s = M['s'][-1]; s['i'] = l[1:]; s['sec'] = section(M['unit'], l)
 for m in memory:
     if len({s['n'] for s in m['s']}) != len(m['s']): bad.append(f'{m["n"]}: a place is there twice')
+    if len(m['s']) < 3: bad.append(f'{m["n"]}: needs at least three places')
+    # would the places be too close together to click? Measured on a map 900 by 480 pixels, as memory.js draws it
+    xy = [(s['lo'] * .788, s['la']) for s in m['s']]; gap, a, b = min((((p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2) ** .5, i, k) for i, p in enumerate(xy) for k, q in enumerate(xy) if i < k)
+    wide, high = (max(p[k] for p in xy) - min(p[k] for p in xy) for k in (0, 1)); z = min(max(200, min(1200, 60 / gap)), 370 / high, 710 / wide)
+    if gap * z < 14: bad.append(f'{m["n"]}: {m["s"][a]["n"]} and {m["s"][b]["n"]} are too close together ({gap * z:.0f} pixels)')
     bad += [f'{m["n"]}: {s["n"]} has no page' for s in m['s'] if 'i' not in s]
     # the way from one place to the next takes the bends of the journey, where the journey stops at both for the same section; else a straight line
     trip, last = m.pop('trip'), None
@@ -123,15 +151,10 @@ js = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
 with open(f'{HERE}/data.js', 'w', encoding='utf-8') as o:
     o.write('/* Made by maps/build-map.py from places.txt, journeys.txt and unit-maps.txt. Do not edit. */\nwindow.MAP_DATA = {\nunits: ' + js(units)
             + ',\nplaces: [\n' + ',\n'.join(map(js, places)) + '\n],\njourneys: [\n' + ',\n'.join(map(js, journeys)) + '\n]};\n')
-secs = {}
-for m in memory:
-    L = secs.setdefault(m['unit'], [])
-    if not L:
-        for p in UNITS[m['unit']]['parts'].values():
-            if p['u'].split('/')[0] not in [x[0] for x in L]: L.append([p['u'].split('/')[0], f'{p["n"]} {p["s"]}'])
 with open(f'{HERE}/memory/data.js', 'w', encoding='utf-8') as o:
-    o.write('/* Made by maps/build-map.py from memory.txt. Do not edit. */\nwindow.MEMORY = {\nunits: ' + js({u: UNITS[u]['name'] for u in secs}) + ',\nsections: ' + js(secs) + ',\nmaps: [\n' + ',\n'.join(map(js, memory)) + '\n]};\n')
+    o.write('/* Made by maps/build-map.py from memory.txt. Do not edit. */\nwindow.MEMORY = {\nunits: ' + js({u: [v['name'], v['year'], *([SITE[u].replace('../..', '')] if u in SITE else [])] for u, v in UNITS.items() if u in secs}) + ',\nsections: ' + js(secs) + ',\nmaps: [\n' + ',\n'.join(map(js, memory)) + '\n]};\n')
 print('Memory task:', ', '.join(f'{m["n"]} {len(m["s"])}' for m in memory))
+print('Units with no memory task:', ', '.join(v['name'] for k, v in UNITS.items() if k not in secs) or 'none')
 print(len(places), 'places,', sum(len(p['i']) for p in places), 'links;', ', '.join(f'{j["n"]} {len(j["s"])} stops' for j in journeys))
 print('Units with no map of their own:', ', '.join(v['name'] for k, v in UNITS.items() if k not in {j['unit'] for j in journeys}) or 'none')
 print('Units with nothing on the map:', ', '.join(v['name'] for k, v in UNITS.items() if k not in used) or 'none')

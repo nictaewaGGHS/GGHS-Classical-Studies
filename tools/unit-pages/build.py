@@ -20,7 +20,7 @@ MINIGAMES = False  # the @minigame buttons on section pages. Off since 23 Dec 20
 GV = 21  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
 NV = 4   # bump to refresh units/my-notes.js and .css (the My notes box; also in stupid-pots/lms.js)
 BV = 4   # bump to refresh units/badge-game.js, the shared part of the badge systems (also in y11/, y12/, y13/ and certificates/index.html)
-MV = 2   # bump to refresh units/map-pops.js and units/<id>/map-pops.js (the pop-ups on map pictures, see map-pops.py)
+MV = 3   # bump to refresh units/map-pops.js and units/<id>/map-pops.js (the pop-ups on map pictures, see map-pops.py)
 QV = 3   # bump to refresh units/topic-quiz.js (also in y11/, y12/, y13/ and certificates/index.html, y11-rs/dignitas and y11-ss/mother)
 
 
