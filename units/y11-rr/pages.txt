@@ -132,6 +132,7 @@
 @same steps / process / procedure
 @same pray / prayer / prayers / praying / invocation / beseech
 @same priest > pontifices / pontifex / priestess
+@same pontifices / pontifex / pontiff / pontiffs
 @same pontifices / pontifex > priest
 @same divination / augury / haruspicy / auspices / signs from the gods / will of the gods
 @same augury / augur / auspices / bird signs / birds / bird-watching

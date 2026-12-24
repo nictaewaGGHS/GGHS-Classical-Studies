@@ -60,3 +60,8 @@
 .cnotes.float .jar-body h2{color:var(--ink);font:23px/1.2 Georgia,serif;margin:0 0 6px;letter-spacing:0;text-transform:none}
 .cnotes.float .jar-body p{font-size:17px;color:var(--ink)}.cnotes.float .jar-body .jar-says{font-size:20px;color:#8a3d18}.cnotes.float .jar-body .jar-note{font-size:16px;color:var(--mute)}
 .cnotes.float .jar-body:has(.jar-turn)>h2,.cnotes.float .jar-body:has(.jar-turn)>details{display:none}
+/* Comparing: side by side where there is room, one under the other in the narrow box on a unit's pages. Quotes: the words, then who said them. */
+.jar-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:0 16px}
+.jar h3{margin:4px 0 8px;font:21px/1.25 Georgia,serif;color:inherit}
+.jar-quote blockquote{margin:0 0 8px;padding:0 0 0 14px;border:0;border-left:4px solid #cf7a3c;background:none;font:18px/1.5 Georgia,serif;color:#140e0b}
+.jar-quote .jar-by{margin:0 0 8px;font-size:16px}.jar-by b{margin-right:6px}.jar-by span{color:#5d5247}

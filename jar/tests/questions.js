@@ -84,4 +84,25 @@ Y.forEach(([y, q, ...want]) => { const r = byYear[y].ask(q), d = r.found[0] && r
 // Every question she suggests is answered, first of all from its own unit, when it is asked there
 const S = L.flatMap(u => u.ask.map(q => [u.id, q]));
 S.forEach(([u, q]) => { const r = byYear[u.slice(0, 3)].ask(q, '', u); if (!r.found.length || r.found[0].d.u.id !== u) { bad++; console.log('FAIL suggested', u, q, '→', r.found.length ? r.found[0].d.u.id + ' ' + r.found[0].d.p.t : 'none'); } });
-const all = T.length + P.length + Y.length + S.length; console.log(`${all - bad} of ${all} questions right`); process.exit(bad ? 1 : 0);
+// Question types, comparing and quotes. [year, question, test of the answer]
+const A = [
+  // a date, a person, a reason
+  ['y13', 'when was alexander born', r => /356/.test(r.found[0].x) && !r.undated], ['y12', 'when was the battle of actium', r => /31/.test(r.found[0].x) && !r.undated], ['y13', 'when was red figure invented', r => /530/.test(r.found[0].x)],
+  ['y13', 'when was the battle of gaugamela', r => /331/.test(r.found.map(f => f.x).join()) && !r.undated], ['y11', 'when was the saturnalia', r => /17 December/.test(r.found[0].x)], ['y12', 'when did sulla die', r => /78/.test(r.found.map(f => f.x).join())],
+  ['y13', 'when did vesuvius erupt', r => r.undated], ['y12', 'when did caesar die', r => r.undated],   // the notes never say it in so many words, and the dates nearby belong to something else
+  ['y12', 'who killed patroclus', r => /Hector|Hektor/.test(r.found.map(f => f.x).join())], ['y13', 'who assassinated philip', r => /Pausanias/.test(r.found[0].x)], ['y11', 'who founded rome', r => /Romulus/.test(r.found[0].x)],
+  ['y12', 'why was caesar assassinated', r => /because/.test(r.found[0].x)], ['y13', 'why did alexander burn persepolis', r => /revenge/.test(r.found[0].x)],
+  // two things side by side
+  ['y11', 'What’s the difference between a pontiff and an augur?', 'pontiff/augur'], ['y11', 'helots vs perioikoi', 'helots/perioikoi'], ['y11', 'how are lares and penates different?', 'lares/penates'], ['y12', 'compare Achilles and Hector', 'Achilles/Hector'],
+  ['y12', 'what is the difference between magic and religion', 'magic/religion'], ['y13', 'difference between black and red figure', 'black figure/red figure'], ['y13', 'how is Aeneas different from Odysseus', 'Aeneas/Odysseus'],
+  ['y11', 'compare spartan women and roman women', r => r.sides[0].found[0].d.u.id === 'y11-ss' && r.sides[1].found[0].d.u.id === 'y11-rs'], ['y11', 'what happened between Jason and Medea', r => r.kind === 'plain'], ['y11', 'what is the difference between photosynthesis and algebra', r => r.kind === 'plain' && !r.found.length],
+  // only the ancient sources
+  ['y11', 'Give me a quote about sacrifice', r => r.found.length > 2], ['y11', 'quotes by Plutarch', r => r.found.every(f => f.d.by === 'Plutarch')], ['y12', 'quotes about Achilles’ anger', r => r.found.every(f => f.d.by === 'Homer')], ['y11', 'quotes about dinosaurs', r => !r.found.length],
+  ['y12', 'give me a quote from Cicero about Achilles', r => r.missed && r.found.every(f => f.d.by === 'Cicero')], ['y13', 'quotes about Alexander’s drinking', r => /Arrian|Curtius|Plutarch/.test(r.found[0].d.by)], ['y13', 'quotes about hell', r => !r.found.some(f => f.d.by === 'Dante')], ['y13', 'quotes from Dante about hell', r => r.found.length && r.found.every(f => f.d.by === 'Dante')],
+];
+A.forEach(([y, q, want]) => { const r = byYear[y].answer(q), quote = /quote/.test(q) && (r.kind !== 'quotes' || r.found.some(f => !f.d.by || f.d.kind !== 's'));
+  const good = typeof want === 'string' ? r.kind === 'compare' && r.sides.map(s => s.name).join('/') === want && r.sides.every(s => s.keys.length || s.found.length) : want(r); if (!good || quote) { bad++; console.log('FAIL', y, q, '→', r.kind, (r.found || []).map(f => f.x.slice(0, 80)).join(' | ')); } });
+// No modern scholar or film script is ever passed off as ancient
+const wrong = L.flatMap(u => JSON.parse(fs.readFileSync(`units/${u.id}/jar.json`, 'utf8')).parts.flatMap(p => p.p)).filter(x => x[4] && /Goldsworthy|Beard|Boardman|Lane Fox|Cartledge|Hammond|Holbo|Buckley|Clauss|Grebe|Vlastos|Nietzsche|\(20\d\d\)$|^Scene|^Script/.test(x[2] + ' ' + x[3].replace(/\(?\b(tr(ans)?\.|as quoted).*/, '')));
+wrong.forEach(x => { bad++; console.log('FAIL not ancient:', x[2], x[3], x[4]); });
+const all = T.length + P.length + Y.length + S.length + A.length + 1; console.log(`${all - bad} of ${all} questions right`); process.exit(bad ? 1 : 0);

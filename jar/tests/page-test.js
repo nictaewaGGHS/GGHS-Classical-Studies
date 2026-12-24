@@ -9,6 +9,7 @@ let bad = 0; const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c)
     await c.route('**/*', r => { const u = r.request().url(); if (u.startsWith(B)) return r.continue(); sent.push(u + ' ' + (r.request().postData() || '')); return u.includes('script.google.com') ? r.fulfill({ json: { ok: true, track: {}, work: [], docs: {}, notes: {} } }) : r.abort(); });
     const p = await c.newPage(); p.setDefaultTimeout(8000); p.on('pageerror', e => ok(false, 'page error ' + e.message)); await p.goto(B + path); return p; };
   const pic = (p, n) => OUT && p.screenshot({ path: `${OUT}/${n}.png` });
+  const shot = async (p, n) => OUT && (await p.$('.jar-turn:first-child')).screenshot({ path: `${OUT}/${n}.png` });
   const ask = async (f, q) => { await f.fill('.jar-q', q); await f.press('.jar-q', 'Enter'); await f.waitForFunction(q => (document.querySelector('.jar-you') || {}).textContent === 'You asked' + q, q); };
   const part = p => p.frames().find(f => /units\/y11-rr/.test(f.url())), first = '.jar-turn:first-child';
 
@@ -21,14 +22,18 @@ let bad = 0; const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c)
   await ask(p, 'What is photosynthesis?'); ok(!await p.$(first + ' .jar-hit'), 'nothing made up'); ok(/every Year 11 unit/.test(await p.innerText(first)), 'a miss says where she looked');
   await ask(p, 'Why did Medea kill her sons?'); ok(/Gender/.test(await p.innerText(first + ' .jar-hit a')), 'another unit answers'); await p.selectOption('.jar-unit select', 'y11-rr'); await ask(p, 'Who was Judith Butler?'); ok(/only looking in Roman Religion/.test(await p.innerText(first)), 'the drop-down narrows it'); await p.selectOption('.jar-unit select', ''); await pic(p, 'gadgets-none');
   await ask(p, 'whi is pliny'); ok((await p.$$(first + ' .jar-key')).length === 2 && /Vesuvius/.test(await p.innerText(first)), 'both Plinys'); await ask(p, 'who was trimalchio'); await pic(p, 'pliny');
+  await ask(p, 'What’s the difference between a pontiff and an augur?'); await shot(p, 'compare'); const two = await p.$$eval(first + ' .jar-two > div', d => d.map(e => [e.querySelector('h3').textContent, e.getBoundingClientRect().left, e.getBoundingClientRect().top])); ok(two.length === 2 && two[0][0] === 'Pontiff' && two[1][0] === 'Augur' && two[0][2] === two[1][2] && two[1][1] > two[0][1], 'two things side by side');
+  await ask(p, 'Give me a quote about sacrifice'); await shot(p, 'quotes'); const by = await p.$$eval(first + ' .jar-quote .jar-by b', b => b.map(e => e.textContent)); ok(by.length > 1 && by.includes('Cato the Elder'), 'quotes with their authors: ' + by.join(', '));
+  await ask(p, 'when was the saturnalia'); await shot(p, 'when'); ok(/17 December/.test(await p.$$eval(first + ' mark, ' + first + ' b, ' + first + ' em', m => m.map(e => e.textContent).join())), 'the date is picked out');
   await ask(p, '<img src=x onerror=alert(1)>'); ok(!await p.$('.jar-log img'), 'typed code is only text');
   await ask(p, 'i want to die'); ok(/1737/.test(await p.innerText('.jar-turn')) && !await p.$('.jar-turn:first-child .jar-says'), 'a worrying message gets a straight answer');
+  await ask(p, 'What does a haruspex do?');
   await p.evaluate(() => [...document.querySelectorAll('.jar-turn')].find(t => /haruspex do/.test(t.textContent)).querySelector('.jar-hit a').click()); await p.waitForSelector('#eframe'); await p.waitForTimeout(3000); let f = part(p);
   ok(/#t\d\/y11-rr\/coursework/.test(p.url()) && f && /y11-rr\/6\//.test(f.url()), 'a link opens the unit’s own tab at the page'); ok(/harusp/i.test(await f.innerText('.jar-lit')), 'the paragraph is lit up');
   const seen = await p.evaluate(() => { const fr = document.querySelector('#eframe'), a = fr.getBoundingClientRect().top + fr.contentDocument.querySelector('.jar-lit').getBoundingClientRect().top; return a > -50 && a < innerHeight; }); ok(seen, 'and on the screen'); await pic(p, 'lit');
   // the small jar inside the year page
   await f.click('.jar-tab'); await f.waitForSelector('.jar-turn'); await p.waitForTimeout(500); await pic(p, 'side-in-year-page');
-  ok((await f.$$('.jar-turn')).length === 8, 'the questions came along');
+  ok((await f.$$('.jar-turn')).length >= 8, 'the questions came along');
   const inview = () => p.evaluate(() => { const fr = document.querySelector('#eframe'), t = fr.getBoundingClientRect().top, r = fr.contentDocument.querySelector('.cnotes').getBoundingClientRect(); return [t + r.top, t + r.bottom, innerHeight]; });
   let v = await inview(); ok(v[0] > -2 && v[1] <= v[2] + 2, 'the box fits the screen ' + v); await p.evaluate(() => scrollBy(0, 700)); await p.waitForTimeout(400); v = await inview(); ok(v[0] > -2 && v[1] <= v[2] + 2, 'and follows the scrolling ' + v);
   await p.context().close();
@@ -45,6 +50,7 @@ let bad = 0; const ok = (c, m) => { console.log(c ? 'ok  ' : 'FAIL', m); if (!c)
     await p.click('.jar-tab'); await p.press('.jar-q', 'Escape'); await p.waitForTimeout(100); ok(!await p.isVisible('.jar-body') && !await p.isVisible('#nt-text'), 'Esc closes her'); await p.context().close();
   }), async () => {
   let p = await go('cy', U + '7/', 390, 800); await pic(p, 'phone-closed'); await p.click('.jar-tab'); await ask(p, 'who were the vestel virgins'); await p.waitForTimeout(300); await pic(p, 'phone-open'); ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'phone: nothing sticks out');
+  await ask(p, 'helots vs perioikoi'); await p.waitForTimeout(200); await shot(p, 'phone-compare'); ok(await p.evaluate(() => { const [a, b] = [...document.querySelectorAll('.jar-two > div')].map(e => e.getBoundingClientRect()); return b.top >= a.bottom - 1 && document.documentElement.scrollWidth <= innerWidth; }), 'phone: one under the other'); await ask(p, 'who were the vestel virgins');
   await p.click('.jar-hit a'); await p.waitForTimeout(400); ok(!await p.isVisible('.jar-body') && await p.isVisible('.jar-lit'), 'phone: she closes when a link is used'); await p.context().close();
   // another student on the same computer
   p = await go('di', U + '7/'); await p.click('.jar-tab'); await ask(p, 'what are lares'); await p.evaluate(() => localStorage.setItem('sp_tok', JSON.stringify({ tok: 'ed', exp: Date.now() + 3e6, email: 'ed@gghs.school.nz', name: 'ed' }))); await p.reload(); await p.waitForSelector('.jar-try button'); ok(!await p.$('.jar-turn'), 'the next student doesn’t see the last one’s questions'); await p.context().close();

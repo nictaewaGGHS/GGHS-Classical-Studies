@@ -3,7 +3,11 @@
 # a > b / c: a also finds b and c, but not the other way round.
 # Plurals and endings (-s, -ed, -ing) look after themselves, and so do the different forms of a key word.
 die / died / dead / death
+die > assassinated / killed / murdered
+assassin / assassins / assassinate / assassinated / assassination / conspirators
+erupt / erupted / eruption
 kill / slay / slaughter / murder / slaughtered
+kill / murder > assassinated / assassination / stabbed / stab
 animal > beast / cow / bull / ox / goat / sheep / pig / dog / horse
 baby / child / birth / childbirth / born / newborn / new-born
 children / boys / girls

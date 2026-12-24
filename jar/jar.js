@@ -19,12 +19,12 @@ const JarFind = units => {
     return w.length > 4 ? w.replace(/e$/, '') : w;
   }
   const words = s => (fold(s).match(/[a-z0-9]+(?:'[a-z]+)*/g) || []);
-  const seq = s => words(s).map(stem);
+  const seq = s => words(s.replace(/\bthe die (?:is|was) cast\b/gi, '')).map(stem);
   // Every paragraph, with its words ready to look through.
   const docs = [], vocab = new Set(), keys = [], groups = [], oneWay = [], had = new Set();
   units.forEach(u => {
     u.parts.forEach(p => { const title = ' ' + seq(p.t).join(' ') + ' ', sec = ' ' + seq(p.s).join(' ') + ' ';
-      p.p.forEach(([kind, x, head, cite], i) => { const q = seq((head ? head + ' ' + cite + ' ' : '') + x); q.forEach(w => vocab.add(w)); docs.push({ u, p, i, kind, x, head, cite, t: ' ' + q.join(' ') + ' ', n: q.length, title, sec }); }); });
+      p.p.forEach(([kind, x, head, cite, by], i) => { const q = seq((head ? head + ' ' + cite + ' ' : '') + x); q.forEach(w => vocab.add(w)); docs.push({ u, p, i, kind, x, head, cite, by, t: ' ' + q.join(' ') + ' ', n: q.length, title, sec }); }); });
     u.keys.forEach(k => { const f = k.w.map(w => seq(w)); f.forEach(s => s.forEach(w => vocab.add(w))); keys.push({ u, w: k.w, m: k.m, who: k.who, f }); if (f.length > 1) groups.push(f); });
     u.same.forEach(g => had.has('' + g + g[0].length) || !had.add('' + g + g[0].length) ? 0 : Array.isArray(g[0]) ? oneWay.push(g.map(x => x.map(seq))) : groups.push(g.map(seq)));
   });
@@ -70,8 +70,63 @@ const JarFind = units => {
   const sentences = x => x.match(/.+?(?:[.!?…]+[’”"')\]]*(?=\s|$)|$)\s*/g) || [x];
   const hit = (t, c) => Math.max(0, ...c.alts.map(([s, w]) => t.includes(' ' + s + ' ') ? w : 0));
 
-  function ask(q, only, home) {   // only = look in this unit; home = the unit whose page the student is on: its paragraphs come first when it's close
-    const { out: C, fixed } = ideas(q), all = C.reduce((a, c) => a + c.idf, 0), res = { ideas: C, fixed, keys: [], found: [], close: null, sure: 0 };
+  // What a question is after. “When” wants a date, “who” a person, “why” a reason: a paragraph with one beside the words asked about comes first.
+  const DATE = /\b(?:c\. ?)?\d{1,4}(?:\/\d+)?(?: ?[–-] ?\d{1,4})? ?(?:BCE|BC|CE|AD|b\.c\.|a\.d\.)(?![a-z])|\b(?:AD|A\.D\.) ?\d{1,4}\b|\b(?:\d{1,2}(?:st|nd|rd|th)|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)[- ]century(?: BCE| CE| BC| AD)?|\b(?:\d{1,2} )?(?:January|February|March|April|May|June|July|August|September|October|November|December)(?: \d{1,4}\b)?(?! \w*ed\b)|(?<=\b(?:[Ii]n|[Bb]y|[Ff]rom|[Ss]ince|[Aa]bout|[Aa]round|[Uu]ntil|[Bb]etween|c\.) )\d{3,4}(?:[\/–-]\d+)?\b(?! (?:men|ships|people|soldiers|talents|years|days|miles|km|metres|drachm|cavalry|infantry|sesterces))|(?<=[a-z] in )[1-9]\d\b(?= [A-Z]|[,.;)])|\b(?:Ides|Kalends|Nones) of \w+|^(?:c\. )?\d{2,4}(?:\/\d+)?(?:[–-]\d+)?(?= ·)/g;
+  const WHY = /\b(?:because|since|therefore|thus|reasons?|due to|so that|in order to|in case|as a result|resulted? in|led to|caused?s?|to (?:ensure|avoid|prevent|show|gain|win|get|keep|make|stop|protect|please|avenge|punish)|for fear|wanted|feared|afraid|motives?|blamed?)\b/i;
+  const after = q => { const f = fold(q).trim(), w = (/^[a-z']+/.exec(f) || [''])[0], is = x => w === x || (w.length > 2 && w.length < 7 && apart(w, x) === 1 && !ASKING.includes(w));
+    if (is('when') || /\b(what|which) (year|date|century|month|day)\b|\bhow long ago\b/.test(f)) return 'when';
+    if (is('why') || /\b(how come|reasons? (for|why)|what (caused|causes|made)|cause of|causes of)\b/.test(f)) return 'why';
+    return is('who') && !/^\S+ (is|was|are|were) (?!the .*\b(of|in|to|that|who)\b)/.test(f) ? 'who' : ''; };
+  const someone = (z, C) => [...z.matchAll(/(?<=[a-z,;] )(?:the )?\p{Lu}\p{Ll}{2,}/gu)].some(m => !/^(the )?(Rom|Gree|Ath|Spart|Troj|Troy|Pers|Ital|Egypt|Book|Primary|Source|January|February|March|April|May|June|July|August|September|October|November|December)/.test(m[0]) && !C.some(c => c.alts.some(a => a[0].split(' ').includes(stem(fold(m[0]).replace(/^the /, ''))))));
+  const answers = (z, type, C) => type === 'when' ? dates(z, C).length > 0 : type === 'why' ? WHY.test(z) : type === 'who' ? someone(z, C) : false;
+  // “Who killed Cleitus?” is answered by “Alexander killed Cleitus” or “Cleitus was killed by Alexander”, not by “Cleitus killed him”.
+  const at = (t, c) => t.map((w, i) => c.alts.some(a => a[1] > .5 && (' ' + t.slice(i).join(' ') + ' ').startsWith(' ' + a[0] + ' ')) ? i : -1).filter(i => i >= 0);
+  const order = (z, C) => { const D = C.filter(c => !WEAK.has(c.k)); if (D.length < 2) return 1; const t = seq(z), A = at(t, D[0]), B = at(t, D[1]);
+    return A.some(a => B.some(b => (b > a && b - a < 6) || (a > b && a - b < 6 && / (by|of) /.test(' ' + t.slice(a, a + 4).join(' ') + ' ')))) ? 1 : .3; };
+  // The dates in a piece of text. With C: not “the earthquake of AD 62” when the question is about the eruption.
+  const dates = (x, C) => [...x.matchAll(DATE)].filter(m => { const o = C && /(\p{L}+) (?:of|in) (?:about |c\. )?$/u.exec(x.slice(0, m.index)); return !(o && / of /.test(o[0]) && !hit(' ' + seq(o[1]).join(' ') + ' ', { alts: C.flatMap(c => c.alts) })); }).map(m => [m.index, m.index + m[0].length]);
+
+  // “What’s the difference between X and Y?”, “compare X with Y”, “X vs Y”, “how are X and Y different?”: the two things, or nothing.
+  function pair(q) {
+    const f = q.replace(/[’‘]/g, "'").replace(/[?!.\s]+$/, '').trim(), D = '(?:differ\\w*|similar\\w*|alike|the same)';
+    const m = /\b(?:diff?er[ae]nces?|similarit(?:y|ies)|distinction|comparison)\b.*?\bbetween\s+(.+?)\s+(?:and|&|to|vs\.?)\s+(.+)$/i.exec(f) || /\b(?:compare|contrast)\s+(?:and contrast\s+)?(.+?)\s+(?:and|&|with|to|vs\.?|versus|against)\s+(.+)$/i.exec(f)
+      || new RegExp('^how\\s+(?:is|are|was|were|do|does|did)\\s+(.+?)\\s+' + D + '\\s+(?:from|to|than|with)\\s+(.+)$', 'i').exec(f) || new RegExp('^(?:how\\s+)?(?:is|are|was|were|do|does|did)\\s+(.+?)\\s+(?:and|&)\\s+(.+?)\\s+' + D + '$', 'i').exec(f) || /^(?:what about\s+)?(.+?)\s+(?:vs\.?|versus)\s+(.+)$/i.exec(f);
+    if (!m) return null;
+    const tidy = s => s.replace(/^(?:a|an|the|being|what|how)\s+/i, '').replace(/,?\s*(?:please|pls)$/i, '').trim(); let a = tidy(m[1]), b = tidy(m[2]);
+    const place = /\s(?:in|at|according to)\s.+$/i.exec(b), tail = b.split(/\s+/).slice(1).join(' ');   // “boys and girls in Sparta”; “black and red figure”
+    if (place && !/\s(?:in|at)\s/i.test(a)) a += place[0]; else if (tail && !/\s/.test(a) && docs.some(d => d.t.includes(' ' + seq(a + ' ' + tail).join(' ') + ' '))) a += ' ' + tail;
+    return a && b ? [a, b] : null;
+  }
+  function compare([a, b], only, home) {
+    const own = s => seq(s).filter(w => !STOP.has(w)).join(' '), A = ask(a, only, home, { bar: own(b) }), B = ask(b, only, home, { bar: own(a) }), main = r => r.ideas.filter(c => !WEAK.has(c.k));
+    // a paragraph about both of them, if there is one
+    const all = ask(a + ' ' + b, only, home, { all: 1 }).list || [], has = (t, r) => main(r).length && main(r).every(c => t.includes(' ' + c.k + ' ') || hit(t, c) >= .7);
+    const both = all.find(x => x.d.n > 14 && has(x.d.t, A) && has(x.d.t, B)), used = both ? [both.d] : [];
+    const C = [...A.ideas, ...B.ideas], side = (r, name) => { const f = r.found.find(x => !used.includes(x.d)); if (f) used.push(f.d); return { name, ideas: r.ideas, keys: r.keys.slice(0, 1), found: f ? [{ d: f.d, x: cut(f.d.x, r.ideas, 320) }] : [], close: r.close }; };
+    return { kind: 'compare', ideas: C, fixed: [...A.fixed, ...B.fixed], both: both ? { d: both.d, x: cut(both.d.x, C, 420) } : null, sides: [side(A, a), side(B, b)] };
+  }
+  // “Give me a quote about sacrifice”, “a quote from Livy”, “ancient sources on helots”: only the ancient sources.
+  const QUOTE = /\b(?:quot(?:e|es|ation|ations)|kwote|qoute|qoutes)\b|\b(?:ancient|primary) (?:sources?|evidence|writers?|authors?)\b|\bsources? (?:about|on|for|from|by)\b|\bancient .*\b(?:said|say|wrote|write)\b/i;
+  const authors = [...new Set(docs.map(d => d.by).filter(b => b && b !== '?'))].map(b => ({ b, w: seq(b).filter(w => !/^(the|of|elder|younger|law)$/.test(w)) }));
+  function quotes(q, only, home) {
+    let rest = q.replace(/\b(?:quot(?:e|es|ation|ations)|kwote|qoutes?|ancient|primary|sources?|evidence|writers?|authors?|good|useful|short|some|need|want|use|essay|said|say|wrote|write)\b/gi, ' '), by = [];
+    const from = /\b(?:from|by|of)\s+(?:the\s+)?(.+?)(?=\s+(?:about|on|for|where|when|saying|in)\b|[?.!]|$)/i.exec(rest);
+    if (from) { const w = seq(from[1]); by = authors.filter(a => a.w.some(x => w.includes(x))).map(a => a.b); if (by.length) rest = rest.replace(from[0], ' '); }
+    const mine = d => by.length ? by.includes(d.by) : d.by && d.by !== 'Dante'   /* not ancient: only when asked for by name */, topic = ideas(rest).out.some(c => !WEAK.has(c.k)), r = topic ? ask(rest, only, home, { keep: mine }) : { ideas: ideas(rest).out, fixed: [], found: [], keys: [], close: null, sure: 0 };
+    if (!topic && by.length) { r.sure = 1; r.found = docs.filter(d => mine(d) && (!only || d.u.id === only) && d.n > 12).sort((a, b) => (b.u.id === home) - (a.u.id === home) || Math.abs(a.n - 60) - Math.abs(b.n - 60)).slice(0, 4).map(d => ({ d, x: cut(d.x, [], 360) })); }
+    if (topic && by.length && !r.found.length) { const all = quotes('quotes by ' + by[0], only, home); return { ...all, missed: 1 }; }
+    return { ...r, keys: [], kind: 'quotes', by, topic };
+  }
+  // The whole answer, whichever kind of question it is.
+  function answer(q, only, home) {
+    const two = pair(q); if (two) { const r = compare(two, only, home); if (r.sides.every(s => s.ideas.some(c => !WEAK.has(c.k))) && r.sides.some(s => s.keys.length || s.found.length)) return r; }
+    if (QUOTE.test(q)) return quotes(q, only, home);
+    const r = ask(q, only, home); return { ...r, kind: 'plain', undated: r.type === 'when' && r.found.length > 0 && !r.dated };
+  }
+
+  function ask(q, only, home, { keep, bar, all: every } = {}) {   // keep = which paragraphs to look at; bar = a word not to take as meaning the same (the other half of a comparison);  only = look in this unit; home = the unit whose page the student is on: its paragraphs come first when it's close
+    const { out: C, fixed } = ideas(q), type = after(q); if (bar) C.forEach(c => { c.alts = c.alts.filter((a, i) => !i || !(' ' + bar + ' ').includes(' ' + a[0] + ' ')); });
+    const all = C.reduce((a, c) => a + c.idf, 0), res = { ideas: C, fixed, type, keys: [], found: [], close: null, sure: 0 };
     if (!C.some(c => !WEAK.has(c.k))) return res;   // nothing to go on, such as “what did the Romans do”
     const top = Math.max(...C.map(c => c.idf)), lost = fixed.length || C.some(c => !docs.some(d => c.alts.some(a => a[1] > .5 && d.t.includes(' ' + a[0] + ' '))));   // a word the notes don't have, or a guess at one: be fussier
     // Key words the question names: their meanings come first.
@@ -81,7 +136,7 @@ const JarFind = units => {
       if (!l.length && alone) l = mine.filter(k => k.who && k.f.some(f => f.includes(c.k)));   // “Who is Pliny?”: there are two
       l.forEach(k => { if (!seen.has(k.m)) { seen.add(k.m); res.keys.push(k); } }); });
     res.keys = res.keys.slice(0, 2);
-    const list = docs.filter(d => !only || d.u.id === only).map(d => {
+    const list = docs.filter(d => (!only || d.u.id === only) && (!keep || keep(d))).map(d => {
       let s = 0, got = 0, named = 0;
       C.forEach(c => {
         const each = c.alts.map(([a, w]) => { const n = count(d.t, a); return n ? w * n * 2.2 / (n + 1.2 * (.4 + .6 * d.n / avg)) : 0; }), m = Math.max(...each), tf = m + .25 * Math.min(2 * m, each.reduce((a, b) => a + b, 0) - m), inT = hit(d.title, c), inS = hit(d.sec, c);
@@ -92,12 +147,16 @@ const JarFind = units => {
       // Words close together, in a sentence or two, beat the same words scattered about.
       const S = sentences(d.x), tight = Math.max(...S.map((z, i) => z + (S[i + 1] || '')).concat(d.cite || []).map(z => { const t = ' ' + seq(z).join(' ') + ' '; return C.reduce((a, c) => a + c.idf * hit(t, c), 0) / all; }));
       const lead = ' ' + seq(S[0]).slice(0, 7).join(' ') + ' ', first = C.reduce((a, c) => a + c.idf * hit(lead, c), 0) / all;   // a paragraph that opens with it is probably about it
-      return { d, cover, s: s * (.7 + .6 * tight) * (1 + .25 * first), tight };
+      // The date, the person or the reason, beside the words asked about
+      const near = type ? Math.max(0, ...S.map((z, i) => { const t = ' ' + seq(z).join(' ') + ' ', named = type === 'who' ? C.map(c => hit(d.title, c)) : [], h = C.reduce((a, c, j) => a + c.idf * Math.max(hit(t, c), named[j] || 0), 0) / all; return h * (type === 'why' || named.filter(x => x > .5).length > 1 ? 1 : order(z, C)) * (answers(z, type, C) ? 1 : type === 'why' && S[i + 1] && answers(S[i + 1], type, C) ? .6 : 0); })) : 0;
+      return { d, cover, s: s * (.7 + .6 * tight) * (1 + .25 * first) * (1 + (type === 'why' ? .3 : 1.2) * near * near), tight, near };
     }).sort((a, b) => b.s - a.s);
+    if (every) res.list = list;
     if (!list.length) return res;
     const best = list[0]; res.sure = best.cover;
     if (best.cover + best.tight < (lost ? 1.1 : .95)) { res.close = best.d; return res; }
-    res.found = list.filter((x, i) => i < 8 && x.s >= best.s * .5 && x.cover >= Math.max(.4, best.cover * .6)).slice(0, 3).map((x, i) => ({ d: x.d, x: cut(x.d.x, C, i ? 260 : 480) }));
+    const shown = list.filter((x, i) => i < 8 && x.s >= best.s * .5 && x.cover >= Math.max(.4, best.cover * .6)).slice(0, keep ? 4 : 3); res.dated = type === 'when' && shown.some(x => x.near >= .6);
+    res.found = shown.map((x, i) => ({ d: x.d, x: cut(x.d.x, C, keep ? 360 : i ? 260 : 480, type) }));
     return res;
   }
   // “Who was X?” when the notes only mention X in passing: true if nothing in them says who X is, such as “the poet X” or “X was a …”.
@@ -111,9 +170,9 @@ const JarFind = units => {
     return told ? '' : name && m[1].replace(/\b[a-z]/g, c => c.toUpperCase());
   }
   // The part of a long paragraph that answers best: whole sentences, in the booklet's words, with … where some are left out.
-  function cut(x, C, max) {
+  function cut(x, C, max, type) {
     if (x.length <= max * 1.25) return x;
-    const S = sentences(x), v = S.map(z => { const t = ' ' + seq(z).join(' ') + ' '; return C.reduce((a, c) => a + c.idf * hit(t, c), 0); });
+    const S = sentences(x), v = S.map(z => { const t = ' ' + seq(z).join(' ') + ' '; return C.reduce((a, c) => a + c.idf * hit(t, c), 0) * (type && answers(z, type, C) ? 1.7 : 1); });
     let best = [0, 1, -1];
     for (let a = 0; a < S.length; a++) { let len = 0, sum = 0; for (let b = a; b < S.length; b++) { len += S[b].length; if (len > max && b > a) break; sum += v[b] + (b === a ? v[b] * .3 : 0); if (sum > best[2] + 1e-9) best = [a, b + 1, sum]; } }
     let [a, b] = best; const len = () => S.slice(a, b).join('').length;
@@ -129,7 +188,7 @@ const JarFind = units => {
     for (let i = 0; i < W.length; i++) { const s = forms.find(s => s.every((w, j) => W[i + j] && W[i + j].s === w)); if (s) { out.push([W[i].a, W[i + s.length - 1].b]); i += s.length - 1; } }
     return out;
   }
-  return { ask, marks, passing };
+  return { ask, answer, marks, passing, dates };
 };
 if (typeof module !== 'undefined') module.exports = JarFind;
 
@@ -143,6 +202,9 @@ else window.Jar = (() => {
     yes: ['Fine. Here.', 'I was napping. This is what it says.', 'Seven hundred years old, and still doing homework.', 'You lifted the lid for this? Look here.', 'Yes, yes. Found it.', 'Hold the lid still. I’m reading.', 'I used to do emperors. Now I do this.', 'There. Shut the lid on your way out.'],
     maybe: ['Hmm. This is as close as I can get.', 'It’s dark in here, but I think you want this.', 'Not sure that’s what you meant. Try this.'],
     no: ['It isn’t in the notes. Put the lid back on.', 'I’ve looked. It isn’t in the notes. It’s a small jar, so it didn’t take long.', 'Not in the notes. Ask your teacher. They have legs.', 'Nothing. And now there’s a draught.'],
+    two: ['You want the two of them side by side. Fine. Hold the lid.', 'Two questions for the price of one. Typical.', 'This one. And that one. I have small arms, you know.'],
+    quote: ['Their words, not mine.', 'I knew some of these people. They talked too much.', 'Copy it out properly, and say who said it.'],
+    noquote: ['Nobody ancient said that. Not to me, anyway.', 'No quote. I’ve been through the whole jar.'],
     vague: ['That could mean anything. Give me a name, or a word from the booklet.', 'I need more than that. A name? A festival? A chicken?']
   };
   const pick = (a, q) => a[[...q].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7) % a.length];
@@ -192,19 +254,25 @@ else window.Jar = (() => {
     el.innerHTML = `<form class="jar-form"><label>Ask her something<input type="text" class="jar-q" maxlength="200" autocomplete="off" placeholder="Type a question"></label><button class="btn alt">Ask</button></form>
       <div class="jar-unit"></div><div class="jar-try"></div><div class="jar-log" role="log" aria-live="polite"></div>`;
     const $ = s => el.querySelector(s), inp = $('.jar-q');
-    const text = (x, C) => { let o = '', at = 0; J.find.marks(x, C).forEach(([a, b]) => { o += esc(x.slice(at, a)) + '<mark>' + esc(x.slice(a, b)) + '</mark>'; at = b; }); return o + esc(x.slice(at)); };
+    const text = (x, C, when) => { let o = '', at = 0; [...J.find.marks(x, C), ...(when ? J.find.dates(x, C) : [])].sort((a, b) => a[0] - b[0]).filter((m, i, l) => !l.slice(0, i).some(n => n[1] > m[0])).forEach(([a, b]) => { o += esc(x.slice(at, a)) + '<mark>' + esc(x.slice(a, b)) + '</mark>'; at = b; }); return o + esc(x.slice(at)); };
     const link = (d, x, t) => `<a href="${esc(ROOT + 'units/' + d.u.id + '/' + d.p.u)}" data-u="${esc(d.u.id)}" data-x="${esc(x.replace(/^… /, '').slice(0, 90))}">${t}</a>`;
     const where = d => (J.units.length > 1 ? esc(d.u.name) + ', ' : '') + esc(d.p.n + (/\./.test(d.p.n) ? ' ' : '. ') + d.p.s) + ': ' + esc(d.p.t);
     function answer({ q, only }) {
       const say = (t, h) => `<div class="jar-a"><p class="jar-says">${esc(t)}</p>${h || ''}</div>`;
       if (WORRY.test(q.toLowerCase().replace(/’/g, "'"))) return `<div class="jar-a">${CARE}</div>`;
       const know = `<p class="jar-note">${only ? 'I was only looking in ' + esc(J.units.find(u => u.id === only).name) : 'I looked in every Year ' + year.slice(1) + ' unit'}.</p>`;
-      const r = J.find.ask(q, only, home), C = r.ideas, keys = r.keys.map(k => `<div class="jar-key"><b>${esc(k.w[0])}</b>${esc(k.m)}</div>`).join('');
+      const r = J.find.answer(q, only, home), C = r.ideas, key = k => `<div class="jar-key"><b>${esc(k.w[0])}</b>${esc(k.m)}</div>`;
+      const hit = ({ d, x }) => `<div class="jar-hit">${d.kind === 's' && d.head ? `<b class="jar-src">${d.head === 'Scholar' ? '' : 'Source: '}${esc(d.head === 'Scholar' || d.head === 'Source' ? d.cite : d.head + (d.cite ? ' (' + d.cite + ')' : ''))}</b>` : ''}<p>${text(x, C, r.dated)}</p>${link(d, x, 'Read it in ' + where(d))}</div>`;
+      const guess = r.fixed.length ? `<p class="jar-note">Some of that wasn’t a word I know, so I guessed the spelling.</p>` : '';
+      if (r.kind === 'compare') return say(pick(LINES.two, q), guess + `<div class="jar-two">${r.sides.map(s => `<div><h3>${esc(s.name[0].toUpperCase() + s.name.slice(1))}</h3>${s.keys.map(key).join('') + s.found.map(hit).join('') || '<p class="jar-note">I can’t find anything more on this one.</p>'}</div>`).join('')}</div>` + (r.both ? '<h3>Both together</h3>' + hit(r.both) : '<p class="jar-note">Nothing in the notes puts the two together, so the comparing is up to you.</p>'));
+      if (r.kind === 'quotes') { const about = r.by.length ? ' by ' + r.by.join(' or ') : '';
+        if (!r.found.length) return say(r.topic || r.by.length ? pick(LINES.noquote, q) : 'A quote about what?', (r.topic || r.by.length ? `<p class="jar-note">I looked only at the ancient sources${esc(about)}. Try one word, such as a name or a place, or ask me without the word “quote”.</p>` : '') + know);
+        return say(pick(LINES.quote, q), guess + (r.missed ? `<p class="jar-note">I can’t find that${esc(about)}, but this is what I do have${esc(about)}.</p>` : '') + r.found.map(({ d, x }) => `<div class="jar-hit jar-quote"><blockquote>${text(x, C)}</blockquote><p class="jar-by">${d.by === '?' ? '' : `<b>${esc(d.by)}</b>`}<span>${esc(d.cite || d.head)}</span></p>${link(d, x, 'Read it in ' + where(d))}</div>`).join('')); }
+      const keys = r.keys.map(key).join('');
       if (!C.length || (!keys && !r.found.length && !r.sure && !r.close && C.every(c => c.idf < 1.5))) return say(pick(LINES.vague, q), know);
-      const spelt = r.fixed.length ? `<p class="jar-note">Some of that wasn’t a word I know, so I guessed the spelling.</p>` : '';
       if (!r.found.length) return say(keys ? pick(LINES.maybe, q) : pick(LINES.no, q), keys + (r.close ? `<p class="jar-note">The closest part is ${link(r.close, r.close.x, where(r.close))}.</p>` : '') + know);
       const some = J.find.passing(q, r, only);   // named in the notes, but never explained
-      return say(some ? 'Somebody mentions that name, but nobody says who it is.' : pick(r.sure < .7 ? LINES.maybe : LINES.yes, q), (some ? '<p class="jar-note">Your notes don’t explain this person. Here is where the name comes up.</p>' : '') + spelt + keys + r.found.map(({ d, x }) => `<div class="jar-hit">${d.kind === 's' && d.head ? `<b class="jar-src">Source: ${esc(d.head)}${d.cite ? ' (' + esc(d.cite) + ')' : ''}</b>` : ''}<p>${text(x, C)}</p>${link(d, x, 'Read it in ' + where(d))}</div>`).join(''));
+      return say(some ? 'Somebody mentions that name, but nobody says who it is.' : pick(r.sure < .7 ? LINES.maybe : LINES.yes, q), (some ? '<p class="jar-note">Your notes don’t explain this person. Here is where the name comes up.</p>' : '') + guess + (r.undated ? '<p class="jar-note">I can’t see a date for that one. A date below may belong to something else.</p>' : '') + keys + r.found.map(hit).join(''));
     }
     const draw = () => { $('.jar-log').innerHTML = asked.map(x => `<div class="jar-turn"><p class="jar-you"><span>You asked</span>${esc(x.q)}</p>${answer(x)}</div>`).join('') + (asked.length ? '<button type="button" class="jar-clear">Clear my questions</button>' : ''); $('.jar-try').hidden = !!asked.length; };
     const stuck = () => { $('.jar-log').innerHTML = '<p class="jar-note">The lid is stuck: the notes didn’t load. Check the internet and ask again.</p>'; };
@@ -229,7 +297,7 @@ else window.Jar = (() => {
   }
 
   const WHO = 'She is the Sibyl of Cumae, the prophetess who led Aeneas through the underworld. Apollo gave her as many years as the grains of sand in her hand, but she forgot to ask to stay young. She shrank and shrank, until she fitted in a jar.';
-  const HOW = 'Ask her about anything in your units and she’ll find the best bits in your notes, word for word. She’s a look-up, not an AI: if it isn’t in the notes, she’ll say so.';
+  const HOW = 'Ask her about anything in your units and she’ll find the best bits in your notes, word for word. She’s a look-up, not an AI: if it isn’t in the notes, she’ll say so. She can also compare two things, or find you a quote.';
   function mount(el, { year }) {
     list(year).catch(() => []).then(l => { if (!l.length || !el.isConnected || el.firstChild) return;
       el.innerHTML = `<section class="card jar"><div class="jar-top">${ART}<div><h2>Ask the Thing in the Jar</h2><p>${WHO}</p><p>${HOW}</p></div></div><div class="jar-box"></div></section>`;

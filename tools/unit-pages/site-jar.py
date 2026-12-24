@@ -34,7 +34,7 @@ def text(e):
     return unicodedata.normalize('NFC', re.sub(r'\s+([,.;:!?)])|(?<=[(])\s+', lambda m: m[1] or '', re.sub(r'\s+', ' ', e.get_text(' '))).strip())
 
 
-def read(path):
+def read(path, who):
     """The parts of one page: [(section id, its title, paragraphs)] and the page's name."""
     soup = BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
     name, out = text(soup.title).split(' · ')[0], []
@@ -55,13 +55,19 @@ def read(path):
                 t = text(h).rstrip(':') + ': ' + body if body else ''
                 seen |= {text(p) for p in e.find_all(['p', 'li'])}
             else:
+                # A quotation: who said it is in its <cite>, inside or just after. class "src" = an ancient source; the others are modern scholars.
+                c = e.name == 'blockquote' and (e.find('cite') or e.find_next_sibling('cite'))
+                cite = text(c).split(' Our own translation')[0].rstrip('.') if c else ''
+                if c and c.parent is e:
+                    c.extract()
                 t = text(e)
             if len(t) < 40 or TASK.match(t) or t in seen or t.endswith('?') and '. ' not in t:
                 continue
             seen.add(t)
-            ps.append(['s' if e.name == 'blockquote' else 'p', t])
+            by = e.name == 'blockquote' and 'src' in e.get('class', []) and B.ancient('Source', cite, who)
+            ps.append((['s', t, 'Source' if by else 'Scholar', cite] + ([by] if by else [])) if e.name == 'blockquote' and cite else ['s' if e.name == 'blockquote' else 'p', t])
         if ps:
-            out.append((sec['id'], title, [[k, t] for i, (k, t) in enumerate(ps) if not any(j != i and t in u for j, (_, u) in enumerate(ps))]))
+            out.append((sec['id'], title, [x for i, x in enumerate(ps) if not any(j != i and x[1] in u[1] for j, u in enumerate(ps))]))
     return name, out
 
 
@@ -69,18 +75,20 @@ def main():
     lines = [x for x in (ROOT / 'units/same-words.txt').read_text(encoding='utf-8').splitlines() if x.strip() and not x.startswith('#')]
     split = lambda g: [x.strip() for x in g.split(' / ')]
     same = [[split(x) for x in g.split(' > ')] if ' > ' in g else split(g) for g in lines]
+    names = B.key_words({})
+    who = {f: k[0][0] for k in names[0] if k[2] == 'who' for f in k[0]}
     for S in SITES:
         parts, home = [], ROOT / S['dir']
         for p in sorted(home.rglob('index.html'), key=lambda p: [int(x) if x.isdigit() else x for x in re.findall(r'\d+|[a-z]+', str(p.relative_to(home)))] and str(p)):
             rel = p.parent.relative_to(home).as_posix()
             if rel == '.' or rel.split('/')[0] in ('my-work', 'mark', 'briefs'):
                 continue
-            name, secs = read(p)
+            name, secs = read(p, who)
             m = re.match(r'(?:Path \d )?(\d+\.\d+)\s+(.*)', name)
             n, s = (m[1], m[2]) if m else (rel.split('/')[0].replace('path', '').replace('-', '.'), name)
             parts += [{'u': f'../../{S["dir"]}/{rel}/#{i}', 'n': n, 's': s, 't': t, 'p': ps} for i, t, ps in secs]
         words = ' '.join(x[1] for p in parts for x in p['p'])
-        keys = B.Keys(*B.key_words({}))
+        keys = B.Keys(*names)
         keys.mark(B.esc(words))
         used = [k for i, k in enumerate(keys.keys) if i in keys.used and k[2] == 'who']
         out = {'name': S['name'], 'year': 'Year 13', 'ask': S['jar'], 'keys': [{'w': f, 'm': m, 'who': 1} for f, m, _ in used], 'same': same + [split(g) for g in S['same']], 'parts': parts}

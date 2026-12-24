@@ -15,7 +15,7 @@ from pathlib import Path
 
 V = 17  # bump to refresh unit-pages.css / unit-pages.js in browsers
 EV = 3   # bump to refresh units/end-of-unit.js and .css (the End of unit page)
-JV = 4   # bump to refresh jar/jar.js and .css (Ask the Thing in the Jar; also in year.js)
+JV = 5   # bump to refresh jar/jar.js and .css (Ask the Thing in the Jar; also in year.js)
 MINIGAMES = False  # the @minigame buttons on section pages. Off since 23 Dec 2026, when the games moved to the Games page (games/); True and a rebuild brings them back
 GV = 20  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has one)
 NV = 4   # bump to refresh units/my-notes.js and .css (the My notes box; also in stupid-pots/lms.js)
@@ -408,10 +408,40 @@ def search_index(unit, sections, keys):
     return {'name': unit['name'], 'keys': [{'w': f, 'm': m} for f, m, _ in keys], 'parts': parts}
 
 
+# Works that the booklets name without their author.
+WORKS = {'Argonautika': 'Apollonius of Rhodes', 'Iliad': 'Homer', 'Odyssey': 'Homer', 'Aeneid': 'Virgil', 'Georgics': 'Virgil', 'Eclogues': 'Virgil', 'Works and Days': 'Hesiod', 'Theogony': 'Hesiod',
+         'Agamemnon': 'Aeschylus', 'Medea': 'Euripides', 'Bacchae': 'Euripides', 'Euthyphro': 'Plato', 'Meno': 'Plato', 'Republic': 'Plato', 'Apology': 'Plato', 'Phaedo': 'Plato', 'Symposium': 'Plato', 'Theaetetus': 'Plato',
+         'Yasna': 'The Avesta', 'Vendidad': 'The Avesta', 'Fargard': 'The Avesta', 'Digest': 'The Digest of Roman law', 'Elder Edda': 'The Elder Edda', 'Homeric Hymn': 'Homeric Hymn'}
+
+# Writers and texts that are not in units/who-is-who.txt, only named when quoted.
+MORE = {'Vitruvius': 'Vitruvius', 'Pausanias': 'Pausanias', 'Servius': 'Servius', 'Hippocratic author': 'A Hippocratic author', 'Res Gestae': 'Augustus', 'Twelve Tables': 'The Twelve Tables', 'Aulus Gellius': 'Aulus Gellius',
+        'Cornelius Nepos': 'Cornelius Nepos', 'Achievements of the Divine Augustus': 'Augustus', 'Propertius': 'Propertius', 'Aelius Donatus': 'Aelius Donatus', 'Dante': 'Dante', 'Mark': 'The Gospel of Mark', 'Oxyrhynchus Papyrus': 'Oxyrhynchus Papyrus'}
+
+
+def ancient(head, cite, who, about=''):
+    """Who wrote a source, for "give me a quote": '' = not ancient (a modern scholar, a film script); '?' = ancient, with no author named.
+    who = {a writer's name as it may be written: the name to show}."""
+    who = {**who, **MORE}
+    first = lambda t, names: min(((m.start(), -len(n), names[n]) for n in names for m in [re.search(r'\b' + re.escape(n) + r'\b', t)] if m), default=(0, 0, ''))[2]
+    label = re.match(r'(Source|Primary|Text|Document|Proem|Extract)\b', head)
+    text = re.sub(r'\(?\btr(?:ans)?\..*', '', cite)
+    if re.match(r'(Scholar|Scene|Script)\b', head) or re.search(r'\(20\d\d\), |\bInterview\b|discussed by', cite) or re.search(r'\((?:c\. )?1\d\d\d(?:[–-]\d+)?[);]|Nietzsche', text) and 'Dante' not in cite:
+        return ''
+    if not label and not first(head, who) and (not cite or re.search(r'\bpp?\. ?\d|\bch\. ?\d|\((?:rev|\w+ )?.*(?:19|20)\d\d\)|\b(?:19|20)\d\d\b|\bnotes\b|\breview\b|summari|quoted by|quoted in|retold|^[Oo]n |^“', text)):
+        return ''
+    if label and re.search(r'from your booklet|\bmodern\b', cite, re.I):
+        return ''
+    if not label and head in who:
+        return who[head]
+    return first(text, who) or first(head, who) or first(text, WORKS) or about or ('?' if label else '')
+
+
 def jar_index(unit, sections, keys):
     """units/<id>/jar.json: what the Thing in the Jar looks through (jar/jar.js), paragraph by paragraph: the reading ('p'),
     the sources ('s') and the tables ('t'). Questions, activities and model answers are left out, so nobody can skip the questions."""
     root, parts = Path(__file__).resolve().parents[2] / 'units', []
+    who = {f: k[0][0] for k in keys if k[2] == 'who' for f in k[0]}
+    about = {'y13-id-ovid': 'Ovid', 'y11-rr': '?'}.get(unit['id'], '')   # Ovid's sources give only the book and the lines; Roman Religion's have titles for headings
     for s in sections:
         k = 0
         for part in s['parts']:
@@ -431,7 +461,8 @@ def jar_index(unit, sections, keys):
                         ps.append(['p', plain(rest)])
                     elif w == '>':
                         f = [x.strip() for x in plain(rest).replace(' // ', ' ').split('|', 2)]
-                        ps.append(['s', f[2], f[0], f[1]] if len(f) == 3 else ['s', ' '.join(f)])
+                        by = ancient(f[0], f[1], who, about) if len(f) == 3 else ''
+                        ps.append(['s', f[2], f[0], f[1]] + ([by] if by else []) if len(f) == 3 else ['s', ' '.join(f)])
                     elif w == 'table':
                         rows = [re.sub(r'(\s*(;;|//|·)\s*([–—?]\s*(?=;;|//|·|$))*)+', ' · ', plain(r)).strip(' ·') for r in rest.split('||')[1:]]
                         ps += [['t', r] for r in rows if ' · ' in r and not r.endswith('1 2 3 4 5')]  # not the rows a student fills in

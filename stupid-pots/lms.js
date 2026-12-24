@@ -169,7 +169,7 @@
   // My notes, the box at the right edge of every Stupid Pots and Crusty Old Buildings page (units/my-notes.js; the booklet units load it themselves)
   if (/\/(stupid-pots|crusty-old-buildings)\/(?!my-work|mark|briefs)[^/]+\//.test(location.pathname)) {
     // and, under it, the small jar (jar/jar.js), which needs the notes to be there first
-    for (const f of ['../units/my-notes', '../jar/jar']) document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: ROOT + f + '.css?v=4' }), Object.assign(document.createElement('script'), { src: ROOT + f + '.js?v=4', async: false }));
+    for (const f of ['../units/my-notes', '../jar/jar']) document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: ROOT + f + '.css?v=5' }), Object.assign(document.createElement('script'), { src: ROOT + f + '.js?v=5', async: false }));
   }
 
   // thick description box after the page's writing options
