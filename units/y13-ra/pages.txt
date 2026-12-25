@@ -1211,19 +1211,61 @@ table Who? ;; What they gave ;; What they got || Annobal Rufus ;; _Money_ ;; · 
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
 p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
-lead Leptis Magna Theatre.jpg | Daviegunn | Public domain | The theatre from the top row. | 3447x2277
+study The Theatre at Lepcis Magna | Who is really on show here? | 1–2 CE : Paid for by Annobal Rufus ;; Limestone, with marble added in the 2nd century : Built partly on a slope ;; About 88 metres across : Three curves of columns behind the stage ;; Lepcis Magna, Libya : Right beside the sea
+lead Leptis Magna Theatre.jpg | Daviegunn | Public domain | The theatre from the top row. | 3447x2277 | | From the top
 dot 47 40 | The stage wall | It has three curves of columns. It was once closed & much higher, so you couldn’t see the sea. This seems a waste of a good sea.
 dot 51 57 | The stage | It is low & long, & the actors came in through the doors behind.
 dot 50 70 | The orchestra | In a Greek theatre the chorus danced here. The Romans cut it down to a half circle & gave it to the important people.
 dot 53 81 | The low wall | It keeps the important people apart from everybody else. Think of the rope at a nightclub.
 dot 13 67 | The seats | They are in wedges & curved rows. So the shape sorts people out & it helps them to hear as well.
-shot Inscription Theatre Leptis Magna Libya.JPG | Papageizichta | CC BY-SA 3.0 | Annobal’s inscription | It is right over an entrance in a neat frame. So you had to walk under his name to get in. | The Latin letters are deep & even, & the Punic is cut underneath. | Political: so he says “I am loyal” & “I am one of you” in the same place. Clever chap, our friend Annobal.
+lead Leptis Magna - Labdah, Libya November 2004 (6769454561).jpg | Sludge G | CC BY-SA 2.0 | The seats, with the sea behind. | 2399x1599 | | The seats
+dot 40 40 | The rows of seats | Now, how do you give thousands of people a good view? You make the seats curve & climb. So nobody has a tall person’s hat in front of them, or not for long.
+dot 17 36 | A way up through the seats | These two slabs protect an opening. So the crowd came up from the passages below & popped out in the middle of the rows, like rabbits.
+dot 47 60 | Wide steps at the front | They are lower & wider than the other rows. So there was room for your own chair, if you were important enough to bring one.
+dot 70 90 | The low wall | On this side of it you are somebody. On that side you are not. It is only waist high, but everybody knew what it meant.
+dot 64 47 | A dark doorway | This is the side passage. Annobal’s name is right on top of it, & we will read it in a minute.
+dot 86 75 | The front of the stage | It has little curved & square niches, so even the edge of the stage gets dressed up.
+lead Archaeological Site of Leptis Magna-108966.jpg | Francesco Bandarin | CC BY-SA 3.0 igo | On the stage. | 2048x1536 | | On the stage
+dot 27 32 | The big columns | The marble ones were put up in the 2nd century, long after Annobal was dead. So he paid for the show & somebody else changed the set.
+dot 45 12 | A bit of the beam | It joins the columns along the top. There were once two more storeys above this, so look up & imagine them.
+dot 40 68 | The stone base | The columns stand on a platform, so they look even taller next to the actors.
+dot 80 28 | Forward & back | Can you see that the wall doesn’t run straight? It bends in & out, so there is always light on one part & shadow on another.
+dot 65 80 | The wooden floor | This is modern, but the Romans had a wooden floor as well, because you can put trapdoors in it.
+lead Greek inscription written on top of the entrance door of the Theatre in Leptis Magna.jpg | Aymen Aiblu | CC BY-SA 4.0 | Annobal’s inscription. (The photographer called it Greek, but it is Latin & Punic. So check your captions.) | 4608x3072 | | Read the stone
+dot 26 48 | DIVI F | It is short for divi filius, son of a god. So Augustus gets the first line & the most impressive father.
+dot 10 54 | ANNOBAL RVFVS | Here he is, our friend Hannibal, in the second line. It is a Punic first name with a Roman name stuck on the end.
+dot 72 54 | AMATOR CONCORDIAE | Lover of harmony. So he is the sort of chap who wants everybody to get along, or he would like us to think so.
+dot 22 60 | SVFES | This is a Punic word in Latin letters. The sufetes were the top magistrates, as they had been in Carthage.
+dot 75 60 | D S P | De sua pecunia, from his own money. It takes only three letters, but this is the whole point of the stone.
+dot 56 72 | The Punic | These curly letters are the same message again for the locals, & you read them from right to left.
+lead Theatre 1.jpg | slsphotolibrary | CC BY-SA 2.0 | The back of the theatre, from the street. | 2496x1664 | | From the street
+dot 40 66 | The curved wall | The curve on the outside is the curve of the seats on the inside. So the building tells you what it is before you have bought your nuts.
+dot 9 70 | A big arch | You came in off the street here & went along a passage under the seats.
+dot 53 58 | Flat strips | They are thin pilasters, & they stop a very long wall from being a very boring wall.
+dot 48 12 | Columns at the top | There was a covered walk around the top of the seats. So you could have a stroll & look at the sea when the play was bad.
+dot 29 37 | More arches | The top part is all built up on walls & vaults, because the slope has run out.
+term A | A closed world | 1 | 5 20 88 50 | The stage wall was once as high as the seats & it shut out the view. So for a few hours there was nothing in the world but the show.
+term A | Light & shadow | 3 | 0 2 100 58 | The columns come forward & go back again. So the sun moves across & the wall changes all day long, like very slow television.
+term A | A frame for words | 4 | 0 40 100 43 | It has a border with little handles, as if you could pick it up & carry it. So the words are treated like a picture.
+term T | A bit of hill & a bit of building | 5 | 0 30 92 55 | The lower seats rest on the ground & the upper ones on vaults. A Greek needed a hill, but a Roman could make up the difference.
+term T | Crowd control | 2 | 9 29 32 12 | There are openings, stairs & passages, so people could come & go quickly. Remember this when we get to the Colosseum.
+term T | One building | 2 | 52 20 48 45 | The seats are joined to the stage building at the side. In Greece you can walk through a gap here.
+term T | Marble on top of limestone | 3 | 0 5 62 82 | The bases are rough local stone & the columns are imported marble. So spend your money where people are looking.
+term I | A place for everyone | 2 | 38 55 52 41 | Social: you have wide steps in front, a wall, & then everybody else. So you could see the whole of society without looking at the stage.
+term I | Loyal to Rome | 4 | 8 46 92 7 | Political: Augustus comes first. This is only thirty years or so after he won, & a man at the edge of the Sahara already knows his titles by heart.
+term I | Proud to be Punic | 4 | 20 63 80 14 | Political: he doesn’t hide where he comes from. So being Roman here didn’t mean that you stopped being something else.
+term I | Look what I gave you | 4 | 66 57 14 7 | Social: rich people paid for buildings & got honour back. So I would say that Annobal got a bargain, because we are still talking about him.
+p So, we have been sitting in the seats, standing on the stage & reading over the door. Now have a look around the rest of it, & don’t miss the handshake.
 shot Theatre Leptis Magna 02.JPG | SashaCoachman | CC BY-SA 3.0 | A side entrance | You go through a dark tunnel beside the bright seats, & then you come out into the noise. | The passage runs under the seats at the side of the stage. It joins the seats to the stage building, which Greek theatres don’t do. | Social: there were different doors for different people.
 shot Theatre 2 (Leptis Magna).jpg | slsphotolibrary | CC BY-SA 2.0 | The back | It is tall, plain & serious, so all the show is on the inside. | The upper seats are held up by walls & vaults. Only the lower ones use the slope of the ground. | Political: from the street it looks like a very important public building, & it was.
 shot Leptar.jpg* | Yelles | CC BY-SA 3.0 | Looking the other way | This is what the actors saw, & there are some visitors to give you the scale. The columns along the top belong to the walk & the little temple there. | There are stone seats on a slope below, & they are built up behind. | Religious: Ceres, who looked rather like Livia, watched the actors from the top. So don’t forget your lines.
 shot Leptis Magna scène du theatre.jpg | Ursus | CC BY-SA 4.0 | On the stage | A statue still stands there. He is one of the twins Castor & Pollux. | Marble columns were added in the 2nd century, & the first stage wall was plainer. | Religious: a theatre belonged to the gods as well as to the actors.
 shot Leptis Magna (72) (8288881469).jpg | Joe Pyrek | CC BY-SA 2.0 | The columns | They stand in groups, with some forward & some back, so the light & shadow change all day. | The shafts & capitals come from different quarries. Many were put back up in the 20th century. | Social: the city keeps up with fashion. A theatre was never finished as long as somebody wanted to be thanked.
 shot The Theatre of Leptis Magna.jpg | Aymen Aiblu | CC BY-SA 4.0 | From the side | Now you can see how close the stage & the seats are, so nobody was far from the action. | It is one building with one shape. In Greece the stage & the seats were separate. | Social: so we have the whole city in one room, & in order.
+shot Leptis Magna (73) (8288880423).jpg | Joe Pyrek | CC BY-SA 2.0 | The handshake | This is another copy of the inscription, over another door. And look, in the middle of the words there are two hands shaking! | The hands are carved to stand out, & the letters are cut in. So the carver planned the space for them. | Political: it isn’t explained anywhere, but he does call himself a lover of harmony. So I would say that it is a picture of that. What do you think?
+shot Theater Leptis Magna 03.JPG | SashaCoachman | CC BY-SA 3.0 | Under the seats | Look at the ceiling. It goes up in steps, because you are looking at the bottom of the seats! | The blocks are cut so well that they work as the ceiling down here & as the seats up there. | Social: thousands of people came through passages like this one & came out into the sunshine. So even getting in was a bit of theatre.
+shot Roman Amphitheatre, Leptis Magna 3.jpg | Syed Wali Peeran | CC BY-SA 4.0 | The top of the seats | The photographer calls it an amphitheatre, but count the sides. It is only half of one, so it is a theatre. | The tall columns at the top belong to the walk & the little temple up there. | Religious: so the goddess who looked like Livia had the best view in the house.
+shot Libya 5453 Leptis Magna Luca Galuzzi 2007.jpg | Luca Galuzzi | CC BY-SA 2.5 | All of it at once | From here it is like a big stone ear. | You can see how the seats, the half circle & the stage all fit together. | Political: a town on the edge of Africa has the same theatre as a town in Italy. So this is what the Empire looks like from the seats.
 table Idea ;; Where you can see it ;; How sure are we? || Political: loyalty to Augustus ;; The first words of the inscription ;; Sure. It names him || Social: everyone has a place ;; Front seats, low wall, upper rows ;; Sure. Laws about seating existed in Rome || Local pride: Punic and Roman together ;; Two languages, two kinds of title ;; Sure
 q How does the shape of the theatre show social class?
 q Why does it matter that the inscription is over the entrance?
@@ -1276,12 +1318,44 @@ table Feature ;; Practical function ;; Message || 80 entrances ;; · ;; · || Se
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
 p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
-lead Colosseum-Rome-May-2009.jpg | Acediscovery | CC BY 4.0 | The upper part of the Colosseum. The ground floor is below the photo. | 3264x2346
+study The Colosseum | A gift to the people, or a warning? | About 70–80 CE : Begun by Vespasian, opened by Titus, finished by Domitian ;; Travertine, tufa, brick & concrete : About 300 tons of iron clamps as well ;; 189 by 156 metres : 48 metres high ;; Rome : On top of Nero’s lake
+lead Colosseum-Rome-May-2009.jpg | Acediscovery | CC BY 4.0 | The upper part of the Colosseum. The ground floor is below the photo. | 3264x2346 | | The outside
 dot 60 83 | Second storey | These half columns are Ionic. The ground floor has the plainer Tuscan or Doric kind.
 dot 60 53 | Third storey | Now we have Corinthian, which looks the lightest. So it is heavy at the bottom & light at the top, like a sensible sandwich.
 dot 37 30 | The top | It is a plain wall with flat pilasters & small windows, so it puts a lid on the whole thing.
 dot 65 13 | Sockets at the top | They held the wooden masts for the awning that kept off the sun.
 dot 84 54 | Half columns | What do they hold up? Nothing. The arches do the work, & the columns are there to give it Greek manners.
+lead Colosseum (8473462785).jpg | Edgar Jiménez | CC BY-SA 2.0 | Inside, with a bit of the floor put back. | 2048x1536 | | Inside
+dot 58 88 | The floor | This part is modern. The Roman floor was wood with sand on it, & the word for sand is harena. So now you know where arena comes from.
+dot 28 78 | The underground | The rest of the floor has gone, so we can see things that the crowd never saw.
+dot 40 46 | Broken vaults | These sloping bits held up the seats. The marble has been taken, so you are looking at the skeleton.
+dot 72 28 | The top wall | The poor, the slaves & the women were up here. So it is a long way down, & I hope that they had good eyes.
+dot 93 45 | Doorways | They let the crowd into the rows from behind. The Romans called one a vomitorium, & no, it isn’t for being sick in.
+lead Rome - Colosseum hypogeum.jpg | SRP1998 | CC BY 4.0 | The hypogeum, under the floor. | 7008x4672 | | Under the floor
+dot 54 62 | The main corridor | It runs down the middle from one end to the other. So this was the main road for lions, scenery & people.
+dot 30 38 | Brick & tufa walls | They held up the floor & made the lanes. It was all changed again & again over 400 years, so it is a puzzle.
+dot 47 86 | Blocks of stone | You can see them in rows along the sides. A lot of the machinery stood in these lanes, & it was made of wood, so it has gone.
+dot 65 12 | Tourists | Look how small they are. So this is how deep it is: about six metres from the floor of the arena.
+dot 40 3 | White seats | Somebody tried to put a few seats back in the 1930s. It isn’t thought to be right, so don’t trust everything that looks clean.
+lead Maquette du Colisée (5839478980).jpg | Jean-Pierre Dalbéra | CC BY 2.0 | A model of how it looked. | 1600x1200 | | The model
+dot 30 57 | The masts | There were 240 of them for the awning. The sailors who worked it came from the fleet at Misenum, on the Bay of Naples.
+dot 62 17 | The top gallery | This had a wooden roof & columns. So the worst seats at least had some shade.
+dot 48 51 | The arena | It is an oval, about 83 by 48 metres. So why isn’t it a circle? Because in an oval the action spreads out & nobody gets stuck in a corner.
+dot 80 83 | Cut open | The model is cut away here, so you can see the rings of piers & corridors. The seats are just the lid.
+dot 25 86 | The arches | There are 80 on every floor. So it was as easy to get out as it was to get in, unless you were on the programme.
+dot 30 30 | Rows & rows | It held about 50,000 people. So that is Eden Park on a big night, & everybody in Gisborne could come & there would still be room.
+term A | Three kinds of column | 1 | 0 38 100 62 | Plain at the bottom & fancy at the top. Remember our order: Doric or Tuscan, Ionic, Corinthian. This is the best place in the world to learn it.
+term A | Again & again & again | 1 | 0 38 100 32 | It is the same arch with the same frame, 80 times. So it isn’t clever, it is just huge, & this is why it works.
+term A | An arch in a Greek frame | 1 | 42 40 34 34 | The arch is Roman & the columns around it are Greek. So it is the same idea as the Arch of Titus down the road.
+term T | Vaults that hold seats | 2 | 0 36 100 24 | Every slope is a concrete vault. The Greeks needed a hill, but the Romans built the hill.
+term T | Lifts | 3 | 20 15 60 80 | At first there were 28 lifts, & somebody has worked out that it took 224 people to work them all. So a lion came up like magic, & magic is hard work.
+term T | The right stuff in the right place | 4 | 0 60 60 40 | Travertine takes the weight, tufa & brick fill in & concrete makes the vaults. Think back to the Pantheon.
+term T | The awning | 4 | 5 45 90 20 | Ropes, masts & sailors. We don’t know exactly how it worked, so have a go at drawing it.
+term I | Society in stone | 4 | 8 10 84 48 | Social: senators in front & then down, or rather up, to the poor. So you could look at the crowd & read Rome from top to bottom.
+term I | Not Nero | 2 | 0 30 100 70 | Political: he had a private lake here. So the Flavians filled it in & invited everybody. It is a bit like turning a mansion into a stadium.
+term I | Power over nature | 3 | 0 15 100 85 | Political: animals came from all over the Empire & came up out of the floor when the emperor wanted. Then they were killed. So what is this saying about Rome?
+term I | Bread & circuses | 2 | 0 30 100 55 | Political: Juvenal said that the people only wanted bread & circuses. He is a satirist, so he is being nasty, but somebody was paying for the circuses.
+p Now, the Colosseum has been open for nearly 2,000 years & it has been a stadium, a castle, a block of flats & a garden. So let’s have a look at some of its lives, & please remember that people died here.
 shot A dictionary of Greek and Roman antiquities.. (1849) (14595511648).jpg | W. Smith, 1849 | No known restrictions | The plan | It is an oval with rings & spokes. Each quarter of the drawing shows a different floor, so don’t panic. | Ring corridors & stairs carry the seats & move the crowd. | Political: so this is a machine for getting the whole of Rome into one place in front of the emperor.
 shot Colosseum-profile-english.png | unknown | Public domain | Who sat where | The nearer you were to the arena, the more you mattered. Women & the poor were at the top. | The seats lean on vaults that get higher towards the outside. | Social: this is Roman society drawn in stone, & everybody could see exactly where they belonged. How would you like that at assembly?
 shot 0 Colosseum - Rome 111001 (5).JPG | Jean-Pol Grandmont | CC BY-SA 3.0 | A corridor | It is one arch after another, like two mirrors facing each other. It is beautiful, & it was also the way to the toilet. | There are travertine piers with a concrete vault above. It is strong, it is quick to build & it can’t burn. | So it is the same idea as an aqueduct, only bent around into a ring.
@@ -1290,6 +1364,12 @@ shot Rome - Colosseum, interior overview.jpg | SRP1998 | CC BY 4.0 | Inside | Th
 shot Hypogeum of the Colosseum seen from above, Rome.jpg | Wilfredo Rodríguez | CC0 | Under the floor | It is a maze of walls in curves & straight lines, & nobody was supposed to see it. | Lifts & trapdoors brought up animals & scenery. Most of it was put in under Domitian. | Political: the emperor makes a forest or a lion appear out of nothing. But the people & animals down here paid for that surprise.
 shot Colosseum Ses Titus 80AD.JPG | Rc 13 | CC BY-SA 3.0 | On a coin | This is a coin of Titus from 80 CE. You can see the outside & the crowd inside at once. | The artist tips the building towards us, just as they do on Trajan’s Column. | Political: so people who never went to Rome could hold the Colosseum in their hand.
 shot Foto aerea del Colosseo.jpg | Aeroshot.it | CC BY-SA 4.0 | From the air | Half of the outer ring has fallen down, so the building has very kindly drawn us its own cross-section. | Earthquakes brought down the south side, which stands on softer ground. | Even broken it stands for Rome. So I would say that the Flavians got their money’s worth.
+shot Gladiator graffiti carved in stone made by people in the stands in the Colosseum, Gladiators – Death and Triumph at the Colosseum exhibition, Museum und Park Kalkriese (9618172940).jpg | Carole Raddato | CC BY-SA 2.0 | Somebody was bored | A fan scratched these gladiators on the stone. It is terrible drawing, & I love it. | It was done with something sharp, & I suppose that the guards were looking the other way. | Social: nearly everything we have was made by the rich. So here for once is somebody in the crowd, & they came for the fighters & not for the emperor.
+shot Colosseum Tunnel 1 (14982926856).jpg | daryl_mitchell | CC BY-SA 2.0 | A tunnel | It is low, wet & dark, & there is a light at the end. So who do you think walked along here? | Big blocks were fitted together, & some of them are still holding up the building. | Social: the crowd saw glory & the people down here saw this. So always ask what a building looks like from the back door.
+shot Inner Ring (14819287448).jpg | daryl_mitchell | CC BY-SA 2.0 | Look at the holes | The stone is covered in holes. Was it woodworm? No! | The blocks were held together with iron clamps, & in the Middle Ages people dug the iron out. | So the holes tell us two stories: how the Romans built it, & how poor Rome was afterwards.
+shot Colosseum by Altobelli and Molins 1860 (01).jpg | Altobelli & Molins, about 1860 | Public domain | When it was a church | There is a big cross in the middle & little shrines around the edge. The floor is just earth, so nobody could see the tunnels. | It is a very early photograph, so people had to stand still for it. | Religious: the Popes made it a place to remember Christian martyrs. So the building that showed off Roman power now showed off somebody else’s.
+shot Il Colosseo LACMA M.2008.40.95.jpg | James Anderson, 1800s | Public domain | Somebody has started to dig | Now look: a curved trench & some walls are coming up out of the floor. So this must be later than the photo with the cross. | See, you can put photographs in order just like stupid pots. | In the 1870s Italy was a new country & it wanted its own Roman past. So digging is political too.
+shot In Coliseum, Rome LOC 28800105370.jpg | Library of Congress | Public domain | A crowd again | This is from the early 1900s. People are sitting on the ruins & there are flags up. | It is still doing its job, so the shape works even when it is broken. | Political: if you want to look important, stand in the Colosseum. Emperors, Popes & prime ministers have all had the same idea.
 table Idea ;; Where you can see it ;; How sure are we? || Political: the Flavians give Rome back to the people ;; The place, on top of Nero’s lake ;; Sure. Martial says it || Social: everyone in the right place ;; Seating and numbered entrances ;; Sure || Political: power over nature and life ;; The hypogeum, and the beasts from the provinces ;; Sure about the shows. How the crowd felt is harder to know
 q Explain how one technique made it possible to hold so many people.
 q What does the coin tell us about Titus’ aims?
@@ -1334,16 +1414,62 @@ table Building ;; Who paid? ;; Who came? ;; What did they learn about Rome? || T
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
 p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
-lead Leptis Magna. Thermen Plattegrond, GD004583.jpg | University of Leuven | Public domain | The plan of the baths, on an old glass slide. | 3732x3197 | letters
+study The Baths at Lepcis Magna | What does a Roman do all afternoon? | 126–127 CE : Dedicated under Hadrian ;; Local stone & concrete, covered in marble : From Greece, Asia Minor & further ;; Two sides that match : Copied from the great baths of Rome ;; Lepcis Magna, Libya : Very few free photos exist, so we visit the other baths in town as well
+lead Leptis Magna. Thermen Plattegrond, GD004583.jpg | University of Leuven | Public domain | The plan of the baths, on an old glass slide. | 3732x3197 | letters | The plan
 dot 63 40 | The pool | It was in the open air with columns on three sides, & this is where you came in.
 dot 48 40 | The cold room | This is the biggest room, with a plunge pool at each end. So you were cold in style.
 dot 36 40 | The warm room | You passed through it on the way to the heat, so that it wasn’t such a shock.
 dot 26 40 | The hot room | It sticks out on the south side. Why? Because that is where the sun is.
 dot 40 20 | Side rooms | Whatever is on this side is on the other side too. So once you know half of the building, you know all of it.
+lead 27 Eastern Baths.jpg | slsphotolibrary | CC BY-SA 2.0 | A heated room in another bath house at Lepcis, the Eastern Baths. It is broken, so we can see how it works. | 2496x1664 | | The heating
+dot 20 69 | Clay pipes | These are square hollow tiles inside the wall. Hot air went up them, so the wall was a radiator.
+dot 43 35 | More pipes going up | The plaster has fallen off, so you can see them running up the corner. You were never supposed to know that they were there.
+dot 58 72 | The gap under the floor | There is a space under the floor for hot air from the fire. This is the hypocaust.
+dot 62 84 | The floor, fallen in | It was thick so that it held the heat & didn’t burn your feet. (They wore wooden sandals, just in case.)
+dot 69 20 | A door blocked with bricks | Somebody changed their mind later. So the building was used for a long time, & people kept fiddling with it.
+lead Leptis Magna - Latrinen in den hadrianischen Thermen.jpg | Franzfoto | CC BY-SA 3.0 | The toilets of the Hadrianic Baths themselves. | 4000x2922 | | The toilets
+dot 37 74 | A seat | It is a hole in a marble bench. And the slot at the front? That is for the sponge on a stick. Yes, they probably shared it. Moving on.
+dot 14 48 | The bench | It is one long marble seat with no walls between you & your neighbour. So you could finish your conversation.
+dot 52 59 | The little channel | Clean water ran along here in front of your feet, so you could rinse the sponge.
+dot 41 11 | More seats | They go around the sides of the room. So you were facing people as well.
+dot 76 50 | The floor | It is paved in marble, & it was open to the sky in the middle. That was wise.
+lead 45 Hunting Baths.jpg | slsphotolibrary | CC BY-SA 2.0 | The Hunting Baths, a smaller bath house at Lepcis from about 200 CE. | 2496x1664 | | The Hunting Baths
+dot 58 34 | A round roof | It is a concrete barrel vault, & nobody has hidden it behind a nice front. So the outside is just the shape of the inside.
+dot 83 32 | A big window | It is a half circle, up high. So the glass let in the light & kept in the heat.
+dot 30 34 | More vaults & domes | Every room has its own roof. It looks as if somebody has turned some bowls upside down.
+dot 64 72 | A small arch | The walls are little stones & concrete, so it was cheap & quick.
+dot 45 90 | Sand | This is what saved it. The dunes covered the whole building, so nobody could steal it.
+lead 47 Hunting Baths 1974.jpg | slsphotolibrary | CC BY-SA 2.0 | The painting in the cold room of the Hunting Baths. | 2428x1612 | | The leopard hunt
+dot 69 53 | The leopard | The spear is going in & he is still coming. The painter knew what a leopard looks like when it is cross.
+dot 69 41 | His name | It says RAPIDVS, which means Speedy. So the leopards were famous enough to have names, like racehorses.
+dot 24 38 | A hunter | He has a tunic & bound legs, & he is leaning into the spear. These are professionals.
+dot 36 23 | A raised hand | He is throwing out his arm for balance, or he is waving to the crowd. What do you think?
+dot 62 23 | The one behind | The fight goes on in the background & it is smaller & higher up. So that is how you show distance.
+dot 25 82 | Stone panels | Below the picture there is a band of coloured stone, so that wet people didn’t rub against the paint.
+term A | The same on both sides | 1 | 14 12 62 58 | Fold it down the middle & it matches. So it feels calm & grand, & you always know where the exit is.
+term A | Shape on show | 4 | 10 15 84 45 | There are curves everywhere & no decoration outside. It looks nearly modern, so if somebody told you that it was from 1965 you might believe them.
+term A | Movement | 5 | 13 22 87 50 | Every body in this picture leans. So your eye runs from left to right & straight into Speedy.
+term T | Hypocaust | 2 | 42 55 58 42 | You light a fire outside, the hot air goes under the floor & up the walls. So the Romans had this worked out & then Europe forgot it for a thousand years.
+term T | Concrete roofs | 4 | 24 16 70 40 | Steam rots wood, but it doesn’t hurt concrete. So vaults are not only pretty, they are practical.
+term T | Running water | 3 | 30 35 45 60 | It took an aqueduct to fill the baths. Then the used water flushed the toilets. So nothing was wasted.
+term T | Sun power | 1 | 14 30 16 22 | The hot room sticks out on the sunny side. So Hadrian’s architect was saving on the firewood.
+term I | Rome away from home | 1 | 14 12 62 58 | Political: it is the plan of the great baths in Rome, made smaller. So a man from Lepcis could walk into a bath in Rome & know where to hang his towel.
+term I | Even the toilets | 3 | 0 25 65 72 | Social: we have marble for people’s bottoms. So this says that Rome looks after you, & it says it when you are sitting down & have time to think.
+term I | Sponsored by leopards? | 5 | 48 16 50 55 | Social: some people think that a company of professional hunters owned these baths. They would have caught animals for the arena. So here is the other end of the Colosseum’s business.
+term I | Clean & Roman | 4 | 0 15 100 60 | Philosophical: a Roman thought that a civilised person bathed, exercised & talked. So going to the baths wasn’t lazy. It was culture. (Try telling your mother that.)
+p So, you may have noticed that we had to cheat a bit. Hardly anybody has shared free photos of the Hadrianic Baths, so I have brought in the neighbours, & I say so every time. Now here is the rest, including some columns that went on a long holiday.
 shot Leptis 20021.jpg* | Yelles | CC BY-SA 3.0 | The pool | There are columns around the edge & there is sky in the water. In a dry country that is a show in itself. | It had steps & a lining of marble, & the water came by aqueduct. | Political: if you can waste water at the edge of a desert, you must be powerful.
 shot ETH-BIB-Leptis magna, grosses Thermen-Bassin-Dia 247-04288.tif | Leo Wehrli | CC BY-SA 4.0 | The pool, on an old slide | This is a black & white photo that a lady named Margrit Wehrli-Frey coloured by hand. | The big vaults behind have fallen, so only the piers are left. | The colours are her choice. So with every picture ask who made it & what they added.
-shot Leptis Magna - Latrinen in den hadrianischen Thermen.jpg | Franzfoto | CC BY-SA 3.0 | The toilets | It is a marble bench around the walls with places side by side & no doors. Yes, really. | Running water in the channel underneath took everything away. | Social: Romans did in company what we do alone. Pause. Actually, don’t think about that for a moment.
 shot Latrines Leptis Magna.JPG | SashaCoachman | CC BY-SA 3.0 | The same room, wider | We have a square of seats around an open floor. So somebody designed this as carefully as a temple court. | You can see the deep drain where the seat has gone. | Social: there was comfort & clean marble for everybody who came. So this was the promise of the Empire, even in the toilet.
+shot 23 Eastern Baths.jpg | slsphotolibrary | CC BY-SA 2.0 | A cold room with a sea view | This is the Eastern Baths at Lepcis. There are two people in it, so you can see how big an ordinary cold room was. | The walls are rubble & concrete, & the marble skin has gone. | Social: this wasn’t even the big one. So a town that could afford several baths was doing very well.
+shot 20 Eastern Baths.jpg | slsphotolibrary | CC BY-SA 2.0 | What’s left of the floor | It is a few bits of blue-grey marble in the dirt. So now put it back in your head, from wall to wall. | The marble was cut into thin sheets & stuck on. So you got the look without the price of solid blocks. | Social: marble says money. It was the granite benchtop of the ancient world.
+shot 49 Hunting Baths 1974.jpg | slsphotolibrary | CC BY-SA 2.0 | More of the hunt | Here are more hunters & more leopards. The photo was taken in 1974, & the colours are clearer than they are now. | It is painted on plaster. So once it is out of the sand, the air & the damp get at it. | So an old photograph can be better evidence than a new one.
+shot 46 Hunting Baths.jpg | slsphotolibrary | CC BY-SA 2.0 | A river scene | It is hard to see, but there is blue water with little figures & animals along the bank. It looks like the Nile. | The paint is thin & quick, so it is more like a sketch. | Social: Romans loved pictures of Egypt. We will meet this again at Hadrian’s Villa.
+shot Carsulae Roman bath excavation 2016.jpg | MaxCardillo | CC BY-SA 4.0 | Little brick legs | This is a bath at Carsulae in Italy. The floor has gone, so you can see the stacks of tiles that held it up. | These are called pilae. The hot air went in between them. | Social: somebody had to crawl about & keep the fire going, & that was a slave. So who was the baths’ comfort for?
+shot Terracotta aryballos (oil flask) MET sf11107.jpg | Metropolitan Museum | CC0 | Your kit | You need a flask of oil & a strigil, the curved scraper. You rub on the oil & then scrape off the oil, the sweat & the dirt together. Lovely. | These ones are Greek, & the Romans copied the habit. | So the baths are Roman, but the exercise & the oil are Greek. See the pattern?
+shot The life of the Greeks and Romans (1875) (14582128210).jpg | Guhl & Koner, 1875 | No known restrictions | What it might have looked like | This is a Victorian picture of the great hall in a Roman bath. So put this roof back on the ruins in your head. | It has tall columns, coffers & high windows under the vaults. | It is an artist’s idea & it is a bit too tidy. So use it for the size, & not for the details.
+shot Print, Baths of Trajan, 1776 (printed date) (CH 18383437).jpg | Piranesi, 1700s | Public domain | The model in Rome | These are the Baths of Trajan, or what was left of them. The plan at Lepcis was copied from here. | It is a giant half dome of concrete. The bushes are free. | Piranesi drew ruins very big & the people very small. So he wants you to feel something, & that makes him a source to be careful with.
+shot Roman Ruins, Virginia Water - geograph.org.uk - 1803256.jpg | Colin Smith | CC BY-SA 2.0 | A piece of Lepcis in England | So how did these columns get to a park near Windsor? They came by ship in 1818 & were put up in the 1820s as a fake ruin for George IV. | Marble columns from the baths had gone the same way before that, to France. | Political: so the Romans took marble from everywhere to show their power, & then the kings of Europe took it from the Romans. Libya would like them back. What would you do?
 table Idea ;; Where you can see it ;; How sure are we? || Political: a city in Africa has what Rome has ;; The matching plan ;; Sure. It copies the great baths of Rome || Social: washing is something you do together ;; Shared pools and shared toilets ;; Sure || Philosophical: a healthy mind in a healthy body ;; Exercise, bathing and talk in one place ;; A Roman saying from Juvenal. We are applying it here
 q How does the plan guide people through the building?
 q What do the marble toilets tell us about Roman values?
