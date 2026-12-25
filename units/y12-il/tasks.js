@@ -85,7 +85,7 @@ courseUnit('y12-il', {
     task: [
       'You will complete three comparative writing pieces comparing and contrasting Homer’s Iliad and Wolfgang Petersen’s Troy. Each writing piece should be approximately 500-700 words.',
       'In this assessment you may work in groups to collect and gather evidence and to develop your ideas through discussion. However, you must submit your own work for the assessment and you will be assessed individually.',
-      'Please pay careful attention to the focus of the standard: the relationship through comparing and contrasting. You will be assessed on how perceptively you explain the relationship. There are no opportunities for reassessment or re-submission.'
+      'Please pay careful attention to the focus of the standard: the relationship through comparing and contrasting. You will be assessed on how perceptively you explain the relationship. You must conform to the assessment and authenticity standards of the Faculty of Social Science. There are no opportunities for reassessment or re-submission.'
     ],
     intro: { name: 'Focus question', pages: ['t0-1/', 't0-2/', 'ts-1/'], prompts: ['In what ways is Wolfgang Petersen’s Troy similar and/or different to Homer’s Iliad? In each writing piece, explain:', 'The aspect you are comparing, and what the relationship is', 'Evidence from the Iliad: a line reference and what it shows', 'Evidence from Troy: a scene and a line, and what it shows', 'The reasons for the similarity or difference: what each culture expected, valued or believed'] },
     steps: [

@@ -35,7 +35,7 @@ courseUnit('y13-me', {
     task: [
       'You will write a persuasive essay of about 2000-3000 words on this question: To what extent has Medusa had a lasting influence on other cultures through time?',
       'In this assessment you may work in groups to collect and gather evidence and to develop your ideas through discussion. However, you must submit your own work for the assessment and you will be assessed individually.',
-      'Please pay careful attention to the focus of the standard: lasting influences. You will be assessed on how perceptively you explain the lasting influences, not the individual time periods in isolation. There are no opportunities for reassessment or re-submission.'
+      'Please pay careful attention to the focus of the standard: lasting influences. You will be assessed on how perceptively you explain the lasting influences, not the individual time periods in isolation. You must conform to the assessment and authenticity standards of the Faculty of Social Science. There are no opportunities for reassessment or re-submission.'
     ],
     intro: { name: 'For every point in time', pages: ['1/'], prompts: ['Use the same questions each time, so that you can compare your answers:', 'How is Medusa represented? Use one or two artworks or texts as evidence.', 'What was the purpose of that representation: who made it, for whom, and what was it meant to do?', 'What has this culture taken from earlier versions, what has it changed, and why?'] },
     steps: [

@@ -61,9 +61,10 @@ courseUnit('y13-ot', {
     task: [
       'You will write a persuasive essay of about 2000-3000 words on this question: To what extent has Homer’s Odyssey had a lasting influence on other cultures through time?',
       'In this assessment you may work in groups to collect and gather evidence and to develop your ideas through discussion. However, you must submit your own work for the assessment and you will be assessed individually.',
-      'Please pay careful attention to the focus of the standard: lasting influences. You will be assessed on how perceptively you explain the lasting influences, not the individual time periods in isolation. There are no opportunities for reassessment or re-submission.'
+      'Please pay careful attention to the focus of the standard: lasting influences. You will be assessed on how perceptively you explain the lasting influences, not the individual time periods in isolation. You must conform to the assessment and authenticity standards of the Faculty of Social Science. There are no opportunities for reassessment or re-submission.'
     ],
-    intro: { name: 'For every later work', pages: ['0-6/'], prompts: ['Lasting influence is not a list of things that look the same. Ask these each time:', 'What did the later work take from Homer? Give a line of Homer and a line, scene or panel from the later work.', 'What did it change?', 'Why? What did the later culture value, fear or need?'] },
+    // Nic's own words (91398 task, 2019). Nic, 26 Dec 2026: stick to my assessment task wording, do not reword.
+    intro: { name: 'For each period of time', pages: ['0-6/'], prompts: ['You should consider:', 'How your mythological case study is represented', 'The purpose of that representation'] },
     steps: [
       { head: 'Start from Homer and use three later points in time:', parts: [
         { name: 'Virgil’s Aeneid (29-19 BCE)', pages: ['0-6/', '4-4/'], groups: [['', ['How does Virgil turn a story about going home into a story about founding Rome?']]] },
@@ -83,7 +84,7 @@ courseUnit('y13-ot', {
         { name: 'Reasons', pages: ['4-4/', '4-p/'], groups: [['', ['What did each culture value, fear or need that explains the change?', 'What can your evidence not tell you?']]] }
       ] }],
     tabs: ['Plan', 'Essay'],
-    copyNote: 'the questions for every later work, and the ones for the ideas you are following, into your Plan tab. Write the whole essay in the Essay tab.',
+    copyNote: 'the two things to consider for each period of time, and the ones for the ideas you are following, into your Plan tab. Write the whole essay in the Essay tab.',
     tabNotes: { Plan: 'Copy the prompts you need from the Task tab and paste them here. Then plan your essay.', Essay: 'Write your whole essay here, about 2000-3000 words.' },
     // Achieved, Merit, Excellence.
     criteria: [

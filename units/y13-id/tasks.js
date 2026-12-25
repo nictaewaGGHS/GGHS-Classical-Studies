@@ -18,7 +18,7 @@
     task: [
       'You will write two expository essays of 1000-1500 words each, using questions constructed with your teacher based on your interests.',
       'In this assessment you may work in groups to collect and gather evidence and to develop your ideas through discussion. However, you must submit your own work for the assessment and you will be assessed individually.',
-      'Please pay careful attention to the focus of the standard: significant classical ideologies. Be explicit about your discussion of ideology. You will be assessed on how perceptively you explain the significance of these ideologies to the classical world. There are no opportunities for reassessment or re-submission.'
+      'Please pay careful attention to the focus of the standard: significant classical ideologies. Be explicit about your discussion of ideology. You will be assessed on how perceptively you explain the significance of these ideologies to the classical world. You must conform to the assessment and authenticity standards of the Faculty of Social Science. There are no opportunities for reassessment or re-submission.'
     ],
     intro: { name: 'In each essay', pages: [], prompts: ['An ideology is a religious, philosophical or political belief system. Explain:', 'What people believed, and who believed it', 'What was happening at the time that made the belief matter', 'Evidence from ancient sources: what each one shows about the belief'] },
     steps: [
