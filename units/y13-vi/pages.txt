@@ -218,7 +218,7 @@ q How do the Trojans explain the snakes?
 q What is “double motivation”?
 ## The impulse to die | 14
 p So the Greeks sail back & pour into Troy while Aeneas is asleep. Hector comes to him in a dream, filthy & bleeding from being dragged round the walls. He tells him that there is no point in fighting. Take the household gods, the Penates, & seek a new city for them. Now the Penates are a Roman concept, written back into Trojan history.
-p And what does our dutiful hero do? He wakes up, ignores Hector & grabs his weapons. He is mad with rage, & thinks how beautiful it is to die in arms (2.314–17). A Homeric hero would approve. It gets many of his friends killed & changes nothing. From the palace roof he watches Achilles’ son Pyrrhus kill a son of Priam in front of his father, then drag the old king through his son’s blood & kill him at the altar. Priam throws a spear, bravely. It bounces off. This scene is one of the great showpieces of the poem, & we come back to it in Booklet 4.
+p And what does our dutiful hero do? He wakes up, ignores Hector & grabs his weapons. He is mad with rage, & thinks how beautiful it is to die in arms (2.314–17). A Homeric hero would approve. It gets many of his friends killed & changes nothing. A series of horrifying scenes follows, & the description is very vivid. From the palace roof he watches Achilles’ son Pyrrhus kill a son of Priam in front of his father, then drag the old king through his son’s blood & kill him at the altar. Priam throws a spear, bravely. It bounces off. We will return to this scene in Booklet 4.
 q What are the Penates, & why does it matter that Aeneas carries them?
 q What does Aeneas do instead of obeying Hector?
 q What does Priam’s death suggest about old-fashioned heroism?
@@ -232,7 +232,7 @@ q What does Aeneas see when the mist is removed?
 > Source D | Aeneid 2.608–18, Venus speaks (trans. A. S. Kline) | ‘here, where you see shattered heaps of stone torn from stone, and smoke billowing mixed with dust, Neptune is shaking the walls, and the foundations, stirred by his mighty trident, and tearing the whole city up by it roots. There, Juno, the fiercest, is first to take the Scaean Gate … Father Jupiter himself supplies the Greeks with courage, and fortunate strength, himself excites the gods against the Trojan army.’
 ## Father, son and wife | 15–16
 p Now his father does not want to go. Anchises would rather die in Troy. Because of his pietas Aeneas cannot leave his father to die, so he prepares to go back into battle. Then an omen occurs. Little Iulus’ head is circled with a harmless flame. Anchises asks for confirmation, & there is thunder & a shooting star. He takes this as a sign of future greatness for his descendants, & agrees to go.
-p So Aeneas carries his father, who holds the household gods, on his shoulders. He leads his son by the hand. And his wife? She is to follow at a distance. Pause. Think about that for a moment. At the gates there is a noise, Aeneas panics & runs, & when he looks round, Creusa is gone. He puts his armour back on & runs back through the burning city, shouting her name.
+p So Aeneas carries Anchises, who is holding the household gods, on his shoulders. He leads his son by the hand. And his wife? She is to follow at a distance. Pause. Think about that for a moment. Why at a distance? In the narrative we are not told, but we soon find out: she has to die, & Virgil needs her out of the way. At the gates there is a noise, Aeneas panics & runs, & when he looks round, Creusa is gone. He puts his armour back on & runs back through the burning city, shouting her name.
 p Her ghost appears, larger than life. She tells him not to give in to grief, that this is the will of the gods, & that a kingdom & a royal wife are waiting for him in Hesperia. Three times he tries to hold her, & three times she slips through his arms. Anchises represents the traditions that Aeneas can take with him. Creusa embodies the part of Troy that has to be left behind: the home. And remember who is listening to all this. Dido hears that Aeneas is the kind of man who would run back into a burning city for his wife.
 q What changes Anchises’ mind?
 q Where is each member of the family as they leave Troy? What does each one stand for?
@@ -276,13 +276,13 @@ img b1-voyage.jpg | The route of Aeneas in Book 3, then the storm of Book 1 to C
 > Source B | Aeneid 3.161–7, the Penates (trans. A. S. Kline) | ‘These are not the shores that Delian Apollo urged on you, he did not order you to settle in Crete. There is a place the Greeks call Hesperia by name, an ancient land powerful in arms and in richness of the soil: There the Oenotrians lived: now the rumour is that a younger race has named it Italy after their leader. That is our true home’
 ## Harpies, tables and pigs | 20
 p They then arrive at the Strophades, inhabited by Harpies, who foul all the food they try to eat. Their leader, Celaeno, tells them that they will reach Italy, but that they will not wall their city until hunger drives them to eat their tables. Now, that sounds like a curse. Keep it in your pocket until Book 7.
-p After stopping at Actium, where they hold games (yes, the same Actium where Octavian won his battle), they come to Buthrotum in Epirus. Here two Trojan survivors, Helenus & Hector’s widow Andromache, have built a little copy of Troy, with a little river & a little gate. It is a rather sad place. Helenus, a prophet, tells Aeneas more about his new city: he will know the spot when he sees a white sow with 30 piglets. He also tells him to pray to Juno & win her over with gifts, & to visit the Sibyl.
+p After stopping at Actium, where they hold games (yes, the same Actium where Octavian won his battle), they arrive at Epirus, where two Trojan survivors are found: Helenus & Hector’s widow Andromache. At Buthrotum they have built a little copy of Troy, with a little river & a little gate. It is a rather sad place. They are living in the past, & you can’t found Rome in the past. Helenus is a prophet, so the Trojans get more prophecies about their new city: they will know the spot when they see a white sow with 30 piglets. He also tells Aeneas that he needs to appease Juno with prayers & gifts, & to visit the Sibyl.
 q What does Celaeno say will happen before they build a city?
 q What sign will show Aeneas the right place?
 q Why is the little copy of Troy sad? What is Andromache unable to do that Aeneas must do?
 ## Ulysses’ leftovers | 20
 p The last stop is Sicily, which Virgil makes the land of the Cyclopes. When they land they find a ragged Greek, Achaemenides, who had been left behind by Ulysses three months previously. So Aeneas is just a few months behind Ulysses. The Trojans pity him & take him in, although he fought against them. So Greek carelessness is contrasted with Trojan compassion.
-p Then, at Drepanum, Anchises dies. Aeneas has now lost his city, his wife & his father. No prophet warned him about this one. And so ends the story, as the storm of Book 1 drives him to Carthage.
+p Then, at Drepanum in Sicily, Anchises dies, & the past is left behind once again. Aeneas has now lost his city, his wife & his father. No prophet warned him about this one. (Thanks for that, Helenus.) So ends the story, as the storm of Book 1 drives him to Carthage. Now, remember who has been listening to all this.
 q Why is Achaemenides in Sicily?
 q What does his rescue show about the Trojans?
 ## Worked example: left behind | 21
@@ -317,9 +317,9 @@ q What makes Book 4 like a Greek tragedy?
 ## Source A | 23
 q Virgil pictures love as a wound & as a fire. What does this suggest about love? Watch for both images to come true by the end of the book.
 ## Act 1: love | 23–24
-p When Dido’s husband died she vowed never to remarry. For a Roman, a woman with only one husband (univira) was an ideal. She tells her sister Anna that she would rather the earth swallowed her than break her vow. Then she bursts into tears. Anna plants the seed: a husband & heirs would be good for the state, there are enemies all around, & think what Carthage could be with a Trojan army. Dido begins to weaken, & the half-built towers of Carthage stop rising.
-p Any affair would cost Dido some of her integrity; turning Aeneas away would leave her city with no heir & few friends. This lack of any good choice is summed up in the word Virgil keeps using of her: infelix. It means unhappy, but more than that, unlucky & ill-fated.
-p Meanwhile Venus & Juno agree to bring the two together. For Venus it keeps Aeneas safe. For Juno, if he stays in Carthage it slows down fate. So at the hunt Juno conjures a storm, & Dido & Aeneas shelter in the same cave. Virgil describes it in language that is like a wedding: lightning for torches, Juno as goddess of marriage, & nymphs howling on the mountain. But he tells us plainly what he thinks of the word. Dido “calls it marriage: and with that name disguises her sin”.
+p Now, when Dido’s husband Sychaeus died, she vowed never to remarry. For a Roman, a woman with only one husband (univira) was an ideal. Virgil tells us that she fights against the passion. She tells her sister Anna that she would rather the earth swallowed her than break her vow. Then she bursts into tears, so we can see how that is going. It really happens when Anna starts talking in her ear about having a husband. Anna plants the seed that for the good of the state a king & heirs would be politically advantageous. There are enemies all around, & think what Carthage could be with a Trojan army! Dido begins to weaken & neglects the affairs of the state. The half-built towers of Carthage stop rising.
+p So, in short, any liaison would involve some sacrifice of her integrity. But turning Aeneas away would leave her city with no heir & few friends. This lack of any good choice is summed up in the word Virgil keeps using of her: infelix, unhappy. Not just emotionally. It is more than that: unlucky, ill-fated, unfortunate. No good ending is to come for her.
+p Aeneas & Dido’s liaison is planned by Venus, but Juno also gets in on the act, & the two of them come together to force the lovers to each other. From Venus’ perspective it will help Aeneas, as it keeps him safe. For Juno, if he stays in Carthage it slows down fate. Things get intense when Juno conjures a storm while they are hunting, & Dido & Aeneas seek shelter in the same cave. Virgil describes this in language that is like a wedding: lightning for torches, Juno as goddess of marriage, & nymphs howling on the mountain. So, in a sense, Juno sanctifies the union as though it were a marriage. But Virgil tells us explicitly what he thinks of that. Dido hides her culpa, her fault or guilt: she “calls it marriage: and with that name disguises her sin”.
 q What had Dido promised, & to whom?
 q What arguments does Anna use?
 q Why does each goddess want the affair?
@@ -327,17 +327,17 @@ q Is Dido married? What does she think, & what does Virgil say?
 ## Your turn: the cave | 24
 > Source B | Aeneid 4.165–72 (trans. A. S. Kline) | Dido and the Trojan leader reach the very same cave. Primeval Earth and Juno of the Nuptials give their signal: lightning flashes, the heavens are party to their union, and the Nymphs howl on the mountain heights. That first day is the source of misfortune and death. Dido’s no longer troubled by appearances or reputation, she no longer thinks of a secret affair: she calls it marriage: and with that name disguises her sin.
 ## Jupiter sends a message | 24
-p Rumour flies through Africa saying that they are both ignoring affairs of state & spending too much time in bed. Iarbas, the king whom Dido had turned down, complains to Jupiter, who is his father. He calls Aeneas a second Paris, with “his pack of eunuchs” & perfumed hair. Jupiter sends Mercury, just as Zeus sends Hermes to Calypso in Odyssey 5.
-p Mercury finds Aeneas supervising the building of Carthage as though he were its king, in a cloak blazing with Tyrian purple that Dido had made for him. The wrong city, the wrong clothes. He reminds Aeneas that it is not just his own destiny he is cheating but his son’s too. Notice that this is an argument from pietas: if you won’t do it for yourself, do it for Ascanius.
+p Rumour starts to circulate that they are both ignoring affairs of state & spending too much time in bed together. Iarbas, the African king whom Dido had rejected, complains to Jupiter. He calls Aeneas a second Paris, with “his pack of eunuchs” & greasy hair. Now, Iarbas is Jupiter’s own son, by a nymph he had raped. This stresses the gulf between the divine & the human. Jupiter can do whatever he wants, to whoever he wants, & nothing happens to him. But Aeneas’ very human relationship will have catastrophic consequences. Anyway, Jupiter says that Carthage is not his home & he should head to Italy, & sends Mercury to remind him of his obligations, just as Zeus sends Hermes to Calypso in Odyssey 5.
+p Mercury finds Aeneas supervising the workers & acting as though he were king of Carthage, in a cloak blazing with Tyrian purple that Dido had made for him. The wrong city, the wrong clothes. He reminds Aeneas of destiny, & says that it is not just his own destiny he is cheating, but also his son’s & that of all his descendants. See what he did there? This is an argument from pietas: if you won’t do it for yourself, do it for Ascanius.
 q Why is Iarbas angry?
 q What is wrong with what Aeneas is wearing & doing?
 q Which argument does Mercury think will work on Aeneas?
 ## Your turn: Mercury | 25
 > Source C | Aeneid 4.265–76, shortened (trans. A. S. Kline) | ‘For love of a wife are you now building the foundations of high Carthage and a pleasing city? Alas, forgetful of your kingdom and fate! … If you’re not stirred by the glory of destiny, and won’t exert yourself for your own fame, think of your growing Ascanius, and the expectations of him, as Iulus your heir, to whom will be owed the kingdom of Italy, and the Roman lands.’
 ## Act 2: the quarrel | 25
-p Aeneas is terrified & eager to be gone. He tells his men to fit out the fleet in silence, & decides to wait for a good time to tell Dido. There is no good time. She senses his tricks & forces the confrontation. She begs him by her tears, by their “marriage”, by what she has given up. If only she had a little Aeneas playing in her halls.
-p Aeneas hides his pain & answers like a lawyer. He never promised marriage. If it were up to him he would still be in Troy (hardly words to soothe a heartbroken lover). The gods have ordered him to Italy, & then four words: Italiam non sponte sequor, it is not of my own will that I make for Italy.
-p She curses him & faints. What about Aeneas’ cold response? Virgil tells us that he wanted to comfort her, that he was groaning & shaken by great love, but that he carried out the gods’ commands (4.393–6). At this very moment Virgil calls him pius Aeneas. Later, when Anna comes to plead for more time, his mind stays unmoved & “tears fell uselessly” (4.449). Whose tears? His, Dido’s or Anna’s? The Latin does not say.
+p So Aeneas makes plans to leave Carthage. He is terrified by the vision & eager to be gone. He tells his men to fit out the fleet in silence, & decides to wait for a better time to tell Dido. (There is no better time. There never is.) Unfortunately, Dido hears a rumour & forces the confrontation. It looks like he plans to sneak away without saying goodbye. She makes a strong emotional plea. She begs him by her tears, by their “marriage”, by what she has given up. If only she had a little Aeneas playing in her halls.
+p Aeneas, warned by Jupiter, shows no emotion in his response. He hides his pain & answers like a lawyer. He never promised marriage. (And she did hear all about his destiny when he told the story in Books 2 & 3, so perhaps she should have known all along.) Then he rubs more salt into the wound: if it were up to him he would have stayed in Troy, & so would never have met her. Hardly words to soothe a heartbroken lover! The gods have ordered him to Italy, & he ends with four words: Italiam non sponte sequor, it is not of my own free will that I make for Italy.
+p From Dido’s perspective Aeneas is despicable. She curses him & faints. So what about Aeneas’ cold response? Virgil tells us that he wanted to comfort her, that he was groaning & shaken by great love, but that he carried out the gods’ commands (4.393–6). At this very moment Virgil calls him pius Aeneas. Later, when Anna comes to plead for more time, his mind stays unmoved & “tears fell uselessly” (4.449). Perhaps he even weeps, depending on how the line is translated. Whose tears are they? His, Dido’s or Anna’s? The Latin does not say.
 q What mistake does Aeneas make in how he leaves?
 q What reasons does he give for going?
 q Why does Virgil call him pius at this moment?
@@ -349,16 +349,17 @@ q Whose tears do you think they are?
 table · ;; Dido (Source D) ;; Aeneas (Source E) || Words they use for the relationship ;; _pledge, husband, love_ ;; · || What they say they have lost ;; · ;; · || What they put first ;; · ;; · || Tone ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Act 3: the pyre | 26
-p Dido tells Anna that she is building a pyre to burn everything Aeneas left behind, & Anna suspects nothing. At dawn she sees the Trojan fleet sailing away. She calls down a powerful curse on Aeneas & all his descendants, & calls for an avenger to rise from her bones. It obviously refers to the Punic Wars, & the avenger is usually taken to be Hannibal.
-p Before she dies she gets her dignity back. She looks over her life: she built a famous city & avenged her husband. She would have been happy, too happy, if only Trojan ships had never touched her shores. Then she kills herself with Aeneas’ own sword. The wound & the fire of the first lines have become real. Aeneas, out at sea, looks back at the flames, & does not know what they mean (5.1–7). So Dido bears some of the burden of the founding of Rome.
+p In the end Dido decides to die, out of love, shame & despair. She tells Anna that she is building a pyre to burn everything Aeneas left behind, & Anna suspects nothing. At dawn she sees the Trojan fleet sailing away. She calls down a powerful curse on Aeneas & all his descendants, & calls for an avenger to rise from her bones. It obviously refers to the historical fighting between Carthage & Rome, the Punic Wars, & the avenger is usually taken to be our friend Hannibal, he of the elephants.
+p Before she dies she gets her dignity back. She looks over her life: she built a famous city & avenged her husband. She would have been happy, too happy, if only Trojan ships had never touched her shores. Then she kills herself with Aeneas’ own sword. The wound & the fire of the first lines have become real. Aeneas, sailing away, sees the flames of her pyre at the beginning of Book 5, & does not know what they mean (5.1–7). So Dido bears some of the burden of the founding of Rome.
 q What does Dido tell Anna the pyre is for?
 q What is Dido proud of at the end?
 q How do the images of Source A come true?
 ## Your turn: the curse | 27
 > Source F | Aeneid 4.621–9 (trans. A. S. Kline) | This I pray, these last words I pour out with my blood. Then, O Tyrians, pursue my hatred against his whole line and the race to come, and offer it as a tribute to my ashes. Let there be no love or treaties between our peoples. Rise, some unknown avenger, from my dust, who will pursue the Trojan colonists with fire and sword, now, or in time to come, whenever the strength is granted him.
 ## How would a Roman read this? | 27
-p How should we interpret all of this? As a culture we might respond to the emotion of her plea & see her as a mistreated lover. For Virgil’s audience, an African queen who distracts a Roman leader from his duty would have raised strong & troubling images of Cleopatra. She was also queen of Carthage, Rome’s worst enemy. And she had broken her vow. On the other hand, her passion was forced on her from outside by Venus, & Virgil makes that explicitly clear. He could have written a wicked seductress. He gave us a good queen, & the best speeches in the book.
-p And Aeneas? His cold manner can be read as pietas over furor: he takes back control of himself for the sake of his son & his people. We, as readers, can see that he is acting against his own heart. Dido cannot. Here again is the tension between the private Aeneas & the public one. This time the public Aeneas wins, & somebody else pays for it.
+p So how should we interpret all of this? Is Dido in the right & being wronged? She had made a vow not to remarry, & she has either broken it by remarrying or is having an affair out in the open. Virgil tells us clearly that they are not married. We, as a culture, might respond to the emotion of her plea & see her as a mistreated lover. To Virgil’s audience it would have raised strong & troubling images of Cleopatra, who had a liaison with a Roman leader that distracted him from his Roman business & threatened the stability of Rome. She is also queen of Carthage, Rome’s worst enemy. So a plea by an African queen might not have resonated with them.
+p On the other hand, her passion is created from outside, by Venus. Now, to some extent, anyone struck by an inappropriate passion could say “Venus made me do it”. (Do not try this at home.) But Virgil makes it explicitly clear that Venus really did force Dido, & it would have been good for Carthage if she had married & had an heir. He could have written a wicked seductress. He gave us a good queen, & the best speeches in the book. So you could go either way.
+p And Aeneas? Both characters could be seen as blameworthy, or as innocent victims of fate. His cold manner can be read as his reassertion of pietas, to his heirs & to the people he will lead: self-control, pietas over furor. There are two issues here, our view of Aeneas & Dido’s view of Aeneas. We, as readers, can see that he is acting against his own will & his own heart. Dido cannot. So here again is the tension between the private Aeneas, & what his heart wants to do, & the public Aeneas, & what he must do for pietas. This time the public Aeneas wins, & somebody else pays for it.
 q Give one reason a Roman might condemn Dido & one reason a Roman might pity her.
 q What do we know about Aeneas that Dido does not?
 ## What do scholars think? | 27
@@ -389,8 +390,8 @@ q What does furor mean?
 table Idea ;; Book 1 ;; Book 2 ;; Book 3 ;; Book 4 || Pietas & duty ;; · ;; _Carries Anchises_ ;; · ;; · || Furor ;; _Juno’s storm_ ;; · ;; · ;; · || Fate & the gods ;; · ;; · ;; · ;; _Mercury’s message_ || Leadership ;; _Hopeful speech (1.198–207)_ ;; · ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## What the examiners want: AS 91394 | 29
-p This standard is called “Analyse ideas and values of the classical world”. It is worth 4 credits & you sit it at the end of the year. In the 2026 paper students answered one question out of four, on a classical literary text, in paragraphs, & were told to write no more than 5–6 pages.
-p Notice that every question says “discuss the extent to which” or “discuss the ways in which”. So the plot is not an answer. The examiners’ 2025 report warns against narrative summary & against prepared essays that don’t fit the question. It says that many Aeneid answers stayed in Books 1, 2 & 4, & that stronger answers also used the later books. So this booklet will get you started, but keep going to Book 12.
+p OK, so now the exam. This standard is called “Analyse ideas and values of the classical world”. It is worth 4 credits & you sit it at the end of the year. In the 2026 paper students answered one question out of four, on a classical literary text, in paragraphs, & were told to write no more than 5–6 pages.
+p Now, notice that every question says “discuss the extent to which” or “discuss the ways in which”. So is telling the plot an answer? No! The examiners’ 2025 report warns against narrative summary & against prepared essays that don’t fit the question. It also says that many Aeneid answers stayed in Books 1, 2 & 4, & that stronger answers used the later books as well. So this booklet will get you started, but please keep going to Book 12. Our friend Turnus is waiting.
 q How many questions do you answer?
 q What is the difference between telling the plot & answering the question?
 q Why should you not stop at Book 4?
@@ -410,7 +411,7 @@ table Year ;; Question ;; Which character would you use? || 2026 ;; Discuss the 
 p _Fill in the empty boxes in your booklet._
 ## For Scholarship | 31–32
 p Virgil’s Aeneid is one of the six topics in Section A of the Scholarship exam (in 2026 the others were Alexander the Great, Athenian vase painting, Augustus, Homer’s Iliad, & Roman art and architecture). You choose two of the six, & write one essay on each. Section B is one question on sources you have not seen before, about gods & mortals.
-p So what is different? You are expected to argue with other people’s views & not just report them. Look back at the scholars in this booklet & find two who disagree. That is where a Scholarship essay starts. And Section B is about gods & mortals, which is what you have just been studying: Venus in the woods, Juno & the winds, Mercury at Carthage.
+p So what is different? You are expected to argue with other people’s views & not just report them. Look back at the scholars in this booklet & find two who disagree. That is where a Scholarship essay starts. And Section B is about gods & mortals, which, conveniently, is what you have just been studying: Venus in the woods, Juno & the winds, Mercury at Carthage.
 q Which two Section A topics could you write on?
 q Find two scholars in this booklet who disagree. What about?
 ## A Scholarship-style challenge | 32
@@ -434,7 +435,7 @@ q What does pietas mean?
 q What did Creusa’s ghost promise?
 ## Games for a dead father | 1
 p Aeneas returns to Sicily & is welcomed by Acestes, a king of Trojan descent. It is exactly one year after Anchises’ death & he decides to hold funeral games. This acts as an interlude between the extreme emotions of Dido & the descent to the Underworld. The games are modelled on Achilles’ funeral games for Patroclus in Iliad 23. It may seem odd to us to run races for the dead, but it was a well-known tradition for his audience.
-p The games end with a riding display by the boys, led by Ascanius: the Lusus Troiae, or Trojan Game. Now, Augustus had recently revived this display in Rome, with boys of noble families. Virgil explicitly tells us that this was the first one. So it acts as an origin story. (The real origin is murky. An old Etruscan jug has riders & the word truia on it, so the name may have had nothing to do with Troy at all.)
+p The games end with a riding display, led by Ascanius: the Lusus Troiae, or Trojan Game. Young boys of noble family performed equestrian manoeuvres & contests, & Augustus had recently revived it in Rome. Virgil explicitly notes that this was the first celebration of these games. So it acts as an origin story, & his work has relevance for his present. Now, maybe originally they had nothing to do with Troy at all. You see, an old Etruscan jug has riders & the word truia on it, & the Etruscans were in Italy before Rome was much to look at. As the legend of Trojan origins developed, people believed that the name came from Troy, & Virgil gives them a nice explanation for it.
 p Anchises stands for the Trojan past. Here he is dead, buried & celebrated, & the young boys are honouring the past in preparation for their future home.
 q Whose funeral games are these modelled on?
 q How does the Trojan Game connect Aeneas to Augustus?
@@ -487,9 +488,9 @@ q Give one more difference between the two journeys.
 ## Source A | 5
 q This is a replay of the Trojan War. Who was the first “foreign bride”? Who will be the second? Who might “another Achilles” be?
 ## Getting in | 5–6
-p He asks to go down to his father. She replies that getting there is easy, but getting back out is the problem: hoc opus, hic labor est, “that is work, that is the task” (6.129). First he needs the golden bough, a gift for Proserpine, queen of the dead. It comes away easily only if fate has chosen you. He must also bury a companion, Misenus, who has drowned.
+p Aeneas asks to go down to his father. The Sibyl replies that getting there is easy, but getting back out is the problem: hoc opus, hic labor est, “that is work, that is the task” (6.129). First he needs the golden bough, a gift for Proserpine, queen of the dead. It comes away easily only if fate has chosen you. (Otherwise, no amount of tugging will help.) His entry is also delayed by the need to bury a dead companion. Another man, Misenus, drowned while Aeneas was talking with the Sibyl. Once he is buried, they can enter.
 p In the Odyssey the entrance is left vague. In the Aeneid it is close to Cumae, at Lake Avernus, a real place Virgil’s readers could go & see. It is guarded by evils: Grief, Disease, Fear, War. There are monsters, & an elm tree with empty dreams clinging to its leaves. Aeneas draws his sword on them. The Sibyl has to tell him that they are only shadows. (Old habits.)
-p At the river the unburied dead must wait for a hundred years. Palinurus is there, & he tells a different story: no god drowned him, the helm broke & pulled him in. Some scholars call this an inconsistency that Virgil would have ironed out. Or perhaps Palinurus did not want to tell his commander that he fell asleep at the helm. The ferryman Charon does not want a living passenger: Hercules stole the guard dog last time, & Theseus tried to steal the queen. The Sibyl introduces Aeneas as famous for pietas & for arms, & shows the bough.
+p Next he needs to get ferried across the river Styx by Charon. There are a whole bunch of unburied dead waiting, & they must wait for a hundred years before they can cross. Palinurus is there, but he tells a different story: no god drowned him, the helm broke & pulled him overboard. Some scholars say this was an inconsistency that Virgil would have ironed out. It is possible, though, that Palinurus did not want to tell his commander that he fell asleep at the helm. Would you? Now, Charon does not want to ferry Aeneas, as every other time he has taken a living man across they have caused trouble: Hercules stole the guard dog Cerberus, & Theseus came to abduct Persephone (that is Proserpine), the queen of the Underworld. The Sibyl introduces Aeneas as famous for pietas & for arms, & shows the bough.
 q What is the golden bough for? What does it prove about Aeneas?
 q What does drawing his sword at shadows tell us about him?
 q Why might Palinurus’ story not match Book 5?
@@ -507,12 +508,12 @@ q How has Virgil turned Book 4 upside down?
 q Pick one phrase that shows Aeneas’ feeling & one that shows his duty. Does he say sorry?
 ## Punishment and reward | 7
 p Aeneas moves on to those renowned in war. He meets Deiphobus, the Trojan prince who married Helen after the death of Paris. She betrayed him to the Greeks & he is still hideously mangled. Then there is a fork in the road. One way goes to Tartarus, where the wicked are punished: those who hated brothers, cheated clients, sold their country or followed civil war. (Virgil’s readers would have known a few.) The other goes to Elysium, where the good get their reward.
-p Now in Homer almost everyone in the Underworld is equally miserable. Virgil’s Underworld has morals. What you did for others, for family & for your country decides where you go. That is very Roman.
+p Now, this is a much fuller geography of the dead than Homer gives us, & it has a point. In Homer almost everyone in the Underworld is equally miserable. Virgil’s Underworld has morals. Where do you go when you die? That depends on what you did for others, for your family & for your country. That is very Roman.
 q Name two crimes punished in Tartarus. Which are about Roman values?
 q How is this different from Homer’s Underworld?
 ## The souls of Rome | 7–8
-p Anchises is in Elysium, looking over the souls of his descendants. They crowd around the river Lethe, where they drink, forget their former life & are reborn. Aeneas is astonished that anyone would want to go back. Then Anchises shows him the souls who will be born as famous Romans: Romulus, the kings, Brutus, the Gracchi, Caesar & Pompey, & Augustus, who will bring back a golden age (6.792–3). For Aeneas it is the future. For the audience it is their past. It reaffirms his purpose & it flatters theirs.
-p Then Anchises tells the Roman what his job is. Others (understand Greeks) will make better statues, speeches & star charts. The arts of Rome are different: read Source D. These are very strong words, & we will test Aeneas against them in Booklet 3.
+p When we first see Anchises he is contemplating the souls of his future descendants, near the river Lethe. He explains that any soul must drink from the river, to forget its former life, before it can be reborn. So Virgil gives us reincarnation as well. Aeneas is astonished that anyone would want to go back. (Fair enough, after the year he has had.) Then Anchises shows him all the souls who will be born as famous Romans: Romulus, the kings, Brutus, the Gracchi, Caesar & Pompey, & Augustus, who will bring back a golden age (6.792–3). For Aeneas this foretells the glorious future of his descendants & reaffirms his purpose. For the audience it acts as a recounting of the past, & a rather flattering one.
+p Some of the most famous lines of the poem are here. Anchises tells the Roman what his job is. Others (understand Greeks) will make better statues, speeches & star charts. The arts of Rome are different: read Source D. These are very strong words, & they recap what makes a Roman: they will govern better than anyone else. It is a programme for how Romans should behave in the future, & it is meant to resonate with Aeneas & with Virgil’s audience. We will test Aeneas against it in Booklet 3.
 p There is one sad figure at the end, a young man with downcast eyes. This is Marcellus, the nephew & son-in-law of Augustus, who died in 23, still a teenager. Tradition tells us that Virgil read these lines aloud to Augustus & his sister Octavia, the boy’s mother, & she fainted.
 q Why do these souls matter to Aeneas? Why to Virgil’s readers?
 q What are the Romans meant to be better at than the Greeks?
@@ -525,7 +526,7 @@ q Parcere subiectis et debellare superbos: spare the conquered & subdue the prou
 q Source E is about a civil war that Virgil lived through. Is Virgil praising Julius Caesar here, or not?
 ## The gate of ivory | 8
 p To end, Virgil tells us that there are two gates of Sleep. Through the gate of horn go true shades. Through the gate of ivory go false dreams. Aeneas & the Sibyl leave by the gate of ivory.
-p Why? Nobody knows. Some say it is only because they are not true shades: they are alive. Some say it gives us the time of night, as false dreams were thought to come before midnight. Or we may be meant to feel that the glorious future is itself a false dream, & that Anchises has shown only the glorious side. I would say Virgil knew exactly what he was doing by leaving it there without a word. What do you think?
+p Why the gate of false dreams? Nobody knows. Some say it is only because they are not true shades: they are alive. Some say it gives us the time of night, as false dreams were thought to come before midnight. Or we may be meant to interpret from this that the glorious future is in itself a false dream, as Anchises has only shown the glorious side of Roman history & skipped over a good deal of the bad. I would say Virgil knew exactly what he was doing by leaving it there without a word. What do you think?
 q What are the two gates?
 q Which explanation do you find most convincing?
 ## What do scholars think? | 9
@@ -547,7 +548,7 @@ q Which gate does Aeneas leave by?
 ## Starting again | 10
 p In Book 7 the Aeneid changes course. The new beginning starts with another invocation to a Muse. The first half is sometimes called the Odyssean part of the epic & the second half the Iliadic part. This is somewhat oversimplified as echoes of both run through the whole poem, but mostly it is valid.
 p Most modern readers like the first half more. It has the things that appeal to us: love stories, monsters, a trip to the Underworld. The second half is battle after battle. But Virgil himself calls it “greater”. Why? It is in home territory, with towns & legends his readers knew. And they had just come through civil wars. A war with good people on both sides had an emotional immediacy for them that we can no longer see.
-p Now, Erato is an odd Muse to call on. Her name means lovely or desired, & she is the Muse of love poetry. In a war story? Hold that thought until you have met Lavinia, Amata & Turnus.
+p Now, Virgil invokes the Muse Erato, & she is an odd one to call on. Her name means lovely or desired, & she is the Muse of love poetry. In a war story? Hold that thought until you have met Lavinia, Amata & Turnus.
 q Which half of the poem is like the Odyssey, & which is like the Iliad?
 q Why would a war in Italy feel close to home for Virgil’s readers?
 q What might love have to do with this war?
@@ -558,15 +559,15 @@ p _What does it claim?_ This half is about war in Italy, & it is the greater wor
 p _Strengths_ It shows how Virgil divided his poem, & that he saw war as terrible: horrida bella.
 p _Limits_ He calls the Trojans a foreign army. Whose side does that put us on?
 ## A stranger for Lavinia | 10–11
-p Aeneas’ men land by the Tiber & have a picnic, with flat bread for plates. They are so hungry they eat the bread too. “Look, we are even eating our tables!” jokes Iulus. Remember the Harpy’s curse? That was it. It was a sign that they are home. (Aeneas remembers it as his father’s prophecy, not the Harpy’s. Virgil had not finished tidying.)
+p So Aeneas’ men land by the Tiber & have a picnic, with flat bread for plates. They are so hungry they eat the bread too. “Look, we are even eating our tables!” jokes Iulus. Remember our friend the Harpy? That was it. That was the terrible curse. It was a sign that they are home. (Aeneas remembers it as his father’s prophecy, not the Harpy’s. Virgil had not finished tidying.)
 p Book 7 balances Book 1. In both books Aeneas is accepted graciously by a local ruler. Here it is Latinus, king of Latium. He has one child, Lavinia, & a local prince named Turnus is the favourite to marry her. However, Latinus has received prophecies that she must marry a stranger, & that from this union will rise a people who will rule the earth. So he offers her to Aeneas. This is the cause of the war.
 q How is the Harpy’s curse fulfilled?
 q Why does Latinus choose Aeneas over Turnus?
 q What does Lavinia say about it? (Check. This is a trick question.)
 ## Raising hell | 11
 p Another link between the books is that Juno again works through a minor divinity. In Book 1 she calls on Aeolus to raise a storm. This time she goes lower. She sends Allecto, a Fury from the Underworld, to start a war in three steps.
-p First, Amata, the queen, who wants Turnus for a son-in-law. Allecto throws a snake into her breast. Amata pleads with her husband, then rages through the city & takes the women to the woods like followers of Bacchus. Second, Turnus. She visits him in his sleep as an old priestess. He laughs at her & tells her to leave war to men. Bad move. She shows herself as she is, plants a burning torch in his chest, & he wakes up shouting for his weapons.
-p Third, she makes Ascanius’ hounds hunt a stag. It happens to be the pet deer of a girl named Silvia. It drags itself home, bleeding, & her brothers & neighbours take up whatever they have to hand. And so a war that will shape the world starts over a pet deer. Latinus will not open the gates of war. He shuts himself in his palace, so Juno pushes them open herself (7.620–2).
+p First, Amata, the queen, who wants Turnus for a son-in-law. Allecto throws a snake into her breast to madden her. Amata pleads with her husband, then becomes enraged, & in this state she persuades the Latin women to resist the marriage & takes them off to the woods like followers of Bacchus. Second, Turnus. Allecto visits him in his sleep as an old priestess. He laughs at her & tells her to leave war to men. Bad move. She shows herself as she is, plants a burning torch in his chest & drives him into rage & fury. He wakes up shouting for his weapons, & readies his troops & allies.
+p Third, she causes the actual incident that incites the war. She sees to it that Ascanius’ hounds hunt a deer. It happens to be a tame deer, the pet of a girl named Silvia. It drags itself home, bleeding, & her brothers & neighbours take up arms against the people who shot it. And so a war that will shape the world starts over a pet deer. Latinus will not open the gates of war. He shuts himself in his palace, so Juno pushes them open herself (7.620–2). Book 7 ends with a long description of Turnus’ allies, & a sense that war cannot now be stopped.
 q What are Allecto’s three steps?
 q What is Turnus like before the torch, & after it?
 q Is Latinus a good leader here?
@@ -595,23 +596,23 @@ q What does Allecto throw at Amata?
 q Whose deer is shot?
 ## The river speaks | 14
 p In Book 8 Aeneas is worried & does not know what to do. He sleeps by the Tiber, & the river god himself appears in a dream. Do not give up, he says. This is your home. And in case you think that this is just a dream, you will find a white sow with 30 piglets (the 30 stand for the years until Ascanius founds Alba). He also tells him to win Juno over with prayers, & to get help from Evander, who is always at war with the Latins.
-p So he wakes, finds the sow & sacrifices her & the piglets to Juno. (Poor pigs.) Evander is a Greek, from Arcadia. So the Sibyl was right: help comes from a Greek city.
+p So he awakes, finds the sow & sacrifices her & the piglets to Juno. (Poor pigs.) Then he visits Evander, who will be an important character, along with his young son Pallas. Now, Evander is a Greek, from Arcadia. So the Sibyl was right: help comes from a Greek city.
 q What is the sign, & what do the 30 piglets mean?
 q Why is it surprising that a Greek helps Aeneas?
 ## Your turn: here is your house | 14
 > Source A | The Tiber god: Aeneid 8.36–48, shortened (trans. A. S. Kline) | ‘O seed of the race of gods, who bring our Trojan city back from the enemy … here is your house, and your house’s gods, for sure (do not desist), don’t fear the threat of war, the gods’ swollen anger has died away. … By this in a space of thirty years Ascanius will found the city of Alba, bright name.
 ## A tour of Rome before Rome | 14–15
-p Evander’s town is Pallanteum, on the hill where Rome will be built: the Palatine, where Augustus had his own house. Evander welcomes the Trojans, tells them how Hercules killed the monster Cacus here, & gives Aeneas a tour. It is like taking a tour of a Rome that is not built yet. Imagine someone walking you through your own town two thousand years ago.
-p One stop is the Capitoline hill. In Virgil’s own day the great temple of Jupiter Optimus Maximus stood there, all gold. Evander says that a god lives in this wood. We do not know which, but some people think they have seen Jupiter. So the most sacred place in Rome was sacred before anyone knew why. Then they see cattle mooing where the Forum & the smart houses of the Carinae will be.
-p And then Evander asks Aeneas to stoop & enter a very small, poor house. Hercules did, he says. Dare to scorn wealth. Virgil’s readers lived in a city of marble & money. You can work out who is being taught a lesson.
+p Evander’s town is Pallanteum, & it is on the site where Rome will be built: the Palatine, the hill where Augustus had his own house. Evander welcomes the Trojans, gladly offers to help, & tells them how Hercules killed the monster Cacus here. Then they do a tour, & it is like taking a tour of the not-yet-built Rome. Imagine somebody walking you through Hamilton a thousand years ago: here is some bush, here is some swamp, one day there will be a mall.
+p One example is the Capitoline hill. In Virgil’s own day the temple of Jupiter Optimus Maximus, greatest & best, stood there, all gold. When Evander takes Aeneas there he says it is home to a god. We do not know which one, but some people say they have seen Jupiter. To Virgil’s readers this is a great thing to read, as it means their most sacred site was known to be sacred before anybody knew whose it was. Then they see cattle mooing where the Forum & the smart houses of the Carinae will be.
+p And then Evander asks Aeneas to stoop & enter his very small, poor house. Hercules stooped to enter this doorway, he says, so dare to scorn wealth. Now, Virgil’s readers lived in a city of marble & money. You can work out who is being taught a lesson.
 q Where is Pallanteum? Why does that matter to Augustus?
 q What was on the Capitoline in Virgil’s day? What does Evander say about it?
 q What does Evander’s house teach about Roman values?
 ## Your turn: cattle in the Forum | 15
 > Source B | Aeneid 8.359–63 (trans. A. S. Kline) | Talking among themselves they came to the house of the impoverished Evander, and saw cattle here and there, lowing where the Roman Forum and the fashionable Carinae would be. When they reached the house, Evander said: ‘Victorious Hercules stooped to entering this doorway, this palace charmed him.
 ## Pallas | 15
-p Evander gives Aeneas soldiers, & sends him to the Etruscans, who have thrown out their cruel king Mezentius & want a foreign leader. He also entrusts him with his only son, Pallas, to learn war from him. As they part, the old man prays to die before he ever hears bad news of his boy, & faints. Now, if you have read any epic at all, you know that this is not going to go well.
-p It creates a debt. Aeneas is now a kind of father to Pallas, & he owes Evander for him. Keep that in mind until the very last lines of the poem.
+p Evander provides soldiers for Aeneas, & sends him to the Etruscans, who have thrown out their cruel king Mezentius & want a foreign leader. He also entrusts him with his only son, Pallas, as Aeneas’ companion, to learn war from him. As they part, the old man prays to die before he ever hears bad news of his boy, & faints. Now, if you have read any epic at all, you know that this is not going to go well.
+p So this creates a debt. Pallas is young, Aeneas is older, & Aeneas is now a kind of father to him & owes Evander for him. We will see more of these pairs of an older man & a younger one in Booklet 3. Keep the debt in mind until the very last lines of the poem.
 q What does Evander want Aeneas to do for Pallas?
 q What duty does Aeneas now have?
 ## What do scholars think? | 15
@@ -619,8 +620,8 @@ q What duty does Aeneas now have?
 > K. C. King | Ancient Epic (Blackwell 2009), p. 156 | “Aeneas’ shouldering the burden of unknown history marks him as a very different kind of hero from the angrily arming Achilles.”
 ## The shield | 15–16
 p Book 8 closes with a description of a shield that Vulcan, Venus’ husband, has forged at her request. It recalls the shield of Achilles in Iliad 18. But Achilles’ shield has scenes of ordinary human life: a wedding, a law case, a harvest. Aeneas’ shield has specific scenes from Roman history: the she-wolf & the twins, the Sabine women, the Gauls on the Capitol, Catiline punished in the Underworld.
-p The centrepiece is the battle of Actium, where Augustus defeats Antony & Cleopatra. Look closely at who is on each side in Source C. On one side are the Senate, the People & the gods of Rome. On the other are the riches of the East, dog-headed Anubis & a queen whom Virgil will not even name. The word is nefas: an unspeakable wrong. It was in fact a civil war, Roman against Roman. Would you know that from the shield?
-p Aeneas does not understand any of it. He loves the pictures, & lifts on to his shoulder the fame & fate of his descendants. At the end of Book 2 he lifted his father, his past. Now he lifts the future.
+p The centrepiece is the battle of Actium, where Augustus defeats Antony & Cleopatra. So Augustus & Roman greatness are published on a shield, centuries before they happen. Look closely at who is on each side in Source C. On one side are the Senate, the People & the gods of Rome. On the other are the riches of the East, dog-headed Anubis & a queen whom Virgil will not even name. (Yes, a bit like Voldemort.) The word is nefas: an unspeakable wrong. It was in fact a civil war, Roman against Roman. Would you know that from the shield?
+p And what does Aeneas make of it? Nothing. He marvels at the shield & delights in the pictures, but he does not recognise the future events. He just lifts on to his shoulder the glory & the destiny of his heirs. Pause. Think about that for a moment. At the end of Book 2 he lifted his father, his past. Now he lifts the future.
 q How is this shield different from Achilles’?
 q How does Virgil make Actium look like a foreign war?
 q What does Aeneas understand about the shield?
@@ -647,8 +648,8 @@ q Who is Pallas?
 table Idea ;; Book 5 ;; Book 6 ;; Book 7 ;; Book 8 || Pietas & duty ;; _Games for Anchises_ ;; · ;; · ;; · || Furor ;; · ;; · ;; _Turnus & the torch_ ;; · || Fate & the gods ;; · ;; · ;; · ;; _The sow & 30 piglets_ || Leadership ;; · ;; · ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Does Aeneas change? | 18
-p Many readers see Book 6 as the hinge. Before it Aeneas looks back to Troy, wishes he were dead & needs his father to tell him what to do. After it he looks forward. Others say that he does not change at all. He is the same man in different situations. Even after Book 6 he lies awake worrying by the Tiber.
-p The scholars in this section disagree. That is useful for an essay on identity, & it is exactly what Scholarship asks you to argue about.
+p So, has our friend changed? Many readers see Book 6 as the hinge. Think back to the start: before the Underworld Aeneas looks back to Troy, wishes he were dead & needs his father to tell him what to do. After it he looks forward. Others say that he does not change at all. He is the same man in different situations. Even after Book 6 he lies awake worrying by the Tiber.
+p The scholars in this section disagree. Good! That is useful for an essay on identity, & it is exactly what Scholarship asks you to argue about. Pick a side, but keep the other one in your pocket.
 q Give one piece of evidence that Aeneas has changed.
 q Give one piece of evidence that he has not.
 ## Two answers | 19
@@ -685,9 +686,9 @@ q Who is Pallas’ father?
 q What is at the centre of the shield?
 q Finish it: spare the conquered & …
 ## Burning the ships (again) | 1
-p Book 9 takes us back to the Trojan camp, while Aeneas is away at Pallanteum. Juno sends Iris to tell Turnus that this is a good time to attack. The Trojans are under orders to stay behind their walls. So Turnus goes for their ships with fire.
-p This has strong parallels with the Iliad, when Hector & the Trojans set fire to the Greek ships while Achilles was out of the fighting. But it is inverted: here it is the Trojans’ ships that burn & the Trojans who are besieged. The Sibyl called Turnus “another Achilles”, yet here he acts like Hector. Watch who is playing whom. Virgil keeps swapping the masks.
-p The ships were built from the sacred pines of Cybele, the Great Mother, on Mt Ida near Troy. She had asked her son Jupiter to save them. So they dive like dolphins & come up as sea nymphs. Turnus’ men panic, but he says it is a good omen: now the Trojans cannot escape. He could not be more wrong. This is a man who misreads the gods.
+p Book 9 directs our attention back to the Trojan camp, while Aeneas is away at Pallanteum. Juno sends Iris to tell Turnus that Aeneas is visiting Evander & that this would be a good time to attack, with the leader absent. The Trojans have orders to remain behind their fortifications, & they do. So Turnus & his men go for their ships with fire.
+p This has strong parallels with the Iliad, when the Trojans set fire to the Greek ships while Achilles was out of the fighting. But the parallel is inverted: here it is the Trojans’ ships that are burned & the Trojans who are besieged. Turnus corresponds to Hector, a Trojan. And yet the Sibyl called him “another Achilles”. Confused? Good. This whole section is filled with a range of inversions, & Virgil keeps swapping the masks. Watch who is playing whom.
+p We also get a glimpse of the gods at work behind the scenes. The ships are saved by Cybele, the Great Mother, who lives on Mt Ida near Troy. She is an amalgamation of the Greek goddess Rhea & a near-eastern mother goddess, so Virgil treats her as Jupiter’s mother. The ships were built from her sacred pines, so they were in a sense her ships, & Jupiter promised her that any that survived would turn into sea nymphs. (Never say no to your mother.) So the voice of the goddess calls out, & they dive like dolphins & come up as nymphs. This panics Turnus’ men, but he sees it as a good omen: now the Trojans cannot escape. In reality it is the opposite. This is a man who misreads the gods.
 q Which scene in the Iliad is this based on? What is inverted?
 q Why do the gods save the ships?
 q How does Turnus explain the omen? What does this tell us about him?
@@ -698,9 +699,9 @@ p _What does it claim?_ Fate has been satisfied. I have a destiny too. They stol
 p _Strengths_ It shows his courage & his grievance. From where he stands, he is the injured party.
 p _Limits_ He is making a speech to frightened men. We already know that fate is against him.
 ## Nisus and Euryalus | 2
-p The camp needs to get word to Aeneas. Two friends volunteer to slip through the enemy lines at night: Nisus, & the younger & very beautiful Euryalus. We met them in the running race in Book 5. Ascanius promises them everything he can think of. Euryalus asks for only one thing: look after my mother. She is the one woman who came with them all the way from Sicily.
-p The Rutulians are asleep & drunk. The two friends could walk straight past. Instead they start killing, & Euryalus helps himself to a shiny helmet. Then a troop of cavalry rides up, the moonlight catches the helmet, & he is seen. Nisus gets away. He looks back, & Euryalus is not there. So he goes back. He sees his friend killed, throws himself at the killer & dies on top of his body.
-p This is modelled on the night raid of Odysseus & Diomedes in Iliad 10. But they come home safely with stolen horses. Virgil’s pair die. He changes the story to raise the emotion.
+p The next scene involves Nisus & Euryalus. They represent a theme of the Aeneid: a pair of men, one young & one older, who are especially devoted to one another. (Think of Aeneas & Pallas.) We met them in the running race in Book 5. They plan a night raid: slip through Turnus’ camp, get to Pallanteum & warn Aeneas. Ascanius gives them his blessing & promises them everything he can think of. Euryalus asks for only one thing: look after my mother. She is the only Trojan woman we know of who came with them from Sicily. Why did Virgil bring her? Her role is to mourn for her son when the time comes.
+p The Rutulians are asleep & drunk. The two friends could walk straight past. Do they? No! They start killing, & Euryalus helps himself to a shiny helmet. Then a troop of cavalry rides up, the helmet flashes in the moonlight, & he is spotted. Nisus gets away at first, finds that Euryalus is not there & returns to help his friend. He begs them to take him instead. They kill Euryalus, & Nisus dies fighting over his body.
+p This raid is modelled on Book 10 of the Iliad, when Diomedes & Odysseus conduct a night raid & steal some horses. However, Virgil alters the story in a way that heightens the emotion. In the Iliad there was no great need for the raid, & the two heroes come home safely. Here the raid serves an important purpose, to get help, & both of them are killed.
 q Why are they sent out?
 q What gives Euryalus away? Whose fault is that?
 q What would a sensible soldier have done? What does Nisus do?
@@ -710,15 +711,15 @@ q How is this different from Iliad 10?
 ## Source B | 3
 q Virgil calls them a “happy pair”. Do you believe him? Use the simile in your answer.
 ## A mother on the wall | 3
-p In the morning the Rutulians parade the two heads on spears. Euryalus’ mother is at her loom when she hears. She runs to the wall & begs them to kill her too. The Trojans are so shaken that they lose the will to fight & she has to be carried inside.
-p Why include this scene? It prepares us for Pallas. And it introduces another theme: old parents grieving for young sons. Count them as you read on. Virgil has taken Priam & Hector & replayed them again & again.
+p In the morning their heads are put on spears & paraded within sight of the Trojan camp. Euryalus’ mother is at her loom when she hears. She runs to the wall & mourns for him in a long speech, & begs the enemy to kill her too. We are given a vivid picture of her grief, & so are the Trojans, who are so shaken that they lose the will to fight. She has to be carried inside.
+p So why include this scene? It sets up a parallel with Aeneas & Pallas, & these deaths foreshadow the death of Pallas to come. It also introduces another theme: the grief of elderly parents for young sons. Count them as you read on. Think back to Priam & Hector in the Iliad. Virgil has taken that scene & replayed it several different times in several different ways.
 q What does she say about war that heroes do not?
 q What theme starts here?
 ## Your turn: Euryalus’ mother | 3
 > Source C | Aeneid 9.481–7, shortened (trans. A. S. Kline) | ‘Is it you I see, Euryalus? You who brought peace at last to my old age, how could you bring yourself to leave me alone, cruel child? … Ah, you lie here in a strange land, given as prey to the carrion birds and dogs of Latium!
 ## Turnus inside the walls | 3
-p Virgil now calls on Calliope, the Muse of epic, for Turnus’ aristeia. An aristeia is a scene where one hero fights magnificently & nobody can stop him. Meanwhile young Ascanius shoots his first man, Turnus’ brother-in-law. Apollo himself comes down in disguise to say well done, & now stop.
-p Two huge Trojan brothers open the gates to show off. Turnus gets in, & the gates shut behind him. If he had thought to open them again, his whole army would have come in & that would have been the end of the Trojans. He did not think of it. He was enjoying himself too much. In the end the Trojans rally & he has to leap into the Tiber in full armour & swim back to his men.
+p After this comes a third invocation, this time to Calliope, the Muse of epic poetry. It introduces Turnus’ aristeia. An aristeia is a hero’s scene of special valour, where the poet focuses on one hero who is fighting magnificently & nobody can stop him. Early on young Ascanius shoots his first man, who happens to be Turnus’ brother-in-law. (This adds some extra reason to hate Aeneas & his family.) Apollo appears in disguise to congratulate Ascanius & to warn him off any more fighting. The Trojans only work out that it is Apollo as he leaves. Perhaps this is a metaphorical way of saying that you can only see a god’s role in human events in retrospect. What do you think?
+p Then two huge Trojan brothers open the gates to show off. Turnus gets in, & the gates shut behind him. Now, if he had opened them again, his whole army would have come in & that would have been the end of the Trojans. End of poem. No Rome. But he was caught up in his battle rage & did not think of it. Finally the Trojans rally, & Jupiter forbids Juno from giving him any more help. So Book 9 ends with Turnus fighting the Trojan army by himself, & leaping into the Tiber in full armour to be carried back to his own men.
 q What is an aristeia?
 q What was Turnus’ mistake? Why did he make it?
 q What would Aeneas have done? (Careful. Read Book 10 first.)
@@ -738,8 +739,8 @@ q What gives Euryalus away?
 q What is an aristeia?
 q What should Turnus have done inside the camp?
 ## Fire on the water | 5
-p Book 10 starts with a council of the gods. Venus & Juno each plead for their own side, & Jupiter refuses to choose: “the fates will determine the way.” We come back to this in Booklet 4.
-p Then Aeneas returns with 30 ships of Etruscan allies. His old ships, now nymphs, swim up & tell him to hurry. As he comes in sight, his helmet blazes & his shield pours out fire. This is like Achilles returning to battle in the Iliad. So the Trojan is now playing the Greek who destroyed Troy. It is also like Augustus on the shield, standing on the stern with flames around his head. Virgil gives us both at once. Which one is he going to be?
+p Book 10 starts with a council of the gods. Venus & Juno each plead for their own side, & Jupiter refuses to choose: “the fates will determine the way.” We will return to this in Booklet 4, so on with the battle.
+p Aeneas returns with the allies he has gathered: 30 ships of Etruscans, who want their evil old king back from Turnus, who has been sheltering him. Aeneas’ old ships, now sea nymphs, swim up & tell him to hurry. As the Rutulians see him approach, his helmet blazes & his shield pours out fire. This is similar to Achilles’ return to battle in the Iliad, which has a lot of fire imagery. So here Aeneas is presented as Achilles, the Greek who did most to destroy his people. That is a startling inversion of the Homeric model. It is also like Augustus on the shield, standing on the stern with flames around his head. Virgil gives us both at once. Which one is he going to be?
 q Which two figures does the blazing Aeneas remind us of?
 q Why is it startling to compare a Trojan to Achilles?
 ## Your turn: the comet | 5
@@ -747,8 +748,8 @@ q Why is it startling to compare a Trojan to Achilles?
 ## Source A | 5
 q This is our hero arriving to save the day. Which words do not fit that? What might Virgil be warning us about?
 ## The death of Pallas | 5–6
-p Pallas has his own aristeia. Then Turnus claims him: Pallas is mine, I wish his father were here to see it. Pallas prays to Hercules, his father’s old guest. Hercules hears & can do nothing but weep. Jupiter comforts him: every man has his day, & even my own son Sarpedon had to die. This mirrors Iliad 16, where Zeus wants to save Sarpedon & lets him die.
-p It is not a fair fight. Turnus kills him, sends the body back to Evander, & strips off his heavy sword belt, the baldric. On it is a picture of the daughters of Danaus murdering their husbands on their wedding night. Virgil almost never speaks to us directly, but he does here: a time will come when Turnus will hate this day & this trophy. Remember the belt.
+p As the battle continues, Pallas has his own aristeia. Then Turnus claims him: Pallas is mine, I wish his father were here to see it. Pallas prays to Hercules, his father’s old guest. Hercules hears the prayer & cannot do anything but weep. Jupiter consoles him: every man has his day, & even my own son Sarpedon had to die. There are close connections with the Iliad here. The scene mirrors the one where Zeus considers intervening to save Sarpedon, & Hera talks him out of it. But Hercules is not even considering it. He knows how this works.
+p It is not a fair fight. Turnus kills Pallas, sends the body back to Evander, & strips off his heavy sword belt, the baldric. On it is a picture of the daughters of Danaus murdering their husbands on their wedding night. (Not everyone’s taste in belts.) This will become important later on. Virgil almost never speaks to us directly, but he does here, to tell us that a time will come when Turnus will hate this day & this trophy. Remember the belt.
 q Why can’t Hercules help?
 q What does Turnus say & do that makes us dislike him?
 q What does he do right, by the rules of war?
@@ -757,9 +758,9 @@ q Why does Virgil tell us to remember the belt?
 > Source B | Jupiter to Hercules: Aeneid 10.467–9 (trans. A. S. Kline) | ‘Every man has his day, the course of life is brief and cannot be recalled: but virtue’s task is this, to increase fame by deeds.
 > Source C | Virgil on Turnus: Aeneid 10.501–5 (trans. A. S. Kline) | Oh, human mind, ignorant of fate or fortune to come, or of how to keep to the limits, exalted by favourable events! The time will come for Turnus when he’d prefer to have bought an untouched Pallas at great price, and will hate those spoils and the day.
 ## Pious Aeneas goes berserk | 6–7
-p The news reaches Aeneas, & he turns into Achilles. He takes eight young men alive, to be killed on Pallas’ pyre. That is human sacrifice, & it is as bad as it sounds. Achilles did it too, & for the Romans it was beyond the realms of appropriate human behaviour.
-p Magus clasps his knees & begs, in the name of Anchises & Iulus. Now think. What did Anchises say? Spare the conquered. And what does Aeneas do? He says that Anchises & Iulus would agree with him, pulls Magus’ head back & kills him. Then he kills a priest, & taunts the dying. Virgil compares him to Aegaeon, a monster with a hundred arms who fought against Jupiter. That is a very surprising image for the hero of the epic.
-p Juno sees that Turnus is next. With Jupiter’s permission she makes a phantom Aeneas out of mist. Turnus chases it on to a ship, & the ship carries him away. He is so ashamed that he wants to die.
+p The news of Pallas’ death leads to furor, the passion of rage, much like Achilles after Patroclus. Aeneas seizes eight enemy youths to offer as human sacrifices on Pallas’ funeral pyre, as Achilles does. For the Romans human sacrifice was beyond the realms of appropriate human behaviour. It is as bad as it sounds.
+p Aeneas rages into battle & refuses to show any pity to suppliants who ask for mercy. One example is a man named Magus. He clasps his knees & begs, in the name of Anchises & Iulus. Now think. What did Anchises say? Spare the conquered. And what does Aeneas do? He says that Anchises & Iulus would agree with him, pulls Magus’ head back & kills him. Then he kills a priest, & taunts the dying. He is in complete battle frenzy, & Virgil uses a simile comparing him to Aegaeon, a monster with a hundred arms who fought against Jupiter. It is a very surprising image to use for the hero of the epic.
+p Juno sees that Turnus is next. With Jupiter’s consent she removes him from the battle by creating a phantom Aeneas out of mist. Turnus chases it on to a ship, & the ship carries him away. So Turnus is saved. Is he grateful? No. He is so ashamed of leaving his men that he wants to die.
 q List three things Aeneas does in his rage.
 q Which advice of Anchises does he break?
 q What is wrong with comparing Aeneas to Aegaeon?
@@ -769,8 +770,8 @@ q How does Turnus feel about being saved?
 ## Source D | 7
 q What reason does Aeneas give? Is it a good one? Compare it with “spare the conquered, and subdue the proud”.
 ## Lausus and Mezentius | 7–8
-p The worst man in the poem is Mezentius, who tied living prisoners to corpses. Aeneas wounds him. And then Mezentius’ young son Lausus steps in front of his father. “Your pietas is fooling you,” jeers Aeneas, the man of pietas, & kills him.
-p Then he looks at the boy’s face, & the picture of his own love for his father comes into his mind. The rage stops, just like that. He groans, he gives back the armour, he lifts the body himself. (He also says that at least you were killed by the great Aeneas. It is meant as consolation.) Mezentius hears that his son is dead, is ashamed of his life for the first time, & rides out to die. So we end up pitying even him.
+p Now for the evil Etruscan king. The worst man in the poem is Mezentius, who tied living prisoners to corpses. Aeneas wounds him. And then Mezentius’ young son Lausus steps in front of his father. “Your pietas is fooling you,” jeers Aeneas, the man of pietas, & kills him.
+p Then he looks at the boy’s face, & the picture of his own love for his father comes into his mind. The rage stops, just like that. He groans, he gives back the armour, he lifts the body himself. He also says that at least the boy has the honour of being killed by the great Aeneas. (It is meant to be seen as some form of consolation. I would not try it on a sympathy card.) When Mezentius hears, he is ashamed of his life for the first time, & rides out to die, & Aeneas kills him as well. So this continues the theme of the elderly parent’s grief for their child. Even for an evil king we end up feeling pity.
 q Who is really showing pietas here?
 q What stops Aeneas’ rage?
 q Why does Virgil make us feel sorry for Mezentius?
@@ -791,9 +792,9 @@ q What is on it?
 q Who begs in the name of Anchises?
 q Who dies to save his father?
 ## Counting the dead | 10
-p The mood changes. Aeneas weeps over Pallas, who lies on his bier like a picked flower, & sends him home to his father with an escort of a thousand men. (Also with him go the eight captives, hands tied, for sacrifice. Virgil does not let us forget them.)
-p Latin envoys come, asking for a truce to bury their dead. Aeneas reacts graciously. He never wanted this war, he says. They agree on twelve days, & Trojans & Latins wander the hills together cutting wood for the pyres.
-p In Pallanteum Evander throws himself on his son’s body. He does not blame Aeneas. But he sends him a message: the only reason I am still alive is that you owe me Turnus. Here is another old parent grieving for a young son, & now there is a debt to be paid in blood.
+p The narrative of Books 11 & 12 builds towards the death of Turnus. But we start with a pause. Aeneas weeps over Pallas, who lies on his bier like a picked flower, & sends him home to his father with an honour guard of a thousand men. (He also sends the eight captives, hands tied, for human sacrifice. Virgil does not let us forget them.)
+p Latin envoys then arrive, asking for a truce to bury the dead. Aeneas reacts graciously, & notes that he never wanted this war but is following his destiny. They settle on a twelve-day truce, & Trojans & Latins wander the hills together cutting wood for the pyres. Virgil describes the funerals on both sides, & stresses that there are heavy costs on both sides, especially for the Latins. So the winners are not the only ones who get mourned in this poem.
+p In Pallanteum Evander throws himself on his son’s body. He mourns Pallas & does not blame Aeneas. But he sends him a message: the only reason I am still alive is that you owe me Turnus. This picks up our theme of grieving, aging parents, & it links to the Iliad, with Priam mourning Hector & getting his body back from Achilles. But Priam makes peace, for a while at least. Evander wants a debt paid in blood.
 q How does Aeneas treat the envoys? How is this different from Book 10?
 q What does Evander ask for?
 q Which would Anchises choose: Evander’s request, or mercy?
@@ -804,9 +805,9 @@ p _What does it claim?_ I want peace. I am here because of fate. Turnus & I shou
 p _Strengths_ It shows mercy (clementia), & Aeneas as a statesman, not only a fighter.
 p _Limits_ It is diplomacy. He says fate made him do it. He said that to Dido, too.
 ## An old enemy says no | 10–11
-p The Latins had asked for help from Diomedes, one of the great Greek heroes of the Iliad, who now lives in southern Italy. If anyone would enjoy killing Trojans, it is him. His answer: no, thank you. Everyone who fought at Troy has suffered for it. Make peace. And he praises Aeneas as Hector’s equal in courage, & better in pietas.
-p Now, this is a remarkable reworking of the Iliad, where Aeneas is not nearly so important & where Diomedes nearly kills him. Virgil gives the best reference possible: one from an enemy.
-p King Latinus suggests a treaty. Drances, who hates Turnus, taunts him: if you want a royal wife, go & fight for her yourself. Turnus says that he will. Then news arrives that the Trojans are marching on the city, the debate falls apart, & Turnus is delighted.
+p The Latins think that the war has cost too much for a private quarrel. Then more bad news arrives. They had sent for help to Diomedes, one of the great heroes of the Iliad, who after the war founded a city in southern Italy. If anyone would enjoy killing Trojans, it is him. (Remember Aeneas’ first speech, in the storm? He cries out, why could Diomedes not have killed me?) His answer: no, thank you. Everyone who fought at Troy has suffered for it. Make a peace treaty with Aeneas. If Troy had managed to produce two more warriors like him, the Trojans would have won. It was Hector & Aeneas who held the Greeks back for ten years, equal in courage, & Aeneas was the first in pietas.
+p Now, this is a remarkable reworking of the Iliad. In Homer Aeneas is not the main Trojan holding the Greeks back, & Diomedes nearly kills him. To say that the top two were Hector & Aeneas is a real change to Homer’s story. But it works great here, to stress Aeneas’ importance & the dilemma of the Latins. Virgil gives him the best reference possible: one from an enemy.
+p This is very persuasive, & it motivates King Latinus to suggest a peace treaty. Then a Latin named Drances, who hates Turnus, taunts him with starting a war for his own personal quarrel: if you want a royal wife, go & fight for her yourself. Turnus agrees to meet Aeneas in single combat. So, problem solved? No. While they are debating, news arrives that Aeneas’ troops are approaching the city, the debate falls apart, & Turnus is delighted.
 q Why is Diomedes’ opinion worth so much?
 q What does he say about Aeneas?
 q Is Drances right?
@@ -816,9 +817,9 @@ q Who stops the peace?
 ## Source B | 11
 q Kline translates pietate prior as “first in virtue”. What does the Latin word tell you that “virtue” does not?
 ## Camilla | 11–12
-p The rest of the book belongs to Camilla, warrior queen of the Volscians. Her father, a tyrant on the run, once tied her as a baby to a spear, promised her to Diana & threw her across a river. She grew up in the forest. She wants no husband. She leads the cavalry, fights with one breast bare like an Amazon, & has the best aristeia in the poem after Turnus’. Diana already mourns for her, as she knows that Camilla will die.
-p Then she sees a priest called Chloreus, dressed in gold & purple. She wants his armour. She follows him blindly through the ranks, & a man called Arruns, who has been stalking her, throws from a safe distance. He does not even want the credit. He runs away, & Diana has him shot.
-p She is killed because she looked at something shiny. So was Euryalus. So, in the end, is Turnus. But only with Camilla does Virgil call it “a feminine desire”. We will argue about that in Booklet 4.
+p The battle is rejoined, & it focuses on the aristeia of one of Turnus’ allies, a virgin warrior named Camilla, queen of the Volscians. Her father, a tyrant on the run, once tied her as a baby to a spear, promised her to Diana & threw her across a river. (Do not try this with your little brother.) She grew up in the forest. She wants no husband. She leads the cavalry, fights with one breast bare like an Amazon, & has the best aristeia in the poem after Turnus’. Before she is even dead we are told that the goddess Diana mourns for her, as she knows that Camilla will die.
+p Then she sees a priest called Chloreus, dressed in gold & purple. She wants his armour. She follows him blindly through the ranks, & a man called Arruns, who has been stalking her, throws from a safe distance. She is slain, & he does not even want the credit. He runs away, & Diana has him shot.
+p So she is killed because she looked at something shiny. So was Euryalus. So, in the end, is Turnus. See the pattern? But only with Camilla does Virgil call it “a feminine desire”. We will argue about that in Booklet 4.
 q What is unusual about Camilla’s childhood?
 q What makes her careless?
 q What do Euryalus, Camilla & Turnus have in common?
@@ -826,7 +827,7 @@ q Is Virgil fair to her?
 ## Your turn: the death of Camilla | 12
 > Source C | Aeneid 11.778–804, shortened (trans. A. S. Kline) | The virgin huntress singling him out from all the press of battle, either hoping to hang his Trojan weapons in the temple, or to display herself in captured gold, pursued him blindly, and raged recklessly through the ranks, with a feminine desire for prizes and spoil … till the spear went home, fixing itself under her naked breast, and driven deep, drank of her virgin blood
 ## One line, twice | 12
-p The line that describes Camilla’s death is: vitaque cum gemitu fugit indignata sub umbras (11.831). Her life, with a groan, flees angrily down to the shades. Learn it. You will see it once more, word for word, & it will be the last line of the whole poem.
+p Now, her death is described in words that will be used to end the Aeneid itself. The line is: vitaque cum gemitu fugit indignata sub umbras (11.831). Her life, with a groan, flees angrily down to the shades. Learn it. You will see it once more, word for word, & it will be the last line of the whole poem.
 q What might it mean that Camilla & Turnus share a line?
 ## What do scholars think? | 12
 > D. O. Ross | Virgil’s Aeneid: A Reader’s Guide (Blackwell 2007), p. 52 | “Camilla is another victim of the progress to Rome.”
@@ -842,36 +843,36 @@ q Who refuses to fight Aeneas?
 q What does Evander say Aeneas owes him?
 q What does Camilla chase?
 ## A blush | 14
-p Book 12 focuses on Aeneas & Turnus. Turnus demands single combat. Latinus & Amata beg him not to, in the same way that Priam & Hecuba beg Hector not to fight Achilles. There are other girls, says Latinus.
-p Lavinia is there too. She is the cause of the whole war & a parallel to Helen, but she never says a word in the entire poem. Now comes her moment to shine. As her mother pleads, Lavinia blushes. Why? Love? For whom? Shame? Who knows. But her blush makes Turnus burn, both with love & for battle.
+p Book 12 focuses the action more closely on Aeneas & Turnus & moves us towards their encounter. Turnus reiterates his intention of single combat. Latinus & Amata, his would-be parents-in-law, beg him not to fight Aeneas, in the same way that Priam & Hecuba beg Hector not to fight Achilles. Latinus tries to persuade him to accept the loss of Lavinia. There are other girls, he says. (Helpful.)
+p Now, Lavinia is a character whose personality we get very little sense of. She is the cause of the conflict, & her importance is symbolic, as a parallel to Helen. She says no words in the entire poem. Now comes her moment to shine. As Amata is pleading with Turnus, Lavinia blushes. Why? Love? For whom? Shame? Who knows. But her blush makes Turnus burn, both with love & for battle.
 q Which scene in the Iliad is this based on?
 q Why do you think Lavinia blushes? Why does Virgil not tell us?
 ## The broken treaty | 14
-p Latinus & Aeneas swear a treaty. If Turnus wins, the Trojans leave. If Aeneas wins, he will not make the Italians obey the Trojans: both peoples will be equal, & Latinus will stay king. This is Aeneas the statesman at his best.
-p Juno cannot stop fate, so she sends Turnus’ sister Juturna, a water nymph, to delay it. Juturna whispers in the ranks: aren’t you ashamed? We outnumber them. An augur misreads an omen, throws a spear, & it all starts again. In Iliad 4 it is Athena who gets a Trojan to break the truce. The gods do like to spoil a good treaty.
-p Aeneas, bare-headed, tries to hold his men back, & is shot by an arrow from nobody knows where. Turnus sees his chance & goes on a killing spree. Compare the two of them at this moment.
+p So Aeneas agrees to settle the matter by single combat, & he & Latinus swear a treaty. If Turnus wins, the Trojans leave. If Aeneas wins, he will not make the Italians obey the Trojans: both peoples will be equal, & Latinus will stay king. This is Aeneas the statesman at his best. And that would have been that, had it not been for Juno.
+p Juno is still trying to delay his destiny, & once again she uses a minor deity to do it: Juturna, Turnus’ sister, who had been made into an immortal water nymph. Juno warns her that if Turnus meets Aeneas in single combat he will die. So Juturna whispers in the ranks: aren’t you ashamed? We outnumber them. An augur misreads an omen & hurls a spear that kills one of the Trojans’ allies, & the treaty is broken almost as soon as it begins. This links to the Iliad too. There Menelaus & Paris fight a duel to settle the war, there is a treaty, & Athena persuades a Trojan to break it. So Virgil is influenced by Homer but makes some changes to suit his own purposes.
+p There is a contrast here between Aeneas, who is horrified by the broken truce, & Turnus, who takes advantage of it. Aeneas, bare-headed, tries to keep his men from going back into battle, but he is wounded by an arrow from nobody knows where & has to fall back. Turnus sees his chance & goes on a killing spree.
 q What are Aeneas’ terms if he wins? What does this show?
 q How is the treaty broken?
 q Compare how Aeneas & Turnus react.
 ## Father to son | 14–15
-p Venus heals the arrow wound. Before he goes back, Aeneas kisses Ascanius through his helmet. It is the only time in the poem that we hear him speak to his son: learn courage & true toil from me, my boy, & good luck from others (12.435–6). It is a very sad thing for a hero to say.
-p He looks for Turnus, but Juturna has taken the reins of her brother’s chariot & keeps him away. In the end Aeneas loses patience, slaughters everyone in reach, & then decides to burn the city. The Trojan is about to do to Latinus what the Greeks did to Priam. Inside, Amata thinks that Turnus is dead & hangs herself. Like Dido, she is a queen destroyed when Aeneas arrives. Lavinia tears her hair. It is the last we see of her.
+p Venus helps to cure the arrow wound. Before he returns to battle, Aeneas says goodbye to Ascanius & kisses him through his helmet. This is the only time in the poem that we hear him talk directly to his son, & it is a formal farewell speech: learn courage & true toil from me, my boy, & good luck from others (12.435–6). It is a very sad thing for a hero to say. Think back to Hector, who took his helmet off for his baby. Aeneas keeps his on.
+p He looks for Turnus, but Juturna has taken the reins of her brother’s chariot & keeps him away. Eventually Aeneas loses patience, slaughters everyone in reach, & then decides to attack & burn the city, calling Latinus a treaty breaker. So the Trojan is about to do to Latinus what the Greeks did to Priam. The Latins are terrified. Amata assumes that Turnus must have been killed, & hangs herself. Latinus & Lavinia are overwhelmed by grief. So Amata, like Dido, is a queen destroyed when Aeneas arrives. He brings grief with him wherever he goes. And that is the last we hear of Lavinia, whose mother has just died over whom she should marry.
 q What does Aeneas tell his son? What does it say about his life?
 q Which earlier event does burning the city repeat?
 q How is Amata like Dido?
 ## Your turn: Juno gives in | 15
 > Source A | Jupiter and Juno: Aeneid 12.793–806 and 828, shortened (trans. A. S. Kline) | ‘Wife, what will the end be now? What will be left in the end? You know yourself, and confess you know, that Aeneas, is destined for heaven as the nation’s god: the Fates raise him to the stars. What are you planning? … You have had the power to drive the Trojans over land and sea, to stir up evil war, to mar a house, and mix marriage with grief: I forbid you to attempt more.’ … Troy has fallen, let her stay fallen, along with her name.
 ## A deal in heaven | 15
-p Turnus learns what is happening & comes back to face Aeneas alone. His sword shatters: in his hurry he had picked up his driver’s sword, not his father’s. He runs, & Aeneas chases him around the plain five times, as Achilles chased Hector around Troy three times. The prize is not a cup from the games, says Virgil, but Turnus’ life.
-p Meanwhile in heaven Jupiter tells Juno that it is over. She agrees, on one condition: the Latins must keep their name, their language & their clothes. Troy must disappear. Jupiter smiles, & grants it. So Rome will be a mixture, & Juno will love it. Notice what this means. The Trojans win the war & lose everything that made them Trojan.
-p Then Jupiter sends a Dira, a Fury, down to earth as a small owl that beats its wings in Turnus’ face. Juturna knows what it means & leaves him. In Book 7 it was Juno who used a Fury. Now it is Jupiter.
+p Despite the objections of Juturna, Turnus arrives to defend the city & face Aeneas alone. Jupiter weighs their fates in his scales, but Virgil does not tell us the result. Turnus strikes a blow & his sword shatters: in his hurry he had picked up his driver’s sword, not his father’s. (Check your bag before you leave the house.) So he turns & runs, & Aeneas chases him around the plain five times, as Achilles chased Hector around Troy three times. The prize is not a cup from the games, says Virgil, but Turnus’ life.
+p At this point Jupiter tells Juno that she must stop protecting Turnus, & she agrees, on one condition: the Latins must keep their name, their language & their clothes. Troy must disappear. Jupiter smiles, & grants it. So Rome will be a mixture, & Juno will love it. Notice what this means. The Trojans win the war & lose everything that made them Trojan.
+p Then Jupiter sends a Dira, a Fury, down to earth to separate Juturna & Turnus. She takes the shape of a small owl that beats its wings in Turnus’ face. Juturna knows what it means & leaves him. Now, think back to Book 7. There it was Juno who used a Fury. Now it is Jupiter.
 q What does Juno give up? What does she get?
 q What do the Trojans lose by winning?
 q Why is it disturbing that Jupiter uses a Fury?
 ## The last fifty lines | 15–16
-p Turnus lifts a boulder that twelve men could scarcely lift. His knees give way, as in a bad dream. Aeneas’ spear goes through his thigh, & he is down. But he is not dead. Virgil could have made it easy for us. He did not.
-p Turnus holds out his hand. You have won. Lavinia is yours. If you can feel for a father, think of mine. You had one like him: Anchises. Send me back, or my body. Do not go further in hate. It is exactly what Hector asked Achilles, & exactly the case that Anchises described: a proud man, conquered.
-p And Aeneas hesitates. More & more, the words begin to move him. Then he sees the belt.
+p Turnus lifts a boulder that twelve men could scarcely lift, but the Fury denies him success. His knees give way, as in a bad dream, & the stone falls short. Then Aeneas’ spear goes through his thigh, & he is down. But he is not dead. Virgil could have made it easy for us. He did not.
+p Turnus admits that he has been defeated. He holds out his hand. You have won. Lavinia is yours. If you can feel for a father, think of mine. You had one like him: Anchises. Send me back, or my body. Do not go further in hate. So here is our theme of fathers & sons one last time. It is what Hector asked Achilles, & it is exactly the case that Anchises described: a proud man, conquered.
+p And Aeneas hesitates. More & more, the words begin to move him. Then he sees the sword belt of Pallas. I told you to remember the belt.
 q What does Turnus ask for?
 q Why does he mention Anchises?
 q Pause. Before you read Source B: what should Aeneas do?
@@ -882,9 +883,9 @@ q Find three words or phrases for anger. Which Latin idea from Booklet 1 do they
 q The Latin word translated “sacrifices” is immolat, a religious word. Does it make this killing better or worse?
 q The poem stops there. No funeral, no wedding, no Rome. Why might Virgil end like that?
 ## Two ways to read it | 17
-p One way: Aeneas is right. He owes Evander. Turnus killed a boy, his people broke a treaty & he would start again. Anger can be just, & pietas sometimes means punishment. Augustus built a temple to Mars Ultor, the Avenger, after all.
+p Now, there are two ways to read this. One way: Aeneas is right. He owes Evander. Turnus killed a boy, his people broke a treaty & he would start again. Anger can be just, & pietas sometimes means punishment. Augustus built a temple to Mars Ultor, the Avenger, after all.
 p The other way: Aeneas fails. His father told him to spare the conquered. He gives in to furor, the very thing that Rome is supposed to chain up, & ends the poem as Achilles, not as a Roman. And Virgil’s readers would remember that Augustus had not always been merciful either.
-p I would say that Virgil wants you to feel both. But you will have to choose in an essay, so choose now.
+p I would say that Virgil wants you to feel both. Perhaps that is sitting on the fence. But you will have to choose in an essay, so choose now. What do you think?
 q Give the best reason for killing Turnus.
 q Give the best reason for sparing him.
 ## What do scholars think? | 17
@@ -944,9 +945,10 @@ q What does Turnus forget to do in the camp?
 q Who begs Aeneas in the name of Anchises?
 q What does Juno get in the final deal?
 ## The death of Priam | 1
-p You have read the story. Now we go back through it with bigger questions, & we start with an old man putting on his armour.
-p Troy has fallen. The palace gates are down. Aeneas tells Dido what he saw from the roof (2.506–58). Priam sees that it is all over, so he straps armour he has not worn for years on to his shaking shoulders & sets off to die in the thick of the enemy. Hecuba tells him to stop being silly & come & sit by the altar. Then their son Polites runs in, wounded, with Pyrrhus right behind him, & dies at his father’s feet. Priam throws his spear. It clunks off the shield. Pyrrhus drags him through his own son’s blood & kills him at the altar.
-p Virgil keeps telling us how useless it is. Nequiquam, in vain (510 & 546). Inutile, useless (510). Imbelle, not fit for war (544). So is Priam a hero? His courage is real & we pity him. But it saves nobody, & he dies sooner because of it. Scholars call this the heroic impulse: the trained reflex to meet every emergency by fighting.
+p You have read the story. Now we go back through it with bigger questions. The first one is about heroes. For Homer a hero meets trouble by fighting it. Does that still work for Virgil? Let’s start with an old man putting on his armour.
+p Troy has fallen. The palace gates are down. Aeneas tells Dido what he saw from the roof (2.506–58). Our friend Priam sees that it is all over, so what does he do? He straps on armour he has not worn for years, over his shaking shoulders, & sets off to die in the thick of the enemy. Hecuba tells him to stop this nonsense & come & sit by the altar. Then their son Polites runs in, wounded, with Pyrrhus right behind him, & dies at his father’s feet. Priam throws his spear. It clunks off the shield. Pyrrhus drags him through his own son’s blood & kills him at the altar. All that is left of the king of Troy is a body on the shore without a head.
+p Virgil keeps telling us how useless it is. Nequiquam, in vain (510 & 546). Inutile, useless (510). Imbelle, not fit for war (544). So is Priam a hero? His courage is real & we pity him. But it saves nobody, & he dies sooner because of it. Peter Toohey calls this the heroic impulse: the trained reflex to meet every emergency by fighting. And that is his point about Priam. The old man does not stop & think. He reacts, the way that he has been trained to react all his life.
+p But wait, you might say! Isn’t Pyrrhus the bad guy here? He certainly is. Priam tells him that Achilles would never have behaved like this, as Achilles gave him back Hector’s body. So Pyrrhus has the heroic impulse too, with all of the violence & none of the pity. See the problem? The same reflex makes an old man brave & a young man a butcher.
 q Who tells us this story, & who is listening?
 q What do the three Latin words have in common?
 q What is the “heroic impulse”?
@@ -958,9 +960,10 @@ p _What does it claim?_ Priam died bravely & uselessly, & a great king ended as 
 p _Strengths_ It is an eyewitness account inside the story. Many Romans would think of Pompey, beheaded in Egypt in 48.
 p _Limits_ It is Aeneas’ memory, shaped by grief & told to a queen he wants to move. Virgil chose the words.
 ## Hecuba, Turnus and Amata | 2
-p Look at who tries to stop the heroes. Hecuba says that even Hector could not help now (2.521–2). She is not wrong. (Neither is Priam, exactly. The altar does not save anybody either.) In Book 12, Latinus & Amata beg Turnus not to fight. Virgil rarely takes sides in these arguments. He lets us feel for both.
-p Turnus is the most Homeric man in the poem. He feels the eyes of his men on him, he is ashamed, so he must fight. In the Iliad that would make him admirable. Here he is keeping a war going that nobody else wants. Remember that Virgil lived through decades of civil war. He knew what it cost when proud men would not back down.
-p Virgil is not saying that courage is bad. He admires scores of brave men on both sides. He is saying that it is a tool for soldiers, & that sometimes it is the wrong tool.
+p Now look at who tries to stop the heroes. Hecuba says that weapons are no help, & that even Hector could not help now (2.521–2). She is not wrong. Can we blame Priam, though? The altar does not save anybody either. In Book 12, Latinus & Amata beg Turnus not to fight. Virgil rarely takes one side in these arguments. He lets us feel for both.
+p Turnus is, in Toohey’s words, the most Homeric of Virgil’s heroes, & at the start of Book 12 he is impatient to get on with it. He feels the eyes of his men on him, he is ashamed, so he must fight. In the Iliad that would make him admirable. Here he is keeping a war going that nobody else wants. And think back to Book 9. If he had stopped to open the gates he would have won the war, but he was too busy being a hero. So why does this bother Virgil so much? He had lived through decades of civil war. He knew what it cost when proud men would not back down.
+p And our friend Aeneas? He has the same disease. In Book 2 Hector’s ghost tells him to leave, so he grabs his weapons & runs the wrong way, into the fire. In Book 10, after Pallas dies, he forgets everything that Anchises taught him. In Book 12 he is wounded trying to keep the peace, & within a few hundred lines he is burning a city. Destiny keeps pulling him one way & the heroic impulse keeps pulling him the other.
+p So, in short, Virgil is not saying that courage is bad. He admires scores of brave men on both sides. He is saying that the heroic impulse is good for soldiers in most emergencies, & very bad for some others, such as when you have to lead people, make peace or stay alive. And what reward do the heroes get for it? Think back to the Underworld. Many of the famous warriors are not in Elysium. They are wandering about in the gloomy fields next door.
 q What is Hecuba’s argument?
 q Why does Turnus feel that he must fight?
 q How might Virgil’s own lifetime have shaped this?
@@ -981,8 +984,9 @@ q Who kills Priam?
 q Who tries to stop Priam?
 q Who tries to stop Turnus?
 ## Not about him | 4
-p A Homeric hero wants honour for himself. Aeneas is not allowed to. He carries other people’s futures: first his father on his shoulders, & then, in Book 8, his descendants on a shield. Virgil builds this up in four big scenes.
-p In Book 1 there is a storm. Juno & Aeolus let the winds loose (furor), & Neptune calms them, like a statesman calming a mob. Then Jupiter unrolls the plan to Venus: three years for Aeneas, thirty for Ascanius, three hundred for the kings at Alba Longa, then Romulus, then empire without end. In Book 6 Anchises shows him the unborn Romans & tells him the job. In Book 8 he walks through Rome before Rome & picks up the shield. In Book 12 Juno finally gives in.
+p A Homeric hero wants honour for himself. Aeneas is not allowed to. He is held by the demands of fate, & fate wants an empire. So he carries other people’s futures: first his father on his shoulders, & then, in Book 8, his descendants on a shield. Virgil builds this up in four big scenes, & this is how Toohey maps them.
+p In Book 1 there is a storm. Juno has Aeolus let the winds loose, & that is furor, rage getting in the way of destiny. Neptune calms them, like a statesman calming a mob, & that is fate getting back on track. Then Jupiter unrolls the plan to Venus: three years for Aeneas, thirty for Ascanius, three hundred for the kings at Alba Longa, then Romulus, then empire without end.
+p In Book 6 Anchises shows Aeneas the unborn Romans. Souls come back again & again, so the past lives on in the present, & Augustus carries on what Aeneas began. He also tells him the job: conquer in war, establish peace, rule with mercy. In Book 8 Aeneas walks through Rome before Rome, on the very hill where Augustus will live, & picks up the shield. And in Book 12 Juno, who started all of this, finally gives in. The Trojans & the Italians will be one people. No more grudges (or so we are told).
 p See the pattern? Every one of these scenes joins the legend to Augustus. The past explains the present, & the present makes the past worth it. That is very useful if you happen to be the present.
 q What do Aeneas’ shoulders carry in Book 2? In Book 8?
 q Which four scenes explain the plan?
@@ -991,8 +995,8 @@ q Who benefits from telling the story like this?
 table Scene ;; Who explains the plan? ;; What do we learn? ;; What does it cost, & who pays? || Book 1: Jupiter & Venus ;; _Jupiter_ ;; · ;; · || Book 6: the pageant ;; · ;; · ;; _Marcellus dies young_ || Book 8: the shield ;; · ;; · ;; · || Book 12: Jupiter & Juno ;; · ;; _Rome will be a mixture_ ;; ·
 p _Fill in the empty boxes in your booklet._
 ## What Rome demands | 4–5
-p So what are the demands of empire? Put your own wishes second. Win your wars. Then make peace, & rule with mercy. It is a good list. The trouble is that it sits next to Dido, Pallas, Camilla & Turnus. The poem tells us that Rome is worth it, & then makes us look at everybody who was in the way.
-p And the hero himself keeps failing the last test. He is merciful to the envoys (11.108–19). He is not merciful to Magus or to Turnus.
+p So what are the demands of empire? Put your own wishes second to the needs of the state. Win your wars. Then make peace, & rule with mercy, clementia. It is a good list. If Virgil had stopped there we would have a very tidy poem about how wonderful Rome is. The trouble is that the list sits next to Dido, Pallas, Camilla & Turnus. The poem tells us that Rome is worth it, & then makes us look at everybody who was in the way.
+p And the hero himself keeps failing the last test. He is merciful to the envoys (11.108–19). He is not merciful to Magus or to Turnus. Now, Toohey says that Dido & this final refusal of mercy make it very hard to read the Aeneid as simple cheering for empire. I would agree. Would you?
 q List the demands of empire.
 q Which one does Aeneas find hardest?
 ## What do scholars think? | 5
@@ -1008,9 +1012,9 @@ q Who calms the storm in Book 1?
 q How long do kings rule at Alba Longa?
 q What are the demands of empire?
 ## Women and furor | 6
-p Make a list of who loses control in this poem. Juno. Dido. The Trojan women, who burn the ships while the men are calmly playing sport (5.604–63). Amata, boiling with “womanly” worry & anger while her husband stays calm (7.345). Camilla, with her “womanly” love of plunder (11.782). There is a pattern here & it is not subtle.
-p So on one side Virgil puts Jupiter, reason, order & men. On the other he puts Juno, passion, chaos & women. When men lose control it is usually because a female power has got to them: Turnus is quite calm until Allecto throws a torch into his chest.
-p But now look at what is happening to manliness. Iarbas & Turnus both sneer that Trojans are only half men, with perfume in their hair (4.215–16, 12.99–100). Turnus is the manliest man in Italy, & he cannot control himself. For Virgil, being a man is not about hair. It is about what is going on inside.
+p Now, women are not all angry banshees like Juno, but the message is clear: they are more open to irrational passion & rage, at least according to Virgil. Make a list of who loses control in this poem. Juno. Dido. The Trojan women, who burn the ships while the men are calmly playing sport (5.604–63). Amata, boiling with “womanly” worry & anger while her husband stays calm (7.345). Even Camilla, a great warrior who has no interest in love, is distracted by a “womanly” love of plunder (11.782). There is a pattern here & it is not subtle.
+p So on one side Virgil puts Jupiter, reason, order & men. On the other he puts Juno, passion, chaos & women. And when men do lose control? It is usually because a female power has got to them. Turnus is quite calm until Allecto throws a torch into his chest. (How convenient.) The ideal is manly: hold down your own desires for the public good, & control passion with reason.
+p But now look at what is happening to manliness. Iarbas, Dido’s rejected suitor, & Turnus both insult the Trojans as half men with curled & perfumed hair (4.215–16, 12.99–100). Well, from Virgil’s perspective, being a metrosexual is not an issue of manhood. Aeneas can use as much hair product as he likes. Iarbas’ insult is half right, but not because of the hair. It is because Aeneas has given way to passion by staying with Dido, instead of keeping his mind on the job. And Turnus? He is the manliest of men on the outside, & he is overcome by love & anger. So what really matters is the inward state of mind, not the outward appearance. Virgil’s epic is proposing a new kind of masculinity: self-control.
 q Which women in the poem lose control? Who makes them?
 q Find two men who lose control. Whose fault is it?
 q What does manliness mean for Turnus? What does it mean for Virgil?
@@ -1018,14 +1022,15 @@ q What does manliness mean for Turnus? What does it mean for Virgil?
 table Who? ;; What does she want? ;; Is she in control? ;; What happens to her? || Creusa ;; · ;; _Yes, but she is dead_ ;; · || Dido ;; · ;; · ;; · || Euryalus’ mother ;; · ;; · ;; · || Amata ;; · ;; · ;; · || Lavinia ;; _We are never told_ ;; · ;; · || Camilla ;; · ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## How to be a good wife | 6–7
-p Creusa is the model. Aeneas forgets to look back, she is lost, & when he runs through the burning city to find her, her ghost tells him to stop this mad grief (2.776). It is what the gods want. There is a kingdom & a royal wife waiting for you in the west. Love our son. Goodbye.
-p So that is how to be a good wife: die quietly, don’t be jealous, & support the state. I am being unfair, a bit. It is also one of the most tender scenes in the poem, & he tries three times to hold her.
+p It is not all bad for women. You see, some of them can control their passions in Virgil’s world. Well, at least when they are dead. Take Creusa. Aeneas leaves Troy with his father on his back & his son by the hand, & his wife follows behind. Once he reaches safety he realises that he has lost her. Being a good Homeric hero, he rushes back into the burning city. Then her ghost appears & says, stop this mad grief (2.776). It is what the gods want. There is a kingdom & a new, improved, royal wife waiting for you in the west. Love our son. Goodbye.
+p So she has no jealousy, no anger at being forgotten, & she supports what needs to be done for the future Roman state. That is how to be a good wife: let yourself die, encourage your husband to marry somebody else, & be a good patriot. I am being unfair, a bit. It is also one of the most tender scenes in the poem, & he tries three times to hold her.
 q What does Creusa ask Aeneas to do?
 q Is she an ideal, a victim, or both?
 ## The case of Dido | 7
-p The case against her. She breaks her oath to her dead husband. Romans admired a widow who stayed loyal to one man, a univira. She neglects her city: the towers stop rising. She calls it marriage, & Virgil says that it was a name to hide her fault (4.172). She curses Rome. She is from Carthage, the enemy, & a queen in Africa who distracts a leader from Rome. After Actium nobody could miss Cleopatra.
-p The case for her. She was a better leader than Aeneas when he met her: she had got her people out, bought land & built a city. She welcomes refugees. Then two goddesses use her in a private quarrel, & Juno only feels sorry for her when it is too late (4.693). Virgil compares her to a deer, shot by a shepherd who does not even know that he has hit her (4.69–73). And at the end he says it outright: she died neither by fate nor by a death that she deserved (4.696).
-p So why did he give Rome’s enemy the best scenes in the poem?
+p Dido hears this whole story over dinner, & she just does not get it. So let’s put her on trial. The case against her. She breaks her oath to her dead husband, & Romans admired a widow (not a widower, you notice) who stayed loyal to one man, a univira. Toohey points out that at the important moments she seems to choose: she lets go of her pudor, her sense of shame, & gives way to love. She neglects her city: the towers stop rising. She calls it marriage, & Virgil says that it was a name to hide her fault (4.172). She curses Rome. And she is a queen of Carthage, the enemy, & a queen in Africa who distracts a leader from Rome. After Actium nobody could miss Cleopatra. How could any Roman support her?
+p The case for her. She was a great leader when Aeneas met her: she had got her people & her treasure out, bought land & built a city. Virgil even compares her to the goddess Diana, stately & full of joy. She welcomes refugees. Then two goddesses use her in a private quarrel, & one of them, Juno, is supposed to be on her side. Juno only feels sorry for her when it is too late (4.693). Virgil describes her love like an illness, a wound & a fire. There is a touching simile that compares her to a deer, shot by a shepherd who does not even know that he has hit her (4.69–73). And at the end he says it outright: she died neither by fate nor by a death that she deserved (4.696).
+p When she dies, her people wail as if all Carthage were falling & burning (4.669–71). Pause. Think about that for a moment. In 146 a Roman army did burn it to the ground. So her curse on Rome came back to curse her own people.
+p So why did Virgil give Rome’s enemy the best scenes in the poem? Everything in the story says that we should be on the side of Aeneas & empire. Toohey thinks that she wins us over anyway, like the great but flawed heroes of Homer. Perhaps the enemy queen is the nearest thing to a real hero that we get. What do you think?
 q What is the strongest point against Dido?
 q What is the strongest point for her?
 q Who is the shepherd in the deer simile? What does he not know?
@@ -1046,7 +1051,7 @@ q What does Creusa’s ghost promise Aeneas?
 q What animal is Dido compared to?
 q Which goddesses use Dido?
 ## The wrong Odysseus | 9
-p Books 1 to 6 are Aeneas’ Odyssey. There is a storm, an angry god, a hospitable queen, a long story over dinner, a Cyclops, & a trip to the dead. But he is not very good at being Odysseus. He is tired & sad, he is not clever, & he does not get home, because there is no home.
+p Books 1 to 6 are Aeneas’ Odyssey. There is a storm, an angry god, a hospitable queen, a long story over dinner, a Cyclops, & a trip to the dead. We are meant to notice, as Odysseus is his foil: we see what Aeneas is by seeing what he is not. And he is not very good at being Odysseus. He is tired & sad, he is not clever, & he does not get home, because there is no home. Now, does that make him an anti-hero? No. His is a different job, & nobody has done it before.
 p Look at what each of them says when a storm hits. Both wish that they had died at Troy. Odysseus wants it so that he would have had a funeral & fame (Odyssey 5.306–12). Aeneas envies those who died in front of their fathers, under the walls of home (1.94–101). One is thinking of glory. The other is thinking of family. Virgil tells you nearly everything about his hero by changing one reason.
 q List four things that both heroes go through.
 q Why does each of them wish he had died at Troy?
@@ -1055,9 +1060,9 @@ q Why can’t Aeneas have a nostos?
 table · ;; Odysseus ;; Aeneas || Who is against him? ;; _Poseidon: he blinded his son_ ;; _Juno: he has done nothing to her_ || What is he known for? ;; · ;; · || What does he want? ;; · ;; · || The woman he leaves ;; _Calypso: she helps him go_ ;; · || Why he goes to the dead ;; · ;; · || His companions at the end ;; _All lost_ ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Learning to survive | 9–10
-p In Book 2 Aeneas wants to be an Iliad hero. Hector’s ghost tells him to take the gods & go. He grabs his sword instead. It takes Priam’s death, his mother, a flame on his son’s head, a shooting star & finally his wife’s ghost to get him out of Troy. That is a lot of telling.
-p So survival is a different kind of courage, & Virgil thinks it is harder. Dying takes a minute. Aeneas has to go on for years, for people who are not born yet, & we see him doubt it as late as Book 5, when he thinks of staying in Sicily.
-p In the Underworld Odysseus asks how to get home. Aeneas learns why he should bother. Then he comes out, & the poem turns into the Iliad.
+p Think back to Book 2. Aeneas does not want to be Odysseus at all. He wants to be an Iliad hero & die in arms. Hector’s ghost tells him to take the gods & go. He grabs his sword instead. It takes Priam’s death, his mother, a flame on his son’s head, a shooting star & finally his wife’s ghost to get him out of Troy. That is a lot of telling. (We have all taught that student.)
+p So survival is a different kind of courage, & K. C. King argues that in this poem it is harder than dying. Why? Dying takes a minute. Aeneas has to go on for years, for people who are not born yet, & leave behind nearly everybody he loves. Odysseus is trying to get his old life back. Aeneas has to give his up. And he is not always sure about it. We see him doubt it as late as Book 5, when he thinks of staying in Sicily.
+p The trip to the Underworld shows the difference best. Odysseus asks how to get home. Aeneas learns why he should bother. In the Odyssey the ghost of Achilles says that he would rather be a poor man’s servant, & alive, than king of all the dead. So for a Greek hero life is the prize. But when Aeneas sees souls queuing up to be born again he is appalled: why would anybody want to go back? He needs the parade of Romans to answer him. Greek heroes live for their own name. Roman pietas means living for the future, for people you will never meet. Then he comes out, & the poem turns into the Iliad.
 q How many signs does Aeneas need before he leaves Troy?
 q Is it braver to die or to survive? What would Virgil say?
 q What is the difference between how & why?
@@ -1074,8 +1079,8 @@ q What is a foil?
 q What does Aeneas learn from the dead?
 q How many of Odysseus’ men get home?
 ## Everybody wants to be Achilles | 11
-p The Sibyl says that another Achilles has been born in Latium (6.89). She means Turnus. He is young & furious, & he kills the hero’s friend. No, wait. That is Hector. Achilles is the one who takes revenge for his friend. So that would be Aeneas.
-p This is not Virgil getting muddled. He swaps the roles on purpose. In Book 9 Turnus burns ships like Hector. In Book 10 Aeneas comes back blazing like Achilles, takes captives for sacrifice like Achilles & kills a begging man like Achilles. By the last scene Turnus is Hector, wounded & asking for mercy, & a Trojan has become the man who destroyed Troy.
+p In Book 7 Virgil starts again with a new Muse, & the second half of the poem is his Iliad. So we need an Achilles. The Sibyl says that another Achilles has been born in Latium (6.89). She means Turnus. He is young & furious, & he kills the hero’s friend. No, wait. That is Hector. Achilles is the one who takes revenge for his friend. So that would be Aeneas.
+p This is not Virgil getting muddled. He swaps the roles on purpose. Think about how Turnus starts: he laughs at Allecto, & it takes a goddess’ rage to turn him into an Achilles. In Book 9 he burns ships like Hector. In Book 10 Aeneas comes back blazing like Achilles, takes captives for sacrifice like Achilles & kills a begging man like Achilles. By the last scene Turnus is Hector, wounded & asking for mercy, & a Trojan has become the man who destroyed Troy. So rage in this poem is like a bad cold. Everybody catches it in the end.
 q Who does the Sibyl mean?
 q How is Turnus like Hector?
 q How is Aeneas like Achilles?
@@ -1083,9 +1088,10 @@ q How is Aeneas like Achilles?
 table Scene in the Iliad ;; Scene in the Aeneid ;; Who is Achilles now? ;; What has changed? || Hector burns ships (15–16) ;; _9.69–122_ ;; · ;; · || Hector kills Patroclus (16) ;; · ;; · ;; · || Achilles’ shield (18) ;; · ;; _Aeneas_ ;; _It shows Rome’s history_ || Achilles kills Lycaon, who begs (21) ;; · ;; · ;; · || Achilles sacrifices twelve Trojans (23) ;; · ;; · ;; · || Achilles kills Hector (22) ;; · ;; · ;; · || Achilles pities Priam (24) ;; _10.821–32?_ ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## What is missing | 11–12
-p The Iliad does not stop when Hector dies. Two books later Priam comes to Achilles’ tent, the two enemies cry together, & Achilles gives the body back. He gets his humanity back too.
-p The Aeneid has nothing like that at the end. We get a small version in Book 10, when Aeneas lifts up the dead Lausus. But after Turnus there is only a groan & the shadows. Virgil knew the Iliad better than anyone, & he left out Book 24. That is not something that you forget to put in.
-p There is one more thing. Achilles kills his captives in anger, as payback. Aeneas uses the language of religion: he takes his to be offered to the dead, & at the end he says that Pallas “sacrifices” Turnus (immolat, 12.949). So is it better or worse to call revenge a duty? After the siege of Perusia (41–40), Octavian was said to have killed three hundred prisoners at an altar to Julius Caesar. (Suetonius reports it as what some writers say.) Some of Virgil’s readers would remember that story.
+p Now, what is missing? The Iliad does not stop when Hector dies. Two books later Priam comes to Achilles’ tent, the two enemies cry together, & Achilles gives the body back. He gets his humanity back too.
+p The Aeneid has nothing like that at the end. We get a small version in Book 10, when Aeneas looks at the dead Lausus, thinks of his own father & lifts up the body. And we get another old father, Evander, but he does not come to make peace. He asks for Turnus’ life (11.177–81). After Turnus there is only a groan & the shadows. Virgil knew the Iliad better than anyone, & he left out Book 24. That is not something that you forget to put in.
+p There is one more thing. Achilles kills his captives in anger, as payback. Aeneas uses the language of religion: he takes his to be offered to the dead, & at the end he says that Pallas “sacrifices” Turnus (immolat, 12.949). So is it better or worse to call revenge a duty? King finds it worse. Now, there was a story about Octavian that Virgil’s readers would remember. After the siege of Perusia (41–40) he was said to have killed three hundred prisoners at an altar to Julius Caesar. Did he? We can’t be sure. Suetonius reports it as what some writers say, & Octavian had plenty of enemies. But if you had heard it, you would not read Book 10 in quite the same way.
+p So why turn a Trojan into an Achilles at all? Perhaps because of civil war. In a civil war it is very hard to tell the two sides apart, & each side has its own Hector. What do you think?
 q What happens in Iliad 24? What is the closest thing in the Aeneid?
 q Why might Virgil leave it out at the end?
 q What does immolat suggest?
@@ -1103,16 +1109,17 @@ q What happens in Iliad 24?
 q What does immolat mean?
 q How many youths does Aeneas take?
 ## Gods who behave badly | 13
-p On the one hand, Virgil’s gods are Homer’s gods. They have grudges & beauty contests. Juno hates the Trojans because of Paris’ judgement, because of Ganymede, & because she has heard that they will destroy Carthage. She bribes Aeolus with a pretty nymph. Neptune personally sorts out the sea.
-p On the other hand, Jupiter sometimes seems to be more than a character. He is calm, he knows everything, & his plan is fate itself. This may be closer to what a Stoic would call a rational, ordered universe. Educated Romans held all sorts of views about the gods, & Virgil does not make us choose just one.
-p But don’t trust the calm Jupiter too much. In Book 12 he sends a Fury of his own.
+p On the one hand, Virgil’s gods are Homer’s gods. They have grudges & beauty contests. Juno hates the Trojans because of Paris’ judgement, because of Ganymede, & because she has heard that they will destroy Carthage. She bribes Aeolus with a pretty nymph. Neptune personally sorts out the sea. Venus fusses over her son like a mother on the first day of school.
+p On the other hand, Jupiter sometimes seems to be more than a character. He is calm, he knows everything, & his plan is fate itself. This may be closer to what a Stoic would call a rational, ordered universe. Now, look back at the storm in Book 1. King sets the two sides out: Juno, passion & the angry mob on one side, & Neptune, order & Rome on the other. (That is a very elitist view, she notes. Guess which side Virgil’s rich readers were on.) Educated Romans held all sorts of views about the gods, & Virgil does not make us choose just one.
+p But don’t trust the calm Jupiter too much. He has favourites & moods like the rest of them, & in Book 12 he sends a Fury of his own.
 q Give three reasons for Juno’s anger. Which one is really about Aeneas?
 q What are the two sides of Jupiter?
 q What does the Dira in Book 12 do to your view of him?
 ## Fate, and room to move | 13–14
-p Fatum means “what has been said”. Some things are fixed: Aeneas will reach Italy & Rome will rise. But how, when & at what cost are not fixed. Juno says so herself in Book 7: I can’t stop it, but I can drag it out. So most of the suffering in this poem is extra. Think about that for a moment.
-p Then there is double motivation. Nearly everything has two causes, one human & one divine. Cupid makes Dido fall in love, but she is a lonely widow & he is a handsome stranger with a good story. Allecto maddens Turnus, but somebody has just given his bride away. If you took the gods out, it would still make sense. With them in, it feels as though it could not have gone any other way.
-p Why does this matter for an essay? Because “the gods made them do it” is only half an answer.
+p Is it possible to create a consistent image of fate in the Aeneid? Let’s try. Fatum means “what has been said”. Some things are fixed: Aeneas will reach Italy & Rome will rise. But the details can be bent: how, when & at what cost. Juno says so herself in Book 7: I can’t stop it, but I can drag it out. So most of the suffering in this poem is extra. Think about that for a moment.
+p Now, the characters don’t know what is fated, or they only know scraps of it. We do, as Jupiter told us in Book 1. So we watch them from above, a bit like the gods, & from down among them as well.
+p Then there is double motivation. Nearly everything has two causes, one human & one divine. Cupid makes Dido fall in love, but she is a lonely widow & he is a handsome stranger with a good story. Allecto maddens Turnus, but somebody has just given his bride away. If you took the gods out, it would still make sense. So what is the role of the gods? With them in, it feels as though it could not have gone any other way.
+p Why does this matter for an essay? Because “the gods made them do it” is only half an answer. Dido is a pawn for Venus & Juno, that is true. She is also a person who makes choices. You need both halves.
 q What is fixed, & what is not?
 q What is double motivation?
 q Explain Turnus’ anger without Allecto.
@@ -1143,7 +1150,8 @@ q Who calls the council in Book 10?
 q Which two reasons does Juno have to hate Trojans?
 ## For Augustus, or against him? | 16
 p This is the big one. People have argued about it for a very long time. At one end are those who read the poem as praise of Augustus. At the other are those who hear another voice underneath: sad, critical, & on the side of the losers. The first group are sometimes called the optimistic “European school”, the second the pessimistic “Harvard school”.
-p Be careful with labels. “Did Augustus order it?” is not quite the same question as “Does it praise him?” A poem can be friendly to a ruler & honest about what his peace cost. I would say that this one is. What do you think?
+p Why do they disagree? They are reading the same poem. The first group point to Jupiter’s prophecy, the parade & the shield. The second group point to Dido, the gate of ivory & the last fifty lines. So a lot depends on which bits you underline.
+p Now, be careful with labels. “Did Augustus order it?” is not quite the same question as “Does it praise him?” A poem can be friendly to a ruler & honest about what his peace cost. I would say that this one is. What do you think?
 q What is the difference between the two schools?
 q Why is it risky to put Virgil in one box?
 ## Four positions | 16
@@ -1155,15 +1163,15 @@ q Why is it risky to put Virgil in one box?
 table Passage ;; Praises Augustus because … ;; Questions Augustus because … || Jupiter’s promise (1.257–96) ;; _Rome has divine backing_ ;; · || The pageant (6.752–892) ;; · ;; _It ends with a dead boy_ || The ivory gate (6.893–8) ;; · ;; · || The shield (8.626–731) ;; · ;; · || The last scene (12.938–52) ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Does Aeneas grow? | 17
-p The second argument is about Aeneas himself. Does he develop, or does he stay the same & just meet different situations? In Booklet 2 you met Otis & Ross on this question. Here are some more.
-p Richard Heinze thought that Aeneas is a different man after he lands in Italy. Gunnar Carlsson said that nothing changes until Book 6, & then a Homeric hero becomes a Stoic one. Francis Sullivan put it later, at the sign from heaven in Book 8. And Erich Burck asked whether Virgil wanted to show growth at all: Aeneas reacts to each situation as it comes. (These four are summed up by Therese Fuhrer.)
-p Notice what happens to all of the “he grows” theories when you get to Book 10. That is what a good counter-argument looks like.
+p The second argument is about Aeneas himself. Does he develop, or does he stay the same & just meet different situations? Remember our friends Otis & Ross from Booklet 2? They disagree on exactly this. Here are some more to add to the fight.
+p Richard Heinze thought that Aeneas is a different man after he lands in Italy. Gunnar Carlsson said no, nothing changes until Book 6, & then a Homeric hero becomes a Stoic one. Francis Sullivan put it later still, at the sign from heaven in Book 8. And then Erich Burck came along & asked whether Virgil wanted to show growth at all: Aeneas reacts to each situation as it comes. (These four are summed up by Therese Fuhrer.)
+p So, four scholars & four answers. Now notice what happens to all of the “he grows” theories when you get to Book 10. The new, improved Aeneas takes eight young men for human sacrifice. That is what a good counter-argument looks like.
 q When does Aeneas change, for Heinze? For Carlsson? For Sullivan?
 q What is Burck’s objection?
 q Which moment in Books 10 to 12 is the biggest problem for the idea of growth?
 ## How to use a scholar | 17–18
-p Don’t drop a name into your essay as decoration. Do three things: say what they argue, test it against a passage, & then say how far you agree. For example: “King calls the final killing a ‘sanctimonious Roman fury’. The word immolat supports this, as Aeneas makes revenge sound like religion. But she also admits that for some readers he is doing his duty to Evander, & Virgil has made sure that we remember that debt (11.177–81).”
-p That is argument. “King says it is bad” is not.
+p So how do you use a scholar? Don’t drop a name into your essay as decoration. Do three things: say what they argue, test it against a passage, & then say how far you agree. For example: “King calls the final killing a ‘sanctimonious Roman fury’. The word immolat supports this, as Aeneas makes revenge sound like religion. But she also admits that for some readers he is doing his duty to Evander, & Virgil has made sure that we remember that debt (11.177–81).”
+p That is argument. “King says it is bad” is not. And yes, you are allowed to disagree with a professor. They do it to each other all the time.
 q What are the three steps?
 q Which sentence in the example is the test?
 ## Argue with a scholar | 18
@@ -1181,8 +1189,8 @@ q Name two scholars who disagree.
 table Passage ;; What happens (five words) ;; Quotation I will learn ;; Good for: identity, power, leadership, gods || 1.198–207 ;; _Aeneas hides his own despair_ ;; · ;; · || 2.776–89 ;; · ;; · ;; · || 4.331–61 ;; · ;; · ;; · || 5.700–39 ;; · ;; · ;; · || 6.851–3 ;; · ;; · ;; · || 7.445–66 ;; · ;; · ;; · || 8.729–31 ;; · ;; · ;; · || 10.521–36 ;; · ;; · ;; · || 11.108–19 ;; · ;; · ;; · || 12.938–52 ;; · ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## What to remember about 91394 | 19–20
-p In the 2026 paper you answered one question out of four, in paragraphs, in no more than 5–6 pages. Check the paper for your own year, as these things can change. The questions are about ideas & values, so the plot is only ever your evidence.
-p The examiners said in 2025 that a lot of Aeneid answers never got past Books 1, 2 & 4. You now have twelve books. Use a late one.
+p OK, so you have read the whole Aeneid. Well done, plenty of Romans never managed it. In the 2026 paper students answered one question out of four, in paragraphs, in no more than 5–6 pages. Check the paper for your own year, as these things can change. The questions are about ideas & values, so the plot is only ever your evidence.
+p The examiners said in 2025 that a lot of Aeneid answers never got past Books 1, 2 & 4. You now have twelve books. So use a late one! Your marker has read about Dido four hundred times. Give them Lausus.
 q Which late passage do you know best?
 q What do you do if your favourite essay does not fit the question?
 ## Real questions, four themes | 20
@@ -1198,7 +1206,7 @@ q So what? What does your answer show about Rome under Augustus?
 q Write the whole essay on paper or on your computer, with your plan beside you. Then swap with somebody & mark this list: is there a thesis? Is there a late book? Is there Latin used correctly? Is there a “so what” in every paragraph?
 ## For Scholarship | 21
 p In the 2026 paper Section A had six contexts, & the Aeneid was one. You wrote on two. Section B gave sources you had not seen before, on gods & mortals. So 4.6 is worth learning twice.
-p A Scholarship essay argues with the question. If it gives you a quotation, don’t just agree politely. Decide which words in it are wrong. Then use Homer, Augustus’ Rome & at least two scholars to show why. You can also bring in what you know from other topics: Alexander was another young man who wanted to be Achilles.
+p Now, a Scholarship essay argues with the question. If it gives you a quotation, don’t just agree politely. Decide which words in it are wrong. Then use Homer, Augustus’ Rome & at least two scholars to show why. You can also bring in what you know from other topics. Remember our friend Alexander? He was another young man who wanted to be Achilles, & look how that went.
 q Which other context could you pair with the Aeneid?
 q What do you do with a quotation in a question?
 ## Scholarship-style practice | 22
