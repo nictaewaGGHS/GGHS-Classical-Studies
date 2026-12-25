@@ -22,7 +22,7 @@ GV = 21  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has
 NV = 4   # bump to refresh units/my-notes.js and .css (the My notes box; also in stupid-pots/lms.js)
 BV = 4   # bump to refresh units/badge-game.js, the shared part of the badge systems (also in y11/, y12/, y13/ and certificates/index.html)
 MV = 4   # bump to refresh units/map-pops.js and units/<id>/map-pops.js (the pop-ups on map pictures, see map-pops.py)
-LV = 1   # bump to refresh units/look.js and .css (Look closer: photos with numbered details; only on pages that have them)
+LV = 2   # bump to refresh units/look.js and .css (depth studies: photos with features to press; only on pages that have them)
 QV = 3   # bump to refresh units/topic-quiz.js (also in y11/, y12/, y13/ and certificates/index.html, y11-rs/dignitas and y11-ss/mother)
 
 
@@ -407,7 +407,7 @@ def search_index(unit, sections, keys):
                         text.append(' · '.join(x.strip() for x in plain(rest).replace(' // ', ' ').split('|', 2)))
                     elif w == 'img' and '|' in rest:
                         text.append(plain(rest.split('|', 1)[1].strip()))
-                    elif w in ('lead', 'dot', 'shot'):
+                    elif w in ('study', 'lead', 'dot', 'term', 'shot'):
                         text.append(look_text(w, rest))
                     elif w == 'table':
                         text.append(re.sub(r'\s*(;;|\|\||//|·)\s*', ' · ', plain(rest)))
@@ -470,7 +470,7 @@ def jar_index(unit, sections, keys):
                         f = [x.strip() for x in plain(rest).replace(' // ', ' ').split('|', 2)]
                         by = ancient(f[0], f[1], who, about) if len(f) == 3 else ''
                         ps.append(['s', f[2], f[0], f[1]] + ([by] if by else []) if len(f) == 3 else ['s', ' '.join(f)])
-                    elif w in ('dot', 'shot'):
+                    elif w in ('dot', 'term', 'shot'):
                         ps.append(['p', look_text(w, rest)])
                     elif w == 'table':
                         rows = [re.sub(r'(\s*(;;|//|·)\s*([–—?]\s*(?=;;|//|·|$))*)+', ' · ', plain(r)).strip(' ·') for r in rest.split('||')[1:]]
@@ -526,24 +526,39 @@ def credit(name, who, licence):
     return f'<a class="lk-cr" href="{esc(page)}" target="_blank" rel="noopener">{"Photo: " if who != "unknown" else ""}{esc(who if who != "unknown" else "Photographer not named")}, {esc(licence)}</a>'
 
 
-def lead(rest, dots):
-    """lead <Commons file> | who | licence | caption | width x height | letters, then its 'dot <x%> <y%> | name | text' lines:
-    a big photo with numbered details. The notes are always there to read; pressing one zooms in on it (units/look.js)."""
-    f = [x.strip() for x in rest.split('|')]
-    small, name = f[0].endswith('*'), f[0].rstrip('*')
-    w, h = (int(x) for x in f[4].split('x'))
-    mark = (lambda i: chr(65 + i)) if len(f) > 5 else (lambda i: str(i + 1))
-    spots, notes = [], []
-    for i, d in enumerate(dots):
-        at, label, text = [x.strip() for x in d.split('|', 2)]
-        x, y = at.split()
-        spots.append(f'<button type="button" class="lk-dot" data-i="{i}" style="left:{x}%;top:{y}%" aria-label="{mark(i)}: {esc(plain(label))}">{mark(i)}</button>')
-        notes.append(f'<li><button type="button" class="lk-go" data-i="{i}"><i>{mark(i)}</i><b>{inline(label)}</b></button><p>{inline(text)}</p></li>')
-    big = '' if small or w <= 1920 else f' data-big="{esc(commons(name, 1920))}"'
-    return (f'<div class="lk{" tall" if h > w else ""}"><figure><div class="lk-win"><div class="lk-in" style="aspect-ratio:{w}/{h}">'
-            f'<img src="{esc(commons(name, 960, small))}"{big} width="{w}" height="{h}" alt="{esc(plain(f[3]))}" loading="lazy">{"".join(spots)}</div></div>'
-            f'<button type="button" class="btn ghost lk-all" hidden>Show the whole picture</button><figcaption>{inline(f[3])} {credit(name, f[1], f[2])}</figcaption></figure>'
-            f'<ol class="lk-notes">{"".join(notes)}</ol></div>')
+LOOK = ('study', 'lead', 'dot', 'term')
+
+
+def study(items):
+    """A depth study of one work (units/look.js), from the lines that follow each other:
+    study <title> | <big question> | <fact> : <about it> ;; ...            (optional; starts a new study)
+    lead <Commons file> | who | licence | caption | width x height | letters or nothing | <name of the view>
+    dot <x%> <y%> | <feature> | <what it shows and why>                    a numbered feature on the view above it
+    term A, T or I | <word> | <view number> | <x% y% w% h%> | <text>       art, technique or ideology: lights up that part of the view"""
+    d, top = {'title': '', 'views': [], 'terms': []}, ''
+    for kw, rest in items:
+        f = [x.strip() for x in rest.split('|')]
+        if kw == 'study':
+            d['title'] = inline(f[0])
+            facts = ''.join(f'<li><b>{inline(x.partition(" : ")[0])}</b>{inline(x.partition(" : ")[2])}</li>' for x in split2(f[2])) if len(f) > 2 else ''
+            top = f'<div class="dx-top"><h4>{inline(f[0])}</h4><p class="bq"><b>Big question</b>{inline(f[1])}</p>' + (f'<ul class="dx-facts">{facts}</ul>' if facts else '') + '</div>'
+        elif kw == 'lead':
+            small, name = f[0].endswith('*'), f[0].rstrip('*')
+            w, h = (int(x) for x in f[4].split('x'))
+            d['views'].append({'src': commons(name, 960, small), 'w': w, 'h': h, 'cap': inline(f[3]), 'credit': credit(name, f[1], f[2]), 'dots': [],
+                               **({} if small or w < 1920 else {'big': commons(name, 1920)}), **({'letters': 1} if 'letters' in f[5:6] else {}), **({'tab': inline(f[6])} if len(f) > 6 else {})})
+        elif kw == 'dot':
+            x, y = f[0].split()
+            d['views'][-1]['dots'].append({'x': float(x), 'y': float(y), 'name': inline(f[1]), 'text': inline(' | '.join(f[2:]))})
+        else:
+            x, y, w, h = (float(n) for n in f[3].split())
+            if f[0] not in ('A', 'T', 'I') or x + w > 100.5 or y + h > 100.5:
+                raise SystemExit('term line: ' + rest)
+            d['terms'].append({'k': f[0], 'name': inline(f[1]), 'v': int(f[2]) - 1, 'x': x, 'y': y, 'w': w, 'h': h, 'text': inline(' | '.join(f[4:]))})
+    if any(t['v'] >= len(d['views']) for t in d['terms']):
+        raise SystemExit('term line: no such view in ' + d['title'])
+    data = json.dumps(d, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    return f'<div class="dx">{top}<script type="application/json">{data}</script></div>'
 
 
 def shot(rest):
@@ -558,6 +573,10 @@ def shot(rest):
 def look_text(w, rest):
     """The words of a lead, dot or shot line, for the search box and the jar."""
     f = [x.strip() for x in plain(rest).split('|')]
+    if w == 'study':
+        return f'{f[0]}: {f[1]} ' + ' · '.join(f[2:]).replace(';;', '·')
+    if w == 'term':
+        return f"{f[1]} ({ {'A': 'art', 'T': 'technique', 'I': 'ideology'}[f[0]] }): {f[4]}"
     return f[3] if w == 'lead' else f'{f[1]}: {f[2]}' if w == 'dot' else f'{f[3]}. {f[4]} Technique: {f[5]} Ideology: {f[6]}'
 
 
@@ -652,17 +671,16 @@ class Page:
         out = [f'<article class="sec" id="{sid}"><div class="sh"><h3>{inline(s["title"])}</h3>'
                + (f'<span class="bp">Booklet p. {esc(s["pages"])}</span>' if s['pages'] else '') + '</div>']
         for i, (kw, rest) in enumerate(s['items']):
-            if kw == 'dot':
-                continue  # part of the lead photo above it
             before, after = s['items'][i - 1][0] if i else '', s['items'][i + 1][0] if i + 1 < len(s['items']) else ''
-            if kw == 'lead':
+            if kw in LOOK:
                 self.look = True
-                dots = []
-                for k, r in s['items'][i + 1:]:
-                    if k != 'dot':
-                        break
-                    dots.append(r)
-                out.append(lead(rest, dots))
+                if kw == 'study' or before not in LOOK:  # the whole study at its first line
+                    run = [(kw, rest)]
+                    for k, r in s['items'][i + 1:]:
+                        if k not in LOOK or k == 'study':
+                            break
+                        run.append((k, r))
+                    out.append(study(run))
             elif kw == 'shot':
                 self.look = True
                 out.append(('' if before == 'shot' else '<div class="shots">') + shot(rest) + ('' if after == 'shot' else '</div>'))

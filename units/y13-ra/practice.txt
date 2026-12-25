@@ -1092,6 +1092,12 @@ quiz What is an attribute? | An object that tells you who someone is | A kind of
 ?+ What does the back of the Commodus bust tell us?
 = It was hollowed out to make it light, so it was made to be seen from the front, and the sculptor was very skilled.
 + I said it is hollow or lighter ;; I said what that shows
+?+ How does the coin of Commodus help us to understand the bust?
+= It has the same idea, Commodus as the Roman Hercules, so it was official and everybody could see it.
++ I said the coin shows the same idea ;; I said it was public or official
+?+ Compare Philip’s bust with Shapur’s relief. Why are they so different?
+= Philip paid for the bust and wanted to look like a careful ruler. Shapur paid for the relief and wanted to show Rome beaten.
++ I said who paid for each ;; I said what each one wanted to show
 
 === 4.4
 ? Which three things does Hercules carry or wear?

@@ -179,7 +179,7 @@ q What does Frontinus think makes a building great?
 q Is Frontinus a fair judge?
 q Discuss: is the Pont du Gard useful, beautiful or a show of power?
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead Le Pont du Gard sous un ciel d'orage depuis le Gardon.jpg | Rolf Kranz | CC BY-SA 4.0 | The Pont du Gard from the river. | 7500x5005
 dot 50 34 | Top row of arches | Small arches, with the water channel running on top of them. They are a finishing line as well as a support, so the eye runs straight across the valley.
 dot 50 45 | Middle row | These arches stand exactly over the ones below, so the weight goes straight down through the piers.
@@ -223,7 +223,7 @@ q Why does it matter where the statue was found?
 table Feature ;; Doryphoros ;; Prima Porta || Pose ;; · ;; _Contrapposto, but with an arm raised to speak_ || Clothes ;; · ;; · || Face ;; _Nobody in particular_ ;; · || Message ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead Augustus of Prima Porta.jpg | Justin Benttinen | CC BY-SA 4.0 | Augustus of Prima Porta, Vatican Museums. | 5437x8156
 dot 11 7 | The raised arm | The gesture of a general speaking to his army. It breaks out of the closed shape of a Greek athlete and points at us. (Parts of the hand are modern.)
 dot 58 12 | The face | Calm, smooth and young. It is recognisable by its fringe, and it never got old in any portrait.
@@ -298,7 +298,7 @@ q How is the plant frieze both wild and ordered?
 table Part ;; What you can see ;; So what? || Garlands and ox skulls ;; · ;; · || Aeneas or Numa ;; · ;; · || Tellus ;; · ;; _Peace brings children and crops_ || Roma ;; · ;; · || Acanthus ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead AraPacisFrontside2.jpg | Rabax63 | CC BY-SA 4.0 | The Ara Pacis in its museum in Rome. | 5772x3736
 dot 59 47 | The doorway | The altar itself is inside. The wall made a holy space, and carving covers it on both faces.
 dot 35 30 | A panel beside the door | Four big panels stand beside the two doorways, with gods and founders on them.
@@ -356,7 +356,7 @@ q What is Roman about it?
 table Feature ;; Parthenon frieze ;; Ara Pacis || Date ;; _440s–430s BCE_ ;; · || Who is walking? ;; · ;; · || Style ;; · ;; · || Message ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 shot Procession on the Ara Pacis (I).jpg | Institute for the Study of the Ancient World | CC BY 2.0 | Agrippa | He is tall, tired and covered up. The folds of the toga pull your eye up to his face. | Deep folds in front, and faces in the back row only just raised from the stone. That makes a crowd out of a few centimetres. | Political: the general who won Augustus’ battles is shown as a man of religion, without a weapon.
 shot Children on the Ara Pacis.jpg | Institute for the Study of the Ancient World | CC BY 2.0 | Eye level | The children pull at clothes and look up. The adults look over their heads. It is a real family walk. | The children are in the front row, in high relief, with the adults behind them. | Social and political: upper-class Romans should have children, says the law of 18 BCE. Here is how.
 shot Ara Pacis — Imperial Family (14747794781).jpg | Amphipolis | CC BY-SA 2.0 | The family | Heads turn in different directions, so the line never gets boring. The hands and the folds carry the movement from one person to the next. | Two depths of relief and a Greek key pattern below, which keeps the wild plants and the people apart. | Political: a family that will go on. A Republic shouldn’t need one.
@@ -419,7 +419,7 @@ q What did Domitian get out of this arch?
 table Part of the arch ;; Real event or symbol? ;; Message || Men carrying the menorah ;; · ;; · || Victory crowning Titus ;; _Symbol_ ;; · || Titus on the eagle ;; · ;; · || The inscription ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead Arch Titus, relief Jerusalem treasure, Forum Romanum, Rome, Italy.jpg | Jebulon | CC0 | The spoils panel. | 4009x2774
 dot 42 35 | The menorah | The highest and clearest thing in the panel. Everything leans towards it.
 dot 42 70 | The men who carry it | Laurel wreaths, short tunics, bent knees. You can feel the weight.
@@ -489,7 +489,7 @@ q What was put in the base after 117 CE?
 table Subject ;; What it can tell us ;; What it leaves out || The army at work ;; · ;; · || Trajan ;; · ;; · || The Dacians ;; _Their clothes and weapons, as Romans saw them_ ;; · || The reasons for the war ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead Trajan's Column cast, Victoria and Albert Museum.jpg | APK | CC BY 4.0 | A plaster cast of the column in London. In Rome you can never stand as close as this. | 2840x3515
 dot 50 61 | Victory | She writes on a shield. She is a full stop between the first war and the second.
 dot 86 61 | Trophies | Enemy armour hung on a post, on both sides of her.
@@ -550,7 +550,7 @@ q What is clever about “inspired by the divine”?
 table Part ;; Made in the time of ;; Style ;; Why it helps Constantine || Dacian prisoners ;; _Trajan_ ;; · ;; · || Roundels ;; · ;; · ;; · || Tall upper panels ;; · ;; · ;; · || Long narrow frieze ;; · ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead Arch of Constantine (Rome) 4.jpg | Wilfredo Rodríguez | CC0 | The Arch of Constantine, dedicated in 315 CE. | 8111x7090
 dot 13 20 | A Dacian prisoner | Made for Trajan, two centuries earlier.
 dot 23 19 | Panels of Marcus Aurelius | From a monument of about 176–180 CE.
@@ -611,7 +611,7 @@ q What building did Jefferson model on it?
 table Feature of the Maison Carrée ;; Greek, Roman or both? ;; So what? || Corinthian columns ;; · ;; · || High podium ;; _Roman_ ;; · || Engaged columns ;; · ;; · || Pediment ;; · ;; · || Inscription ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead Maison Carree in Nimes (4).jpg | Krzysztof Golik | CC BY-SA 4.0 | The Maison Carrée from the side. | 5347x3807
 dot 42 73 | The podium | A high base. It lifts the god, and the people who paid, above the street.
 dot 65 49 | The deep porch | Free columns with shadow behind them. This is the only side that asks you in.
@@ -674,7 +674,7 @@ q Dio lived only about a century after Hadrian. What does his guess tell us?
 p Look up at the brick block behind the porch, and there is a second, higher triangle that doesn’t join on to anything. One idea is that the porch was meant to be taller, with columns 50 Roman feet high instead of 40. Perhaps the bigger stones never arrived from Egypt, and the builders had to manage. If that is right, then the most perfect building in Rome has a front that is a bit too short, and somebody had a very bad week.
 q What is the evidence that the porch may be a compromise?
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead 20160422 068 Roma - Pantheon (26076881914).jpg | Sjaak Kempe | CC BY 2.0 | Inside the Pantheon. | 3888x5184
 dot 54 13 | The oculus | Nearly nine metres across. It is the only light, and it moves the sun round the room.
 dot 50 41 | The coffers | Five rings that shrink as they go up. The dome looks higher than it is.
@@ -731,7 +731,7 @@ q What is wrong with saying that Rome “civilised” the East?
 table Question ;; Maison Carrée ;; Pantheon ;; Baalbek || Where and when? ;; · ;; · ;; · || Shape ;; _Rectangle, engaged columns_ ;; · ;; · || How do you move? ;; · ;; · ;; · || What does it show off? ;; · ;; · ;; _Size and carving_
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead Temple of Bacchus in Baalbek, interior (North and West wall).jpg | Radosław Botev | CC BY 3.0 PL | Inside the cella. | 4000x3000
 dot 30 83 | The steps to the adyton | A second staircase, indoors. The god lived on a stage.
 dot 70 38 | Giant half columns | They run the full height of the wall and make it look carved out of a cliff.
@@ -790,7 +790,7 @@ q How did the seating show social class?
 table Who? ;; What they gave ;; What they got || Annobal Rufus ;; _Money_ ;; · || The people of Lepcis ;; · ;; · || Augustus ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead Leptis Magna Theatre.jpg | Daviegunn | Public domain | The theatre from the top row. | 3447x2277
 dot 47 40 | The stage wall | Three curves of columns. It was once closed and much higher, so you couldn’t see the sea.
 dot 51 57 | The stage | Low and long. Actors came in through the doors behind.
@@ -855,7 +855,7 @@ q Why might an emperor want 50,000 people in one place?
 table Feature ;; Practical function ;; Message || 80 entrances ;; · ;; · || Seating by class ;; · ;; _Everybody has a place_ || Three orders ;; · ;; · || Site of Nero’s lake ;; · ;; · || Hypogeum ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead Colosseum-Rome-May-2009.jpg | Acediscovery | CC BY 4.0 | The upper part of the Colosseum. The ground floor is below the photo. | 3264x2346
 dot 60 83 | Second storey | Half columns in the Ionic order. The ground floor has the plainer Tuscan or Doric kind.
 dot 60 53 | Third storey | Corinthian, the lightest looking. Heavy at the bottom, light at the top.
@@ -913,7 +913,7 @@ q What limits does Source B have for Lepcis?
 table Building ;; Who paid? ;; Who came? ;; What did they learn about Rome? || Theatre ;; · ;; · ;; · || Colosseum ;; · ;; · ;; · || Baths ;; · ;; · ;; _Rome means comfort_
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead Leptis Magna. Thermen Plattegrond, GD004583.jpg | University of Leuven | Public domain | The plan of the baths, on an old glass slide. | 3732x3197 | letters
 dot 63 40 | The pool | Open air, with columns on three sides. This is where you came in.
 dot 48 40 | The cold room | The biggest room, with a plunge pool at each end.
@@ -977,7 +977,7 @@ q Who learned from the Piazza d’Oro later?
 table Part of the villa ;; Main feature ;; What it says about Hadrian || Island Villa ;; · ;; · || Canopus ;; · ;; · || Poikile ;; · ;; _Loves Athens_ || Piazza d’Oro ;; · ;; · || Underground roads ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead Villa-Hadriana-map.jpg* | Ursus | Public domain | A simple plan of the villa (north is on the left). The printed numbers are the plan’s own. Ours are the letters. | 812x609 | letters
 dot 22 71 | The Poikile | A long pool in a walled garden, for walking.
 dot 15 50 | The Island Villa | A circle, at the place where several lines meet.
@@ -1047,7 +1047,7 @@ q Who else used veristic portraits, and why?
 table Question ;; The two heads ;; Augustus of Prima Porta || How old does he look? ;; · ;; _About 30_ || Which style? ;; · ;; · || Where does his authority come from? ;; _Age, family, service_ ;; · || Who would look at it? ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead The so-called Togatus Barberini group, a funerary statue depicting a Roman senator holding the imagines (effigies) of deceased ancestors, late 1st century BC, head (not belonging) middle 1st century BC, Centrale Montemartini, Rome.jpg | Carole Raddato | CC BY-SA 2.0 | The Barberini Togatus. | 2679x4645
 dot 46 9 | His own head | It isn’t his! It is ancient, but it was put on this body in modern times.
 dot 69 33 | The head in his left arm | An older man, with a sharp, dry face. Each head has its own look.
@@ -1101,32 +1101,106 @@ q How is Philip like the Republican portraits?
 table Portrait ;; Style ;; Claim || Republican heads ;; · ;; _Trust me, I have served_ || Augustus ;; · ;; · || Commodus ;; · ;; · || Philip ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
-lead Commodo vestito da Ercole ai Musei Capitolini.jpg | Merulana | CC BY-SA 4.0 | Commodus as Hercules. | 4710x7461
-dot 44 10 | The lion’s skin | Hercules killed the lion and wore it. The dead jaws frame a living face.
-dot 43 27 | The face | Heavy eyelids, a neat beard, a rather bored look. That is Commodus and not a god.
-dot 27 36 | The club | Ready, but resting on his shoulder.
-dot 90 73 | The apples | From the garden at the end of the world, the prize for one of the labours, and a hint that he will live for ever.
-dot 46 80 | Shield and horns of plenty | An Amazon’s shield between two horns full of fruit.
-dot 46 92 | The globe | With signs of the zodiac. The world, and the stars on his side.
-dot 24 89 | The Amazon | She kneels with her head gone. There was once another one on the other side.
-lead Philippus Arabicus.jpg | Rabax63 | CC BY-SA 4.0 | Philip the Arab. | 3702x3623
-dot 49 18 | The eyes | They look sideways and up, at something we can’t see.
-dot 46 13 | The forehead | Two deep creases. The whole face is tight.
-dot 48 33 | The beard | Tiny pecks of the chisel, for stubble. Compare Commodus’ curls.
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+study Bust of Commodus as Hercules | How do you turn a bored young man into a god? | 190–192 CE : The last years of his rule ;; 1.33 m : With its base ;; Marble : Polished, drilled and hollowed out ;; 1874 : Dug up in a garden on the Esquiline Hill, Rome ;; Rome : Capitoline Museums
+lead Commodo vestito da Ercole ai Musei Capitolini.jpg | Merulana | CC BY-SA 4.0 | Commodus as Hercules, from the front. | 4710x7461 | | From the front
+dot 43 9 | The lion’s head | Hercules killed the lion of Nemea and wore its skin. The dead jaws frame a living face, and the teeth hang over his curls.
+dot 44 27 | The face | Heavy eyelids, a neat beard and a rather bored look. That is Commodus and not a god. You could know him from his coins.
+dot 22 41 | The club | It is ready, but it rests on his shoulder. Hercules has done the hard part.
+dot 44 50 | The knot of paws | The lion’s front legs are tied across his chest like a scarf. You can see the claws.
+dot 91 69 | The apples | They come from the garden of the Hesperides at the end of the world. They were the prize for one of the labours, and a hint that he will live for ever.
+dot 45 93 | The globe | He is on top of the world, and that is not a figure of speech here.
+dot 25 88 | The Amazon | A beaten barbarian on her knees. She has lost her head.
+lead Commodus as Hercules (detail) - Palazzo dei Conservatori - Musei Capitolini - Rome 2016.jpg | José Luiz | CC BY-SA 4.0 | The head from one side. | 3456x5184 | | The head
+dot 27 8 | The lion’s nose | The nostrils and the wrinkles on the muzzle are carved as carefully as the emperor’s own face.
+dot 53 16 | A tooth | It points straight at his hair. A real skin would sit just like this.
+dot 41 25 | The curls | Every curl is a tube with a black hole in it. That is the drill at work.
+dot 38 43 | The eyes | Half closed. Some people see calm, and others see a man who isn’t listening.
+dot 43 69 | The beard | A beard was the fashion after Hadrian. It also suits Hercules, and it reminds people of his father, Marcus Aurelius.
+dot 73 47 | The lower jaw | The skin has been split, and half of the lion’s bottom jaw hangs on each side of his neck, with a tooth still in it.
+lead Busto di commodo come ercole, 179-192 ca. da horti lamiani 04.JPG | Sailko | CC BY 3.0 | The base. | 2352x2044 | | The base
+dot 46 8 | An eagle’s head | The shield ends in two of them. The eagle is Jupiter’s bird and the badge of the legions.
+dot 59 32 | The Medusa | Her face was on the shields of heroes and gods, to freeze their enemies.
+dot 31 22 | A horn of plenty | Full of grapes and fruit. There is one on each side, and they cross over the globe.
+dot 65 72 | The band of the zodiac | Signs of the zodiac and stars run across the globe. So this is the whole sky, and he is above that too.
+dot 19 62 | The Amazon | Her dress is thin and full of small folds. One knee is on the ground.
+dot 74 57 | A small hand | It is all that is left on this side. It probably belonged to a second Amazon, who made the base match.
+lead Back of bust of Commodus as Hercules, Musei Capitolini, Rome (31627352600).jpg | Carole Raddato | CC BY-SA 2.0 | The back, which nobody was supposed to see. | 3008x4830 | | The back
+dot 48 17 | The mane | It is carved here too, but the curls are flatter and quicker.
+dot 48 45 | The hollow | The sculptor took out the whole inside. The marble left behind is a shell.
+dot 50 84 | The post | One narrow piece of marble carries everything. It is hidden behind the shield and the globe.
+dot 38 79 | Metal legs | Modern. The museum isn’t taking any chances.
+lead Commodus as Hercules with Tritons - Palazzo dei Conservatori - Musei Capitolini - Rome 2016.jpg | José Luiz | CC BY-SA 4.0 | With the two Tritons, in the museum today. | 3224x5032 | | With his friends
+dot 47 27 | Commodus | From the side you can see how far his arm and the apples come forward.
+dot 77 40 | A Triton | A sea god, with little fins or weeds on his skin. He was found with the bust.
+dot 31 41 | The other Triton | They probably held something up between them, perhaps a cloth blown out like a sail. That was a way to show somebody becoming a god.
+dot 46 76 | The coloured stands | Modern. We don’t know how the group stood in the first place.
+lead Commodus Km 41.91.JPG | Hermann Junghans | CC BY-SA 3.0 DE | A silver coin of Commodus, about 191–192 CE (the back of the coin). | 2197x1649 | | On a coin
+dot 52 45 | Hercules again | Naked, with his weight on one leg. He is putting a crown on something.
+dot 35 52 | A trophy | The armour of beaten enemies, hung on a post. You saw one on Trajan’s Column.
+dot 63 45 | The club | It rests on a rock or tree trunk, with the lion skin over his arm.
+dot 80 52 | The words | HERCVLI ROMANO AVG, “to the Roman Hercules, Augustus”. The bust isn’t a private joke, because the same idea went into everybody’s purse.
+term A | Portrait plus costume | 1 | 26 6 42 34 | A real person’s face is set inside the clothes of a hero. The two don’t quite fit, and that is why you keep looking.
+term A | Contrast of textures | 2 | 10 4 80 80 | Skin like glass, hair like foam, rough fur and hard teeth. Four surfaces, and all of them are the same stone.
+term A | Balance | 1 | 4 38 94 34 | The club goes up on one side and the hand comes out on the other. The body stays still in the middle, as in a Greek statue.
+term A | Small world below | 3 | 2 4 94 92 | The figures under him are tiny, so he looks enormous. Size shows who matters.
+term T | Polish | 2 | 22 32 34 27 | The skin was rubbed with finer and finer powders until it shone. Under a lamp it almost glows.
+term T | The drill | 2 | 17 16 62 24 | Deep holes catch the shadow and make the curls look black and white. Without them the hair would be a grey lump.
+term T | Cut-out arms | 1 | 66 63 32 21 | The arm, the apples and the end of the skin stand free of the body. One slip of the chisel would have broken them off.
+term T | Hollowing out | 4 | 22 34 52 32 | Taking away the back saves weight, so a heavy body can balance on a thin and fancy base.
+term I | The emperor is Hercules | 1 | 12 6 56 52 | Religious: he doesn’t only pray to the hero, he is the hero. Augustus never went this far in his own lifetime.
+term I | Master of the world | 3 | 45 59 31 36 | Political: the globe and the zodiac say that his power has no edges, in space or in time.
+term I | A golden age | 3 | 20 4 76 58 | Political: two horns of plenty promise food for everybody. In 190 there had been a famine and a riot in Rome.
+term I | Victory over barbarians | 3 | 2 30 48 69 | Political: Hercules beat the Amazons, so she stands for every enemy. Commodus had in fact made peace on the Danube and gone home.
+term I | Already a god | 5 | 20 8 76 54 | Religious: sea gods carry him up out of the waves. Romans usually waited until an emperor was dead.
+study Philip the Arab | Is he worried, or is he worrying for you? | 244–249 CE : Emperor for five years ;; Marble : With a toga folded into flat bands ;; 248 CE : He held the party for Rome’s 1000th birthday ;; Vatican Museums : Found at Castel Porziano, near Rome
+lead Philippus Arabicus.jpg | Rabax63 | CC BY-SA 4.0 | Philip the Arab, Vatican Museums. | 3702x3623 | | The bust
 dot 50 7 | The hair | Cropped like a soldier’s, and barely raised from the skull.
+dot 45 13 | The forehead | Two deep creases, and a knot between the eyebrows. The whole face is tight.
+dot 49 18 | The eyes | They look sideways, at something that we can’t see.
+dot 44 31 | The mouth | Pressed shut, with a line down each side.
 dot 57 64 | The folded toga | Flat, stiff and heavy. All the life is in the face.
-shot Commodus as Hercules (detail) - Palazzo dei Conservatori - Musei Capitolini - Rome 2016.jpg | José Luiz | CC BY-SA 4.0 | Skin and hair | Skin like glass, against a storm of curls. | Skin polished until it shines, hair drilled into deep black holes. The marble plays two materials at once. | Religious: this is not an actor in a costume. The shine makes him look more than human.
-shot Busto di commodo come ercole, 179-192 ca. da horti lamiani 04.JPG | Sailko | CC BY 3.0 | Read the base | Small, crowded and full of clues. It is like the small print of the portrait. | Very fine carving in a very thin and risky piece of marble. | Political and religious: the world will be rich, because Hercules is running it.
-shot Back of bust of Commodus as Hercules, Musei Capitolini, Rome (31627352600).jpg | Carole Raddato | CC BY-SA 2.0 | The secret | The back is hollow, and a thin post holds up the whole bust. | Taking out the back made it lighter, so it could balance on that little base. | Nobody was meant to see it. It is a good picture of an emperor who was all front.
-shot Group of Commodus-Capitoline Museum.jpg | Yair Haklai | CC BY-SA 3.0 | With friends | Two Tritons, sea gods, were found with him. | They probably belonged to one group, lifted up on their waves. | Religious: he is being carried to the gods, while he is still alive. Augustus waited until he was dead.
-shot Busto di filippo l'arabo, da castel porziano, inv. 2216, 03 (cropped).JPG | Sailko | CC BY-SA 3.0 | Philip’s face | The two sides aren’t the same. One eyebrow pulls, and the mouth is held shut. | Cut pupils catch the light and give the eyes a direction. | Political: he works for you, and he doesn’t sleep. In a century of murdered emperors that was a promise.
-shot Busto di filippo l'arabo, 244-249 dc, da castel porziano, 01.jpg | Sailko | CC BY 3.0 | The whole bust | A big calm block of cloth with a nervous head on it. | The toga is folded into flat bands, the fashion of the time. | Political: a man from Syria wears the most Roman thing there is.
-shot Busto di filippo junior (figlio di filippo l'arabo), 249 dc ca.jpg | Sailko | CC BY-SA 4.0 | His son | The same haircut and the same toga, on a boy. | The same tools and tricks, but a softer face. | Political: a dynasty again. Both of them were dead by 249 CE.
-shot Bust of emperor Philippus Arabus - Hermitage Museum.jpg | George Shuklin | CC BY 2.5 | Another copy | Another bust of Philip, in St Petersburg. The frown came with the job. | Workshops worked from an official model, so the same lines turn up again. | If the frown was official, it was chosen. That matters for your essay.
-table Idea ;; Where you can see it ;; How sure are we? || Religious: the emperor is a living god ;; Commodus’ lion skin, apples and Tritons ;; Sure. He used the name Hercules in public || Political: the emperor carries your worries ;; Philip’s frown ;; Likely. Some think it is just a new fashion || Philosophical: what should power look like? ;; Put the two side by side ;; That is for you to argue
+lead Busto di filippo l'arabo, 244-249 dc, da castel porziano, 03.jpg | Sailko | CC BY 3.0 | The head from the side. | 4160x5400 | | The head
+dot 50 14 | Little cuts for hair | There is no drill here. Short strokes of the chisel make the hair look about three days old.
+dot 24 37 | The eye | The pupil is cut in, so you know exactly where he is looking.
+dot 27 30 | The frown | The muscle over the eye bulges. A sculptor has watched somebody do this.
+dot 54 62 | The stubble | The same small cuts again. Compare the beard of Commodus, and think how long each one took.
+dot 20 62 | The jaw | Heavy and closed. He isn’t handsome, and nobody has tried to hide it.
+lead The triumph of Shapur I over the Roman emperors Valerian and Philip the Arab, Naqsh-e Rostam, Iran (48098717846).jpg | Carole Raddato | CC BY-SA 2.0 | The same emperor, seen by his enemy: a rock relief of the Persian king Shapur I at Naqsh-e Rostam, Iran. | 4928x3264 | | What Persia said
+dot 55 38 | King Shapur | On horseback, in a crown with a great ball of hair on top. He is far bigger than anyone else.
+dot 24 60 | A Roman on his knees | Usually taken to be Philip, who paid Shapur a fortune for peace in 244. His cloak flies out behind him.
+dot 31 42 | Held by the wrist | This is usually taken to be Valerian, a later emperor who was captured in 260.
+dot 13 64 | The cloak | The rows of folds flap as if he had run to get there.
+lead Philippus I. - Münzkabinett, Berlin - 5493514.jpg | Reinhard Saczewski, Münzkabinett Berlin | Public domain | A coin of Philip for Rome’s thousandth birthday, 248 CE. | 1044x548 | | On a coin
+dot 28 44 | His portrait | The big nose, the stubble and the frown are all here, on something the size of a ten-cent piece.
+dot 20 30 | The spiky crown | Rays like the sun’s. On this kind of coin it tells you the value as well.
+dot 76 56 | The wolf and the twins | Romulus and Remus. A man from Arabia pays for the party, and he uses the oldest picture in Rome.
+dot 73 17 | The words | SAECVLARES AVGG: the Games for the new age, given by the two emperors, Philip and his son.
+term A | A passing mood | 1 | 34 4 30 38 | The head turns one way and the eyes another. It is a moment, where Augustus’ face is a mask.
+term A | Verism is back | 2 | 4 20 40 52 | Creases, a big nose and a heavy jaw. We last saw this on the old men of the Republic.
+term A | Busy face, empty cloth | 1 | 16 50 76 48 | The toga is nearly a blank wall, so your eye goes straight back up to the face.
+term T | Pecked hair | 2 | 10 4 78 28 | Quick strokes on a smooth skull. It is fast, and it is perfect for a soldier’s haircut.
+term T | Cut pupils | 2 | 15 32 24 10 | In Augustus’ day painters did the eyes. Now the chisel gives them a direction.
+term T | Broad flat planes | 1 | 20 51 72 28 | The band across the chest is cut like a plank, with hard edges and hardly any folds.
+term I | The emperor who never sleeps | 1 | 34 4 30 30 | Political: the frown says that he is on duty. In a century of murdered emperors that was a promise worth making.
+term I | More Roman than the Romans | 1 | 8 38 84 60 | Political: he came from the edge of the Empire, so he is dressed as the perfect citizen.
+term I | A thousand years of Rome | 4 | 51 3 48 94 | Religious and political: the old story of the wolf says that the gods have looked after Rome, and will go on doing it.
+term I | The other side’s story | 3 | 5 30 36 62 | Political: Philip told the Romans that he had made peace. Shapur told the Persians that a Roman emperor had begged.
+p Now compare them with their families, their rivals and their heroes.
+shot Bust of Emperor Commodus, front - Getty Museum (92.SA.48).jpg | J. Paul Getty Museum | No restrictions | Commodus, before Hercules | A handsome young prince with a soft first beard. Only the sleepy eyes warn you. | The same tricks are here already: smooth skin and drilled curls. | Political: he is dressed for the army, like a normal emperor. The lion skin was a decision that came later.
+shot Portrait bust of Commodus as a boy (Yale Art Gall 2007.84.1) 01.jpg | Mark Landon | CC BY 4.0 | Commodus as a boy | Round cheeks and tidy hair. He looks like a very good child. | Soft carving, with almost no drill. | Political: he was the first emperor for about a hundred years to follow his own father. The public had to meet him early.
+shot 0 Marcus Aurelius - Palazzo Nuovo - Musei Capitolini (1).JPG | Rabax63 | CC BY-SA 3.0 | His father, Marcus Aurelius | The same thick curls and long beard, with a tired and thoughtful face. | Deep drilling in the hair and carved pupils. | Philosophical: the beard belongs to a thinker. Put him beside his son and ask what each man wanted to be.
+shot Herakles Farnese MAN Napoli Inv6001 n01.jpg | Marie-Lan Nguyen | CC BY 2.5 | The real Hercules | Huge, naked and worn out. He leans on the club and hides the apples behind his back. | A Roman copy of a Greek statue, signed by Glykon of Athens. | Philosophical: this Hercules earned his rest by hard work. Commodus takes the clothes and leaves out the work.
+shot Commodus as Hercules - Palazzo dei Conservatori - Musei Capitolini - Rome 2016 (2).jpg | José Luiz | CC BY-SA 4.0 | Walk round him | From this side he looks over your head. The club and the arm make a big Z. | Every part is finished, except for the back. | You were meant to look up at him. The base lifts him, and so did the stand.
+shot Busto di filippo l'arabo, da castel porziano, inv. 2216, 04.JPG | Sailko | CC BY-SA 3.0 | Philip from the other side | The frown looks different from here, more angry than sad. | The two halves of the face are not the same, and that makes it look alive. | Before you decide what a portrait feels, walk round it.
+shot Bust of Decius - Palazzo Nuovo - Musei Capitolini - Rome 2016 (2).jpg | José Luiz | CC BY-SA 4.0 | The man who killed him | Decius, the next emperor. He looks even more worried, and he was right. | Waves of creases, cut pupils and pecked hair: the same recipe. | Political: if everybody has a frown, then the frown is a uniform.
+shot Busto di filippo junior (figlio di filippo l'arabo), 249 dc ca.jpg | Sailko | CC BY-SA 4.0 | Philip’s son | The same haircut and the same toga, on a boy. | The same tools and tricks, but a softer face. | Political: he hoped for a dynasty. Both of them were dead by the end of 249.
+shot Bust of emperor Philippus Arabus - Hermitage Museum.jpg | George Shuklin | CC BY 2.5 | Another copy | A bust of Philip in St Petersburg. The frown came with the job. | Workshops worked from an official model, so the same lines turn up again. | If the frown was official, it was chosen. That matters for your essay.
+table Idea ;; Where you can see it ;; How sure are we? || Religious: the emperor is a living god ;; Commodus’ lion skin, apples and Tritons ;; Sure. Dio and the coins say the same || Political: the emperor carries your worries ;; Philip’s frown ;; Likely. Some think it is just a new fashion || Political: the enemy tells it differently ;; Shapur’s relief ;; Sure about the message. The names of the two Romans are argued about || Philosophical: what should power look like? ;; Put the two side by side ;; That is for you to argue
 q How does the carving of the hair make Commodus and Philip so different?
 q What does the back of the Commodus bust tell us?
+q How does the coin of Commodus help us to understand the bust?
+q Compare Philip’s bust with Shapur’s relief. Why are they so different?
 
 ## What do modern scholars think? | 10
 > D. E. E. Kleiner | Roman Sculpture (1992), in summary | Philip’s portrait shows his maturity and his military background, in contrast to the boy emperor Gordian III before him. It catches a passing mood.
@@ -1167,7 +1241,7 @@ q Why does it matter that the panels were restored?
 table Look for ;; Goats ;; Lion and bull || Mood ;; · ;; · || Colours ;; · ;; · || Where the main figures are ;; _Spread out_ ;; · || Depth ;; · ;; · || Movement ;; · ;; · || God or humans? ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
 ## Look closer: art, technique, ideology | 
-p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+p Press a number or a word to light up that part of the work. Then try the activity under it. Press any other photo to see it bigger. For everything, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
 lead Mosaic of the Doves - Google Art Project.jpg | Google Art Project | Public domain | The Dove Mosaic. | 3544x3058
 dot 55 40 | The dove that drinks | She bends right over the edge. Pliny praised the shadow of the head on the water.
 dot 42 31 | The dove that looks round | Every bird does something different, so four birds make a little story.
