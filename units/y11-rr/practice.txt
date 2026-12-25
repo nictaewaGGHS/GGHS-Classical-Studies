@@ -7,7 +7,7 @@
 #   ?+     the same as ?, but added later: numbered after all the others, so the numbers Nic already knows don't move
 #   quiz   question | right answer | wrong ;; wrong ;; wrong | why (shown after they choose) | the part of the page to look back at
 # _word_ = italics.
-# Left out while Nic decides (Year 11 facts to check): ox blood 17, blindfolded augur 18, Julia 19, which king 20, Parentalia dates 21,
+# Left out while Nic decides (Year 11 facts to check): blindfolded augur 18, which king 20,
 # white bulls 22, Purification of Arms 23 (that question has no model answer yet), Saturn as blight god 24.
 
 === 1
