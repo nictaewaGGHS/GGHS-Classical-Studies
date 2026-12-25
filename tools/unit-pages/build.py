@@ -22,6 +22,7 @@ GV = 21  # bump to refresh a unit's game.js (units/<id>/game.js, if the unit has
 NV = 4   # bump to refresh units/my-notes.js and .css (the My notes box; also in stupid-pots/lms.js)
 BV = 4   # bump to refresh units/badge-game.js, the shared part of the badge systems (also in y11/, y12/, y13/ and certificates/index.html)
 MV = 4   # bump to refresh units/map-pops.js and units/<id>/map-pops.js (the pop-ups on map pictures, see map-pops.py)
+LV = 1   # bump to refresh units/look.js and .css (Look closer: photos with numbered details; only on pages that have them)
 QV = 3   # bump to refresh units/topic-quiz.js (also in y11/, y12/, y13/ and certificates/index.html, y11-rs/dignitas and y11-ss/mother)
 
 
@@ -406,6 +407,8 @@ def search_index(unit, sections, keys):
                         text.append(' · '.join(x.strip() for x in plain(rest).replace(' // ', ' ').split('|', 2)))
                     elif w == 'img' and '|' in rest:
                         text.append(plain(rest.split('|', 1)[1].strip()))
+                    elif w in ('lead', 'dot', 'shot'):
+                        text.append(look_text(w, rest))
                     elif w == 'table':
                         text.append(re.sub(r'\s*(;;|\|\||//|·)\s*', ' · ', plain(rest)))
                 parts.append({'u': f'{s["slug"]}/#s{k}', 'n': s['n'], 's': plain(s['title']), 't': plain(it['title']), 'x': unicodedata.normalize('NFC', ' '.join(text))})
@@ -467,6 +470,8 @@ def jar_index(unit, sections, keys):
                         f = [x.strip() for x in plain(rest).replace(' // ', ' ').split('|', 2)]
                         by = ancient(f[0], f[1], who, about) if len(f) == 3 else ''
                         ps.append(['s', f[2], f[0], f[1]] + ([by] if by else []) if len(f) == 3 else ['s', ' '.join(f)])
+                    elif w in ('dot', 'shot'):
+                        ps.append(['p', look_text(w, rest)])
                     elif w == 'table':
                         rows = [re.sub(r'(\s*(;;|//|·)\s*([–—?]\s*(?=;;|//|·|$))*)+', ' · ', plain(r)).strip(' ·') for r in rest.split('||')[1:]]
                         ps += [['t', r] for r in rows if ' · ' in r and not r.endswith('1 2 3 4 5')]  # not the rows a student fills in
@@ -504,6 +509,58 @@ def pic(rest, prefix):
             + (f'<figcaption>{inline(cap)}</figcaption>' if cap else '') + '</figure>')
 
 
+def commons(name, width, original=False):
+    """Address of a Wikimedia Commons picture, straight from its image server (only the widths it keeps ready: 250, 330, 500, 960, 1280, 1920)."""
+    name = name.replace(' ', '_')
+    md, q = hashlib.md5(name.encode()).hexdigest(), quote(name, safe="_-.,()'")
+    path = f'{md[0]}/{md[:2]}/{q}'
+    if original:
+        return 'https://upload.wikimedia.org/wikipedia/commons/' + path
+    short = 'thumbnail.jpg' if len(name.encode()) > 160 else q
+    thumb = f'lossy-page1-{width}px-{q}.jpg' if name.endswith('.tif') else f'{width}px-{short}'
+    return f'https://upload.wikimedia.org/wikipedia/commons/thumb/{path}/{thumb}'
+
+
+def credit(name, who, licence):
+    page = 'https://commons.wikimedia.org/wiki/File:' + quote(name.replace(' ', '_'), safe="_-.,()'")
+    return f'<a class="lk-cr" href="{esc(page)}" target="_blank" rel="noopener">{"Photo: " if who != "unknown" else ""}{esc(who if who != "unknown" else "Photographer not named")}, {esc(licence)}</a>'
+
+
+def lead(rest, dots):
+    """lead <Commons file> | who | licence | caption | width x height | letters, then its 'dot <x%> <y%> | name | text' lines:
+    a big photo with numbered details. The notes are always there to read; pressing one zooms in on it (units/look.js)."""
+    f = [x.strip() for x in rest.split('|')]
+    small, name = f[0].endswith('*'), f[0].rstrip('*')
+    w, h = (int(x) for x in f[4].split('x'))
+    mark = (lambda i: chr(65 + i)) if len(f) > 5 else (lambda i: str(i + 1))
+    spots, notes = [], []
+    for i, d in enumerate(dots):
+        at, label, text = [x.strip() for x in d.split('|', 2)]
+        x, y = at.split()
+        spots.append(f'<button type="button" class="lk-dot" data-i="{i}" style="left:{x}%;top:{y}%" aria-label="{mark(i)}: {esc(plain(label))}">{mark(i)}</button>')
+        notes.append(f'<li><button type="button" class="lk-go" data-i="{i}"><i>{mark(i)}</i><b>{inline(label)}</b></button><p>{inline(text)}</p></li>')
+    big = '' if small or w <= 1920 else f' data-big="{esc(commons(name, 1920))}"'
+    return (f'<div class="lk{" tall" if h > w else ""}"><figure><div class="lk-win"><div class="lk-in" style="aspect-ratio:{w}/{h}">'
+            f'<img src="{esc(commons(name, 960, small))}"{big} width="{w}" height="{h}" alt="{esc(plain(f[3]))}" loading="lazy">{"".join(spots)}</div></div>'
+            f'<button type="button" class="btn ghost lk-all" hidden>Show the whole picture</button><figcaption>{inline(f[3])} {credit(name, f[1], f[2])}</figcaption></figure>'
+            f'<ol class="lk-notes">{"".join(notes)}</ol></div>')
+
+
+def shot(rest):
+    """shot <Commons file> | who | licence | title | art | technique | ideology  ->  one photo card. A * after the file name = a small original; = is a long strip."""
+    name, who, licence, title, art, tech, idea = [x.strip() for x in rest.split('|', 6)]
+    small, wide, name = name.endswith('*'), name.endswith('='), name.rstrip('*=')
+    return (f'<figure class="shot{" wide" if wide else ""}"><button type="button" class="shot-pic" data-big="{esc(commons(name, 1280 if wide else 960, small))}" aria-label="See it bigger: {esc(plain(title))}">'
+            f'<img src="{esc(commons(name, 1280 if wide else 500, small))}" alt="{esc(plain(title))}" loading="lazy"></button>'
+            f'<figcaption><h4>{inline(title)}</h4><p><b class="a">Art</b> {inline(art)}</p><p><b class="t">Technique</b> {inline(tech)}</p><p><b class="i">Ideology</b> {inline(idea)}</p>{credit(name, who, licence)}</figcaption></figure>')
+
+
+def look_text(w, rest):
+    """The words of a lead, dot or shot line, for the search box and the jar."""
+    f = [x.strip() for x in plain(rest).split('|')]
+    return f[3] if w == 'lead' else f'{f[1]}: {f[2]}' if w == 'dot' else f'{f[3]}. {f[4]} Technique: {f[5]} Ideology: {f[6]}'
+
+
 def table(rest):
     """table a ;; b || c ;; d  ->  one of the booklet's tables (first row = headings). '·' = an empty cell, ' // ' = a new line."""
     rows = [[x.strip() for x in r.split(';;')] for r in rest.split('||')]
@@ -516,6 +573,7 @@ def table(rest):
 class Page:
     def __init__(self, sec, keys=None):
         self.sec, self.qn, self.an, self.maps = sec, 0, 0, 0
+        self.look = False  # has 'lead' or 'shot' photos
         self.keys = keys or Keys()
         # Questions asked more than once on this page (e.g. under several artworks). Answers are saved by question text,
         # so each repeat is saved with its subsection title, which also tells the teacher which one it is.
@@ -593,8 +651,22 @@ class Page:
         self.keys.start()
         out = [f'<article class="sec" id="{sid}"><div class="sh"><h3>{inline(s["title"])}</h3>'
                + (f'<span class="bp">Booklet p. {esc(s["pages"])}</span>' if s['pages'] else '') + '</div>']
-        for kw, rest in s['items']:
-            if kw == 'p':
+        for i, (kw, rest) in enumerate(s['items']):
+            if kw == 'dot':
+                continue  # part of the lead photo above it
+            before, after = s['items'][i - 1][0] if i else '', s['items'][i + 1][0] if i + 1 < len(s['items']) else ''
+            if kw == 'lead':
+                self.look = True
+                dots = []
+                for k, r in s['items'][i + 1:]:
+                    if k != 'dot':
+                        break
+                    dots.append(r)
+                out.append(lead(rest, dots))
+            elif kw == 'shot':
+                self.look = True
+                out.append(('' if before == 'shot' else '<div class="shots">') + shot(rest) + ('' if after == 'shot' else '</div>'))
+            elif kw == 'p':
                 out.append(f'<p>{self.keys.mark(inline(rest))}</p>')
             elif kw == 'q':
                 out.append(self.q(rest))
@@ -938,7 +1010,7 @@ def build(folder):
         bk = s['booklet']
         cm = course_menu(unit, sections, s['n'], '../')
         menu_open, menu_close = ('<div class="withmenu">' + cm, '</div>') if cm else ('', '')
-        page = (head(f'{s["n"]} {plain(s["title"])} · {unit["name"]}', depth, unit)
+        page = (head(f'{s["n"]} {plain(s["title"])} · {unit["name"]}', depth, unit, f'<link rel="stylesheet" href="{"../" * depth}units/look.css?v={LV}">' if P.look else '')
                 + f'<body class="up" data-n="{esc(s["n"])}">' + top(unit, depth, '../') + node_bar(unit, sections, s['n']) + '</header>'
                 + menu_open + '<main class="wrap">'
                 + f'<section class="hero"><p class="eyebrow">{esc(bk)} · Section {esc(s["n"])} · booklet pages {esc(s["pages"])}</p>'
@@ -959,6 +1031,8 @@ def build(folder):
                 + '<nav class="pn">' + (f'<a href="../{prev["slug"]}/">← {num(prev["n"])} {inline(prev["title"])}</a>' if prev else f'<a href="../">← {esc(unit["name"])} home</a>')
                 + (f'<a href="../{nxt["slug"]}/">{num(nxt["n"])} {inline(nxt["title"])} →</a>' if nxt else '<a href="../end/">End of unit: look back →</a>' if unit.get('endpage') else f'<a href="../">{esc(unit["name"])} home →</a>') + '</nav>'
                 + '</main>' + menu_close + tail(unit, depth, pid, dict(meta, page=pid, n=s['n'], title=f'{num(s["n"])} {plain(s["title"])}', **({'practice': hashlib.md5(pj.encode()).hexdigest()[:8]} if X else {}))))
+        if P.look:
+            page = page.replace('</body>', f'<script src="{"../" * depth}units/look.js?v={LV}"></script>\n</body>')
         # a map picture with pop-ups (units/<id>/map-pops.js, made by map-pops.py)
         if (folder / 'map-pops.js').exists() and any(f'img/{f}"' in page for f in json.loads((folder / 'map-spots.json').read_text(encoding='utf-8'))):
             page = page.replace('</body>', f'<script src="../map-pops.js?v={MV}"></script>\n<script src="../../map-pops.js?v={MV}"></script>\n</body>')

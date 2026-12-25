@@ -168,6 +168,12 @@ quiz What holds the lower blocks together? | Their own weight | Lead pipes ;; Co
 quiz Why were some stones left sticking out? | They held up scaffolding | They were seats ;; They marked the distance ;; They were for statues | Nobody cut them off. | Three rows of arches
 quiz Which evidence moved the date to about 40–60 CE? | Coins and pottery in Nîmes | A letter from Agrippa ;; An inscription on the bridge ;; A map | The finds are from Claudius’ time. | Who built it?
 quiz What does Frontinus call the pyramids? | Idle | Beautiful ;; Greek ;; Unlucky | He preferred useful buildings. | Your turn: idle pyramids
+?+ Pick one feature of the Pont du Gard that is there for engineering, and say what it also does for the eye.
+= The arches get smaller at the top. The small ones hold up the channel, and they also finish the bridge with a light, even line.
++ I named a feature and its job ;; I said how it affects the look
+?+ Why are the stones that stick out useful evidence?
+= They show how the bridge was built, because they held up the scaffolding and frames.
++ I said scaffolding or wooden frames ;; I said it tells us about building methods
 
 === 1.5
 ? Which river valley does it cross?
@@ -216,6 +222,12 @@ quiz How old does Augustus look in his portraits? | About 30, all his life | His
 quiz What was a cuirass? | Body armour | A general’s cloak ;; A laurel crown ;; A speech | This one is covered in scenes. | Read the armour
 quiz Which writer says that Augustus had bad teeth? | Suetonius | Virgil ;; Vitruvius ;; Frontinus | He wrote lives of the emperors. | A man with a problem
 quiz Why was the title king dangerous? | Romans hated kings | It was a Greek word ;; Only priests could use it ;; It cost too much | Julius Caesar had been murdered. | A man with a problem
+?+ Choose one technique and explain how it carries a political message.
+= The sculptor used the balanced pose of the Greek Spearbearer. It makes Augustus look calm and perfect, so people trust him to keep the peace.
++ I named a technique ;; I said what it makes us think of Augustus
+?+ How do the bare feet and the cloak change the way we see a general?
+= They are how gods and heroes are shown, so he seems more than human.
++ I said gods or heroes ;; I said more than an ordinary general
 
 === 2.1
 ? What event is on the breastplate?
@@ -267,6 +279,12 @@ quiz What is the woman with the babies often called? | Tellus | Julia ;; Minerva
 quiz What was Roma sitting on? | Captured weapons | A swan ;; A throne of gold ;; A ship | Only scraps of her are left. | The lady with the babies
 quiz Which plant fills the lower frieze? | Acanthus | Papyrus ;; Thistle ;; Bamboo | It is on Corinthian capitals too. | The hedge that behaves itself
 quiz Why did Augustus want Venus in his family? | It gave him a goddess for an ancestor | She was goddess of war ;; Livia was a priestess of Venus ;; The Senate ordered it | The line runs through Aeneas. | The ancestors
+?+ How does the change from high to low relief help the Aeneas or Numa panel?
+= The man stands out because he is carved deeply, and the temple looks far away because it is shallow.
++ I said the main figure stands out ;; I said the shallow part looks distant
+?+ Explain how one plant or animal on the altar carries an idea about Augustus’ rule.
+= The acanthus grows many plants in a perfect pattern. It says that his peace makes nature rich and orderly.
++ I named a plant or animal ;; I linked it to peace, plenty or order
 
 === 2.2
 ? In what years was the altar begun and dedicated?
@@ -323,6 +341,12 @@ quiz What might the boy with the neck ring be? | A foreign prince | A slave ;; R
 quiz Which Greek building has a similar procession? | The Parthenon | The Theatre of Dionysus ;; The temple of Zeus at Olympia ;; The Stoa Poikile | It was carved in the 440s and 430s BCE. | Athens again
 quiz How does the Ara Pacis differ from the Parthenon frieze? | It shows people who can be named | It has no children ;; It is made of bronze ;; It shows only gods | Portraits are the Roman part. | Athens again
 quiz Who had the altar rebuilt in the 1930s? | Mussolini | Napoleon ;; The Pope ;; Valadier | He wanted to be a new Augustus. | Mussolini’s altar
+?+ How do the children change the mood of the frieze?
+= They pull at clothes and look up, so a formal state occasion feels like a real family.
++ I described what a child does ;; I said it feels human or like a family
+?+ What do the priests and senators add to the message?
+= They show that the Republic’s old institutions still exist and support Augustus.
++ I said Senate or priests still have a place ;; I said they support Augustus or tradition
 
 === 2.3
 ? What does Agrippa have on his head?
@@ -386,6 +410,12 @@ quiz Who wrote an account of the parade? | Josephus | Suetonius ;; Vitruvius ;; 
 quiz What carries Titus to heaven? | An eagle | A chariot ;; A swan ;; A dolphin | It is in the middle of the vault. | The man on the eagle
 quiz What is new compared with the Ara Pacis? | Gods and humans share a scene | There is an inscription ;; There is a procession ;; It is made of marble | On the altar the gods have their own panels. | Titus and his friends
 quiz Which order are the columns? | Composite | Doric ;; Ionic ;; Tuscan | It is one of the earliest examples that we can see. | One arch, two panels
+?+ Explain how one technique makes the spoils panel feel like a real parade.
+= The front men are in high relief and the back ones in low relief, so there seems to be a real crowd with space around it.
++ I named a technique ;; I said it gives space, depth or movement
+?+ Compare the small frieze outside with the panels inside.
+= The frieze has separate little figures that are easy to read from far away. The panels are deep and crowded and put you inside the parade.
++ I described the frieze ;; I described the panels ;; I linked it to where the viewer stands
 
 === 2.4
 ? Which war does the arch celebrate?
@@ -455,6 +485,12 @@ quiz About how many times is Trajan shown? | 58 | 3 ;; 23 ;; 200 | He gives spee
 quiz Why make the Dacians look brave? | It makes the victory greater | The artists were Dacian ;; Trajan had lost ;; They paid for it | A weak enemy proves little. | The Dacians
 quiz What was buried in the base? | Trajan’s ashes | The Dacian gold ;; Decebalus ;; The plans of the Forum | He died in 117. | Could anybody see it?
 quiz Who is on top of the column today? | St Peter | Trajan ;; Augustus ;; Victory | The statue was put there in 1587. | Gold, and what to do with it
+?+ How does the artist show Roman discipline in the tortoise scene?
+= The soldiers’ shields fit together into one hard shape, while the enemy on the wall are separate figures.
++ I described the shields as one shape ;; I compared them with the enemy
+?+ Choose a place where the artist “cheats” with size or viewpoint. Why is it useful?
+= The boats are too small for the soldiers. We look at the army and not at the bridge, so the message is clear.
++ I gave an example ;; I said it makes the story or message clearer
 
 === 2.5
 ? Who was king of Dacia?
@@ -509,6 +545,12 @@ quiz What does the inscription call Maxentius? | The tyrant | The emperor ;; The
 quiz Which god does the inscription name? | None: it only says “the divine” | Christ ;; Jupiter ;; Mars | This suited everybody. | Worked example: choose your words carefully
 quiz Who said the arch proved the decline of the arts? | Edward Gibbon | Vitruvius ;; Ammianus ;; Apollodorus | He wrote in the 18th century. | The new bits
 quiz How long did it take to build, at most? | About three years | About thirty years ;; Six months ;; Ten years | From the battle in 312 to July 315. | Constantine takes over
+?+ Compare the round reliefs with the band below. Give two differences in how they are made.
+= The round ones have a few natural figures with space and soft, deep carving. The band has rows of short figures with straight drilled lines and hardly any depth.
++ I gave one difference in the figures ;; I gave one difference in the carving
+?+ Could the new style be a choice and not a failure?
+= Yes. Facing Constantine to the front, in the middle of matching rows, makes his power very clear, even if the people look less real.
++ I described a feature of the style ;; I said what it makes clear
 
 === 3.1
 ? What are spolia?
@@ -556,6 +598,12 @@ quiz What had happened to them by 4 CE? | Both had died | Both were emperors ;; 
 quiz Where did the temple stand? | At the end of the forum | Outside the walls ;; On a hill ;; In a palace | Everybody in town saw it. | Being Roman in Gaul
 quiz Which American building was modelled on it? | The Virginia State Capitol | The White House ;; The Statue of Liberty ;; The Pentagon | It was Thomas Jefferson’s idea. | Being Roman in Gaul
 quiz What is the cella? | The closed room for the god’s statue | The front steps ;; The triangle under the roof ;; The base | It is behind the porch. | The square house that isn’t square
+?+ How does the plan show that this temple is Roman?
+= It faces one way, with steps and a deep porch only at the front, and a wide room behind.
++ I said steps or porch at the front ;; I said it faces one way or has a wide room
+?+ How could a leaf pattern be political?
+= It is like the plants on the Ara Pacis, so it repeats Augustus’ message of peace and plenty in Gaul.
++ I linked it to the Ara Pacis or Augustus ;; I said peace or plenty
 
 === 3.2
 ? What is a podium?
@@ -622,6 +670,12 @@ quiz What does the name Pantheon seem to mean? | All gods | Round house ;; Open 
 quiz Where did the coloured marble come from? | All over the Empire | One quarry near Rome ;; Only Greece ;; Only Egypt | It is a display of what Rome controlled. | What was it for?
 quiz What saved the building in 609 CE? | It became a church | It was buried ;; It was made a fortress ;; An earthquake closed it | It is still one today. | What was it for?
 quiz What might the second triangle mean? | The porch was planned to be taller | It held a statue ;; It was a clock ;; It was added by Raphael | Perhaps bigger columns never arrived. | The mistake?
+?+ How do the coffers work as engineering and as art?
+= They take weight out of the dome. They also get smaller as they rise, so the dome looks higher and leads your eye to the oculus.
++ I said they take away weight ;; I said what they do for the eye
+?+ Which feature best shows a philosophical idea? Explain.
+= The sphere that would fit inside. The circle was the perfect shape, so the building can stand for a perfect, ordered universe.
++ I chose a feature ;; I linked it to an idea such as order or the heavens
 
 === 3.3
 ? What fits exactly inside the Pantheon?
@@ -672,6 +726,12 @@ quiz What was the adyton? | The raised holy place at the back | The front porch 
 quiz What is unusual about the inside? | It is richly decorated | It is round ;; It has no floor ;; It is painted black | There are half-columns and niches. | Inside
 quiz What did the Greeks and Romans call Baalbek? | Heliopolis | Nemausus ;; Neapolis ;; Lepcis | It means City of the Sun. | The small temple
 quiz What does peripteral mean? | Free columns on every side | Six columns in front ;; Half columns on the walls ;; No columns | The walkway runs behind them. | Outside
+?+ How does the inside of the temple make you feel the importance of the god?
+= Giant half columns lead you down a long room to a second staircase, so the god is far away and high up.
++ I named a feature ;; I said the god is high, far or hard to reach
+?+ What does the old photograph add to our evidence?
+= It shows how the door was built and damaged before it was repaired, which we can’t see today.
++ I said it shows damage or an earlier state ;; I said it was repaired later
 
 === 3.4
 ? Why is the name “Temple of Bacchus” a guess?
@@ -719,6 +779,12 @@ quiz What is the scaenae frons? | The decorated wall behind the stage | The fron
 quiz What stood at the top of the seats? | A temple to Ceres Augusta | A statue of Hannibal ;; A water tank ;; A watchtower | Suphunibal gave it. | Greek theatre, Roman theatre
 quiz Where did important people sit? | At the front | At the top ;; On the stage wall ;; Outside | A low wall separated them. | Who sits where
 quiz What is euergetism? | The rich paying for public buildings | Worship of the emperor ;; Acting in a mask ;; Building with concrete | They got honour in return. | A present from Annobal
+?+ How does the shape of the theatre show social class?
+= Important people sat in front, behind a low wall, and others in rows above and behind.
++ I named a part of the building ;; I linked it to important and less important people
+?+ Why does it matter that the inscription is over the entrance?
+= Everybody who came in had to pass under Annobal’s name and see his gift and his loyalty.
++ I said everyone saw it ;; I linked it to his fame or loyalty
 
 === 3.5
 ? Who gave Lepcis its theatre?
@@ -782,6 +848,12 @@ quiz About how many entrances were there? | 80 | 4 ;; 12 ;; 240 | 76 were number
 quiz Who had the seats at the front? | Senators | Slaves ;; Women ;; Visitors from abroad | You didn’t choose your seat. | Fifty thousand people, all leaving at once
 quiz Who added the hypogeum? | Domitian | Nero ;; Martial ;; Augustus | It had lifts for animals. | What went on
 quiz What is a weakness of Martial’s poem as evidence? | He was trying to please the emperor | He lived 200 years later ;; He had never been to Rome ;; He wrote in Greek | It is official praise. | Worked example: Rome is given back
+?+ Explain how one technique made it possible to hold so many people.
+= Vaults and arches of concrete and travertine held up the seats, with corridors underneath to move the crowd.
++ I named arches, vaults or concrete ;; I linked it to seats or crowds
+?+ What does the coin tell us about Titus’ aims?
+= He wanted people all over the Empire to know that he had finished the building and given it to Rome.
++ I said it spread the news ;; I linked it to his fame or popularity
 
 === 3.6
 ? Who began the Colosseum, and who opened it?
@@ -835,6 +907,12 @@ quiz What is a hypocaust? | Heating under the floor | A cold pool ;; A massage ;
 quiz What is special about the imperial plan? | The two sides match | It is round ;; It has no roof ;; It has one room | The main rooms are on a central line. | The same on both sides
 quiz What did many of the statues copy? | Greek works | Egyptian gods ;; Local rulers ;; Animals | They showed off culture. | Not just for washing
 quiz Who complained about noise from a bath house? | Seneca | Martial ;; Hadrian ;; Josephus | He had rooms above one. | Your turn: living over the baths
+?+ How does the plan guide people through the building?
+= It goes in a line from the open pool to the cold room, the warm room and the hot room, with the same rooms on both sides.
++ I described the line of rooms ;; I said it is the same on both sides
+?+ What do the marble toilets tell us about Roman values?
+= Even useful rooms were made with care, and people were used to doing private things together.
++ I said care or luxury ;; I said it was shared or social
 
 === 4.1
 ? What is the cold room called?
@@ -886,6 +964,15 @@ quiz Which country does the name Canopus come from? | Egypt | Greece ;; Syria ;;
 quiz What are the women used as columns called? | Caryatids | Maenads ;; Vestals ;; Muses | They copy the Erechtheion in Athens. | The Canopus and the rest
 quiz How did Antinous die? | He drowned in the Nile | He fell in battle ;; He was ill in Rome ;; He was hunting a lion | It was in 130 CE. | The Canopus and the rest
 quiz Why is the Historia Augusta a weak source? | It is late and makes things up | It is by Hadrian ;; It is in code ;; It never mentions the villa | It is still the only description we have. | Worked example: the names of the rooms
+?+ How does the villa use new building techniques to make new shapes?
+= Concrete let the builders make curved walls, half domes and “pumpkin” vaults, as in the Island Villa and the Serapeum.
++ I named concrete ;; I gave a shape and a building
+?+ How can you tell from the floors who a room was for?
+= Black and white mosaic was cheaper, for middle rank guests or staff. Cut coloured marble was costly, for the most important rooms.
++ I compared two kinds of floor ;; I linked them to rank
+?+ Choose two photos that show that Hadrian loved Greece. What do they show?
+= For example, the caryatids copy the Erechtheion in Athens, and the Poikile is named after a painted porch there.
++ I chose two photos ;; I linked each one to Greece
 
 === 4.2
 ? What did the Island Villa have around it?
@@ -936,6 +1023,12 @@ quiz Who wore the masks at funerals? | Men who looked like the dead person | The
 quiz Why is Polybius a useful witness? | He was an outsider who lived in Rome | He was a Roman noble ;; He carved the masks ;; He lived under Augustus | He explained what Romans took for granted. | Worked example: dead men at a funeral
 quiz What does Pliny complain about? | People liked foreign art better | Wax was too dear ;; Funerals were too long ;; Too many people had ancestors | He thought the old days were better. | Your turn: the good old days
 quiz Who put stern portraits on their roadside tombs? | Freedmen | Vestal Virgins ;; Gladiators ;; Parthian kings | They wanted to look respectable. | Copying the nobles
+?+ The head on this statue is not his own. How should that change what we write about it?
+= We can still use the body and the two portraits, but we can’t say that this is the patron’s real face.
++ I said the face can’t be used as evidence for the patron ;; I said what is still useful
+?+ Is verism more honest than Augustus’ smooth face?
+= Not necessarily. Both are choices. Wrinkles were made to show experience, just as smooth skin was made to show calm.
++ I said both are chosen ;; I explained what one of them wants us to think
 
 === 4.3
 ? What is verism?
@@ -993,6 +1086,12 @@ quiz What does Philip’s cropped hair suggest? | He is a soldier | He is a god 
 quiz What did Philip celebrate in 248? | Rome’s thousandth birthday | The fall of Dacia ;; The opening of the Pantheon ;; His wedding | Rome was said to be founded in 753 BCE. | Philip has not slept
 quiz Which earlier style does Philip’s face remind us of? | Republican verism | The Augustan ideal ;; Egyptian portraits of gods ;; Greek vase painting | The lines stand for hard work. | Is he worried, or is he worrying for you?
 quiz What is an attribute? | An object that tells you who someone is | A kind of toga ;; A place where a statue stood ;; An artist’s signature | Hercules has his club. | The bust
+?+ How does the carving of the hair make Commodus and Philip so different?
+= Commodus has deep drilled curls that look rich and godlike. Philip has short pecked hair that looks like a hard-working soldier.
++ I described Commodus’ hair ;; I described Philip’s hair ;; I said what each suggests
+?+ What does the back of the Commodus bust tell us?
+= It was hollowed out to make it light, so it was made to be seen from the front, and the sculptor was very skilled.
++ I said it is hollow or lighter ;; I said what that shows
 
 === 4.4
 ? Which three things does Hercules carry or wear?
@@ -1043,6 +1142,12 @@ quiz How is distance shown in the goat mosaic? | Far things are lighter | Far th
 quiz What does the lion attack? | A bull | A goat ;; A horse ;; A man | Another bull looks on. | Lion
 quiz Where are both panels now? | The Vatican Museums | The Louvre ;; Naples ;; Still in the floor at Tivoli | They came from a dining hall in the villa. | Goats
 quiz Why be careful with details of the two panels? | They were heavily restored | They are fakes ;; They have no colours left ;; Nobody has seen them | It was done in the 18th century. | Lion
+?+ How do the mosaic makers show depth?
+= Things at the front are bigger and lower, things at the back are smaller and higher, and light and dark colours make round shapes.
++ I gave one method ;; I gave another method
+?+ What do the doves at Pompeii add to what we know?
+= The same famous picture was copied for different buyers, and Hadrian’s copy is finer, so quality showed how rich you were.
++ I said it was a popular picture or copied ;; I compared the quality or the owners
 
 === 4.5
 ? What are tesserae?

@@ -178,6 +178,21 @@ q Who was it traditionally linked with, and when?
 q What does Frontinus think makes a building great?
 q Is Frontinus a fair judge?
 q Discuss: is the Pont du Gard useful, beautiful or a show of power?
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead Le Pont du Gard sous un ciel d'orage depuis le Gardon.jpg | Rolf Kranz | CC BY-SA 4.0 | The Pont du Gard from the river. | 7500x5005
+dot 50 34 | Top row of arches | Small arches, with the water channel running on top of them. They are a finishing line as well as a support, so the eye runs straight across the valley.
+dot 50 45 | Middle row | These arches stand exactly over the ones below, so the weight goes straight down through the piers.
+dot 38 57 | Bottom row | The widest arch crosses the main stream. Fewer piers in the water means less for a flood to push against.
+dot 80 57 | The rock | The end piers stand on bare rock. The builders let the valley do part of the work.
+shot 11 OCC - Gard - Pont Du Gard (2008-09-01 13-50-48).jpg | Johan Allard | CC BY-SA 4.0 | Three rows, one pattern | Big, big, small. The same shape is repeated at two sizes, and that rhythm is most of the beauty. There are no columns and no statues. | Each arch is a ring of wedge-shaped stones, built over a wooden frame. The frame could then be moved along and used again. | Political: Rome can cross anything. It says so in a valley where few people but travellers and workers would see it.
+shot Pont du Gard (17127498948).jpg | maxxub | CC BY-SA 2.0 | The stones that stick out | They look like a mistake, because a smooth wall would be tidier. Nobody cut them off. | They held up the scaffolding and the wooden frames. The big blocks fit together without mortar. | Practical thinking was part of how Romans saw themselves. Usefulness didn’t need to be hidden.
+shot 0 Pont du Gard (7).jpg | Jean-Pol Grandmont | CC BY 4.0 | How big is it? | Find the people and the posts beside the pier. The scale does the work that carving does on a temple. | The road here belongs to a bridge added against the Roman one in the 1740s. The Roman part carried water, with no road for carts. | Political: size makes one town feel part of something much larger than itself.
+shot Nîmes, Castellum Divisorium, Chambre de distribution..JPG | H2k4 | CC BY-SA 3.0 | Where the water went | A plain round basin in Nîmes, at the end of the 50 kilometres. | Water came in through the square opening, and went out to the town through pipes set in the round holes. | Social: clean water, baths and fountains were what being Roman felt like. Somebody also had to decide who got a pipe.
+table Idea ;; Where you can see it ;; How sure are we? || Political: Rome controls nature and distance ;; The size, and the straight line across the valley ;; It is our reading. No inscription says so || Social: a Roman town has running water ;; The basin in Nîmes ;; Fairly sure, because the pipes led into the town || Practical: useful things can be proud ;; Rough stones left sticking out ;; Frontinus says the same about aqueducts in general
+q Pick one feature of the Pont du Gard that is there for engineering, and say what it also does for the eye.
+q Why are the stones that stick out useful evidence?
+
 ## What do modern scholars think? | 10
 > G. Fabre, J.-L. Fiches & J.-L. Paillet | L’aqueduc de Nîmes et le Pont du Gard (1991), in summary | Excavation of the whole aqueduct dates it to the middle of the 1st century CE, not to Agrippa.
 
@@ -207,6 +222,31 @@ q Why does it matter where the statue was found?
 ## Augustus and the Spearbearer | 12
 table Feature ;; Doryphoros ;; Prima Porta || Pose ;; · ;; _Contrapposto, but with an arm raised to speak_ || Clothes ;; · ;; · || Face ;; _Nobody in particular_ ;; · || Message ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead Augustus of Prima Porta.jpg | Justin Benttinen | CC BY-SA 4.0 | Augustus of Prima Porta, Vatican Museums. | 5437x8156
+dot 11 7 | The raised arm | The gesture of a general speaking to his army. It breaks out of the closed shape of a Greek athlete and points at us. (Parts of the hand are modern.)
+dot 58 12 | The face | Calm, smooth and young. It is recognisable by its fringe, and it never got old in any portrait.
+dot 58 31 | The breastplate | Metal copied in marble, tight enough to show ideal muscles underneath, and covered with a story.
+dot 58 47 | The cloak | A general’s cloak, slipped down round the hips, the way gods and heroes wear it.
+dot 40 78 | Cupid on a dolphin | It holds the marble leg up. It is also a family tree, because Cupid is the son of Venus.
+dot 51 89 | Bare feet | Generals wore boots. Heroes and gods went barefoot.
+lead Augusto di Prima Porta, inv. 2290, 03 (cropped).jpg | Sailko | CC BY-SA 3.0 | The breastplate close up. | 1305x1669
+dot 50 10 | The sky god | He spreads the sky like a sheet over everything below.
+dot 23 25 | The sun’s chariot | The sun drives in from the left. A new day is starting.
+dot 40 53 | The Roman | A man in armour, perhaps Mars or a general, holds out his hand. Nobody is fighting.
+dot 72 53 | The Parthian | He has a beard and trousers, and he holds up the standard for us to see.
+dot 56 39 | The standard | Lost by Crassus in 53 BCE, handed back in 20 BCE. This is the centre of the design.
+dot 57 88 | The earth goddess | She lies at the bottom with plenty in her arms. Peace feeds people.
+shot Statue-Augustus-Prima-Porta-thumb.jpg | unknown | CC0 | The face | Large eyes, clear edges, hardly a line on the skin. Compare the wrinkled old men in 4.2. | Fine carving, with the hair in neat flat locks. The fork in the fringe worked like a badge, so copies could be recognised all over the Empire. | Political: a calm young leader who never changes, after a century of civil war.
+shot Doryphoros MAN Napoli Inv6011.jpg | Marie-Lan Nguyen | CC BY 2.5 | Where the pose comes from | The Spearbearer has the same weight on one leg and the same turn of the head. Augustus’ arm is lifted and he has put clothes on. | Contrapposto: one leg carries the weight, so hips and shoulders tilt opposite ways. | Philosophical: the Greeks used balance and proportion to picture a perfect man. Augustus borrows the perfection.
+shot Augusto di pirma porta, inv. 2290, 04.JPG | Sailko | CC BY-SA 3.0 | Cupid and the feet | A chubby baby beside a soldier’s leg. It softens the statue and it makes you ask why he is there. | Marble is weak at the ankles. A bronze would not need the support, which is one reason for thinking that there was a bronze first. | Religious: Venus is the ancestor of the Julian family. The dolphin is her sea animal, and may hint at the sea battle of Actium.
+shot Italy-3090 - Caesar Augustus of Prima Porta (5375512570).jpg | Dennis G. Jarvis | CC BY-SA 2.0 | In colour | A modern copy, painted from traces found on the statue. Red and blue pull your eye to the breastplate and the cloak. | Paint went straight on to the marble. How strong the colours were is still argued about. | It warns us about our own ideas. Pure white marble is a modern taste, not a Roman one.
+shot Augusto - panoramio (1).jpg | Mister No | CC BY 3.0 | Used again | A modern bronze copy, in a street. | Casts and copies made him famous all over again after the statue was found in 1863. | Political: Mussolini put copies like this in Italian cities in the 1930s. The message still worked.
+table Idea ;; Where you can see it ;; How sure are we? || Political: peace through strength ;; The Parthian hands the standard back without a fight ;; Sure. Augustus boasts of it himself || Religious: his family comes from a goddess ;; Cupid, and the bare feet ;; Sure about Cupid. The feet may mean he was dead and made a god || Philosophical: a good ruler is calm and balanced ;; The Greek pose and the smooth face ;; Our reading, but the Greek model is clear
+q Choose one technique and explain how it carries a political message.
+q How do the bare feet and the cloak change the way we see a general?
+
 ## What do modern scholars think? | 12
 > P. Zanker | The Power of Images in the Age of Augustus (1988), in summary | Augustus’ portrait replaced the emotional and individual faces of the late Republic with a calm, ageless one. The new style fitted the new claim that he stood for order and dignity.
 ## Exam step | 13
@@ -228,7 +268,7 @@ q Why did he not want to look like a king?
 ## Peace on the field of war | 1
 p On 4 July 13 BCE Augustus came home from three years in Spain & Gaul. He could have had a triumph. Instead the Senate voted him an altar to Peace. It was finished on 30 January 9 BCE, which happened to be his wife Livia’s birthday (very smooth). And where did they put it? On the Campus Martius, the Field of Mars, where Roman armies had trained for centuries. An altar of peace, on the field of the god of war. The Romans were not subtle.
 p The altar stands on steps inside a marble wall about 11.6 by 10.6 metres, with a doorway front & back. The wall is covered with carving inside and out. Inside there are carved wooden planks, garlands of fruit from every season at once and the skulls of oxen. In other words, somebody has turned the wooden fence and decorations of an ordinary sacrifice into marble, so that it never has to end.
-img commons:Ara Pacis Altar (edited).jpg | Source A: The Ara Pacis Augustae, Rome, 13–9 BCE. Marble.
+img commons:AraPacisFrontside2.jpg | Source A: The Ara Pacis Augustae, Rome, 13–9 BCE. Marble.
 q Why was the altar voted to Augustus?
 q Why was the place chosen a clever one?
 q What is odd about the fruit in the garlands?
@@ -257,6 +297,30 @@ q How is the plant frieze both wild and ordered?
 ## What is each part for? | 3
 table Part ;; What you can see ;; So what? || Garlands and ox skulls ;; · ;; · || Aeneas or Numa ;; · ;; · || Tellus ;; · ;; _Peace brings children and crops_ || Roma ;; · ;; · || Acanthus ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead AraPacisFrontside2.jpg | Rabax63 | CC BY-SA 4.0 | The Ara Pacis in its museum in Rome. | 5772x3736
+dot 59 47 | The doorway | The altar itself is inside. The wall made a holy space, and carving covers it on both faces.
+dot 35 30 | A panel beside the door | Four big panels stand beside the two doorways, with gods and founders on them.
+dot 34 59 | The plant band | It fills the whole lower half, all the way round. Peace has roots.
+dot 9 36 | The long side | Here the people walk. You meet the gods and founders at the doors, and Romans along the sides.
+dot 74 80 | The steps | A priest went up here to the altar, so the building was used and not only looked at.
+lead Ara Pacis — Tellus (?) (edited).jpg | Amphipolis | CC BY-SA 2.0 | The “Tellus” panel. | 4608x3456
+dot 53 25 | The goddess | She is much bigger than the others, and she sits like a mountain. Her thin dress is a Greek way of carving.
+dot 44 42 | The babies | One reaches up to her. Children were government policy in these years.
+dot 17 45 | The lady on the swan | A breeze, with her cloak blown out like a sail. The one on the right rides a sea monster.
+dot 54 76 | The cow and the sheep | Farm animals at rest. Nobody has burnt this farm.
+dot 15 82 | Reeds and water | Land, sea and fresh water are all in one picture.
+shot Ara Pacis — Acanthus Relief (14770820313).jpg | Amphipolis | CC BY-SA 2.0 | The plant that does everything | One big plant at the bottom sends curls up and out, the same on both sides. It is busy and calm at once. | Low relief with sharp undercut edges, so that each curl throws a thin shadow. | Political and religious: under Augustus nature itself is rich and well behaved. This is what a golden age looks like.
+shot Animal details on the Ara Pacis (II).jpg | Institute for the Study of the Ancient World | CC BY 2.0 | Something is hiding in it | A small animal, probably a lizard, climbs over a leaf. You only find it if you slow down. | Carved from the same surface as the leaf, a few centimetres long. | The peace goes down to the smallest creatures. It also rewards the person who looks twice.
+shot Ara Pacis Aeneas-Numa (14727962756).jpg | Amphipolis | CC BY-SA 2.0 | Aeneas or Numa | A bearded man with a covered head stands at a rough stone altar. Two younger attendants bring a pig and a dish. | High relief for the man, low relief for the little temple on the hill behind him. That is how you make distance. | Religious: pietas, doing your duty to the gods. Political: Augustus does the same thing, dressed the same way, round the corner.
+shot Ara Pacis — Roma (14564315448).jpg | Amphipolis | CC BY-SA 2.0 | Most of Roma is missing | Only one part of her is ancient. The rest is a line drawing in the plaster. | The restorers show you what they know (stone) and what they guess (lines). That is honest work. | Political: she sat on captured weapons. The peace next door was won by war.
+shot Ara Pacis Altar (edited).jpg | Manfred Heyde | CC BY-SA 3.0 | The altar inside | A plain table for sacrifice, with curling ends and winged lions. All the noise is on the outside. | Big blocks of marble, many of them modern. The curled ends are ancient and richly carved. | Religious: whatever else it says, this was a place where animals were killed for the gods once a year.
+shot Ara Pacis — Vestal Procession (14564314018).jpg | Amphipolis | CC BY-SA 2.0 | The Vestals | Small figures in a neat row, on the altar itself. They are simpler and stiffer than the family outside. | Low relief, each figure clear of the next, easy to read. | Religious: the yearly sacrifice that the Senate ordered is carved on the thing it was done on.
+table Idea ;; Where you can see it ;; How sure are we? || Religious: Rome is blessed because it does its duty ;; The sacrifice, the Vestals, the ox skulls ;; Sure. The Res Gestae describes the yearly sacrifice || Political: Augustus is a new founder ;; Aeneas or Numa beside the door ;; Sure about the link, not about the name || Political: peace comes from victory ;; Roma on weapons, next to the goddess with babies ;; Likely, but Roma is mostly lost
+q How does the change from high to low relief help the Aeneas or Numa panel?
+q Explain how one plant or animal on the altar carries an idea about Augustus’ rule.
+
 ## What do modern scholars think? | 3
 > P. Rehak | “Aeneas or Numa? Rethinking the Meaning of the Ara Pacis Augustae”, Art Bulletin (2001), in summary | The bearded man is better read as Numa. A peaceful king and a warlike founder then balance each other on the front.
 
@@ -291,6 +355,16 @@ q What is Roman about it?
 ## Two processions | 5
 table Feature ;; Parthenon frieze ;; Ara Pacis || Date ;; _440s–430s BCE_ ;; · || Who is walking? ;; · ;; · || Style ;; · ;; · || Message ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+shot Procession on the Ara Pacis (I).jpg | Institute for the Study of the Ancient World | CC BY 2.0 | Agrippa | He is tall, tired and covered up. The folds of the toga pull your eye up to his face. | Deep folds in front, and faces in the back row only just raised from the stone. That makes a crowd out of a few centimetres. | Political: the general who won Augustus’ battles is shown as a man of religion, without a weapon.
+shot Children on the Ara Pacis.jpg | Institute for the Study of the Ancient World | CC BY 2.0 | Eye level | The children pull at clothes and look up. The adults look over their heads. It is a real family walk. | The children are in the front row, in high relief, with the adults behind them. | Social and political: upper-class Romans should have children, says the law of 18 BCE. Here is how.
+shot Ara Pacis — Imperial Family (14747794781).jpg | Amphipolis | CC BY-SA 2.0 | The family | Heads turn in different directions, so the line never gets boring. The hands and the folds carry the movement from one person to the next. | Two depths of relief and a Greek key pattern below, which keeps the wild plants and the people apart. | Political: a family that will go on. A Republic shouldn’t need one.
+shot Ara Pacis — Side Opposite Augustus (14750647402).jpg | Amphipolis | CC BY-SA 2.0 | The other side | Priests and officials with their attendants. They are calmer and more alike than the family. | The same height of head for everybody, as on Greek friezes. | Political: the Senate and the priests still walk. The old Republic is on show, on the other side of the wall.
+table Idea ;; Where you can see it ;; How sure are we? || Political: one family will keep the peace ;; Children beside the adults ;; Sure that they are the family. Less sure who is who || Religious: the whole state sacrifices together ;; Covered heads, priests, attendants ;; Sure || Philosophical: a good ruler is first among equals ;; Augustus is hardly taller than the rest ;; Likely. He says much the same in the Res Gestae
+q How do the children change the mood of the frieze?
+q What do the priests and senators add to the message?
+
 ## What do modern scholars think? | 6
 > C. B. Rose | “‘Princes’ and Barbarians on the Ara Pacis”, American Journal of Archaeology (1990), in summary | The children in foreign dress are princes from the East and from Gaul. They show a peace that covers the empire.
 > D. E. E. Kleiner | “The Great Friezes of the Ara Pacis Augustae” (1978), in summary | The friezes use Greek models, but the interest in family and children belongs to Augustus’ own programme.
@@ -344,6 +418,29 @@ q What did Domitian get out of this arch?
 ## Real or not? | 10
 table Part of the arch ;; Real event or symbol? ;; Message || Men carrying the menorah ;; · ;; · || Victory crowning Titus ;; _Symbol_ ;; · || Titus on the eagle ;; · ;; · || The inscription ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead Arch Titus, relief Jerusalem treasure, Forum Romanum, Rome, Italy.jpg | Jebulon | CC0 | The spoils panel. | 4009x2774
+dot 42 35 | The menorah | The highest and clearest thing in the panel. Everything leans towards it.
+dot 42 70 | The men who carry it | Laurel wreaths, short tunics, bent knees. You can feel the weight.
+dot 72 47 | The table and the trumpets | Holy objects, shown as loot. The trumpets make a slanting line that pushes the parade along.
+dot 21 28 | A placard | A sign that told the crowd what they were looking at. Any words on it were painted and have gone.
+dot 89 52 | The arch | Carved at an angle, so the front men are already going in and away from us.
+lead Arch Titus, relief triumph, Forum Romanum, Rome, Italy.jpg | Jebulon | CC0 | The chariot panel. | 4063x2606
+dot 72 41 | Titus | Higher than everybody except Victory, who holds a crown over him.
+dot 53 54 | Four horses | They are carved from the side and overlap, one behind the other, to make depth.
+dot 32 45 | The goddess | She leads the horses. She is Roma or Virtus (courage), and nobody in 71 CE could have seen her.
+dot 42 29 | The rods | The lictors’ rods slant across the empty wall behind and make the crowd seem to go on for ever.
+shot Arco di Tito 2 (5753892216).jpg | Son of Groucho | CC BY 2.0 | What is old and what is new | The middle is carved and worn. The sides are plain. | In 1821 Valadier rebuilt the missing sides in a different stone, travertine, without the fine carving, so that nobody would be fooled. | It has had more than one message since: in the Middle Ages it was built into a family’s fortress.
+shot Arch of Titus (1).jpg | Martin Bax | CC BY-SA 4.0 | The inscription | Large, even capitals, spaced to be read from a long way below. | The bronze letters are gone. We read the cuts that they sat in. | Religious and political: the god Titus, son of the god Vespasian. The Senate and People are named first, as if it were all their idea.
+shot ArcoTitoCapComp.jpg | MM | CC BY-SA 4.0 | A Composite capital | Corinthian leaves with Ionic scrolls on top. More is more. | Deep drilling makes black shadows between the leaves. | The Romans take two Greek things and make a grander one. That is a fair picture of the Empire.
+shot Arc titus entablement face est.jpg | Cassius Ahenobarbus | CC BY-SA 4.0 | The little parade | A thin band of small figures and animals above the arch. It is the triumph again, in miniature. | Each figure stands alone against a plain background, so you can read it from the ground. Compare the crowded panels inside. | Religious: the animals are going to be sacrificed. A triumph ended at a temple.
+shot Arch of Titus (2).jpg | Martin Bax | CC BY-SA 4.0 | Look up | Square coffers with a flower in each, all pointing to one panel at the top. | The coffers cut down the weight and the plainness of the vault. | Religious: the pattern leads your eyes to heaven, and guess who is there.
+shot Arc titus relief voute.jpg | Cassius Ahenobarbus | CC BY-SA 4.0 | Titus on the eagle | Seen from underneath, with his face looking over the bird. It is odd, and it is right for where you are standing. | Strong foreshortening. The sculptor thought about the viewer’s neck. | Religious: apotheosis. Political: it is Domitian who needs a god in the family.
+table Idea ;; Where you can see it ;; How sure are we? || Political: Rome rewards victory ;; The spoils and the chariot ;; Sure. Josephus describes the parade || Religious: a good emperor becomes a god ;; The eagle, and the word god in the inscription ;; Sure || What is left out ;; No battle, no fire, no dead ;; Sure. We have to bring that ourselves
+q Explain how one technique makes the spoils panel feel like a real parade.
+q Compare the small frieze outside with the panels inside.
+
 ## What do modern scholars think? | 10
 > F. Wickhoff | Die Wiener Genesis (1895; English as Roman Art, 1900), in summary | The two panels are the high point of an original Roman style that creates the illusion of space, light and air. So Roman art is not a decline from Greek art.
 ## Exam step | 10
@@ -391,6 +488,26 @@ q What was put in the base after 117 CE?
 ## The column as evidence | 13
 table Subject ;; What it can tell us ;; What it leaves out || The army at work ;; · ;; · || Trajan ;; · ;; · || The Dacians ;; _Their clothes and weapons, as Romans saw them_ ;; · || The reasons for the war ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead Trajan's Column cast, Victoria and Albert Museum.jpg | APK | CC BY 4.0 | A plaster cast of the column in London. In Rome you can never stand as close as this. | 2840x3515
+dot 50 61 | Victory | She writes on a shield. She is a full stop between the first war and the second.
+dot 86 61 | Trophies | Enemy armour hung on a post, on both sides of her.
+dot 50 51 | The edge of the band | A thin rocky line is all that keeps one turn from the next.
+dot 50 21 | A window | A slit that lets light on to the staircase. The sculptors carved round it, and most people never notice.
+dot 52 38 | The next turn | Another year and other people, straight above her. You could read upwards as well as round.
+shot Trajan's Column cast entrance, Victoria and Albert Museum.jpg | APK | CC BY 4.0 | The door | Two flying Victories hold up the inscription. Below them is a heap of Dacian armour. | The base is carved in low relief like a tapestry. The door leads to the stairs and to the room where the ashes were. | Political: the words talk about a hill. The pictures talk about war. Read both.
+shot 01 colonna traiana da est 01.jpg | Matthias Kabel | CC BY-SA 3.0 | The first turns, in Rome | The story starts with the river and quiet work. No enemy in sight. | Low relief keeps the outline of the shaft straight. The wreath at the bottom is carved like a giant laurel ring. | Political: war begins with order and planning, and only later with killing.
+shot Engineering corps traian s column river crossing.jpg | Cristian Chirita | CC BY-SA 3.0 | Crossing the Danube | The soldiers are packed shoulder to shoulder, and their shields and standards make a rhythm like a march. | The boats are far too small for the men. Size shows what matters, not what is true. | Political: the army crosses the edge of the Roman world as calmly as crossing a road.
+shot Trajan's Column - NMR - panel 014 A.jpg | Joe Mabel | Public domain | Building | Everybody is busy, and nobody is posing. The eye goes round the wall with the workers. | The wall is seen from above and the men from the side, so you can follow both. A cast in Bucharest. | Philosophical: work and discipline are Roman virtues. The soldiers bring walls as well as swords.
+shot Trajan's Column - NMR - panel 057 A.jpg | Joe Mabel | Public domain | The tortoise | Shields lock into a roof. It is one hard shape made of many men, against loose figures on the wall above. | The shields are cut as clean flat planes. Even from a distance you know what it is. | Political: Rome wins because Romans act together.
+shot Trajan's Column - NMR - panel 116 C.jpg | Joe Mabel | Public domain | The death of Decebalus | He kneels under a tree with a curved knife, while horsemen lean in over him. All the lines point at him. | The tree closes the scene, like a curtain. | Political: the enemy king is brave, and he is alone. Rome would rather have had him alive for the triumph.
+shot Trajan's Column cast detail, Victoria and Albert Museum.jpg | APK | CC BY 4.0 | A trophy and a crowd | Empty armour stands as tall as the living men beside it. | The patterns on the shields are cut very finely, on a part that nobody in Rome could see from the ground. | Religious: a trophy was an offering to the gods for victory.
+shot Plaster casts of Trajan's Column in the Victoria and Albert Museum.jpg | APK | CC BY 4.0 | Too tall for the room | The cast is in two pieces, because no ceiling is high enough. Now you can see how tall it is. | Made in the 1860s and 70s. Casts like this keep details that the weather has since worn away in Rome. | It has been useful to other rulers. Napoleon had a column like it made for Paris.
+table Idea ;; Where you can see it ;; How sure are we? || Political: an emperor works with his army ;; Trajan speaks and sacrifices, and he doesn’t fight ;; Sure. It happens again and again || Philosophical: discipline beats rage ;; Building scenes, the tortoise ;; Our reading, but it fits Roman ideas about soldiers || Religious: the gods are on our side ;; Sacrifices, Victory, the river god watching ;; Sure
+q How does the artist show Roman discipline in the tortoise scene?
+q Choose a place where the artist “cheats” with size or viewpoint. Why is it useful?
+
 ## What do modern scholars think? | 14
 > P. J. E. Davies | “The Politics of Perpetuation”, American Journal of Archaeology (1997), in summary | The spiral makes viewers walk round the column, as mourners walked round a tomb. Its design keeps the memory of Trajan alive.
 > P. Veyne | on Trajan’s Column (1988), in summary | The reliefs were there as a display of the emperor’s glory, whether anybody could follow them or not.
@@ -432,6 +549,27 @@ q What is clever about “inspired by the divine”?
 ## Who made what? | 17
 table Part ;; Made in the time of ;; Style ;; Why it helps Constantine || Dacian prisoners ;; _Trajan_ ;; · ;; · || Roundels ;; · ;; · ;; · || Tall upper panels ;; · ;; · ;; · || Long narrow frieze ;; · ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead Arch of Constantine (Rome) 4.jpg | Wilfredo Rodríguez | CC0 | The Arch of Constantine, dedicated in 315 CE. | 8111x7090
+dot 13 20 | A Dacian prisoner | Made for Trajan, two centuries earlier.
+dot 23 19 | Panels of Marcus Aurelius | From a monument of about 176–180 CE.
+dot 51 18 | The inscription | New, and on both sides of the arch.
+dot 24 49 | The round reliefs | Hadrian hunting and sacrificing.
+dot 24 56 | The narrow band | New work, made for Constantine.
+shot Hadrianic roundels and Constantinian frieze on the Arch of Constantine, Rome.jpg | Wilfredo Rodríguez | CC0 | Two centuries in one photo | Above, a few relaxed figures with air round them. Below, a tight row of short people with big heads. Look from one to the other for a full minute. | The old marble is carved deeply and softly. The new band is cut with straight drilled lines, on a flat ground. The purple stone is porphyry. | Political: the emperor’s heads on the old pieces were recut, so Constantine takes over Hadrian’s hunting and his good name.
+shot Images from Roma Project 14 (cropped to focus on Liberalitas).jpg= | Wilfredo Rodríguez | CC0 | Handing out money | Constantine sits in the exact middle and faces us. (His head is lost.) Officials do the counting in little boxes above, and the people reach up from below. | Everybody is turned towards him and the same size as his neighbour. It is a diagram of power. | Political: everything comes from one man. It is worth asking if the style is a failure or a choice.
+shot Constantinian frieze, North east, Oratio.jpg= | David Castor | CC0 | The speech | He stands on the platform in the Forum, in the centre again. Statues of Hadrian and Marcus Aurelius sit at the ends. | The buildings behind are flat labels. You could still recognise the real ones, and that was their job. | Political: a new emperor speaks from the old place, between two good emperors.
+shot Marcus Aurelius relief, Liberalitas, Clementia.jpg | David Castor | CC0 | Marcus Aurelius’ panels | The emperor sits high up and gives money (left) and meets beaten enemies (right). He is seen from the side and people crowd in. | High relief with real space behind the figures and standards that fill the sky. | Philosophical: generosity and mercy are what a good ruler does. Marcus wrote a book of philosophy, so these were good virtues to borrow.
+shot Dacian Constantine Arch IMG 6697.jpg | Cristian Chirita | CC BY-SA 3.0 | The prisoner | Hands crossed, head bent, in heavy trousers and a cloak. He is sad and he has dignity. | Carved in the round in coloured marble. Several heads are modern, from the 1730s. | Political: Constantine beat another Roman, which is awkward. Foreign prisoners are much easier to show.
+shot Arch of Constantine (48413059702).jpg | Gary Todd | Public domain | To the Liberator of the City | A wild cavalry fight, under calm capital letters. | The battle was cut out of a long frieze of Trajan’s, and Trajan’s face was changed. | Political: one Roman army had just beaten another one. The word liberator tidies that up.
+shot 0 Arc de Constantin - Côté est.JPG | Jean-Pol Grandmont | CC BY 4.0 | The rising sun | The round relief on the east end is new. The sun god drives his chariot up out of the sea, on the side where the sun comes up. | Made in 315 to go with Hadrian’s round reliefs. It is flatter and stiffer than they are. | Religious: this emperor is famous for turning to Christianity, and here is the sun god. Be careful before you call this a Christian arch.
+shot Arch of Constantine, Inscription on South side, Rome (8130462845).jpg | Carole Raddato | CC BY-SA 2.0 | The words | Big clear capitals across the top, with a prisoner at each end. | Bronze letters once filled the cuts. | Religious: he won “by the prompting of the divinity”. Which divinity? It lets a Christian and a pagan both nod.
+shot Arch of Constantine, South face, Rome (8130464285), spandrel.jpg | Carole Raddato | CC BY-SA 2.0 | A flying Victory | She carries a trophy into the corner over the arch, just as on the Arch of Titus. | New in 315. The wing feathers and the folds are cut as rows of lines. | Political: tradition. An arch had to have her, or it wouldn’t look like an arch.
+table Idea ;; Where you can see it ;; How sure are we? || Political: he belongs with the good emperors ;; Trajan, Hadrian and Marcus with new faces ;; Very likely. Saving time and marble is another reason || Political: one man is the centre of everything ;; He faces us in the middle of the new band ;; Sure about the design || Religious: a god helped him, and we won’t say which ;; “The divinity”, and the sun god on the east end ;; Sure about the words. The meaning is argued about
+q Compare the round reliefs with the band below. Give two differences in how they are made.
+q Could the new style be a choice and not a failure?
+
 ## What do modern scholars think? | 17
 > J. Elsner | “From the Culture of Spolia to the Cult of Relics” (2000), in summary | Reusing old pieces was a choice with a meaning of its own. It let old and new comment on each other, and later Christians treated holy relics in a similar way.
 > E. Kitzinger | Byzantine Art in the Making (1977), in summary | The clash between the old reliefs and the new frieze is violent. The new style was not only a loss of skill, because it came from another tradition with its own rules.
@@ -454,7 +592,7 @@ q Where does Constantine stand in the speech scene?
 ## The square house that isn’t square | 1
 p We are back in Nîmes, where the aqueduct went. Maison Carrée means “square house”. It is about 26 metres long and 13.5 wide, so it isn’t square (carré once meant anything with right angles). It is one of the best preserved Roman temples anywhere, mostly because people never stopped using it. It has been a church, a stable, a town hall, a museum & a cinema.
 p It stands on a podium nearly three metres high. There is a staircase at the front, a deep porch with ten free-standing Corinthian columns, and behind that the cella, which is as wide as the porch. The columns seem to carry on all the way round, but walk down the side and you will see that they are engaged, half stuck in the wall. The Greek look, for the price of ten real columns.
-img commons:Maison carree front.jpg | Source A: The Maison Carrée, Nîmes, France, dedicated about 4–7 CE.
+img commons:Maison Carree in Nimes (4).jpg | Source A: The Maison Carrée, Nîmes, France, dedicated about 4–7 CE.
 q Why has it survived so well?
 q Which parts are typically Roman?
 q Why might the builders use engaged columns?
@@ -472,6 +610,24 @@ q What building did Jefferson model on it?
 ## Greek or Roman? | 2
 table Feature of the Maison Carrée ;; Greek, Roman or both? ;; So what? || Corinthian columns ;; · ;; · || High podium ;; _Roman_ ;; · || Engaged columns ;; · ;; · || Pediment ;; · ;; · || Inscription ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead Maison Carree in Nimes (4).jpg | Krzysztof Golik | CC BY-SA 4.0 | The Maison Carrée from the side. | 5347x3807
+dot 42 73 | The podium | A high base. It lifts the god, and the people who paid, above the street.
+dot 65 49 | The deep porch | Free columns with shadow behind them. This is the only side that asks you in.
+dot 23 52 | Engaged columns | Half columns that belong to the wall. They keep the rhythm going round the corner.
+dot 69 26 | The pediment | Empty now. The outline alone says temple.
+shot Plan of the Maison Carrée at Nîmes.jpg | R. Phené Spiers | Public domain | The plan | Steps, porch, room: everything lies on one line, facing one way. | Black dots are free columns. Bumps on the wall are engaged ones. The room is as wide as the porch. | Religious: the ceremony happened in front, at the bottom of the steps, so the front is what counts.
+shot Maison Carree in Nimes (1).jpg | Krzysztof Golik | CC BY-SA 4.0 | The back corner | From here it is nearly a wall with a pattern on it. Light and shade between the columns save it from being dull. | The half columns are built in the same courses of stone as the wall. | Greek dress on a Roman body. It is a good two-word argument about Roman architecture.
+shot Maison Carree in Nimes (7).jpg | Krzysztof Golik | CC BY-SA 4.0 | The leaf frieze | One curling stem runs round the building, with a different flower in every curl. | Low relief with crisp edges, close to the lower part of the Ara Pacis. | Political: the picture language of Augustus’ peace, used by a town a long way from Rome.
+shot Nîmes (30) Maison Carrée 03.JPG* | GO69 | CC BY-SA 3.0 | A Corinthian capital | Two rows of acanthus leaves, then small scrolls under the corners. It looks as if it were growing. | Drilled and undercut, so that it still reads from the ground. | Augustus’ builders liked this order best, and it became the normal Roman one.
+shot Maison Carree in Nimes (9).jpg | Krzysztof Golik | CC BY-SA 4.0 | The roof edge | A lion’s head, a key pattern and rows of eggs and leaves. Each band is quiet, and together they are rich. | The lions’ heads sit where rainwater ran off the roof. Useful things get decorated. | It has the same finish as a temple in Rome. Nobody here wants to look provincial.
+shot Acta Eruditorum - I iscrizioni, 1760 – BEIC 13444805.jpg | Acta Eruditorum, 1760 | Public domain | Reading the holes | At the top are the nail holes, and at the bottom the letters that fit them. | Bronze letters were held on by pins. Each letter leaves its own pattern of holes. | Political: the names of the two young princes were the first thing a visitor read.
+shot Virginia State Capitol, exterior.jpg* | Mrssisaithong | CC BY-SA 3.0 | In America | A Roman temple for a parliament, designed with Jefferson. The wings at the sides are later. | He changed the Corinthian capitals to Ionic ones, which were easier to carve. | Political: a new republic dresses as an old one. (The model was built for an emperor’s family. Oops.)
+table Idea ;; Where you can see it ;; How sure are we? || Political: loyalty to Augustus’ family ;; The inscription, and the leaf frieze ;; Sure, if Séguier’s reading of the holes is right || Religious: the imperial cult ;; A temple for two dead princes ;; Likely || Social: being Roman helps your career ;; Local people paid for a Roman design ;; Our reading. No name of a local patron survives on it
+q How does the plan show that this temple is Roman?
+q How could a leaf pattern be political?
+
 ## What do modern scholars think? | 3
 > R. Amy & P. Gros | La Maison Carrée de Nîmes (1979), in summary | The carving is so close to work in Rome that the craftsmen must have known Augustus’ new buildings there.
 > J. C. Anderson Jr. | “Anachronism in the Roman Architecture of Gaul” (2001), in summary | Not everybody agrees with the date. Anderson argues from the proportions and measurements that the building we see is from the 2nd century CE.
@@ -517,6 +673,26 @@ q Dio lived only about a century after Hadrian. What does his guess tell us?
 ## The mistake? | 6
 p Look up at the brick block behind the porch, and there is a second, higher triangle that doesn’t join on to anything. One idea is that the porch was meant to be taller, with columns 50 Roman feet high instead of 40. Perhaps the bigger stones never arrived from Egypt, and the builders had to manage. If that is right, then the most perfect building in Rome has a front that is a bit too short, and somebody had a very bad week.
 q What is the evidence that the porch may be a compromise?
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead 20160422 068 Roma - Pantheon (26076881914).jpg | Sjaak Kempe | CC BY 2.0 | Inside the Pantheon. | 3888x5184
+dot 54 13 | The oculus | Nearly nine metres across. It is the only light, and it moves the sun round the room.
+dot 50 41 | The coffers | Five rings that shrink as they go up. The dome looks higher than it is.
+dot 56 72 | The main niche | It faces the door, so a circle still has a front. The church altar is here now.
+dot 23 82 | Columns in front of niches | They break up the thick wall and hide how much weight it carries.
+dot 22 64 | The upper wall | Most of this level was redone in the 1740s. Even here you have to ask what is ancient.
+shot 2024 Pantheon Rome 04 2024 1318.jpg | Mariordo | CC BY-SA 4.0 | Three shapes | A porch, a block and a drum. From here they look like three buildings that met by accident. | The drum was brick and concrete with arches inside the wall. You can see them from the side streets. | A Greek face with a Roman machine behind it.
+shot Dehio 1 Pantheon Floor plan.jpg | Dehio and von Bezold | Public domain | The plan | A circle joined to a rectangle. Every black part is holding something up. | The wall is six metres thick, but hollowed out by niches so that the weight goes to eight big piers. | Philosophical: circle and sphere were the perfect shapes, and the shape of the heavens.
+shot Agrippa inscription on the frieze of the Pantheon, Rome.jpg | Wilfredo Rodríguez | CC0 | M. Agrippa | Plain capitals, big enough to read from right across the square. | Bronze letters again. These ones are modern, set in the old cuts. | Political: Hadrian signs with another man’s name. That is modesty that wants to be noticed.
+shot 20160422 096 Roma - Pantheon (26409308990).jpg | Sjaak Kempe | CC BY 2.0 | The columns | Smooth, grey and enormous. You feel small before you get inside. | Each shaft is one piece of granite. It came down the Nile, over the sea and up the Tiber. | Political: only somebody who controls Egypt can have these.
+shot Pantheon (Rome) E 6.jpg | WKnight94 | CC BY-SA 3.0 | The join | The porch meets the block behind it, and the lines don’t quite agree. | It is evidence for the idea that the porch was meant to be taller. | Even emperors have deliveries that don’t arrive.
+shot Pantheon interior 02.jpg | Macrons | CC BY-SA 4.0 | The room | Two calm levels of coloured marble, then the plain dome. Everything heavy looks light. | Thin sheets of marble cover brick and concrete. The columns do less work than they seem to. | Religious: niches all round, no god more important than the next, perhaps.
+shot Pantheon Floor 2 (14646912788).jpg | Daryl Mitchell | CC BY-SA 2.0 | The floor | Circles and squares again, as on the plan and in the coffers. | Slabs cut to shape (opus sectile). The floor rises a little in the middle, so the rain runs to the drains. | Political: yellow from Tunisia, purple from Egypt, white and purple from Turkey. You are walking on a map.
+shot The Pantheon dome, Rome (Ank Kumar) 01.jpg | Ank Kumar | CC BY-SA 4.0 | Straight up | Rings inside rings. It could be an eye, a sun or a sky. | The top is thinner and made with pumice. The hole takes away the heaviest part. | Religious and philosophical: Dio thought that it looked like the heavens. The emperor sat underneath.
+table Idea ;; Where you can see it ;; How sure are we? || Philosophical: the world is one perfect whole ;; The sphere that fits inside ;; The measurements are sure. The meaning is our reading, and Dio’s guess || Political: Rome owns the world ;; Marble and granite from many provinces ;; Sure where the stones came from || Political: a modest emperor ;; Agrippa’s name ;; Likely. A writer of his Life says that he did this often
+q How do the coffers work as engineering and as art?
+q Which feature best shows a philosophical idea? Explain.
+
 ## What do modern scholars think? | 6
 > M. Wilson Jones | Principles of Roman Architecture (2000), in summary | The awkward join between porch and drum makes sense if taller columns were planned and could not be delivered.
 > W. L. MacDonald | The Pantheon: Design, Meaning, and Progeny (1976), in summary | The building is a picture of the Roman world. It is one unbroken space that brings together the gods, the emperor and the Empire.
@@ -554,6 +730,29 @@ q What is wrong with saying that Rome “civilised” the East?
 ## Three temples | 9
 table Question ;; Maison Carrée ;; Pantheon ;; Baalbek || Where and when? ;; · ;; · ;; · || Shape ;; _Rectangle, engaged columns_ ;; · ;; · || How do you move? ;; · ;; · ;; · || What does it show off? ;; · ;; · ;; _Size and carving_
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead Temple of Bacchus in Baalbek, interior (North and West wall).jpg | Radosław Botev | CC BY 3.0 PL | Inside the cella. | 4000x3000
+dot 30 83 | The steps to the adyton | A second staircase, indoors. The god lived on a stage.
+dot 70 38 | Giant half columns | They run the full height of the wall and make it look carved out of a cliff.
+dot 77 52 | Lower niches, round tops | Meant for statues. Now they are pools of shadow.
+dot 75 26 | Upper niches, pointed tops | Not much is left of the frames in this photo. The change of shape stopped the wall from repeating itself.
+lead Lebanon, Baalbek, Temple of Bacchus 2.jpg | Vyacheslav Argenberg | CC BY 4.0 | The outside. | 4000x3000
+dot 55 78 | The podium | High and plain. The Roman part.
+dot 55 45 | Free columns all round | The more Greek part. They stand far enough from the wall to walk behind them.
+dot 45 19 | The band above the columns | Every line of it is carved.
+shot Baalbek by Puchstein.png | after Puchstein | Public domain | The plan of the whole site | The big temple has a six-sided court and a huge square one in front of it. The Temple of Bacchus is the small one on the left. | You walk along one straight line through bigger and bigger spaces. | Religious: courts for crowds suit eastern temples more than Italian ones.
+shot Temple of Bacchus, Baalbek (بعلبك), Lebanon–Interior looking west–PHBZ024 2016 3123–Dumbarton Oaks.jpg | Frank Kidner | CC BY-SA 4.0 | Walking in | The floor is empty, the walls are full, and the steps are waiting at the end. | The roof had to cross the whole width in one jump, with no columns in the way. | Religious: everything pulls you to the god, and then the steps stop you.
+shot Lebanon, Baalbek, Roman columns with Corinthian capitals ornamenting the Temple of Jupiter.jpg | Vyacheslav Argenberg | CC BY 4.0 | The wall close up | Fluted half columns, then an arch, then a triangle. The surface moves in and out like a stage set. | Carved from the same big blocks as the wall. (The photographer’s title says Jupiter, but this is the Temple of Bacchus.) | This is the taste that people call Roman baroque: feeling first, rules second.
+shot Temple of Bacchus, Baalbek (بعلبك), Lebanon–North colonnade, detail of ceiling–PHBZ024 2016 3093–Dumbarton Oaks.jpg | Frank Kidner | CC BY-SA 4.0 | The ceiling outside | Six-sided frames with a figure in each, tied together with carved ribbon. | These are solid stone slabs, laid across from the columns to the wall, and carved on the underside. | Religious: a whole company of gods and heroes, over the heads of people walking by.
+shot The Temple of Bacchus at Baalbek (X) (5491787553).jpg | Institute for the Study of the Ancient World | CC BY 2.0 | A piece of it, fallen | A goddess in her frame, badly damaged. Close up you see how deep she is carved. | Drilled leaf patterns fill the borders. Up on the ceiling they were dots of light and dark. | We don’t know for sure who many of them are. A good answer can say that.
+shot Baalbek - eagle on the entry keystone.jpg | Eusebius | CC BY 3.0 | The eagle over the door | It spreads right over your head, on the underside of the lintel. | You only see it if you stop on the threshold and look up. The sculptor chose the moment. | Religious: the eagle is the bird of Jupiter, and of the sky god that local people worshipped before the Romans came.
+shot Balbek. La porte du temple de Jupiter avant le pilier - Bonfils. LCCN2004668103.jpg | Maison Bonfils | Public domain | A photo from the 1800s | The middle stone of the lintel has slipped and is hanging there. The earthquake of 1759 did that. | A flat lintel in three pieces, held like an arch by the wedge in the middle. | Old photos are evidence too. The stone was propped up later, and then put back.
+shot Lebanon, Baalbek, Temple of Jupiter in Baalbek.jpg | Vyacheslav Argenberg | CC BY 4.0 | The big neighbour | Six columns of the Temple of Jupiter, about 20 metres tall. Now “small” makes sense. | Each column is three drums of stone, joined with metal pins. | Political and religious: a local storm god gets one of the biggest temples in the Roman world.
+table Idea ;; Where you can see it ;; How sure are we? || Religious: a god should be hard to reach ;; Two staircases and a raised adyton ;; Fairly sure. Syrian temples are like this || Political: this city is rich and Roman ;; The size, and the Roman podium ;; Likely. No inscription tells us who paid || Taste: more is better ;; The door, the ceiling and the niches ;; We can see it. What people felt is a guess
+q How does the inside of the temple make you feel the importance of the god?
+q What does the old photograph add to our evidence?
+
 ## What do modern scholars think? | 10
 > M. Lyttelton | Baroque Architecture in Classical Antiquity (1974), in summary | Buildings like this one break up the classical rules on purpose, for drama. She compares them with European baroque.
 ## Exam step | 10
@@ -590,6 +789,25 @@ q How did the seating show social class?
 ## What did everyone get? | 12
 table Who? ;; What they gave ;; What they got || Annobal Rufus ;; _Money_ ;; · || The people of Lepcis ;; · ;; · || Augustus ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead Leptis Magna Theatre.jpg | Daviegunn | Public domain | The theatre from the top row. | 3447x2277
+dot 47 40 | The stage wall | Three curves of columns. It was once closed and much higher, so you couldn’t see the sea.
+dot 51 57 | The stage | Low and long. Actors came in through the doors behind.
+dot 50 70 | The orchestra | A half circle, with places for the important people.
+dot 53 81 | The low wall | It keeps the important people apart from everybody else.
+dot 13 67 | The seats | Wedges and curved rows. The shape sorts people and helps them to hear.
+shot Inscription Theatre Leptis Magna Libya.JPG | Papageizichta | CC BY-SA 3.0 | Annobal’s inscription | Right over an entrance, in a neat frame. You had to walk under his name to get in. | The Latin letters are deep and even. The Punic is cut underneath. | Political: he says “I am loyal” and “I am one of you” in the same place.
+shot Theatre Leptis Magna 02.JPG | SashaCoachman | CC BY-SA 3.0 | A side entrance | A dark tunnel beside bright seats. You come out into the noise. | The passage runs under the seats at the side of the stage. It joins the seats to the stage building, which Greek theatres don’t do. | Social: different doors for different people.
+shot Theatre 2 (Leptis Magna).jpg | slsphotolibrary | CC BY-SA 2.0 | The back | Tall, plain and serious. All the show is inside. | The upper seats are held up by walls and vaults. Only the lower ones use the slope of the ground. | Political: from the street it looks like a public building of the first importance. It was.
+shot Leptar.jpg* | Yelles | CC BY-SA 3.0 | Looking the other way | The actors’ view, with the visitors for scale. The columns along the top belong to the walk and the little temple there. | Stone seats on a slope below, built up behind. | Religious: Ceres, with a look of Livia, watched the actors from the top.
+shot Leptis Magna scène du theatre.jpg | Ursus | CC BY-SA 4.0 | On the stage | A statue still stands there, one of the twins Castor and Pollux. | Marble columns were added in the 2nd century. The first stage wall was plainer. | Religious: a theatre belonged to the gods as well as to the actors.
+shot Leptis Magna (72) (8288881469).jpg | Joe Pyrek | CC BY-SA 2.0 | The columns | They stand in groups, some forward and some back, so that light and shadow change all day. | Shafts and capitals from different quarries. Many were put back up in the 20th century. | The city keeps up with fashion. A theatre was never finished, as long as somebody wanted to be thanked.
+shot The Theatre of Leptis Magna.jpg | Aymen Aiblu | CC BY-SA 4.0 | From the side | Now you can see how close the stage and the seats are. Nobody was far from the action. | One building with one shape. In Greece the stage and the seats were separate. | Social: the whole city in one room, in order.
+table Idea ;; Where you can see it ;; How sure are we? || Political: loyalty to Augustus ;; The first words of the inscription ;; Sure. It names him || Social: everyone has a place ;; Front seats, low wall, upper rows ;; Sure. Laws about seating existed in Rome || Local pride: Punic and Roman together ;; Two languages, two kinds of title ;; Sure
+q How does the shape of the theatre show social class?
+q Why does it matter that the inscription is over the entrance?
+
 ## What do modern scholars think? | 13
 > D. J. Mattingly | Imperialism, Power, and Identity (2011), in summary | People in Africa did not simply copy Rome. Rich families used Latin, Punic and Roman buildings together to make a place for themselves in the Empire.
 ## Exam step | 13
@@ -636,6 +854,26 @@ q Why might an emperor want 50,000 people in one place?
 ## Form and function | 16
 table Feature ;; Practical function ;; Message || 80 entrances ;; · ;; · || Seating by class ;; · ;; _Everybody has a place_ || Three orders ;; · ;; · || Site of Nero’s lake ;; · ;; · || Hypogeum ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead Colosseum-Rome-May-2009.jpg | Acediscovery | CC BY 4.0 | The upper part of the Colosseum. The ground floor is below the photo. | 3264x2346
+dot 60 83 | Second storey | Half columns in the Ionic order. The ground floor has the plainer Tuscan or Doric kind.
+dot 60 53 | Third storey | Corinthian, the lightest looking. Heavy at the bottom, light at the top.
+dot 37 30 | The top | A plain wall with flat pilasters and small windows. It closes the shape.
+dot 65 13 | Sockets at the top | They held wooden masts for the awning that kept off the sun.
+dot 84 54 | Half columns | They hold up nothing. The arches do the work, and the columns give it Greek manners.
+shot A dictionary of Greek and Roman antiquities.. (1849) (14595511648).jpg | W. Smith, 1849 | No known restrictions | The plan | An oval with rings and spokes. Each quarter of the drawing shows a different floor. | Ring corridors and radiating stairs carry the seats and move the crowd. | Political: a machine for bringing the whole of Rome together in front of the emperor.
+shot Colosseum-profile-english.png | unknown | Public domain | Who sat where | The nearer to the arena, the more you mattered. Women and the poor were at the top. | The seats lean on vaults that get higher towards the outside. | Social: Roman society, drawn in stone, with everybody able to see where they belonged.
+shot 0 Colosseum - Rome 111001 (5).JPG | Jean-Pol Grandmont | CC BY-SA 3.0 | A corridor | One arch after another, like two mirrors. It is beautiful, and it was a way to the toilet. | Travertine piers with a concrete vault above. It is strong, quick to build, and it can’t burn. | Practical: the same idea as an aqueduct, bent round into a ring.
+shot Colosseum-Entrance LII.jpg | WarpFlyght | CC BY-SA 3.0 | Entrance LII | The number 52 is still over the arch. | Seventy-six numbered entrances matched the crowd’s tickets. | Social: order. Free entry, but not free choice.
+shot Rome - Colosseum, interior overview.jpg | SRP1998 | CC BY 4.0 | Inside | The marble seats have gone, so you see the bones: brick, concrete and tufa. | Travertine where the weight is, lighter material higher up, as in the Pantheon. | The best marble was burnt for lime or used in churches and palaces. Survival is part of the story.
+shot Hypogeum of the Colosseum seen from above, Rome.jpg | Wilfredo Rodríguez | CC0 | Under the floor | A maze of walls in curves and straight lines. Nobody was supposed to see it. | Lifts and trapdoors brought up animals and scenery. Most of it was put in under Domitian. | Political: the emperor makes a forest or a lion appear out of nothing. The people and animals down here paid for that surprise.
+shot Colosseum Ses Titus 80AD.JPG | Rc 13 | CC BY-SA 3.0 | On a coin | A coin of Titus from 80 CE. You see the outside and the crowd inside at once. | The engraver tips the building towards us, as on Trajan’s Column. | Political: people who never went to Rome could hold it in their hand.
+shot Foto aerea del Colosseo.jpg | Aeroshot.it | CC BY-SA 4.0 | From the air | Half of the outer ring has fallen, so the building draws its own cross-section. | Earthquakes brought down the south side, which stands on softer ground. | Even broken, it stands for Rome. That is a success for the people who paid for it.
+table Idea ;; Where you can see it ;; How sure are we? || Political: the Flavians give Rome back to the people ;; The place, on top of Nero’s lake ;; Sure. Martial says it || Social: everyone in the right place ;; Seating and numbered entrances ;; Sure || Political: power over nature and life ;; The hypogeum, and the beasts from the provinces ;; Sure about the shows. How the crowd felt is harder to know
+q Explain how one technique made it possible to hold so many people.
+q What does the coin tell us about Titus’ aims?
+
 ## What do modern scholars think? | 16
 > K. Hopkins & M. Beard | The Colosseum (2005), in summary | The arena was where the emperor and the people came face to face, so it was political. They also warn that many famous “facts” about the shows are guesses.
 > K. Welch | The Roman Amphitheatre (2007), in summary | The building was an answer to Nero. Its mix of plain strength and Greek orders gave the Flavians a respectable Roman image.
@@ -674,6 +912,22 @@ q What limits does Source B have for Lepcis?
 ## Public buildings, public lessons | 20
 table Building ;; Who paid? ;; Who came? ;; What did they learn about Rome? || Theatre ;; · ;; · ;; · || Colosseum ;; · ;; · ;; · || Baths ;; · ;; · ;; _Rome means comfort_
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead Leptis Magna. Thermen Plattegrond, GD004583.jpg | University of Leuven | Public domain | The plan of the baths, on an old glass slide. | 3732x3197 | letters
+dot 63 40 | The pool | Open air, with columns on three sides. This is where you came in.
+dot 48 40 | The cold room | The biggest room, with a plunge pool at each end.
+dot 36 40 | The warm room | You passed through it on the way to the heat.
+dot 26 40 | The hot room | It sticks out on the south side, where the sun is.
+dot 40 20 | Side rooms | Whatever is on this side is on the other side too.
+shot Leptis 20021.jpg* | Yelles | CC BY-SA 3.0 | The pool | Columns round the edge and sky in the water. In a dry country that is a show in itself. | Steps and a lining of marble. The water came by aqueduct. | Political: water you can waste is power.
+shot ETH-BIB-Leptis magna, grosses Thermen-Bassin-Dia 247-04288.tif | Leo Wehrli | CC BY-SA 4.0 | The pool, on an old slide | A black and white photo, coloured by hand by Margrit Wehrli-Frey. | The big vaults behind have fallen, and only the piers are left. | The colours are her choice. Ask of every picture who made it, and what they added.
+shot Leptis Magna - Latrinen in den hadrianischen Thermen.jpg | Franzfoto | CC BY-SA 3.0 | The toilets | A marble bench round the walls, with places side by side. No doors. | Running water in the channel underneath took everything away. | Social: Romans did in company what we do alone. It was still a room to be proud of.
+shot Latrines Leptis Magna.JPG | SashaCoachman | CC BY-SA 3.0 | The same room, wider | A square of seats round an open floor. Somebody designed this as carefully as a temple court. | You can see the deep drain where the seat has gone. | Social: comfort and clean marble for everybody who came. That was the promise of the Empire.
+table Idea ;; Where you can see it ;; How sure are we? || Political: a city in Africa has what Rome has ;; The matching plan ;; Sure. It copies the great baths of Rome || Social: washing is something you do together ;; Shared pools and shared toilets ;; Sure || Philosophical: a healthy mind in a healthy body ;; Exercise, bathing and talk in one place ;; A Roman saying from Juvenal. We are applying it here
+q How does the plan guide people through the building?
+q What do the marble toilets tell us about Roman values?
+
 ## What do modern scholars think? | 20
 > F. Yegül | Baths and Bathing in Classical Antiquity (1992), in summary | Going to the baths was one of the main habits that people across the Empire shared. Bathing was a way of being Roman.
 ## Exam step | 20
@@ -722,6 +976,36 @@ q Who learned from the Piazza d’Oro later?
 ## The villa and the man | 3
 table Part of the villa ;; Main feature ;; What it says about Hadrian || Island Villa ;; · ;; · || Canopus ;; · ;; · || Poikile ;; · ;; _Loves Athens_ || Piazza d’Oro ;; · ;; · || Underground roads ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead Villa-Hadriana-map.jpg* | Ursus | Public domain | A simple plan of the villa (north is on the left). The printed numbers are the plan’s own. Ours are the letters. | 812x609 | letters
+dot 22 71 | The Poikile | A long pool in a walled garden, for walking.
+dot 15 50 | The Island Villa | A circle, at the place where several lines meet.
+dot 37 17 | The Piazza d’Oro | A court with curving halls, away from the busy part.
+dot 49 53 | The baths | A small set and a large one, side by side.
+dot 68 55 | The Canopus | It lies in a little valley of its own.
+dot 80 50 | The “Serapeum” | The dining room at the end of the water.
+shot Model of Hadrian's Villa showing the Pecile and the Hundred Chambers (14758116387).jpg | Carole Raddato | CC BY-SA 2.0 | The Poikile, in the model | A flat garden where there was a slope. From inside you would never know. | The terrace is held up by the Hundred Chambers, small plain rooms in rows, probably for stores and for the people who worked here. | Social: the garden stands on the servants, and that is exactly what a drawing of it looks like.
+shot Pecile Villa Adriana Tivoli.JPG | Taty2007 | CC BY-SA 4.0 | The Poikile today | Still water and a long view. The wall round it has mostly gone, and so has the shade. | A long wall with a covered walk on both sides, so there was always a sunny side and a cool side. | Philosophical: the name comes from the painted porch in Athens where the Stoics taught. Walking and thinking went together.
+shot Maritime Theater - Flickr - Me in ME.jpg | Paul VanDerWerf | CC BY 2.0 | The Island Villa | Columns, water and wall in rings. The reflection finishes the circle. | Brick-faced concrete, once covered with marble and plaster. Curves like these are easy in concrete and very hard in stone blocks. | Philosophical: a place to be alone and study. An emperor who needs an island to think is telling us something.
+shot Hadrian's Villa - Canopus, north arcade.jpg | SRP1998 | CC BY 4.0 | The Canopus | Arch, flat, arch, flat. The line of the colonnade bounces along the water. | Putting arches straight on top of columns breaks the Greek rules, and later builders loved it. | Political: a river of Egypt, the art of Greece, in the hills near Rome. Nobody else could own the set.
+shot Hadrian's Villa - Canopus, Silenus and caryatid.jpg | SRP1998 | CC BY 4.0 | Two sorts of support | A calm caryatid beside a fat old Silenus, a follower of Bacchus. Athens next to a drinking party. | They are casts. The marble ones are in the museum on the site. | Religious and cultural: the most serious and the least serious Greek art, side by side. Hadrian knew both.
+shot Hadrian's Villa - Canopus caryatids.jpg | SRP1998 | CC BY 4.0 | The caryatids | Four women in a row, and four more in the water. | Close copies of the Erechtheion in Athens, down to the folds. They help archaeologists to see what the damaged originals looked like. | Political: Hadrian gave Athens new buildings and brought Athens home. Admiring a place and owning it can look the same.
+shot Tivoli, Villa Adriana, Canopo (07).jpg | Palickap | CC BY-SA 4.0 | The crocodile | A joke at the water’s edge, and a label that says: this is the Nile. | A copy stands here now. The ancient one is carved from a greenish marble with wavy lines, which suits its skin. | Egypt was fashionable, and it was the emperor’s own province. Then Antinous drowned there.
+shot The so-called Serapeum, The so-called Serapeum was a monumental summer cenatio with nymphaeum set at the southern end of the Canopus, Hadrian's Villa (37679255384).jpg | Carole Raddato | CC BY-SA 2.0 | The “Serapeum” | A great shell of a half dome, like a cave with a view down the pool. | Concrete, in segments like an umbrella: the “pumpkin” shape. Water ran down behind the diners and round them. | Social: dinner as theatre. The guests looked out at the water, and the emperor was what they had come to see.
+shot Vaulted vestibule of Piazza d'Oro (Golden Hall), Hadrian's Villa, Tivoli (18729006610).jpg | Carole Raddato | CC BY-SA 2.0 | The way in to the Piazza d’Oro | Eight sides, and a small dome of curved slices. You are inside a pumpkin before you get to the garden. | You can see the brick face and the rough concrete behind it, where the covering has gone. | Architecture for its own sake. Perhaps Hadrian drew this one himself, but we have no proof.
+shot Southern side of Piazza d'Oro (Golden Hall), peristyle with octogonal shape, Hadrian's Villa, Tivoli (18728973728).jpg | Carole Raddato | CC BY-SA 2.0 | Curves in, curves out | The columns stand on a line that bends in and then out. The room has no plain edges. | Slim columns could do this because light vaults, or perhaps no roof at all, stood over them. Nobody is sure. | It is new, and it is playful. Not everybody was impressed: think of Apollodorus and the pumpkins.
+shot Piazza d'Oro (Golden Hall), Hadrian's Villa, Tivoli (18916638045).jpg | Carole Raddato | CC BY-SA 2.0 | The court | The channels show where water and flower beds ran down the middle, straight to the door. | Water, planting and walls were planned together. | A garden is nature with orders to follow. Remember the plants on the Ara Pacis.
+shot Les grands thermes (Villa Adriana, Tivoli) (5888636563).jpg | Jean-Pierre Dalbéra | CC BY 2.0 | The Large Baths | A huge vault with a hole bitten out of it, still up after 1,900 years. | Concrete sets into one piece, so half of it can fall and the rest stays. | Social: there were two sets of baths. The plainer one may have been for the staff. Even hot water has classes.
+shot Black and white mosaic with geometric and floral motifs, Hospitalia, Hadrian's Villa (14758822277).jpg | Carole Raddato | CC BY-SA 2.0 | A bedroom floor | Black and white, flowers inside circles inside squares. Every room has a different pattern. | Opus tessellatum: small cubes, larger and cheaper than the ones in the Dove Mosaic. The plain part marks where a bed stood. | Social: good floors, but not the best floors. These rooms were for people of middle rank.
+shot Opus Sectile.jpg | MumblerJamie | CC BY-SA 2.0 | A bit of a better floor | Triangles and squares of coloured stone, left in the dust. | Opus sectile: thin pieces cut to shape. More work, more money, and marble from several countries. | Social: the floor told you how important the room was, and how important you were to be in it.
+shot Greek library Villa Adriana n2.jpg | Jastrow | Public domain | The “Greek Library” | A tall vault with the holes where the decoration was pinned. | Thick walls and vaults on several levels. | It may not be a library at all. The name is a modern guess that suits our picture of a man who loved books.
+shot Capitoline Antinoo - Palazzo Nuovo - Musei Capitolini - Rome 2016.jpg | José Luiz | CC BY-SA 4.0 | Is it Antinous? | A beautiful young man looking down. For two centuries visitors saw grief in him. | Marble of Hadrian’s time, copying a Greek type. | It is said to come from the villa and was called Antinous. Many scholars now think that he is Hermes. We see what we expect to see.
+table Idea ;; Where you can see it ;; How sure are we? || Philosophical: a good life needs time to think ;; The Poikile and the Island Villa ;; The buildings are sure. The names are doubtful || Political: the Empire belongs to one man ;; Greece and Egypt round one pool ;; Likely. It could also be simple love of travel || Social: people have ranks, and so do rooms ;; Hundred Chambers, two sets of baths, three sorts of floor ;; Fairly sure || Religious: Antinous becomes a god ;; Statues of him, and Egypt again ;; Sure about the statues. The Canopus may have been planned before he died
+q How does the villa use new building techniques to make new shapes?
+q How can you tell from the floors who a room was for?
+q Choose two photos that show that Hadrian loved Greece. What do they show?
+
 ## What do modern scholars think? | 3
 > W. L. MacDonald & J. A. Pinto | Hadrian’s Villa and Its Legacy (1995), in summary | The villa isn’t a set of holiday souvenirs. It is original architecture that uses hints and memories, and it has inspired architects ever since.
 ## Exam step | 4
@@ -762,6 +1046,21 @@ q Who else used veristic portraits, and why?
 ## Republic and Augustus | 7
 table Question ;; The two heads ;; Augustus of Prima Porta || How old does he look? ;; · ;; _About 30_ || Which style? ;; · ;; · || Where does his authority come from? ;; _Age, family, service_ ;; · || Who would look at it? ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead The so-called Togatus Barberini group, a funerary statue depicting a Roman senator holding the imagines (effigies) of deceased ancestors, late 1st century BC, head (not belonging) middle 1st century BC, Centrale Montemartini, Rome.jpg | Carole Raddato | CC BY-SA 2.0 | The Barberini Togatus. | 2679x4645
+dot 46 9 | His own head | It isn’t his! It is ancient, but it was put on this body in modern times.
+dot 69 33 | The head in his left arm | An older man, with a sharp, dry face. Each head has its own look.
+dot 24 43 | The head on the stand | He steadies it with his other hand. The hairstyles suggest two different generations.
+dot 47 53 | The toga | Heavy folds from shoulder to foot. It says citizen before you see a face.
+dot 25 80 | The palm trunk | It holds the marble up. A palm also stood for victory.
+shot Togato Barberini.jpg | Carlo Dell'Orto | CC BY-SA 4.0 | From the side | The three heads don’t look at each other. He is showing them to us. | The two portraits belong to the statue. Only his own head was added. Deep folds in the toga make strong shadows. | Political: in the Republic your ancestors’ jobs were your argument for getting one.
+shot Ritratto maschile detto il vecchio di otricoli, 50 ac ca. (busto moderno), da otricoli (visconti), MT533, 04 (cropped).jpg | Sailko | CC BY 3.0 | Verism | A man from the same world, the Old Man of Otricoli. No teeth, deep lines, and a stare. | Every crease is cut, perhaps with a wax mask in mind. The bust under him is modern. | Philosophical: gravitas, seriousness. Age means experience, and wrinkles are proof of work.
+shot Statue-Augustus-Prima-Porta-thumb.jpg | unknown | CC0 | One generation later | Put Augustus next to the old man. Same city, a few decades apart. | Smooth planes in place of lines. It is a choice, and the sculptors could do both. | Political: the old men stood for families that competed. Augustus stands for the end of the competition.
+table Idea ;; Where you can see it ;; How sure are we? || Political: my family has earned this ;; Two ancestors on show ;; Sure about the custom. Polybius describes it || Religious: honour your dead ;; Masks and portraits carried at funerals ;; Sure || Philosophical: age brings wisdom ;; Verism in the faces ;; Our reading. It may exaggerate as much as Augustus’ smooth face does
+q The head on this statue is not his own. How should that change what we write about it?
+q Is verism more honest than Augustus’ smooth face?
+
 ## What do modern scholars think? | 7
 > H. I. Flower | Ancestor Masks and Aristocratic Power in Roman Culture (1996), in summary | The wax masks were a sign of political office. They advertised a family to the voters, and were not just for private grief.
 > S. Nodelman | “How to Read a Roman Portrait” (1975), in summary | A Roman portrait works like a set of signs. Lines and age were chosen to state the values of the governing class, against flashy generals in the Greek style.
@@ -801,6 +1100,34 @@ q How is Philip like the Republican portraits?
 ## Four faces of power | 9
 table Portrait ;; Style ;; Claim || Republican heads ;; · ;; _Trust me, I have served_ || Augustus ;; · ;; · || Commodus ;; · ;; · || Philip ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead Commodo vestito da Ercole ai Musei Capitolini.jpg | Merulana | CC BY-SA 4.0 | Commodus as Hercules. | 4710x7461
+dot 44 10 | The lion’s skin | Hercules killed the lion and wore it. The dead jaws frame a living face.
+dot 43 27 | The face | Heavy eyelids, a neat beard, a rather bored look. That is Commodus and not a god.
+dot 27 36 | The club | Ready, but resting on his shoulder.
+dot 90 73 | The apples | From the garden at the end of the world, the prize for one of the labours, and a hint that he will live for ever.
+dot 46 80 | Shield and horns of plenty | An Amazon’s shield between two horns full of fruit.
+dot 46 92 | The globe | With signs of the zodiac. The world, and the stars on his side.
+dot 24 89 | The Amazon | She kneels with her head gone. There was once another one on the other side.
+lead Philippus Arabicus.jpg | Rabax63 | CC BY-SA 4.0 | Philip the Arab. | 3702x3623
+dot 49 18 | The eyes | They look sideways and up, at something we can’t see.
+dot 46 13 | The forehead | Two deep creases. The whole face is tight.
+dot 48 33 | The beard | Tiny pecks of the chisel, for stubble. Compare Commodus’ curls.
+dot 50 7 | The hair | Cropped like a soldier’s, and barely raised from the skull.
+dot 57 64 | The folded toga | Flat, stiff and heavy. All the life is in the face.
+shot Commodus as Hercules (detail) - Palazzo dei Conservatori - Musei Capitolini - Rome 2016.jpg | José Luiz | CC BY-SA 4.0 | Skin and hair | Skin like glass, against a storm of curls. | Skin polished until it shines, hair drilled into deep black holes. The marble plays two materials at once. | Religious: this is not an actor in a costume. The shine makes him look more than human.
+shot Busto di commodo come ercole, 179-192 ca. da horti lamiani 04.JPG | Sailko | CC BY 3.0 | Read the base | Small, crowded and full of clues. It is like the small print of the portrait. | Very fine carving in a very thin and risky piece of marble. | Political and religious: the world will be rich, because Hercules is running it.
+shot Back of bust of Commodus as Hercules, Musei Capitolini, Rome (31627352600).jpg | Carole Raddato | CC BY-SA 2.0 | The secret | The back is hollow, and a thin post holds up the whole bust. | Taking out the back made it lighter, so it could balance on that little base. | Nobody was meant to see it. It is a good picture of an emperor who was all front.
+shot Group of Commodus-Capitoline Museum.jpg | Yair Haklai | CC BY-SA 3.0 | With friends | Two Tritons, sea gods, were found with him. | They probably belonged to one group, lifted up on their waves. | Religious: he is being carried to the gods, while he is still alive. Augustus waited until he was dead.
+shot Busto di filippo l'arabo, da castel porziano, inv. 2216, 03 (cropped).JPG | Sailko | CC BY-SA 3.0 | Philip’s face | The two sides aren’t the same. One eyebrow pulls, and the mouth is held shut. | Cut pupils catch the light and give the eyes a direction. | Political: he works for you, and he doesn’t sleep. In a century of murdered emperors that was a promise.
+shot Busto di filippo l'arabo, 244-249 dc, da castel porziano, 01.jpg | Sailko | CC BY 3.0 | The whole bust | A big calm block of cloth with a nervous head on it. | The toga is folded into flat bands, the fashion of the time. | Political: a man from Syria wears the most Roman thing there is.
+shot Busto di filippo junior (figlio di filippo l'arabo), 249 dc ca.jpg | Sailko | CC BY-SA 4.0 | His son | The same haircut and the same toga, on a boy. | The same tools and tricks, but a softer face. | Political: a dynasty again. Both of them were dead by 249 CE.
+shot Bust of emperor Philippus Arabus - Hermitage Museum.jpg | George Shuklin | CC BY 2.5 | Another copy | Another bust of Philip, in St Petersburg. The frown came with the job. | Workshops worked from an official model, so the same lines turn up again. | If the frown was official, it was chosen. That matters for your essay.
+table Idea ;; Where you can see it ;; How sure are we? || Religious: the emperor is a living god ;; Commodus’ lion skin, apples and Tritons ;; Sure. He used the name Hercules in public || Political: the emperor carries your worries ;; Philip’s frown ;; Likely. Some think it is just a new fashion || Philosophical: what should power look like? ;; Put the two side by side ;; That is for you to argue
+q How does the carving of the hair make Commodus and Philip so different?
+q What does the back of the Commodus bust tell us?
+
 ## What do modern scholars think? | 10
 > D. E. E. Kleiner | Roman Sculpture (1992), in summary | Philip’s portrait shows his maturity and his military background, in contrast to the boy emperor Gordian III before him. It catches a passing mood.
 > R. R. R. Smith | on imperial portraits (1985), in summary | Emperors’ portraits were not windows into the soul. They were public statements about what sort of ruler this was going to be.
@@ -839,6 +1166,30 @@ q Why does it matter that the panels were restored?
 ## Two views of nature | 13
 table Look for ;; Goats ;; Lion and bull || Mood ;; · ;; · || Colours ;; · ;; · || Where the main figures are ;; _Spread out_ ;; · || Depth ;; · ;; · || Movement ;; · ;; · || God or humans? ;; · ;; ·
 p _Fill in the empty boxes in your booklet._
+## Look closer: art, technique, ideology | 
+p Press a number to zoom in on that part of the photo. Press any other photo to see it bigger. For each one, ask three things: how does it look (art), how was it made (technique), and what idea does it sell (ideology)?
+lead Mosaic of the Doves - Google Art Project.jpg | Google Art Project | Public domain | The Dove Mosaic. | 3544x3058
+dot 55 40 | The dove that drinks | She bends right over the edge. Pliny praised the shadow of the head on the water.
+dot 42 31 | The dove that looks round | Every bird does something different, so four birds make a little story.
+dot 48 58 | The bowl | Yellow, brown and white stones turn into shining bronze.
+dot 48 68 | The stone table | A few pale lines give it an edge and a top. Now the bowl stands somewhere.
+dot 86 40 | The border | Beads in a pattern, like a picture frame. This was a picture that you walked past, or on.
+lead Mosaic of goats and sheep and a statue of Dionysus holding thyrsus, Villa Adriana.jpg | Carole Raddato | CC BY-SA 2.0 | The mosaic with the goats. | 2740x2143
+dot 76 32 | The statue of the god | Bacchus, with his staff. A holy place in the country.
+dot 60 84 | The stream | It leads your eye from the front to the back.
+dot 17 40 | A goat at rest | Higher up means further away.
+dot 27 79 | A goat eating | Bigger and lower, so nearer to us.
+dot 82 79 | The dark goat | Its dark shape balances the red god above it.
+shot Mosaic showing doves drinking from a bowl, from Hadrian's villa, 2nd century AD, probably a copy of Sosus's work (2nd century BC), Musei Capitolini, Rome (14389996686).jpg | Carole Raddato | CC BY-SA 2.0 | Closer | Feathers in grey, pink, brown and white. No bird is one colour. | Opus vermiculatum: tiny cubes in curving lines that follow the feathers like brush strokes. | Philosophical: Greek artists prized mimesis, copying nature so well that you are fooled. Romans prized owning the result.
+shot Mosaic showing doves drinking from a bowl, from Hadrian's villa, 2nd century AD, probably a copy of Sosus's work (2nd century BC), Musei Capitolini, Rome (21128675624).jpg | Carole Raddato | CC BY-SA 2.0 | Closer still | Now you begin to see the stones, and the bird falls apart into dots. | Dark lines round the birds make them stand out from the dark ground. | You can spend a long time on this. It was made for people who had a long time.
+shot Colombe che si abbeverano, da casa delle colombe a mosaico a pompei, 114281, 02.JPG | Sailko | CC BY-SA 3.0 | The same idea at Pompeii | More birds, and one of them flying. The bowl has lion’s feet. | Bigger cubes and harder outlines than Hadrian’s version. | Social: a famous Greek picture, bought by a rich family in a small town. The emperor had the better copy.
+shot Mosaic of a lion attacking a bull, Villa Adriana.jpg | Carole Raddato | CC BY-SA 2.0 | Lion and bull | The two bodies make one knot, and another bull turns back and can only watch. | Rocks, water and sky are bands of colour from front to back. | Philosophical: nature is not all doves. Violence is part of the order of things, even on an emperor’s floor.
+shot Centaur mosaic - Google Art Project - CropFrame - Plus1ev.jpg | Google Art Project | Public domain | The Centaur Mosaic, now in Berlin | A centaur lifts a rock to kill the tiger that has brought down his wife. A lion lies dead already. | Light from one side, strong muscles, deep space: a painting made of stones. It probably copies a Greek one. | Philosophical: centaurs are half animal, and this one grieves like a man. Who is wild here?
+shot Pair of centaurs Mosaic Villa Hadriana Berlin Altes Museum 01052018 1.jpg | Vassil | CC0 | The tiger | The claws are in her skin, and the tiger looks up at what is coming. | Orange and black stripes bend with the body, so you feel its weight. | It comes from the same villa as the doves. Set the two side by side and you have an essay.
+table Idea ;; Where you can see it ;; How sure are we? || Social: I know Greek art, and I can pay for it ;; Copies of famous pictures ;; Sure. Pliny names the artist Sosus for the doves || Religious: the country is full of gods ;; Bacchus among the goats ;; Likely || Philosophical: nature is peaceful and cruel ;; Doves and goats, lion and centaurs ;; Our reading of the group
+q How do the mosaic makers show depth?
+q What do the doves at Pompeii add to what we know?
+
 ## What do modern scholars think? | 13
 > K. M. D. Dunbabin | Mosaics of the Greek and Roman World (1999), in summary | Panels in the finest technique were luxury objects. They could be made in one place, moved, and used again in another floor.
 ## Exam step | 13
