@@ -1,7 +1,7 @@
 # Ideologies: Ancient Greece (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y13-id-greece
-# Left out while Nic decides: the undecided facts: 3.2 Tellus, 3.5/4.5 founding date of Locri, 4.3 Periander in the First Sacred War, 4.6 Polycrates lured to Sardis, 8.6 Alcibiades' relationship to Pericles. Every other short question has a model answer
+# Left out while Nic decides: the undecided facts: 3.2 Tellus, 3.5/4.5 founding date of Locri, 4.3 Periander in the First Sacred War. Every other short question has a model answer
 
 === 1.1
 ? Roughly what dates does our Mycenaean period cover?

@@ -1,7 +1,7 @@
 # Ideologies: Ovid’s Metamorphoses (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y13-id-ovid
-# Left out while Nic decides: 0.2 Sulmo north of Rome, 1.6 the arrow of iron, 2.4 the city named Boeotia, 3.1 the missing extract 4.358-67 (Year 13 facts to check)
+# Left out while Nic decides: 2.4 the city named Boeotia, 3.1 the missing extract 4.358-67 (Year 13 facts to check)
 
 === 0.1
 quiz What is an ideology? | A system of beliefs and values | A list of historical dates ;; A type of Roman poem ;; A law made by an emperor | It shapes how a society explains the world. | Ideas people live by

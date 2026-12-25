@@ -564,7 +564,7 @@ map SEQUENCE | Flow chart · Sequence | Turn ghost-evocation into a flow chart o
 === 16 | Curses and erotic magic | What are the key features of curse tablets and erotic magic? | Booklet 2 | 25–33
 ## Context: Curses | 25
 p Binding curses are primarily known from their use in curse tablets (in Greek katadesmoi, in Latin defixiones).
-p Some 1,600, the majority in Greek, survive from all periods of antiquity from ca. 500 CE onward.
+p Some 1,600, the majority in Greek, survive from all periods of antiquity from ca. 500 BCE onward.
 p They are found throughout the Graeco-Roman world, from Egypt to Britain.
 p They seek, often explicitly, to “bind” or “restrain” their victims.
 p The desired restraint or confusion of the victim is often reflected in or induced by the use of reversed, twisted, or jumbled forms of writing, conventions, or imagery.

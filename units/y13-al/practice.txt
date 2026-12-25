@@ -1,7 +1,7 @@
 # Alexander the Great (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y13-al
-# Left out while Nic decides: 1.1 Source G by Curtius, 1.2 the Greeks setting sail from Elaeus, 4.2 Eudamus, 4.3 the last questions on the reign of terror. Every other short question has a model answer
+# Left out while Nic decides: 4.3 the last questions on the reign of terror. Every other short question has a model answer
 
 === 0.1
 ? Why does it matter that every eyewitness account of Alexander is lost?
@@ -2077,6 +2077,9 @@ quiz What does Lane Fox say finally broke the men’s spirit? | The weather | Th
 ? The campaign is called astonishing but brutal. Can it be both?
 = Yes. It was a great feat of planning and fighting, finished in just over six months. But tens of thousands were killed or enslaved because they resisted.
 + I said why it was astonishing ;; I said why it was brutal
+?+ Why give an Indian ruler like Porus control of the region?
+= Porus knew the land and its people, and he had already been loyal. Alexander could keep control without leaving a large part of his own army behind.
++ I said Porus knew the area or was loyal ;; I said it saved Alexander’s own soldiers
 ?+ After the mutiny at the Hyphasis, why might Alexander feel he had something to prove?
 = For the first time he had been forced to give in. He wanted to show that he was still the bravest and that his men should follow him.
 + I mentioned being forced to turn back ;; I said what he wanted to prove

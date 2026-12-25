@@ -192,7 +192,7 @@ q Gruen says generals were always politicians. Does that make Marius’ reforms 
 > Source 3 | Plutarch, Life of Marius 28 | At any rate, while in war he had authority and power because his services were needed, yet in civil life his leadership was more abridged, and he therefore had recourse to the goodwill and favour of the multitude, not caring to be the best man if only he could be the greatest. The consequence was that he came into collision with all the aristocrats. // Plutarch (trans. Bernadotte Perrin, Loeb 1921)
 q Plutarch says Marius cared “not … to be the best man if only he could be the greatest”. What is the difference?
 ## The Social War and Mithridates | 10
-p In 91 BCE Italian allies revolted and Marius and Sulla were appointed generals. In 90 BCE Mithridates of Pontus invaded Roman territory and killed 80,000 Italians. In 88 BCE Sulla was elected Consul and given command of the war against Mithridates. A 70 year old Marius bypassed the Senate and had the popular assembly appoint him as commander instead.
+p In 91 BCE Italian allies revolted and Marius and Sulla were appointed generals. In 88 BCE Mithridates of Pontus invaded Roman territory and killed 80,000 Italians. In 88 BCE Sulla was elected Consul and given command of the war against Mithridates. A 70 year old Marius bypassed the Senate and had the popular assembly appoint him as commander instead.
 q How did the command against Mithridates cause conflict between Marius and Sulla?
 ## Marching on Rome | 11
 p Sulla fled to his legions and marched on Rome. Crossing the Pomerium breached the Mos Maiorum and was both unpopular and sacrilegious. He then went to fight Mithridates in the east. Marius then called on his old veterans and marched on Rome. He then killed many of his enemies including the optimate Consul. He had Sulla declared an enemy of Rome, sent reinforcements to defeat Mithridates with orders to turn on Sulla after victory. They refused.
@@ -396,7 +396,7 @@ q Why was Caesar’s election as pontifex maximus such a gamble (Sources 16 and 
 q Why was defeating Catulus a blow to the optimates?
 ## What do historians think? | 38
 > Scholar | Erich Gruen · The Last Generation of the Roman Republic, p. 82 | “When stripped of the embellishments added by later traditions, Caesar’s climb is seen to have been made along conventional routes. A patrician background, coupled with connections in the nobility, fostered his career.”
-> Scholar | H. H. Scullard · From the Gracchi to Nero, p. 91 | “In 63 Caesar was elected Pontifex Maximus, defeating two very senior candidates, Catulus (cos. 78) and Servilius Isauricus (cos. 78): Crassus’ money again helped.”
+> Scholar | H. H. Scullard · From the Gracchi to Nero, p. 91 | “In 63 Caesar was elected Pontifex Maximus, defeating two very senior candidates, Catulus (cos. 78) and Servilius Isauricus (cos. 79): Crassus’ money again helped.”
 > Scholar | Adrian Goldsworthy · Caesar’s Civil War 49–44 BC, p. 14 | “Caesar himself first rose to prominence during Sulla’s dictatorship, narrowly avoiding execution by the dictator when he publicly celebrated his relation by marriage to Marius at a family funeral.”
 q Gruen says Caesar’s climb was “conventional”. Find one piece of evidence for and one against.
 ## Caesar’s climb | 39
@@ -936,7 +936,7 @@ q Why did Caesar Octavian send Clodia back, and what happened at Perusia?
 q How did Caesar Octavian treat Perusia?
 ## What do historians think? | 23
 > Scholar | Ronald Syme · The Roman Revolution, p. 218 | “Octavianus the adventurer, after achieving recognition with Republican help against the domination of Antonius, deserted and proscribed his associates before a year had passed; again, at Perusia, he stamped out the liberties of Rome and Italy in blood and desolation...”
-> Scholar | H. H. Scullard · From the Gracchi to Nero, p. 138 | “A protest raised in Rome was backed by Antony’s wife Fulvia and his brother L. Antonius (consul in 42), who managed by skilful propaganda to raise eight legions and occupy Rome.”
+> Scholar | H. H. Scullard · From the Gracchi to Nero, p. 138 | “A protest raised in Rome was backed by Antony’s wife Fulvia and his brother L. Antonius (consul in 41), who managed by skilful propaganda to raise eight legions and occupy Rome.”
 q Why did Lucius Antonius and Fulvia oppose Octavian?
 q What does Source 1 suggest about Octavian in 40 BCE? Compare it with Syme’s view.
 ## Antony’s moves | 23
@@ -1064,7 +1064,7 @@ q How was the First Settlement 'political theatre'?
 > Source 6 | Cassius Dio, The Roman History: The Reign of Augustus (53.17–20) | We have now surveyed the record of events – what the Roman people achieved and what they suffered – under the rule of kings, of the republic and of the war-lords over a period of seven hundred and twenty-five years. After this they began again with what was, strictly speaking, a monarchy, although Octavian intended to lay down his arms and entrust the direction of affairs to the Senate and the people. // Octavian, as I have mentioned, was given the name of Augustus, and straightaway on the very same night a portent occurred which made no small impression on him. The Tiber overflowed its banks and flooded all the low-lying districts of Rome, so that these became navigable to boats. // From your Augustan Settlements notes.
 q What virtues did the golden shield celebrate?
 ## Coins and historians | 40
-p This was further reinforced through coinages. For example a sestertius minted at the time, “Champion of the Liberty of the Roman People”. It sent the message he was not a conqueror but a saviour.
+p This was further reinforced through coinages. For example a cistophorus minted at the time, “Champion of the Liberty of the Roman People”. It sent the message he was not a conqueror but a saviour.
 p Historians have debated this settlement extensively. H.H. Scullard argues that Augustus “avoided a revolutionary break with the past”, preserving Republican institutions while adapting them to his needs. Syme, in contrast, defines him as a “revolutionary leader who won supreme power through civil war”. Cassius Dio was less complimentary when he stated that “from his time a monarchy, strictly speaking, was established”, 53.17.1.
 q How did coins promote the settlement, and what does Dio say it established?
 > Source 7 | Suetonius, Augustus 28 | He twice thought of restoring the republic; first immediately after the overthrow of Antony, remembering that his rival had often made the charge that it was his fault that it was not restored; and again in the weariness of a lingering illness, when he went so far as to summon the magistrates and the senate to his house, and submit an account of the general condition of the empire. Reflecting, however, that as he himself would not be free from danger if he should retire, so too it would be hazardous to trust the State to the control of the populace, he continued to keep it in his hands [...] // Suetonius (trans. J. C. Rolfe, Loeb 1914)

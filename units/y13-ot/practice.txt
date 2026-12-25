@@ -1,7 +1,7 @@
 # Odyssey through Time (Year 13): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y13-ot
-# Left out while Nic decides: 0.1 the first assembly in 9 years, 0.2 the treasure from Mycenae, 3.4 the Symplegades, glossary arete; 4.2i Q3 and 4.3i Q4 (they need the pages of The Infinite Horizon issue 6). Every other short question has a model answer
+# Left out while Nic decides: glossary arete; 4.2i Q3 and 4.3i Q4 (they need the pages of The Infinite Horizon issue 6). Every other short question has a model answer
 
 === 0.1
 quiz How long did it take Odysseus to get home after the war? | 10 years | 2 years ;; 5 years ;; 30 years | He had already fought at Troy for 10 years. | Overview
