@@ -51,52 +51,28 @@ courseUnit('y13-ot', {
   ],
   // Assessment: one Doc with tabs, the same way as Years 11 and 12. The new Doc id keeps any Doc made from the old placeholder template as it was.
   sets: [{ id: 's1', name: 'Assessment', about: '', assess: 'y13-ot2', mcq: null, sa: [], dnd: null }],
-  // What the Assessment tab shows above the Doc. The task and the schedule come from Nic's own AS 91398 task ("The Infernal Internal") and schedule, changed from the underworld to the Odyssey.
-  // CLAUDE'S WORDS, FOR NIC TO CHECK (23 Dec 2026): the question prompts and the exemplar. When Nic is happy with them, delete the draft line.
+  // What the Assessment tab shows above the Doc. The task and how it is marked are word for word from Nic's own AS 91398 task ("The Infernal Internal"), changed from the underworld to the Odyssey.
+  // CLAUDE'S WORDS, FOR NIC TO CHECK: only the exemplar. When Nic is happy with it, delete the exemplarDraft line.
   // Fields: see taskInfo in units/y11-rr/tasks.js. tools/assessment-doc.js makes the Doc's template from the same words, so change both together.
   taskInfo: {
-    draft: 'The task and the schedule are from your 91398 task and schedule, changed to Homer’s Odyssey. Claude wrote the question prompts and the exemplar, so please check those.',
     standard: 'Achievement Standard 91398, version 2: Demonstrate understanding of the lasting influences of the classical world on other cultures across time (6 credits)', level: 'NCEA Level 3 / Curriculum Level 8',
-    lead: 'This assessment requires you to demonstrate perceptive understanding of the lasting influences of Homer’s Odyssey across at least three points in time.',
-    task: [
-      'You will write a persuasive essay of about 2000-3000 words on this question: To what extent has Homer’s Odyssey had a lasting influence on other cultures through time?',
-      'In this assessment you may work in groups to collect and gather evidence and to develop your ideas through discussion. However, you must submit your own work for the assessment and you will be assessed individually.',
-      'Please pay careful attention to the focus of the standard: lasting influences. You will be assessed on how perceptively you explain the lasting influences, not the individual time periods in isolation. You must conform to the assessment and authenticity standards of the Faculty of Social Science. There are no opportunities for reassessment or re-submission.'
-    ],
-    // Nic's own words (91398 task, 2019). Nic, 26 Dec 2026: stick to my assessment task wording, do not reword.
-    intro: { name: 'For each period of time', pages: ['0-6/'], prompts: ['You should consider:', 'How your mythological case study is represented', 'The purpose of that representation'] },
-    steps: [
-      { head: 'Start from Homer and use three later points in time:', parts: [
-        { name: 'Virgil’s Aeneid (29-19 BCE)', pages: ['0-6/', '4-4/'], groups: [['', ['How does Virgil turn a story about going home into a story about founding Rome?']]] },
-        { name: 'The Infinite Horizon (2007-11)', pages: ['0-6/', '4-4/'], groups: [['', ['Why does Homer suit a story about soldiers coming home from Iraq and Afghanistan?']]] },
-        { name: 'Nolan’s The Odyssey (2026)', pages: ['0-6/', '4-4/'], groups: [['', ['Why does Nolan build the film around ‘Zeus’s law’ and a veteran’s guilt?']]] }
-      ] },
-      { head: 'Follow two or three of these through the works:', parts: [
-        { name: 'The gods', pages: ['1-1i/', '1-2i/'], groups: [['', ['Who takes over the work of the gods when a later culture leaves them out?']]] },
-        { name: 'Xenia', pages: ['1-2i/', '2-2i/'], groups: [['', ['What does each culture think happens when hospitality is broken?']]] },
-        { name: 'Monsters and temptations', pages: ['3-1i/', '3-4i/'], groups: [['', ['What does each Cyclops, Siren or witch stand for?']]] },
-        { name: 'The dead', pages: ['3-3i/'], groups: [['', ['What does the hero learn from the dead, and who is it for?']]] },
-        { name: 'Penelope and the son', pages: ['1-3i/', '4-3i/'], groups: [['', ['What power does each work give to the people who wait?']]] },
-        { name: 'Homecoming and justice', pages: ['4-2i/', '4-3i/'], groups: [['', ['Is the killing at the end just, and does the hero really get home?']]] }
-      ] },
-      { head: 'Then build your argument:', parts: [
-        { name: 'Links between them', pages: ['4-4/'], groups: [['', ['What stayed the same, what changed, and what came back?', 'Did a later artist know the classical version directly, or through someone else?']]] },
-        { name: 'Reasons', pages: ['4-4/', '4-p/'], groups: [['', ['What did each culture value, fear or need that explains the change?', 'What can your evidence not tell you?']]] }
-      ] }],
+    // Nic's own words, copied from the task file. Nic, 26 Dec 2026: 91397, 91398 and 91204 "should stick exactly to my task word". Only the topic's name changes, and plain typing slips are fixed. Add nothing.
+    lead: 'This assessment requires you to demonstrate perceptive understanding of the lasting influences of Homer’s Odyssey across at least three points in time through a persuasive essay on the following question: To what extent has Homer’s Odyssey had a lasting influence on other cultures through time?',
+    task: ['In this assessment you may work in groups to collect and gather evidence and to develop your ideas through discussion. You must submit your own work for the assessment and you will be assessed individually. You must submit a completed essay of approximately 2000-3000 words. To help you write this for each period of time you should consider how your mythological case study is represented and the purpose of that representation. You must conform to the assessment and authenticity standards of the Faculty of Social Science. There are no opportunities for reassessment or re-submission. You will be assessed on how perceptively you explain the lasting influences not the individual time periods in isolation.'],
     tabs: ['Plan', 'Essay'],
-    copyNote: 'the two things to consider for each period of time, and the ones for the ideas you are following, into your Plan tab. Write the whole essay in the Essay tab.',
-    tabNotes: { Plan: 'Copy the prompts you need from the Task tab and paste them here. Then plan your essay.', Essay: 'Write your whole essay here, about 2000-3000 words.' },
+    tabNotes: { Plan: 'Plan your essay here.', Essay: 'Write your essay here.' },
     // Achieved, Merit, Excellence.
     criteria: [
-      'For Achieved you must analyse the lasting influences of the classical world on other cultures, using primary source evidence.',
-      'For Merit you must give an informed analysis: develop hypotheses about the influences and explain a range of aspects, using evidence of specific relevance.',
-      'For Excellence you must analyse with perception and show insight.'
+      'Achievement: Demonstrate understanding of the lasting influences of the classical world on other cultures over time.',
+      'Achievement with Merit: Demonstrate in depth understanding of the lasting influences of the classical world on other cultures over time.',
+      'Achievement with Excellence: Demonstrate perceptive understanding of the lasting influences of the classical world on other cultures over time.'
     ],
-    schedule: [
-      [['Analyses aspects of the classical world and of other cultures at three different points in time.'], ['Links the three points in time to each other explicitly.'], ['Finds themes and patterns across the points in time.']],
-      [['Shows the influences explicitly, in light of that analysis. Describing each period is not enough.'], ['Develops hypotheses about the influences and explains a range of aspects.'], ['Analyses the reasons behind similarities and differences, through insightful discussion of context and cultural expectations.']],
-      [['Uses sufficient primary source evidence.'], ['Uses primary source evidence that is specific and relevant.'], ['Discusses the limitations of the evidence.']]
-    ],
+    schedule: [[
+      ['analyses aspects of the classical world and other cultures at three different points in time', 'explicitly shows the influences of aspects of the classical world on other cultures in light of that analysis', 'uses sufficient primary source evidence'],
+      ['provides an informed analysis of aspects of the classical world and other cultures at three different points in time. The three points in time must be explicitly linked.', 'develops hypotheses about the influences of aspects of the classical world on other cultures', 'explains a range of aspects in discussion points', 'uses sufficient primary source evidence to support the explanation that is specific and relevant to the context'],
+      ['provides an analysis that shows insight into the influences of aspects of the classical world on other cultures at three different points in time', 'analyses the reasons behind similarities and differences through an insightful discussion of context, cultural expectations, or the limitations of the evidence']
+    ]],
+    exemplarDraft: 'Claude wrote this exemplar, so please check it.',
     exemplarNote: 'These examples are about Orpheus and Eurydice, which is not one of your units. Each is one part of an essay, not a whole one. Look at how each one explains influence, then do the same for your own evidence.',
     exemplar: [
       ['In Virgil’s Georgics, Orpheus goes down to the underworld to bring back his wife Eurydice. He is allowed to lead her out as long as he does not look back, but he looks and loses her. In 1607 Monteverdi used the same story in his opera L’Orfeo. Orpheus still sings to get into the underworld and he still looks back.',

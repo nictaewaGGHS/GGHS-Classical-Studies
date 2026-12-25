@@ -76,43 +76,33 @@ courseUnit('y12-il', {
       ]
     } }
   ] },
-  // What the Assessment tab shows above the Doc. The task is Nic's "Myth and Media" (91204, 2023) without its due date; the schedule and exemplar are from Nic's 91204 schedule (12CLA),
-  // with the exemplars shortened and slips corrected. The aspects and their questions are the Iliad and Troy booklet's.
+  // What the Assessment tab shows above the Doc. The task and how it is marked are word for word from Nic's "Myth and Media" (91204, 2023), without its due date.
+  // The exemplars are from Nic's 91204 schedule (12CLA), shortened and with slips corrected.
   // Fields: see taskInfo in units/y11-rr/tasks.js. tools/assessment-doc.js makes the Doc's template from the same words, so change both together.
   taskInfo: {
     standard: 'Achievement Standard 91204, version 2: Demonstrate understanding of the relationship between aspects of the classical world and aspects of other cultures (6 credits)', level: 'NCEA Level 2 / Curriculum Level 7',
+    // Nic's own words, copied from the task file. Nic, 26 Dec 2026: 91397, 91398 and 91204 "should stick exactly to my task word". Only the topic's name changes, and plain typing slips are fixed. Add nothing.
     lead: 'This assessment requires you to submit three extended paragraphs on the relationship between Homeric epic and modern media.',
     task: [
-      'You will complete three comparative writing pieces comparing and contrasting Homer’s Iliad and Wolfgang Petersen’s Troy. Each writing piece should be approximately 500-700 words.',
+      'This assessment requires you to complete three comparative writing pieces comparing and contrasting Homer’s Iliad and Wolfgang Petersen’s Troy. Each writing piece should be approximately 500-700 words each.',
+      'Focus Question: In what ways is Wolfgang Petersen’s Troy similar and/or different to Homer’s Iliad.',
       'In this assessment you may work in groups to collect and gather evidence and to develop your ideas through discussion. However, you must submit your own work for the assessment and you will be assessed individually.',
-      'Please pay careful attention to the focus of the standard: the relationship through comparing and contrasting. You will be assessed on how perceptively you explain the relationship. You must conform to the assessment and authenticity standards of the Faculty of Social Science. There are no opportunities for reassessment or re-submission.'
+      'You must conform to the assessment and authenticity standards of the Faculty of Social Science. There are no opportunities for reassessment or re-submission. Please pay careful attention to the focus of the standard: the relationship through comparing and contrasting.',
+      'You will be assessed on how perceptively you explain the relationship.'
     ],
-    intro: { name: 'Focus question', pages: ['t0-1/', 't0-2/', 'ts-1/'], prompts: ['In what ways is Wolfgang Petersen’s Troy similar and/or different to Homer’s Iliad? In each writing piece, explain:', 'The aspect you are comparing, and what the relationship is', 'Evidence from the Iliad: a line reference and what it shows', 'Evidence from Troy: a scene and a line, and what it shows', 'The reasons for the similarity or difference: what each culture expected, valued or believed'] },
-    steps: [
-      { head: 'Choose three aspects, one for each writing piece:', parts: [
-        { name: 'The gods', pages: ['7-1/', 't1-1/'], groups: [['', ['Why are Homer’s gods missing from Troy, and are they really gone?']]] },
-        { name: 'Achilles', pages: ['6-1/', 't2-1/'], groups: [['', ['What does each Achilles want, and what is he willing to die for?']]] },
-        { name: 'The quarrel', pages: ['1-1/', 't3-1/'], groups: [['', ['What are Achilles and Agamemnon really fighting about?']]] },
-        { name: 'The cause of the war', pages: ['3-1/', 't4-1/'], groups: [['', ['Is the war about a guest’s crime, a love story, or an empire?']]] },
-        { name: 'Hector', pages: ['4-1/', 't5-1/'], groups: [['', ['Is the film’s Hector the same hero, or a better man?']]] },
-        { name: 'Patroclus', pages: ['5-2/', 't6-1/'], groups: [['', ['Why does the film change who Patroclus is?']]] },
-        { name: 'Women', pages: ['10-1/', 't7-1/'], groups: [['', ['Prizes and mourners, or lovers and survivors?']]] },
-        { name: 'The duel', pages: ['8-1/', 't8-1/'], groups: [['', ['A fair fight, or a hero tricked by the gods?']]] },
-        { name: 'Priam and Achilles', pages: ['9-1/', 't9-1/'], groups: [['', ['Why is this the scene almost everyone agrees the film got right?']]] },
-        { name: 'The endings', pages: ['9-1/', 't10-1/'], groups: [['', ['Why does each work end where it does?']]] }
-      ] }],
     tabs: ['Writing piece 1: [your first aspect]', 'Writing piece 2: [your second aspect]', 'Writing piece 3: [your third aspect]'],
-    copyNote: 'the four things to explain, and the question for the aspect you chose, into each writing piece.',
+    tabNotes: { 'Writing piece 1: [your first aspect]': 'Write your first piece here.', 'Writing piece 2: [your second aspect]': 'Write your second piece here.', 'Writing piece 3: [your third aspect]': 'Write your third piece here.' },
     // Achieved, Merit, Excellence.
     criteria: [
-      'For Achieved you must explain the relationship between aspects of the classical world and aspects of another culture, using primary source evidence.',
-      'For Merit you must explain the relationship in an informed way: use primary source evidence of specific relevance to the context, and explain a range of aspects.',
-      'For Excellence you must explain the relationship in a perceptive way that shows insight.'
+      'Achievement: Demonstrate understanding of the relationship between aspects of the classical world and aspects of other cultures.',
+      'Achievement with Merit: Demonstrate in-depth understanding of the relationship between aspects of the classical world and aspects of other cultures.',
+      'Achievement with Excellence: Demonstrate perceptive understanding of the relationship between aspects of the classical world and aspects of other cultures.'
     ],
-    schedule: [
-      [['Uses primary source evidence.'], ['Uses primary source evidence of specific relevance to the context that enhances the analysis.'], ['Shows discernment regarding the limitations of sources.']],
-      [['Explains the relationship between aspects in the classical world and aspects of another culture.'], ['Explains a range of aspects.'], ['Shows insight through providing reasons for similarities or differences, outlining cultural expectations, and an understanding of the wider cultural context.']]
-    ],
+    schedule: [[
+      ['Explains the relationship between classical mythology and modern media', 'Uses sufficient primary source evidence to support the explanation'],
+      ['Explains the relationship between classical mythology and modern media in an informed way', 'Explains a range of aspects in discussion points', 'Uses sufficient primary source evidence to support the explanation that is specific and relevant to the context'],
+      ['Explains the relationship between classical mythology and modern media in a perceptive way', 'Explains the reasons behind similarities and differences through an informed discussion of context, cultural expectations, or the limitations of the evidence.']
+    ]],
     exemplar: [
       ['Throughout both the Iliad and Troy the role of Achilles is diverse and conflicting. … In book 19 of the Iliad we see Achilles end his quarrel with Agamemnon. After all of the Greeks finally gather Achilles expresses an emotional thought in which he second guesses the quarrel and its purpose. “Son of Atreus, was it good for us to quarrel in this sad way, and eat our hearts out over a girl?”. This evidential quote describes and summarises how the quarrel began and ended.',
         'When looking at how the character of Achilles is portrayed in the film Troy, we see that although he is a god like figure, he remains to contain “human like emotions”. As he is one of the leaders of the Trojan war, his role is to motivate “his men” to fight for what is supposedly right. … “Myrmidons! My brothers of the sword! I would rather fight beside you than any army of thousands!” … This quote which is directed towards his ‘followers’ and soldiers, allows them to understand the appreciation that Achilles has for them.'],

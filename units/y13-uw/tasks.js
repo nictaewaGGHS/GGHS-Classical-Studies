@@ -33,44 +33,28 @@ courseUnit('y13-uw', {
     { id: 'y13-uw-4-4', url: '4-4/', name: "4.4 Visions of Dante’s Underworld" }
   ],
   sets: [{ id: 's1', name: 'Assessment', about: '', assess: 'y13-uw', mcq: null, sa: [], dnd: null }],
-  // What the Assessment tab shows above the Doc. The task and the schedule come from Nic's own AS 91398 task, "The Infernal Internal".
-  // CLAUDE'S WORDS, FOR NIC TO CHECK (24 Dec 2026): the question prompts and the exemplar. When Nic is happy with them, delete the draft line.
+  // What the Assessment tab shows above the Doc. The task and how it is marked are word for word from Nic's own AS 91398 task, "The Infernal Internal".
+  // CLAUDE'S WORDS, FOR NIC TO CHECK: only the exemplar. When Nic is happy with it, delete the exemplarDraft line.
   // Fields: see taskInfo in units/y11-rr/tasks.js. tools/assessment-doc.js makes the Doc's template from the same words, so change both together.
   taskInfo: {
-    draft: 'The task and the schedule are from your 91398 task and schedule. Claude wrote the question prompts and the exemplar, so please check those.',
     standard: 'Achievement Standard 91398, version 2: Demonstrate understanding of the lasting influences of the classical world on other cultures across time (6 credits)', level: 'NCEA Level 3 / Curriculum Level 8',
-    lead: 'This assessment requires you to demonstrate perceptive understanding of the lasting influences of the classical underworld across at least three points in time.',
-    task: [
-      'You will write a persuasive essay of about 2000-3000 words on this question: To what extent has the classical underworld had a lasting influence on other cultures through time?',
-      'In this assessment you may work in groups to collect and gather evidence and to develop your ideas through discussion. However, you must submit your own work for the assessment and you will be assessed individually.',
-      'Please pay careful attention to the focus of the standard: lasting influences. You will be assessed on how perceptively you explain the lasting influences, not the individual time periods in isolation. You must conform to the assessment and authenticity standards of the Faculty of Social Science. There are no opportunities for reassessment or re-submission.'
-    ],
-    intro: { name: 'For every point in time', pages: ['1-1/'], prompts: ['Use the same questions each time, so that you can compare your answers:', 'How is the underworld represented? Think about its mood, its geography, the journey down (katabasis) and the soul. Quote your evidence.', 'What was the purpose of that representation: who wrote it, for whom, and what was it meant to do?', 'What has this writer taken from earlier versions, what is changed, and why?'] },
-    steps: [
-      { head: 'Your three points in time:', parts: [
-        { name: 'Greece', pages: ['2-1/', '2-5/'], groups: [['', ['What does Homer’s underworld look and feel like, and who gets a better fate in later Greek versions?']]] },
-        { name: 'Rome', pages: ['3-2/', '3-6/'], groups: [['', ['How does Virgil turn Homer’s underworld into a story about duty and Rome?', 'What does Ovid do differently, and why?']]] },
-        { name: 'Medieval Italy', pages: ['4-2/', '4-3/', '4-4/'], groups: [['', ['Which classical people, places and monsters does Dante keep, and what jobs do they do in a Christian hell?']]] },
-        { name: 'The modern world (if you want a fourth)', pages: ['4-4/'], groups: [['', ['Which film, game, book or piece of music still uses the classical underworld, and what for?']]] }
-      ] },
-      { head: 'Then build your argument:', parts: [
-        { name: 'Links between them', pages: ['3-6/', '4-4/'], groups: [['', ['What stayed the same, what changed, and what came back?', 'Did a later writer know the Greek version directly, or through someone else?']]] },
-        { name: 'Reasons', pages: ['3-6/', '4-1/'], groups: [['', ['What did each culture believe or need that explains the change?', 'What can your evidence not tell you?']]] }
-      ] }],
+    // Nic's own words, copied from the task file. Nic, 26 Dec 2026: 91397, 91398 and 91204 "should stick exactly to my task word". Only the topic's name changes, and plain typing slips are fixed. Add nothing.
+    lead: 'This assessment requires you to demonstrate perceptive understanding of the lasting influences of the classical underworld across at least three points in time through a persuasive essay on the following question: To what extent has the classical underworld had a lasting influence on other cultures through time?',
+    task: ['In this assessment you may work in groups to collect and gather evidence and to develop your ideas through discussion. You must submit your own work for the assessment and you will be assessed individually. You must submit a completed essay of approximately 2000-3000 words. To help you write this for each period of time you should consider how your mythological case study is represented and the purpose of that representation. You must conform to the assessment and authenticity standards of the Faculty of Social Science. There are no opportunities for reassessment or re-submission. You will be assessed on how perceptively you explain the lasting influences not the individual time periods in isolation.'],
     tabs: ['Plan', 'Essay'],
-    copyNote: 'the three questions for every point in time, and the ones for the periods you chose, into your Plan tab. Write the whole essay in the Essay tab.',
-    tabNotes: { Plan: 'Copy the prompts you need from the Task tab and paste them here. Then plan your essay.', Essay: 'Write your whole essay here, about 2000-3000 words.' },
+    tabNotes: { Plan: 'Plan your essay here.', Essay: 'Write your essay here.' },
     // Achieved, Merit, Excellence.
     criteria: [
-      'For Achieved you must analyse the lasting influences of the classical world on other cultures, using primary source evidence.',
-      'For Merit you must give an informed analysis: develop hypotheses about the influences and explain a range of aspects, using evidence of specific relevance.',
-      'For Excellence you must analyse with perception and show insight.'
+      'Achievement: Demonstrate understanding of the lasting influences of the classical world on other cultures over time.',
+      'Achievement with Merit: Demonstrate in depth understanding of the lasting influences of the classical world on other cultures over time.',
+      'Achievement with Excellence: Demonstrate perceptive understanding of the lasting influences of the classical world on other cultures over time.'
     ],
-    schedule: [
-      [['Analyses aspects of the classical world and of other cultures at three different points in time.'], ['Links the three points in time to each other explicitly.'], ['Finds themes and patterns across the points in time.']],
-      [['Shows the influences explicitly, in light of that analysis. Describing each period is not enough.'], ['Develops hypotheses about the influences and explains a range of aspects.'], ['Analyses the reasons behind similarities and differences, through insightful discussion of context and cultural expectations.']],
-      [['Uses sufficient primary source evidence.'], ['Uses primary source evidence that is specific and relevant.'], ['Discusses the limitations of the evidence.']]
-    ],
+    schedule: [[
+      ['analyses aspects of the classical world and other cultures at three different points in time', 'explicitly shows the influences of aspects of the classical world on other cultures in light of that analysis', 'uses sufficient primary source evidence'],
+      ['provides an informed analysis of aspects of the classical world and other cultures at three different points in time. The three points in time must be explicitly linked.', 'develops hypotheses about the influences of aspects of the classical world on other cultures', 'explains a range of aspects in discussion points', 'uses sufficient primary source evidence to support the explanation that is specific and relevant to the context'],
+      ['provides an analysis that shows insight into the influences of aspects of the classical world on other cultures at three different points in time', 'analyses the reasons behind similarities and differences through an insightful discussion of context, cultural expectations, or the limitations of the evidence']
+    ]],
+    exemplarDraft: 'Claude wrote this exemplar, so please check it.',
     exemplarNote: 'These examples are about Pygmalion, the sculptor who falls in love with his statue, which is not in this unit. Each is one part of an essay, not a whole one. Look at how each one explains influence, then do the same for your own evidence.',
     exemplar: [
       ['In Ovid’s Metamorphoses, Pygmalion doesn’t like real women, so he carves a perfect woman out of ivory. He falls in love with her and prays to Venus, and the statue comes to life. In 1913 George Bernard Shaw used the story in his play Pygmalion. A professor called Higgins takes Eliza, a poor flower seller, and teaches her to speak like a duchess.',

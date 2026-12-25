@@ -150,7 +150,7 @@
         // Every Year 12 unit is a folder unit (booklet pages + assessment Doc): see units/y12-gr/, y12-dv/, y12-il/, y12-dr/.
         unit('y12-gr', 'Greek Religion', 'Belief Systems', { terms: [1], folder: 'units/y12-gr/', v: 4 }),
         unit('y12-dv', 'Deviance', 'Belief Systems', { terms: [1], folder: 'units/y12-dv/', v: 4 }),
-        unit('y12-il', 'Iliad vs Troy', 'Homeric Epic', { terms: [2], folder: 'units/y12-il/', v: 10 }),
+        unit('y12-il', 'Iliad vs Troy', 'Homeric Epic', { terms: [2], folder: 'units/y12-il/', v: 11 }),
         unit('y12-dr', 'Death of the Roman Republic', 'Death of the Roman Republic', { terms: [2, 3], folder: 'units/y12-dr/', v: 6 })
       ]
     },
@@ -197,10 +197,10 @@
       picks: [{ id: 'y13-t1', name: 'Term 1 unit', term: 1, units: ['y13-me', 'y13-ot', 'y13-uw'], about: 'Choose one unit for Term 1.' }],
       units: [
         // Odyssey through Time and Alexander the Great are folder units (booklet pages): see units/y13-ot/ and units/y13-al/.
-        unit('y13-me', 'Medusa', 'Medusa', { terms: [1], folder: 'units/y13-me/', v: 6, blurb: 'Medusa from Archaic monster to modern symbol: her myth, Greek and Roman art, the Renaissance and today.' }),
-        unit('y13-ot', 'Odyssey through Time', 'Odyssey through Time', { terms: [1], folder: 'units/y13-ot/', v: 7, blurb: 'Homer’s Odyssey, and how Virgil’s Aeneid, the comic The Infinite Horizon and Nolan’s film The Odyssey retold it.' }),
-        unit('y13-uw', 'The Underworld through Time', 'The Underworld through Time', { terms: [1], folder: 'units/y13-uw/', v: 2, blurb: 'What happens when you die? Homer, Virgil, Ovid and Dante, and how each one used the underworld of the poets before.' }),
-        unit('y13-id', 'Ideologies', 'Ideologies', { terms: [2], folder: 'units/y13-id/', v: 13, blurb: 'Compulsory. Study ideas and values through one topic: Greek vase painting, Pompeii, Ovid’s Metamorphoses, Aristophanes, Plato or Ancient Greece.' }),
+        unit('y13-me', 'Medusa', 'Medusa', { terms: [1], folder: 'units/y13-me/', v: 7, blurb: 'Medusa from Archaic monster to modern symbol: her myth, Greek and Roman art, the Renaissance and today.' }),
+        unit('y13-ot', 'Odyssey through Time', 'Odyssey through Time', { terms: [1], folder: 'units/y13-ot/', v: 8, blurb: 'Homer’s Odyssey, and how Virgil’s Aeneid, the comic The Infinite Horizon and Nolan’s film The Odyssey retold it.' }),
+        unit('y13-uw', 'The Underworld through Time', 'The Underworld through Time', { terms: [1], folder: 'units/y13-uw/', v: 3, blurb: 'What happens when you die? Homer, Virgil, Ovid and Dante, and how each one used the underworld of the poets before.' }),
+        unit('y13-id', 'Ideologies', 'Ideologies', { terms: [2], folder: 'units/y13-id/', v: 14, blurb: 'Compulsory. Study ideas and values through one topic: Greek vase painting, Pompeii, Ovid’s Metamorphoses, Aristophanes, Plato or Ancient Greece.' }),
         unit('y13-al', 'Alexander the Great', 'Alexander the Great', { terms: [3], assess: null, exam: true, folder: 'units/y13-al/', v: 6, blurb: 'Compulsory. Assessed in the external exam.' }),
         // Virgil is an optional extra beside Alexander (Nic, 24 Dec 2026). optional: true keeps it out of “Compulsory”, out of the next unit on the home page,
         // and out of who needs a hand on the teacher page until a student sends something from it.

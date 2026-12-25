@@ -6,40 +6,29 @@
    pages = the mini tasks: page id as saved in the Sheet, url inside the site, name, path.
    taskInfo = the topic's assessment, shown in its Assessment tab above the Doc (see task91397 below).
    assess ids need a matching entry in ASSESS in server/Code.gs. */
-/* Every topic's assessment is the same task (AS 91397), with the topic's own ideologies to choose from. The task and the schedule come from Nic's own AS 91397 task and schedule.
-   CLAUDE'S WORDS, FOR NIC TO CHECK (23 Dec 2026): the ideologies and question for each topic (most questions are the booklet pages' own), the planning prompts and the exemplar.
-   When Nic is happy with them, delete the draft line. Fields: see taskInfo in units/y11-rr/tasks.js. tools/assessment-doc.js makes each topic's Doc template from the same words, so change both together.
-   ideologies: [kind of ideology, name, booklet pages, question]. */
+/* Every topic's assessment is the same task (AS 91397), word for word from Nic's own AS 91397 task, with the topic's name in it. Students make their questions with their teacher.
+   CLAUDE'S WORDS, FOR NIC TO CHECK: only the exemplar. When Nic is happy with it, delete the exemplarDraft line.
+   Fields: see taskInfo in units/y11-rr/tasks.js. tools/assessment-doc.js makes each topic's Doc template from the same words, so change both together. */
 {
-  const task91397 = (through, ideologies) => ({
-    draft: 'The task and the schedule are from your 91397 task and schedule. Claude chose the ideologies from the topic’s pages, and wrote the planning prompts and the exemplar, so please check those.',
+  const task91397 = topic => ({
     standard: 'Achievement Standard 91397, version 2: Demonstrate understanding of significant ideology(ies) in the classical world (6 credits)', level: 'NCEA Level 3 / Curriculum Level 8',
-    lead: 'This assessment requires you to demonstrate perceptive understanding of two significant ideologies in the classical world, through ' + through + '.',
-    task: [
-      'You will write two expository essays of 1000-1500 words each, using questions constructed with your teacher based on your interests.',
-      'In this assessment you may work in groups to collect and gather evidence and to develop your ideas through discussion. However, you must submit your own work for the assessment and you will be assessed individually.',
-      'Please pay careful attention to the focus of the standard: significant classical ideologies. Be explicit about your discussion of ideology. You will be assessed on how perceptively you explain the significance of these ideologies to the classical world. You must conform to the assessment and authenticity standards of the Faculty of Social Science. There are no opportunities for reassessment or re-submission.'
-    ],
-    intro: { name: 'In each essay', pages: [], prompts: ['An ideology is a religious, philosophical or political belief system. Explain:', 'What people believed, and who believed it', 'What was happening at the time that made the belief matter', 'Evidence from ancient sources: what each one shows about the belief'] },
-    steps: [
-      { head: 'Choose two ideologies, one for each essay. Use these questions to start, then make your own with your teacher:', parts: ideologies.map(([kind, name, pages, q]) => ({ name: name + ' (' + kind + ')', pages: pages.map(p => p + '/'), groups: [['', [q]]] })) },
-      { head: 'Then push each essay further:', parts: [
-        { name: 'Significance', pages: [], groups: [['', ['Who gained from this belief, and who was controlled or left out by it?', 'What would have been different without it?']]] },
-        { name: 'Insight', pages: [], groups: [['', ['Where do your sources, or modern scholars, disagree?', 'Whose view is missing, and how far can you trust what is left?']]] }
-      ] }],
+    // Nic's own words, copied from the task file. Nic, 26 Dec 2026: 91397, 91398 and 91204 "should stick exactly to my task word". Only the topic's name changes, and plain typing slips are fixed. Add nothing.
+    lead: 'This assessment requires you to demonstrate perceptive understanding of the significant ideologies of ' + topic + ' in the Classical World. You will do this through two expository essays using questions constructed with your teacher based on your interests.',
+    task: ['In this assessment you may work in groups to collect and gather evidence and to develop your ideas through discussion. However, you must submit your own work for the assessment and you will be assessed individually. You must submit two essays of 1000-1500 words. You must conform to the assessment and authenticity standards of the Faculty of Social Science. There are no opportunities for reassessment or re-submission. Please pay careful attention to the focus of the standard: significant classical ideologies (be explicit about your discussion of ideology). You will be assessed on how perceptively you explain the significance of these ideologies to the classical world.'],
     tabs: ['Essay 1: [your first ideology and question]', 'Essay 2: [your second ideology and question]'],
-    copyNote: 'the questions for the ideology you chose, and the ones for every essay, into each essay tab.',
+    tabNotes: { 'Essay 1: [your first ideology and question]': 'Write your first essay here.', 'Essay 2: [your second ideology and question]': 'Write your second essay here.' },
     // Achieved, Merit, Excellence.
     criteria: [
-      'For Achieved you must analyse significant ideologies in the classical world, using primary source evidence.',
-      'For Merit you must give an informed analysis: establish and justify the significance of each ideology and explain a range of its aspects, using evidence of specific relevance.',
-      'For Excellence you must analyse with perception and show insight.'
+      'Achievement: Demonstrate understanding of significant ideology(ies) in the classical world',
+      'Achievement with Merit: Demonstrate in-depth understanding of significant ideology(ies) in the classical world',
+      'Achievement with Excellence: Demonstrate perceptive understanding of significant ideology(ies) in the classical world.'
     ],
-    schedule: [
-      [['Analyses aspects of the ideology.'], ['Explains a range of aspects of the ideology.'], ['Shows insight into a range of aspects, through critical discussion of similarities and differences, themes or patterns.']],
-      [['Relates the ideology to its wider historical context.'], ['Establishes and justifies the significance of the ideology.'], ['Discusses its significance in the wider cultural context, including cultural expectations.']],
-      [['Uses sufficient primary source evidence.'], ['Uses primary source evidence that is specific and relevant.'], ['Discusses the limitations of the evidence, and where primary and secondary sources disagree.']]
-    ],
+    schedule: [[
+      ['analyses aspects of significant ideology(ies) in the classical world', 'relates the ideology(ies) to the wider historical context', 'uses sufficient primary source evidence'],
+      ['provides an informed analysis of significant ideologies in the classical world', 'establishes and justifies the significance of the ideologies in the classical world', 'explains a range of aspects in discussion points', 'uses sufficient primary source evidence to support the explanation that is specific and relevant to the context'],
+      ['provides an analysis that shows insight into a range of aspects and/or factors of significant ideology(ies) in the classical world', 'insight may be shown through critical discussion of similarities and differences, context, cultural expectations, or the limitations of the evidence']
+    ]],
+    exemplarDraft: 'Claude wrote this exemplar, so please check it.',
     exemplarNote: 'These examples are about Stoicism in the Roman Empire, which is not one of your topics. Each is one part of an essay, not a whole one. Look at how each one explains an ideology, then do the same for your own.',
     exemplar: [
       ['Stoicism was a philosophical ideology that was popular with Romans. Stoics believed that you should live by reason and not be ruled by your emotions. Epictetus said that some things are in our control and others are not. This means that people should not worry about things like money or illness, because they can’t control them.',
@@ -70,15 +59,7 @@ courseUnit('y13-id', {
       paths: { 'Path 1': 'Chronological and technical', 'Path 2': 'The Life of Greek Vases', 'Path 3': 'Reading Greek Vases' },
       booklet: ['Path 1: Chronology and technique', 'Path 2: The life of Greek vases', 'Path 3: Reading Greek vases', 'Depth study: The François Vase'],
       sets: [{ id: 'p1', name: 'Assignment', assess: 'y13-id-pots2', mcq: null, sa: [], dnd: null }],
-      taskInfo: task91397('Greek vase painting', [
-        ['religious', 'Death and the afterlife', ['path2-7', '6-4'], 'What do pots made for the dead show Greeks believed about the soul?'],
-        ['religious', 'The gods among mortals', ['4-2', 'path3-1'], 'What do pictures of Dionysos and other gods say about how gods and people should behave?'],
-        ['political', 'Aristocratic and heroic values', ['3-2', '2-2'], 'How did rich families use heroes and funerals to show they deserved to lead?'],
-        ['political', 'The hoplite and the city', ['2-6', '5-2'], 'What does the way men fight and die on pots say about who matters in the city?'],
-        ['political', 'Democracy', ['path3-3', 'path2-6'], 'How could one pot please both aristocrats and ordinary democrats?'],
-        ['political', 'Women and the household', ['path3-2', 'path2-6'], 'Whose ideas about women do these pictures show, and what do they leave out?'],
-        ['philosophical', 'Self-control and excellence', ['path2-4', 'path3-1'], 'What did the symposion teach young men about how to live well?']
-      ]),
+      taskInfo: task91397('Greek vase painting'),
       // Mini tasks: every page of the site has a thick description box (task 'Thick description', saved under the page id).
       pages: [
         { id: "1-1", url: "1-1/", name: "1.1 Neolithic Greek Vases", path: "Path 1" },
@@ -130,15 +111,7 @@ courseUnit('y13-id', {
       paths: { 'Path 1': 'Public Architecture', 'Path 2': 'Private Architecture', 'Path 3': 'Art Works' },
       booklet: ['Path 1: Public architecture', 'Path 2: Private architecture', 'Path 3: Art works'],
       sets: [{ id: 'm1', name: 'Assignment', assess: 'y13-id-pompeii2', mcq: null, sa: [], dnd: null }],
-      taskInfo: task91397('Pompeii', [
-        ['religious', 'Public religion', ['1-5'], 'What did the town and its gods owe each other?'],
-        ['religious', 'Gods of the household', ['2-1', '2-7'], 'What does a lararium show about the familia, including its slaves?'],
-        ['religious', 'Mystery cult', ['3-11', '2-10'], 'What did Dionysus or Isis offer people that public religion did not?'],
-        ['political', 'Loyalty to Rome and the emperor', ['1-4', '1-5'], 'Why did local people pay for buildings that honoured the emperor?'],
-        ['political', 'Public service and elections', ['1-4', '1-7'], 'What did rich men and women get back for what they gave the town?'],
-        ['political', 'Patrons, clients and status', ['2-1', '2-7'], 'How did a house tell visitors who had power?'],
-        ['philosophical', 'Otium and Greek culture', ['2-9', '3-4'], 'Why did Romans fill their homes with gardens, Greek art and myths, and what idea of a good life does it show?']
-      ]),
+      taskInfo: task91397('Pompeii'),
       // Crusty Old Buildings pages save under cob-<page> (see data-prefix on their lms.js script tag).
       pages: [
         { id: "cob-1-1", url: "1-1/", name: "1.1 Campania and the Eruption", path: "Path 1" },
@@ -179,16 +152,7 @@ courseUnit('y13-id', {
       paths: { 'Getting started': 'Ideology, Ovid and Augustus', 'Book 1': 'Creation to Syrinx', 'Books 2–3': 'Phaethon to Pentheus', 'Books 4–8': 'Salmacis to Erysichthon', 'Ideologies': 'Pulling it together' },
       booklet: ['Getting started', 'Book 1', 'Books 2–3', 'Books 4–8', 'Ideologies'],
       sets: [{ id: 'o1', name: 'Assignment', assess: 'y13-id-ovid2', mcq: null, sa: [], dnd: null }],
-      taskInfo: task91397('Ovid’s Metamorphoses', [
-        ['religious', 'Pietas and divine justice', ['i-1', '1-3'], 'Do the gods of the Metamorphoses punish wrongdoing, or simply punish?'],
-        ['political', 'Augustan ideology', ['i-2', '0-4'], 'Does Ovid support, question or laugh at what Augustus wanted Romans to believe?'],
-        ['political', 'Gender, violence and power', ['i-3', '1-6'], 'What does the poem assume about women’s bodies and men’s power?'],
-        ['political', 'Fathers and daughters', ['i-4', '3-6'], 'How does Ovid’s picture of fathers sit beside Augustus’ laws on marriage and children?'],
-        ['philosophical', 'Order and nature', ['i-5', '1-1'], 'Is the universe ordered by a god, or does nature make itself?'],
-        ['philosophical', 'Hubris and the middle way', ['i-6', '3-4'], 'Is Ovid teaching the golden mean, or admiring those who break it?'],
-        ['philosophical', 'The body and identity', ['i-7', '2-6'], 'If the body changes, what is left of the person?'],
-        ['political', 'Art and authority', ['i-8', '3-3'], 'Who controls the story: the ruler or the artist?']
-      ]),
+      taskInfo: task91397('Ovid’s Metamorphoses'),
       // Mini tasks: each booklet page's answers (task 'Page answers', saved under the page id y13-id-ovid-<n>).
       miniNote: 'Most Ovid pages are for reading, with organisers to fill in on paper, in your booklet. The ones with questions to send say Not started until you send them.',
       pages: [
@@ -236,14 +200,7 @@ courseUnit('y13-id', {
       paths: { 'Part 0': 'Approaching Aristophanes', 'Parts 1–2': 'Democracy and demagogues', 'Parts 3–5': 'War, empire and class', 'Parts 6–8 and Synthesis': 'New ideas, utopia, saving the city' },
       booklet: ['Part 0', 'Parts 1–2', 'Parts 3–5', 'Parts 6–8 and Synthesis'],
       sets: [{ id: 'a1', name: 'Assignment', assess: 'y13-id-aristophanes2', mcq: null, sa: [], dnd: null }],
-      taskInfo: task91397('the plays of Aristophanes', [
-        ['political', 'Radical democracy', ['1-1', '1-3'], 'Does Aristophanes attack democracy, or the way it is working?'],
-        ['political', 'Demagoguery', ['2-1', '2-2'], 'Who is to blame for leaders like Kleon: the leaders or the dēmos?'],
-        ['political', 'Elitism and oligarchy', ['1-4', '5-1'], 'What was the democracy afraid of, and whose side is Aristophanes on?'],
-        ['political', 'Imperialism', ['4-1', '4-2'], 'Does Aristophanes question the empire, or only who profits from it?'],
-        ['political', 'Peace and Panhellenism', ['3-1', '3-3'], 'Who wants peace in the plays, and why can’t they get it?'],
-        ['political', 'Conservatism', ['6-1', '8-1'], 'Why do the good old days matter so much in Clouds and Frogs?']
-      ]),
+      taskInfo: task91397('Aristophanes'),
       // Mini tasks: each booklet page's answers (task 'Page answers', saved under the page id y13-id-aristophanes-<n>).
       miniNote: 'Each Aristophanes booklet page has questions to answer and send to your teacher (the organisers are done in your paper booklet).',
       pages: [
@@ -280,16 +237,7 @@ courseUnit('y13-id', {
       paths: { 'Booklet 1': 'Ways of Knowing', 'Booklet 2': 'Euthyphro', 'Booklet 3': 'Meno', 'Booklet 4': 'Republic Book 1' },
       booklet: ['Booklet 1: Ways of Knowing', 'Booklet 2: Euthyphro', 'Booklet 3: Meno', 'Booklet 4: Republic Book 1'],
       sets: [{ id: 'l1', name: 'Assignment', assess: 'y13-id-plato2', mcq: null, sa: [], dnd: null }],
-      taskInfo: task91397('Plato’s dialogues', [
-        ['religious', 'Holiness and the gods', ['1-2', '1-3'], 'Is something good because the gods love it, or do they love it because it is good?'],
-        ['religious', 'Miasma and sacrifice', ['1-4'], 'Is religion a trade with the gods?'],
-        ['political', 'Civic justice', ['1-5', '1-1'], 'Why did Athens want courts, and not families, to deal with killing?'],
-        ['philosophical', 'Knowledge and belief', ['0-4', '2-5'], 'Is a true belief as good as knowing?'],
-        ['philosophical', 'Virtue', ['2-1', '2-3'], 'Can virtue be taught, or bought?'],
-        ['philosophical', 'The soul and recollection', ['2-4'], 'What changes if learning is really remembering?'],
-        ['political', 'Might is right', ['3-4'], 'Is justice just the advantage of the stronger?'],
-        ['philosophical', 'Justice in the soul', ['3-5'], 'If you could get away with anything, would you still be just?']
-      ]),
+      taskInfo: task91397('Plato'),
       // Mini tasks: each booklet page's answers (task 'Page answers', saved under the page id y13-id-plato-<n>).
       miniNote: 'Each Plato booklet page has questions to answer and send to your teacher (the organisers are done in your paper booklet).',
       pages: [
@@ -321,16 +269,7 @@ courseUnit('y13-id', {
       paths: { 'Booklet 1': "Mycenae", 'Booklet 2': "The World of Homer", 'Booklet 3': "The Rise of the Polis", 'Booklet 4': "Tyranny", 'Booklet 5': "Sparta", 'Booklet 6': "Archaic Athens", 'Booklet 7': "Greece and Persia", 'Booklet 8': "The Athenian Empire and the Peloponnesian War" },
       booklet: ["Booklet 1: Mycenae", "Booklet 2: The World of Homer", "Booklet 3: The Rise of the Polis", "Booklet 4: Tyranny", "Booklet 5: Sparta", "Booklet 6: Archaic Athens", "Booklet 7: Greece and Persia", "Booklet 8: The Athenian Empire and the Peloponnesian War"],
       sets: [{ id: 'l1', name: 'Assignment', assess: 'y13-id-greece2', mcq: null, sa: [], dnd: null }],
-      taskInfo: task91397('ancient Greece', [
-        ['political', 'Palace kingship', ['1-5', '1-3'], 'What gave a wanax the right to rule?'],
-        ['political', 'The heroic code', ['2-6'], 'What did Homer’s heroes live for, and who was left out?'],
-        ['political', 'The polis and the citizen', ['3-2', '3-4'], 'Was the polis a place or an idea?'],
-        ['religious', 'Religion and the city', ['3-5', '3-7'], 'Was religion still tied to rulers in the polis?'],
-        ['political', 'Tyranny', ['4-1', '4-7'], 'Was tyranny good for the Greek polis?'],
-        ['political', 'The Spartan system', ['5-4', '5-6'], 'Who really ran Sparta, and what did it expect of its people?'],
-        ['political', 'Athenian democracy', ['6-4', '6-7'], 'Did Cleisthenes invent democracy, or just win a fight?'],
-        ['political', 'Empire', ['8-2', '8-6'], 'How did Athenians justify ruling other Greeks?']
-      ]),
+      taskInfo: task91397('Ancient Greece'),
       // Mini tasks: each booklet page's answers (task 'Page answers', saved under the page id y13-id-greece-<n>).
       miniNote: 'Each Ancient Greece booklet page has questions to answer and send to your teacher (the tables and organisers are done in your paper booklet).',
       pages: [

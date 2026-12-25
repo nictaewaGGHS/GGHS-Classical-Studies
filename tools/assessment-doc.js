@@ -35,13 +35,13 @@ if (what === 'tabs') {
 } else {
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'), F = 'font-family:Arial;';
   const p = (s, st) => `<p style="${F}font-size:9.5pt;line-height:1.1;margin:0 0 4pt;${st || ''}">${s}</p>`;
-  const cells = [[x.intro.name, x.intro.prompts, true]].concat(...x.steps.map(st => st.parts).flat().map(c => c.groups.map(([t, qs]) => [c.name + (t && t !== c.name ? ': ' + t[0].toLowerCase() + t.slice(1) : ''), qs])), x.sources ? [['Key sources', x.sources]] : []);
+  const cells = !x.intro ? [] : [[x.intro.name, x.intro.prompts, true]].concat(...x.steps.map(st => st.parts).flat().map(c => c.groups.map(([t, qs]) => [c.name + (t && t !== c.name ? ': ' + t[0].toLowerCase() + t.slice(1) : ''), qs])), x.sources ? [['Key sources', x.sources]] : []);
   const cell = c => !c ? '<td></td>' : `<td style="width:50%;vertical-align:top;border:1pt solid #b8a68c;padding:4pt 6pt${c[2] ? ';background-color:#f3ecdc' : ''}">${p('<b>' + esc(c[0]) + '</b>', 'color:#8a4a1a;margin:0 0 2pt;')}${c[2] ? p(esc(c[1][0]), 'margin:0;') : ''}<ul style="margin:0">${c[1].slice(c[2] ? 1 : 0).map(q => `<li style="${F}font-size:9.5pt;line-height:1.1;margin:0 0 0 -20pt">${esc(q)}</li>`).join('')}</ul></td>`;
   let rows = ''; for (let i = 0; i < cells.length; i += 2) rows += `<tr>${cell(cells[i])}${cell(cells[i + 1])}</tr>`;
   console.log(`<html><head><meta charset="utf-8"></head><body>`
     + `<h1 style="${F}font-size:17pt;font-weight:bold;color:#8a4a1a;margin:0 0 2pt">${esc(what)}</h1>` + p(esc(x.standard), 'color:#5a4636;') + p('<b>Name:</b> ')
     + p('<b>' + esc(x.lead) + '</b>') + x.task.map(t => p(esc(t))).join('')
-    + `<h2 style="${F}font-size:12pt;font-weight:bold;margin:6pt 0 2pt">Question prompts</h2>`
+    + (!x.intro ? '' : `<h2 style="${F}font-size:12pt;font-weight:bold;margin:6pt 0 2pt">Question prompts</h2>`
     + p(`<b>Copy the prompts you need into your work tabs:</b> ${esc(x.copyNote)}`)
-    + `<table style="width:100%;border-collapse:collapse">${rows}</table></body></html>`);
+    + `<table style="width:100%;border-collapse:collapse">${rows}</table>`) + '</body></html>');
 }
