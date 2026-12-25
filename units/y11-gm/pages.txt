@@ -206,10 +206,10 @@ map SEQUENCE | Flow chart | Sequence the making of Pandora. Write which god gave
 order Flow chart: Hesiod: Works and Days | Put these in order, as in your booklet’s flow chart. | Zeus' order ;; Hephaestus: clay ;; Athene: weaving, finery ;; Aphrodite: grace, longing ;; Hermes: lies, deceit ;; Epimetheus takes the gift; the jar
 ## Commentary | 23
 p The myth of Pandora positions the creation of women as a curse.
-p Zeus created the first female to “look like a shy virgin” (574) adorned with a “golden tiara” (581), and a “wreath of luscious springtime flowers” (580).
-p Her virginal, youthful, and beautiful appearance is a facade that is “irresistible to men” (593) and is duplicitous as it hides her “lovely evil” (588).
+p In the _Theogony_, Zeus created the first female to “look like a shy virgin” (_Theogony_ 574) adorned with a “golden tiara” (581), and a “wreath of luscious springtime flowers” (580).
+p Her virginal, youthful, and beautiful appearance is a facade that is “irresistible to men” (_Theogony_ 593) and is duplicitous as it hides her “lovely evil” (588).
 q How is Pandora's appearance a facade?
-p The creation of Pandora is the birth of “the deadly race and population of women, a great infestation among mortal men” (595-6).
+p The creation of Pandora is the birth of “the deadly race and population of women, a great infestation among mortal men” (_Theogony_ 595-6).
 p Hesiod indicates men cannot escape evil. (1) A man who “escapes marriage and women’s harm” will “come to deadly old age without any sons to support him”. (2) A man who marries a good woman has to balance life “between evil and good” in a constant struggle. (3) A man who has an abusive woman lives with a “pain in spirit, an incurable evil”.
 p Marriage is defined in terms of male concerns with lineage, the estate, and the nature of the wife.
 q Why does Hesiod say men cannot escape the evil of women?

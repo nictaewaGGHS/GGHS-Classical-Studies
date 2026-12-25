@@ -1,7 +1,7 @@
 # Gender and Myth (Year 11): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y11-gm
-# Left out while Nic decides: Works and Days line numbers 36 (2.2), Iphigenia going willingly 37 (3.1), line 1260 38, order of lines in the chorus and Medea exchange 39 (3.6), Pentheus' armed force 40 (3.8)
+# Left out while Nic decides: Iphigenia going willingly 37 (3.1), line 1260 38, order of lines in the chorus and Medea exchange 39 (3.6), Pentheus' armed force 40 (3.8)
 
 === 1.1
 ? What is the difference between sex and gender?
