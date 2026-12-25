@@ -60,6 +60,8 @@ y11-rr 6.4 | In 169 BCE Apollo’s statue wept for three days.
 + Anagnia | 41.742, 13.159 | town
 y11-rr 6.4 | In the same year a cow talked here.
 + Minturnae | 41.242, 13.768 | town
+y11-rr 6.4 | And here the sky seemed to be on fire.
++ Reate | 42.404, 12.857 | town
 y11-rr 6.4 | And here it rained stones.
 + Drepanum | at Drepanum
 y11-rr 6.3 | Claudius Pulcher threw the sacred chickens into the sea because they wouldn’t eat. Then he lost the battle.
