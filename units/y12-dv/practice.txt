@@ -1,7 +1,7 @@
 # Deviance (Year 12): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y12-dv
-# Left out while Nic decides: 3 warm milk quotation and the name of phase 3, 4 date of the oldest manuscript, 9 Tzenetch and Ragha, 10 Fargards 8 and 16 (sensitive), 13 and 14 some strong or sexual sources, 15 the missing meanings of the ingredients, 16 date of the first curse tablets (Year 12 facts to check). Every other short question has a model answer
+# Left out while Nic decides: 3 warm milk quotation and the name of phase 3, 9 Tzenetch and Ragha, 10 Fargards 8 and 16 (sensitive), 13 and 14 some strong or sexual sources, 15 the missing meanings of the ingredients, 16 date of the first curse tablets (Year 12 facts to check). Every other short question has a model answer
 
 === 0
 ? What is deviance, and why do sociologists say it is socially constructed?

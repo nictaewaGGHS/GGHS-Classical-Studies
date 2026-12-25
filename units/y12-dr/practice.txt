@@ -1,7 +1,7 @@
 # Death of the Roman Republic (Year 12): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y12-dr
-# Left out while Nic decides: 1.2 Mithridates in 90 BCE and Sulla's laws, 1.3 Catiline, 1.4 Isauricus, 1.9 Julia's baby, 1.10 Pompey's illness (not in the source), 2.5 Cicero reference, 2.8 Lucius Antonius' year as consul and whom Octavian married, 2.9 twenty talents, 2.10 the sestertius (Year 12 facts to check). Every other short question has a model answer
+# Left out while Nic decides: 1.2 Mithridates in 90 BCE and Sulla's laws, 1.3 Catiline, 1.4 Isauricus, 1.9 Julia's baby, 1.10 Pompey's illness (not in the source), 2.5 Cicero reference, 2.8 Lucius Antonius' year as consul and whom Octavian married, 2.10 the sestertius (Year 12 facts to check). Every other short question has a model answer
 
 === 0.1
 ? What positions in society are our sources from?
