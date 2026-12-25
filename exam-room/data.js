@@ -300,7 +300,7 @@ window.EXAM_ROOM = {
       quotes: [
         ['x1', '0-3', 'Alexander on what his father did for Macedon', 'Philip took you in hand when you were a collection of {impoverished nomads}', 'Arrian, Anabasis 7.9', 'C'],
         ['x2', '0-5', 'The Spartans on Philip’s peace for Greece', 'what was not agreed on by the cities but {imposed by a conqueror} was not peace but {servitude}', 'Justin 9.5', 'CI'],
-        ['x3', '1-1', 'Alexander takes the throne', 'only the {name of the king} had been changed', 'Named as Curtius Rufus in the booklet, but probably a modern summary: Curtius’ first two books are lost. Don’t quote it as Curtius', 'SC'],
+        ['x3', '1-1', 'Alexander takes the throne', 'only the {name of the king} had been changed', 'A modern summary, not an ancient source: Curtius’ first two books are lost', 'SC'],
         ['x4', '1-1', 'Why Alexander destroyed Thebes', 'by this {act of terror} take the {heart} out of anyone else who might venture to rise against him', 'Diodorus 17.9', 'L'],
         ['x5', '1-2', 'Alexander throws his spear into the beach', 'he accepted Asia as a {spear-won gift} from the {gods}', 'Diodorus 17.17', 'SI'],
         ['x6', '1-5', 'Alexander after the Granicus', 'He showed great care for the {wounded}, {personally visiting} every one of them', 'Arrian, Anabasis 1.16', 'L'],
