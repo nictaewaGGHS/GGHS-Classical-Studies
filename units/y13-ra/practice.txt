@@ -228,6 +228,9 @@ quiz Why was the title king dangerous? | Romans hated kings | It was a Greek wor
 ?+ How do the bare feet and the cloak change the way we see a general?
 = They are how gods and heroes are shown, so he seems more than human.
 + I said gods or heroes ;; I said more than an ordinary general
+?+ What does the coin tell us that the statue can’t?
+= The coin was made for everybody and names the event, SIGNIS RECEPTIS. So we know that the return of the standards was official news.
++ I said the coin was seen by many people or was official ;; I said it names the standards
 
 === 2.1
 ? What event is on the breastplate?
@@ -285,6 +288,9 @@ quiz Why did Augustus want Venus in his family? | It gave him a goddess for an a
 ?+ Explain how one plant or animal on the altar carries an idea about Augustus’ rule.
 = The acanthus grows many plants in a perfect pattern. It says that his peace makes nature rich and orderly.
 + I named a plant or animal ;; I linked it to peace, plenty or order
+?+ What does the snake near the birds’ nest add to the picture of peace?
+= It shows that danger still exists under the surface, so peace has to be looked after, or guarded by Augustus.
++ I described the snake and the nest ;; I gave an idea about danger or protection
 
 === 2.2
 ? In what years was the altar begun and dedicated?
@@ -347,6 +353,9 @@ quiz Who had the altar rebuilt in the 1930s? | Mussolini | Napoleon ;; The Pope 
 ?+ What do the priests and senators add to the message?
 = They show that the Republic’s old institutions still exist and support Augustus.
 + I said Senate or priests still have a place ;; I said they support Augustus or tradition
+?+ Why should we be careful with the faces on the north side?
+= Most of the heads were carved in modern times, so they can’t tell us who the people were.
++ I said the heads are modern or restored ;; I said what we can’t use them for
 
 === 2.3
 ? What does Agrippa have on his head?
@@ -416,6 +425,9 @@ quiz Which order are the columns? | Composite | Doric ;; Ionic ;; Tuscan | It is
 ?+ Compare the small frieze outside with the panels inside.
 = The frieze has separate little figures that are easy to read from far away. The panels are deep and crowded and put you inside the parade.
 + I described the frieze ;; I described the panels ;; I linked it to where the viewer stands
+?+ How does the eagle in the vault use the position of the viewer?
+= It can only be seen by looking straight up from underneath, so you look up to heaven, and the figures are squashed to look right from there.
++ I said the viewer looks up ;; I linked it to heaven or to the squashed figures
 
 === 2.4
 ? Which war does the arch celebrate?
@@ -491,6 +503,9 @@ quiz Who is on top of the column today? | St Peter | Trajan ;; Augustus ;; Victo
 ?+ Choose a place where the artist “cheats” with size or viewpoint. Why is it useful?
 = The boats are too small for the soldiers. We look at the army and not at the bridge, so the message is clear.
 + I gave an example ;; I said it makes the story or message clearer
+?+ Why might the artist show so much building and so little killing?
+= It shows the army as disciplined and useful, bringing order to a wild place, so the war looks right and well run.
++ I said it shows discipline or skill ;; I said it makes the war or the emperor look good
 
 === 2.5
 ? Who was king of Dacia?
@@ -551,6 +566,9 @@ quiz How long did it take to build, at most? | About three years | About thirty 
 ?+ Could the new style be a choice and not a failure?
 = Yes. Facing Constantine to the front, in the middle of matching rows, makes his power very clear, even if the people look less real.
 + I described a feature of the style ;; I said what it makes clear
+?+ Pick one reused piece. What did Constantine gain from it?
+= For example, Hadrian’s hunting scenes show courage and good taste. With his own face on them, Constantine takes over Hadrian’s good name.
++ I named a reused piece ;; I said what it shows about the old emperor ;; I linked it to Constantine
 
 === 3.1
 ? What are spolia?
@@ -1029,6 +1047,9 @@ quiz Who put stern portraits on their roadside tombs? | Freedmen | Vestal Virgin
 ?+ Is verism more honest than Augustus’ smooth face?
 = Not necessarily. Both are choices. Wrinkles were made to show experience, just as smooth skin was made to show calm.
 + I said both are chosen ;; I explained what one of them wants us to think
+?+ How is the tomb of the Vibius family like the togatus, and how is it different?
+= Both show serious, lined faces and formal dress. The togatus shows off his ancestors, but the tomb shows the family itself, because an ex-slave had no ancestors to show.
++ I gave a similarity ;; I gave a difference ;; I explained the difference
 
 === 4.3
 ? What is verism?
