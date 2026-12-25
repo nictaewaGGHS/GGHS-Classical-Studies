@@ -8,7 +8,7 @@
 = In this life, in the mortal world, while you still had a body to enjoy it with. The afterlife was thought to be bleak.
 + I said happiness was in this life ;; I said the afterlife was bleak
 ? Name two ways that figures in myth escaped death.
-= They became gods, or they were whisked away to a paradise at the edge of the world.
+= They became gods, or they achieved immortality in a paradise at the edge of the world.
 + I said some became gods ;; I said some were taken to a paradise
 ? List the three kinds of cause of death.
 = Death could come from the natural world, such as a storm or an animal; from another human, such as an enemy soldier; or from divine and magical forces, such as gods, ghosts or disease.
@@ -45,7 +45,7 @@ quiz What is a limit of Sappho’s poem as evidence? | It is an insult to a riva
 + I named Hades
 ? What does Pluto mean?
 = It means “the enricher”.
-+ I gave the meaning “enricher” or “rich one”
++ I gave the meaning “enricher”
 ? Which part of the world did Poseidon get?
 = The sea.
 + I said the sea
@@ -200,7 +200,7 @@ quiz What did women of the family do at a funeral? | Wailed and scratched their 
 = He is married to Helen, the daughter of Zeus. It isn’t because he is good.
 + I said he married Helen ;; I said it isn’t about being good
 ? What are the souls of the suitors compared to?
-= Bats squeaking in a cave.
+= A bat gibbering in a cave.
 + I said bats
 ? Where do you stand, from “Torture” to “Paradise”? Give your reasons.
 = For example: I would put it in the middle. Sisyphus is in torment and Achilles hates it there, but Orion still does what he loved and Menelaus gets a paradise. For most people it is only dull.
@@ -214,7 +214,7 @@ quiz What would Achilles rather be than king of the dead? | A poor man’s serva
 quiz What is Minos doing in Homer’s underworld? | Settling quarrels | Guarding a gate ;; Rowing a boat ;; Punishing Sisyphus | He keeps order, as a king would. | Life goes on, sort of
 quiz What do Tityos, Tantalus and Sisyphus have in common? | They offended the gods | They died at Troy ;; They were not buried ;; They were Odysseus’ men | Ordinary people are not punished in Homer. | Life goes on, sort of
 quiz Why will Menelaus go to Elysium? | He is Zeus’ son-in-law | He was a good king ;; He won the war alone ;; He joined the Mysteries | He is married to Helen. | The right connections
-quiz What are the ghosts of the suitors compared to? | Squeaking bats | Falling leaves ;; A swarm of bees ;; Barking dogs | They follow Hermes down like bats in a cave. | The right connections
+quiz What are the ghosts of the suitors compared to? | Gibbering bats | Falling leaves ;; A swarm of bees ;; Barking dogs | They follow Hermes down like bats in a cave. | The right connections
 
 === 2.2
 ? Whom does Odysseus go to consult?
@@ -422,7 +422,7 @@ quiz What does the play show that has changed since Homer? | Ordinary people hav
 = It makes life look better. Even Achilles would rather be a servant who is alive.
 + I said life looks better ;; I used an example
 ? What do two of the river names mean?
-= Pyriphlegethon means blazing fire and Cocytus means wailing. Lethe is forgetting.
+= Pyriphlegethon means flaming fire and Cocytus means lamentation (wailing). Lethe is forgetting.
 + I gave two rivers with their meanings
 ? How does Tartarus change over time?
 = In Homer and Hesiod it is a prison for Titans. Later it is where wicked humans are punished.
@@ -460,7 +460,7 @@ quiz What does the play show that has changed since Homer? | Ordinary people hav
 ? Achilles says that he would rather be a servant than king of the dead. Do you agree with him? (Next, Booklet 2: Virgil and Ovid borrow almost everything.)
 = For example: I agree with him, because even a hard life has light, food and people in it. But he chose glory himself, and he is still proud when he hears that his son is brave.
 + I gave my opinion ;; I gave a reason
-quiz What does Pyriphlegethon mean? | Blazing fire | Wailing ;; Forgetting ;; Sorrow | Cocytus means wailing. | Geography
+quiz What does Pyriphlegethon mean? | Flaming fire | Lamentation ;; Forgetting ;; Sorrow | Cocytus is the River of Lamentation. | Geography
 quiz Where do the ordinary dead go in Homer? | The Asphodel meadow | Tartarus ;; Elysium ;; The Isles of the Blest | Elysium is for a lucky few. | Geography
 quiz Who is Tartarus for in Homer and Hesiod? | Titans | Poets ;; Slaves ;; Initiates | Later it becomes a place to punish wicked humans. | Geography
 quiz Why were the dead given an obol? | To pay Charon | To feed Cerberus ;; To bribe Minos ;; To buy a tomb | It was put in the mouth. | Souls
@@ -1129,7 +1129,7 @@ quiz What do Cook and Herzman call Ulysses? | An anti-Aeneas | A second Dante ;;
 ? What did Dante take from Virgil for Purgatory?
 = The idea that souls are made clean before they can be happy, by wind, water and fire.
 + I said souls are cleaned
-? Do you agree with the last two sentences?
+? “The classical underworld gave Dante the building & most of the staff. Christianity gave him the rules.” Do you agree?
 = For example: mostly. The places and the guards are classical and the rules are Christian. But Dante also took the idea of deserving your fate from Virgil, so some of the rules are classical too.
 + I agreed or disagreed ;; I gave a reason
 ? What are your three points in time?
