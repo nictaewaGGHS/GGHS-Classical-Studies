@@ -75,7 +75,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank, My notes (every unit), Topic quizzes, Underworld assessment, Gadgets.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 11 plus Sparta page 2, card pictures (15), End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank, My notes (every unit), Topic quizzes, Underworld assessment, Gadgets, Roman art notes.');
 }
 
 function doPost(e) {
