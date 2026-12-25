@@ -1,7 +1,7 @@
 # Roman Society (Year 11): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y11-rs
-# Left out while Nic decides: Patricians as two classes 1 (2.1), 800,000 sesterces 3, bribery 4, Martial 5, female slave words 6, who was killed 7, sons as patricians 8, Tiro letter 9 (4.2)
+# Left out while Nic decides: Patricians as two classes 1 (2.1), 800,000 sesterces 3, bribery 4, female slave words 6, who was killed 7, sons as patricians 8, Tiro letter 9 (4.2)
 
 === 1.1
 ? In your own words, what is social stratification? Name three things a society might use to rank people.
