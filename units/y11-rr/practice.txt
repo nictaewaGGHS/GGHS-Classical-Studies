@@ -8,7 +8,7 @@
 #   quiz   question | right answer | wrong ;; wrong ;; wrong | why (shown after they choose) | the part of the page to look back at
 # _word_ = italics.
 # Left out while Nic decides (Year 11 facts to check): blindfolded augur 18, which king 20,
-# white bulls 22, Purification of Arms 23 (that question has no model answer yet), Saturn as blight god 24.
+# Saturn as blight god 24.
 
 === 1
 ? Where does the word ‘religion’ come from, and what does religion describe?
@@ -340,7 +340,7 @@ quiz A priestess speaks the god’s words to the people. Which of Woodhead’s t
 = Most families had their own calendar to mark important dates and festivals. In Petronius’ _Satyricon_, Trimalchio had two on his door: one for when to go out to dinner and one for lucky and unlucky days. Pliny says a white stone or mark meant a good day and a black one a bad day.
 + I said families marked important dates or festivals ;; I used Trimalchio’s two calendars or Pliny’s white and black marks
 ? Did everyone need to attend a state ceremony? What happened on 1 January, and what happened when the Romans neglected the Feralia?
-= No, it only mattered that the ceremony was carried out correctly. On 1 January the consuls put on their purple-bordered togas, processed down the Sacred Way and made their first sacrifice for the state. When the Feralia was neglected, Ovid says Rome grew hot with funeral fires and ghosts came out of the tombs and howled in the streets.
+= No, it only mattered that the ceremony was carried out correctly. On 1 January the consuls put on their purple-bordered togas, processed down the Sacred Way and made their first sacrifice for the state, with white bulls for Jupiter. When the Feralia was neglected, Ovid says Rome grew hot with funeral fires and ghosts came out of the tombs and howled in the streets.
 + I said not everyone had to attend, but it had to be done correctly ;; I described the consuls on 1 January ;; I described the ghosts or the funeral fires
 ? What happened at the Compitalia, and what was its purpose?
 = At the Compitalia, farmers hung a plough on the shrine, with a wooden doll for every free person and a woollen ball for every slave. The next day there was a sacrifice and a holiday. Cities had plays, dances and games. It marked the end of the agricultural year, and was meant to reinvigorate the farm and build a sense of identity among local people.
@@ -363,6 +363,9 @@ quiz A priestess speaks the god’s words to the people. Which of Woodhead’s t
 ? What were the Lemures, and how were they driven away? What does the proverb ‘off the bridge with the sixty-year-olds’ refer to?
 = The _Lemures_ were the terrifying shades of people who had died before their time. To drive them away you got up at midnight, washed your hands, and spat out nine black beans while walking barefoot, saying “with these I ransom me and mine”. A loud gong ended the ritual. The proverb refers to human sacrifice in times of famine, later replaced by puppets.
 + I said who the _Lemures_ were ;; I described the ritual with the beans or the gong ;; I linked the proverb to human sacrifice in famine
+?+ What happened at the October Horse?
+= There was a horse race on 15 October, and the winning horse was sacrificed to Mars. Its tail was raced to the temple so that its blood could be used as an ingredient, and its head was cut off and displayed.
++ I mentioned the race ;; I said the winning horse was sacrificed to Mars ;; I said what happened to the tail or the head
 ? Describe the Saturnalia. What does Statius say about the Saturnalia banquet?
 = The Saturnalia was a great holiday of peace and goodwill that began on 17 December. Courts and shops shut, people wore casual clothes, gambling was allowed in public, and masters waited on their slaves at meals. Statius says that rich or poor, everyone can boast that they share the emperor’s table, and that it brings happiness to the whole people.
 + I said it was a December holiday of peace and goodwill ;; I described at least two customs ;; I said Statius shows rich and poor sharing the emperor’s table

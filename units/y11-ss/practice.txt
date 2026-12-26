@@ -1,7 +1,7 @@
 # Spartan Society (Year 11): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y11-ss
-# Left out while Nic decides: population figures 10 (1.1), helots as Messenians 11, yearly war reference 12, Arkhidamos 13 (2.4), gravestones 14, workshop of war 15 (2.5), freedom reference 16
+# Left out while Nic decides: population figures 10 (1.1), helots as Messenians 11, Arkhidamos 13 (2.4), workshop of war 15 (2.5)
 
 === 1.1
 ? Name the four groups who were free but not citizens. How did a Spartiate become a hypomeion, and how did a helot become a neodamode?

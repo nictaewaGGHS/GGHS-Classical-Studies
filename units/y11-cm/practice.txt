@@ -1,7 +1,7 @@
 # Creation Myths (Year 11): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y11-cm
-# Left out while Nic decides: Khronos or Kronos 25, sun and moon among the Titans 26, Cronos' curse and Metis 27 (1.8), Typhoeus as the Gigantomachy 28, Edda dates 29, Garm 30, rebirth as a late Christian addition 31 (2.11)
+# Left out while Nic decides: Khronos or Kronos 25, Cronos' curse and Metis 27 (1.8), Edda dates 29, Garm 30, rebirth as a late Christian addition 31 (2.11)
 
 === 1.1
 ? What does 'Theogony' mean, and what kind of myth is it?
@@ -218,11 +218,11 @@ quiz Why did Cottus say they would help Zeus? | He had freed them | He had paid 
 ? Describe Typhoeus and how Zeus defeated him.
 = Typhoeus was a dragon with a hundred snake heads, fire in his eyes, and voices that sounded like bulls, lions and puppies. Zeus leaped down from Olympus, blasted his heads with lightning, beat him, and threw him into Tartarus.
 + I described the hundred heads, fire or voices ;; I said Zeus used lightning or blows ;; I said he was thrown into Tartarus
-quiz Who were the parents of Typhoeus? | Gaea and Tartarus | Zeus and Hera ;; Cronus and Rhea ;; Night and Erebos | He was the youngest of her children. | Document: Hesiod, Gigantomachy
-quiz How many snake heads did Typhoeus have? | A hundred | Three ;; Nine ;; Fifty | Fire blazed from the eyes in each one. | Document: Hesiod, Gigantomachy
-quiz What made the duel different from the war with the Titans? | Zeus fought alone | Zeus used no weapons ;; Zeus was a child ;; Zeus fought in disguise | It showed his individual prowess. | The Gigantomachy
-quiz What would have happened if Zeus had not acted quickly? | Typhoeus would have ruled | The sun would have gone out ;; Humans would have won ;; Cronus would have died | Hesiod says he would have been master of mortals and immortals. | Document: Hesiod, Gigantomachy
-quiz What did Zeus do once he had won? | Became king and gave out honours | Freed the Titans from Tartaros ;; Left Olympus to live on earth ;; Shared his throne with Typhoeus | He could now officially take the kingship. | The Gigantomachy
+quiz Who were the parents of Typhoeus? | Gaea and Tartarus | Zeus and Hera ;; Cronus and Rhea ;; Night and Erebos | He was the youngest of her children. | Document: Hesiod, Typhonomachy
+quiz How many snake heads did Typhoeus have? | A hundred | Three ;; Nine ;; Fifty | Fire blazed from the eyes in each one. | Document: Hesiod, Typhonomachy
+quiz What made the duel different from the war with the Titans? | Zeus fought alone | Zeus used no weapons ;; Zeus was a child ;; Zeus fought in disguise | It showed his individual prowess. | The Typhonomachy
+quiz What would have happened if Zeus had not acted quickly? | Typhoeus would have ruled | The sun would have gone out ;; Humans would have won ;; Cronus would have died | Hesiod says he would have been master of mortals and immortals. | Document: Hesiod, Typhonomachy
+quiz What did Zeus do once he had won? | Became king and gave out honours | Freed the Titans from Tartaros ;; Left Olympus to live on earth ;; Shared his throne with Typhoeus | He could now officially take the kingship. | The Typhonomachy
 
 === 1.11
 ? What caused the cosmic conflicts?

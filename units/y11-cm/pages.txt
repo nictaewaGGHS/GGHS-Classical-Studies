@@ -59,6 +59,7 @@
 @key peplos = the robe carried in procession to Athena at the Panathenaia
 @key Panathenaia = Athens’ greatest festival, held for Athena
 @key Kronia = the Athenian festival for Kronos
+@key Typhonomachy = the duel between Zeus and the monster Typhoeus (Typhon)
 @key Gigantomachy = the battle of the gods and the giants
 @key genealogy = a line of descent traced continuously from an ancestor
 @key anthropomorphism = giving human characteristics or behaviour to a god
@@ -230,7 +231,7 @@ map EVIDENCE | IQC evidence | Choose evidence from Hesiod’s Prometheus and Pan
 
 === 1.8 | Khronos | How did the Olympians come to power? | Booklet 1 | 22–25
 ## The tyranny of Khronos | 22
-p Gaia mates with Ouranos and produces twelve children, who are called the Titans. These include important natural elements, such as the Sun and the Moon.
+p Gaia mates with Ouranos and produces twelve children, who are called the Titans. Two of them, Hyperion and Theia, are the parents of the Sun and the Moon.
 p Ouranos does not allow the children to be born, but pushes them back into Gaia’s womb. With the help of her youngest son, Cronos, Gaia disables Ouranos. Cronos hides inside his mother’s body and castrates his father with a sickle.
 q What did Ouranos do to the Titans, and how did Cronos stop him?
 p Ouranos curses Cronos with the last of his power and Cronos throws Ouranos' genitalia into the sea (and Aphrodite springs up).
@@ -265,15 +266,15 @@ map STORY | Flow chart | Sequence the Titanomachy. | map-b1-27-92.png
 order Flow chart: Titanomachy | Put the key events in the order they happen. | Hundred-Handers bound ;; Ten-year war ;; Zeus frees them ;; Zeus' lightning ;; Titans in Tartaros
 map KEY MESSAGES | Key messages | What moral messages does this story convey? Write one key message in each box, stated or implied. | map-b1-27-205.png
 
-=== 1.10 | Gigantomachy | How did Zeus prove himself worthy to rule? | Booklet 1 | 27–29
-## The Gigantomachy | 27
+=== 1.10 | Typhonomachy | How did Zeus prove himself worthy to rule? | Booklet 1 | 27–29
+## The Typhonomachy | 27
 p The Titanomachy had been fought by all gods together.
 p This left one more major duel to prove Zeus as the ultimate hero whose superiority is uncontested. Only after his victory in this single combat can Zeus, bowing to popular acclaim, officially assume the kingship and assign to the other gods their honors.
 q Why did Zeus still need one more single combat after the Titanomachy?
 p Hesiod has Earth bear one last child, Typhoeus, who engages in a second military episode, a final winner-take-all duel with Zeus. After Typhoeus, no more monsters will ever again be born from the Earth.
 p The birth of Typhoeus gives Zeus an opportunity to demonstrate his individual prowess by defeating in single-handed combat a terrifying adversary and thereby to prove himself worthy of supremacy and rule.
 q Who was Typhoeus, and what did defeating him prove?
-## Document: Hesiod, Gigantomachy | 28
+## Document: Hesiod, Typhonomachy | 28
 > Primary source | Hesiod, Theogony 820–868 | 820-835: When Zeus had driven the Titans from heaven, vast Gaea brought forth the youngest of her children through the love of Tartarus... The hands of the mighty god were strong in any undertaking and his feet were weariless. From the shoulders of this frightening dragon a hundred snake heads grew, flickering their dark tongues; fire blazed from the eyes under the brows of all the dreadful heads, and the flames burned as he glared. In all the terrible heads voices emitted all kinds of amazing sounds; for at one time he spoke so that the gods understood, at another his cries were those of a proud bull bellowing in his invincible might; sometimes he produced the pitiless roars of a courageous lion, or again his yelps were like those of puppies, wondrous to hear, or at another time he would hiss; and the great mountains resounded in echo. 836-52: Now on that day of his birth an irremediable deed would have been accomplished and he would have become the ruler of mortals and immortals, if the father of gods and men had not taken swift notice and thundered loudly and fiercely....The burning heat from them both, with the thunder and lightning, scorching winds, and flaming bolts reached down to seize the dark-colored sea. The whole land was aboil and heaven and the deep. 853-68: he leaped down from Olympus and struck, and blasted on all sides the marvelous heads of the terrible monster. When he had flogged him with blows, he hurled him down... A great part of vast earth was burned by the immense conflagration and ... Thus the earth melted in the flame of the blazing fire. And Zeus in the rage of his anger hurled him into broad Tartarus.
 q Describe Typhoeus and how Zeus defeated him.
 map KEY MESSAGES | Key messages | What moral messages does this story convey? Write one key message in each box, stated or implied. | map-b1-29-92.png

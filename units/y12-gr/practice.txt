@@ -1,7 +1,7 @@
 # Greek Religion (Year 12): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y12-gr
-# Left out while Nic decides: Works and Days quotation, Metageitnion, drachma values, Iambe, Ploutos, date of the Thesmophoria (Year 12 facts to check). Every other short question has a model answer
+# Left out while Nic decides: Works and Days quotation, Metageitnion, drachma values, Iambe, Ploutos (Year 12 facts to check). Every other short question has a model answer
 
 === 0
 ? What is a sociological theory, and what is functionalism's 'organic analogy'?

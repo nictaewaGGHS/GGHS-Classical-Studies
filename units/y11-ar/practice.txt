@@ -1,7 +1,7 @@
 # Argonautika (Year 11): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y11-ar
-# Left out while Nic decides: Phineus' father 32 (2.2), hyperpleestatos 33 (2.1)
+# Left out while Nic decides: Phineus' father 32 (2.2)
 
 === 0
 ? Where and for whom did Apollonius write the Argonautika?

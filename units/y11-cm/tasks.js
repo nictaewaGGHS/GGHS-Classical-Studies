@@ -7,7 +7,7 @@
      img/          the booklets' organisers (thinking maps), cropped from the v2 Slides booklets
      tasks.js      this file: booklet sections (tracker nodes) and the assessment. */
 courseUnit('y11-cm', {
-  booklet: ['1.1 Introduction to the Theogony', '1.2 Anthropomorphism & Genealogy', '1.3 Descendants of Chasm and Gaia', '1.4 Greek Creation and the Tradition', '1.5 Prometheus', '1.6 Pandora', '1.7 Greek Evil and the Tradition', '1.8 Khronos', '1.9 Titanomachy', '1.10 Gigantomachy', '1.11 Greek Cosmic Conflict and the Tradition', '1.12 The Greek Myths in Practice', '2.1 Introduction to the Edda', '2.2 The World Begins', '2.3 The World is Forged', '2.4 Norse Creation and the Tradition', '2.5 Loki', '2.6 Death of Baldur', '2.7 Loki Imprisoned', '2.8 Norse Evil and the Tradition', '2.9 Ragnarok', '2.10 Ragnarok Sources', '2.11 Apocalyptic End or Rebirth?', '2.12 Norse Cosmic Conflict and the Tradition', '2.13 The Norse Myths in Practice'],
+  booklet: ['1.1 Introduction to the Theogony', '1.2 Anthropomorphism & Genealogy', '1.3 Descendants of Chasm and Gaia', '1.4 Greek Creation and the Tradition', '1.5 Prometheus', '1.6 Pandora', '1.7 Greek Evil and the Tradition', '1.8 Khronos', '1.9 Titanomachy', '1.10 Typhonomachy', '1.11 Greek Cosmic Conflict and the Tradition', '1.12 The Greek Myths in Practice', '2.1 Introduction to the Edda', '2.2 The World Begins', '2.3 The World is Forged', '2.4 Norse Creation and the Tradition', '2.5 Loki', '2.6 Death of Baldur', '2.7 Loki Imprisoned', '2.8 Norse Evil and the Tradition', '2.9 Ragnarok', '2.10 Ragnarok Sources', '2.11 Apocalyptic End or Rebirth?', '2.12 Norse Cosmic Conflict and the Tradition', '2.13 The Norse Myths in Practice'],
   // The booklets as web pages: one page per booklet section, in the same order as the tracker nodes above.
   site: 'units/y11-cm/', siteName: 'Creation Myths: booklet pages',
   practice: true,   // model answers and quizzes: adds "Quiz and model answers" on the teacher page
@@ -22,7 +22,7 @@ courseUnit('y11-cm', {
     { id: 'y11-cm-1-7', url: '1-7/', name: '1.7 Greek Evil and the Tradition' },
     { id: 'y11-cm-1-8', url: '1-8/', name: '1.8 Khronos' },
     { id: 'y11-cm-1-9', url: '1-9/', name: '1.9 Titanomachy' },
-    { id: 'y11-cm-1-10', url: '1-10/', name: '1.10 Gigantomachy' },
+    { id: 'y11-cm-1-10', url: '1-10/', name: '1.10 Typhonomachy' },
     { id: 'y11-cm-1-11', url: '1-11/', name: '1.11 Greek Cosmic Conflict and the Tradition' },
     { id: 'y11-cm-1-12', url: '1-12/', name: '1.12 The Greek Myths in Practice' },
     { id: 'y11-cm-2-1', url: '2-1/', name: '2.1 Introduction to the Edda' },

@@ -1,7 +1,7 @@
 # Deviance (Year 12): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y12-dv
-# Left out while Nic decides: 3 warm milk quotation and the name of phase 3, 9 Tzenetch and Ragha, 10 Fargards 8 and 16 (sensitive), 13 and 14 some strong or sexual sources, 15 the missing meanings of the ingredients (Year 12 facts to check). Every other short question has a model answer
+# Left out while Nic decides: 3 the name of phase 3, 9 Tzenetch and Ragha, 10 Fargards 8 and 16 (sensitive), 13 and 14 some strong or sexual sources, 15 the missing meanings of the ingredients (Year 12 facts to check). Every other short question has a model answer
 
 === 0
 ? What is deviance, and why do sociologists say it is socially constructed?
@@ -297,7 +297,7 @@ quiz Where does the earth feel its sorest grief? | At the gate of hell | At a we
 ? Matter out of place. Fargard 17 says hair combings and nail parings dropped in a crack produce daevas, and must be taken “ten paces from the faithful, twenty paces from the fire.” How does Douglas’s “matter out of place” explain this?
 = Hair and nails are harmless on the body, but once they are cut off they are neither part of the person nor separate from them. They are out of place, so they become dangerous, and must be kept away from pure things such as people, fire and water.
 + I said they have left the body where they belong ;; I explained matter out of place ;; I said they are kept away from pure things
-?+ Danger at the margins. Fargard 16 concerns bleeding after childbirth, and Fargard 10 a body “defiled by the dead.” Why are birth, blood and death treated as dangerous?
+?+ Danger at the margins. Fargard 16 concerns menstruation, and Fargard 10 a body “defiled by the dead.” Why are birth, blood and death treated as dangerous?
 = These are times when a person is between life and death or when something leaves the body. People were afraid of losing control at these times, so they made rules to keep everyone safe.
 + I said that they are close to life or death ;; I said that rules help people to deal with danger
 ? The labelled are expendable. Fargard 7 says a healer should first prove his skill “on worshippers of the Daevas.” What does this show about how the labelled were valued?

@@ -1,7 +1,7 @@
 # Gender and Myth (Year 11): the practice quizzes, and the model answers and tick-lists for the short questions.
 # Written by Claude from the booklet text in pages.txt, for Nic to check (Dec 2026). The format is explained at the top of units/y11-rr/practice.txt.
 # After any change run: python3 tools/unit-pages/build.py units/y11-gm
-# Left out while Nic decides: Iphigenia going willingly 37 (3.1), line 1260 38, order of lines in the chorus and Medea exchange 39 (3.6), Pentheus' armed force 40 (3.8)
+# Left out while Nic decides: Iphigenia going willingly 37 (3.1), line 1260 38, Pentheus' armed force 40 (3.8)
 
 === 1.1
 ? What is the difference between sex and gender?
@@ -343,6 +343,9 @@ quiz What does Medea fear most from her enemies? | Being laughed at | Being pois
 quiz What does the nurse compare Medea’s grief to? | A rising cloud | A deep river ;; A heavy stone ;; A cold wind | She says that it will kindle to flames. | The nurse identifies Medea’s nature
 
 === 3.6
+?+ Why does Medea say she will kill her children, and how does the chorus denounce her?
+= She says that it is what will hurt Jason most. After the murders, the chorus calls her a wretched woman who must be made of rock or iron to kill her own children.
++ I said she wants to hurt Jason ;; I mentioned rock or iron
 ? How does Medea transcend her femininity?
 = She destroys the family, which was the centre of a woman’s role, and challenges the world that men had ordered. She is compared to savage animals, and ends up more like a witch than a woman.
 + I said she destroys the family ;; I said she challenges the male order ;; I said she becomes like a witch or an animal
