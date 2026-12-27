@@ -56,7 +56,9 @@ main{max-width:1200px}
 <script src="analytics.js?v=9"></script>
 <script src="announcements.js?v=1"></script>
 <script src="feedback.js?v=1"></script>
-<script src="../stupid-pots/lms.js?v=15"></script>
+<script src="../together.js?v=1"></script>
+<script src="together.js?v=1"></script>
+<script src="../stupid-pots/lms.js?v=16"></script>
 <script src="../units/y11-ss/game.js?v=21"></script>
 <script>
 (() => {
@@ -87,14 +89,15 @@ main{max-width:1200px}
   $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.id; draw(); } };
   $('views').onclick = e => { const b = e.target.closest('button'); if (b) { view = b.dataset.v; draw(); } };
   function drawTabs() {
-    $('tabs').innerHTML = `<button class="trk" data-id="tracker">Booklet tracker</button><button class="trk" data-id="announce">Announcements</button><button class="trk" data-id="bank">Feedback bank</button><button class="trk" data-id="classlist">Class list</button><button class="trk" data-id="gradebook">Gradebook</button><button class="trk" data-id="analytics">Analytics</button>` + (C.picks ? `<button class="trk" data-id="choices">Choices</button>` : '') + C.units.map(u => `<button data-id="${u.id}" title="${esc(termLabel(u))}">${esc(u.name)} <span class="tt">${esc(termLabel(u).replace(/^Terms? /, 'T').replace(' to ', '–'))}</span></button>`).join('');
+    $('tabs').innerHTML = `<button class="trk" data-id="tracker">Booklet tracker</button><button class="trk" data-id="announce">Announcements</button><button class="trk" data-id="talk">Class discussion</button><button class="trk" data-id="peer">Peer marking</button><button class="trk" data-id="bank">Feedback bank</button><button class="trk" data-id="classlist">Class list</button><button class="trk" data-id="gradebook">Gradebook</button><button class="trk" data-id="analytics">Analytics</button>` + (C.picks ? `<button class="trk" data-id="choices">Choices</button>` : '') + C.units.map(u => `<button data-id="${u.id}" title="${esc(termLabel(u))}">${esc(u.name)} <span class="tt">${esc(termLabel(u).replace(/^Terms? /, 'T').replace(' to ', '–'))}</span></button>`).join('');
   }
   // Class list and Gradebook tabs (classes.js). They load their own data, so they don't wait for the unit answers.
-  const mine = () => !allRes && (tab === 'classlist' || tab === 'gradebook' || tab === 'announce' || tab === 'bank');
-  const classTools = ClassTools({ out, esc, when, course: () => C, all: ALL, pages: () => yearPages(), tab: () => mine() && tab !== 'announce' && tab !== 'bank' ? tab : '', open: (id, v) => { tab = id; view = v; load(); draw(); } });
+  const mine = () => !allRes && ['classlist', 'gradebook', 'announce', 'bank', 'talk', 'peer'].indexOf(tab) >= 0;
+  const classTools = ClassTools({ out, esc, when, course: () => C, all: ALL, pages: () => yearPages(), tab: () => mine() && (tab === 'classlist' || tab === 'gradebook') ? tab : '', open: (id, v) => { tab = id; view = v; load(); draw(); } });
   const analytics = AnalyticsTools({ out, esc, when, course: () => C, subs: () => (D || {}).subs || [], here: () => !allRes && tab === 'analytics',
     data: () => D, track: () => T, sampleClass: () => classTools.sample(), open: (id, v) => { tab = id; view = v; draw(); } });
   const announce = AnnouncementTools({ out, esc, when, course: () => C, here: () => !allRes && tab === 'announce' });
+  const together = TogetherTools({ out, course: () => C, tab: () => !allRes && (tab === 'talk' || tab === 'peer') ? tab : '' });
   const bank = FeedbackTools({ out, esc, here: () => !allRes && tab === 'bank' });   // also adds the bank under every comment box
   // Keep a mark just saved in the loaded data too, so Analytics is right without a refresh.
   const noted = (list, c) => { const x = list.find(y => y.row === +c.dataset.row); if (x) { x.mark = c.querySelector('input').value; x.comment = c.querySelector('textarea').value; x.marked = new Date(); } };
@@ -209,6 +212,7 @@ main{max-width:1200px}
     $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.v === view));
     if (mine() && tab === 'announce') return announce.show();
     if (mine() && tab === 'bank') return bank.show();
+    if (mine() && (tab === 'talk' || tab === 'peer')) return together.show();
     if (mine()) return classTools.show();
     if (!D) { if (SP.user) out.innerHTML = '<p class="empty">Loading…</p>'; return; }
     if (tab === 'tracker') return tracker();
@@ -335,7 +339,7 @@ main{max-width:1200px}
     }
   }
   let loaded = false;
-  SP.ready.push(() => { if (!SP.user) { loaded = false; D = null; classTools.reset(); announce.reset(); bank.reset(); out.innerHTML = '<p class="empty">Sign in with your teacher account.</p>'; return; } if (!loaded) { loaded = true; load(); } });
+  SP.ready.push(() => { if (!SP.user) { loaded = false; D = null; classTools.reset(); announce.reset(); bank.reset(); together.reset(); out.innerHTML = '<p class="empty">Sign in with your teacher account.</p>'; return; } if (!loaded) { loaded = true; load(); } });
   drawTabs(); draw();
   if (SP.user) { loaded = true; load(); }
 })();

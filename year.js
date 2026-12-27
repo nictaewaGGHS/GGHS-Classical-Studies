@@ -1,6 +1,6 @@
 /* GGHS Classical Studies: student year page (Year 11, 12 or 13).
    The page sets window.YEAR ('y11', 'y12' or 'y13') and loads courses.js and lms.js first.
-   Tabs: Course overview, Gadgets (join in with a code), Games, then one tab per unit in teaching order (Year 13 also has Choose my units, and shows
+   Tabs: Course overview, Gadgets (join in with a code), Games, Class discussion and Peer marking (together.js, when the teacher has turned them on), then one tab per unit in teaching order (Year 13 also has Choose my units, and shows
    only the units a student picked). Each unit: where the class is up to in the booklet, the unit page (for a folder unit,
    loaded from units/<id>/content.html), then the assessment Doc, multiple choice, short answers and drag and drop.
    Address: #overview or #y11-rr. Old term links (#t2, #t2/y11-rr) still open the right unit. */
@@ -30,19 +30,21 @@
     }
     if (h in ui) { const u = C.units[ui[h]]; return { term: (u.terms || [TERMS[0]])[0], cur: h }; }
     if (h === 'hub' && C.picks) return { term: 0, cur: 'hub' };
-    if (h === 'gadgets' || h === 'games') return { term: 0, cur: h };
+    if (['gadgets', 'games', 'talk', 'peer'].indexOf(h) >= 0) return { term: 0, cur: h };
     return { term: 0, cur: 'overview' };
   }
-  const addr = () => cur in ui ? cur : ['hub', 'gadgets', 'games'].indexOf(cur) >= 0 ? cur : 'overview';
+  const addr = () => cur in ui ? cur : ['hub', 'gadgets', 'games', 'talk', 'peer'].indexOf(cur) >= 0 ? cur : 'overview';
   ({ term, cur } = parse(location.hash.slice(1)));
 
   document.title = C.year + ' · GGHS Classics';
   // Top tabs: overview, the hub (Year 13), then one tab per unit the student takes, and a "+ choose" tab for any open pick.
+  // Class discussion and Peer marking (together.js) have a tab only while the teacher has something there for this year.
+  const live = k => (((portal || {}).together || {})[C.id] || {})[k] > 0 || cur === k;
   let topKey = '';
   function topTabs() {
-    const k = vis().map(u => u.id).join() + '|' + TERMS.map(t => openPick(t).map(p => p.id).join()).join();
+    const k = vis().map(u => u.id).join() + '|' + TERMS.map(t => openPick(t).map(p => p.id).join()).join() + '|' + live('talk') + live('peer');
     if (k === topKey) return; topKey = k;
-    $('tabs').innerHTML = `<button data-id="overview">Course overview</button><button data-id="gadgets">Gadgets</button><button data-id="games">Games</button>` + (C.picks ? `<button data-id="hub" class="hubt">Choose my units</button>` : '') +
+    $('tabs').innerHTML = `<button data-id="overview">Course overview</button><button data-id="gadgets">Gadgets</button><button data-id="games">Games</button>` + (live('talk') ? '<button data-id="talk">Class discussion</button>' : '') + (live('peer') ? '<button data-id="peer">Peer marking</button>' : '') + (C.picks ? `<button data-id="hub" class="hubt">Choose my units</button>` : '') +
       TERMS.map(t => vis().filter(u => (u.terms || [])[0] === t).map(u => `<button data-id="${u.id}">${esc(u.name)}</button>`).join('') +
         openPick(t).map(p => `<button data-id="hub">+ ${esc(p.name)}</button>`).join('')).join('') +
       vis().filter(u => !(u.terms || []).length).map(u => `<button data-id="${u.id}">${esc(u.name)}</button>`).join('');
@@ -585,9 +587,9 @@
     el.innerHTML = all.length ? `<section class="card" aria-label="Announcements"><h2>Announcements</h2>${all.slice(0, 3).map(one).join('')}${all.length > 3 ? `<details><summary>Older announcements (${all.length - 3})</summary>${all.slice(3).map(one).join('')}</details>` : ''}</section>` : '';
   }
 
+  const markTab = () => $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === cur && !(cur === 'hub' && b.textContent.indexOf('+') === 0)));
   function draw() {
-    topTabs();
-    $('tabs').querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === cur && !(cur === 'hub' && b.textContent.indexOf('+') === 0)));
+    topTabs(); markTab();
     $('unit').onclick = null;
     if (cur === 'overview') {
       $('unit').innerHTML = overview();
@@ -597,6 +599,7 @@
     if (cur === 'hub') { $('unit').innerHTML = hubHtml(); wireHub(); return; }
     if (cur === 'gadgets') { if (!document.querySelector('.gcode')) { $('unit').innerHTML = gadgetTab(); jarCard(); } return; }   // a code half typed stays
     if (cur === 'games') { $('unit').innerHTML = gamesTab(); return; }
+    if (cur === 'talk' || cur === 'peer') { if (!$('together')) $('unit').innerHTML = '<div id="together"></div>'; Together.mount($('together'), cur, C.id); return; }
     if (!(cur in ui)) {
       const op = openPick(term);
       $('unit').innerHTML = (op.length ? op.map(p => `<section class="card"><h2>Term ${term}: ${esc(p.name)}</h2><p>${esc(p.about || '')} You haven’t chosen yet.</p><div class="row"><button class="btn alt" data-go="hub">Choose my units</button></div></section>`).join('') : `<section class="card"><h2>Term ${term}</h2><p>Nothing planned for Term ${term} yet.</p></section>`);
@@ -654,7 +657,7 @@
   }
   async function loadPortal() {
     try { portal = await SP.call('portal'); } catch (e) { portal = { error: e.message }; }
-    drawNotices();
+    drawNotices(); topTabs(); markTab();
     { const el = $('games'); if (el) el.outerHTML = games(); }
     { const el = document.querySelector('.goalbox'); if (el && cur in ui) el.innerHTML = goalLine(C.units[ui[cur]]); }
     if (C.picks && (cur === 'hub' || cur === 'overview' || cur === 'term' || (cur in ui && vis().indexOf(C.units[ui[cur]]) < 0))) { if (cur in ui && vis().indexOf(C.units[ui[cur]]) < 0) ({ term, cur } = parse('t' + term)); draw(); return; }

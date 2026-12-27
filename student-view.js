@@ -2,8 +2,8 @@
    which sets sessionStorage gghs_student_view, so it covers one browser tab; opening the teacher page switches it off again.
    stupid-pots/lms.js loads this file only in that view, signs the pretend student in (SP.user) and sends every SP.call here instead of to the server.
    NOTHING THE PRETEND STUDENT DOES IS SENT TO THE SERVER. Their work is kept in this browser (localStorage sv_work) in the same shape the
-   server gives back. Only three things are asked for with the teacher's own sign-in, and all three only read: portal (announcements,
-   assessments, closed choices), the Sparta class page and the card pictures. An action that is not in the list below is refused, so a new
+   server gives back. Only these are asked for with the teacher's own sign-in, and all of them only read: portal (announcements,
+   assessments, closed choices), the Sparta class page, the card pictures, and the discussion and peer marking tasks as a student sees them. An action that is not in the list below is refused, so a new
    server action needs a line in ACTIONS before it works in this view.
    On the few pages without lms.js (nothing can be sent from those), gate.js loads this file for the bar at the bottom. */
 (() => {
@@ -11,7 +11,7 @@
   const FLAG = 'gghs_student_view', KEY = 'sv_work', ME = 'student.view@sample.example';
   const ROOT = document.currentScript.src.replace(/student-view\.js.*$/, '');
   const now = () => new Date().toISOString(), same = (a, b) => String(a) === String(b);
-  const EMPTY = { subs: [], mcq: [], docs: {}, choices: {}, notes: {}, reflect: {}, review: {}, sparta: {}, server: null };
+  const EMPTY = { subs: [], mcq: [], docs: {}, choices: {}, notes: {}, reflect: {}, review: {}, sparta: {}, talk: [], peer: {}, server: null };
   const work = () => { try { return Object.assign({}, JSON.parse(JSON.stringify(EMPTY)), JSON.parse(localStorage.getItem(KEY))); } catch (e) { return JSON.parse(JSON.stringify(EMPTY)); } };
   const change = f => { const w = work(), r = f(w); localStorage.setItem(KEY, JSON.stringify(w)); return r; };
   const text = (s, n) => String(s || '').trim().slice(0, n);
@@ -21,7 +21,7 @@
   async function shared() {
     try {
       const j = await (asked = asked || read('portal'));
-      const s = { assess: j.assess, closed: j.closed, announcements: j.announcements };
+      const s = { assess: j.assess, closed: j.closed, announcements: j.announcements, together: j.together };
       change(w => { w.server = s; }); return s;
     } catch (e) { asked = null; return work().server || { assess: {}, closed: [], announcements: [] }; }
   }
@@ -36,7 +36,28 @@
     return { teacher: false, year: j.year, years: j.years, mine, sons, top };
   }
 
+  // Class discussion and Peer marking: the real questions and tasks, with what the pretend student wrote added in this browser only.
+  async function talk(year) {
+    const j = await read('talk', { year, student: true }), mine = work().talk;
+    j.questions.forEach(q => mine.filter(p => p.question === q.id).forEach(p => q.posts.push({ id: p.id, to: p.to, name: 'Student', words: p.words, time: p.time, changed: p.changed || '', hidden: false, me: true, teacher: false })));
+    return { questions: j.questions };
+  }
+  const PARA = 'The Romans kept their gods happy with sacrifice. If one thing went wrong, they had to start the whole thing again. This shows that doing the ritual properly mattered more to them than how anyone felt.';
+  async function peer(year) {
+    const j = await read('peer', { year, student: true }), w = work().peer;
+    j.tasks.forEach(t => { const m = w[t.id]; if (!m) return; const late = t.step === 'mark';
+      if (m.words) t.mine = { words: m.words, sent: m.sent, taken: late, held: false, back: null };
+      if (m.words && late) t.jobs = [Object.assign({ id: 'sv-' + t.id, words: PARA, ticks: [], good: '', next: '', done: false, back: false }, m.job)]; });
+    return { tasks: j.tasks };
+  }
+
   const ACTIONS = {
+    talk: q => talk(q.year), peer: q => peer(q.year),
+    talkpost: q => { const t = text(q.words, 4000); if (!t) throw new Error('Write something first.');
+      change(w => { const p = q.id && w.talk.find(x => x.id === q.id); if (p) { p.words = t; p.changed = now(); } else w.talk.push({ id: 'sv' + Date.now(), question: q.question, to: q.to || '', words: t, time: now() }); }); return talk(q.year); },
+    peersend: q => { const t = text(q.words, 4000); if (!t) throw new Error('Write something first.');
+      change(w => { w.peer[q.id] = Object.assign({}, w.peer[q.id], { words: t, sent: now() }); }); return peer(q.year); },
+    peermark: q => { const id = String(q.id).slice(3); change(w => { w.peer[id].job = { ticks: q.ticks, good: text(q.good, 4000), next: text(q.next, 4000), done: true }; }); return peer(q.year); },
     hello: () => ({ name: 'Student', email: ME, teacher: false }),
     access: () => ({ allowed: true }),
     submit: q => { const t = text(q.text, 20000); if (!t) throw new Error('Nothing to submit.');
@@ -47,7 +68,7 @@
     mcq: q => { change(w => w.mcq.push({ time: now(), page: String(q.page), set: q.set || '', score: Number(q.score) || 0, total: Number(q.total) || 0 })); },
     portal: async () => { const s = await shared(), w = work(), goals = {};
       Object.keys(w.reflect).forEach(u => { if (w.reflect[u].goal) goals[u] = w.reflect[u].goal; });
-      return { subs: w.subs, mcq: w.mcq, docs: w.docs, choices: w.choices, notes: w.notes && Object.keys(w.notes).reduce((r, u) => (r[u] = ROOT + 'student-view/#' + u, r), {}), goals, assess: s.assess, closed: s.closed, announcements: s.announcements }; },
+      return { subs: w.subs, mcq: w.mcq, docs: w.docs, choices: w.choices, notes: w.notes && Object.keys(w.notes).reduce((r, u) => (r[u] = ROOT + 'student-view/#' + u, r), {}), goals, assess: s.assess, closed: s.closed, announcements: s.announcements, together: s.together }; },
     addnote: q => { const t = text(q.note, 5000); if (!t) throw new Error('Write something first.');
       change(w => { const n = w.notes[q.unit] = w.notes[q.unit] || { sections: [], list: [] }; n.sections = q.sections || n.sections; n.list.push({ section: q.section || 'General notes', note: t }); });
       return { url: ROOT + 'student-view/#' + q.unit }; },

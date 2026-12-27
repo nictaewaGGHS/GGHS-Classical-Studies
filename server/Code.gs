@@ -73,7 +73,7 @@ const ROOT_FOLDER = 'GGHS Classics';
 function doGet(e) {
   // Where each class is up to in the booklet is public, so the year pages can show it before sign-in.
   if (e && e.parameter && e.parameter.track) return out_({ ok: true, track: track_() });
-  return ContentService.createTextOutput('GGHS Classics server is running. Version 12: class lists, gradebook, Sparta page 2, card pictures, End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank, My notes (every unit), Topic quizzes, Gadgets.');
+  return ContentService.createTextOutput('GGHS Classics server is running. Version 12: class lists, gradebook, Sparta page 2, card pictures, End of unit, Year 11, 12 and 13 assessments with tabs, Announcements, Feedback bank, My notes (every unit), Topic quizzes, Gadgets, Class discussion, Peer marking.');
 }
 
 function doPost(e) {
@@ -193,7 +193,7 @@ function doPost(e) {
         .map(x => ({ time: x[0], page: String(x[3]), set: x[4], score: x[5], total: x[6] }));
       const docs = {};
       D.getDataRange().getValues().slice(1).forEach(x => { if (String(x[0]).toLowerCase() === u.email) docs[x[2]] = docRow_(x); });
-      return out_({ ok: true, subs, mcq, docs, assess: ASSESS, choices: myChoices_(u.email), closed: closed_(), goals: endGoals_(u.email), announcements: announcements_(), notes: noteLinks_(u.email) });
+      return out_({ ok: true, subs, mcq, docs, assess: ASSESS, choices: myChoices_(u.email), closed: closed_(), goals: endGoals_(u.email), announcements: announcements_(), together: together_(), notes: noteLinks_(u.email) });
     }
 
     // My notes: puts a note in the student's own notes Doc for this unit, under the name of the section they were on.
@@ -444,6 +444,10 @@ function doPost(e) {
       return out_({ ok: true, gadgets: v.filter(x => !x[6]).map(x => Object.assign(head(x), { students: n[x[0]] || 0 })).reverse() });   // newest first
     }
 
+    // Class discussion and peer marking: see talk_ and peer_ below.
+    if (/^talk(ask|state|post|hide)?$/.test(q.action)) return out_(talk_(q, u, teacher));
+    if (/^peer(set|state|swap|find|hold|back|send|mark)?$/.test(q.action)) return out_(peer_(q, u, teacher));
+
     // Spartan mother game (Year 11 Spartan Society, units/y11-ss/game.js): each student's family and results, one row per student per year.
     // No name, mother's or son's, is used twice in one year. Students get back only Spartan names and results. Real names and emails go to the teacher only, and only when the teacher page asks.
     if (['sparta', 'spartasave', 'spartareset'].indexOf(q.action) >= 0) {
@@ -627,6 +631,163 @@ function closed_() { return allChoices_().filter(c => c.email === '*' && c.optio
 function myChoices_(email) { const r = {}; allChoices_().forEach(c => { if (c.email === email) r[c.unit] = c.option; }); return r; }
 function docsSheet_() { return sheet_('Docs', ['Email', 'Name', 'Assessment', 'Doc ID', 'Created', 'Submitted', 'Mark', 'Comment', 'Marked']); }
 function docRow_(x) { return { aid: x[2], url: 'https://docs.google.com/document/d/' + x[3] + '/edit', id: x[3], created: x[4], submitted: x[5], mark: x[6], comment: x[7], marked: x[8] }; }
+
+// ---- Class discussion and peer marking (together.js for students, teacher/together.js for the teacher)
+// Both return the whole list for one year. Students never get an email address, a hidden post, or the name on a paragraph in peer marking.
+const STUDENT_WORDS = 4000, TEACHER_WORDS = 2000;
+function talkSheets_() { return [sheet_('Discussions', ['Id', 'Year', 'Question', 'Posted', 'State']), sheet_('Discussion posts', ['Id', 'Question id', 'Reply to', 'Email', 'Name', 'Post', 'Time', 'Changed', 'Hidden'])]; }
+function peerSheets_() { return [sheet_('Peer marking', ['Id', 'Year', 'Task', 'Tick-list', 'Posted', 'Step', 'Off the page']), sheet_('Peer paragraphs', ['Id', 'Task id', 'Email', 'Name', 'Paragraph', 'Sent', 'Marker email', 'Marker', 'Ticks', 'Done well', 'Next step', 'Marked', 'Sent back', 'Held'])]; }
+// Always kept exactly as typed: the Sheet hides the first ' and never reads the rest as a formula, date or number.
+function keep_(s) { return "'" + String(s); }
+function words_(s, n) { const t = String(s == null ? '' : s).trim(); if (!t) throw new Error('Write something first.'); if (t.length > n) throw new Error('That is ' + (t.length - n) + ' characters too long.'); return t; }
+function rowOf_(v, id) { return v.findIndex((x, i) => i && id && String(x[0]) === String(id)); }
+function change_(fn) { return withLock_(() => { const r = fn(); SpreadsheetApp.flush(); return r; }); }
+// Ana Smith shows to classmates as Ana S.
+function shortName_(n) { const p = String(n).trim().split(/\s+/); return p[0] + (p.length > 1 ? ' ' + p[p.length - 1][0] : ''); }
+// How many of each are on a year's page, so the page knows which tabs to show. Never makes a sheet: a whole class may be asking at once.
+function together_() {
+  const ss = SpreadsheetApp.openById(SHEET_ID), r = {};
+  YEARS.forEach(y => { r[y] = { talk: 0, peer: 0 }; });
+  [['Discussions', 'talk', x => String(x[4]) !== 'off'], ['Peer marking', 'peer', x => !x[6]]].forEach(([name, k, on]) => {
+    const sh = ss.getSheetByName(name); if (!sh) return;
+    sh.getDataRange().getValues().slice(1).forEach(x => { if (x[0] && r[String(x[1])] && on(x)) r[String(x[1])][k]++; });
+  });
+  return r;
+}
+
+function talk_(q, u, teacher) {
+  const y = String(q.year), act = q.action, [A, P] = talkSheets_();
+  if (YEARS.indexOf(y) < 0) throw new Error('Unknown year.');
+  if (act !== 'talk' && act !== 'talkpost' && !teacher) throw new Error('Teachers only.');
+  if (act === 'talkask') {   // a new question, or a change to the one with this id
+    const t = words_(q.words, TEACHER_WORDS);
+    change_(() => {
+      if (!q.id) { A.appendRow([Utilities.getUuid(), y, keep_(t), new Date(), 'open']); return; }
+      const i = rowOf_(A.getDataRange().getValues(), q.id); if (i < 0) throw new Error('That question has been deleted.');
+      A.getRange(i + 1, 3).setValue(keep_(t));
+    });
+  }
+  if (act === 'talkstate') {
+    const to = String(q.state); if (['open', 'closed', 'off', 'delete'].indexOf(to) < 0) throw new Error('Unknown choice.');
+    change_(() => {
+      const v = A.getDataRange().getValues(), i = rowOf_(v, q.id); if (i < 0) throw new Error('That question has been deleted.');
+      if (to !== 'delete') { A.getRange(i + 1, 5).setValue(to); return; }
+      if (String(v[i][4]) !== 'off') throw new Error('Take it off the page first.');
+      const p = P.getDataRange().getValues(); for (let k = p.length - 1; k > 0; k--) if (String(p[k][1]) === String(q.id)) P.deleteRow(k + 1);
+      A.deleteRow(i + 1);
+    });
+  }
+  if (act === 'talkhide') change_(() => {
+    const i = rowOf_(P.getDataRange().getValues(), q.id); if (i < 0) throw new Error('That post has been deleted.');
+    P.getRange(i + 1, 9).setValue(q.hide ? 'yes' : '');
+  });
+  if (act === 'talkpost') {   // a new post or reply, or a student changing their own
+    const t = words_(q.words, STUDENT_WORDS);
+    change_(() => {
+      const v = P.getDataRange().getValues(), i = rowOf_(v, q.id);
+      if (q.id && (i < 0 || String(v[i][3]).toLowerCase() !== u.email)) throw new Error('You can only change your own posts.');
+      const on = i > 0 ? String(v[i][1]) : String(q.question), a = A.getDataRange().getValues(), k = rowOf_(a, on);
+      if (k < 0 || String(a[k][1]) !== y || (!teacher && String(a[k][4]) === 'off')) throw new Error('That question isn’t on the page any more.');
+      if (!teacher && String(a[k][4]) !== 'open') throw new Error('Your teacher has closed this discussion.');
+      if (i > 0) { if (v[i][8] && !teacher) throw new Error('Your teacher has hidden that post.'); P.getRange(i + 1, 6).setValue(keep_(t)); P.getRange(i + 1, 8).setValue(new Date()); return; }
+      let to = '';
+      if (q.to) {
+        const j = rowOf_(v, q.to); if (j < 0 || String(v[j][1]) !== on || (v[j][8] && !teacher)) throw new Error('That post isn’t there any more.');
+        to = String(v[j][2]) || String(v[j][0]);   // replies go one deep
+      }
+      if (v.some((x, n) => n && String(x[1]) === on && String(x[2]) === to && String(x[3]).toLowerCase() === u.email && String(x[5]) === t)) return;   // it was sent twice
+      P.appendRow([Utilities.getUuid(), on, to, u.email, keep_(u.name), keep_(t), new Date(), '', '']);
+    });
+  }
+  const full = teacher && !q.student, posts = P.getDataRange().getValues().slice(1).filter(x => x[0]), gone = {};
+  posts.forEach(x => { if (x[8]) gone[String(x[0])] = 1; });
+  return { ok: true, questions: A.getDataRange().getValues().slice(1).filter(x => x[0] && String(x[1]) === y && (full || String(x[4]) !== 'off')).reverse().map(x => ({
+    id: String(x[0]), words: String(x[2]), posted: x[3], state: String(x[4]),
+    posts: posts.filter(p => String(p[1]) === String(x[0])).map(p => {
+      const email = String(p[3]).toLowerCase(), boss = TEACHERS.indexOf(email) >= 0, me = email === u.email && !q.student;
+      const r = { id: String(p[0]), to: String(p[2]), name: boss ? 'Your teacher' : full ? String(p[4]) : shortName_(p[4]), words: String(p[5]), time: p[6], changed: p[7], hidden: !!p[8], me: me, teacher: boss };
+      if (full) r.email = email;
+      return full || (!(p[8] && !me) && !gone[String(p[2])]) ? r : null;   // hiding a post hides its replies; students still see their own hidden post
+    }).filter(Boolean) })) };
+}
+
+function peer_(q, u, teacher) {
+  const y = String(q.year), act = q.action, [A, P] = peerSheets_();
+  const task = id => { const v = A.getDataRange().getValues(), i = rowOf_(v, id); if (i < 0 || String(v[i][1]) !== y) throw new Error('That task has been deleted.'); return { row: i + 1, v: v[i], step: String(v[i][5]), n: list_(v[i][3]).length }; };
+  const paras = id => P.getDataRange().getValues().map((v, i) => ({ row: i + 1, v: v })).filter((x, i) => i && String(x.v[1]) === String(id));
+  const para = id => { const v = P.getDataRange().getValues(), i = rowOf_(v, id); if (i < 0) throw new Error('That paragraph has been deleted.'); return { row: i + 1, v: v[i], t: task(v[i][1]) }; };
+  const give = (p, to) => P.getRange(p.row, 7, 1, 7).setValues([[to.v[2], keep_(to.v[3]), '', '', '', '', '']]);
+  const mark = (s, n) => keep_(words_(s, n));
+  if (YEARS.indexOf(y) < 0) throw new Error('Unknown year.');
+  if (['peer', 'peersend', 'peermark'].indexOf(act) < 0 && !teacher) throw new Error('Teachers only.');
+
+  if (act === 'peerset') {   // a new task, or a change to one that hasn't been swapped yet
+    const t = words_(q.words, TEACHER_WORDS), ticks = (Array.isArray(q.ticks) ? q.ticks : []).map(x => String(x).trim().slice(0, 200)).filter(Boolean).slice(0, 8);
+    if (!ticks.length) throw new Error('Put at least one line in the tick-list.');
+    change_(() => {
+      if (!q.id) { A.appendRow([Utilities.getUuid(), y, keep_(t), keep_(JSON.stringify(ticks)), new Date(), 'write', '']); return; }
+      const T = task(q.id); if (T.step !== 'write') throw new Error('The paragraphs have been swapped, so the task can’t change now.');
+      A.getRange(T.row, 3, 1, 2).setValues([[keep_(t), keep_(JSON.stringify(ticks))]]);
+    });
+  }
+  if (act === 'peerstate') change_(() => {
+    const T = task(q.id);
+    if (q.state !== 'delete') { A.getRange(T.row, 7).setValue(q.state === 'off' ? 'yes' : ''); return; }
+    if (!T.v[6]) throw new Error('Take it off the page first.');
+    paras(q.id).reverse().forEach(p => P.deleteRow(p.row)); A.deleteRow(T.row);
+  });
+  if (act === 'peerswap') change_(() => {   // everyone gets the paragraph of the next person round a shuffled circle, so nobody gets their own
+    const T = task(q.id); if (T.step !== 'write') throw new Error('The paragraphs have already been swapped.');
+    const L = paras(q.id).filter(p => !p.v[13]); if (L.length < 2) throw new Error('You need at least two paragraphs to swap.');
+    for (let i = L.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [L[i], L[j]] = [L[j], L[i]]; }
+    L.forEach((p, i) => give(p, L[(i + 1) % L.length]));
+    A.getRange(T.row, 6).setValue('mark');
+  });
+  if (act === 'peerfind') change_(() => {   // a (new) marker: whoever has the fewest still to do
+    const x = para(q.id); if (x.t.step !== 'mark') throw new Error('Swap the paragraphs first.'); if (x.v[12]) throw new Error('Those marks have been sent back.');
+    const all = paras(x.v[1]), jobs = e => { const j = all.filter(p => p.v[6] === e); return j.filter(p => !p.v[11]).length * 100 + j.length; };
+    const free = all.filter(p => p.v[2] !== x.v[2] && p.v[2] !== x.v[6] && !p.v[13]).sort((a, b) => jobs(a.v[2]) - jobs(b.v[2]))[0];
+    if (!free) throw new Error('There is nobody else to give it to.');
+    give(x, free); P.getRange(x.row, 14).setValue('');
+  });
+  if (act === 'peerhold') change_(() => { const x = para(q.id); P.getRange(x.row, 14).setValue(q.hold ? 'yes' : ''); if (q.hold) P.getRange(x.row, 13).setValue(''); });   // also takes back marks already sent
+  if (act === 'peerback') change_(() => {   // items: [{ id, good, next }], with any words the teacher changed
+    (q.items || []).slice(0, 200).forEach(k => {
+      const x = para(k.id); if (!x.v[11] || x.v[12]) return;
+      P.getRange(x.row, 10, 1, 2).setValues([[mark(k.good, STUDENT_WORDS), mark(k.next, STUDENT_WORDS)]]);
+      P.getRange(x.row, 13, 1, 2).setValues([[new Date(), '']]);
+    });
+  });
+  if (act === 'peersend') {
+    const t = words_(q.words, STUDENT_WORDS);
+    change_(() => {
+      const T = task(q.id); if (T.v[6]) throw new Error('That task isn’t on the page any more.');
+      const p = paras(q.id).find(x => String(x.v[2]).toLowerCase() === u.email);
+      if (!p) { P.appendRow([Utilities.getUuid(), q.id, u.email, keep_(u.name), keep_(t), new Date(), '', '', '', '', '', '', '', '']); return; }
+      if (p.v[6]) throw new Error('A classmate already has your paragraph, so it can’t change now.');
+      P.getRange(p.row, 5, 1, 2).setValues([[keep_(t), new Date()]]);
+    });
+  }
+  if (act === 'peermark') change_(() => {
+    const x = para(q.id); if (String(x.v[6]).toLowerCase() !== u.email || x.t.v[6]) throw new Error('That paragraph isn’t yours to mark any more.');
+    if (x.v[12]) throw new Error('Your teacher has already sent this back.');
+    if (!String(q.good || '').trim() || !String(q.next || '').trim()) throw new Error('Write something in both boxes first.');
+    const ticks = Array.from({ length: x.t.n }, (_, i) => (q.ticks || [])[i] ? 1 : 0);
+    P.getRange(x.row, 9, 1, 4).setValues([[keep_(JSON.stringify(ticks)), mark(q.good, STUDENT_WORDS), mark(q.next, STUDENT_WORDS), new Date()]]);
+  });
+
+  const full = teacher && !q.student, me = q.student ? '' : u.email, all = P.getDataRange().getValues().slice(1).filter(x => x[0]);
+  const marks = x => ({ ticks: list_(x[8]), good: String(x[9]), next: String(x[10]) });
+  return { ok: true, tasks: A.getDataRange().getValues().slice(1).filter(x => x[0] && String(x[1]) === y && (full || !x[6])).reverse().map(x => {
+    const r = { id: String(x[0]), words: String(x[2]), ticks: list_(x[3]), posted: x[4], step: String(x[5]) }, L = all.filter(p => String(p[1]) === r.id);
+    if (full) return Object.assign(r, { off: !!x[6], paras: L.map(p => Object.assign({ id: String(p[0]), email: String(p[2]), name: String(p[3]), words: String(p[4]), sent: p[5], marker: String(p[7]), done: !!p[11], back: p[12], held: !!p[13] }, marks(p))) });
+    const mine = L.find(p => String(p[2]).toLowerCase() === me);
+    r.mine = mine ? { words: String(mine[4]), sent: mine[5], taken: !!mine[6], held: !!mine[13] && !mine[6], back: mine[12] ? marks(mine) : null } : null;
+    r.jobs = L.filter(p => me && String(p[6]).toLowerCase() === me).map(p => Object.assign({ id: String(p[0]), words: String(p[4]), done: !!p[11], back: !!p[12] }, marks(p)));
+    return r;
+  }) };
+}
+function list_(s) { try { const a = JSON.parse(s); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
 
 // ---- My notes
 function notesSheet_() { return sheet_('Notes', ['Email', 'Name', 'Unit', 'Doc ID', 'Created']); }

@@ -16,7 +16,7 @@
   let VIEW = false; try { VIEW = sessionStorage.getItem('gghs_student_view') === '1'; } catch (e) {}
   SP.view = VIEW;
   const PRETEND = { name: 'Student', full: 'Sample Student', email: 'student.view@sample.example' };   // the email is in student-view.js too
-  const viewer = !VIEW ? null : new Promise((yes, no) => { const v = document.createElement('script'); v.src = ROOT + '../student-view.js?v=1';
+  const viewer = !VIEW ? null : new Promise((yes, no) => { const v = document.createElement('script'); v.src = ROOT + '../student-view.js?v=2';
     v.onload = () => yes(window.StudentView); v.onerror = () => no(new Error('Student view couldn’t load. Refresh the page to try again.')); document.head.appendChild(v); });
   if (viewer) viewer.catch(() => {});
   // Inside the LMS (embedded in a unit tab), My work links go to the LMS My work page.
@@ -64,7 +64,7 @@
   // The Sheet turns short typed text such as 8/10, 3-4 or 75% into dates and numbers. A leading ' keeps it exactly as typed (the Sheet doesn't show it).
   const asTyped = v => typeof v === 'string' && v.length <= 60 && /\d/.test(v) && !/^\d+(\.\d+)?$/.test(v) && v[0] !== "'" ? "'" + v : v;
   const LONGEST = 20000;   // the server keeps this many characters of one answer (server/Code.gs, 'submit')
-  const READS = ['portal', 'mine', 'myall', 'track', 'course', 'list', 'classes', 'gradebook'];   // safe to ask again if the server is busy
+  const READS = ['portal', 'mine', 'myall', 'track', 'course', 'list', 'classes', 'gradebook', 'talk', 'peer'];   // safe to ask again if the server is busy
   SP.call = async (action, data) => {
     if (!ENDPOINT) throw new Error('The answers server is not connected yet.');
     const tok = SP.token();
@@ -91,7 +91,7 @@
   }
   // Student view may ask the real server only for things that change nothing, with the teacher's own sign-in.
   async function readReal(action, d) {
-    if (['portal', 'sparta', 'cardart', 'track'].indexOf(action) < 0) throw new Error('Not in student view.');
+    if (['portal', 'sparta', 'cardart', 'track', 'talk', 'peer'].indexOf(action) < 0) throw new Error('Not in student view.');
     const o = saved(); if (!o) throw new Error('Your teacher sign-in has run out.');
     return ask(action, o.tok, d || {});
   }
