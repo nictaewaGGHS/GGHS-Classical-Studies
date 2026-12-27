@@ -9,14 +9,15 @@
   // Puts them in the room and lets them write until the clock stops. Returns a way to stop them.
   window.PretendClass = (db, base, S) => {
     let n = 0; const start = S.now(), key = () => String(Math.round(S.now())).padStart(14, '0') + String(n++ % 1000).padStart(3, '0');
-    const K = P.map(p => ({ p, words: p.plan.split(/(?<= )/), i: 0, text: '', pend: [], leave: 0, wrote: 0, st: { w: 0, a: 0, an: 0, at: 0, pn: 0, pc: 0, ty: 0, d: 0 }, began: 0, pasted: 0 }));
+    const K = P.map(p => ({ p, words: p.plan.split(/(?<= )/), i: 0, text: '', pend: [], leave: 0, wrote: 0, held: 0, st: { w: 0, a: 0, an: 0, at: 0, pn: 0, pc: 0, ty: 0, d: 0 }, began: 0, pasted: 0 }));
     K.forEach(k => db.set(`${base}/who/${k.p.id}`, { name: k.p.name, email: '', on: true }));
     const send = (k, ev) => { const u = { [`${base}/st/${k.p.id}`]: JSON.stringify(k.st) }; if (k.pend.length) { u[`${base}/text/${k.p.id}`] = k.text; u[`${base}/log/${k.p.id}/${key()}`] = JSON.stringify(k.pend); k.pend = []; } if (ev) u[`${base}/ev/${k.p.id}/${key()}`] = JSON.stringify(ev); db.update(u).catch(() => { }); };
     const step = () => { const c = S.clock(), t = S.now(); if (!c || !c.start || t > c.end) return;
       K.forEach((k, j) => {
         if (!k.began) { k.began = k.wrote = k.sent = t; send(k, { k: 'start', at: t }); }
         const sec = (t - k.began) / 1000, plan = (k.p.away || [])[k.leave];
-        if (k.st.a) { if (sec >= plan[0] + plan[1]) { const ms = t - k.st.a, at = k.st.a; k.st.a = 0; k.st.an++; k.st.at += ms; k.leave++; k.wrote = t; send(k, { k: 'away', why: plan[2], ms, at }); } return; }
+        if (k.st.a) { if (S.locks && !S.lock(k.p.id) && !k.held) { k.held = 1; db.set(`${base}/lock/${k.p.id}`, Math.round(t)).catch(() => { }); } if (sec >= plan[0] + plan[1]) { const ms = t - k.st.a, at = k.st.a; k.st.a = 0; k.st.an++; k.st.at += ms; k.leave++; k.wrote = t; send(k, { k: 'away', why: plan[2], ms, at }); } return; }
+        if (k.held) { if (S.lock(k.p.id)) { if (k.held === 1) k.held = t; return; } if (k.held > 1) k.began += t - k.held; k.held = 0; k.wrote = t; return; }   // waits to be let back in
         if (plan && sec >= plan[0]) { k.st.a = t; send(k); return; }
         if (k.p.paste && !k.pasted && sec >= k.p.paste) { k.pasted = 1; const x = k.p.chunk; k.pend.push([t, k.text.length, 0, x, 'p']); k.text += x + ' '; k.pend.push([t, k.text.length - 1, 0, ' ', '']); k.st.pn++; k.st.pc += x.length; k.st.ty = t; k.st.w = WR.words(k.text); send(k, { k: 'paste', how: 'paste', n: x.length, x, at: t }); }
         const pace = 420 + j * 130; let most = 8;

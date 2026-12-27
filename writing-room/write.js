@@ -3,10 +3,12 @@
 (() => {
   const $ = id => document.getElementById(id), { esc } = WR, body = $('body');
   let db, uid = '', code = '', base = '', name = '', info = {}, practice = false, clock = null, ctl = {}, on = true, skew = 0, linked = true, lostAt = 0;
-  let pen = null, text = '', pend = [], st = null, begun = false, sent = 0, copied = '', away = null, back = 0, wentAt = 0, tab = Math.random().toString(36).slice(2), other = false, offs = [], beat = 0, evn = 0, warned = '';
+  let pen = null, text = '', pend = [], st = null, begun = false, sent = 0, copied = '', away = null, back = 0, wentAt = 0, tab = Math.random().toString(36).slice(2), other = false, offs = [], beat = 0, evn = 0, warned = '', locked = 0, easy = false;
   const now = () => Date.now() + skew, KEEP = () => `wr_${code}_${uid}`, keep = v => { try { v == null ? localStorage.removeItem(KEEP()) : localStorage.setItem(KEEP(), v); } catch (e) { /* the database still has it */ } };
   const ends = () => clock && clock.end ? clock.end + (ctl.extra || 0) * 6e4 : 0;
   const running = () => !!(on && !other && clock && clock.start && now() < ends() && !st.d);
+  const locks = () => info.lock !== false;   // the teacher's choice; only the teacher can undo a lock
+  const lock = () => { if (locks() && !locked) { locked = Math.round(now()); db.set(`${base}/lock/${uid}`, locked).catch(fail); } };
   const full = () => !document.documentElement.requestFullscreen || !!document.fullscreenElement;
 
   /* ---------- joining ---------- */
@@ -41,6 +43,7 @@
       <h3>What your teacher can see</h3><ul class="plain">
       <li>What you write, while you write it, and a playback of how it was written.</li>
       <li>When you leave this page or full screen, and for how long.</li>
+      ${locks() ? '<li><b>If you leave this page or full screen, even by accident, your writing locks.</b> It stays saved, but you can’t carry on until your teacher lets you back in. Closing or refreshing the page locks it too.</li>' : ''}
       <li>When a big chunk of text arrives at once, such as a paste, and what it was.</li>
       <li>When your page closes or loses the internet.</li></ul>
       <h3>What this page can’t see</h3><p>Your camera, your microphone, your screen, your other tabs, or anything else on your computer.</p>
@@ -56,11 +59,11 @@
   async function enter(was) {
     const me = `${base}/who/${uid}`, here = () => db.set(me, { name: String(name).slice(0, 60), email: practice ? '' : user.email, on: true, tab }).then(() => db.bye(me + '/on', db.now));
     const user = await db.user();
-    const [t, s, c, k] = await Promise.all([db.get(`${base}/text/${uid}`), db.get(`${base}/st/${uid}`), db.get(base + '/clock'), db.get(`${base}/ctl/${uid}`)]);
+    const [t, s, c, k, l] = await Promise.all([db.get(`${base}/text/${uid}`), db.get(`${base}/st/${uid}`), db.get(base + '/clock'), db.get(`${base}/ctl/${uid}`), db.get(`${base}/lock/${uid}`)]);
     skew = await new Promise(ok => { const f = db.on('.info/serverTimeOffset', v => { ok(v || 0); setTimeout(() => f(), 0); }); });
-    st = Object.assign({ w: 0, a: 0, an: 0, at: 0, pn: 0, pc: 0, ty: 0, d: 0 }, WR.json(s, {})); text = t || ''; clock = c; ctl = k || {};
+    st = Object.assign({ w: 0, a: 0, an: 0, at: 0, pn: 0, pc: 0, ty: 0, d: 0 }, WR.json(s, {})); text = t || ''; clock = c; ctl = k || {}; locked = l || 0;
     wentAt = was ? st.a || (typeof was.on === 'number' ? was.on : now()) : 0; st.a = 0; if (!running()) wentAt = 0;
-    await here(); page();
+    await here(); page(); if (wentAt) lock();
     let mine = null; try { mine = localStorage.getItem(KEEP()); } catch (e) { /* none */ }
     if (mine != null && mine !== text) { pend.push([now(), ...WR.diff(text, mine), 'r']); text = mine; }   // typed just before the page closed, never sent
     pen.value = text;
@@ -68,6 +71,7 @@
     offs.push(db.on('.info/connected', yes => { if (!yes && !one) { linked = false; lostAt = now(); } if (yes) { if (!one) { linked = true; here().catch(() => { }); if (lostAt && running()) event({ k: 'net', ms: now() - lostAt, at: lostAt }); lostAt = 0; } one = false; } draw(); }));
     offs.push(db.on(me + '/tab', v => { if (v && v !== tab && linked) { flush(); other = true; draw(); } }));
     offs.push(db.on(me + '/on', v => { if (typeof v === 'number' && linked && !other) db.set(me + '/on', true).catch(() => { }); }));   // the same student closed an older tab
+    offs.push(db.on(`${base}/lock/${uid}`, v => { locked = v || 0; watch(); }));
     offs.push(db.on(base + '/clock', v => { clock = v; draw(); }), db.on(base + '/on', v => { if (on && !v && !pend.length && sent >= 0) keep(null); on = !!v; draw(); }));
     offs.push(db.on(`${base}/ctl/${uid}`, v => { ctl = v || {}; if (st.d && ctl.reopen > st.d) { st.d = 0; status(); } draw(); }));
     offs.push(db.on(base + '/info', v => { if (v) { info = WR.json(v, info); $('task').textContent = info.task || ''; $('ttl').textContent = info.title; pen.spellcheck = !!info.spell; } }));
@@ -91,7 +95,7 @@
   /* ---------- writing ---------- */
   function change(how) {
     const v = pen.value; if (v === text) return;
-    if (pen.readOnly || !running()) { pen.value = text; return; }   // a browser add-on tried to change it
+    if (pen.readOnly || locked || !running()) { pen.value = text; return; }   // a browser add-on tried to change it
     const d = WR.diff(text, v), t = now(), last = pend[pend.length - 1], undo = /^history/.test(how), mine = copied && d[2].trim() && copied.includes(d[2].trim());
     const big = d[2].length >= WR.BIG && !undo, kind = big ? (mine ? 'm' : 'p') : '';
     if (!kind && !d[1] && last && !last[4] && !last[2] && last[1] + last[3].length === d[0] && t - last[0] < 700 && last[3].length < 40) last[3] += d[2]; else pend.push([t, ...d, kind]);
@@ -113,15 +117,16 @@
 
   /* ---------- leaving the page ---------- */
   // Being away = this page can't be seen, isn't the one being used, or isn't full screen. Less than a second is let go.
-  const why = () => document.hidden ? 'tab' : !document.hasFocus() ? 'win' : !full() ? 'fs' : '';
+  const why = () => document.hidden ? 'tab' : !document.hasFocus() ? 'win' : !full() && !easy ? 'fs' : '';
   const RANK = { fs: 1, win: 2, tab: 3 };
   function watch(e) {
     if (!st || !begun) return;
+    if (locked) easy = true; else if (full()) easy = false;   // someone just let back in has time to press the full screen button
     const w = running() ? (e && e.type === 'pagehide' ? 'tab' : why()) : '';
     if (w && !away) { away = { at: now(), why: w }; st.a = away.at; flush(); status(); }
-    else if (w && RANK[w] > RANK[away.why]) away.why = w;
+    else if (w) { if (RANK[w] > RANK[away.why]) away.why = w; if (now() - away.at >= 1000) lock(); }
     else if (!w && away) { const ms = Math.min(now(), ends() || now()) - away.at, a = away; away = null; st.a = 0;
-      if (ms < 1000) status(); else { st.an++; st.at += ms; event({ k: 'away', why: a.why, ms, at: a.at }); if (running()) note(`You left for ${WR.lasted(ms)}. Your teacher can see this.`); } }
+      if (ms < 1000) status(); else { st.an++; st.at += ms; event({ k: 'away', why: a.why, ms, at: a.at }); if (running()) { lock(); note(`You left for ${WR.lasted(ms)}. Your teacher can see this.`); } } }
     draw();
   }
 
@@ -138,6 +143,7 @@
       done: ['Handed in', '<p>Your writing is saved and your teacher has it. You can close this page.</p><p>Handed in by mistake? Keep this page open and tell your teacher, who can let you carry on.</p>'],
       time: ['Time is up', '<p>Your writing is saved and your teacher has it. Stay on this page until your teacher says to close it.</p>'],
       wait: ['You’re in', `<p>Waiting for your teacher to start the clock. Your page opens by itself.</p>${full() ? '' : '<button class="btn alt" id="cf">Go full screen</button>'}`],
+      lock: ['Your writing is locked', '<p>You left the page. Everything you wrote is saved.</p><p>Put your hand up. Your teacher can let you back in, and this page opens by itself. Stay on it while you wait.</p>'],
       full: [wentAt || away ? 'Go back to full screen' : 'Ready to write', '<p>You can write only in full screen. The clock keeps going.</p><button class="btn alt" id="cf">Go full screen</button>'],
       hand: ['Hand in your writing?', `<p>You have written ${WR.many(WR.words(text), 'word')}. After you hand in, you can’t change it.</p><div class="row"><button class="btn alt" id="yes">Yes, hand in</button><button class="btn ghost" id="no">Keep writing</button></div>`]
     }[k];
@@ -150,11 +156,11 @@
     if (!pen || !st) return; const run = running(), left = ends() - now();
     if (run && !begun && full()) { begun = true; if (wentAt) { const ms = now() - wentAt; st.an++; st.at += ms; event({ k: 'gone', ms, at: wentAt }); wentAt = 0; } else event({ k: 'start' }); }
     if (!run && pend.length) flush();
-    pen.readOnly = !run || !full(); $('hand').hidden = !run;
+    pen.readOnly = !run || !!locked || !full(); $('hand').hidden = !run || !!locked;
     $('clk').textContent = clock && clock.start ? WR.clock(st.d ? 0 : left) : ''; $('clk').hidden = !!st.d; $('clk').classList.toggle('low', left < 3e5);
     const s = !linked ? 'No internet. Keep writing: it is saved on this computer and sends itself when you’re back.' : sent < 0 ? 'Something didn’t save. Keep this page open and tell your teacher.' : warned || (run && left < 3e5 && left > 285e3 ? 'Five minutes left.' : '');
     $('say').hidden = !s; $('say').textContent = s; $('saved').textContent = pend.length || sent === 1 ? 'Saving…' : sent === 2 ? 'Saved' : ''; count();
-    const k = other ? 'other' : !on ? 'off' : st.d ? 'done' : !clock || !clock.start ? 'wait' : left <= 0 ? 'time' : !full() ? 'full' : covered === 'hand' ? 'hand' : ''; cover(k);
+    const k = other ? 'other' : !on ? 'off' : st.d ? 'done' : !clock || !clock.start ? 'wait' : left <= 0 ? 'time' : locked ? 'lock' : !full() ? 'full' : covered === 'hand' ? 'hand' : ''; cover(k);
     if (k === 'wait' && $('cf') && full()) $('cf').remove();
   }
   window.addEventListener('beforeunload', e => { flush(); if (pen && running()) e.preventDefault(); });

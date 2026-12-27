@@ -34,7 +34,7 @@
   // What an event says on the teacher's page
   const WHY = { tab: 'Left the page (another tab or window covered it)', win: 'Clicked away from the page', fs: 'Left full screen' };
   WR.says = e => e.k === 'away' ? `${WHY[e.why] || 'Left the page'} for ${WR.lasted(e.ms)}` : e.k === 'gone' ? `Closed or refreshed the page, back after ${WR.lasted(e.ms)}` : e.k === 'net' ? `Lost the internet for ${WR.lasted(e.ms)}` :
-    e.k === 'paste' ? `${e.how === 'paste' ? 'Pasted' : 'Added all at once'} ${WR.many(e.n, 'character')}` : e.k === 'hand' ? 'Handed in' : e.k === 'start' ? 'Began' : e.k;
+    e.k === 'paste' ? `${e.how === 'paste' ? 'Pasted' : 'Added all at once'} ${WR.many(e.n, 'character')}` : e.k === 'hand' ? 'Handed in' : e.k === 'in' ? 'Let back in' : e.k === 'start' ? 'Began' : e.k;
 
   WR.db = kind => OWFire.open(C.fire, 'writing-' + kind);
   // Draws Google's own sign-in button. This sign-in is only for the Writing Room: it never touches the LMS one.
