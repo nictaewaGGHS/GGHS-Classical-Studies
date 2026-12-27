@@ -74,17 +74,17 @@
       id: 'y11', year: 'Year 11', title: 'Year 11 Classical Studies', folder: 'y11',
       overview: {
         intro: [
-          'This year is about how people in Greece and Rome lived, what they believed, and the stories they told to explain it all. You start with people: who had power in Rome and Sparta, who didn’t, and what was expected of you if you were born a slave, a senator, a wife or a Spartan. Then you look at belief: how the Romans kept their gods on side, and how the Greeks and the Norse thought the world began. You finish with myth: Jason and the Argonauts, and the women that Greek writers loved to blame for everything.',
-          'You don’t need to have done any Classics before. You will read a lot of what ancient writers said for themselves, so you will also learn to ask who wrote it, why, and how far we can trust them.'
+          'So, this year is about how people in Greece & Rome lived, what they believed, & the stories they told to explain it all. We start with people. Who had the power in Rome & Sparta, who didn’t, & what was expected of you if you were born a slave, a senator, a wife or a Spartan? Then we look at belief: how the Romans kept their gods on side, & how the Greeks & the Norse thought that the world began. Then we finish with myth: Jason & the Argonauts, & the women that Greek writers loved to blame for everything.',
+          'Have you never done Classics before? That is fine. You will read a lot of what ancient writers said for themselves. So you will also learn to be suspicious: who wrote this, why, & how far can we trust them?'
         ],
-        questions: ['Who had power in Rome and Sparta, and what kept them there?', 'What did people get out of their religion, and what did the state get out of it?', 'Why does every culture need a story about how the world began?', 'What do myths tell us about how men and women were expected to behave?'],
+        questions: ['Who had power in Rome & Sparta, & how did they hang on to it?', 'What did people get out of their religion, & what did the state get out of it?', 'Why does everybody need a story about how the world began?', 'What do myths tell us about how men & women were meant to behave?'],
         units: {
-          'y11-rs': 'Senators, equestrians, slaves and freedpersons, and how clients and patrons used each other. Then the familia: the power of the paterfamilias, and what made a good Roman wife.',
-          'y11-ss': 'Spartiates, perioikoi and helots. How the agoge turned boys into soldiers, how Spartan girls were brought up, and why Spartan mothers were so frightening.',
-          'y11-rr': 'What religion is, then the Roman version: early spirits, the gods, prayer, sacrifice, reading the future, the Vestals, and religion at home.',
-          'y11-cm': 'Hesiod’s Greek gods beside the Norse gods of the Edda. How the world began, where evil came from (Pandora and Loki), and the wars of the gods, up to Ragnarok.',
-          'y11-ar': 'Apollonius’ story of Jason, the Argonauts and Medea, book by book. Is Jason much of a hero? This is the unit you write about in the exam.',
-          'y11-gm': 'What it means to say gender is made by society, then Semonides, Hesiod’s Pandora, Clytemnestra, Medea and the women of the Bacchae.'
+          'y11-rs': 'Senators, equestrians, slaves & freedpersons, & how clients & patrons used each other. Then the familia: the power of the paterfamilias, slavery & freedom, & what made a good Roman wife (according to Roman men).',
+          'y11-ss': 'Spartiates, perioikoi & helots. How the agoge turned boys into soldiers, how Spartan girls were brought up, & why you would not want to annoy a Spartan mother.',
+          'y11-rr': 'What is religion? Then the Roman version: early spirits, the gods, prayer, sacrifice, reading the future (sometimes with chickens), the Vestals, & religion at home.',
+          'y11-cm': 'Hesiod’s Greek gods beside the Norse gods of Snorri’s Edda. How the world began, where evil came from (Pandora & Loki), & the wars of the gods, right up to Ragnarok. What is the same & what is different?',
+          'y11-ar': 'Apollonius’ story of Jason, the Argonauts & Medea, book by book. Is Jason much of a hero? You decide, as this is the one that you write about in the exam.',
+          'y11-gm': 'What does it mean to say that society makes gender? Then we meet the women: Semonides’ list of awful wives, Hesiod’s Pandora, Clytemnestra, Medea & the women of the Bacchae.'
         },
         exams: [{ unit: 'y11-ar', std: 'Achievement Standard 91200: Examine ideas and values of the classical world', credits: 4 }]
       },
@@ -122,22 +122,22 @@
       id: 'y12', year: 'Year 12', title: 'Year 12 Classical Studies', folder: 'y12',
       overview: {
         intro: [
-          'This year is about what people in the ancient world held sacred, what they feared, and what they were ready to die for. You start with belief: what Greek religion did for the people who took part in it, and then the other side of it, the demons, witches, ghosts and curses that a society calls deviant. Next is Homer’s Iliad, the wrath of Achilles and the values behind it, set beside the 2004 film Troy. You finish in Rome, watching the Republic fall apart over about a hundred years, from the Gracchi to Augustus.',
-          'You will read ancient sources beside modern scholars, who often disagree with each other. Your job is to decide who has the better argument and to back it up with evidence. If you are new to Classics this year, that’s fine: each unit starts from the beginning.'
+          'So, this year is about what people in the ancient world held sacred, what they were afraid of, & what they were ready to die for. We start with belief: what did Greek religion do for the people who took part in it? Then the other side of it: the demons, witches, ghosts & curses that a society calls deviant. Next is Homer’s Iliad, the wrath of Achilles & the values behind it, & then the 2004 film Troy, which changed quite a lot. We finish in Rome & watch the Republic fall apart over about a hundred years, from the Gracchi to Augustus.',
+          'You will read ancient sources next to modern scholars, & the scholars don’t agree with each other. Your job is to decide who has the better argument & to back it up with evidence. Are you new to Classics this year? That is fine, as every unit starts from the beginning.'
         ],
-        questions: ['What does religion do for a society, and what does it mean to the people in it?', 'Who gets to decide what is deviant, and what do they gain from it?', 'What is worth dying for, and does Achilles change his mind?', 'Why did the Republic fall, and could anybody have saved it?'],
+        questions: ['What does religion do for a society, & what does it mean to the people in it?', 'Who gets to decide what is deviant, & what do they get out of it?', 'What is worth dying for, & does Achilles change his mind?', 'Why did the Republic fall, & could anybody have saved it?'],
         units: {
-          'y12-gr': 'Sanctuaries, cults, sacrifice, gods and heroes, Athena’s Panathenaea, the Mysteries of Demeter, and religion in the oikos, all read through two sociological theories.',
-          'y12-dv': 'How a society decides who is deviant. First the demons of the Zoroastrians, then the sorcery, witches, ghosts, necromancy and curses of the Greek and Roman world.',
-          'y12-il': 'The Iliad through the values of its heroes: honour, glory, shame, guest-friendship and pity. Then the film Troy: what it kept, what it changed and why.',
-          'y12-dr': 'The Gracchi, Marius and Sulla, Pompey and Crassus, Caesar and the Ides of March, then Octavian against Antony and Cleopatra. Your internal is on the Battle of Actium, and there is an exam too.'
+          'y12-gr': 'Sanctuaries, cults, sacrifice, gods & heroes, Athena’s birthday party (the Panathenaea), the Mysteries of Demeter, & religion in the oikos. We read it all through two theories: functionalism & symbolic interactionism.',
+          'y12-dv': 'How does a society decide who is deviant, & why? First the daevas, who were gods to some people & demons to others. Then the sorcery, witches, ghosts, necromancy & curses of the Greek & Roman world.',
+          'y12-il': 'The Iliad through the values of its heroes: timē, kleos, aidōs, xenia & pity. Then Petersen’s film Troy: what is kept, what is changed, what is cut & what is added. And why?',
+          'y12-dr': 'The Gracchi, Marius & Sulla, Pompey & Crassus, Caesar & the Ides of March, then Octavian against Antony & Cleopatra. Your internal is on the Battle of Actium, & there is an exam as well.'
         },
         exams: [
           { unit: 'y12-il', std: 'Achievement Standard 91200: Examine ideas and values of the classical world', credits: 4, how: 'Exam: optional, if you are new to Classics' },
           { unit: 'y12-il', std: 'Achievement Standard 91394: Analyse ideas and values of the classical world (Level 3)', credits: 4, how: 'Exam: if you did 91200 in Year 11' },
           { unit: 'y12-dr', std: 'Achievement Standard 91203: Examine socio-political life in the classical world', credits: 6, how: 'Exam: everyone' }
         ],
-        note: 'Everyone sits the 91203 exam on the Death of the Roman Republic. There is also an exam on the Iliad: if you did 91200 in Year 11 you sit 91394, and if you are new to Classics this year you can choose to sit 91200.'
+        note: 'Everybody sits the 91203 exam on the Death of the Roman Republic. Then there is the Iliad. If you did 91200 in Year 11 you sit 91394. If you are new to Classics this year you can choose to sit 91200.'
       },
       // The units' badge systems (units/badge-game.js + each unit's own game.js). Separate games go in games/list.js.
       games: [
@@ -158,25 +158,25 @@
       id: 'y13', year: 'Year 13', title: 'Year 13 Classical Studies', folder: 'y13',
       overview: {
         intro: [
-          'This year is about ideas that last, and people who left a mark. In Term 1 you choose one story and follow it through time: Medusa, the Odyssey or the underworld. You will see how each later writer or artist took what they wanted from the ancient world and changed the rest. In Term 2 everyone studies ideologies, the political, religious and philosophical ideas people lived by, through a topic you choose. In Term 3 it is Alexander the Great, for the exam.',
-          'You have more choice this year, and more of the thinking is yours. You will build your own arguments, use modern scholars and disagree with them when the evidence lets you. Virgil’s Aeneid is there as well, as an optional extra: for Scholarship, and for the 91394 exam if you haven’t done that standard already. So is Roman art and architecture, for the 91395 exam.'
+          'So, this year is about ideas that last & people who left a mark. In Term 1 you choose one story & follow it through time: Medusa, the Odyssey or the underworld. Every later writer or artist takes what they want from the ancient world & changes the rest. What did they keep, what did they change, & why? In Term 2 everybody studies ideologies, the political, religious & philosophical ideas that people lived by, through a topic that you choose. Then in Term 3 it is Alexander the Great, for the exam.',
+          'You get more choice this year, & you have to do more of the thinking. So you will build your own arguments & use modern scholars, & you may disagree with them if the evidence lets you. Virgil’s Aeneid is there as well as an optional extra: for Scholarship, & for the 91394 exam if you haven’t done that standard already. So is Roman art & architecture, for the 91395 exam.'
         ],
-        questions: ['Why do some ancient stories never go away, and what changes each time they are retold?', 'What ideas did people in the ancient world live by, and who did those ideas suit?', 'How much can one person change the world?', 'How far can we trust sources written long after the events?'],
+        questions: ['Why do some ancient stories never go away, & what changes each time somebody tells them again?', 'What ideas did people in the ancient world live by, & who did those ideas suit?', 'How much can one person change the world?', 'How far can we trust a book that was written hundreds of years after it all happened?'],
         units: {
-          'y13-me': 'Medusa from the first scary Gorgons to modern art. Is she a monster, a victim or something else, and who decided?',
-          'y13-ot': 'Homer’s Odyssey, book by book, and what Virgil’s Aeneid, the comic The Infinite Horizon and Nolan’s film The Odyssey each did with it.',
-          'y13-uw': 'What happens when you die? The Greeks, the Romans and Dante each give an answer, and each one knew the answers before it.',
-          'y13-id': 'The ideas people lived by, through one topic you choose: Greek vase painting, Pompeii, Ovid, Aristophanes, Plato or Ancient Greece.',
-          'y13-al': 'From Philip’s Macedon to Alexander’s death in Babylon: the battles, the murders, the mutinies, and how far we can believe the people who wrote about them.',
-          'y13-vi': 'All twelve books of the Aeneid: Troy, Dido, the underworld and the war in Italy, with what scholars argue about them. Only if you want to do it.',
-          'y13-ra': 'What Roman buildings, statues and floors were saying, and who was paying them to say it. From the Ara Pacis to the Pantheon. Only if you want to do it.'
+          'y13-me': 'Medusa, from the first scary Gorgons to modern art. Is she a monster, a victim or something else? And who got to decide?',
+          'y13-ot': 'Odysseus takes ten years to get home. We follow him book by book, & then see what Virgil’s Aeneid, the comic The Infinite Horizon & Nolan’s film The Odyssey each did with it.',
+          'y13-uw': 'What happens when you die? The Greeks, the Romans & Dante each give an answer, & each one knew the answer before it. It also has a very silly play about frogs.',
+          'y13-id': 'The political, religious & philosophical ideas that people lived by, through one topic that you choose: Greek vase painting, Pompeii, Ovid, Aristophanes, Plato or Ancient Greece.',
+          'y13-al': 'From Philip’s Macedon to Alexander’s death in Babylon: the battles, the murders & the mutinies. There was once a whole library of books by people who knew him, & every one of them is lost. So how far can we believe what we have left?',
+          'y13-vi': 'All twelve books of the Aeneid: Troy, Dido, the underworld & the war in Italy, with the scholars arguing about them. Only if you want to do it.',
+          'y13-ra': 'What were Roman buildings, statues & floors saying, & who was paying them to say it? From the Ara Pacis to the Pantheon. Only if you want to do it.'
         },
         exams: [
           { unit: 'y13-al', std: 'Achievement Standard 91396: Analyse the impact of a significant historical figure on the classical world', credits: 6 },
           { unit: 'y13-vi', std: 'Achievement Standard 91394: Analyse ideas and values of the classical world', credits: 4, how: 'Exam: optional, if you haven’t done 91394 already' },
           { unit: 'y13-ra', std: 'Achievement Standard 91395: Analyse the significance of a work(s) of art in the classical world', credits: 4, how: 'Exam: optional' }
         ],
-        note: 'You do one Term 1 unit and one Ideologies topic, so each of those counts once. Virgil is optional: it is for Scholarship, and for 91394 if you didn’t do that standard on the Iliad in Year 12. Roman art and architecture is optional too: it is for 91395 and for Scholarship.'
+        note: 'You do one Term 1 unit & one Ideologies topic, so each of those counts once. Virgil is optional: it is for Scholarship, & for 91394 if you didn’t do that standard on the Iliad in Year 12. Roman art & architecture is optional too: it is for 91395 & for Scholarship.'
       },
       // The units' badge systems (units/badge-game.js + each unit's own game.js). Separate games go in games/list.js.
       games: [

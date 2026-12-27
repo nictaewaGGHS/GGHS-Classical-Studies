@@ -111,30 +111,30 @@ window.EXAM_ROOM = {
         ['a30', '1-6', 'Clauss: why Herakles doesn’t fit', '{godlike strength} and self-sufficiency are completely {inappropriate} for a group of highly talented, but interdependent, heroes', 'Clauss, quoted in Mori (2008)', 'LS', 's']
       ],
       plans: [
-        { y: 2026, n: 1, line: 'Jason is motivated by getting everyone home, not by personal glory. That makes him a careful leader who listens and prays, but it also leads him to break faith when the pressure is on.',
+        { y: 2026, n: 1, line: 'Jason wants everybody home alive, and he wants that more than glory. So he is a careful leader who listens and prays. But when the pressure is on he breaks faith to get what he wants.',
           paras: [
-            ['He wants the whole crew home safe, so he puts them first.', ['a1', 'a2', 'a16'], 'He asks the crew to choose the leader and gives everyone the right to speak. That is homonoia, not one hero giving orders.'],
-            ['He is motivated by fear of failing, so he can freeze.', ['a3', 'a9'], 'This is amechanie. Others have to push him on, which is very different from a Homeric hero.'],
-            ['He needs the fleece and a way out, so he makes promises he is ready to bend.', ['a21', 'a22', 'a23', 'a24'], 'His need to get home drives him to murder Apsyrtos, and Zeus makes the whole crew pay for it.']],
-          wide: 'Apollonius wrote for Greeks living under the Ptolemies in Alexandria. Mori reads Jason as a new kind of leader, a pious diplomat, with his murder as the dark side of that.', watch: 'The question says motivations. Name the motive first in every paragraph, then show how he leads.' },
-        { y: 2026, n: 4, line: 'Characters in the Argonautika carry out rituals to win the gods’ favour, to keep their protection and to be cleansed when they have done wrong.',
+            ['He wants the whole crew home safe, so he puts them first.', ['a1', 'a2', 'a16'], 'He lets the crew choose the leader and gives everybody the right to speak. This is homonoia, group solidarity, and not one hero shouting orders. Can you imagine Agamemnon doing that?'],
+            ['He is motivated by fear of failing, so he can freeze.', ['a3', 'a9'], 'This is amechanie, helplessness. Odysseus always has a plan, and Jason goes quiet and stares. So it is other people who have to push him on.'],
+            ['He needs the fleece and a way out, so he makes promises he is ready to bend.', ['a21', 'a22', 'a23', 'a24'], 'He needs to get home, so Apsyrtos is murdered. Now Zeus is angry and the whole crew has to pay for it.']],
+          wide: 'Apollonius wrote in Alexandria, for a court that valued negotiation and alliances. So Jason is a new kind of leader: he talks first. For Mori he is a pious diplomat, and the murder is his dark side.', watch: 'The question says motivations. So name what he wants first in every paragraph & then show how he leads because of it.' },
+        { y: 2026, n: 4, line: 'Characters in the Argonautika carry out rituals for three reasons: to win the favour of the gods, to keep their protection, and to be made clean when they have done something terrible.',
           paras: [
-            ['Jason sacrifices to Apollo before sailing, to ask for a safe journey.', ['a2'], 'This is charis: do ut des, I give so that you may give. He promises more bulls for every man who gets home.'],
-            ['Those who skip their rituals are punished, so ritual is also protection.', ['a5', 'a15'], 'The women of Lemnos and Pelias both leave out a goddess, and other people suffer for it too.'],
-            ['Circe purifies Jason and Medea after the murder of Apsyrtos.', ['a24', 'a25'], 'Only ritual can wash off this pollution. Even a killer has rights as a suppliant, because Zeus protects them.']],
-          wide: 'Mori argues that Apollonius uses ritual to show us who the good rulers are: just people pray and sacrifice, and tyrants don’t.', watch: 'The question asks why. Describing what happens in the ritual is not enough.' },
-        { y: 2025, n: 2, line: 'Xenia matters in the Argonautika because it shows who is civilised. Apollonius sorts his kings by how they treat a guest.',
+            ['Jason sacrifices to Apollo before sailing, to ask for a safe journey.', ['a2'], 'This is charis, and the formula is do ut des: I give so that you may give. Jason even offers more bulls for every man who gets home. It is a contract, really.'],
+            ['Those who skip their rituals are punished, so ritual is also protection.', ['a5', 'a15'], 'The women of Lemnos forgot Aphrodite & Pelias left out Hera. In both stories other people suffer for it as well. So, don’t skip a goddess.'],
+            ['Circe purifies Jason and Medea after the murder of Apsyrtos.', ['a24', 'a25'], 'Only purification can take away this pollution. And look at Circe: she is horrified, but she still does it, as they are suppliants and Zeus protects suppliants. Even that sort.']],
+          wide: 'For Mori, rituals are how Apollonius shows us who the good rulers are. The just ones pray and sacrifice. Amycus, Aietes and Pelias ignore the gods, and look how they turn out.', watch: 'The question asks why. So don’t just tell us how to cook a bull. Say what he wanted from the god.' },
+        { y: 2025, n: 2, line: 'Xenia matters in the Argonautika because it shows us who is civilised. Apollonius sorts his kings by one test: how do you treat a guest?',
           paras: [
-            ['Kyzikos keeps xenia well.', ['a6', 'a7'], 'He gives friendship and wine, which makes his death at the hands of his own guest in the dark so painful.'],
-            ['Amykos breaks it.', ['a10', 'a11'], 'He forces guests to box him to the death. When Polydeukes kills him, it feels like justice.'],
-            ['Xenia belongs to Zeus, so keeping it is also a religious duty.', ['a13', 'a14', 'a17'], 'Jason helps the sons of Phrixus without being asked twice. Even furious Aietes holds back from guests who have eaten with him.']],
-          wide: 'For Greeks living in Egypt, knowing how to treat strangers, and be strangers, was part of being Greek.', watch: 'Significance means why the custom matters, both to the story and to the audience.' },
-        { y: 2024, n: 2, line: 'Jason and Medea’s relationship wins him the fleece, but it harms what each of them wants: he loses his clean name, and she loses her family.',
+            ['Kyzikos keeps xenia well.', ['a6', 'a7'], 'He gives them friendship, wine and flocks, just as a good host should. Then his own guests kill him in the dark by mistake. That is what makes it so sad.'],
+            ['Amykos breaks it.', ['a10', 'a11'], 'His idea of a welcome is to make you box him to the death. So when Polydeukes kills him, it feels like justice.'],
+            ['Xenia belongs to Zeus, so keeping it is also a religious duty.', ['a13', 'a14', 'a17'], 'Zeus protects strangers and suppliants, so if you break xenia you have him to deal with. Even Aietes, who is furious, holds back from guests who have eaten at his table. Just.']],
+          wide: 'Remember who was listening: Greeks living in Egypt. Knowing how to treat a stranger, and how to be one, was part of being Greek.', watch: 'Significance means why the custom matters. So say what it does in the story & then what it meant to the audience.' },
+        { y: 2024, n: 2, line: 'Jason and Medea’s relationship wins him the fleece, but it harms what each of them wants. He loses his clean hands and she loses her family.',
           paras: [
-            ['It starts out as the only way to reach his goal.', ['a21', 'a19'], 'Without Medea’s drugs Jason would die. Idas thinks needing a woman already shames them.'],
-            ['It costs Medea her home and her honour.', ['a20', 'a22', 'a23'], 'She is torn between aidos and himeros. Then the man she gave everything up for is ready to hand her over.'],
-            ['It leads to murder, which brings down the anger of Zeus.', ['a24', 'a25'], 'Jason wants to get home. The murder of Apsyrtos sends the ship the long way round to be purified first.']],
-          wide: 'The audience knew how this marriage ends in Euripides’ Medea, so every promise Jason makes sounds hollow.', watch: 'Pick whose goals you mean and say so. You can do both, but be clear which one each paragraph is about.' }
+            ['It starts out as the only way to reach his goal.', ['a21', 'a19'], 'Without Medea’s drugs, Jason is dead. It is that simple. And Idas thinks that needing a woman has shamed them all already.'],
+            ['It costs Medea her home and her honour.', ['a20', 'a22', 'a23'], 'Aidos, shame, holds her back and himeros, desire, pushes her on. She gives up everything for this man. And then he looks ready to hand her over.'],
+            ['It leads to murder, which brings down the anger of Zeus.', ['a24', 'a25'], 'Jason’s goal is to get home. The murder of Apsyrtos brings menis, divine wrath, and now they have to go and find Circe & be purified first. So much for the quick way home.']],
+          wide: 'The audience knew Euripides’ Medea, so they knew how this marriage was going to end. Now go back & read Jason’s promises again.', watch: 'Whose goals? Pick, and say so. You can do both, but be clear about which one each paragraph is on.' }
       ] },
     { id: 'y12-il', year: 'Year 12, new to Classics', name: 'The Iliad', exam: '91200', unit: 'units/y12-il/', note: 'An option for Year 12s who are new to Classical Studies. If you sat AS 91200 in Year 11, choose the Iliad with AS 91394 instead.',
       quotes: [
@@ -166,30 +166,30 @@ window.EXAM_ROOM = {
         ['i26', '9-1', 'Achilles gives in', 'I have decided to {return} Hector’s body to you', 'Iliad 24.552–620', 'LS']
       ],
       plans: [
-        { y: 2026, n: 2, line: 'Hector shows the qualities of a Homeric hero: he fights in front, fears shame and wants glory. He also shows what those qualities cost the people he loves.',
+        { y: 2026, n: 2, line: 'Hector shows the qualities of a Homeric hero: he fights in the front ranks, he fears shame and he wants glory. He also shows us what those qualities cost the people who love him.',
           paras: [
-            ['He fights in the front rank because of aidos.', ['i13'], 'He would rather face death than be thought a coward. A hero lives by what other people say about him.'],
-            ['He wants kleos for himself and his family.', ['i14', 'i23'], 'Even when he knows the gods have tricked him, he wants a deed that people will remember.'],
-            ['He overreaches, as heroes do.', ['i17'], 'Wearing Achilles’ armour goes too far for a mortal. Zeus pities him, but he will still pay.']],
-          wide: 'Sarpedon puts the deal into words: heroes get the best food and land because they fight in front (Iliad 12). Homer’s audience would know the rules Hector is living by.', watch: 'The question asks about actions. Use what Hector does as well as what he says.' },
-        { y: 2024, n: 3, line: 'The custom of giving a warrior his geras creates the central conflict of the Iliad, because a prize is honour that everyone can see.',
+            ['He fights in the front rank because of aidos.', ['i13'], 'This is aidos: respect for what his city thinks of him. He would rather face death than have Troy call him a coward.'],
+            ['He wants kleos for himself and his family.', ['i14', 'i23'], 'The kleos is for his father as much as for himself. And even when he knows that the gods have tricked him, he still wants a deed that people will talk about. We are still talking about it.'],
+            ['He overreaches, as heroes do.', ['i17'], 'He puts on Achilles’ armour, and that is going too far for a mortal. Zeus feels sorry for him, but he is still going to pay.']],
+          wide: 'Sarpedon explains the deal in Iliad 12. We get the best seats and the best cuts of meat, so we have to stand in the front rank. Hector is living by the same rules.', watch: 'The question says actions. So use what Hector does, and not only what he says.' },
+        { y: 2024, n: 3, line: 'The custom of giving a warrior a geras causes the central conflict of the Iliad, because a prize is honour that everybody can see. And if you can see it, somebody can take it.',
           paras: [
-            ['Taking Briseis takes away Achilles’ timē.', ['i3', 'i2'], 'It isn’t only about a woman or a thing. In front of the whole army, it says that he is worth less.'],
-            ['Without honour, Achilles sees no reason to fight.', ['i4', 'i18'], 'The bargain between king and warrior is broken, so he leaves the battle, and Greeks die.'],
-            ['Gifts can’t fix it straight away.', ['i19', 'i20'], 'Agamemnon offers a fortune but blames the gods. Ajax thinks that Achilles has now gone too far himself.']],
-          wide: 'Heroes live by what others can see: prizes, seats at the feast, a tomb. Sarpedon’s speech in Book 12 shows the custom working well.', watch: 'Keep saying the word conflict, and show how the custom causes it.' },
-        { y: 2023, n: 4, line: 'Agamemnon’s own actions keep undermining him as a leader. He holds the sceptre, but he can’t hold the army’s respect.',
+            ['Taking Briseis takes away Achilles’ timē.', ['i3', 'i2'], 'Timē is a zero-sum game: if I have more, you have less. Agamemnon has lost his own prize, so he takes one from Achilles, in front of everybody. That says you are worth less.'],
+            ['Without honour, Achilles sees no reason to fight.', ['i4', 'i18'], 'The deal is that you risk your life and you get honour back. Agamemnon has broken it, so Achilles stops fighting. And Greeks die.'],
+            ['Gifts can’t fix it straight away.', ['i19', 'i20'], 'Agamemnon offers a fortune, but he blames the gods. And now Ajax thinks that Achilles is the one who has gone too far.']],
+          wide: 'Heroes need things that other people can see: a prize, a good seat at the feast, a tomb. Sarpedon’s speech in Book 12 shows you the custom when it is working well.', watch: 'Keep using the word conflict. Then show how it is the custom that causes it, and not just two men with bad tempers.' },
+        { y: 2023, n: 4, line: 'Agamemnon’s own actions keep undermining him as a leader. He is holding the sceptre, but he can’t hold on to the army’s respect.',
           paras: [
-            ['He insults his best fighter.', ['i2', 'i3'], 'A leader is supposed to share out honour. He takes it, and the plague of Book 1 has already shown that he won’t listen.'],
-            ['Other people have to rescue his authority.', ['i6', 'i7'], 'Odysseus has to stop the army running for the ships. He beats Thersites, but Thersites is saying what Achilles said.'],
-            ['He wants to give up, then blames the gods.', ['i8', 'i20'], 'Odysseus tells him that he doesn’t deserve these men. His apology is late, and never quite says sorry.']],
-          wide: 'Kings get their power from Zeus, but they need the consent of the army too. Homer lets us see both.', watch: 'The question says reinforce or undermine. Give him some credit too: he does make amends in Book 19.' },
-        { y: 2025, n: 2, line: 'Supplication, kneeling and asking for mercy, matters in the Iliad because it tests whether a powerful person still respects the gods and other people.',
+            ['He insults his best fighter.', ['i2', 'i3'], 'A king is meant to share out honour, and this one takes it. Remember that he has already turned away a priest & brought a plague on his own army. He doesn’t listen, does he?'],
+            ['Other people have to rescue his authority.', ['i6', 'i7'], 'Odysseus has to stop the army running for the ships. Then he beats Thersites, who says almost exactly what Achilles said in Book 1. The commoner repeats the hero’s complaint and gets hit for it.'],
+            ['He wants to give up, then blames the gods.', ['i8', 'i20'], 'Odysseus tells him off for it. And when the apology finally comes, it was Zeus, it was Fate, it was the Fury. Anybody but me.']],
+          wide: 'Nestor says that a king should speak and also listen, and act on good advice. So Zeus may give you the sceptre, but you still have to get the army to follow you.', watch: 'It says reinforce or undermine. So give him some credit as well: he does make amends in Book 19.' },
+        { y: 2025, n: 2, line: 'Supplication, when you kneel and ask for mercy, matters in the Iliad because it is a test. Does the powerful person still respect the gods and other people?',
           paras: [
-            ['Thetis supplicates Zeus, and it sets the plot going.', ['i5'], 'She holds his knees and touches his chin. His nod means that Greeks will die until Achilles is honoured.'],
-            ['In battle the custom breaks down.', ['i22'], 'Hector asks for a fair deal over his body, and then begs. Achilles refuses, and leaves ordinary human rules behind.'],
-            ['Priam’s supplication brings Achilles back.', ['i25', 'i26'], 'Priam kisses the hands that killed his sons. Pity ends the wrath that started the poem.']],
-          wide: 'The poem starts with a father, Chryses, being turned away when he asks for his child. It ends with a father being heard.', watch: 'Significance is more than what happens. Say why it matters to the story and to the audience’s values.' }
+            ['Thetis supplicates Zeus, and it sets the plot going.', ['i5'], 'She holds his knees and touches his chin. He nods, and that nod means that Greeks are going to die until Achilles gets his honour back.'],
+            ['In battle the custom breaks down.', ['i22'], 'Hector asks for a fair deal over his body, and then he begs. Achilles says no. He has left the human rules behind.'],
+            ['Priam’s supplication brings Achilles back.', ['i25', 'i26'], 'Priam kisses the hands that killed his sons. Pause. Think about that for a moment. The poem started with wrath, and this is what ends it.']],
+          wide: 'The poem opens with an old father, Chryses, who asks for his child and is sent away. It ends with an old father who is heard. See the pattern?', watch: 'Significance is more than what happens. So say why it matters to the story & to the audience’s values.' }
       ] },
     // The Iliad again, for the Level 3 exam. Nic, 24 Dec 2026: "those who ahve done 91200 do 91394". Its quotes are the ones above, sorted by the 91394 themes (th), plus a few more.
     { id: 'y12-il3', year: 'Year 12, after AS 91200', name: 'The Iliad', exam: '91394', unit: 'units/y12-il/', note: 'For Year 12s who sat AS 91200 in Year 11. This is a Level 3 exam.',
@@ -212,30 +212,30 @@ window.EXAM_ROOM = {
         ['j14', '10-1', 'Farron on how the warriors treat women', 'a deeply feeling person is treated like a {lifeless object}', 'Steven Farron, “The Portrayal of Women in the Iliad”', 'SV', 's']
       ],
       plans: [
-        { y: 2026, n: 2, line: 'The quarrel between Achilles and Agamemnon reveals the flaws of both men to a great extent: Agamemnon needs to look powerful, and Achilles puts his honour above his friends. But Homer blames their values as well as the men.',
+        { y: 2026, n: 2, line: 'The quarrel between Achilles and Agamemnon reveals the flaws of both men to a great extent. Agamemnon needs to look powerful, and Achilles puts his honour above his friends. But Homer lets us see that their values are to blame as well.',
           paras: [
-            ['Agamemnon confuses holding power with deserving it.', ['i3', 'j1'], 'He takes the prize because he can. After that he has the title, but not the loyalty of his best fighter.'],
-            ['Achilles is right about the insult, and wrong about when to stop.', ['i18', 'i19'], 'Ajax isn’t defending Agamemnon. He is asking about the friends who are dying while Achilles sits in his hut.'],
-            ['Making up shows the flaws again.', ['j4', 'i20'], 'Achilles lets go of his anger, but only because Patroclus is dead. Agamemnon blames Zeus in front of the whole army.']],
-          wide: 'Toohey says that the maintenance of timē is central to this world. If honour is public, neither man can back down without losing some of it.', watch: 'The question is about what the relationship reveals. Don’t write two character studies. Keep bringing it back to what each man does to the other.' },
-        { y: 2026, n: 3, line: 'Achilles first deals with his grief by making other people suffer. When he finally sees his own grief in Priam, he becomes human again.',
+            ['Agamemnon confuses holding power with deserving it.', ['i3', 'j1'], 'He takes the prize because he can. After that he still has the title, but he has lost the best of the Achaeans.'],
+            ['Achilles is right about the insult, and wrong about when to stop.', ['i18', 'i19'], 'Achilles’ reaction isn’t excessive for his culture, at first. But listen to Ajax. He isn’t sticking up for Agamemnon. He is asking about the friends who are dying while Achilles sits in his hut.'],
+            ['Making up shows the flaws again.', ['j4', 'i20'], 'Achilles lets go of his anger, but only because Patroclus is dead. And Agamemnon stands up in front of the whole army & blames Zeus.']],
+          wide: 'This is a shame culture: what you are worth depends on what other people say about you. Toohey says that the maintenance of timē is central to this world. So who could back down first?', watch: 'This is about what the relationship reveals. So don’t write two character studies. Keep coming back to what each man does to the other.' },
+        { y: 2026, n: 3, line: 'At first Achilles deals with his grief by making other people suffer. It is only when he sees his own grief in Priam that he becomes human again.',
           paras: [
-            ['He turns grief for Patroclus into revenge.', ['i21', 'j5'], 'He accepts his own death to get to Hector. The River’s words tell us that he is now both more and less than a man.'],
+            ['He turns grief for Patroclus into revenge.', ['i21', 'j5'], 'He knows that killing Hector means his own death, and he accepts it. By the time he fights the River he is more than a man and also less than one.'],
             ['He refuses to see Hector’s suffering.', ['i22', 'j6', 'j7'], 'Lions and wolves don’t feel pity, and he has chosen to be one of them. Even a god is disgusted.'],
-            ['Priam makes him look.', ['j8', 'i25', 'j9'], 'He weeps for his own father and for Patroclus, next to the father of the man he killed. Now he says we.']],
-          wide: 'Weil says that force is the real subject of the poem, and that it crushes the winner as well as the loser. Book 24 is the moment when force stops.', watch: 'There are two parts here: how he dealt with suffering, and what it tells us about his identity. Answer both of them in every paragraph.' },
-        { y: 2024, n: 3, line: 'Hector fails his family and his city in the end, but only because his responsibilities pull in opposite directions. Agamemnon’s failure is worse, because he chose it.',
+            ['Priam makes him look.', ['j8', 'i25', 'j9'], 'They weep together. He weeps for his own father and for Patroclus, next to the father of the man he killed. And now he says we.']],
+          wide: 'For Weil the real subject of the poem is force, and it crushes the winner as well as the loser. In Book 24 it stops for a night. That is all, but it is something.', watch: 'There are two parts to this: how he dealt with suffering, and what it tells us about his identity. Answer both in every paragraph.' },
+        { y: 2024, n: 3, line: 'Hector fails his family and his city in the end, but only because his responsibilities pull him in opposite directions. Agamemnon’s failure is worse, because nobody was pulling him anywhere.',
           paras: [
-            ['Hector knows exactly what he owes, and to whom.', ['i13', 'j2'], 'He loves Andromache and can see what will happen to her. Aidos still sends him back to the front.'],
-            ['He puts his name ahead of their safety.', ['i14', 'i23'], 'Troy needs him alive. Outside the walls he thinks about glory, and when he dies the city has lost its defender.'],
-            ['Agamemnon fails his men without that excuse.', ['i7', 'i8'], 'His job was to share out honour and hold the army together. He wants to run away, and Odysseus has to tell him so.']],
-          wide: 'Redfield reads Hector as the real tragic hero of the poem: he fights to protect his home, and it is fighting that takes him away from it.', watch: 'Say what each responsibility is before you judge it. A Greek audience might say that Hector did his duty by going back.' },
-        { y: 2023, n: 3, line: 'The heroes of the Iliad are never solely responsible, because the gods are in everything they do. But Homer still makes them pay for their choices, so having help from a god doesn’t remove the blame.',
+            ['Hector knows exactly what he owes, and to whom.', ['i13', 'j2'], 'His name means Protector, & he loves Andromache & can see what is going to happen to her. Aidos still sends him back to the front.'],
+            ['He puts his name ahead of their safety.', ['i14', 'i23'], 'Troy needs him alive. He stands outside the walls and thinks about glory. And when he dies, the city has lost its bulwark.'],
+            ['Agamemnon fails his men without that excuse.', ['i7', 'i8'], 'His job was to share out honour and hold the army together. In Book 14 he wants to quit. Perhaps he is only testing them, but Odysseus isn’t amused.']],
+          wide: 'Redfield reads Hector as the tragic hero of the poem. He fights to protect his home, and it is the fighting that takes him away from it.', watch: 'Say what each responsibility is before you judge it. A Greek might tell you that Hector did his duty when he went back. Would you?' },
+        { y: 2023, n: 3, line: 'The heroes of the Iliad are never solely responsible, because the gods have a hand in everything. But Homer still makes them pay for what they choose, so help from a god doesn’t take away the blame.',
           paras: [
-            ['Agamemnon says that a god did it, and still pays.', ['i20'], 'He blames atē, but he offers gifts to make up for it. If it had nothing to do with him, he would owe nothing.'],
-            ['Patroclus is killed by a god, a man and his own choice.', ['j3', 'i16'], 'Apollo strikes him, but only at the fourth charge. Diomedes got the same kind of warning in Book 5, and he stepped back.'],
-            ['Achilles’ decisions are the most his own.', ['i21', 'i26'], 'He knows that going back means his death, and he chooses it. Zeus orders him to return the body, but the pity he shows Priam is his.']],
-          wide: 'Scholars call this double motivation: the act belongs to the god and to the human. Dodds saw no sign that Zeus cares about justice, and Lloyd-Jones disagreed.', watch: 'Solely is the key word. Don’t try to prove that it was all the gods, or all the humans.' }
+            ['Agamemnon says that a god did it, and still pays.', ['i20'], 'He blames atē, and yet he offers gifts to make up for it. If it had nothing to do with him, then why is he paying?'],
+            ['Patroclus is killed by a god, a man and his own choice.', ['j3', 'i16'], 'Apollo hits him, but only on the fourth charge. Diomedes got the same sort of warning in Book 5, and he had the sense to step back.'],
+            ['Achilles’ decisions are the most his own.', ['i21', 'i26'], 'He knows that going back will kill him, and he goes. Yes, Zeus orders him to give back the body. But nobody orders him to feel sorry for Priam.']],
+          wide: 'This is called double motivation: the act is the god’s doing and his own. Dodds says that this isn’t just an excuse. A sudden failure of judgement felt like something done to you from outside.', watch: 'Solely is the word to watch. Don’t try to prove that it was all the gods, or all the humans.' }
       ] },
     { id: 'y12-dr', year: 'Year 12', name: 'Death of the Republic', exam: '91203', unit: 'units/y12-dr/',
       quotes: [
@@ -271,30 +271,30 @@ window.EXAM_ROOM = {
         ['r30', '2-6', 'Scullard on the second triumvirate', 'there were now {three dictators}, although the title was {carefully avoided}', 'H. H. Scullard, From the Gracchi to Nero, p. 134', 'E', 's']
       ],
       plans: [
-        { y: 2026, n: 2, line: 'Octavian used the chaos after Caesar’s murder to turn himself from an eighteen-year-old heir into the first man in Rome, and then hid what he had done.',
+        { y: 2026, n: 2, line: 'Octavian used the chaos after Caesar’s murder to turn himself from an eighteen-year-old heir into the first man in Rome. Then he made it look as if nothing had changed.',
           paras: [
-            ['He used Caesar’s name and the duty of revenge.', ['r21'], 'Avenging a father was pietas, so ambition looked like a son’s duty. It also won him Caesar’s veterans.'],
-            ['He used the conflict to get rid of his rivals.', ['r22', 'r23', 'r30'], 'The proscriptions removed enemies and raised money. The triumvirate made it all legal.'],
-            ['He turned a civil war into a foreign war, then claimed peace.', ['r24', 'r25', 'r26'], 'Antony’s treatment of Octavia made him look un-Roman. After Actium, Octavian could say that he had saved the Republic.']],
-          wide: 'He had learned from Caesar’s death that Romans would accept one man’s power if he didn’t call it that.', watch: 'Most sources wrote long after the events, and the Res Gestae is Augustus praising himself. Say so.' },
-        { y: 2026, n: 3, line: 'Roman offices were meant to stop any one man from ruling. Ambitious men used those same offices, one after another, to do exactly that.',
+            ['He used Caesar’s name and the duty of revenge.', ['r21'], 'Avenging your father is pietas, so his ambition looked like a good son’s duty. It won him Caesar’s veterans. So did the money: he paid them more than two years’ wages each.'],
+            ['He used the conflict to get rid of his rivals.', ['r22', 'r23', 'r30'], 'The proscriptions got rid of enemies and brought in cash. And the triumvirate made it all legal, which is the scary part.'],
+            ['He turned a civil war into a foreign war, then claimed peace.', ['r24', 'r25', 'r26'], 'Antony had treated Octavia badly, so he was easy to paint as un-Roman. Syme says that the official story of Actium is simple, consistent & suspect: Octavian was the aggressor.']],
+          wide: 'Look at what happened to Caesar. The lesson was that Romans could live with one man in charge, as long as he didn’t call it that.', watch: 'Most of our sources wrote long after the events. And the Res Gestae is Augustus telling us how good Augustus was. So say so.' },
+        { y: 2026, n: 3, line: 'Roman offices were meant to stop any one man from ruling. So ambitious men took those same offices & used them to do exactly that.',
           paras: [
-            ['Sulla used the dictatorship.', ['r5', 'r6'], 'It was an old emergency office with a time limit. He took away the limit and ruled by fear.'],
-            ['Caesar used the consulship, with private friends behind him.', ['r9', 'r10', 'r11'], 'He was elected legally, but his fellow consul was driven off the streets. The structure was there, and the balance was gone.'],
-            ['Augustus kept every structure and held the power behind it.', ['r25', 'r26'], 'He never called himself king or dictator. Tribunician power and imperium were both Republican.']],
-          wide: 'Syme thinks that it was a short step from the triumvirate to dictatorship. Gruen disagrees and sees normal Roman politics. Use both.', watch: 'Name the structure (consulship, dictatorship, tribunate) each time, and say what it was for.' },
-        { y: 2022, n: 3, line: 'The Republic’s crisis was caused by inequality, by armies that were loyal to generals, and by leaders who used violence when the rules got in the way.',
+            ['Sulla used the dictatorship.', ['r5', 'r6'], 'The dictatorship was for emergencies & it had a time limit. He dropped the limit, took away the tribunes’ veto and ruled by fear. Velleius says that he left their power a shadow without a substance.'],
+            ['Caesar used the consulship, with private friends behind him.', ['r9', 'r10', 'r11'], 'He was elected legally. His fellow consul was then driven off, so there was nobody to balance him. The structure was still standing, but the point of it was gone.'],
+            ['Augustus kept every structure and held the power behind it.', ['r25', 'r26'], 'He never called himself a king or a dictator. Tribunician power & imperium were both good old Republican things. It is having them all at once that is new.']],
+          wide: 'Syme thinks that it was a short step from the triumvirate to dictatorship. Gruen disagrees & sees normal Roman politics. Use both.', watch: 'Name the structure each time (consulship, dictatorship, tribunate), and say what it was meant to be for.' },
+        { y: 2022, n: 3, line: 'The Republic’s crisis was caused by inequality, by armies that were loyal to their generals, and by leaders who picked up a weapon when the rules got in the way.',
           paras: [
-            ['The gap between rich and poor.', ['r1', 'r3', 'r2'], 'The Gracchi tried reform. The senate’s answer was murder, and politics turned violent.'],
-            ['The army changed.', ['r4', 'r5'], 'Marius let in men with no land, who looked to their general for a future. Sulla then marched an army on Rome.'],
-            ['Personal ambition broke the rules that were left.', ['r9', 'r13', 'r14'], 'Neither side at the Rubicon would back down, so arms decided it.']],
-          wide: 'Scullard says that the Gracchi set the revolution off. Weigh that up: did they cause the crisis, or just show that it was already there?', watch: 'Link the causes to each other. The examiner wants an argument, not a list.' },
-        { y: 2025, n: 4, line: 'The civil war between Caesar and Pompey moved power from the senate to one man, and killing that man didn’t move it back.',
+            ['The gap between rich and poor.', ['r1', 'r3', 'r2'], 'The Gracchi tried to give land to people who had none. The senators had already built on it. So their answer was the legs of broken benches, and politics turned violent.'],
+            ['The army changed.', ['r4', 'r5'], 'Marius let in men with no land, & the Senate refused to take responsibility for them. So who did they look to? Their general. Then Sulla marched an army on Rome.'],
+            ['Personal ambition broke the rules that were left.', ['r9', 'r13', 'r14'], 'Nobody would back down, so arms decided it. Crossing that little river was a breach of the mos maiorum, and there was no going back.']],
+          wide: 'Scullard says that the Gracchi set the revolution off. What do you think? Did they cause the crisis, or did they just show everybody that it was already there?', watch: 'Link the causes to each other: this led to that. The examiner wants an argument & not a shopping list.' },
+        { y: 2025, n: 4, line: 'The civil war between Caesar and Pompey moved power from the Senate to one man. And killing that man didn’t move it back.',
           paras: [
-            ['The war broke the balance.', ['r13', 'r14', 'r15'], 'Law stopped mattering the moment Caesar crossed the river. Even a tribune could be told to be quiet.'],
-            ['Caesar’s win put all the power in one place.', ['r16', 'r18', 'r19'], 'His mercy was real, but only someone above everyone else can hand out mercy.'],
-            ['The Ides of March failed to bring the balance back.', ['r17', 'r20', 'r22', 'r26'], 'The killers wanted liberty. Rome got three rulers, and then one.']],
-          wide: 'Syme says that Caesar was killed for what he already was. Romans had been taught to hate kings since the Republic began.', watch: 'Say who held power before, during and after. That is what balance of power means.' }
+            ['The war broke the balance.', ['r13', 'r14', 'r15'], '“The die is cast.” Once Caesar had crossed the river, the law didn’t count for much. Even a tribune could be told to be quiet.'],
+            ['Caesar’s win put all the power in one place.', ['r16', 'r18', 'r19'], 'His clementia was real. But think about it: you can only hand out mercy if you are above everybody else.'],
+            ['The Ides of March failed to bring the balance back.', ['r17', 'r20', 'r22', 'r26'], 'The killers wanted liberty. What did Rome get? Three rulers, and then one.']],
+          wide: 'Syme says that Caesar was killed for what he already was. Romans had been brought up to hate kings since the Republic began, so it wasn’t a good look.', watch: 'Say who held the power before, during and after. That is what balance of power means.' }
       ] },
     { id: 'y13-al', year: 'Year 13', name: 'Alexander the Great', exam: '91396', unit: 'units/y13-al/',
       quotes: [
@@ -331,30 +331,30 @@ window.EXAM_ROOM = {
         ['x31', '4-2', 'Strauss sums Alexander up', 'Alexander was a {great general} but he was also a great {killer of innocent people}', 'Barry Strauss, quoted by Paul Cartledge', 'L', 's']
       ],
       plans: [
-        { y: 2026, n: 1, line: 'Alexander’s attempts to bring Persians into his rule were accepted while they looked practical, and resisted as soon as they touched Macedonian and Greek pride.',
+        { y: 2026, n: 1, line: 'Alexander’s attempts to bring Persians into his rule were accepted while they looked practical. They were resisted as soon as they touched Macedonian and Greek pride.',
           paras: [
-            ['Proskynesis met open resistance.', ['x17', 'x18'], 'To Greeks, bowing low was for gods. Alexander dropped the idea, which shows how strong the feeling was.'],
-            ['His change of style turned people close to him against him.', ['x15', 'x16', 'x19'], 'Cleitus was dead and the pages were plotting. The resistance came from inside his own circle.'],
-            ['Later on he met more acceptance, or at least obedience.', ['x26', 'x27'], 'Arrian calls the Susa weddings popular. At Opis the men gave in, but only once Persians were given their commands.']],
-          wide: 'He needed Persian nobles to run the empire. Lane Fox sees sensible politics here, not a dream of brotherhood.', watch: 'Arrian is mostly on Alexander’s side, so ask how popular Susa really was.' },
+            ['Proskynesis met open resistance.', ['x17', 'x18'], 'In Persia it was a social custom, and you did it to anybody above you. To Greeks it was a sacred act, for gods only. So Alexander dropped it, and that tells us how strong the feeling was.'],
+            ['His change of style turned people close to him against him.', ['x15', 'x16', 'x19'], 'Cleitus had saved his life at the Granicus, and now he was dead. Then it was the pages who were plotting. So the resistance came from inside his own circle.'],
+            ['Later on he met more acceptance, or at least obedience.', ['x26', 'x27'], 'Arrian says that the Susa weddings were popular. At Opis the men gave in, but only once Persians were being given their commands. Is that acceptance, or is it jealousy?']],
+          wide: 'He needed Persian nobles to run an empire that size. Lane Fox sees sensible politics here & not a dream of brotherhood.', watch: 'Arrian is mostly on Alexander’s side. So ask how popular Susa really was, & who was going to tell the king that it wasn’t.' },
         { y: 2026, n: 3, line: 'Alexander did care for his men, and he used their loyalty well. But when their good clashed with his glory, his glory usually won.',
           paras: [
-            ['He could put his men first.', ['x6', 'x25'], 'These acts were kind, and they were also skilful. Arrian himself praises how he managed an army.'],
-            ['His ambition drove the campaign past what others wanted.', ['x21', 'x22', 'x23', 'x24'], 'The aim was to punish Persia, and that was done by 330. India was for Alexander.'],
-            ['Other people paid for it.', ['x10', 'x14'], 'Whole cities were destroyed, and old friends were killed when they became a risk.']],
-          wide: 'A Macedonian king was expected to win glory, and Alexander took Achilles as his model. Ask whether his men saw a difference between his good and theirs.', watch: 'You must weigh both sides. Finish with a clear judgement on the extent.' },
-        { y: 2025, n: 1, line: 'Alexander’s leadership was highly strategic when he was fighting a war, and much less so when his pride was involved.',
+            ['He could put his men first.', ['x6', 'x25'], 'This was kind, and it was also clever. Can it be both? Arrian himself praises the way he managed an army.'],
+            ['His ambition drove the campaign past what others wanted.', ['x21', 'x22', 'x23', 'x24'], 'The plan was to punish Persia, and that was done by 330. So who was India for? It rained for 70 days straight, and the men had had enough.'],
+            ['Other people paid for it.', ['x10', 'x14'], 'Whole cities were destroyed. And if you were an old friend who had become a risk, you weren’t safe either.']],
+          wide: 'Achilles was his hero, & a Macedonian king was expected to win glory. So Alexander may not have seen any difference between his good and theirs. Did they?', watch: 'You have to weigh up both sides. Then finish with a clear judgement on the extent.' },
+        { y: 2025, n: 1, line: 'Alexander’s leadership was highly strategic when he was fighting a war, and a lot less strategic when somebody had hurt his pride.',
           paras: [
-            ['He planned beyond the next battle.', ['x4', 'x28'], 'Thebes kept most of Greece quiet, until Sparta rebelled in 331 BCE. The coastal sieges beat the Persian navy from the land.'],
-            ['He used religion and image as strategy.', ['x5', 'x7', 'x12'], 'The spear, the knot and Siwah all told people that his rule was meant to be.'],
-            ['Anger and pride could take over.', ['x11', 'x16', 'x24'], 'Batis, Cleitus and the days in his tent did nothing to help his plans.']],
-          wide: 'Much of the case for his genius comes through Ptolemy, one of his own generals. Hammond trusts him more than most scholars do.', watch: 'Strategic means planned with a goal. Don’t just list battles that he won.' },
-        { y: 2022, n: 2, line: 'Alexander dealt with challenges to his leadership quickly and usually successfully, but his methods grew harsher, and at the Hyphasis he lost.',
+            ['He planned beyond the next battle.', ['x4', 'x28'], 'Thebes kept most of Greece quiet, until Sparta rebelled in 331 BCE. And how do you beat a navy when you don’t have a good one? You take its harbours. Hammond calls that decision epoch-making.'],
+            ['He used religion and image as strategy.', ['x5', 'x7', 'x12'], 'The spear, the knot & Siwah all send one message: this was meant to be. But the desert was long, hard & dangerous, so perhaps he really did want to ask the god something.'],
+            ['Anger and pride could take over.', ['x11', 'x16', 'x24'], 'Batis was dragged behind a chariot, Cleitus was killed at a party, and then there are the days of sulking in the tent. Achilles would be proud. None of it helped the plan.']],
+          wide: 'Much of the case for his genius comes through Ptolemy, who was one of his own generals. Hammond trusts him more than most scholars do.', watch: 'Strategic means planned, with a goal. So don’t just give us a list of battles that he won.' },
+        { y: 2022, n: 2, line: 'Alexander dealt with challenges to his leadership quickly and usually successfully. But his methods got harsher, and at the Hyphasis he lost.',
           paras: [
-            ['Early challenges: speed and terror.', ['x3', 'x4'], 'He removed his rivals and made an example of Thebes. The other Greek cities didn’t forget it.'],
-            ['Challenges at court: trials and killings.', ['x14', 'x29', 'x19'], 'Philotas and Parmenion were gone within weeks. It worked, but it fed the hatred behind the pages’ plot.'],
-            ['Challenges from the army: one loss, one win.', ['x23', 'x30', 'x27'], 'He had to turn back in India. By Opis he had 30,000 Persian replacements, so the men gave in first.']],
-          wide: 'Macedonian kings ruled with the army’s consent. Follow how much Alexander still needed it by 324.', watch: 'Decide what successful means: did the challenge end, or did the reason for it go away?' }
+            ['Early challenges: speed and terror.', ['x3', 'x4'], 'He removed his rivals and made an example of Thebes. It worked. But the other Greek cities didn’t forget it.'],
+            ['Challenges at court: trials and killings.', ['x14', 'x29', 'x19'], 'Remember that Parmenio’s family held some of the most important commands in the army. Philotas and his father were gone within weeks. So it worked, but the pages’ plot came later.'],
+            ['Challenges from the army: one loss, one win.', ['x23', 'x30', 'x27'], 'In India it was his soldiers who said no, and he had to turn back. By Opis he had 30,000 Persian replacements, so this time it was the men who gave in.']],
+          wide: 'A Macedonian king ruled with the army’s consent. So keep an eye on this: how much did he still need it by 324?', watch: 'Decide what successful means. Did the challenge end, or did the reason for it go away?' }
       ] },
     // Roman art and architecture: an optional extra. Quotes are the ancient sources on its pages; the works themselves are the main evidence.
     { id: 'y13-ra', year: 'Year 13 (optional)', name: 'Roman art and architecture', exam: '91395', unit: 'units/y13-ra/', note: 'In this exam the work of art is your main evidence. These short quotes are the ancient evidence that goes with it.',
@@ -381,30 +381,30 @@ window.EXAM_ROOM = {
         ['x20', '4-4', 'Pliny on the dove mosaic', 'throwing the {shadow of its head upon the water}', 'Pliny the Elder, Natural History 36.60', 'T']
       ],
       plans: [
-        { y: 2026, n: 2, line: 'The Ara Pacis looks like a gift from the Senate to the gods, but its form makes one man’s family the centre of Rome’s peace, so it reflects Augustus far more than the group that paid for it.',
+        { y: 2026, n: 2, line: 'The Ara Pacis looks like a gift from the Senate to the gods, but its form puts one man’s family at the centre of Rome’s peace. So it reflects Augustus far more than the group that paid for it.',
           paras: [
-            ['Its function belongs to a group.', ['x6'], 'The altar was for a yearly sacrifice by magistrates, priests and Vestals. The priests and senators have their own place in the procession.'],
-            ['Its form puts a family at the front.', ['x5'], 'Children had hardly been shown on a state monument before. They remind people of the marriage laws of 18 BCE, and they show the public the heirs. Augustus only says that the Senate decided on the altar.'],
-            ['Its myths belong to Augustus too.', [], 'The bearded man, Aeneas or Numa, is dressed like Augustus. Either way the emperor stands in line with the founders of Rome.']],
-          wide: 'The Parthenon frieze has a procession as well, but nobody on it can be named. Augustus took a form that Athens used for its people, and used it for his relatives.', watch: 'Don’t say that Augustus ordered it. The Senate voted for it, and that is part of your argument.' },
-        { y: 2025, n: 1, line: 'Idealism describes the Augustus of Prima Porta to a great extent, but it is idealism with a job to do, because every perfect feature makes a political claim.',
+            ['Its function belongs to a group.', ['x6'], 'The altar was for a sacrifice every year by the magistrates, priests and Vestals. So the priests and senators get their own place in the procession. That is only fair, as they voted for it.'],
+            ['Its form puts a family at the front.', ['x5'], 'There were hardly any children on state monuments before this. So why now? They remind you of the marriage laws of 18 BCE, and they show you the heirs. Augustus only tells us that the Senate decided on the altar.'],
+            ['Its myths belong to Augustus too.', [], 'The bearded man is Aeneas or Numa, and he is dressed like Augustus. Either way he is one of the founders, and Augustus is standing in the same line.']],
+          wide: 'The Parthenon has a procession as well, but nobody on it can be named. So Augustus took something that Athens used for its people, and used it for his relatives.', watch: 'Don’t say that Augustus ordered it. The Senate voted for it, and that is part of your argument.' },
+        { y: 2025, n: 1, line: 'Idealism describes the Augustus of Prima Porta to a great extent, but it is idealism with a job to do, because every perfect feature is making a political claim.',
           paras: [
-            ['The body is ideal, and it is borrowed.', ['x19'], 'The pose comes from the Doryphoros. It turns a man who was often ill into a calm athlete, and it links Rome with the great days of Athens.'],
-            ['The face never gets old.', ['x17'], 'He looked about 30 in his portraits all his life. Compare the lined faces of the Republic, where age was the proof that you could be trusted.'],
-            ['But the armour is about a real event.', ['x1'], 'The Parthians did hand back the standards in 20 BCE. The scene makes a deal look like a victory, so even the history has been tidied up.']],
-          wide: 'Later emperors chose again. Philip brings back the wrinkles in the 240s CE, when Rome wanted a soldier.', watch: 'Idealism isn’t the same as lying. Say what was made perfect, and why.' },
+            ['The body is ideal, and it is borrowed.', ['x19'], 'The pose comes from the Doryphoros. So a man who was often ill turns into a calm athlete, and Rome gets to borrow the great days of Athens as well.'],
+            ['The face never gets old.', ['x17'], 'He looks about 30 in his portraits for his whole life. How nice for him. Now compare the wrinkly faces of the Republic, where age was the proof that you could be trusted.'],
+            ['But the armour is about a real event.', ['x1'], 'The Parthians really did hand back the standards in 20 BCE. But it was a deal, & here it looks like a victory. So even the history has been tidied up.']],
+          wide: 'Later emperors chose again. Philip brings the wrinkles back in the 240s CE, when Rome wanted a soldier and not a pretty face.', watch: 'Idealism isn’t the same as lying. Say what was made perfect, and why.' },
         { y: 2022, n: 2, line: 'The form and function of the Colosseum were closely connected, because the same features that moved fifty thousand people safely also put them in their place.',
           paras: [
-            ['The form solves a practical problem.', ['x2'], 'Eighty entrances, ring corridors and vaults let the crowd in and out. It fits all three of Vitruvius’ rules, though he wrote long before it was built.'],
-            ['The seating has a social function.', ['x13'], 'Senators sat at the front, and women, slaves and the poor at the top. Martial says that the building belongs to the people. The seats say that the people come in ranks.'],
-            ['The site has a political function.', ['x14'], 'It stands on Nero’s lake. Before anybody walks in, the Flavians have already said that they aren’t Nero.']],
-          wide: 'It was probably paid for with spoils from Judaea, so it belongs with the Arch of Titus as a monument of the same victory.', watch: 'The columns on the outside hold nothing up. Use them as your “but”: this is form that is there for show. And don’t forget that people died here.' },
+            ['The form solves a practical problem.', ['x2'], 'There were eighty entrances, with ring corridors and vaults to get the crowd in and out. It passes all three of Vitruvius’ rules, though he wrote long before it was built.'],
+            ['The seating has a social function.', ['x13'], 'Senators sat at the front. Women, slaves and the poor were right up at the top. Martial says that the building belongs to the people. Yes, but the seats say which people.'],
+            ['The site has a political function.', ['x14'], 'Nero had a private lake here. So the Flavians drained it and invited everybody. It is like turning a mansion into a stadium: before you have even sat down, you know that they aren’t Nero.']],
+          wide: 'It was probably paid for with the spoils from Judaea. So put it with the Arch of Titus, as they are two monuments to one victory.', watch: 'The columns on the outside hold nothing up. Use them as your “but”: this is form that is only there for show. And please don’t forget that people died here.' },
         { y: 2022, n: 4, line: 'The reliefs in the Arch of Titus create an illusion of depth to a great extent, and it works because the sculptor used the visitor’s own movement.',
           paras: [
-            ['Different heights of relief make layers.', ['x7'], 'The front figures are almost statues, and the back ones are only scratched in. The treasures that Josephus describes are held up against empty space.'],
-            ['The arch at the edge turns the corner.', ['x7'], 'It is carved at an angle, going away into the stone, so the parade seems to pass you and leave.'],
-            ['There are limits.', ['x20'], 'On the other side Titus and his horses make a flatter pattern. Painters and mosaic makers could use colour and shadow as well, as the dove mosaic shows.']],
-          wide: 'Trajan’s Column, thirty years later, goes the other way. Its relief is very low, and people are bigger than buildings, because a clear story mattered more than depth.', watch: 'Don’t only describe the spoils. The question is about depth, so say how each feature makes space.' }
+            ['Different heights of relief make layers.', ['x7'], 'The people at the front are almost statues, and the ones at the back are only scratched in. The treasures that Josephus describes are held up against empty space, so you get air as well.'],
+            ['The arch at the edge turns the corner.', ['x7'], 'The arch is carved at an angle, going away into the stone. So the parade seems to come past you & leave.'],
+            ['There are limits.', ['x20'], 'Look at the other side. Titus and his horses make a flatter pattern. And painters & mosaic makers could cheat with colour and shadow, as the dove mosaic shows.']],
+          wide: 'Trajan’s Column, about thirty years later, goes the other way. The relief is very low and people are bigger than buildings, as a clear story mattered more than depth.', watch: 'Don’t just describe the spoils. The question is about depth, so say how each feature makes space.' }
       ] },
     // Virgil: an optional extra beside Alexander. Nic said yes to adding it, 24 Dec 2026.
     { id: 'y13-vi', year: 'Year 13 (optional)', name: 'Virgil’s Aeneid', exam: '91394', unit: 'units/y13-vi/',
@@ -448,28 +448,28 @@ window.EXAM_ROOM = {
       plans: [
         { y: 2026, n: 4, line: 'Aeneas is mostly driven by duty, and it costs him what he wants. But when Pallas dies, duty and revenge get so mixed up that he can’t tell them apart, and Virgil makes sure that we notice.',
           paras: [
-            ['At Troy he learns that duty means living.', ['x7', 'x8', 'x29'], 'A Homeric hero could die for glory. Aeneas has to carry his father, his son and his gods out, and lose Creusa.'],
-            ['In Carthage duty hurts somebody else.', ['x10', 'x12', 'x15'], 'He obeys Jupiter, so he is acting from pietas. But he says himself that he was ordered to go, so ask whether obeying is the same as being ethical.'],
-            ['In the war, duty turns into fury.', ['x24', 'x32', 'x28'], 'He owes Evander and Pallas something. But Anchises told him to spare the conquered, and Turnus is on his knees.']],
-          wide: 'Pietas was a virtue that Augustus claimed for himself. A poem that shows what it costs is asking Rome a hard question.', watch: 'Pietas is close to ethical duty, but it isn’t the same. Say what you mean by each one.' },
-        { y: 2026, n: 1, line: 'Aeneas leads through speech when his people need hope or peace, but it is actions that decide things in this poem, and his last action goes against the words his father gave him.',
+            ['At Troy he learns that duty means living.', ['x7', 'x8', 'x29'], 'A Homeric hero gets to die for glory. Aeneas has to carry his father, lead his son by the hand, save the household gods & lose Creusa. Living is harder.'],
+            ['In Carthage duty hurts somebody else.', ['x10', 'x12', 'x15'], 'He obeys Jupiter, so this is pietas. But he tells Dido himself that he was ordered to go. So is obeying the same as being ethical? What do you think?'],
+            ['In the war, duty turns into fury.', ['x24', 'x32', 'x28'], 'He does owe Evander and Pallas something. But Anchises told him to spare the conquered, and Turnus is on his knees. So is this pietas, or is it furor?']],
+          wide: 'Augustus claimed pietas for himself. So a poem that shows you what it costs is asking Rome a hard question, very politely.', watch: 'Pietas is one’s duty to everyone to whom one has a duty: gods, family, comrades, guests. That is close to ethical duty but it isn’t the same. Say what you mean by each one.' },
+        { y: 2026, n: 1, line: 'Aeneas leads through speech when his people need hope or peace. But it is actions that decide things in this poem, and his last action goes against the words that his father gave him.',
           paras: [
-            ['His words hold the Trojans together.', ['x4', 'x5'], 'In the storm he wished that he was dead. On the shore he hides it and gives his men a future. That is leadership through speech.'],
-            ['His words offer peace, even in a war.', ['x25', 'x26'], 'He gives the Latins more than they ask for. Even Diomedes, who fought him at Troy, tells them to join him.'],
-            ['Actions still have the last word.', ['x7', 'x16', 'x28'], 'He leads out of Troy by carrying his father. At the end Turnus’ speech nearly works, and then the sword answers it.']],
-          wide: 'Romans expected a leader to speak well and to fight well. Compare Turnus, whose brave speech in Book 9 is followed by a rage that loses him the war.', watch: 'The question says rather than. You need to weigh speech against action, not write about one and then the other.' },
-        { y: 2023, n: 3, line: 'Nobody in the Aeneid acts completely alone, because the gods push everyone. But the gods mostly push people the way they were already leaning, so the characters still share the blame.',
+            ['His words hold the Trojans together.', ['x4', 'x5'], 'In the storm he wished that he was dead. On the shore he hides all that & gives his men a future. That is leadership through speech.'],
+            ['His words offer peace, even in a war.', ['x25', 'x26'], 'He gives the Latins more than they ask for. Even Diomedes, who fought him at Troy, tells them to make peace with him.'],
+            ['Actions still have the last word.', ['x7', 'x16', 'x28'], 'He leads the way out of Troy with his father on his shoulders. And at the end Turnus’ speech nearly works. Then the sword answers it.']],
+          wide: 'Romans expected a leader to speak well and to fight well. Compare our friend Turnus: a brave speech in Book 9, and then a rage that loses him his chance.', watch: 'The question says rather than. So weigh up speech against action. Don’t write about one & then the other.' },
+        { y: 2023, n: 3, line: 'Nobody in the Aeneid acts completely alone, because the gods push everyone. But mostly they push people the way they were already leaning, so the characters still share the blame.',
           paras: [
-            ['Dido is pushed by gods, and then she chooses.', ['x9', 'x34', 'x11'], 'Venus and Juno set her up. But Virgil also uses the word sin, and she knows what she has lost.'],
-            ['Turnus is pushed by Allecto, and then he carries on by himself.', ['x18', 'x19', 'x22'], 'The Fury starts his rage in Book 7. In Book 9 no god stops him opening the gates. His own rage does.'],
-            ['Aeneas says that the gods made him go, but nobody makes him kill Turnus.', ['x12', 'x27', 'x28'], 'He stops and he thinks. No god speaks. This is the decision that is most his own.']],
-          wide: 'Fate fixes where the story ends: Rome. It doesn’t fix how much people suffer on the way, and Juno says so herself in Book 7.', watch: 'Solely is the key word. Showing that a god was involved is not enough. Say how much was left for the human to decide.' },
+            ['Dido is pushed by gods, and then she chooses.', ['x9', 'x34', 'x11'], 'Venus and Juno set her up between them. But Virgil also uses the word sin, and she knows what she has lost.'],
+            ['Turnus is pushed by Allecto, and then he carries on by himself.', ['x18', 'x19', 'x22'], 'In Book 7 he laughs at Allecto and tells her to leave war to men. Bad move. The torch in his chest is hers. But in Book 9 nobody stops him opening the gates. That rage is his own.'],
+            ['Aeneas says that the gods made him go, but nobody makes him kill Turnus.', ['x12', 'x27', 'x28'], 'He stops and he thinks. No god says a word. So this is the decision that is most his own.']],
+          wide: 'Fate is “that which has been decreed”, and it decrees Rome. It doesn’t say how many people have to suffer on the way there. Juno points that out herself in Book 7.', watch: 'Solely is the word to watch. It isn’t enough to show that a god was involved. Say how much was left for the human to decide.' },
         { y: 2021, n: 3, line: 'The relationship between Dido and Aeneas is tragic to a great extent, because two good leaders are destroyed or damaged by something that neither of them started.',
           paras: [
-            ['It starts with two people who are alike.', ['x6', 'x30'], 'Both are exiles who lead their people. She offers equality, so she has a long way to fall.'],
-            ['It ends in a clash between love and duty.', ['x10', 'x11', 'x12'], 'She loses her name and her future. He loses the choice. Neither of them can win.'],
-            ['The damage goes on after she dies.', ['x13', 'x15'], 'Her curse points to Hannibal and the wars with Carthage. In the Underworld she turns away, and it is Aeneas who weeps.']],
-          wide: 'Compare Aeneas and Pallas, which gives you a late book. That relationship kills Pallas, breaks Evander and leads straight to the death of Turnus.', watch: 'Tragic means more than sad. Use the idea of a good person brought down by a mistake, or by forces that are too big for them.' }
+            ['It starts with two people who are alike.', ['x6', 'x30'], 'They are both exiles who are leading their people to a new home. She offers him equality. So she has a long way to fall.'],
+            ['It ends in a clash between love and duty.', ['x10', 'x11', 'x12'], 'She loses her name and her future. He loses the choice. So nobody wins.'],
+            ['The damage goes on after she dies.', ['x13', 'x15'], 'Her curse points to Hannibal. Remember Carthage: three wars. And in the Underworld it is Dido who turns away and Aeneas who weeps.']],
+          wide: 'Compare Aeneas and Pallas, as that gives you a late book as well. It kills Pallas, it breaks Evander and it leads straight to the death of Turnus.', watch: 'Tragic means more than sad. So use the idea of a good person who is brought down by a mistake, or by forces that are too big for them.' }
       ] }
   ]
 };
