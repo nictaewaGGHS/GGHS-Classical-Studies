@@ -3,7 +3,7 @@
 (() => {
   const $ = id => document.getElementById(id), { esc } = WR, body = $('body');
   let db, uid = '', code = '', base = '', name = '', info = {}, practice = false, clock = null, ctl = {}, on = true, skew = 0, linked = true, lostAt = 0;
-  let pen = null, text = '', pend = [], st = null, begun = false, sent = 0, copied = '', away = null, back = 0, wentAt = 0, tab = Math.random().toString(36).slice(2), other = false, offs = [], beat = 0, evn = 0, warned = '', locked = 0, easy = false;
+  let pen = null, text = '', pend = [], st = null, begun = false, sent = 0, copied = '', away = null, back = 0, wentAt = 0, tab = Math.random().toString(36).slice(2), other = false, offs = [], beat = 0, evn = 0, warned = '', locked = 0, easy = false, paper = null, quoted = '';
   const now = () => Date.now() + skew, KEEP = () => `wr_${code}_${uid}`, keep = v => { try { v == null ? localStorage.removeItem(KEEP()) : localStorage.setItem(KEEP(), v); } catch (e) { /* the database still has it */ } };
   const ends = () => clock && clock.end ? clock.end + (ctl.extra || 0) * 6e4 : 0;
   const running = () => !!(on && !other && clock && clock.start && now() < ends() && !st.d);
@@ -26,7 +26,8 @@
       const [i, p, o] = await Promise.all(['info', 'practice', 'on'].map(k => db.get(base + '/' + k)));
       if (!i) return oops('There is no writing room with that code. Check it and try again.');
       if (!o) return oops('That writing room has been closed.');
-      info = WR.json(i, {}); practice = p === true; await sign(u);
+      info = WR.json(i, {}); practice = p === true; paper = null;
+      if (info.paper) { await WR_PAPERS.load(); paper = WR_PAPERS.get(info.paper); if (!paper) return oops('This room’s past paper isn’t there any more. Tell your teacher.'); } await sign(u);
     } catch (e) { oops(BROKE); }
   }
   async function sign(u) {
@@ -40,6 +41,7 @@
     uid = u.uid; const was = await db.get(`${base}/who/${uid}`).catch(() => null); if (was) name = was.name; else if (!practice) name = name || u.displayName || u.email;
     body.innerHTML = `<section class="card"><h2>${esc(info.title)}</h2>
       ${practice ? `<label class="f">A made-up name<input id="nm" maxlength="40" autocomplete="off"></label><p class="note">This is a practice room, so don’t use a real name.</p>` : `<p>You’re signed in as <b>${esc(name)}</b>.</p>`}
+      ${paper ? `<p>This room uses a past paper. ${paper.src.length ? 'The question and the sources are' : 'The question is'} beside your writing${paper.src.length ? ', so you never need to leave the page. Click a picture to make it bigger' : ''}.</p>` : ''}
       <h3>What your teacher can see</h3><ul class="plain">
       <li>What you write, while you write it, and a playback of how it was written.</li>
       <li>When you leave this page or full screen, and for how long.</li>
@@ -53,7 +55,7 @@
     $('go').onclick = async () => { if (practice) name = $('nm').value.trim(); if (!name) return oops('Type a made-up name first.');
       $('go').disabled = true; const fs = goFull(); try { await enter(was); await fs; } catch (e) { offs.forEach(f => f()); offs = []; if ($('go')) $('go').disabled = false; oops(BROKE); } };
   }
-  const goFull = () => full() ? null : document.documentElement.requestFullscreen({ navigationUI: 'hide' }).catch(() => { });
+  const goFull = () => full() ? null : document.documentElement.requestFullscreen({ navigationUI: 'hide' }).then(() => navigator.keyboard && navigator.keyboard.lock && navigator.keyboard.lock(['Escape'])).catch(() => { });   // where the browser allows it, Esc must be held down to leave, so one tap doesn't lock anybody out
 
   /* ---------- the room ---------- */
   async function enter(was) {
@@ -74,17 +76,23 @@
     offs.push(db.on(`${base}/lock/${uid}`, v => { locked = v || 0; watch(); }));
     offs.push(db.on(base + '/clock', v => { clock = v; draw(); }), db.on(base + '/on', v => { if (on && !v && !pend.length && sent >= 0) keep(null); on = !!v; draw(); }));
     offs.push(db.on(`${base}/ctl/${uid}`, v => { ctl = v || {}; if (st.d && ctl.reopen > st.d) { st.d = 0; status(); } draw(); }));
-    offs.push(db.on(base + '/info', v => { if (v) { info = WR.json(v, info); $('task').textContent = info.task || ''; $('ttl').textContent = info.title; pen.spellcheck = !!info.spell; } }));
+    offs.push(db.on(base + '/info', v => { if (v) { info = WR.json(v, info); $('task').textContent = info.task || ''; showTask(); $('ttl').textContent = info.title; pen.spellcheck = !!info.spell; } }));
     ['visibilitychange', 'fullscreenchange'].forEach(e => document.addEventListener(e, watch)); ['blur', 'focus', 'pagehide'].forEach(e => window.addEventListener(e, watch));
     beat = setInterval(tick, 1000); draw();
   }
   function page() {
     document.body.classList.add('writing'); $('top').hidden = true; body.hidden = true;
-    document.body.insertAdjacentHTML('beforeend', `<div class="wbar"><span class="ttl" id="ttl">${esc(info.title)}</span><span id="wc"></span><span class="clk" id="clk" role="timer"></span><button class="btn sm" id="hand">Hand in</button></div>
+    document.body.insertAdjacentHTML('beforeend', `<div class="wbar"><span class="ttl" id="ttl">${esc(info.title)}</span><button class="btn sm" id="pb" hidden>Hide the paper</button><span id="wc"></span><span class="clk" id="clk" role="timer"></span><button class="btn sm" id="hand">Hand in</button></div>
       <details class="wtask" open><summary>The task</summary><div id="task">${esc(info.task || '')}</div></details><div class="wsay" id="say" role="status" hidden></div>
-      <textarea id="pen" aria-label="Your writing" placeholder="Write here" autocomplete="off" autocorrect="off" data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" readonly></textarea>
+      <div class="wmid"><aside id="side" aria-label="The past paper" tabindex="0" hidden></aside><textarea id="pen" aria-label="Your writing" placeholder="Write here" autocomplete="off" autocorrect="off" data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" readonly></textarea></div>
       <div class="wfoot"><span id="saved"></span><span>Your teacher can see your writing, when you leave this page, and big pastes.</span></div><div class="cover" id="cover" hidden></div>`);
-    if (!info.task) document.querySelector('.wtask').hidden = true;
+    if (paper) {
+      const s = $('side'); s.innerHTML = WR_PAPERS.html(paper, info.qn); WR_PAPERS.wire(s);
+      s.querySelectorAll('[name=wq]').forEach(i => { i.onchange = () => { st.q = +i.value; status(); }; });
+      ['copy', 'dragstart'].forEach(e => s.addEventListener(e, () => { quoted = String(getSelection()); }));
+      $('pb').onclick = () => { s.hidden = !s.hidden; $('pb').textContent = s.hidden ? 'Show the paper' : 'Hide the paper'; pen.focus(); };
+    }
+    showTask();
     pen = $('pen'); pen.spellcheck = !!info.spell;
     pen.addEventListener('input', e => change(e.inputType || ''));
     ['copy', 'cut'].forEach(e => pen.addEventListener(e, () => { copied = pen.value.slice(pen.selectionStart, pen.selectionEnd); }));
@@ -92,15 +100,21 @@
     $('hand').onclick = () => cover('hand');
   }
 
+  // The question, sources and task stay hidden until the clock starts
+  let began = false;
+  function showTask() { const go = !!(clock && clock.start); document.querySelector('.wtask').hidden = !go || !info.task; if (paper && go !== began) { $('side').hidden = $('pb').hidden = !go; $('pb').textContent = 'Hide the paper'; } began = go; }
+  const flat = s => s.replace(/\s+/g, ' ').trim();
+
   /* ---------- writing ---------- */
   function change(how) {
     const v = pen.value; if (v === text) return;
     if (pen.readOnly || locked || !running()) { pen.value = text; return; }   // a browser add-on tried to change it
-    const d = WR.diff(text, v), t = now(), last = pend[pend.length - 1], undo = /^history/.test(how), mine = copied && d[2].trim() && copied.includes(d[2].trim());
-    const big = d[2].length >= WR.BIG && !undo, kind = big ? (mine ? 'm' : 'p') : '';
+    const d = WR.diff(text, v), t = now(), last = pend[pend.length - 1], undo = /^history/.test(how), mine = copied && d[2].trim() && copied.includes(d[2].trim()), cite = paper && quoted && d[2].trim() && flat(quoted).includes(flat(d[2]));
+    const big = d[2].length >= WR.BIG && !undo, kind = big ? (mine ? 'm' : cite ? 'q' : 'p') : '';
     if (!kind && !d[1] && last && !last[4] && !last[2] && last[1] + last[3].length === d[0] && t - last[0] < 700 && last[3].length < 40) last[3] += d[2]; else pend.push([t, ...d, kind]);
     text = v; st.ty = t; st.w = WR.words(v); keep(v);
     if (kind === 'p') { st.pn++; st.pc += d[2].length; event({ k: 'paste', how: how === 'insertFromPaste' ? 'paste' : 'other', n: d[2].length, x: d[2].slice(0, 1500) }); note('A big chunk of text arrived at once. Your teacher can see this.'); }
+    if (kind === 'q') event({ k: 'quote', n: d[2].length, x: d[2].slice(0, 1500) });
     count();
   }
   const fail = () => { sent = -1; draw(); };
@@ -153,10 +167,10 @@
     const b = $('cover').querySelector('button'); if (b) b.focus();
   }
   function draw() {
-    if (!pen || !st) return; const run = running(), left = ends() - now();
+    if (!pen || !st) return; showTask(); if (st.q) { const i = $('side').querySelector(`[name=wq][value="${+st.q}"]`); if (i) i.checked = true; } const run = running(), left = ends() - now();
     if (run && !begun && full()) { begun = true; if (wentAt) { const ms = now() - wentAt; st.an++; st.at += ms; event({ k: 'gone', ms, at: wentAt }); wentAt = 0; } else event({ k: 'start' }); }
     if (!run && pend.length) flush();
-    pen.readOnly = !run || !!locked || !full(); $('hand').hidden = !run || !!locked;
+    pen.readOnly = !run || !!locked || !full(); if (paper) $('side').querySelectorAll('input').forEach(i => { i.disabled = !run || !!locked; }); $('hand').hidden = !run || !!locked;
     $('clk').textContent = clock && clock.start ? WR.clock(st.d ? 0 : left) : ''; $('clk').hidden = !!st.d; $('clk').classList.toggle('low', left < 3e5);
     const s = !linked ? 'No internet. Keep writing: it is saved on this computer and sends itself when you’re back.' : sent < 0 ? 'Something didn’t save. Keep this page open and tell your teacher.' : warned || (run && left < 3e5 && left > 285e3 ? 'Five minutes left.' : '');
     $('say').hidden = !s; $('say').textContent = s; $('saved').textContent = pend.length || sent === 1 ? 'Saving…' : sent === 2 ? 'Saved' : ''; count();

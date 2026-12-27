@@ -25,8 +25,10 @@
     leave(); history.replaceState(null, '', location.pathname); let past = {}; try { past = await db.get('writing/index/' + uid) || {}; } catch (e) { msg = BROKE; }
     const L = Object.keys(past).map(c => Object.assign({ c }, WR.json(past[c], {}))).sort((a, b) => b.made - a.made);
     body.innerHTML = `<section class="card"><h2>Set up a writing room</h2><form id="f">
+      <label class="f">Past paper<select id="pk"><option value="">No past paper</option></select></label>
+      <div id="pbox" hidden><label class="f">Which one<select id="pp"></select></label><label class="f" id="pql">Question<select id="pq"></select></label><div id="pwarn"></div><details class="seen"><summary>See what students will see</summary><div id="pv" class="pv"></div></details></div>
       <label class="f">Title<input id="t" maxlength="120" value="Practice essay"></label>
-      <label class="f">The task, as students will see it<textarea id="task" maxlength="7000"></textarea></label>
+      <label class="f"><span id="tl">The task, as students will see it</span><textarea id="task" maxlength="7000"></textarea></label>
       <label class="f" style="max-width:240px">Minutes<input id="mins" type="number" min="1" max="300" value="60" required></label>
       <label class="c"><input type="checkbox" id="spell">Spell check on</label>
       <label class="c"><input type="checkbox" id="lock" checked>Lock a student’s writing if they leave the page, until I let them back in</label>
@@ -36,24 +38,36 @@
       <p id="msg" class="bad" role="alert">${esc(msg || '')}</p><button class="btn alt">Open the room</button></form></section>
       ${L.length ? `<section class="card"><h2>Your rooms</h2><table><tr><th>Title</th><th>Code</th><th>Made</th></tr>${L.map(x => `<tr><td><button class="name" data-c="${esc(x.c)}">${esc(x.title)}</button></td><td>${esc(x.c)}</td><td>${WR.day(x.made)}, ${new Date(x.made).toLocaleTimeString('en-NZ', { hour: 'numeric', minute: '2-digit' })}</td></tr>`).join('')}</table></section>` : ''}`;
     body.querySelectorAll('[data-c]').forEach(b => { b.onclick = () => open(b.dataset.c); });
-    $('f').onsubmit = safe(async e => { e.preventDefault(); const A = 'ABCDEFGHJKLMNPRSTUVWXYZ', pick = s => s[Math.floor(Math.random() * s.length)];
+    papers(); $('f').onsubmit = safe(async e => { e.preventDefault(); const A = 'ABCDEFGHJKLMNPRSTUVWXYZ', pick = s => s[Math.floor(Math.random() * s.length)];
       let c; do c = pick(A) + pick(A) + pick(A) + pick('23456789') + pick('23456789') + pick('23456789'); while (await db.get(`writing/rooms/${c}/host`));
-      const title = $('t').value.trim() || 'Writing', made = Math.round(now()), info = { title, task: $('task').value.trim(), mins: Math.min(300, Math.max(1, +$('mins').value || 60)), spell: $('spell').checked, lock: $('lock').checked };
+      const title = $('t').value.trim() || 'Writing', made = Math.round(now()), info = { title, task: $('task').value.trim(), mins: Math.min(300, Math.max(1, +$('mins').value || 60)), spell: $('spell').checked, lock: $('lock').checked, paper: $('pk').value ? $('pp').value : '', qn: $('pk').value ? +$('pq').value : 0 };
       await db.set('writing/rooms/' + c, { host: uid, made, info: JSON.stringify(info), practice: body.querySelector('[name=w]:checked').value === 'p', on: true });
       await db.set(`writing/index/${uid}/${c}`, JSON.stringify({ title, made })); open(c); });
+  }
+
+  // The lists for choosing a past paper. The title follows the paper until the teacher types their own.
+  async function papers() {
+    const f = $('f'), W = WR_PAPERS; try { await W.load(); } catch (e) { if ($('f') === f) say('The past papers didn’t load. You can still open a room without one, or refresh to try again.'); return; } if ($('f') !== f) return;
+    let auto = $('t').value; const opts = l => l.map(o => `<option value="${esc(o[0])}">${esc(o[1])}</option>`).join('');
+    const see = () => { const p = W.get($('pp').value), n = +$('pq').value; $('pv').innerHTML = W.html(p, n); W.wire($('pv')); };
+    const one = () => { const p = W.get($('pp').value); $('pql').hidden = p.qs.length < 2; $('pq').innerHTML = opts([[0, 'All of them. Students choose one'], ...p.qs.map(q => [q.n, `Only ${q.n}. ${q.q}`])]); $('pwarn').innerHTML = p.warn.map(w => `<p class="warn">${esc(w)}</p>`).join(''); if ($('t').value === auto) $('t').value = auto = p.title; see(); };
+    $('pk').insertAdjacentHTML('beforeend', W.kinds().map(g => `<optgroup label="${esc(g[0])}">${opts(g[1])}</optgroup>`).join(''));
+    $('pk').onchange = () => { const k = $('pk').value; $('pbox').hidden = !k; $('tl').textContent = k ? 'Anything to add for students (you can leave this empty)' : 'The task, as students will see it'; if (k) { $('pp').innerHTML = opts(W.of(k)); one(); } else if ($('t').value === auto) $('t').value = auto = 'Practice essay'; };
+    $('pp').onchange = one; $('pq').onchange = see;
   }
 
   /* ---------- a room ---------- */
   const open = safe(async c => {
     leave(); code = c; base = 'writing/rooms/' + c; let i; try { i = await db.get(base + '/info'); } catch (e) { i = null; } if (!i) return home('That room isn’t there any more.');
     R = { info: WR.json(i, {}), practice: await db.get(base + '/practice'), who: {}, st: {}, ctl: {}, lock: {}, clock: null, on: true }; history.replaceState(null, '', '#' + c); sel = '';
+    R.paper = null; if (R.info.paper) try { await WR_PAPERS.load(); R.paper = WR_PAPERS.get(R.info.paper); } catch (e) { /* said below */ } if (code !== c) return;
     const link = location.href.replace(/teacher\.html.*$/, '') + '?code=' + c;
     body.innerHTML = `<p><button class="btn ghost sm" id="back">← All rooms</button></p><div id="msg" class="bad" role="alert"></div>
-      <div class="two"><section class="card"><h2>${esc(R.info.title)}</h2><div class="code">${c}</div><p>Students go to <b>${esc(link.replace(/^https?:\/\//, '').replace(/\?.*/, ''))}</b> and type the code.</p><p><a href="${esc(link)}" target="_blank" rel="noopener">Open the student page in a new tab</a></p>${R.info.task ? `<details><summary>The task</summary><div class="task">${esc(R.info.task)}</div></details>` : ''}</section>
+      <div class="two"><section class="card"><h2>${esc(R.info.title)}</h2><div class="code">${c}</div><p>Students go to <b>${esc(link.replace(/^https?:\/\//, '').replace(/\?.*/, ''))}</b> and type the code.</p><p><a href="${esc(link)}" target="_blank" rel="noopener">Open the student page in a new tab</a></p>${R.info.task ? `<details><summary>The task</summary><div class="task">${esc(R.info.task)}</div></details>` : ''}${R.info.paper ? `<details class="seen"><summary>${R.paper ? esc(R.paper.name) : 'The past paper didn’t load. Refresh to try again.'}</summary><div class="pv" id="rv">${R.paper ? WR_PAPERS.html(R.paper, R.info.qn) : ''}</div></details>${R.paper ? R.paper.warn.map(w => `<p class="note">${esc(w)}</p>`).join('') : ''}` : ''}</section>
       <section class="card"><h2>The clock</h2><div class="big" id="clk"></div><div class="row" id="btns" style="margin-top:12px"></div></section></div>
       <section class="card"><h2 id="n"></h2><div id="lk" role="status"></div><div class="scroll"><table><thead><tr><th>Student</th><th>Now</th><th>Words</th><th>Left the page</th><th>Big chunks</th></tr></thead><tbody id="list"></tbody></table></div><div class="row" id="more" style="margin-top:14px"></div></section>
       <section class="card" id="one" hidden></section>`;
-    $('back').onclick = () => home(); body.addEventListener('click', click);
+    if ($('rv')) WR_PAPERS.wire($('rv')); $('back').onclick = () => home(); body.addEventListener('click', click);
     offs.push(() => body.removeEventListener('click', click));
     ['who', 'st', 'ctl', 'lock', 'clock', 'on'].forEach(k => offs.push(db.on(`${base}/${k}`, v => { R[k] = v == null && k !== 'clock' ? (k === 'on' ? false : {}) : v; draw(); }, () => say(BROKE))));
     iv = setInterval(draw, 1000); draw();
@@ -78,7 +92,7 @@
     put('n', ids.length ? many(ids.length, 'student') : 'Nobody is here yet');
     const wait = ids.filter(waiting); document.title = (wait.length ? `(${wait.length}) ` : '') + 'Writing Room · Teacher';
     put('lk', wait.length ? `<div class="warn row"><b>${many(wait.length, 'student')} locked out.</b>${wait.length > 1 ? b('inall', 'Let everyone back in', 'alt') : ''}</div>` : '');
-    put('list', ids.map(id => { const s = st(id), [k, l] = state(id), x = (R.ctl[id] || {}).extra; return `<tr class="${id === sel ? 'sel' : ''}"><td><button class="name" data-open="${esc(id)}">${esc(R.who[id].name)}</button>${x ? `<div class="note">+ ${x} min</div>` : ''}</td><td><span class="st ${k}">${l}</span>${waiting(id) ? ` <button class="btn alt sm" data-in="${esc(id)}">Let back in</button>` : ''}</td><td>${s.w}</td><td class="${s.an ? 'flag' : ''}">${s.an ? `${many(s.an, 'time')}, ${WR.lasted(s.at)}` : 'No'}</td><td class="${s.pn ? 'flag' : ''}">${s.pn ? `${s.pn}, ${many(s.pc, 'character')}` : 'No'}</td></tr>`; }).join(''));
+    put('list', ids.map(id => { const s = st(id), [k, l] = state(id), x = (R.ctl[id] || {}).extra; return `<tr class="${id === sel ? 'sel' : ''}"><td><button class="name" data-open="${esc(id)}">${esc(R.who[id].name)}</button>${s.q ? `<div class="note">Question ${+s.q}</div>` : ''}${x ? `<div class="note">+ ${x} min</div>` : ''}</td><td><span class="st ${k}">${l}</span>${waiting(id) ? ` <button class="btn alt sm" data-in="${esc(id)}">Let back in</button>` : ''}</td><td>${s.w}</td><td class="${s.an ? 'flag' : ''}">${s.an ? `${many(s.an, 'time')}, ${WR.lasted(s.at)}` : 'No'}</td><td class="${s.pn ? 'flag' : ''}">${s.pn ? `${s.pn}, ${many(s.pc, 'character')}` : 'No'}</td></tr>`; }).join(''));
     put('more', (R.practice && R.on && !ids.some(i => /^pretend-/.test(i)) ? b('pretend', 'Add three pretend students') : '') + (ids.length ? b('save', 'Download everyone’s writing') : '') +
       (R.on ? sure('close', 'Close the room? Students can’t write after this.', 'Yes, close it') || b('close', 'Close the room') : sure('del', 'Delete the room and all its writing? This can’t be undone.', 'Yes, delete it') || b('del', 'Delete the room')));
     if (one && R.who[sel]) one.bits();
@@ -130,9 +144,10 @@
   /* ---------- a copy on the teacher's own computer ---------- */
   async function save() {
     const all = await db.get(base), ids = Object.keys(all.who || {}).sort((a, b) => all.who[a].name.localeCompare(all.who[b].name));
+    const p = R.paper, asked = n => { const l = p ? WR_PAPERS.only(p, R.info.qn || +n) : []; return l.length === 1 ? `<p><b>Question: ${esc(l[0].q)}</b></p>` : p ? '<p>No question chosen.</p>' : ''; };
     const part = id => { let s = { t: '', m: '' }; WR.ops((all.log || {})[id]).forEach(o => { s = WR.apply(s, o); }); const e = (all.ev || {})[id] || {};
-      return `<section><h2>${esc(all.who[id].name)}</h2><p>${esc(all.who[id].email || '')} ${many(WR.words(s.t), 'word')}</p><div class="t">${WR.show(s) || 'Nothing written.'}</div><h3>What happened</h3><ul>${Object.keys(e).sort().map(k => WR.json(e[k], {})).map(x => `<li>${WR.time(x.at)}: ${esc(WR.says(x))}</li>`).join('')}</ul></section>`; };
-    const h = `<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>${esc(R.info.title)}</title><style>body{font:17px/1.5 Arial,sans-serif;max-width:800px;margin:30px auto;padding:0 20px}section{break-after:page;border-top:2px solid #cf7a3c;margin-top:30px}.t{white-space:pre-wrap;font:18px/1.6 Georgia,serif}mark{background:#ffd28a}</style><h1>${esc(R.info.title)}</h1><p>${WR.day(all.made)}. Room ${code}. Orange = arrived all at once.</p><div class="t">${esc(R.info.task || '')}</div>${ids.map(part).join('')}</html>`;
+      return `<section><h2>${esc(all.who[id].name)}</h2><p>${esc(all.who[id].email || '')} ${many(WR.words(s.t), 'word')}</p>${asked(WR.json((all.st || {})[id], {}).q)}<div class="t">${WR.show(s) || 'Nothing written.'}</div><h3>What happened</h3><ul>${Object.keys(e).sort().map(k => WR.json(e[k], {})).map(x => `<li>${WR.time(x.at)}: ${esc(WR.says(x))}</li>`).join('')}</ul></section>`; };
+    const h = `<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>${esc(R.info.title)}</title><style>body{font:17px/1.5 Arial,sans-serif;max-width:800px;margin:30px auto;padding:0 20px}section{break-after:page;border-top:2px solid #cf7a3c;margin-top:30px}.t{white-space:pre-wrap;font:18px/1.6 Georgia,serif}mark{background:#ffd28a}</style><h1>${esc(R.info.title)}</h1><p>${WR.day(all.made)}. Room ${code}. Orange = arrived all at once.</p>${p ? `<p>${esc(p.name)}</p>` : ''}<div class="t">${esc(R.info.task || '')}</div>${ids.map(part).join('')}</html>`;
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([h], { type: 'text/html' })); a.download = `writing-${code}.html`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1e4);
   }
   try { db = WR.db('teacher'); begin(); } catch (e) { body.innerHTML = `<p class="bad">${BROKE}</p>`; }

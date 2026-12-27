@@ -1,6 +1,6 @@
 /* Writing Room: what the student page (write.js) and the teacher page (teacher.js) both use.
    A piece of writing is kept as a list of changes, [time, place, how many characters went, what was added, kind], so it can be played back.
-   kind: '' typed, 'p' a big chunk that arrived at once, 'm' the student's own words moved, 'r' brought back after the page was reopened. */
+   kind: '' typed, 'p' a big chunk that arrived at once, 'm' the student's own words moved, 'q' copied from the room's past paper, 'r' brought back after the page was reopened. */
 (() => {
   const WR = window.WR = {}, C = window.WR_CONFIG;
   WR.BIG = 30;   // this many characters arriving at once counts as a big chunk
@@ -34,7 +34,7 @@
   // What an event says on the teacher's page
   const WHY = { tab: 'Left the page (another tab or window covered it)', win: 'Clicked away from the page', fs: 'Left full screen' };
   WR.says = e => e.k === 'away' ? `${WHY[e.why] || 'Left the page'} for ${WR.lasted(e.ms)}` : e.k === 'gone' ? `Closed or refreshed the page, back after ${WR.lasted(e.ms)}` : e.k === 'net' ? `Lost the internet for ${WR.lasted(e.ms)}` :
-    e.k === 'paste' ? `${e.how === 'paste' ? 'Pasted' : 'Added all at once'} ${WR.many(e.n, 'character')}` : e.k === 'hand' ? 'Handed in' : e.k === 'in' ? 'Let back in' : e.k === 'start' ? 'Began' : e.k;
+    e.k === 'paste' ? `${e.how === 'paste' ? 'Pasted' : 'Added all at once'} ${WR.many(e.n, 'character')}` : e.k === 'quote' ? `Copied ${WR.many(e.n, 'character')} from the past paper` : e.k === 'hand' ? 'Handed in' : e.k === 'in' ? 'Let back in' : e.k === 'start' ? 'Began' : e.k;
 
   WR.db = kind => OWFire.open(C.fire, 'writing-' + kind);
   // Draws Google's own sign-in button. This sign-in is only for the Writing Room: it never touches the LMS one.
