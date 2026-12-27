@@ -6,7 +6,7 @@
   const P = window.WR_PAPERS = {}, { esc } = WR, KIND = { N: 'NZQA', Z: 'NZACT', '?': 'NZQA or NZACT' }, year = y => y === 'NZACT' ? 'NZACT 2025' : y;
   let asked = null;
   const file = f => new Promise((yes, no) => { const s = document.createElement('script'); s.src = '../exam-room/' + f; s.onload = yes; s.onerror = () => { s.remove(); no(new Error('no ' + f)); }; document.head.append(s); });
-  P.load = () => asked = asked || Promise.all([window.EXAM_ROOM || file('data.js?v=7'), window.SCHOL || file('schol-data.js?v=4')]).catch(e => { asked = null; throw e; });
+  P.load = () => asked = asked || Promise.all([window.EXAM_ROOM || file('data.js?v=7'), window.SCHOL || file('schol-data.js?v=5')]).catch(e => { asked = null; throw e; });
 
   // For the teacher's two lists: [heading, [[id, name], ...]] and then the papers of one of them, [[paper id, name], ...]
   P.kinds = () => { const E = EXAM_ROOM, names = x => [...new Set(E.texts.filter(t => t.exam === x).map(t => t.name))].join(', ');

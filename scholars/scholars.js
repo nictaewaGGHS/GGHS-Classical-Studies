@@ -80,7 +80,8 @@
     <li>Only use quotation marks for words that the scholar really wrote. The notes under “What they argue” are not quotes.</li>
     <li>If you found one scholar inside another scholar’s book, say so: “Otis, quoted by Fuhrer”.</li>
     <li>Some quotes have no page number in your notes. Give the name of the book, and don’t make up a page.</li>
-    <li>One scholar who is used well is better than four who are only named.</li></ul></section>`;
+    <li>One scholar who is used well is better than four who are only named.</li>
+    <li>You don’t have to quote them at all. Know the substance of the argument, and find the places where two of them differ. That is where your essay is.</li></ul></section>`;
 
   function read() {
     const [a, b] = decodeURIComponent(location.hash.slice(1)).split('/');
