@@ -8,7 +8,7 @@ window.Together = (() => {
   const why = e => /Unknown action/.test(e.message) ? 'The answers server needs its update first.' : e.message;
   const CSS = `.tg-said{white-space:pre-wrap;overflow-wrap:anywhere;font:19px/1.55 Georgia,serif;margin:4px 0}.tg-q{font:400 26px/1.3 Georgia,serif;overflow-wrap:anywhere;margin:0 0 6px}.tg-q .ntext{font:inherit}
     .tg-post{background:#fff;border:1px solid #e3d6c2;border-radius:10px;padding:12px 16px;margin-top:12px}.tg-post.boss{border-left:6px solid #cf7a3c}.tg-post.hid{background:#f0e6d4;border-style:dashed}
-    .tg-replies{margin:0 0 0 28px}.tg-post .row{margin-top:6px}.tg-post textarea{min-height:90px}.card>details{margin-top:12px}.tg-lk{border:0;background:none;padding:6px 0;font:700 16px Arial,sans-serif;color:#8a4a1a;text-decoration:underline;cursor:pointer}.tg-lk:hover{color:#140e0b}
+    .tg-replies{margin:0 0 0 28px}.tg-post .row{margin-top:6px}.tg-post textarea{min-height:90px}[data-q]>details{margin-top:12px}.tg-lk{border:0;background:none;padding:6px 0;font:700 16px Arial,sans-serif;color:#8a4a1a;text-decoration:underline;cursor:pointer}.tg-lk:hover{color:#140e0b}
     .tg-ticks{list-style:none;margin:8px 0;padding:0}.tg-ticks li{padding:5px 0}.tg-ticks li::before{content:"○ ";color:#7a6a5a;font-weight:700}.tg-ticks li.y::before{content:"✓ ";color:#2d6b30}
     .tg-ck{display:flex;gap:10px;align-items:flex-start;padding:7px 0;cursor:pointer}.tg-ck input{flex:none;width:22px;height:22px;margin:3px 0 0}
     .tg-lab{display:block;font-weight:700;margin-top:14px}.tg-lab textarea{min-height:80px;margin-top:4px;font-weight:400}@media(max-width:600px){.tg-replies{margin-left:12px}}`;
