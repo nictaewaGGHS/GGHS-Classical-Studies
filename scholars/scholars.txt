@@ -1,0 +1,1835 @@
+# The scholar bank (scholars/index.html). After changing this file run:  python3 scholars/build-scholars.py
+# It writes scholars/data.js, and stops if a quote is not word for word on the unit's page, or is not by that scholar.
+# Then bump data.js?v= in scholars/index.html.
+#
+# DRAFT: the notes were written by Claude from the unit pages. While the next line says "no", every page of the bank says so.
+#   When Nic has checked them, change it to:  checked yes
+checked no
+#
+#   = id | Name | the word(s) to look for on the pages, if it isn't the last name (a / between two choices)
+#   / unit | the book or article (only what the unit pages say; leave it out if they don't)
+#   : what they argue (our words, from the unit page)
+#   + how to use it: what it helps with, and evidence to test it with
+#   " a quote, word for word from the unit's page. The build finds the page and the page number.
+#        A scholar can have more than one  /  part, one for each unit.
+#
+#   ? id | the question scholars disagree about | units
+#   - scholar ids | what they say
+#   ! how to use the debate in an essay
+#
+# NEW UNITS: add their scholars here. The build lists scholar boxes whose author is not in the bank.
+
+# ===== YEAR 11 =====
+= mori | Mori
+/ y11-ar | The Politics of Apollonius Rhodius’ Argonautica (2008)
+: Apollonius sorts his rulers on a scale. At one end are the just and god-fearing, like Alcinous. At the other are the liars and the lawless, like Aietes and Amycus. The good ones look like the Ptolemies, the kings Apollonius lived under. You can tell who is good by who prays and sacrifices.
++ Use it for leadership, justice and piety. Alcinous and Aietes are your two best examples. Then test it with Jason: he honours the gods, but he also murders Apsyrtos, so he doesn’t fit neatly at either end.
+" the Argonauts prefer diplomacy to aggression and yet are shown to be as dangerous in combat as their Homeric counterparts
+" to be “god-fearing” is to be just
+" The abduction of Medea, like the theft of the Golden Fleece and the murder of Apsyrtus, is politically expedient, but socially and morally subversive.
+= stephens | Stephens
+/ y11-ar | quoted in Mori (2008)
+: Apollonius uses Egyptian mythology in the poem on purpose, to work out a new idea of kingship for the Ptolemies.
++ Use it for the link between the poem and its own time: Greeks ruling in Egypt. It needs care, because a reader who knew no Egyptian myth could still enjoy the whole story as a Greek one.
+" a conscious articulation of a new idea of kingship
+= nelis | Nelis
+/ y11-ar | quoted in Mori (2008)
+: The voyage is a foundation myth (ktisis). It explains why there are Greeks in North Africa at all.
++ Use it when a question asks about the wider context. Apollonius wrote in Alexandria, a Greek city in Egypt, so his readers were living proof of the story.
+" the story of the Argonauts becomes a myth of foundation, the ultimate ktisis, an explanation and a history of the Greek cultural presence in North Africa
+= hunter | Hunter
+/ y11-ar | quoted in Mori (2008)
+: Apollonius takes the angry quarrel that opens the Iliad and turns it into agreement at the start of his own poem.
++ Use it to compare Jason with Homer’s heroes. In the Iliad Achilles and Agamemnon split the army. In Book 1 the Argonauts choose a leader and get on with it. Then test it with Idas, who does his best to start a fight.
+" Homer’s opening quarrel becomes the opening harmony of the Argonauts.
+= clauss | Clauss
+/ y11-ar | quoted in Mori (2008)
+: Herakles is too strong and too independent for this crew. The Argonauts need each other, and he doesn’t need anybody.
++ Use it to explain why Herakles gets left behind in Mysia, and what sort of hero this poem wants instead. Test it with Lemnos, where Herakles is the only one who remembers the quest.
+" Heracles’ godlike strength and self-sufficiency are completely inappropriate for a group of highly talented, but interdependent, heroes
+
+= cartledge | Paul Cartledge | Cartledge
+/ y11-ss | on Derkylidas, and Agesilaus and the Crisis of Sparta (1987)
+: He calls the Spartan commander Derkylidas “unSpartan” because he was so cunning. This assumes that a proper Spartan was honest.
++ Use it to argue against, as your notes do: they say that he is wrong here, and that the Spartans were masters of deception. The boys in the agoge were taught to steal and not get caught, which hardly fits an honest Spartan.
+" ostentatiously unSpartan in his Sisyphos-like cunning
+/ y13-al | Alexander the Great (2004)
+: Cartledge is the sceptic. He reads Alexander as a ruthless politician who used terror when it suited him, and he thinks that Arrian often gives us the official version, or spin. He sees Alexander’s character as fully formed by the time he destroyed Thebes.
++ Use him whenever a question calls Alexander great, noble or a genius. Thebes, Philotas, Parmenio and the Indus valley are his best evidence. Test him with the mercy to Porus, or the respect shown to Darius’ family (though he doubts how true that story is).
+" an accurate indication of Alexander’s mature character and methods, fully formed already at the age of twenty-one
+" In actuality, it was a conspiracy against Philotas actively endorsed if not initiated by Alexander.
+" Parmenion was murdered for reasons of realpolitik, out of a calculation of political expediency pure and simple
+" leaving behind him a trail of native blood in what looks suspiciously like a fit of frustration
+/ y13-id-aristophanes | Aristophanes and his Theatre of the Absurd (1990)
+: We can’t understand a comedy from the words alone. The costumes, music, dancing and sense of occasion are all lost, and so are about three quarters of Aristophanes’ plays. The festivals were democratic as well as religious.
++ Use it as a limit on any claim about what Aristophanes “really thought”. It is a warning, not a dead end: we can still compare the plays with Thucydides.
+" fatally skewed
+/ y13-id-greece | with John Salmon, as summarised by Buckley | Cartledge
+: The change to hoplite fighting was sudden, between about 700 and 675. The new shield and helmet only made sense in a packed phalanx. So hoplites were already there when the first tyrants took power.
++ Use it to argue that hoplites helped the tyrants. Test it against Snodgrass, who says that the pieces of armour came in one at a time.
+" there was a sudden change to hoplite tactics between 700 and 675
+= salmon | John Salmon | Salmon
+/ y13-id-greece | with Paul Cartledge, as summarised by Buckley
+: Hoplites appeared soon after 700 and were common by 675 to 650, so they could have played a part in the revolutions of the 7th century.
++ Use it with Cartledge for a military cause of tyranny. The dates of the first tyrants are shaky, so say that too.
+" was available to play a part in the political upheavals of the seventh century
+= apowell | Anton Powell
+/ y11-ss
+: The Spartans managed their own image. What we hear about them is a “Spartan party line”, spread as a weapon of war. Even their name for honesty was propaganda.
++ Use him whenever you quote a miraculous story about Spartan toughness. Ask who wanted us to believe it. The problem is that this can be said about nearly every source, so you still have to judge each one.
+" to have left this image of virtue is one of the greatest attainments of deceptive Spartan propaganda
+/ y13-id-greece | Anton Powell
+: Sparta wasn’t always austere. The hard, plain way of life seems to have come in around 550. Before that, rich Spartans enjoyed imported luxuries.
++ Use it against the idea that Lycurgus set everything up at the start. The Laconian pottery, ivory and bronze found by archaeologists are your evidence.
+= devereux | Brett Devereux
+/ y11-ss | his chart of Spartan society, after Cartledge and Talbert
+: Most of the people in Sparta’s territory were helots. The full citizens were a tiny group at the top.
++ Use it for social class and control. The numbers are modern estimates, because no ancient writer counted everybody, so write “about”.
+= talbert | R. J. A. Talbert
+/ y11-ss | “The Role of the Helots in the Class Struggle at Sparta”, Historia (1989)
+: His estimates of the number of helots are part of the evidence for the chart in your notes.
++ Use the chart, and name him as one of the scholars it is based on. Your notes don’t explain his wider argument, so don’t guess at it.
+
+= durkheim | Émile Durkheim
+/ y11-rr | functionalism
+: Religion starts when something ordinary (profane) is given a sacred meaning. It ties people together around shared values and keeps society steady.
++ Use it for anything done together: public sacrifice, festivals, prayers for the Roman people. Test it with the Saturnalia, when the rules were turned upside down for a few days. Did that weaken order, or let off steam and protect it?
+/ y12-gr | The Elementary Forms of Religious Life (1912)
+: When people worship together, they are really celebrating and strengthening their own community.
++ Use it for the Panathenaia and other city festivals. Then test it with the people left out, or with private worship at home, where there was no big crowd.
+/ y12-dv
+: Deviance is normal, and even useful. When a society condemns somebody, it reminds everybody else where the rules are.
++ Use it for public punishments and trials for magic. It explains what the crowd gets out of it. It says much less about the person being punished.
+= weber | Max Weber
+/ y11-rr
+: Religion means different things to different people. It is a human answer to birth, death, illness and tragedy. It can hold a society still, and it can also change it.
++ Use it for private religion: household gods, funerals, vows made in a crisis. It works well beside Durkheim, who looks at the group and not the person.
+/ y11-rs | on stratification
+: People are ranked in three ways, and not only by money. Class is your economic position, status is your honour, and power is getting your own way.
++ Use it for freedmen. A rich freedman had class and hardly any status, so Weber explains him better than money alone does.
+/ y12-gr | the idea of verstehen (understanding)
+: To explain what somebody does, put yourself in their shoes first.
++ Use it to introduce symbolic interactionism: what did the sacrifice mean to the person standing there? The limit is that we can’t interview an ancient Greek.
+/ y13-id-greece | on money
+: One of the jobs of money is to store value.
++ Use it on Solon. People in Athens could be in debt before there were any coins, because lumps of precious metal and even oxen stored value already.
+= marx | Karl Marx
+/ y11-rr
+: Religion keeps society unequal. It is a tool that keeps the lower classes quiet under the people at the top.
++ Use it for who held the priesthoods, and for the state’s control of signs and omens. Test it with cults that gave slaves and women a place of their own.
+" opium of the people
+= woodhead | Linda Woodhead
+/ y11-rr
+: Divination is built on a kind of knowledge. There are three types: intuitive (you just see it), possessive (somebody speaks for the god) and wisdom (you learn to decode the pattern).
++ Use it to sort your examples. A haruspex reading a liver is wisdom divination, and the Sibyl’s trance is possession. Say which type each one is and why.
+= parsons | Talcott Parsons
+/ y11-rs | on middle-class white America in the 1940s and 1950s
+: Boys and girls are brought up to have different traits that fit together. Boys learn to be confident and competitive, girls learn to be caring, and so the family stays stable.
++ Use it for how Roman girls were raised to marry and run a home. Then point out that he was describing 1950s America, not Rome, and that a stable family isn’t the same thing as a fair one.
+= engels | Friedrich Engels
+/ y11-rs | on family structure
+: Inside the household there is an owner and a worker, like in a factory.
++ Use it for the paterfamilias and his power over his wife and children. Test it with wealthy Roman women who owned property and ran businesses.
+= butler | Judith Butler
+/ y11-gm
+: Gender is something you do, not something you are. We repeat the same actions until they feel natural, and society punishes people who get them wrong.
++ Use it for Clytemnestra, who performs the perfect wife when Agamemnon comes home. It shows that the role is an act. It is a modern theory, so say that you are using it as a lens.
+" what is called gender identity is a performative accomplishment compelled by social sanction and taboo
+= wittig | Monique Wittig
+/ y11-gm
+: Language itself is on the side of men. Words split the world into masculine and feminine and make the masculine normal.
++ Use it on the words in your own sources. Even “virtue” comes from virtus, a word for manliness. Look for what a woman is called when she acts like a man.
+= ortner | Sherry Ortner
+/ y11-gm
+: Cultures everywhere treat women as lower than men. They do it by putting women closer to nature and men closer to culture.
++ Use it for the Bacchae on the mountain and for women compared to animals. Test it with Medea, whose weapon is clever speech and skill, which sounds a lot like culture.
+" assumes the inferiority of women
+= frevert | Ute Frevert
+/ y11-gm
+: Emotions are gendered. Rage in a man could be just. The same rage in a woman was put down to weak morals and no self-control.
++ Use it for Medea and Clytemnestra. Ask how the text would judge Agamemnon or Jason for the same feeling.
+= schur | Edwin Schur
+/ y11-gm
+: Women get labelled deviant when they break the rules for women, and the labels keep them in their place. A woman who does something remarkable is called an exception, or “masculine”.
++ Use it for Clytemnestra, who is called an animal once she takes power. It explains the name-calling very well. It doesn’t mean that she was innocent.
+" Women’s deviance… is a social construct
+= cluniesross | Margaret Clunies Ross | Clunies Ross
+/ y11-cm
+: The Norse gods want what the giants have. They steal it, and use it to make culture.
++ Use it for the killing of Ymir, whose body becomes the world, and for the mead of poetry. It makes the gods look less like heroes and more like thieves.
+" The gods covet important natural resources which the giants own, then steal them and turn them to their own advantage by utilizing them to create culture
+
+? ar-about | What is the Argonautika really about? | y11-ar
+- mori | Good and bad rulers. The good ones look like the Ptolemies.
+- stephens | A new idea of kingship, built with help from Egyptian myth.
+- nelis | How the Greeks came to be in North Africa.
+! They don’t cancel each other out. All three say that an old story is doing a job for new kings in Egypt. Choose one, prove it with an episode, and then ask what it leaves out: a girl in love, for a start.
+? ss-honest | Were the Spartans honest? | y11-ss
+- cartledge | Cunning was “unSpartan”, so a proper Spartan was straightforward.
+- apowell | That honest image was their best piece of propaganda.
+! Your notes side with Powell. Bring in the agoge, where boys were taught to steal, and say why other Greeks might have liked the honest version.
+? rr-for | What is religion for? | y11-rr
+- durkheim | It holds a community together.
+- marx | It keeps the powerful in power.
+- weber | It helps people to face birth, death and disaster, and it can change a society too.
+! Take one ritual, such as a public sacrifice, and look at it three times. Durkheim sees a crowd becoming one people. Marx sees who is holding the knife. Weber asks what the man at the back is hoping for.
+? rs-family | Was the Roman family a team, or a boss and his workers? | y11-rs
+- parsons | A team: different roles that fit together.
+- engels | A boss and his workers: an owner and the people he owns.
+! Neither of them was writing about Rome. Test both with the power of the paterfamilias, and then with a woman who ran her own affairs.
+? gm-made | Where do ideas about women come from? | y11-gm
+- butler | From actions repeated until they look natural.
+- wittig | From language that treats the masculine as normal.
+- ortner | From linking women with nature and men with culture.
+- frevert | From judging the same emotion differently in men and women.
+- schur | From labels that punish women who step out of line.
+! These add up, they don’t fight. Pick the one that fits your woman best. For Clytemnestra’s welcome speech use Butler, and for the names she is called afterwards use Schur.
+
+# ===== YEAR 12: Greek Religion, Deviance =====
+= merton | Robert Merton
+/ y12-gr | functionalism
+: A ritual has two kinds of function. The manifest one is the reason people give. The latent one is what it does without anybody saying so.
++ Use it for sacrifice. The manifest function is to honour the god. A latent one is that the whole crowd gets meat and a sense of belonging.
+/ y12-dv | strain theory
+: People turn to deviance when they want what society values but can’t get it the approved way. So some of them innovate.
++ Use it for curse tablets in the law courts, in love and in the circus, and for the beggar-priests who sold spells. It fits people under pressure. It doesn’t explain a rich person who used magic for fun.
+= mead | George Herbert Mead | Mead
+/ y12-gr | symbolic interactionism
+: He developed the ideas behind symbolic interactionism: people act on the meanings that things have for them, and they learn those meanings from each other.
++ Use it for what a child learned by standing beside a parent at the altar. You can show the ritual. What each person felt has to stay a careful “perhaps”.
+= blumer | Herbert Blumer
+/ y12-gr | symbolic interactionism
+: He gave symbolic interactionism its name.
++ Name him with Mead when you introduce the theory, and then spend your words on the ritual itself.
+= turner | Victor Turner
+/ y12-gr | anthropologist of ritual
+: In the middle of a ritual people are “betwixt and between”. They have left their old place and not reached the new one, so normal rules get turned upside down.
++ Use it for the procession to Eleusis, when the young mocked the old and insults were shouted at the bridge. That rudeness is the evidence.
+= burkert | Walter Burkert
+/ y12-gr | on the Eleusinian Mysteries
+: He places the bull sacrifices after the ritual of the Mysteries was finished.
++ Use it as an example of how scholars rebuild a festival from scraps. Your notes disagree with him: nobody would care much about a sacrifice after the main event.
+/ y12-il | Greek Religion (1985)
+: Homer’s gods look and feel like people, apart from one thing: they don’t die. That is why their fights are funny and their power is frightening.
++ Use it for the battle of the gods in Book 21, and then for Apollo striking Patroclus in Book 16. Same gods, very different feeling.
+= becker | Howard Becker
+/ y12-dv | Outsiders (1963)
+: Nothing is deviant in itself. Groups make rules, apply them to certain people, and turn them into outsiders. So ask who made the rule and who got the label.
++ Use it for the Vendidad, a law against the daevas, or for a woman called a witch. It is weaker on harm: a curse meant to kill somebody isn’t only a label.
+= erikson | Kai Erikson
+/ y12-dv | boundary maintenance
+: A community needs deviants, because they show everybody else where the edges are.
++ Use it with Durkheim. Ask what boundary is being protected: citizen and foreigner, man and woman, or proper religion and magic.
+= douglas | Mary Douglas
+/ y12-dv | Purity and Danger (1966)
+: Dirt is something in the wrong place. Things that cross a boundary feel polluting and dangerous.
++ Use it for ghosts, corpses and graves, because the dead belong on the other side. It helps to explain why curse tablets were put in graves.
+" matter out of place
+= cohen | Stanley Cohen
+/ y12-dv | on folk devils (1972)
+: A society puts all of its fears onto one figure, a folk devil, and then panics.
++ Use it for the way that witches and foreign magicians are described. Check that there really was a panic: one angry writer isn’t a whole society.
+= goffman | Erving Goffman | Goffman
+/ y12-dv | on stigma
+: A label can spoil somebody’s whole identity.
++ Use it for what happens after the label sticks. Our sources are nearly all written by the people doing the labelling, so say so.
+= boyce | Mary Boyce
+/ y12-dv
+: Zoroastrianism is the oldest revealed religion with a creed. Its ideas about heaven, hell and a last judgement went on to shape Judaism, Christianity and Islam.
++ Use it to show why the daevas matter outside Persia. Influence is hard to prove, so look for a clear likeness, such as the judging of the soul at the bridge.
+= ghan | Chris Ghan
+/ y12-dv | “The Daevas in Zoroastrian Scripture” (master’s thesis)
+: The oldest evidence for the daevas is “The Cow’s Lament”. There they are supernatural beings who tempt and mislead people.
++ Use it to show that demons have a history. Compare the early texts with the later creed that starts “I curse the daevas”.
+
+? gr-theory | Is religion about the group or the person? | y12-gr
+- durkheim, merton | The group. Worship keeps the community together, whether people notice it or not.
+- mead, blumer, weber, turner | The person. Start with what the ritual means to somebody taking part.
+! Use both on one festival. Functionalism explains why the city paid for it. Symbolic interactionism explains why somebody walked all the way to Eleusis. Then say which theory your evidence fits better.
+? dv-why | What makes somebody deviant? | y12-dv
+- becker, goffman | The label. Somebody with power makes the rule and names the outsider.
+- durkheim, erikson | The group needs it, to show where the edges are.
+- merton | Pressure. People want something and can’t get it the approved way.
+! Merton explains the person who buys the curse, Becker explains the people who call it a crime. A strong answer uses one of each on the same source.
+
+# ===== YEAR 12: the Iliad and Troy =====
+= wolf | F. A. Wolf | Wolf
+/ y12-il | the 1700s
+: The Homeric poems weren’t written by one genius at a desk. They were put together over time from older songs.
++ Use it to introduce the question of who Homer was. Then move on to Milman Parry, who had the evidence that Wolf didn’t.
+/ y13-id-greece | the 1700s
+: He put forward the argument that Homer’s poems were not the work of one author.
++ Use it to be careful with sentences that start “Homer believed”.
+= mparry | Milman Parry | Milman/Parry
+/ y12-il | L’Épithète traditionnelle dans Homère (1928)
+: The poems grew out of an oral tradition. Bards built their lines from ready-made formulas, like a name with its epithet. He proved that it could be done by recording living singers in Yugoslavia.
++ Use it for epithets and for type scenes such as arming and feasting. The limit is that a formula can still be chosen well, so “it’s only a formula” is never the end of an answer.
+= lord | Albert Lord | Albert Lord/Lord argued/as Lord
+/ y12-il | The Singer of Tales (1960)
+: The bard makes the song while he performs it. No two performances were ever quite the same.
++ Use it with Milman Parry. It explains repetition, and little contradictions in the plot.
+/ y13-id-greece
+: With Milman Parry he used living singers in Yugoslavia to show how oral poetry works.
++ Use it when you ask how far a poem can be trusted as evidence for the past. A song that changes at every performance can carry old and new things together.
+= muellner | Leonard Muellner
+/ y12-il | The Anger of Achilles: Mēnis in Greek Epic (1996)
+: Mēnis isn’t just a bad temper. It is a rage on the scale of the gods, and it is set off when the rules for sharing things out are broken.
++ Use it on the first word of the poem. It makes the anger more than a sulk. Test it in Book 9, when Agamemnon offers to put the sharing right and the rage goes on.
+" violation of the value system based on group distribution
+= ready | Jonathan Ready
+/ y12-il | The Oxford Critical Guide to Homer’s Iliad
+: The opening lines don’t promise a poem about Achilles. They promise a poem about his anger, and what it does to both armies.
++ Use it to explain why the hero is missing for so many books. While he sulks, Diomedes, Hector and Patroclus get their turn.
+= toohey | Peter Toohey
+/ y12-il | Reading Epic (1992)
+: The warrior’s world runs on timē, and timē is something you can see: booty, gifts and followers. Taking Briseis lowers Achilles in front of everybody. Diomedes shows what a hero with some restraint looks like.
++ Use it on the quarrel in Book 1, or to compare Achilles with Diomedes in Book 5.
+" The maintenance of timē is central.
+/ y13-vi | Reading Epic (1992)
+: Homer’s heroes meet every problem by fighting. Toohey calls it the heroic impulse, and Priam dies of it. Aeneas is supposed to rise above it for the sake of Rome, and in Book 12 he fails. Dido wins our sympathy, whatever the plot says.
++ Use it for Priam, Dido and Turnus. He won’t take Virgil’s side in Book 4, so you can quote him and then say whether you do. The notes give no page numbers, so name the book only.
+" the most Homeric of Virgilian heroes
+" the generic claims of the heroic impulse have overwhelmed a hero more normally subject to the demands of empire and pietas
+" it would, I believe, be churlish to side with Virgil and his Aeneas at this juncture
+= mueller | Martin Mueller
+/ y12-il | The Iliad (1984)
+: Diomedes is a foil for Achilles. He is just as brave, and he knows when to stop.
++ Use Book 5: he wounds Aphrodite and Ares, but backs off when Apollo warns him. Then compare Patroclus in Book 16, who doesn’t.
+= nagy | Gregory Nagy
+/ y12-il | The Best of the Achaeans (1979)
+: Achilles has to choose between a long life at home and kleos, glory that lives on in song. The Iliad itself is that kleos. His name even carries the word for grief, akhos.
++ Use it on the choice in Book 9. It is strongest on glory and weaker on Book 24, where Achilles talks about loss instead.
+= finley | M. I. Finley | Finley
+/ y12-il | The World of Odysseus (1954)
+: Honour was all that a hero was worth, and people measured it in things. If one man gained, another man lost.
++ Use it to explain why both men dig in over one captive. Test it with the embassy: if honour is only things, why aren’t Agamemnon’s gifts enough?
+/ y13-id-greece | The World of Odysseus (1954)
+: The world in Homer is real enough to study, but it belongs to the 10th and 9th centuries BC, not to Mycenae and not to Homer’s own day.
++ Use it when a question asks what Homer can tell us. Put him beside Ian Morris and Barry Powell, who say that it is the 8th century.
+= adkins | Arthur Adkins
+/ y12-il | Merit and Responsibility (1960)
+: Homer’s world is a “shame culture”. Being brave, strong and successful counted for far more than being fair. Results mattered, not good intentions.
++ Use it to explain why neither man backs down in Book 1. Test it with Hector and Andromache, or with Achilles and Priam, where kindness matters a great deal.
+" shame culture
+= shay | Jonathan Shay
+/ y12-il | Achilles in Vietnam (1994)
+: Shay was a psychiatrist who worked with Vietnam veterans. He sees Agamemnon betraying “what’s right”, and it injures Achilles morally. After Patroclus dies, Achilles goes berserk, as some soldiers did.
++ Use it for Achilles’ rage in Books 20 to 22, and to link the poem with modern war. The danger is turning a Bronze Age hero into a modern patient.
+" what's right
+= dodds | E. R. Dodds
+/ y12-il | The Greeks and the Irrational (1951)
+: Two ideas. Zeus doesn’t care about justice in the Iliad. And when a hero suddenly loses his judgement, he feels it as something a god did to him, though he still has to pay for it.
++ Use the first idea on the gods and the second on Agamemnon’s apology in Book 19. Test the first with Zeus Xenios and the crime of Paris.
+" no indication in the narrative of the Iliad that Zeus is concerned with justice.
+" psychic intervention
+= lloydjones | Hugh Lloyd-Jones
+/ y12-il | The Justice of Zeus (1971)
+: Zeus does stand for justice. He punishes broken oaths and crimes against xenia. It isn’t fairness to each person: it can come late, and it can fall on a whole city.
++ Use it for the fall of Troy, which pays for what Paris did. Then use Dodds to argue back.
+= farron | Steven Farron
+/ y12-il | “The Portrayal of Women in the Iliad” (1979)
+: The people in the poem are better than the gods, who rule by force and suit themselves. Hector is a gentle man stuck in a brutal job. The women think and feel deeply, and the warriors treat them like things.
++ Farron is useful for three topics: gods, Hector and women. Test the view of Hector with Book 16, when he strips Patroclus’ armour.
+" a deeply feeling person is treated like a lifeless object.
+= pratt | Louise Pratt
+/ y12-il | The Oxford Critical Guide to Homer’s Iliad, on Book 4
+: The gods have no morals to speak of. In Book 4 Zeus and Hera trade away whole cities over a grudge. Being just is a human job.
++ Use the council in Book 4 as your evidence, and the broken oath straight after it.
+" morality and justice are the responsibility not of gods
+= allan | William Allan
+/ y12-il | “Divine Justice and Cosmic Order in Early Greek Epic” (2006)
+: There is a basic pattern of justice in the Iliad, and the Odyssey has the same one. Homer keeps adding scenes that show the Trojans in the wrong.
++ Use it with Lloyd-Jones. Pandarus breaking the truce in Book 4 is your best scene.
+= redfield | James Redfield
+/ y12-il | Nature and Culture in the Iliad (1975)
+: Hector is the tragic hero, not Achilles. He fights to protect his family and city, and his fear of looking like a coward makes him lose both. The poem ends with a funeral, which puts the broken order back together.
++ Use it on Hector and Andromache in Book 6, on Hector outside the walls in Book 22, and on the ending.
+= cairns | Douglas Cairns
+/ y12-il | Aidōs (1993) and “Atê in the Homeric Poems” (2012)
+: Aidōs holds you back. It is partly how you look to others, and partly respect for people you owe something to. Atē is a real delusion, but you are still responsible for what you did under it.
++ Use aidōs for Hector in Book 22 and for Achilles dragging the body. Use atē for Agamemnon, who gets to say sorry without losing all of his face.
+= schein | Seth Schein
+/ y12-il | The Mortal Hero (1984)
+: Heroism only means something because heroes die. Glory is what they get in exchange. The gods risk nothing, so their battles don’t mean much.
++ Use it on Sarpedon’s speech in Book 12. Test it with Achilles in Book 9, who says that no prize is worth a life.
+" compensation or consolation for death
+= griffin | Jasper Griffin
+/ y12-il | Homer on Life and Death (1980)
+: The gods watch the war like an audience. Their easy life makes the human deaths sadder. A hero is most like a god just before he dies.
++ Use Patroclus in Book 16: he charges “like a god” for a fourth time, and Apollo hits him.
+= aparry | Adam Parry | Adam Parry
+/ y12-il | “The Language of Achilles” (1956)
+: In Book 9 Achilles is questioning the whole system of honour and gifts. He can’t quite say so, because the only words he has come from that system.
++ Use it on Achilles’ reply to Odysseus. Then bring in Donna Wilson, who thinks that he wants the system to be fair, not gone.
+= dwilson | Donna Wilson | Donna Wilson
+/ y12-il | Ransom, Revenge, and Heroic Identity in the Iliad (2002)
+: Achilles doesn’t throw out timē. He objects to Agamemnon being in charge of it. The gifts come from a boss to an underling, and that is what he turns down.
++ Use it on the embassy. Your evidence is that Agamemnon still wants Achilles to give way to him as the greater king.
+= alden | Maureen Alden
+/ y12-il | Homer Beside Himself (2000)
+: Phoinix’s story of Atē and the Prayers is aimed at Achilles. Turn the Prayers away, and ruin comes after you.
++ Use it on Book 9, and then follow it to Book 16. Achilles refuses, and Patroclus dies.
+= weil | Simone Weil
+/ y12-il | “The Iliad, or the Poem of Force” (1940)
+: The real subject of the poem is force. It turns people into things, and it ruins the winners as well as the losers. Homer pities both sides.
++ Use it on the body of Hector and on the killings by the river in Book 21. She wrote in 1940, so think about what was on her mind. Test her with Book 24, where two enemies eat together.
+" the true hero, the true subject, the centre of the Iliad is force.
+= macleod | Colin Macleod
+/ y12-il | Homer: Iliad Book XXIV (1982)
+: Book 24 is the moral high point. Achilles and Priam weep together, each for his own loss, and pity comes out of it. Poetry does the same for us.
++ Use it for any question on pity, endings or enemies. Then ask how much has changed, since the war starts again in a few days.
+= kim | Jinyo Kim | Jinyo Kim
+/ y12-il | The Pity of Achilles (2000)
+: Follow Achilles’ pity through the poem. The rage shuts it off, and Priam brings it back.
++ Use it to show change in Achilles from Book 9 to Book 24.
+= murnaghan | Sheila Murnaghan
+/ y12-il | “The Poetics of Loss in Greek Epic”
+: The women’s laments attack war. But the poem uses their tears to make Hector more famous.
++ Use it on Andromache, Hecuba and Helen in Book 24. It is a clever answer to “is the Iliad against war?”, because it says both.
+= warwick | Celsiana Warwick
+/ y12-il | For Those Yet to Come: Gender and Kleos in the Iliad (2018)
+: There are two kinds of kleos. The men’s kind is won by killing. The women’s kind comes from weaving, children and keeping life going. By Book 24 even Achilles sounds like a mourner.
++ Use it for Helen at her loom and for Achilles with Priam. Test it with Sarpedon and Hector, who both choose the men’s kind with their eyes open.
+" a feminine-coded critique of masculine warrior values.
+= ehall | Edith Hall
+/ y12-il | Texts and Commentary: Women in the Iliad
+: Men use women as money in their competition with each other. But the women’s laments and Helen’s speeches give us another view, and it shows what the war costs.
++ Use Chryseis and Briseis for the first half, and Andromache for the second.
+" negotiating male relative status through access to women
+/ y13-id-greece | Inventing the Barbarian (1989)
+: The Persian Wars helped the Greeks to invent the “barbarian”: slavish, soft, ruled by one man, and everything that a free Greek was not.
++ Use it with Aeschylus’ Persians. The play tells you what Athenians thought. It doesn’t tell you what Persians were like.
+= monsacre | Hélène Monsacré | Monsacré
+/ y12-il
+: Women in the epic belong indoors, with their weaving. Men pass them around as signs of status. Their love and their grief are a threat, because they soften a warrior.
++ Use it for Hector and Andromache on the wall in Book 6. She asks him to stay, and he says no. Then ask whether Homer agrees with him.
+= marthur | Marilyn Arthur | Marilyn Arthur
+/ y12-il | “The Divided World of Iliad VI”
+: Book 6 is split in two. Outside, men swap armour and boast about grandfathers. Inside, there are mothers, wives and a baby. Hector doesn’t fully belong to either.
++ Use it for Hector’s helmet, which frightens his own son. It is the two worlds bumping into each other.
+= latacz | Joachim Latacz
+/ y12-il | “From Homer’s Troy to Petersen’s Troy” (2007)
+: Petersen did what Homer did. They both took an old story and filled it with what mattered to their own audience. The gods haven’t gone from the film, they have moved inside the people.
++ Use it to defend the film. Achilles telling Briseis that the gods envy us is the scene to use.
+" The gods are present in Troy. They are inside the humans.
+= winkler | Martin M. Winkler
+/ y12-il | Troy: From Homer’s Iliad to Hollywood Epic (2007)
+: Don’t bother asking whether a film is faithful. A director who adapts a book is a new author, and myths always changed with each teller.
++ Use it to start a comparison properly. Ask why something was changed, not only that it was.
+" not according to Homer, but like Homer
+= solomon | Jon Solomon
+/ y12-il | on Troy (2004), in Winkler’s book
+: Petersen never said that he was filming the Iliad. Beside three thousand years of retellings, there is a lot of Homer in it. Killing off Menelaus and Ajax makes Hector a proper rival for Achilles.
++ Use it for changes in the plot. Then ask what is lost when Menelaus dies and Helen’s part shrinks.
+" contains more Iliadic material than most works of art of the past three millennia.
+= burgess | Jonathan Burgess
+/ y12-il | on time in Troy
+: The film squeezes the war into what seems like weeks. That is oddly like Homer, who squeezed it into a few days.
++ Use it when you compare how the two tell the story. It turns a complaint about the film into a likeness.
+= petrakis | John Petrakis
+/ y12-il | on the missing gods
+: Taking out the gods takes out the point. In Homer they limit human pride and give the heroes their glory.
++ Use it to criticise the film, and then answer it with Latacz or Scodel.
+" strips it of moral power.
+= scodel | Ruth Scodel
+/ y12-il | on Troy, in Winkler’s book
+: The gods are missing on purpose. In this film the strong do what they like and nobody rescues the weak. It hangs together around Achilles. But the scene with Priam is too short to do what Book 24 does.
++ She is fair to both sides, which makes her a good scholar to end on.
+" not an Iliad, but a Troy-romance.
+= mendelsohn | Daniel Mendelsohn
+/ y12-il | a review of Troy
+: Without honour codes and prizes, the film’s Achilles has no real reason to stop fighting. The film tries to tell the whole war, so nothing gets its full weight. Even so, he thinks that the Priam scene works.
++ Use it for timē and Briseis. Aristotle’s praise for Homer’s one action backs him up.
+= danek | Georg Danek
+/ y12-il | “The Story of Troy Through the Centuries” (2007)
+: Later ancient writers had already taken out the gods and made Achilles a lover. The film belongs to that old tradition.
++ Use it when somebody says that Hollywood ruined Homer. Dictys and Dares got there first.
+= rabel | Robert J. Rabel | Rabel
+/ y12-il | “The Realist Politics of Troy” (2007)
+: Agamemnon wants power, and Helen is only his excuse. The film sees politics as countries looking after themselves.
++ Use it for why the war starts. Compare it with xenia in Homer, where the crime of Paris is a real reason.
+= shahabudin | Kim Shahabudin
+/ y12-il | “From Greek Myth to Hollywood Story” (2007)
+: The film follows Hollywood’s rules: modern characters, clear reasons, and nothing that might split the audience. That is why Patroclus became a cousin.
++ Use it on Achilles and Patroclus, with Scodel, who says that audiences in 2004 weren’t ready for a gay action hero.
+= cyrino | Monica S. Cyrino | Cyrino
+/ y12-il | “Helen of Troy” (2007)
+: The film’s Helen is sad and passive, and she fades out after Menelaus dies.
++ Set her beside Homer’s Helen in Books 3, 6 and 24, who is sharp and bitter and knows exactly what people say about her.
+= aallen | Alena Allen | Allen
+/ y12-il | “Briseis in Homer, Ovid, and Troy” (2007)
+: Briseis grows from a few lines in Homer, to a letter in Ovid, to a leading role in the film.
++ Use it to show that the love story isn’t a Hollywood invention. Ovid had already given Briseis a voice.
+= ahl | Frederick Ahl
+/ y12-il | “Troy and Memorials of War” (2007)
+: The film doesn’t give us a right side and a wrong side. It leaves you disturbed.
++ Use it on the last images: pyres, coins and smoke. It goes well with Weil on the Iliad.
+
+? il-homer | Who was Homer? | y12-il, y13-id-greece
+- wolf | Not one writer. The poems were put together over time.
+- mparry, lord | Not a writer at all, but a tradition of singers who built the song from formulas.
+! Mostly use this in a sentence or two, to show that you know what sort of text you have. Repeated epithets are your evidence. Then get back to the question.
+? il-justice | Does Zeus care about justice? | y12-il
+- dodds, farron, pratt | No. The gods act from favourites and grudges, and people have to be just by themselves.
+- lloydjones, allan | Yes. Zeus punishes broken oaths and bad guests, and Troy falls because of Paris.
+! Use one scene for each side. The council in Book 4 helps Dodds, and Menelaus’ prayer to Zeus before the duel helps Lloyd-Jones. A good middle answer is that there is justice, but it isn’t fair to people like Hector.
+? il-code | Does Achilles reject the heroic code? | y12-il
+- aparry | Yes. He questions the whole thing, and hasn’t got the words for it.
+- dwilson | No. He wants timē handed out fairly, and Agamemnon doesn’t do that.
+- finley, toohey | Start here: timē is public and you can count it, so losing Briseis is losing worth.
+- shay | It is a moral injury. His commander has betrayed what is right.
+! Quote Achilles in Book 9 and make both sides explain the same line. Then use Book 18: he goes back for Patroclus, not for the gifts. Which side does that help?
+? il-ate | Can Agamemnon blame Atē? | y12-il
+- dodds | He means it. To Homer’s people a god really does get inside your head, and you still pay.
+- cairns | The delusion is real, but he is responsible, and blaming Atē saves his face.
+! Use Agamemnon’s apology in Book 19. They are closer than they look: both say that he pays compensation. Say what Cairns adds, which is the politics.
+? il-hector | Is Hector the real tragic hero? | y12-il
+- redfield | Yes. His sense of duty costs him everything that he was trying to protect.
+- farron | He is a gentle man in the wrong job.
+- cairns | Aidōs keeps him outside the walls: he can’t face the Trojans.
+! Book 6 and Book 22 are all that you need. Test them with Book 16, where he takes Achilles’ armour, and nobody would call him gentle.
+? il-glory | Is glory worth dying for? | y12-il
+- schein, nagy | It is the only thing a mortal can keep. Dying is what gives it value.
+- weil | There is no glory in it. Force turns everybody into things.
+- warwick, murnaghan | The women and the mourners tell us the price. Warwick thinks that this wins; Murnaghan thinks that it all goes to feed the hero’s fame.
+! Set Sarpedon in Book 12 against Achilles in Book 9, and finish with the laments. You can say that the Iliad gives us glory and the bill for it.
+? il-women | Are the women only prizes? | y12-il
+- ehall, farron | The warriors treat them as prizes, and Homer shows us that they are people.
+- marthur, monsacre | They have a world of their own inside the walls, and it can be broken easily.
+- warwick | They have a kleos of their own, and it criticises the men’s.
+! Briseis is the test. She doesn’t say a word until Book 19, when she mourns Patroclus. Use her silence and then her speech.
+? il-end | What does the ending mean? | y12-il
+- macleod, kim | Pity wins. Achilles becomes human again.
+- redfield | Order wins. A proper funeral mends what the war broke.
+- warwick | Glory loses. Achilles talks about loss and never about his kleos.
+! All of them use Book 24, so your evidence has to be exact. Quote Achilles thinking of his own father. Then remember that the truce is short and Troy will fall.
+? tr-faithful | Does it matter that Troy changes Homer? | y12-il
+- winkler, solomon, latacz, danek | No. Myths have always been retold for new audiences.
+- mendelsohn, petrakis | Yes. Without the honour code and the gods, the story stops making sense.
+! Don’t write a list of differences. Pick one change, such as Briseis or the cousin, and let one scholar from each side explain it.
+? tr-gods | Where did the gods go? | y12-il
+- petrakis | They were cut, and the film lost its moral power.
+- latacz | They are inside the humans now.
+- scodel | They were cut on purpose, to show a world where nobody comes to help.
+! Use the scene in Apollo’s temple, and the Trojans who trust the priests. Then compare Apollo in Book 16.
+? tr-unity | Is Troy one story or just a lot of events? | y12-il
+- mendelsohn | A lot of events. It tries to tell the whole war.
+- scodel | One story, and it is Achilles’, from his first scene to his pyre.
+! Aristotle’s praise of Homer’s single action is your bridge between the poem and the film.
+
+# ===== YEAR 12: the Death of the Republic =====
+= scullard | H. H. Scullard | Scullard
+/ y12-dr | From the Gracchi to Nero (1963)
+: The trouble starts with the Gracchi. After them, selfish senators and landless soldiers who looked to their generals wore the Republic down. By the end people were tired, and glad to have Augustus.
++ He is good for a clear statement of causes, and he covers the whole topic. Watch the word “gratefully” when he writes about Augustus. Ask who was grateful, and who was dead.
+" Whether or not the Gracchi should be regarded as revolutionaries, without doubt they precipitated the revolution that overthrew the Republic.
+" One far-reaching effect of recruiting these landless volunteers was that they would look to their commanders to provide spoils and to help them after demobilization.
+" In place of the dictator Caesar, there were now three dictators, although the title was carefully avoided.
+" The Republic and liberty had gone; men turned gratefully to their new saviour.
+= syme | Ronald Syme
+/ y12-dr | The Roman Revolution
+: Look past the fine words and see who had the soldiers. For Syme the Republic was over in 59, when three men took charge of it. Octavian was an adventurer who won with violence and propaganda, and Augustus ruled through the army and the people.
++ Use him whenever a source sounds too noble, above all the Res Gestae. Test him with Gruen, who thinks that the Republic was still working in the 50s.
+" This capture of the constitution may fairly be designated as the end of the Free State. From a triumvirate, it was a short step to dictatorship.
+" Caesar was slain for what he was, not for what he might become.
+" The men who fell at Philippi fought for a principle, a tradition and a class — narrow, imperfect and outworn, but for all that the soul and spirit of Rome.
+" The two pillars of his rule, proconsular imperium and the tribunician powers, were the Revolution itself — the Army and the People.
+= gruen | Erich Gruen
+/ y12-dr | The Last Generation of the Roman Republic (1995)
+: The Republic was not dying. Sulla’s settlement made some sense, Caesar climbed the normal ladder, and the deal of 59 was the sort of friendship that politicians had always made.
++ He is the one to use when everybody else says that the fall was coming. Your question for him is a simple one: if it was all so normal, why was there a civil war ten years later?
+" But it would be incautious to dismiss this as reactionary or myopic.
+" When stripped of the embellishments added by later traditions, Caesar’s climb is seen to have been made along conventional routes.
+" the union of political cliques in 59 was an informal amicitia.
+" Julia’s death involved sore bereavement for both father and husband, but did not make the political reasons for continued collaboration any less cogent.
+= shaw | Brent D. Shaw | Shaw
+/ y12-dr | Spartacus and the Slave Wars (2001)
+: We have no words from Spartacus or from any of the slaves who followed him. Everybody who wrote about him was using him for something.
++ Use it for the limits of Plutarch and Appian, who wrote long afterwards. You can still ask why the Romans found him so frightening.
+" All of those who wrote about Spartacus were, in effect, using him for their own ends.
+" readers must remember that these are not eyewitness reports but much later reconstructions.
+= osgood | J. Osgood
+/ y12-dr | Caesar and the Pirates
+: The pirate story was popular because it shows the young Caesar already acting like the great one.
++ Use it when you quote Plutarch or Suetonius on Caesar’s early life. A story can be too good. That doesn’t prove that it never happened.
+" it could show what Caesar was to become.
+= goldsworthy | Adrian Goldsworthy
+/ y12-dr | Caesar’s Civil War 49–44 BC
+: Caesar stood out early. Under Sulla he made a public show of his family tie to Marius, and nearly died for it.
++ Use it for Caesar’s nerve, and for the way he used his family. Then compare Gruen, who thinks that his career was quite ordinary.
+" narrowly avoiding execution by the dictator when he publicly celebrated his relation by marriage to Marius at a family funeral.
+= mitchell-dr | Mitchell
+/ y12-dr | quoted in the booklet
+: Pompey wanted to be loved for it. He wanted the people to hand him power gladly, as thanks for his victories.
++ Use it for the odd way that Pompey behaves in 62, when he sends his army home and expects a thank you.
+" power freely given and for acclaim gratefully bestowed by a reverential public
+= seager | Robin Seager
+/ y12-dr | Pompey the Great (2002)
+: When Pompey tried to marry into Cato’s family and was turned down, he looked silly, and trouble was coming.
++ Use it to explain why he needed Caesar and Crassus. The Senate had shut the door in his face.
+" the great man had made a fool of himself, and the immediate future looked stormy
+= marshall-dr | B. A. Marshall
+/ y12-dr | Crassus: A Political Biography (1976)
+: The triumvirate was three selfish men who didn’t trust each other. It was never going to be steady.
++ Use it with Luca in 56, when they had to patch it up. It also explains why it fell apart so quickly once Crassus was dead.
+" each man was motivated by self-interest, and the coalition was basically unstable, precariously balanced by mutual suspicion
+= billows | Richard Billows | Billows
+/ y12-dr | Julius Caesar: The Colossus of Rome
+: He was killed because of the way he held power. The honours piled up: a house front like a temple, a month named after him, a public holiday on his birthday. The old ruling families couldn’t stand it.
++ Use the honours as your evidence, one or two of them and not the whole list. It fits well with Syme.
+
+? dr-armies | Were the soldiers loyal to Rome or to their generals? | y12-dr
+- scullard | To their generals, once Marius took landless men who needed a farm at the end.
+- syme | The soldiers were a crowd of clients, and the general had to be a politician.
+- gruen | Generals had always been politicians. Of course they looked for an advantage.
+! Marius gives you the cause, Sulla’s march on Rome gives you the proof. Gruen makes you explain why it hadn’t happened before.
+? dr-sulla | Did Sulla repair the Republic or break it? | y12-dr
+- syme | He broke it. He brought order with blood.
+- scullard | He was grimly after his enemies and their money.
+- gruen | He put the Senate in charge, and that wasn’t a stupid idea.
+! The proscriptions are the evidence for Syme, and his laws are the evidence for Gruen. You can also point out that his example did more than his laws.
+? dr-triumvirate | Was the First Triumvirate the end of the Republic? | y12-dr
+- syme | Yes. Three men captured the state.
+- gruen | No. It was one more political friendship, like all the others.
+- scullard, marshall-dr | It was a private deal for their own good, and a shaky one.
+! What did they do with it? Caesar’s land bill in 59, with Bibulus shut up at home, is the best test. Gruen has an answer: they went to the people’s assembly because the Senate wouldn’t budge.
+? dr-julia | Did the death of Julia end the alliance? | y12-dr
+- scullard | Yes. She was one of the main bonds, and it snapped.
+- syme | It made a break look close, and so did the death of Crassus.
+- gruen | No. It was sad, but the two men still needed each other.
+! Gruen’s evidence is time: she died in 54 and the war began in 49. Use it as one cause among several, and not as the cause.
+? dr-caesar | Was Caesar always going to be great? | y12-dr
+- goldsworthy | He stood out early, and he took risks.
+- gruen | His climb was normal for a man of his family. The rest was added later.
+- osgood | Stories like the pirates were told because of what he became.
+! This is really a question about sources. Suetonius and Plutarch knew how the story ended. Look for something that he did which other young nobles did not.
+? dr-ides | Why was Caesar killed? | y12-dr
+- syme, billows | For what he already was, and the way he held power. Dictator for life meant no way back.
+- scullard | The killers saw a tyrant, and thought that they were doing their duty. They hadn’t thought about what came next.
+! Put the date of the dictatorship for life beside the Ides of March. They are only weeks apart, and that helps Syme.
+? dr-augustus | Did Augustus restore the Republic? | y12-dr
+- scullard | On the surface, yes. His power came from prestige, and people were thankful.
+- syme | No. He ruled through the army and the people, like a king.
+! Start with his own words in the Res Gestae and let Syme take them apart. Then remember that peace after a century of civil war was real.
+
+# ===== YEAR 13: Alexander =====
+= lanefox | Robin Lane Fox | Lane Fox
+/ y13-al | Alexander the Great (1973)
+: Lane Fox takes the romance seriously. His Alexander grew up on Homer and really did want to be Achilles. He also thinks that Alexander was a brilliant leader of men, though “irresponsible” with his own life.
++ Use him for motives, for Troy, for Siwah and for the battles. Test him with Cartledge, who sees politics where Lane Fox sees feeling. He is not a fan of every story: he calls the childhood ones mostly invented.
+" these stories are colourful, but they are mostly invented
+" It was not so much a mutiny as the expression of a deep despair.
+" It was a memorable feat, though most irresponsible.
+" His handling of the mutiny had been masterly throughout.
+= hammond | N. G. L. Hammond | Hammond
+/ y13-al | The Genius of Alexander the Great
+: The title gives you the view. Hammond trusts Arrian, because Arrian used Ptolemy and Aristobulus, who were there. So his Alexander is a genius in battle, a lawful king, and a man with a real plan for Persians and Macedonians.
++ Use him for the case in favour. Philotas is the best place to test him: he accepts the official trial, and Cartledge calls the whole thing a plot against Philotas.
+" The total defeat of the enemy was due to the military genius of Alexander
+" On the other hand Ptolemy and Aristobulus were on the campaign and they had no reason to falsify it.
+" Alexander did everything possible to conciliate Persian opinion.
+= rogers | Guy Maclean Rogers | Rogers
+/ y13-al
+: What Alexander did in public meant something. Sacrifices, visits to the wounded and the trip to Troy were messages to his army and to the Greeks. And from the Granicus onwards he wanted the whole Persian empire, not revenge.
++ Use it for Granicus, Troy and Darius’ offers. The page gives his argument in summary, so put it in your own words and don’t use quotation marks.
+= carney | Elizabeth Carney
+/ y13-al | The Death of Clitus
+: The fight with Cleitus wasn’t just drink. Alexander was changing what a Macedonian king was, and the nobles hated it. He killed a guest at his own table, and the army let him off because they needed him.
++ Use it for Cleitus, and for the whole string of quarrels: Philotas, the pages, Callisthenes. Your test is Arrian, who blames Cleitus and the wine.
+" No clear distinction may be made between personal and political aspects of life in the Macedonian court.
+" The Macedonians had to pardon or at least ignore Alexander’s crime because they could not survive without him.
+= badian | Ernst Badian
+/ y13-al
+: Who gained when Philip died? Alexander did. So Badian thinks that he was behind the murder. On Persepolis, he saw the fire as the grand finish to the war of revenge.
++ Use it for the murder of Philip, and say that many historians disagree. Having a motive isn’t the same as doing it.
+= tarn | W. W. Tarn
+/ y13-al | quoted by Narain
+: Going into India was only finishing the job. It had once been part of the Persian empire, and Alexander was not trying to conquer the world.
++ Use it for the reasons behind the invasion. Then test it: Alexander marched further east than the old frontier.
+" It had nothing to do with any scheme of world conquest.
+= narain | A. K. Narain
+/ y13-al | “Alexander and India”, Greece and Rome (1965)
+: Tarn is tidying Alexander up. He wanted more than he got, and maybe he would never have stopped.
++ Use Arrian 7.1 as your evidence, because Narain does. Arrian lived about 450 years later, though, so he is guessing too.
+" But Alexander was certainly more ambitious than that; perhaps his ambition had no end.
+= strauss | Barry Strauss
+/ y13-al | quoted by Cartledge
+: You can be a great general and a killer of innocent people at the same time.
++ Use it for the Indus valley, Thebes and Tyre. It is a good line for a conclusion, because it doesn’t pretend that one half cancels the other.
+" Alexander was a great general but he was also a great killer of innocent people
+= fuller | Major-General Fuller | Fuller
+/ y13-al | quoted by Cartledge
+: Alexander wanted to win with as little blood as he could.
++ Use it only to argue against, with the Mallians and Tyre. Cartledge does the same.
+" Alexander’s aim was to achieve, as far as it was possible, a bloodless conquest
+
+? al-philip | Who was behind the murder of Philip? | y13-al
+- badian | Alexander. He had the most to gain.
+- cartledge | Probably not Alexander. It is far more likely that he just used the chance to get rid of rivals.
+- hammond | Pausanias did it for his own reasons, but he may have been part of a plot.
+! Say what is certain first: Pausanias held the dagger. After that it is all motive. Finish by showing how fast Alexander moved, because everybody agrees on that.
+? al-thebes | Why was Thebes destroyed? | y13-al
+- cartledge | Alexander did it on purpose, to terrify the rest of Greece.
+- hammond | He gave them three days to give in, and then he lost his temper.
+! This one turns on the sources. Cartledge follows Diodorus, and calls Arrian’s version spin. Say which ancient writer each of them trusts, and you are doing what the examiner wants.
+? al-troy | Was the visit to Troy real belief or good publicity? | y13-al
+- lanefox | Real. He lived in Homer’s world.
+- rogers | Both: he believed it, and he was building a story for his men.
+- cartledge | A piece of role-play, with Hephaestion as Patroclus.
+- hammond | It shows two aims: leader of the Greeks, and king of Asia for himself.
+! Don’t choose too fast. A man can believe something and still know who is watching. Then find another case, like Siwah or the Gordian knot, and see if the pattern holds.
+? al-granicus | Was Granicus luck or brilliance? | y13-al
+- hammond, rogers | Brilliance. He read the battle and drew the Persians off the bank.
+- cartledge | It was close. What if Cleitus hadn’t got there first?
+- lanefox | He won by personal bravery, and nearly died of it.
+! Cleitus cutting off the arm above Alexander’s head is your best piece of evidence for luck. Remember him when you get to Samarkand.
+? al-siwah | What did Alexander want at Siwah? | y13-al
+- lanefox | The oracle confirmed what he already believed: he was the son of Zeus.
+- cartledge | He wanted to know about his birth. But the sources clash on what he was told.
+- hammond | He was following his ancestors Perseus and Heracles, and he was greeted as Pharaoh.
+! Nobody else was in the room. That is the limit on every answer here, ancient or modern, so say it.
+? al-persepolis | Was Persepolis burned on purpose? | y13-al
+- cartledge, badian | There is a good case that it was cold policy, like Thebes, and the end of the war of revenge.
+- hammond | The drunken party with Thais was made up by Cleitarchus, who told lies for a better story.
+! Two traditions, one fire. Set Arrian beside Diodorus or Curtius, and explain why Cleitarchus would want a party in it. Even Arrian didn’t approve of the burning.
+? al-philotas | Was Philotas guilty? | y13-al
+- hammond | He had a proper trial. He heard about a plot and kept quiet.
+- lanefox | It is possible, but it can’t be proved.
+- cartledge | No. The plot was against Philotas, and Alexander was in on it.
+! What nobody denies is that he knew and said nothing. Then ask why Parmenio had to die too, and Cartledge has an answer: politics.
+? al-cleitus | Why did Cleitus die? | y13-al
+- carney | Politics and temper together. Alexander was becoming a different kind of king.
+! Use Carney against Arrian, who puts it down to drink and a rude guest. Then link it with Philotas and the pages. Once is a drunk accident, and three times is a pattern.
+? al-prosk | What was proskynesis for? | y13-al
+- lanefox | Keeping one court. The Persians would wonder about a king whose own men didn’t bow.
+- cartledge | He needed it from Persians. Asking Greeks for it looked like playing god.
+! They agree on the Persians. The argument is about the Greeks, for whom you bowed like that to gods. Callisthenes is your evidence.
+? al-india | Why invade India? | y13-al
+- tarn | To finish off the Persian empire, and no more than that.
+- narain | His ambition may have had no end.
+- lanefox | He was going past the old Persian frontier, so that can’t be the reason.
+! Look at a map. If he only wanted the old empire, he would have stopped before the Hyphasis. His men stopped him, not a frontier.
+? al-killer | Conqueror or killer? | y13-al
+- cartledge, strauss | A killer as well as a general. In the Indus valley he left a trail of blood.
+- fuller | He wanted a conquest without blood, as far as he could.
+- lanefox | Look at Porus: he could be generous too, and it was good politics.
+! Mercy and massacre can both be true. Ask what the merciful cases have in common. Usually it paid.
+? al-susa | Were the Susa weddings a dream of unity? | y13-al
+- lanefox | No. He wasn’t after the brotherhood of man. He wanted the best recruits and loyal families.
+- cartledge | His own weddings were dynastic. He became Darius’ son-in-law.
+! Both of them say politics. So test the dream yourself: how many Macedonian women married Persian men?
+? al-death | What killed Alexander? | y13-al
+- lanefox | A fever, most likely malaria. The Journals make him sound like a drunk, and the men who wrote them hated him.
+- cartledge | We can’t be sure of much from those last days. After Hephaestion died he may never have been quite right.
+! There is no proof, so judge the sources and not the disease. Who gained by saying it was drink, and who gained by saying it was poison?
+
+# ===== YEAR 13: Ancient Greece =====
+= fields | N. Fields
+/ y13-id-greece | Mycenaean Citadels c. 1350–1200 BC
+: There is a core of truth in the myths. Mycenae was built to show who was boss, and the palaces fell for several reasons at once, not just one.
++ Use it for the citadel, and for the fall of the palaces. The Secret Cistern is his evidence that they saw trouble coming.
+" Mycenae was built for command and control.
+" the relatively sudden, extensive, and thorough eradication of Mycenaean palatial civilisation is likely to have been caused by a combination of factors.
+= nakassis | D. Nakassis
+/ y13-id-greece | Individuals and Society in Mycenaean Pylos
+: The palace didn’t run everything. The tablets only show what the palace scribes cared about, which was a small part of real life.
++ Use it for the limits of Linear B. The numbers are good: about 4,100 people are named in the tablets, out of perhaps 50,000.
+" The central problem with reading Mycenaean society straightforwardly from the texts is that it conflates the terminology of palatial administrators with reality.
+= bpowell | Barry B. Powell | B. B. Powell/Powell (2004)
+/ y13-id-greece | Homer (2004)
+: The Iliad was written down in the 8th century, soon after the Greeks got an alphabet. The world in it is mostly the poet’s own.
++ Use it for the date of Homer. Nestor’s Cup, from around 740, is the evidence.
+" Because Homer’s texts cannot predate the Greek alphabet, and because no object described in the Homeric poems postdates 700 bc
+= imorris | Ian Morris | Morris
+/ y13-id-greece | “The Use and Abuse of Homer” (1986)
+: Homer’s society is the 8th century, his own time. On hoplites he goes his own way as well: there was no hoplite revolution, because Greeks had always fought in a mass.
++ Use him against Finley on Homer. Use him against almost everybody on hoplites.
+" The balance of probability seems to be in favour of a consistent basis to the society of the poems derived from the eighth century.
+= andrewes | A. Andrewes
+/ y13-id-greece
+: The army at Troy might be based on the bands of settlers who went to Asia Minor after the Mycenaeans, in about the 11th century.
++ Use it as a third date for Homer’s world. Notice how careful he is: “it may be”.
+" an idealized version of some of those bands of colonists who settled the coast of Asia Minor in post-Mycenaean times.
+= hartog | F. Hartog
+/ y13-id-greece
+: The Greeks learned who they were, and who other people were, from the Odyssey.
++ Use it on Greek identity. The Cyclops has no assembly, no laws and no manners, so he is everything a Greek is not.
+" The Odyssey provided the basis of the Greeks’ vision of themselves and of others.
+= malkin | Irad Malkin
+/ y13-id-greece | The Returns of Odysseus (1998)
+: The Odyssey belongs to the 8th century, when Greeks were sailing west again. They used Odysseus to make sense of the strange places they found.
++ Use it against Finley, who said that there is no colonisation in Homer.
+= buckley | T. Buckley
+/ y13-id-greece | Aspects of Greek History 750–323 BC (1996)
+: Buckley likes several causes, not one. What explains tyranny in Corinth might not explain it anywhere else. He is also good at saying how far you can trust each source.
++ Use him for clear judgements on tyrants, Solon, Herodotus and the causes of wars. He is a textbook writer who sums up other people, so say whose argument it is when he tells you.
+" it cannot be proved that these same factors were the causes of tyranny in the other Greek cities.
+" his strengths, especially when compared with later writers, are such that his account of these events should be considered reasonably trustworthy.
+" Solon’s legal reforms were without doubt his greatest success.
+= hanson | Victor Davis Hanson | Hanson
+/ y13-id-greece
+: The polis starts with the family farm. Once each household owned its own land, it cared for the soil, the population grew, and you got a community of independent farmers.
++ Use it for the origins of the polis and the hoplite. Hesiod, a grumpy farmer with a lazy brother, is your evidence.
+= mlwest | M. L. West | M. L. West/West thinks
+/ y13-id-greece
+: Hesiod came before Homer.
++ Use it with care. If he is right, Hesiod’s farmers and greedy judges are some of the earliest evidence we have for the polis.
+= vanwees | Hans van Wees | van Wees
+/ y13-id-greece
+: The phalanx took more than a century to grow, and perhaps more than two. It got tighter and tighter over a very long time.
++ Use it for gradual change. Archilochus dropping his shield and running is a good reminder that not everyone stood in line.
+" slow change towards ever denser and more cohesive infantry formation.
+= snodgrass | A. M. Snodgrass
+/ y13-id-greece
+: Hoplite armour came in piece by piece between about 750 and 650. So it was too late to help the first tyrants. The tyrants made the phalanx, not the other way round.
++ Use it against a military cause for tyranny.
+" it was the tyrant in power who brought about the hoplite phalanx, and not vice versa.
+= dillongarland | Matthew Dillon and Lynda Garland | Dillon & Garland/Dillon & L. Garland
+/ y13-id-greece | Ancient Greece: Social and Historical Documents
+: Most Greeks saw themselves as members of their city first. Tyrants broke up the old rule of the nobles, but they were usually nobles themselves, and many were no worse than what came before.
++ Use them for colonies and tyrants. They nearly always give mixed motives, which is a safe place to end a paragraph.
+" Most colonies probably resulted from mixed motives.
+" Many of the tyrants were clearly no worse rulers than the aristocrats who had held power before them, and some were obviously better.
+= osborne | Robin Osborne | Osborne
+/ y13-id-greece | Greece in the Making 1200–479 BC
+: He likes to turn a story over. “Colonisation” is a Roman word, so he says migration. Solon’s stones didn’t record debts at all: they marked land where tenants owed a sixth of the crop.
++ Use him on Solon and on the Ionian Revolt. His idea makes Solon much more radical, because freeing the tenants means giving them the land.
+= hodkinson | Stephen Hodkinson
+/ y13-id-greece
+: Spartan land was not shared out equally. People could give it away and leave it to whoever they liked, so it ended up with fewer and fewer families. Plutarch’s neat equal lots are a late story.
++ Use it to explain why Sparta ran out of citizens. If you couldn’t pay your mess dues, you were out.
+= kraay | Colin Kraay
+/ y13-id-greece | Archaic and Classical Greek Coins
+: Coins came to Greece later than people used to think, from about 560.
++ Use it on Solon. If there were no coins in Athens in 594, then he can’t have reformed them, whatever Aristotle says.
+= kagan | Donald Kagan
+/ y13-id-greece
+: He stood up for the old view that Greeks had coins early, by about 625.
++ Use it to show that there is another side. Your notes think that he is defending the indefensible.
+= seaford | Richard Seaford
+/ y13-id-greece | Money and the Early Greek Mind (2004)
+: Money means more than coins.
++ Use it to explain how farmers in Solon’s Athens could owe so much before anybody had a coin to pay with.
+= ollier | François Ollier | Ollier
+/ y13-id-greece | quoted by Buckley
+: He gave us the phrase “Spartan mirage”: the perfect, unchanging Sparta that never quite existed.
++ Use it in the first paragraph of anything on Lycurgus. Then show a crack in the picture, such as the ivory and gold.
+
+? gr-homerworld | Which world does Homer show us? | y13-id-greece
+- finley | The Dark Age, in the 10th and 9th centuries.
+- imorris, bpowell, malkin | The 8th century, Homer’s own.
+- andrewes | Perhaps earlier: the settlers of the 11th century.
+! Use objects. The boar’s tusk helmet is Mycenaean, the iron is later, and the chariots are used like taxis. A good answer says that the poem is a mixture, and then says which layer matters most.
+? gr-hoplite | Was there a hoplite revolution? | y13-id-greece
+- cartledge, salmon | Yes, and quickly, between 700 and 675.
+- snodgrass, vanwees | No, it was slow, one piece of armour at a time.
+- imorris | There was nothing to change. Greeks had always fought in a mass.
+! Start with the shield. It has two grips and covers the man on your left, so does it need a phalanx? Everything turns on that.
+? gr-tyrants | Why did tyrants come to power? | y13-id-greece
+- cartledge, salmon | Hoplites were there in time to back them.
+- snodgrass, imorris | Not hoplites. They came too late, or there was no change at all.
+- buckley | It depends on the city. In Corinth it was new money shut out of power.
+- dillongarland | It was nobles against nobles, and wanting the job helped too.
+! Choose two cities and show that they are different. Corinth and Mytilene work well.
+? gr-colonies | Why did the Greeks go overseas? | y13-id-greece
+- buckley | Mostly hunger for land, and in a few places trade.
+- dillongarland | A mixture: land, trade, drought and trouble at home.
+- osborne | Drop the word “colony” first. It was people moving, over a long time.
+! Cyrene had to go, under threat of death. Massalia had bad farmland and a great position for trade. One example for each, and you have your mixture.
+? gr-solon | What did Solon do about debt? | y13-id-greece
+- osborne | There may have been no loans. He freed tenants from their landlords.
+- seaford, weber | There were real debts, even without coins.
+- kraay | There were no coins yet, so the story about his new coinage must be wrong.
+- kagan | There were coins that early.
+! Solon’s own poem about the stones is the best evidence, and he is hardly a neutral witness. Then compare Aristotle, who was writing more than 250 years later.
+? gr-sparta | Was Sparta always like that? | y13-id-greece
+- ollier, buckley | No. The perfect Sparta is a mirage, and the Spartans made it themselves.
+- apowell, hodkinson | No. The plain living came in around 550, and the equal land never really happened.
+! They all agree, so your job is to show it. Put Plutarch beside the Laconian pottery and ask which one was there at the time.
+= robertson | Noel Robertson
+/ y13-id-greece | on the Themistocles Decree
+: The stone from Troezen was carved about 300, long after Salamis, to remind people why Greek freedom needed a navy.
++ Use it on the evacuation of Athens. The decree and Herodotus don’t agree, so say which you trust.
+= mcmiller | Margaret Miller
+/ y13-id-greece | on Marathon
+: The Persians weren’t packing up when the Athenians charged. The commander’s fine tent was still there to be captured.
++ Use it for the missing cavalry. It is a small detail that knocks a hole in a popular theory.
+= raaflaub | Kurt Raaflaub
+/ y13-id-greece | on the date of Herodotus
+: Herodotus’ book was still new in 415, later than the usual date in the 420s.
++ Use it to ask what Herodotus’ first readers had just lived through: years of war between Athens and Sparta.
+= pgreen | Peter Green
+/ y13-id-greece
+: He calls them the Greco-Persian Wars, and they didn’t stop in 479.
++ Use it to put the Persian side back into the name.
+
+# ===== YEAR 13: Virgil =====
+= king | Katherine Callen King | K. C. King
+/ y13-vi | Ancient Epic (2009)
+: Aeneas is a new sort of hero. He has to live for the future, when dying would be easier. King sees the good in the Roman plan and the price of it too, and she thinks that Virgil leaves the hard questions for us.
++ She works for nearly any question. Her best line is on the death of Turnus. Test it with Pallas’ belt: Aeneas has a duty to Evander as well.
+" In the Aeneid, survival is psychically far more difficult than dying.
+" Instead, Virgil portrays her as an admirable woman worthy of Aeneas’ love.
+" Virgil has made it impossible, however, to feel happy about Aeneas’ choice.
+" not an enthusiastic Roman pietas, but a sanctimonious Roman fury
+= ross | David O. Ross | Ross
+/ y13-vi | Virgil’s Aeneid: A Reader’s Guide (2007)
+: Ross counts the bodies. Creusa, Dido and Camilla are all crushed by Roman destiny. Aeneas doesn’t grow, and when he fights his best he turns pietas inside out. There isn’t a final message.
++ Use him for the dark side of the poem. Test him with Book 6, where Anchises shows Aeneas what it is all for.
+" Virgil’s main purpose was to show precisely the crushing force of Roman destiny.
+" Aeneas’ aristeia is a study in pietas totally inverted, not just gone wrong but turned completely upside down, or inside out.
+" But Aeneas does not develop and change in the course of Virgil’s narrative
+" Dido doesn’t have a chance.
+/ y13-uw | Virgil’s Aeneid: A Reader’s Guide
+: Aeneas goes down for two reasons: to see his father, and to see Rome’s future. But he leaves by the ivory gate, the gate of false dreams, so what should we think of that parade?
++ Use it for the end of Book 6. It is the best small detail in the whole book, and nobody has solved it.
+" It is Anchises who is responsible for sending forth these false dreams, the whole parade we have just watched.
+= grebe | Sabine Grebe | Grebe
+/ y13-vi | “Augustus’ Divine Authority and Vergil’s Aeneid”
+: The Aeneid is propaganda, and very clever propaganda. It makes the rule of one man look right and god-given.
++ Use Jupiter’s prophecy in Book 1, the parade in Book 6 and the shield in Book 8. Then ask why the poem ends with a killing and not with a party.
+" a piece of propaganda, though a very sophisticated one
+= nmoore | Nicole Moore
+/ y13-vi | “Subversive Interpretation in the Commissioned Epic”
+: Virgil shows us both. Rome has noble ideals, and it does terrible things.
++ Use it to sit between Grebe and the critics who think that Virgil was against Augustus.
+" Virgil showed the paradox of the Roman empire, contrasting its noble ideals with its harsh reality.
+= williams | Williams
+/ y13-vi | quoted by Nicole Moore
+: Some scholars argue that the poem undermines Augustus, most of all at the end.
++ He is reporting what other people argue, so write “some scholars argue” and not “Williams believes”.
+" essentially subversive of the regime, especially in its ending
+= otis | Brooks Otis | Otis
+/ y13-vi | quoted by Fuhrer
+: Aeneas changes. After the Underworld he is a new and nearly divine sort of hero.
++ Use it for Book 6 as the turning point. Then test it with Book 10, where he kills people who beg for their lives.
+" rises above his original nature to a wholly new and quasi-divine heroism
+= heinze | Richard Heinze
+/ y13-vi | summed up by Fuhrer
+: Aeneas is a different man once he lands in Italy.
++ Use it with Otis, and be exact about where the change comes. For Heinze it is the landing.
+= carlsson | Gunnar Carlsson
+/ y13-vi | summed up by Fuhrer
+: Nothing changes until Book 6. After that a Homeric hero turns into a Stoic one.
++ Use it for the Stoic side of Aeneas: bearing things and keeping your feelings down.
+= sullivan | Francis Sullivan | Sullivan
+/ y13-vi | summed up by Fuhrer
+: The change comes in Book 8, with the sign from heaven.
++ Use it with the shield, when Aeneas lifts the future onto his shoulder.
+= burck | Erich Burck
+/ y13-vi | summed up by Fuhrer
+: Did Virgil want to show growth at all? Aeneas just meets each thing as it comes.
++ Use it with Ross, against the other four.
+= fuhrer | Therese Fuhrer | Fuhrer
+/ y13-vi | “Aeneas: A Study in Character Development”
+: She collects what everybody has said about whether Aeneas grows.
++ If you quote Otis, you found him in Fuhrer, so say so.
+= fcairns | Francis Cairns
+/ y13-vi | “Virgil’s Augustan Epic”
+: The whole poem is an Odyssey, with bits of the Iliad in it.
++ Most people split it down the middle, with an Odyssey in Books 1 to 6 and an Iliad in Books 7 to 12. He gives you a way to disagree.
+" unitary Odyssey with significant Iliadic episodes.
+
+? vi-propaganda | Is the Aeneid propaganda for Augustus? | y13-vi
+- grebe | Yes, and it is very well done.
+- nmoore, king | Not simply. It shows the ideals and the cost, and leaves us to judge.
+- williams | Some say that it works against Augustus, and the ending most of all.
+! Use one passage for each side. The shield in Book 8 is Augustus’ party piece, and the death of Turnus is not. Being paid for a poem and meaning every word of it are different things.
+? vi-change | Does Aeneas change? | y13-vi
+- otis, carlsson | Yes, in the Underworld.
+- heinze | Yes, when he lands in Italy.
+- sullivan | Yes, at the sign in Book 8.
+- ross, burck | No. The situations change, and he meets each one as it comes.
+! If four scholars can’t agree on when he changed, perhaps that is evidence for Ross. Test it with how he behaves in Book 2 and in Book 12. In both he is full of fury.
+? vi-dido | Who is to blame for Dido? | y13-vi
+- king | She broke her vow, but Virgil makes us pity her more than blame her.
+- ross | Destiny. She never had a chance.
+- toohey | Aeneas had to go, but it would be mean to take his side.
+! Look at what the gods do in Book 1. Venus sends Cupid to make her fall in love, and Dido never finds out. Then look at the city: the towers stop rising, and that is her job.
+? vi-turnus | Should Aeneas have killed Turnus? | y13-vi
+- king | It can be called an act of pietas, but Virgil won’t let us be happy about it, and it looks like fury.
+- ross | There is no message here about right and wrong.
+- nmoore | For some critics, Aeneas is the one who loses.
+- toohey | The old heroic impulse has beaten the man of pietas.
+! Anchises said to spare the defeated and war down the proud. Turnus is on his knees, so which one is he? Then the belt. Quote the words for his anger, because Virgil chose them carefully.
+? vi-creusa | Is Creusa’s death noble or pointless? | y13-vi
+- king | Noble. She is the perfect wife who gives everything up for Rome.
+- ross | Pointless. The mission starts with the loss of the woman he loved.
+! Notice who tells us that it is all right: Creusa does, as a ghost. Virgil has written her the lines. Compare Dido, who won’t say them.
+
+# ===== YEAR 13: Ovid =====
+= liveley | Genevieve Liveley
+/ y13-id-ovid | Ovid’s Metamorphoses: A Reader’s Guide (2011)
+: Look for Augustus behind the gods. Jupiter’s council is the Roman senate, and Minos is a tyrant with a familiar face. She also listens for the women, even when they have been turned into reeds.
++ Use her for politics and for gender. Be careful with Augustus: she says herself that it is “tempting” to read it that way, which isn’t the same as certain.
+" Ovid represents the council as a meeting of the Roman senate, with Jupiter as Augustus, adds a provocative political dimension to the entire episode.
+" it is tempting to read Ovid's representation of Minos as a repressive tyrant... as a commentary upon the authoritarian reputation of the emperor Augustus.
+" we may also hear in this sound a complaint from the nymph-turned-reed for her ill treatment at the hands of the god
+/ y13-uw | Ovid’s Metamorphoses: A Reader’s Guide
+: Ovid takes Virgil’s sad story of Orpheus and changes every bit of it, until it is nearly funny. In the story of Proserpina he lets women help each other.
++ Use her when you compare Ovid with Virgil. Choose one detail that he changed, and say what it does to the mood.
+" Ovid seems to challenge every detail of Virgil’s famous version of the Orpheus and Eurydice myth
+= fantham | Elaine Fantham
+/ y13-id-ovid | Ovid’s Metamorphoses (2004)
+: Ovid loves a puzzle about what is real. He also keeps thinking about Rome: his gods argue like lawyers, and Thebes starts in civil war just as Rome did.
++ Use her for Narcissus, Cadmus and Tiresias. She is good on what a Roman would have noticed.
+" With the five, Cadmus founds his new city, a counterpart of Rome in its genesis in civil war and association with Mars.
+" By a perversion of legal procedure, it is the arbiter who suffers a penalty.
+/ y13-uw | Ovid’s Metamorphoses
+: Before Virgil, Orpheus got his wife back. Virgil’s sad ending was so good that every poet after him had to use it.
++ Use it to show that myths change, and that one poet can change them for good.
+" challenged Ovid to offer a different emotional tonality
+= feldherr | Andrew Feldherr
+/ y13-id-ovid | Playing Gods (2010)
+: The poem keeps making us think about looking. Who is watching, who has been fooled, and who is telling the story? Apollo turns Daphne into praise for himself.
++ Use him for art and power: Arachne, Daphne, Daedalus. He can be hard to read, so use a short quote and explain it in your own words.
+" converting her into an instrument of praise, Apollo epicizes her story.
+" it is only when viewed from 'below' that the maker appears as a god.
+= sharrock | Alison Sharrock
+/ y13-id-ovid | Gender and Transformation (2018) and The Cambridge Companion to Ovid (2002)
+: Changing a woman’s shape doesn’t save her. Daphne is still pretty as a tree, and Io and Callisto are still themselves inside. What they lose is their voice.
++ Use her for any question on women. Callisto as a bear who can’t speak is the clearest case. Test her with Actaeon: he loses his voice too, and he is a man.
+" the changed woman is made to acknowledge her domination, by an act of para-speech that accentuates her loss of voice.
+" she continues to behave and think exactly like a deeply troubled and abused human woman.
+" masculinity always trumps femininity in the poem.
+= schiesaro | Alessandro Schiesaro
+/ y13-id-ovid | The Cambridge Companion to Ovid (2002)
+: In Ovid, myth runs straight into history with no gap between them. The Python is made, and then there are games.
++ Use it on how the poem is built, from the start of the world to Ovid’s own day.
+" without any clear-cut separation between human and mythical times
+= sbrown | Sarah Brown
+/ y13-id-ovid
+: Book 1 shows men’s violence against women as something that happens every day.
++ Use it for the pattern: Daphne, Io, Syrinx. Showing it isn’t the same as approving of it, so say which you think Ovid is doing.
+= jheath | John Heath
+/ y13-id-ovid | on Actaeon
+: Diana has read these stories as well. She has good reason to think that a man in the wood is a threat. Or perhaps Actaeon is the victim, like the innocent girls who go hunting.
++ He gives you both sides himself. Ovid says that it was bad luck and not a crime, so start there.
+= segal | Naomi Segal
+/ y13-id-ovid | on Echo
+: Echo can twist Narcissus’ words, but she is still passive and rather sad.
++ Use it with Tissol, who says the opposite about the same lines.
+= tissol | Garth Tissol
+/ y13-id-ovid | on Echo
+: Echo is creative. She takes his words and makes them hers, which is what Ovid does with other people’s stories.
++ Use it for women’s voices. Then ask what happens to her body.
+= wanderson | William Anderson
+/ y13-id-ovid | on Minerva’s tapestry
+: Minerva’s weaving is balanced, classical and full of lessons.
++ Set it beside Arachne’s, which has no centre, no order and a lot of badly behaved gods. Which one is more like Ovid’s poem?
+" the composition of the goddess' work is flawlessly Classical, perfectly centred, balanced, and framed, highly moral and didactic in content.
+
+? ov-augustus | Is Ovid getting at Augustus? | y13-id-ovid
+- liveley | It is tempting to see him in Jupiter and in Minos.
+- fantham, feldherr | Rome is always in the background: its law, its civil wars, its way of using stories.
+! Use the council of the gods in Book 1, because Ovid makes the comparison with the Palatine himself. Then weigh Minerva against Arachne. An artist who tells the truth about the gods gets punished.
+? ov-women | Is Ovid on the side of the women? | y13-id-ovid
+- sbrown | He shows how ordinary the violence is.
+- sharrock | The women lose their voices, and becoming a man is always a step up.
+- liveley | You can still hear them complain, even as reeds.
+! Ask who gets to speak. Give one woman who is silenced and one who manages to say something, like Io writing in the dust with her hoof.
+? ov-echo | Is Echo a victim or an artist? | y13-id-ovid
+- segal | A victim: clever, but passive.
+- tissol | An artist, like Ovid. She makes new things out of old words.
+- sharrock | Her punishment is what ancient women lived with: she can repeat, and she can’t begin.
+! Read the scene in the wood line by line. Find one reply of hers that means something different from what he said.
+
+# ===== YEAR 13: Aristophanes =====
+= mheath | Malcolm Heath | Malcolm Heath/Heath
+/ y13-id-aristophanes | Political Comedy in Aristophanes (1987)
+: Politics is what the jokes are made of. It doesn’t mean that Aristophanes was trying to change anything.
++ Use him to stop yourself writing “Aristophanes believes”. The test is Frogs, where the city gave him a crown for his advice.
+" Politics was the material of comedy.
+= gomme | A. W. Gomme
+/ y13-id-aristophanes | “Aristophanes and Politics” (1938)
+: He was a dramatist painting a picture, not a politician pushing a policy.
++ Use him with Heath. He said it first, and more simply.
+= halliwell | Stephen Halliwell
+/ y13-id-aristophanes
+: The festival gave poets a licence to be rude. So rude jokes are what a festival sounds like, and not what the poet really thought.
++ Use it on Kleon. The other side will say that Kleon took him to court, so Kleon, at least, wasn’t laughing.
+" the distinctive festival ethos and license for free speech
+= stecroix | G. E. M. de Ste. Croix | Ste. Croix
+/ y13-id-aristophanes | The Origins of the Peloponnesian War (1972)
+: Aristophanes had strong conservative views, he kept them for forty years, and the plays carry them.
++ Use him for the message in Horsemen, Akharnians and Frogs. The people who voted for the prizes weren’t conservatives, though, so why did they like it?
+" a man of very vigorous political views of a conservative
+= macdowell | Douglas MacDowell
+/ y13-id-aristophanes | Aristophanes and Athens (1995)
+: The plays give good advice and are funny at the same time. Wasps isn’t against the courts, it is against Kleon using old men for his own profit.
++ Use him for the serious side. He reads closely, so answer him with exact lines.
+" to give good advice to the Athenians while never ceasing to entertain them
+= henderson | Jeffrey Henderson
+/ y13-id-aristophanes | “The Dēmos and the Comic Competition” (1990)
+: Comic poets were the people’s thinkers. They took sides on purpose, and they picked their targets.
++ His evidence is strong: the crown for Frogs, Kleon’s court case, and who gets mocked and who doesn’t.
+" the social, moral and political sentiments of contemporary upperclass conservatives
+= connor | W. R. Connor
+/ y13-id-aristophanes | The New Politicians of Fifth-Century Athens (1971)
+: Kleon was a new kind of politician. He dropped his rich friends and said that the people were his friend.
++ Use it on Paphlagon in Horsemen, who tells Demos that he loves him.
+= sommerstein | Alan Sommerstein
+/ y13-id-aristophanes | Aristophanes: Knights (1981)
+: Horsemen goes for Kleon, and also for the whole way of leading that he stood for.
++ Use the Sausage-seller. The joke is that only somebody worse can beat Kleon.
+" a violent attack on Cleon, but also on the whole style of political leadership
+= rosen | Ralph Rosen
+/ y13-id-aristophanes | Old Comedy and the Iambographic Tradition (1988)
+: The feud with Kleon might be an act. Insulting a famous man by name was simply what this kind of poetry did.
++ Use it with Halliwell. Then bring in the court case over Babylonians.
+= forrest | W. G. Forrest
+/ y13-id-aristophanes | on Akharnians (1963)
+: Dikaiopolis’ big speech is a parody of Euripides, so don’t take it seriously.
++ Use it to discuss how tragedy gets borrowed. MacDowell counted the lines and found only a few.
+" the speech is parody from start to finish
+= foley | Helene Foley
+/ y13-id-aristophanes | “The ‘Female Intruder’ Reconsidered” (1982)
+: Women come out into public in these plays to save the household. They aren’t trying to pull the city down.
++ Use it for Lysistrata, who goes home when the job is done.
+= dmlewis | D. M. Lewis | Lewis
+/ y13-id-aristophanes | “Who Was Lysistrata?” (1955)
+: The real priestess of Athena in 411 was called Lysimache. That sounds very like Lysistrata, and she takes over Athena’s own temple hill.
++ Use it to show that the play was close to real life. It depends on the audience making the link.
+= mcclure | Laura McClure
+/ y13-id-aristophanes | “Courtesans Reconsidered” (2015)
+: By the end of the century people were thinking about women and the home more. The war had killed so many men that marriage was a worry.
++ Use it for the date. Lysistrata was put on in 411, two years after the disaster in Sicily.
+= taaffe | Lauren Taaffe
+/ y13-id-aristophanes | Aristophanes and Women (1993)
+: Every woman on that stage was a man in a costume, and he was playing to men.
++ Use it whenever somebody calls Lysistrata a feminist play.
+= vickers | Michael Vickers | Vickers
+/ y13-id-aristophanes | “Alcibiades on Stage: Aristophanes’ Birds” (1989)
+: Birds is a code. Peisetairos is Alkibiades, and Cloudcuckooland is the dream of an empire in the west.
++ Use the date, 414, with the fleet away in Sicily. Then ask why the play never says so.
+/ y13-id-pots
+: We think too highly of clay pots. They were cheap copies of metal ones, and it was later collectors who made them into art.
++ Use it for the limits of the whole topic. If pots were cheap, then they tell you about ordinary people’s taste, and that isn’t a bad thing to know.
+" established the foundation for the prestigious black-figure style of the sixth century
+= dunbar | Nan Dunbar
+/ y13-id-aristophanes | Aristophanes: Birds (1995)
+: Birds is a fantasy. There are a few topical jokes and no code.
++ Use her against Vickers. Most recent editors are on her side.
+= ehrenberg | Victor Ehrenberg
+/ y13-id-aristophanes | The People of Aristophanes (1951)
+: The plays show us real Athenian life: farmers, traders, slaves and women. They exaggerate, but you can trust the picture.
++ Use it for daily life, prices, food and work. For opinions you need more care, because the poet was trying to win a prize.
+= konstan | David Konstan
+/ y13-id-aristophanes | “The Greek Polis and its Negations” (1997)
+: Cloudcuckooland keeps changing. First it has no laws, then everything is upside down, then it has a leader’s laws, and in the end it has a tyrant.
++ Use it for the rise of Peisetairos. Find one scene for each stage.
+" fabulous territory
+= edmunds | Lowell Edmunds
+/ y13-id-aristophanes | Cleon, Knights, and Aristophanes’ Politics (1987)
+: Don’t look for his view on each policy. Look for his idea of a good city and a good people, which stays the same.
++ Use it for the end of Horsemen, when Demos is boiled young again.
+" something like a consistent political ideal
+= goldhill | Simon Goldhill
+/ y13-id-aristophanes
+: There is no single message. Everybody who watches has to answer the question again.
++ Use it to finish an essay, but only after you have given an answer of your own.
+" a question replayed with every audience member's or reader's engagement
+= platter | Charles Platter
+/ y13-id-aristophanes
+: The plays put voices and ideas in a ring together, and nobody is declared the winner.
++ Use the contest in Frogs. Dionysos can’t make up his mind either.
+" the nexus of conflicting forces
+
+= dover | K. J. Dover | Dover
+/ y13-id-aristophanes | on Frogs
+: Xanthias in Frogs is something new. He is a slave with a big part, and he is cleverer than his master.
++ Use it for slaves and masters. The date matters: slaves who had rowed at Arginousai had just been set free. MacDowell thinks that other slaves in the plays are just as important.
+" a new kind of slave role
+
+? ari-slave | Is Xanthias a new kind of slave? | y13-id-aristophanes
+- dover | Yes. Nobody had given a slave a part like this.
+- macdowell | No. Other slaves in Aristophanes matter just as much.
+! Use the whipping scene, where he gets his master beaten. Then say what an audience full of slave owners was laughing at.
+? ari-serious | Was Aristophanes serious? | y13-id-aristophanes
+- mheath, gomme, halliwell | No. Politics was his material, and the festival let him be rude about it.
+- stecroix, macdowell, henderson | Yes. The plays carry real advice, and he always aims at the same people.
+- edmunds, goldhill, platter | Something in between: an ideal and not a policy, or an argument that nobody wins.
+! It isn’t enough to line them up. Take one passage, like the parabasis of Frogs, and make two of them explain it. Then say who does it better.
+? ari-akh | Is Dikaiopolis’ speech a joke? | y13-id-aristophanes
+- forrest | Yes. It is a parody of Euripides from start to finish.
+- macdowell | No. Only a few lines can be shown to come from Euripides.
+! He says that even comedy knows what is right. That line helps MacDowell. The rags that he is wearing when he says it help Forrest.
+? ari-kleon | Was the feud with Kleon real? | y13-id-aristophanes
+- rosen, halliwell | Perhaps not. Insulting a big name was part of the job.
+- connor, sommerstein | The attack is on a real new style of politics.
+- macdowell, henderson | It is real. Kleon used the jurors, and he took the poet to court.
+! Put Thucydides beside the plays. He disliked Kleon as well, so ask whether you have two witnesses or two enemies.
+? ari-birds | Is Birds about Alkibiades and Sicily? | y13-id-aristophanes
+- vickers | Yes. It is an allegory all the way through.
+- dunbar | No. It is a fantasy.
+- konstan | It is about cities: how an escape turns into a tyranny.
+! Konstan lets you talk about power without needing the code. That is often the safest road to Excellence, because every step comes from the text.
+? ari-women | Are the plays on the side of women? | y13-id-aristophanes
+- foley | The women defend the household that the men are ruining.
+- dmlewis, mcclure | The play touches real women and real worries in 411.
+- taaffe | They are men dressed up, playing to men.
+! Use the wool speech in Lysistrata, where she explains politics as housework. Is that respect or a joke? It can be both.
+? ari-evidence | Can we use comedy as evidence for Athens? | y13-id-aristophanes
+- ehrenberg | Yes. It gives a fair picture of everyday life.
+- cartledge | With great care. We have lost the music, the costumes and most of the plays.
+! Sort your claims. The price of fish is one thing, and what Kleon was like is another.
+
+# ===== YEAR 13: Plato =====
+= holbo | John Holbo
+/ y13-id-plato | Reason and Persuasion (4th ed., 2015)
+: Plato’s arguments are proofs and fights at the same time. Holbo doesn’t trust the neat story of an early, middle and late Plato, and he keeps asking whether Socrates’ method does any good. He also sticks up for Plato: Plato knew very well that people aren’t reasonable.
++ He is your main scholar for the whole unit. Use his pictures (circles and straight lines, the bees, Zeus’ answer key), and then say what the picture leaves out.
+" Coherence is not truth.
+" a powerful rhetorical tool
+= vlastos | Gregory Vlastos
+/ y13-id-plato | Socrates: Ironist and Moral Philosopher (1991), summed up by Holbo
+: The early dialogues give us the real Socrates, or close to it. Later, Plato starts to speak for himself.
++ Use it on Euthyphro, an early dialogue. He is only summed up here, so don’t put his view in quotation marks.
+= kahn | Charles H. Kahn
+/ y13-id-plato | Plato and the Socratic Dialogue (1998), summed up by Holbo
+: We can know very little about the real Socrates. Other people wrote Socratic dialogues too, and nearly all of them are lost.
++ Use it against Vlastos. One writer’s Socrates isn’t the same thing as Socrates.
+= cooper | John M. Cooper
+/ y13-id-plato | introduction to Plato: Complete Works (1997), summed up by Holbo
+: He doubts the standard story about early, middle and late dialogues.
++ Use it in a sentence, when you say which Plato you are talking about.
+= haidt | Jonathan Haidt
+/ y13-id-plato | quoted by Holbo
+: We feel first and find reasons afterwards. Plato got people wrong when he put reason in charge.
++ Use it on Anytus in Meno, who hates sophists and has never met one. Then use Holbo’s answer: Plato wrote Anytus, so he knew.
+" the assumed psychology is just plain wrong
+= annas | Julia Annas
+/ y13-id-plato | quoted by Holbo
+: Cephalus is too comfortable. He follows the rules without thinking, and once somebody shakes him there is nothing underneath.
++ Use it for the opening of Republic. Thrasymachus walks into the gap that Cephalus leaves.
+" nothing but a racket
+= pappas | Nickolas Pappas
+/ y13-id-plato | quoted by Holbo
+: Cephalus does what his society does, and he can’t tell you why.
++ Use it with Annas, and then let Holbo defend the old man.
+" a bourgeois philistine
+= klein | Jacob Klein | Jacob Klein/Klein
+/ y13-id-plato | quoted by Holbo
+: You can’t even define a bee without knowing how the whole hive works. So of course virtue is hard.
++ Use it on Meno’s swarm of virtues.
+" agreement on the structure of the entire universe
+= waley | Arthur Waley
+/ y13-id-plato | summed up by Holbo
+: Around 400 BCE people moved from keeping the gods happy to looking after each other.
++ Use it for the end of Euthyphro, when holiness turns into trading with the gods.
+= greene | Joshua Greene
+/ y13-id-plato | summed up by Holbo
+: Hurting somebody with your own hands sets off an alarm in your head. That is why people will flip a switch but won’t push a man.
++ Use it to discuss how far feelings should guide us. Euthyphro doesn’t seem to have heard an alarm at all.
+= graeber | David Graeber
+/ y13-id-plato | summed up by Holbo
+: Call something a debt and you can make bullying sound moral.
++ Use it on Cephalus, who thinks that justice is paying what you owe.
+= taleb | Nassim Taleb
+/ y13-id-plato | summed up by Holbo
+: We like neat shapes too much, and real life isn’t neat. You also can’t predict an invention without nearly inventing it.
++ Use the second idea on Meno’s paradox: how can you look for something you don’t know?
+" we seem naturally inclined to Platonify.
+= wittgenstein | Ludwig Wittgenstein | Wittgenstein
+/ y13-id-plato | summed up by Holbo
+: Some words don’t have one definition. The things they cover just look alike, as a family does.
++ Use it against the whole search for a definition. If he is right, Socrates is asking the wrong question.
+= mills | C. Wright Mills
+/ y13-id-plato | quoted by Holbo
+: Some of your private troubles are public problems.
++ Use it for the step from Meno (how do I get ahead?) to Republic (what is a good city?).
+" cannot be solved merely as troubles, but must be understood in terms of public issues
+= sumner | William Graham Sumner | Sumner
+/ y13-id-plato | Folkways (1906), quoted by Holbo
+: Loving your own group and hating the others grow up together.
++ Use it on Polemarchus: help your friends and harm your enemies.
+" all grow together
+= schmitt | Carl Schmitt
+/ y13-id-plato | summed up by Holbo
+: Politics is friends and enemies, and there is no neutral judge.
++ Use it to show where Polemarchus’ idea ends up. Holbo thinks that the road leads to Thrasymachus.
+= morgenthau | Hans Morgenthau
+/ y13-id-plato | summed up by Holbo
+: A theory of politics is like a painted portrait. It shows what matters and leaves out the warts.
++ Use it on Thrasymachus’ perfect ruler, who never makes a mistake. Notice the slide from how rulers act to how they should act.
+
+? pl-socrates | Can we know the real Socrates? | y13-id-plato
+- vlastos | Mostly, yes. The early dialogues show us his philosophy.
+- kahn, cooper | Hardly. We have one great writer’s version, and the neat order of the dialogues is doubtful.
+- holbo | The truth is somewhere in between, and a tidy story isn’t always a true one.
+! One sentence near the start is enough: say that you mean Plato’s Socrates. If the question is about Socrates himself, bring in Aristophanes and Xenophon.
+? pl-reason | Does reason run our lives? | y13-id-plato
+- haidt | No. Feeling comes first, and reason makes excuses for it.
+- greene | Feelings set off an alarm before we have thought.
+- holbo | Plato knew that. He wrote Meno and Anytus.
+! Use Anytus. He is angry before he has a reason, so he proves Haidt right, and Plato is the one who wrote him. That is a neat place to finish.
+? pl-cephalus | Is Cephalus a good man or an empty one? | y13-id-plato
+- annas, pappas | Empty. He keeps the rules and can’t say why.
+- holbo | Don’t be so quick. Looking ordinary doesn’t mean that you are simple.
+! He leaves to go and make a sacrifice. Is that wisdom, or running away? Plato lets you decide, so decide.
+? pl-define | Do we need a definition before we can be good? | y13-id-plato
+- wittgenstein | No. Family likeness is enough for many words.
+- klein | A real definition needs far more than Socrates lets on: the whole hive.
+- holbo | Nobody opens a dictionary in a family crisis. But examples stop working when people disagree.
+! Try it on Euthyphro. He is sure, he has no definition, and he is taking his father to court.
+
+# ===== YEAR 13: Medusa, the Odyssey through Time =====
+= furtwangler | Adolf Furtwängler
+/ y13-me
+: Medusa in art goes through three stages: monster, something in between, and beauty.
++ Use it as the frame for your vases. Then look for one that doesn’t fit its date, because three neat stages are a bit too neat.
+= woodford | Susan Woodford
+/ y13-me
+: Female monsters were tidied up and made prettier to suit people’s taste.
++ Use it with a vase from after the 5th century. Ask whose taste it was, and what happens to a monster when she is made pretty.
+" aesthetically improved to suit the sensibilities
+= garciamolina | Eduardo García-Molina
+/ y13-ot | interview with Newswise (2026)
+: Nolan explains the gods as nature or as something in the mind. Xenia becomes “Zeus’ Law”. In Homer it is the gods who stop the killing at the end, and in the film nobody does.
++ Use him to compare the film with Homer, scene by scene. It is an interview, so he is giving quick opinions.
+" Nolan calls it 'Zeus' Law' instead of using the Greek, framing it as a sort of Greek Ten Commandments.
+= ewilson | Emily Wilson | Emily Wilson
+/ y13-ot | interview with NPR’s Fresh Air (29 July 2026)
+: The film’s Odysseus is anxious and never very clever. He doesn’t seem to want anything, not even food. She would have liked more of the gods.
++ She translated the poem, so she knows what has gone. Test her with the lotus and Calypso scenes: could guilt be Nolan’s version of wanting to go home?
+" I would have liked a little bit more of the divine.
+" who is not required to be smart, instead he's just constantly troubled by anxiety about his role in the Trojan Horse and the Trojan War.
+= kovacs | George Kovacs
+/ y13-ot | Classics and Comics (2011)
+: The Infinite Horizon follows Homer without copying him. The suitors become men who are after water.
++ Use it for how a comic can keep the shape of a story and change everything in it.
+" The analogy is preserved but never slavishly so
+= cwmarshall | C. W. Marshall | C. W. Marshall/Marshall
+/ y13-ot | introduction to Classics and Comics (2011), with George Kovacs
+: Reception studies looks at what later people do with Greece and Rome, or with their idea of Greece and Rome.
++ Use it in your introduction to say what you are doing. The second half of the quote is the useful half.
+" looks at the place of Greece and Rome and at times at the idea of Greece and Rome in later cultures.
+
+? ot-gods | What happened to the gods in Nolan’s Odyssey? | y13-ot
+- garciamolina | They can be explained as nature and as people’s minds.
+- ewilson | She missed them. A little more of the divine would have helped.
+! García-Molina tells you what was done, and Wilson tells you what it cost. Test both on one scene: who stops the fighting at the end?
+
+# ===== YEAR 13: the Underworld =====
+= edmonds | R. G. Edmonds | Edmonds
+/ y13-uw | “A Path Neither Simple Nor Single” (2021) and Myths of the Underworld Journey (2004)
+: Writers use the afterlife to think with. In Homer most of the dead go on much as they were, and the fluttering, witless ones are the exception. A dull Hades makes glory matter more.
++ Use him for why a writer made his underworld that way. Aristophanes’ Hades is an Athenian house with a grumpy porter, so what is he saying about Athens?
+" the afterlife is used to think with
+" a powerful motivation
+= liapis | V. Liapis
+/ y13-uw | “The Somatics of the Greek Dead” (2021)
+: The dead are an image without a body. But Homer isn’t consistent, because Patroclus’ ghost talks just as if he were alive.
++ Use Achilles trying to hug the ghost in Iliad 23. His arms close on smoke.
+" Patroclus’ spectre speaks as if he is still possessed of the identity, agency and substance of the living person he once was.
+= chalklen | R. M. L. Chalklen
+/ y13-uw | The Trip of a Lifetime (MA thesis, Massey University, 2019)
+: Not every ghost drinks the blood in Odyssey 11. Homer may have mixed an old idea of the dead with a newer one. Punishment for ordinary people comes later.
++ Use it for change over time. This is a New Zealand thesis, so it is a master’s student arguing with the big names, and you can too.
+" not all of the shades with whom Odysseus converses are said to drink the blood
+" mentions a place of afterlife punishment for ordinary mortals
+= eliade | Mircea Eliade | M. Eliade/Eliade
+/ y13-uw | quoted by Edmonds
+: Going down to Hades is like dying and coming back as somebody new.
++ Use it for Aeneas and for Dante. Then test it with Orpheus, who comes back with nothing.
+" Descending into Hades means to undergo ‘initiatory death’, the experience of which can establish a new mode of being.
+= bernabe | Alberto Bernabé | A. Bernabé/Bernabé
+/ y13-uw | “Judges in Hades from Homer to Plato” (2021)
+: Judges of the dead were not a common Greek belief. Plato makes them sound older than they are.
++ Use it on Plato’s myths. Ask what Plato gets out of saying that it is an old story.
+" everything seems to suggest that underworld judges and trials were not a widespread Greek tradition
+= cookherzman | W. Cook and R. Herzman | Cook & R. Herzman/Cook & Herzman
+/ y13-uw | Dante’s Divine Comedy (2001)
+: Dante takes his map from Virgil, and then changes the people on it. His hell is a map of sin. His Ulysses is the opposite of Aeneas.
++ Use them for Dante beside Virgil. Dido is a good test: Virgil pities her, and Dante puts her with the lustful.
+" Much of Dante’s geography is taken from Virgil. So is the sense that one gets the kind of afterlife one deserves.
+" a moral geography as well as a physical one, reflecting the nature of the sin
+= rohde | Erwin Rohde | E. Rohde/Rohde
+/ y13-uw | Psyche (1925)
+: He hated Dante’s hell, but he admitted that some of it comes from the Greeks.
++ Use it for the link between Greek and Christian ideas of punishment.
+" such dark fancies of the Christian Hell are in part derived from Greek sources
+
+? uw-dead | What are Homer’s dead like? | y13-uw
+- edmonds | Mostly like themselves. The witless ones are the exception.
+- chalklen | A mixture: an old idea of witless dead, and a newer and livelier one.
+- liapis | An image without a body, and Homer isn’t consistent about it.
+! Use three ghosts: Anticleia, Achilles and Patroclus. If your answer fits all three you are doing well.
+? uw-judges | Were you judged when you died? | y13-uw
+- bernabe | Not usually. It wasn’t a common Greek belief.
+- chalklen | Not in Homer or Hesiod. Tantalus and Sisyphus are special cases.
+- edmonds | Writers bring in punishments when they want to say something about justice.
+! Go in order: Homer, the Mysteries, Plato, Virgil, Dante. The judging gets stricter, and the reasons for it change.
+? uw-orpheus | What does Ovid do to Virgil’s Orpheus? | y13-uw
+- fantham | Virgil’s sad ending was so famous that Ovid had to find a new mood.
+- liveley | He takes on every detail, and turns tragedy into something close to comedy.
+! Compare what Eurydice says when Orpheus looks back. In Virgil she gives a speech, and in Ovid she can’t think of a complaint.
+
+# ===== YEAR 13: Roman art and architecture (the pages give these views in summary) =====
+= brendel | O. J. Brendel
+/ y13-ra | Prolegomena to the Study of Roman Art (1979)
+: There isn’t one Roman style. Romans used several at once, and the mixture is what makes it Roman.
++ Use it for any building with Greek columns stuck on Roman concrete.
+= holscher | Tonio Hölscher | T. Hölscher/Hölscher
+/ y13-ra | The Language of Images in Roman Art (2004)
+: Romans used Greek styles like words in a language. They picked the one that suited the subject.
++ Use it to explain why one monument can have two styles. It wasn’t a mistake.
+= wickhoff | Franz Wickhoff | F. Wickhoff/Wickhoff
+/ y13-ra | Roman Art (1900)
+: The panels on the Arch of Titus are the best of a truly Roman style, full of light, space and air.
++ Use it against anybody who says that Romans only copied Greeks.
+= fabre | G. Fabre, J.-L. Fiches and J.-L. Paillet | Fabre
+/ y13-ra | L’aqueduc de Nîmes et le Pont du Gard (1991)
+: The Pont du Gard was built in the middle of the 1st century CE. It isn’t Agrippa’s.
++ Use it for the date. It comes from digging up the whole aqueduct, which beats guessing from style.
+= zanker | Paul Zanker | Zanker
+/ y13-ra | The Power of Images in the Age of Augustus (1988)
+: Augustus swapped the lined, emotional faces of the Republic for a calm one that never got old. The face said order.
++ Use it for the Prima Porta statue. He was over 70 when he died, and he never looked it.
+/ y13-id-pompeii | Pompeii: Public and Private Life (1998)
+: Owners of small houses wanted a villa, so they squeezed in as many bits of one as they could. The House of the Faun did it on the grand scale, like a king’s palace.
++ Use it on Octavius Quartio’s garden. Then let John Clarke answer him.
+= rehak | P. Rehak
+/ y13-ra | “Aeneas or Numa?”, Art Bulletin (2001)
+: The bearded man on the Ara Pacis is Numa, not Aeneas. A king of peace on one side then matches a founder of war on the other.
++ Use it on the Ara Pacis. It fits an altar of peace very well.
+= cbrose | C. B. Rose
+/ y13-ra | “‘Princes’ and Barbarians on the Ara Pacis” (1990)
+: The children in foreign clothes are princes from the East and from Gaul.
++ Use it to say that Augustus’ peace was meant to cover the whole empire. A foreign prince in Rome could also be a hostage.
+= kleiner | Diana Kleiner | Kleiner
+/ y13-ra | “The Great Friezes of the Ara Pacis Augustae” (1978) and Roman Sculpture (1992)
+: The models are Greek, but the children and families belong to Augustus’ plans. Later, Philip’s portrait shows an experienced soldier, after a boy emperor.
++ Use her when you compare two portraits. Say what each man needed people to believe.
+= pjedavies | Penelope Davies | P. J. E. Davies/Davies
+/ y13-ra | “The Politics of Perpetuation” (1997)
+: Trajan’s Column makes you walk round it, as mourners walked round a tomb. It keeps him alive in your memory.
++ Use it for how a building moves people. His ashes were in the base, and that is her best evidence.
+= veyne | Paul Veyne | Veyne
+/ y13-ra | on Trajan’s Column (1988)
+: Nobody could follow the story up there, and it didn’t matter. It was a show of glory.
++ Use it against Davies. Stand at the bottom and count how many turns you can read.
+/ y13-id-pompeii | on the Villa of the Mysteries
+: The frieze is a wedding, not a secret rite. A rich girl gets married, and Dionysus gives the pictures their style.
++ Use it against Maiuri. Look for a bride, and you will find her having her hair done.
+= elsner | J. Elsner
+/ y13-ra | “From the Culture of Spolia to the Cult of Relics” (2000)
+: Reusing old sculpture was a choice. Old and new talk to each other.
++ Use it for the Arch of Constantine, where he borrows Trajan, Hadrian and Marcus Aurelius.
+= kitzinger | E. Kitzinger
+/ y13-ra | Byzantine Art in the Making (1977)
+: The old reliefs and the new frieze clash badly. But the new style isn’t only bad carving, because it comes from another tradition with rules of its own.
++ Use it for the stiff little figures lined up beside the emperor.
+= amygros | R. Amy and P. Gros | Amy & P. Gros/Amy & Gros
+/ y13-ra | La Maison Carrée de Nîmes (1979)
+: The carving is so like the new buildings in Rome that the craftsmen must have known them.
++ Use it for how Rome’s style got to Gaul.
+= jcanderson | J. C. Anderson Jr. | J. C. Anderson/Anderson
+/ y13-ra | “Anachronism in the Roman Architecture of Gaul” (2001)
+: The Maison Carrée we see is a 2nd century building.
++ Use it to show that a date is an argument. He works from the measurements, and the others work from the carving.
+= wilsonjones | Mark Wilson Jones | M. Wilson Jones/Wilson Jones
+/ y13-ra | Principles of Roman Architecture (2000)
+: The Pantheon’s porch doesn’t fit its drum because they planned for taller columns, and couldn’t get them.
++ Use it for the awkward join. It is nice to know that the Romans had delivery problems too.
+= macdonald | William L. MacDonald | W. L. MacDonald
+/ y13-ra | The Pantheon (1976), and Hadrian’s Villa and Its Legacy (1995) with J. A. Pinto
+: The Pantheon is a picture of the Roman world, with the gods, the emperor and the empire in one space. Hadrian’s Villa isn’t a pile of holiday souvenirs. It is new architecture full of memories.
++ Use it for what a building means. Keep it tied to something you can see, like the light from the oculus moving round the dome.
+= hetland | L. M. Hetland
+/ y13-ra | “Dating the Pantheon” (2007)
+: Many of the stamped bricks fit a start in about 114 CE, under Trajan.
++ Use it when you call the Pantheon “Hadrian’s”. A brick stamp is hard evidence.
+= lyttelton | M. Lyttelton
+/ y13-ra | Baroque Architecture in Classical Antiquity (1974)
+: These buildings break the classical rules on purpose, to be dramatic.
++ Use it to show that breaking a rule can be a skill. “Baroque” is a later word, so say that it is a comparison.
+= mattingly | D. J. Mattingly
+/ y13-ra | Imperialism, Power, and Identity (2011)
+: People in Africa didn’t just copy Rome. Rich families mixed Latin, Punic and Roman things to get ahead.
++ Use it for art in the provinces. It is a good answer to the word “Romanisation”.
+= hopkinsbeard | Keith Hopkins and Mary Beard | Hopkins & M. Beard/Hopkins & Beard
+/ y13-ra | The Colosseum (2005)
+: The arena was where the emperor met his people, so it was politics. And many of the famous facts about it are guesses.
++ Use it for limits. If you quote the number of animals killed, say who counted them.
+= welch | Katherine Welch | K. Welch/Welch
+/ y13-ra | The Roman Amphitheatre (2007)
+: The Colosseum was an answer to Nero. Strong Roman arches and proper Greek columns made the Flavians look respectable.
++ Use it with the site: they built it where Nero’s private lake had been.
+= yegul | Fikret Yegül | F. Yegül/Yegül
+/ y13-ra | Baths and Bathing in Classical Antiquity (1992)
+: Going to the baths was a way of being Roman, all over the empire.
++ Use it with Seneca, who lived above one and hated the noise.
+= flower | Harriet Flower | H. I. Flower/Flower
+/ y13-ra | Ancestor Masks and Aristocratic Power in Roman Culture (1996)
+: Wax masks of ancestors were for politics. They told voters what a grand family you had.
++ Use it for the Republic’s wrinkly portraits. Polybius describes the masks at a funeral.
+= nodelman | S. Nodelman
+/ y13-ra | “How to Read a Roman Portrait” (1975)
+: A portrait is a set of signs. The wrinkles say “I am experienced and serious”, not only “I am old”.
++ Use it feature by feature: brow, mouth, hair. Say what each one tells a voter.
+= rrrsmith | R. R. R. Smith
+/ y13-ra | on imperial portraits (1985)
+: You can’t read an emperor’s soul in his portrait. It tells you what sort of ruler he wanted to look like.
++ Use it whenever you feel like writing that Caracalla “looks angry because he was”.
+= dunbabin | Katherine Dunbabin | Dunbabin
+/ y13-id-pompeii | Mosaics of the Greek and Roman World (1999)
+: The small, fine picture panels came from special workshops, some of them Greek, and people collected them like paintings. A real portrait in mosaic is very rare.
++ Use her for the Faun, for Dioscurides, and for the portrait of a woman.
+/ y13-ra | Mosaics of the Greek and Roman World (1999)
+: The finest mosaic panels were luxury goods. They could be made in one place, moved, and set in another floor.
++ Use it for who paid and who was meant to notice.
+
+? ra-copy | Did the Romans just copy the Greeks? | y13-ra
+- wickhoff | No. They made a style of their own.
+- brendel | No. They mixed styles, and the mixture is Roman.
+- holscher | They used Greek styles as a language to say Roman things.
+! Point at something. Greek columns on the Colosseum hold up nothing at all, so ask what they are there to say.
+? ra-arapacis | Who is the bearded man on the Ara Pacis? | y13-ra
+- rehak | Numa, the peaceful king.
+! The page gives the older view too, that he is Aeneas. Use what you can see, the pig and the altar, and then say what the choice does to the meaning. With Aeneas it is about family, and with Numa it is about peace.
+? ra-column | Was anybody meant to read Trajan’s Column? | y13-ra
+- pjedavies | Yes, in a way. It makes you walk round it and remember him.
+- veyne | No. It is there to show glory, whether you can follow it or not.
+! Both can live with the fact that you can’t see the top. Your best evidence is where it stood, with buildings close round it.
+? ra-constantine | Is Constantine’s Arch a decline or a choice? | y13-ra
+- elsner | A choice. The old pieces mean something in their new place.
+- kitzinger | A clash of two traditions, and more than a loss of skill.
+! Compare a round panel with the frieze right under it. Say what the frieze does well: you always know who the emperor is.
+? ra-maison | How old is the Maison Carrée? | y13-ra
+- amygros | It belongs with Augustus’ new buildings in Rome.
+- jcanderson | It is from the 2nd century CE.
+! One side works from carving, the other from proportions. In an essay, give the usual date and add one sentence of doubt.
+? ra-pantheon | Whose Pantheon is it? | y13-ra
+- hetland | It was probably started under Trajan. Look at the bricks.
+- macdonald | It is a picture of Hadrian’s world, all in one space.
+- wilsonjones | It is a change of plan. The columns didn’t come.
+! The name on the front is Agrippa, so three men are in the running. A building can have more than one author.
+? ra-portraits | Do Roman portraits show us the real person? | y13-ra
+- nodelman, flower | They show a man fit for office. Wrinkles are votes.
+- rrrsmith, zanker | They show the ruler that he wants you to see.
+- kleiner | They can catch a passing mood, as Philip’s does.
+! Two portraits are better than one. Put an old Republican beside Augustus and ask what changed: the men, or the message.
+
+# ===== YEAR 13: Greek vases (Stupid Pots) =====
+= boardman | John Boardman
+/ y13-id-pots | The History of Greek Vases
+: Boardman doesn’t like big claims. Signatures weren’t adverts, the Niobid Painter didn’t give us real depth, and Achilles and Penthesilea aren’t looking into each other’s eyes. But he does think that the Pioneers knew they were doing more than a craft.
++ Use him to test somebody else’s big idea. Look at the vase for yourself after you have read him, because he usually tells you exactly where to look.
+" It is certainly nothing to do with advertisement in the modern sense, with the solitary possible exception of Nikosthenes
+" This did not, as one might have supposed, introduce a sense of depth or anything like perspective; the figures are all the same size
+" Many have decided that the moment of his falling in love with her is shown by the way their eyes meet - but they do not meet.
+= buschor | Ernst Buschor
+/ y13-id-pots | Greek Vase-Painting
+: Buschor writes about vases as great art that rises and falls. He sees pride in the Little Masters’ signatures, passion in Penthesilea, and a weakening by the end of the 5th century.
++ Use him for warm praise of a vase. His idea that art grows up and then declines is old-fashioned, so it is good to argue with.
+" who, with special pride, and probably also for decorative reasons, put their names on their products.
+" almost burst the frame, not merely by the disproportion of their tall forms, but still more by their inner greatness and passion.
+" The style of the drapery is certainly an indication of the weakening of earlier vigour.
+= neer | Richard T. Neer | Neer
+/ y13-id-pots | Style and Politics in Athenian Vase-Painting
+: Vase painting is about politics and pleasure as well as skill. Red-figure wasn’t invented so that they could draw bodies better, because the clever foreshortening came ten or fifteen years later.
++ Use him on the Pioneers. The gap in the dates is a lovely piece of evidence, and hard to argue with.
+" the implication being that the new technique was developed for some other purpose.
+" he is a painter committed to visual hedonism and the pleasures of viewing.
+= clarkpots | Andrew J. Clark, Maya Elston and Mary Louise Hart | Andrew J. Clark
+/ y13-id-pots | Understanding Greek Vases
+: They write clearly about how vases were made and drawn. For them red-figure was a revolution, and the Niobid Painter really was trying to show space.
++ Use them for a definition or a description, and then add somebody with a stronger opinion.
+" a new technique came into being that revolutionized vase-painting: red-figure.
+" also on the effort to represent figures in three-dimensional space
+= rasmussen | Tom Rasmussen and Nigel Spivey | Rasmussen
+/ y13-id-pots | Looking at Greek Vases
+: Think about the workshop. New techniques grew out of potters trying things, not from one genius on one day. And pictures of women told women how to behave.
++ Use them on the start of red-figure, and on any vase with a woman on it. Rasmussen also reads the Chigi Vase as the story of Paris.
+" It is surely much more plausible to view the invention in the context of developments within the sphere of pottery-making itself
+" Images of women on Athenian pots served to define proper female behaviour.
+= bothmer | Dietrich von Bothmer | von Bothmer
+/ y13-id-pots | The Amasis Painter and His World
+: He knew the Amasis Painter better than anybody. The painter came along at the right time, and he painted plenty of goddesses and very few ordinary women.
++ Use him for the loom scene. It is priceless evidence for wool-working, and it is also rare.
+" relatively few women and girls taken from daily life.
+" Cat. 48 is an invaluable document for understanding ancient industry.
+= marymoore | Mary B. Moore
+/ y13-id-pots | Ships on a Wine-Dark Sea in the Age of Homer
+: In the Geometric period, painting on vases was the best way that people had to show what they did and felt. On Helen, she doubts that it was a kidnapping.
++ Use her on Geometric funeral scenes and on Makron’s Helen.
+" the most viable means of visually describing human deeds and conveying human feelings.
+" since each woman went along with her man quite willingly.
+= steiner | Ann Steiner
+/ y13-id-pots | Reading Greek Vases
+: You read a vase like a text. The two sides go together, and repeated figures and words are clues.
++ Turn the cup round. If side B repeats something on side A, say what the painter gets out of it.
+" often, to get a complete message, the reader(s) must read both sides of a vessel.
+" where one subject is extended over two fields of a vase.
+= moignard | Elizabeth Moignard
+/ y13-id-pots | Master of Attic Black Figure Painting: The Art and Legacy of Exekias
+: Exekias can show feeling with bodies and not faces. She also says that it is fine to talk about how a vase makes you feel.
++ Use her for the suicide of Ajax and for the board game. Say which part of the body does the work: a bent back, a hand.
+" expressing emotion through body language rather than the face.
+" would defend an exploration of the emotional impact of a visual object as vigorously as a conventional intellectual analysis.
+= shanks | Michael Shanks
+/ y13-id-pots | Art and the Greek City State
+: A pot shows what a society cares about. Even plain patterns are doing something, and scenes of war and animals are about what a man is.
++ Use him for values and ideas. He is hard to read, so quote five words and explain them.
+" Abstract decoration with a line subordinate to texture.
+" The fighting man is both hunter and hunted
+= beazley | J. D. Beazley
+/ y13-id-pots | quoted by later scholars
+: Beazley spent his life working out which painter made which pot. He praised Makron’s women and their clothes, and he thought that later work went downhill.
++ Use him for style and for who painted what. Then ask whether “decline” tells you about the pots or about Beazley’s taste.
+" Indeed the signal beauty of his drawing resides in his women’s clothes.
+" one cannot help feeling that the quality of their products was on the decline both in painting and potting.
+= taplin | Oliver Taplin
+/ y13-id-pots | Pots & Plays
+: Vases show the myth, not the show. If the painter had put the stage in, it would stop being a picture of the story. But you get more out of the vase if you know the play.
++ Use him on South Italian vases and tragedy. He gives you a middle position that you can defend.
+" the great majority are paintings of mythological narratives, not of tragedies
+= trendall | A. D. Trendall | Trendall
+/ y13-id-pots | quoted by Rasmussen and Spivey
+: These vases illustrate a play. They are the painter’s memory of it, not a photograph.
++ Use him with Taplin. He was a New Zealander, too.
+" an artist’s recollection of the play
+= amitchell | Alexandre G. Mitchell | Alexandre G. Mitchell/Mitchell
+/ y13-id-pots | Greek Vase-Painting and the Origins of Visual Humour
+: Respectable women on vases stay inside and work wool. When Helen meets Menelaus she doesn’t beg, she undresses.
++ Use him on women, and on whether a vase could be funny.
+" are usually depicted indoors, sitting and working wool or handling perfumes.
+= mcniven | Timothy J. McNiven | McNiven
+/ y13-id-pots | “Odysseus on the Niobid Krater”, Journal of Hellenic Studies
+: The Niobid krater isn’t a masterpiece. It matters because it is evidence for big wall paintings that are gone.
++ Use it if you are brave. It makes you explain what you mean by a great vase.
+" is not one of the masterpieces of Greek vase painting.
+= topper | Kathryn Topper
+/ y13-id-pots | “Approaches to Reading Attic Vases” (2012)
+: Scholars don’t agree on what vases can tell us about real Athenian women.
++ Use it for limits, in one sentence, and then do your best with the vase anyway.
+" there is little consensus about what they can tell us about ancient Athenian women
+= stewart | Andrew Stewart | Andrew Stewart/A. Stewart
+/ y13-id-pots | quoted in the 2025 Scholarship paper
+: See-through clothes on a vase often meant a woman whose company was for sale. Respectable women wore thick wool.
++ Use it on drapery. The word “often” matters, because goddesses get thin dresses too.
+" Diaphanous drapery … was often used to characterise the world of sex for hire
+/ y13-id-pompeii | Faces of Power (1993)
+: Alexander’s look was designed: eyes turned up, hair like a lion. It was copied again and again, to make him look like a god.
++ Use it for Alexander’s face on the mosaic, where most of the hair and all of the drama are still there.
+= hurwit | Jeffrey Hurwit | Hurwit
+/ y13-id-pots | on the Chigi Vase
+: Read the Chigi Vase from the bottom to the top and you see a rich boy grow up: small hunts, then big hunts, then war.
++ Use it for how to read a vase in bands. Then try Rasmussen’s idea on the same bands and see which one leaves less over.
+= richter | Gisela Richter
+/ y13-id-pots | quoted by later scholars
+: The shape of a vase can be a work of art as much as the picture on it. She also admired Makron’s line.
++ Use it when you write about shape, which most people forget.
+" By the beauty of their shapes no less than their decoration they rank as works of art.
+= oakley | John Oakley
+/ y13-id-pots | on Makron (2000)
+: Makron painted more vases that we know of than anybody else, and he was one of the great cup-painters.
++ Use it for how busy a workshop could be.
+" Makron is the most prolific vase painter known
+= hoppin | J. C. Hoppin
+/ y13-id-pots | Handbook of Attic Red-Figured Vases (1919)
+: He picked out the lekythos painter as a master with a style of his own.
++ Use it on white-ground lekythoi, and give the date. 1919 is a long time ago.
+" a master of distinct individuality
+= prince | Gerald Prince | Gerald Prince
+/ y13-id-pots | quoted by Ann Steiner
+: For a story you need at least two events, one after the other.
++ Use it as a test: can one frozen picture be a story? You will need the moment before or the moment after.
+" Narrative is the representation of at least two real or fictive events or situations in a time sequence
+
+= vernant | Jean-Pierre Vernant | Vernant
+/ y13-id-pots | on the beautiful death
+: A young man who dies fighting stays beautiful for ever, and people remember him. The Greeks called it the beautiful death, kalos thanatos.
++ Use it on Sarpedon’s body on the Euphronios krater. He is bleeding, and he looks perfect.
+
+? pots-cheap | Were painted pots high art or cheap copies? | y13-id-pots
+- vickers | Cheap copies of metal, and we have made too much of them.
+- boardman | He disagrees. Pots have a story of their own to tell.
+- richter | Their shapes alone make them works of art.
+! It changes what your evidence can prove. If pots were cheap they show ordinary ideas, and if they were precious they show rich people’s ideas. Say which one you are assuming.
+? pots-sign | Why did painters sign their pots? | y13-id-pots
+- buschor | Pride, and because it looked good.
+- boardman | It wasn’t advertising, except perhaps for Nikosthenes.
+- steiner | The words are part of the design, and you have to read both sides.
+! Euthymides wrote “as never Euphronios” beside a dancer. That is as close to a boast as you will get, so start there.
+? pots-chigi | What story does the Chigi Vase tell? | y13-id-pots
+- hurwit | A rich boy grows up.
+- rasmussen | It is all about Paris.
+! Paris is named on the vase, which helps Rasmussen. The order of the bands helps Hurwit. Perhaps Paris is the boy who gets it wrong.
+? pots-redfigure | Was red-figure a revolution? | y13-id-pots
+- clarkpots | Yes. In around 530 a new technique changed everything.
+- rasmussen | It grew out of the workshop. It wasn’t one man on one day.
+- neer | It wasn’t invented for better bodies. Those came ten or fifteen years later.
+! Use a bilingual vase, with the same scene in both techniques. It shows you a workshop trying things out, which helps Rasmussen and Spivey.
+? pots-women | Do vases show real women? | y13-id-pots
+- rasmussen, amitchell | They show how women were meant to behave.
+- bothmer | Now and then you get real work, like the loom scene. Mostly it is goddesses.
+- topper | We don’t agree on what they can tell us.
+! Ask who bought it and who used it. A cup for a men’s party and an oil flask for a grave have different women on them.
+? pots-emotion | Can black-figure show feeling? | y13-id-pots
+- moignard | Yes, with the body and not the face.
+- clarkpots, boardman | Yes. Exekias’ faces are calm, but you can’t miss the tension.
+! Everybody says yes, so your marks come from how. Pick one line on one vase, like the crease in Ajax’s forehead, and explain it.
+? pots-decline | Did vase painting go downhill? | y13-id-pots
+- beazley, buschor | Yes. The drawing lost its strength.
+- clarkpots | The calm was a choice, like the calm of Pheidias’ sculpture.
+! “Decline” is a judgement and not a fact. Say what changed (the drapery, the size, the subjects) before you say whether it was worse.
+? pots-depth | Did the Niobid Painter show depth? | y13-id-pots
+- clarkpots | Yes, he was trying to put figures in real space.
+- boardman | No. Everybody is still the same size.
+- rasmussen | He tried, and the pot was the wrong place for it.
+- mcniven | The vase matters because of the lost painting behind it.
+! Look at the feet. They stand on different levels, and nobody gets smaller. So he had half of the idea.
+? pots-theatre | Do vases show us real plays? | y13-id-pots
+- taplin | They show the myth, and the plays help you to understand it.
+- trendall | They are an artist’s memory of a play.
+- boardman | A few show a stage, but none of them is a photograph.
+! Look for a sign of the theatre: a mask, a porch, a fancy boot. If there isn’t one, be careful.
+
+# ===== YEAR 13: Pompeii (Crusty Old Buildings). Most of these pages give the view in our own words, not as a quote =====
+= maiuri | Amedeo Maiuri
+/ y13-id-pompeii | La Villa dei Misteri (1931)
+: Maiuri dug at Pompeii for decades. He thought that the town was in decline after the earthquake: the rich left, and their houses became workshops. He read the frieze in the Villa of the Mysteries as a woman being initiated.
++ Use him first and then argue with him, because nearly everybody since has done the same.
+= dobbins | John J. Dobbins | Dobbins
+/ y13-id-pompeii
+: After the earthquake the Forum was being rebuilt to one big plan. The missing marble was dug out by people after the eruption, not lost before it.
++ Use him for the east side of the Forum. The size of the Central Baths helps him: a dying town doesn’t start a project like that.
+= wallacehadrill | Andrew Wallace-Hadrill
+/ y13-id-pompeii | Houses and Society in Pompeii and Herculaneum (1994)
+: A Roman house sorts people. How far in you got, and how fine the floor was, told you where you stood. The divide was public and private, grand and humble, and not men and women.
++ He works for nearly every house. Walk your reader in from the street and say who stops where.
+= allison | Penelope Allison | Allison
+/ y13-id-pompeii | Pompeian Households (2004)
+: Look at what was found in the rooms, not at their Latin names. Atria had looms and tools in them.
++ Use her against any plan with neat labels. It is a good limit on Wallace-Hadrill as well.
+= jrclarke | John R. Clarke | J. R. Clarke/John R. Clarke
+/ y13-id-pompeii | The Houses of Roman Italy (1991) and Art in the Lives of Ordinary Romans (2003)
+: Ordinary Romans chose pictures that meant something to them. They weren’t only copying rich people. The Vettii had good taste and good money, and rude pictures could just be funny.
++ Use him to defend the House of the Vettii, and to take ordinary people seriously.
+= beard | Mary Beard | Beard
+/ y13-id-pompeii | Pompeii: The Life of a Roman Town (2008) and The Fires of Vesuvius
+: She doesn’t like tidy answers. The Basilica was more than a law court. The dog mosaics are a real worry about thieves. Venus on a wall is also a goddess who looks after the town.
++ Use her when something looks too simple.
+" permanently designated courtroom and nothing else
+= richardson | Lawrence Richardson | Richardson
+/ y13-id-pompeii | Pompeii: An Architectural History (1988)
+: He looks at buildings as an architect would: views, light, style and date. He thought that the Basilica was as good as anything in Pompeii.
++ Use him for how a building works on you as you walk through it, and for dates.
+= mau | August Mau
+/ y13-id-pompeii | Pompeii: Its Life and Art (1899)
+: Mau gave us many of the first explanations: banquets in the Macellum, a hero’s shrine in the Triangular Forum.
++ Use him, and say how old the book is. Later digging has changed some of it.
+= moeller | Walter Moeller
+/ y13-id-pompeii | The Wool Trade of Ancient Pompeii (1976)
+: Pompeii had a big wool industry, and the Building of Eumachia was its headquarters.
++ Use the statue that the fullers gave to Eumachia. That is his evidence, and then Jongman takes it apart.
+= jongman | Willem Jongman
+/ y13-id-pompeii | The Economy and Society of Pompeii (1988)
+: One statue doesn’t make a guild hall. There isn’t much evidence for a big wool trade.
++ Use him to show the difference between a fact (the fullers paid for a statue) and a guess (so they owned the building).
+= gradel | Ittai Gradel | Gradel
+/ y13-id-pompeii | on the Lares sanctuary
+: From the way the walls are built, the sanctuary is older than the earthquake.
++ Use it with Wallat, against Dobbins.
+= wallat | Kurt Wallat | Wallat
+/ y13-id-pompeii | on the Lares sanctuary
+: He agrees with Gradel: the walls say before AD 62.
++ Give the two of them together, and say that the evidence is the walls.
+= jashemski | Wilhelmina Jashemski | Jashemski
+/ y13-id-pompeii | The Gardens of Pompeii (1979)
+: Garden paintings made a small garden look as if it went on for ever. Water features brought a holiday villa into town.
++ Use her for any painted garden. Stand where the diners lay, and say what they saw.
+= ling | Roger Ling
+/ y13-id-pompeii | Roman Painting (1991)
+: Walls were painted by teams, with a specialist for the pictures. Copies of Greek paintings were changed to fit. Quick brushwork was a style, not laziness.
++ Use him for technique. The House of the Painters at Work, where they left in the middle of the job, is your evidence.
+= mouritsen | Henrik Mouritsen | Mouritsen
+/ y13-id-pompeii | Elections, Magistrates and Municipal Élite (1988)
+: The election notices on house fronts show that a home was part of the street’s politics.
++ Use it for the outside of a house, which people forget to look at.
+= jacobelli | Luciana Jacobelli
+/ y13-id-pompeii | on the Suburban Baths (1995)
+: The numbered pictures were a joke that helped you to remember where you had left your clothes.
++ Use it with the numbers under the scenes. They match boxes, not prices.
+= mckay | A. G. McKay | McKay
+/ y13-id-pompeii | Houses, Villas and Palaces in the Roman World (1975)
+: The House of Sallust ended up as an inn.
++ Use it for how a house changes. It fits a town in decline, and it fits a busy town too, so say which.
+= cohenada | Ada Cohen | A. Cohen
+/ y13-id-pompeii | The Alexander Mosaic: Stories of Victory and Defeat (1997)
+: The mosaic isn’t only about winning. You feel for Darius and the dying Persians.
++ Use Darius’ hand, stretched out to the man who is dying for him. Then ask who is really at the centre of the picture.
+= bergmann | Bettina Bergmann | Bergmann
+/ y13-id-pompeii | Roman Frescoes from Boscoreale (2010)
+: The painted palaces at Boscoreale let you own a king’s house in paint.
++ Use it for the Second Style and for showing off.
+= bieber | Margarete Bieber | Bieber
+/ y13-id-pompeii | The History of the Greek and Roman Theater (1961)
+: The actors’ mosaic shows a chorus master getting his men ready for a satyr play.
++ Use it for what was going on backstage: masks out, a man half dressed, somebody playing the pipes.
+= nervegna | Sebastiana Nervegna | Nervegna
+/ y13-id-pompeii | Menander in Antiquity (2013)
+: Romans put Menander on their floors because they read him and learned from him. The two panels by Dioscurides show two different plays.
++ Use her for why a Roman wanted a Greek comedy underfoot.
+= meyboom | P. G. P. Meyboom | Meyboom
+/ y13-id-pompeii | The Nile Mosaic of Palestrina (1995)
+: Pictures of the Nile are about the flood and plenty, and often about Isis.
++ Use him for the religious side.
+= versluys | M. J. Versluys
+/ y13-id-pompeii | Aegyptiaca Romana (2002)
+: Romans made up their own Egypt. The pictures tell you about Roman taste.
++ Use him against Meyboom. The crocodiles and hippos help him, because they are there for fun.
+= swetnam | Molly Swetnam-Burland | Swetnam-Burland
+/ y13-id-pompeii | Egypt in Italy (2015)
+: Egyptian things could mean religion, luxury or politics. It depended on who was looking.
++ Use her to finish, after Meyboom and Versluys have had their say.
+= walker | Susan Walker | S. Walker
+/ y13-id-pompeii | Ancient Faces (2000)
+: The mummy portraits show people as they wished to be seen for ever, with the latest hair and the best jewels.
++ Use it to compare with the mosaic portrait of a woman.
+= hanfmann | George Hanfmann | Hanfmann
+/ y13-id-pompeii | quoted in the study guide
+: The Lost Ram is a mood, not a record of a real place.
++ Use the light brushwork as your evidence.
+" sketched with ephemeral lightness
+
+? pom-decline | Was Pompeii dying after the earthquake? | y13-id-pompeii
+- maiuri | Yes. The rich left and the town was patched up, or not even that.
+- dobbins, wallacehadrill | No. They were rebuilding on a grand scale, and business was good.
+! The same evidence works for both. A house that turned into a fullery is decline to Maiuri and business to Wallace-Hadrill. Say what would settle it.
+? pom-eumachia | What was the Building of Eumachia for? | y13-id-pompeii
+- moeller | The headquarters of the wool trade.
+- jongman | We don’t know. One statue base isn’t enough.
+! Start with what is written on it: her name, her son’s name and who it is dedicated to. Her inscription doesn’t mention wool at all.
+? pom-lares | When was the Lares sanctuary built? | y13-id-pompeii
+- gradel, wallat | Before the earthquake. Look at the walls.
+- dobbins | After it. Look at how it lines up with the Forum, and the lane that it blocks.
+! This is archaeology and not opinion. Say what each kind of evidence can prove, and don’t give a date as if everybody agrees.
+? pom-rooms | Can we trust the names of the rooms? | y13-id-pompeii
+- wallacehadrill | The house had an order, from public to private and from grand to humble.
+- allison | The finds are a mess. Rooms were used for everything.
+! Use both. Decoration shows what a room was meant for, and a loom in the atrium shows what happened on a Tuesday.
+? pom-taste | Were they just copying the rich? | y13-id-pompeii
+- zanker | Yes. Small houses squeezed in too much villa, and it looks like showing off.
+- wallacehadrill | Taste spread down from the top, and it was the same language all the way.
+- jrclarke | No. They chose what they liked and what meant something to them.
+! The garden of Octavius Quartio is the test. Is it crowded, or is it joyful? Give evidence for your answer, not only your own taste.
+? pom-suburban | What were the pictures in the Suburban Baths for? | y13-id-pompeii
+- jacobelli | To help you to remember your box, with a joke.
+- jrclarke | To make you laugh, and laughing kept bad luck away.
+! The page gives a third view, that they were adverts for the upper floor. The numbers and the place (a changing room) are your evidence. Later somebody painted over them.
+? pom-mysteries | What is happening in the Mysteries frieze? | y13-id-pompeii
+- maiuri | A woman is being initiated into the cult of Dionysus.
+- veyne | A girl is getting married, and Dionysus is there as decoration.
+! Go round the room in order. The whipped girl suits Maiuri, and the woman having her hair done suits Veyne.
+? pom-alexander | Whose side is the Alexander Mosaic on? | y13-id-pompeii
+- cohenada | Both. We feel for the Persians.
+- stewart | Alexander’s face was made to look like a god’s.
+! Follow the hands. Alexander’s spear goes forward, and Darius reaches out towards the dying man. Then ask why a rich man in Pompeii wanted to walk past it.
+? pom-nile | Why put the Nile on your floor? | y13-id-pompeii
+- meyboom | Because it stands for plenty, and for Isis.
+- versluys | Because Romans loved a made-up Egypt.
+- swetnam | For all sorts of reasons. Ask who was looking.
+! Compare the Nile scenes in the House of the Faun with the Temple of Isis. One is a floor for guests, and the other is for worship.

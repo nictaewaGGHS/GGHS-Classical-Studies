@@ -155,6 +155,10 @@
         <p>See which came first, and how many years are between the people and events in your units.</p>
         <div class="row"><a class="btn alt" href="${window.SITE_ROOT}timeline/?show=${C.units[0].id.slice(0, 3)}">Open the timeline</a></div>
       </section>
+      <section class="card" id="scholars"><h2>Scholar bank</h2>
+        <p>What the scholars in your units argue, who disagrees with them, and how to use them in an essay.</p>
+        <div class="row"><a class="btn alt" href="${window.SITE_ROOT}scholars/#debates/${C.units[0].id.slice(0, 3)}">Open the scholar bank</a></div>
+      </section>
       <section class="card"><h2>Units</h2>
         <div class="ulist">${TERMS.map(t => openPick(t).map(p => `<button data-go="hub" class="pickme">${esc(p.name)}: choose yours<span>${esc(p.about || '')}</span></button>`).join('') + tUnits(t).filter(u => (u.terms || [])[0] === t).map(u => `<button data-go="${u.id}">${esc(u.name)}<span>${esc(termLabel(u))} · ${unitInfo(u)}</span><span class="uabout">${esc(O.units[u.id] || '')}</span></button>`).join('')).join('')}</div>
       </section>

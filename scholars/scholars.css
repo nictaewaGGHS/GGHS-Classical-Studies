@@ -1,0 +1,41 @@
+/* The scholar bank (scholars/index.html) */
+main{max-width:1060px;padding-top:14px}
+.draft{margin:0 0 14px;padding:9px 16px;border:2px dashed #7a6a5a;border-radius:10px;font-size:17px}
+.tools{display:flex;flex-wrap:wrap;gap:12px 32px;margin:0 0 18px}
+.tools[hidden]{display:none}
+.tools label{font-weight:700;margin-right:8px}
+.tools select,.tools input{font:18px Arial,sans-serif;padding:9px 12px;max-width:100%;border:2px solid #7a6a5a;border-radius:10px;background:#fff;color:#140e0b;box-sizing:border-box}
+.tools input{width:270px}
+h2.g{margin:26px 0 6px;font:400 30px/1.2 Georgia,serif}
+.lead{margin:0 0 12px}
+details.it{background:#fffaf2;border:2px solid #d9c9b0;border-radius:14px;margin:10px 0;scroll-margin-top:12px}
+details.it[open]{border-color:#140e0b}
+details.it>summary{position:relative;list-style:none;cursor:pointer;padding:14px 52px 14px 22px;border-radius:12px}
+details.it>summary::-webkit-details-marker{display:none}
+details.it>summary::after{content:"+";position:absolute;right:20px;top:10px;font:700 26px/1.2 Arial,sans-serif;color:#8a4a1a}
+details.it[open]>summary::after{content:"–"}
+details.it>summary:hover{background:#f7ecd9}
+details.it>summary h3{display:inline;margin:0;font:400 24px/1.25 Georgia,serif}
+.it .cap{display:block;margin-top:3px;font-size:16px;color:#5a4636}
+.it .body{padding:0 22px 18px}
+.it .body h4{margin:16px 0 4px;font-size:18px}
+.it p{margin:6px 0}
+.side{margin:10px 0;padding:10px 16px;border-left:5px solid #cf7a3c;background:#fff;border-radius:0 10px 10px 0}
+.side b{display:block}
+.use{margin-top:14px;padding:12px 16px;background:#f3ecdc;border-radius:10px}
+.use h4{margin-top:0!important}
+.part+.part{margin-top:20px;padding-top:6px;border-top:2px solid #d9c9b0}
+.part>h4.unit{font:400 22px Georgia,serif}
+blockquote{margin:10px 0;padding:0 0 0 16px;border-left:5px solid #140e0b;font:19px/1.45 Georgia,serif}
+blockquote cite{display:block;margin-top:4px;font:16px/1.4 Arial,sans-serif;color:#5a4636}
+blockquote button{font:700 15px Arial,sans-serif;margin-top:6px;padding:5px 14px;border:2px solid #140e0b;border-radius:999px;background:#fff;color:#140e0b;cursor:pointer}blockquote button:hover{background:#f0d9b5}
+main a{color:#8a4a1a}
+.pgs{margin:0;padding-left:22px}.pgs li{margin:3px 0}
+.pgs+details summary{cursor:pointer;margin-top:6px;color:#8a4a1a;text-decoration:underline}
+.az{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
+.az a{padding:7px 14px;border:2px solid #7a6a5a;border-radius:999px;background:#fff;color:#140e0b;text-decoration:none}.az a:hover{background:#f0d9b5}
+.steps li{margin:10px 0}
+.none{padding:20px 0}
+summary:focus-visible,main a:focus-visible,main button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #cf7a3c;outline-offset:2px}
+@media (max-width:700px){.tools>div,.tools select,.tools input{width:100%}.tools label{display:block;margin:0 0 4px}}
+@media print{.tabs,.tools,header.top,blockquote button{display:none!important}}

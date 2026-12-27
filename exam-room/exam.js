@@ -116,7 +116,7 @@
   function plans() {
     const mine = load('plans_' + T.id, {}), key = p => p.y + '.' + p.n, opts = sel => `<option value="">Choose a quote</option>` + T.quotes.map(q => `<option value="${q[0]}"${q[0] === sel ? ' selected' : ''}>${esc(q[2])}: “${esc(bare(q[3]).slice(0, 70))}${bare(q[3]).length > 70 ? '…' : ''}”</option>`).join('');
     const cur = load('planq_' + T.id, years()[0] + '.1');
-    $('#in').innerHTML = `<section class="card"><h2>Plans to learn from</h2><p>Each quote is hidden under its clue. Try to say it from memory, then press the clue to check.</p></section>
+    $('#in').innerHTML = `<section class="card"><h2>Plans to learn from</h2><p>Each quote is hidden under its clue. Try to say it from memory, then press the clue to check.</p><p>Want a scholar in your essay? <a href="../scholars/#debates/${T.unit.split('/')[1]}">Open the scholar bank</a>.</p></section>
       ${T.plans.map(p => `<details class="card pl"><summary><small>${p.y} paper, question ${p.n}${p.ok ? '' : ' <span class="ph">Draft: your teacher hasn’t checked this yet</span>'}</small>${esc(X.papers[p.y][p.n - 1])}</summary><div>
         <h3>The argument</h3><p>${esc(p.line)}</p><h3>Three paragraphs</h3><ol>${p.paras.map(([a, ev, so]) => `<li><b>${esc(a)}</b>${ev.map(evidence).join('')}<p style="margin:0">${esc(so)}</p></li>`).join('')}</ol>
         <h3>Wider context</h3><p>${esc(p.wide)}</p><h3>Watch out</h3><p>${esc(p.watch)}</p></div></details>`).join('')}
